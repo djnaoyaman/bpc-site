@@ -1,0 +1,378 @@
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs';
+import {createStore} from './lib/storage.mjs';
+import {searchEpisodes, searchPhrases} from './lib/search.mjs';
+import {worldRegions, worldAreaCount} from './data/world.mjs';
+
+const main = document.getElementById('main');
+const countryById = new Map(countries.map(item => [item.id, item]));
+const episodeById = new Map(episodes.map(item => [item.id, item]));
+const phraseById = new Map(phrases.map(item => [item.id, item]));
+const dialogueById = new Map(dialogue.map(item => [item.id, item]));
+const goalById = new Map(goals.map(item => [item.id, item]));
+const publishedEpisodes = episodes.filter(item => item.status === 'published');
+const firstEpisode = publishedEpisodes[0];
+const categoryLabels = {travel: '旅の用事', relationships: '人との会話', application: '組み合わせて使う'};
+let storage;
+try { storage = window.localStorage; } catch { storage = null; }
+const store = createStore({storage, phraseIds: phrases.map(item => item.id), episodeIds: publishedEpisodes.map(item => item.id)});
+let currentRoute = '';
+let currentEpisode = null;
+let showTranslation = true;
+let exploreState = {query: '', countryId: '', personId: '', situationId: '', category: '', status: ''};
+let exploreLimit = 12;
+let phraseView = 'all';
+let phraseQuery = '';
+let toastTimeout;
+let speechToken = 0;
+
+const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
+const pad = number => String(number).padStart(2, '0');
+const icon = name => {
+  const paths = {
+    audio: '<path d="m11 5-6 4H2v6h3l6 4V5Z"/><path d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
+    bookmark: '<path d="M6 3h12v18l-6-4-6 4V3Z"/>',
+    check: '<path d="m5 12 4 4L19 6"/>',
+    pin: '<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+    search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+    chevron: '<path d="m9 6 6 6-6 6"/>',
+    book: '<path d="M12 5c-3-2-7-2-10 0v15c3-2 7-2 10 0m0-15c3-2 7-2 10 0v15c-3-2-7-2-10 0V5Z"/>'
+  };
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.book}</svg>`;
+};
+const labelFor = (list, id) => list.find(item => item.id === id)?.label || id;
+const countryFor = episode => countryById.get(episode.countryId);
+const routeFor = episode => episode.status === 'published' ? `#/read/${encodeURIComponent(episode.id)}` : `#/plan/${encodeURIComponent(episode.id)}`;
+const statusBadge = status => `<span class="badge${status === 'published' ? '' : ' badge-planned'}">${status === 'published' ? '公開中' : '制作予定'}</span>`;
+const titleMarkup = title => String(title).split('、').map((part, index, parts) => `<span class="title-phrase">${escape(part)}${index < parts.length - 1 ? '、' : ''}</span>`).join('<wbr>');
+const options = (list, selected, firstLabel) => `<option value="">${escape(firstLabel)}</option>${list.map(item => `<option value="${escape(item.id)}"${item.id === selected ? ' selected' : ''}>${escape(item.label ?? item.name)}</option>`).join('')}`;
+const breadcrumb = items => `<div class="breadcrumb"><a href="#/">ホーム</a>${items.map(item => `${icon('chevron')}${item.href ? `<a href="${escape(item.href)}">${escape(item.label)}</a>` : `<span>${escape(item.label)}</span>`}`).join('')}</div>`;
+
+function announce(message, duration = 4500) {
+  const live = document.getElementById('live-message');
+  window.clearTimeout(toastTimeout);
+  live.textContent = message;
+  live.classList.toggle('has-message', Boolean(message));
+  if (duration > 0) toastTimeout = window.setTimeout(() => { live.classList.remove('has-message'); live.textContent = ''; }, duration);
+}
+
+function refreshStore() {
+  const state = store.getState();
+  const saved = new Set(state.savedPhraseIds);
+  const read = new Set(state.readEpisodeIds);
+  document.getElementById('nav-saved-count').textContent = String(saved.size);
+  const notice = document.getElementById('storage-notice');
+  notice.textContent = state.notice || (!state.persistent ? 'この画面を開いている間だけ記録しています。端末への保存は利用できません。' : '');
+  notice.hidden = !notice.textContent;
+  document.querySelectorAll('[data-save-phrase]').forEach(button => {
+    const id = button.dataset.savePhrase;
+    const isSaved = saved.has(id);
+    button.setAttribute('aria-pressed', String(isSaved));
+    button.setAttribute('aria-label', `${phraseById.get(id)?.en || 'フレーズ'}を${isSaved ? 'ことば帳から外す' : 'ことば帳に保存'}`);
+    button.querySelector('[data-save-label]').textContent = isSaved ? (state.persistent ? '保存済み' : '一時記録') : '保存';
+  });
+  document.querySelectorAll('[data-read-episode]').forEach(button => {
+    const isRead = read.has(button.dataset.readEpisode);
+    button.setAttribute('aria-pressed', String(isRead));
+    button.innerHTML = isRead ? `${icon('check')}${state.persistent ? 'この話は読了済み' : 'この画面で読了を記録中'}` : 'この話を読み終えた';
+  });
+  document.querySelectorAll('[data-episode-saved-count]').forEach(node => {
+    const episode = episodeById.get(node.dataset.episodeSavedCount);
+    const count = (episode?.phraseIds || []).filter(id => saved.has(id)).length;
+    node.textContent = `${state.persistent ? 'ことば帳に保存' : 'この画面で一時記録'} ${count} / ${episode?.phraseIds.length || 0} フレーズ`;
+  });
+  document.querySelectorAll('[data-saved-total]').forEach(node => { node.textContent = String(saved.size); });
+}
+
+function phraseCard(phrase, index, withSource = false) {
+  const saved = store.getState().savedPhraseIds.includes(phrase.id);
+  const source = phrase.episodeIds.map(id => episodeById.get(id)).find(episode => episode?.status === 'published');
+  return `<article class="phrase-card" aria-label="${escape(phrase.en)}">
+    <div class="phrase-heading"><span class="phrase-number">${pad(index + 1)}</span><strong class="phrase-en" lang="en">${escape(phrase.en)}</strong></div>
+    <p class="phrase-ja">${escape(phrase.ja)}</p>
+    ${phrase.note ? `<p class="phrase-note">${escape(phrase.note)}</p>` : ''}
+    <div class="phrase-tools"><button type="button" data-speak-phrase="${escape(phrase.id)}" aria-label="${escape(phrase.en)}をブラウザ音声で聞く">${icon('audio')}聞く</button><button type="button" data-save-phrase="${escape(phrase.id)}" aria-pressed="${saved}" aria-label="${escape(phrase.en)}を${saved ? 'ことば帳から外す' : 'ことば帳に保存'}">${icon('bookmark')}<span data-save-label>${saved ? '保存済み' : '保存'}</span></button></div>
+    ${withSource && source ? `<p class="phrase-source"><a href="${routeFor(source)}">第${source.chapterNumber}話「${escape(source.title)}」で読む</a></p>` : ''}
+  </article>`;
+}
+
+function renderHome() {
+  document.title = 'BPC — あの街に、まだ話の続きがある。';
+  const highlights = ['sg', 'th', 'in'].map(id => countryById.get(id)).filter(Boolean);
+  const episode = firstEpisode;
+  main.innerHTML = `<div class="wrap">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="hero-copy"><div class="kicker">旅の英語を、物語で。</div><h1 id="home-title">あの街に、<br>まだ話の続きがある。</h1><p>相部屋で、路地の食堂で、夜行バスを待つ間に。<br>ひと言が通じると、旅は少し違って見える。<br>フルカラーの冒険漫画と、あなたの旅で使える英語。</p><div class="button-row"><a class="button button-gold" href="${routeFor(episode)}">第1話から旅に出る</a><a class="text-link" href="#/explore">場面から探す</a></div><div class="hero-note">1話で3〜10フレーズ。第1話は6つの会話から。</div></div>
+      <div class="hero-art" aria-label="シンガポール編のカラー漫画から"><div class="hero-art-sheet"><div class="hero-art-label"><span>HERO, SOLO TRAVEL.</span><span>CHAPTER 01 / SINGAPORE</span></div><img class="hero-panel-first" src="./assets/comic/sg01-01.jpg" alt="バックパックを背負ったレンがシンガポールの空港に降り立つ。" width="695" height="218" fetchpriority="high"><div class="hero-art-bottom"><div class="hero-quote"><small>FIRST CONVERSATION</small><strong lang="en">What do you<br>recommend?</strong><p>おすすめを聞く。<br>そこから、旅が始まる。</p></div><img src="./assets/comic/sg01-08.jpg" alt="カフェで注文を終え、カヤトーストとコーヒーを楽しむレン。" width="410" height="266"></div><div class="hero-art-caption"><span>ヒーロー、ひとり旅。</span><span>STORY & ENGLISH / BY MINA</span></div></div></div>
+    </section>
+    <div class="introduction-line"><strong>読んだあと、誰かに話しかけたくなる。</strong><div class="intro-detail"><span>フルカラー漫画</span><span>旅の用事と、人との会話</span><span>第1話 公開中</span></div></div>
+    <section class="editorial-intro" aria-labelledby="travel-intro-title"><div><span class="eyebrow">THE REASON WE GO</span><h2 id="travel-intro-title">見た景色と、<br>交わした言葉が残る旅。</h2></div><div><p>明日には出るつもりだった街で、もう一泊。洗濯物が乾くのを待ちながら、知らない誰かの旅の話を聞く。お気に入りの食堂で、いつもの席に座る。</p><p>BPCが描くのは、そんな旅の時間です。主人公レンも、仲間に出会い、誰かに惹かれ、ときには失敗しながら、ひとり旅を続けていきます。</p></div></section>
+    <div class="journey-strip"><article class="journey-note"><span>01 / STAY A LITTLE LONGER</span><h3>「もう一泊」が言えたら。</h3><p>宿の延泊、洗濯、次の町への移動。旅の毎日に必要な英語を、使う場面と一緒に。</p></article><article class="journey-note"><span>02 / GET A LITTLE CLOSER</span><h3>「もう少し話したい」を。</h3><p>相部屋の旅人、町で会った人、気になる相手。人との距離に合わせて、言葉を選ぶ。</p></article><article class="journey-note"><span>03 / SEE YOU SOMEWHERE</span><h3>「また会おう」の、その先へ。</h3><p>同じ街に戻る理由が、人になる。別れと再会も、この物語の大事な旅の一部です。</p></article></div>
+    <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">START YOUR JOURNEY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">第1話 公開中</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="image-number">EPISODE 01</span><img src="./assets/comic/sg01-02.jpg" alt="レンがカフェの店員マヤにメニューをお願いする。" width="695" height="197" loading="lazy"></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>海外に降り立ったら、まずは腹ごしらえ。おすすめを聞いて、聞き返して、自分の言葉で注文する。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
+    <section aria-labelledby="world-title"><div class="section-heading"><div><span class="eyebrow">STREETS WE WANT TO RETURN TO</span><h2 id="world-title">次は、どんな街へ。</h2></div><a class="text-link" href="#/world">世界の舞台を見る</a></div><div class="country-grid">${highlights.map(country => `<a class="country-card" href="#/explore?country=${encodeURIComponent(country.id)}"><div class="country-card-top"><span class="country-code">${pad(country.chapter)}</span>${statusBadge(country.id === firstEpisode.countryId ? 'published' : 'planned')}</div><span class="eyebrow">${escape(country.name)}</span><h3>${escape(country.title)}</h3><div class="country-places">${country.places.map(escape).join(' / ')}</div><p>${escape(country.longing || country.mood)}</p><div class="country-link"><span>この街の物語を見る</span><span>全12話の計画</span></div></a>`).join('')}</div><p class="world-note">第1制作群は12か国・144話。現在読める漫画はシンガポール編の第1話です。その先の旅も、世界の街と出会いへ広げていきます。</p></section>
+    <section class="author-banner" aria-labelledby="author-intro-title"><div class="author-monogram" aria-hidden="true">M</div><div><h2 id="author-intro-title">英語は、得意でした。でも、旅先では。</h2><p>何十カ国も旅をした作者 MINA が、この物語に込めた思い。</p></div><a class="text-link" href="#/about">作者の思いを読む</a></section>
+  </div>`;
+}
+
+function renderTranscript(episode) {
+  const lines = dialogue.filter(line => line.episodeId === episode.id);
+  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">会話を文字で読む</h2><button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">原稿の和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">店員とのやり取りを補った会話原稿です。和訳の切替は下の原稿に適用されます。漫画内の文字はそのまま表示されます。</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}をブラウザ音声で聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
+}
+
+function renderPractice(episode) {
+  const practice = episode.practice;
+  if (!practice || !Array.isArray(practice.options) || !practice.options.length) return '';
+  return `<section id="practice" class="side-section" aria-labelledby="practice-title"><span class="eyebrow">03 / YOUR TURN</span><h2 id="practice-title">今度は、あなたの番。</h2><p>${escape(practice.instruction || `${practice.speaker}の言葉に、何と答えますか。`)}</p><div class="practice-question"><span class="practice-speaker">${escape(practice.speaker)}</span><span lang="en">${escape(practice.prompt)}</span></div><div class="practice-options">${practice.options.map(option => `<button type="button" lang="en" data-answer="${escape(option.id)}">${escape(option.en)}</button>`).join('')}</div><p id="practice-feedback" class="practice-feedback" role="status" aria-live="polite"></p></section>`;
+}
+
+function renderReader(id) {
+  const episode = episodeById.get(id);
+  if (!episode) return renderNotFound();
+  if (episode.status !== 'published') return renderPlan(id);
+  currentEpisode = episode;
+  const country = countryFor(episode);
+  document.title = `第${episode.chapterNumber}話 ${episode.title} | BPC`;
+  const episodePhrases = episode.phraseIds.map(phraseId => phraseById.get(phraseId)).filter(Boolean);
+  const nextEpisode = episodes.find(item => item.countryId === episode.countryId && item.chapterNumber === episode.chapterNumber + 1);
+  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
+    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-panels">${episode.panels.map((panel, index) => `<figure class="comic-panel"><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${index > 1 ? ' loading="lazy"' : ''}></figure>`).join('')}</div>${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}</section>${renderTranscript(episode)}</div>
+    <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声はブラウザの読み上げです。声や発音は、ご利用の端末によって異なります。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
+    ${renderPractice(episode)}
+    <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
+    <nav class="reading-next" aria-label="前後の話"><a href="#/explore?country=${encodeURIComponent(country.id)}" class="text-link">${escape(country.name)}編の目次</a>${nextEpisode ? `<div class="next-preview"><small>${nextEpisode.status === 'published' ? '次の話' : '次回の制作予定'}</small><p><a href="${routeFor(nextEpisode)}">${escape(nextEpisode.title)}</a></p></div>` : ''}</nav>
+  </div>`;
+}
+
+function renderEpisodeCard(episode) {
+  const country = countryFor(episode);
+  const peopleLabels = episode.personIds.slice(0, 1).map(id => labelFor(filters.people, id));
+  return `<a class="episode-card" href="${routeFor(episode)}"><div class="episode-card-top"><span class="episode-position">${escape(country?.name)} / 第${episode.chapterNumber}話</span>${statusBadge(episode.status)}</div><h3>${escape(episode.title)}</h3><p>${escape(episode.travelerMoment || episode.summary)}</p><div class="episode-place">${icon('pin')}<span>${escape(episode.place)}</span></div><div class="episode-tags"><span class="pill">${escape(categoryLabels[episode.category])}</span>${peopleLabels.map(label => `<span class="pill">${escape(label)}</span>`).join('')}</div><span class="episode-cta">${episode.status === 'published' ? '漫画と会話を読む' : 'この話の計画を見る'}</span></a>`;
+}
+
+function updateExploreResults() {
+  const results = searchEpisodes(episodes, countries, goals, exploreState);
+  const shown = results.slice(0, exploreLimit);
+  const publishedCount = results.filter(item => item.status === 'published').length;
+  document.getElementById('episode-results-title').textContent = `${results.length}話が見つかりました`;
+  document.getElementById('episode-results-count').textContent = `公開 ${publishedCount}話 / 制作予定 ${results.length - publishedCount}話`;
+  document.getElementById('episode-results').innerHTML = shown.length ? shown.map(renderEpisodeCard).join('') : `<div class="empty-state"><div>${icon('search')}</div><h3>少し条件を変えてみましょう。</h3><p>キーワードを短くするか、相手や場面の選択を外すと、ほかの旅が見つかります。</p></div>`;
+  const more = document.getElementById('load-more-episodes');
+  more.hidden = results.length <= exploreLimit;
+  more.textContent = `次の${Math.min(12, results.length - exploreLimit)}話を表示`;
+  const country = countryById.get(exploreState.countryId);
+  const summary = document.getElementById('chapter-summary');
+  summary.hidden = !country;
+  summary.innerHTML = country ? `<span class="eyebrow">CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span><h2>${escape(country.title)}</h2><p>${escape(country.mood)}</p><p class="chapter-places">${country.places.map(escape).join(' / ')}</p>` : '';
+}
+
+function renderExplore(params) {
+  document.title = '旅の場面を探す | BPC';
+  exploreState = {
+    query: params.get('q') || '', countryId: params.get('country') || '', personId: params.get('person') || '',
+    situationId: params.get('situation') || '', category: params.get('category') || '', status: params.get('status') || ''
+  };
+  if (!countries.some(item => item.id === exploreState.countryId)) exploreState.countryId = '';
+  if (!filters.people.some(item => item.id === exploreState.personId)) exploreState.personId = '';
+  if (!filters.situations.some(item => item.id === exploreState.situationId)) exploreState.situationId = '';
+  if (!Object.hasOwn(categoryLabels, exploreState.category)) exploreState.category = '';
+  if (!['published', 'planned'].includes(exploreState.status)) exploreState.status = '';
+  exploreLimit = 12;
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>第1制作群の12か国・144話を掲載しています。</span><a class="text-link" href="#/world">世界の舞台候補を見る</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">第1制作群の144話を計画中です。公開中の漫画は、現在1話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
+  updateExploreResults();
+}
+
+function updatePhraseResults() {
+  let results = searchPhrases(phrases, {query: phraseQuery});
+  if (phraseView === 'saved') {
+    const saved = new Set(store.getState().savedPhraseIds);
+    results = results.filter(item => saved.has(item.id));
+  }
+  document.getElementById('phrase-results-title').textContent = `${results.length}フレーズ`;
+  document.getElementById('phrase-results').innerHTML = results.length ? results.map((phrase,index) => phraseCard(phrase,index,true)).join('') : `<div class="empty-state"><div>${icon('bookmark')}</div><h3>${phraseView === 'saved' && !phraseQuery ? '旅に持っていきたい言葉を、ここに。' : '条件に合うフレーズが見つかりませんでした。'}</h3><p>${phraseView === 'saved' && !phraseQuery ? '漫画のフレーズにある「保存」を押すと、ここでまとめて読み返せます。' : 'キーワードを短くするか、「すべてのフレーズ」に切り替えてみてください。'}</p></div>`;
+  refreshStore();
+}
+
+function renderPhrasebook() {
+  document.title = '旅に持っていく、ことば帳 | BPC';
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">YOUR POCKET PHRASEBOOK</span><h1>旅に持っていく、ことば帳。</h1><p>使ってみたい言葉、もう一度聞きたい言葉。旅の途中で、すぐ取り出せる場所に。</p></header><div class="phrasebook-toolbar"><div class="segmented-control" aria-label="表示するフレーズ"><button type="button" data-phrase-view="all" aria-pressed="${phraseView === 'all'}">すべて ${phrases.length}</button><button type="button" data-phrase-view="saved" aria-pressed="${phraseView === 'saved'}">保存した言葉 <span data-saved-total>${store.getState().savedPhraseIds.length}</span></button></div><div class="phrasebook-search"><label for="phrase-query">英語・日本語で探す</label><input id="phrase-query" type="search" value="${escape(phraseQuery)}" placeholder="おすすめ、card、もう一度…" autocomplete="off"></div></div><div class="results-heading"><h2 id="phrase-results-title" aria-live="polite"></h2><p>公開中の漫画に登場する言葉</p></div><p class="phrasebook-note">保存はこの端末・ブラウザ内の記録です。音声はブラウザの読み上げで聞けます。</p><section id="phrase-results" class="phrasebook-grid" aria-labelledby="phrase-results-title"></section></div>`;
+  updatePhraseResults();
+}
+
+function renderPlan(id) {
+  const episode = episodeById.get(id);
+  if (!episode) return renderNotFound();
+  if (episode.status === 'published') return renderReader(id);
+  const country = countryFor(episode);
+  document.title = `${episode.title} — 制作予定 | BPC`;
+  main.innerHTML = `<div class="wrap"><header class="page-intro">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話の計画'}])}<div class="reader-topline">${statusBadge('planned')}<span>${escape(country.name)}編 / 第${episode.chapterNumber}話</span></div><h1>${titleMarkup(episode.title)}</h1><p>これから制作する物語の紹介です。この話の漫画・フレーズは、まだ公開されていません。</p></header><div class="plan-layout"><section class="plan-story" aria-label="物語の予定"><p>${escape(episode.summary)}</p><p class="plan-moment">${escape(episode.travelerMoment)}</p></section><section class="plan-detail" aria-labelledby="plan-detail-title"><h2 id="plan-detail-title">この旅で話すこと</h2><dl><dt>舞台</dt><dd>${escape(episode.place)}</dd><dt>会話の相手</dt><dd>${episode.personIds.map(id => escape(labelFor(filters.people,id))).join('・')}</dd><dt>場面</dt><dd>${episode.situationIds.map(id => escape(labelFor(filters.situations,id))).join('・')}</dd><dt>${episode.category === 'application' ? '組み合わせて使う会話' : 'この話の会話目標'}</dt><dd>${episode.goalIds.length ? `<ul>${episode.goalIds.map(id => `<li>${escape(goalById.get(id)?.title || id)}</li>`).join('')}</ul>` : escape(episode.summary)}</dd></dl></section></div><p class="plan-note">街の暮らしと出会いを軸に、会話や場面を磨いていきます。制作中にタイトルや構成が変わることがあります。</p><section class="plan-published" aria-label="公開中の話"><p>今すぐ読める旅のはじまり<strong>第1話 ${escape(firstEpisode.title)}</strong></p><a class="button" href="${routeFor(firstEpisode)}">公開中の漫画を読む</a></section></div>`;
+}
+
+function renderAbout() {
+  document.title = 'この旅について — 作者 MINA の思い | BPC';
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">A NOTE FROM MINA</span><h1>どうぞ、あなたの旅のために。</h1><p>${escape(site.englishName)} / バックパッカーズ・カンバセーション</p></header><section class="about-opening" aria-labelledby="about-author-title"><h2 id="about-author-title">言葉がなくても<br>旅はできる。<br>言葉があると、<br>もっといい。</h2><div class="author-prose">${authorParagraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('')}</div></section><section class="about-series" aria-labelledby="series-title"><span class="eyebrow">THE STORY</span><h2 id="series-title">${escape(site.seriesName)}</h2><p>日本の修理工房で働く渡瀬レンが、バックパックを背負って世界へ。昼は、旅の会話に戸惑う一人の旅行者。夜は、出会った人のために動くオリジナルヒーロー「夜渡り」。各国の敵と向き合いながら、人を頼ること、思いを伝えることを覚えていきます。</p><p>作者の旅への思いをもとにした、架空の冒険物語です。仲間にも、惹かれる相手にも、ライバルにも、それぞれの旅と生き方があります。</p><div class="characters">${characters.map(character => `<article class="character-card"><div class="character-monogram" aria-hidden="true">${escape(character.name.slice(0,1))}</div><h3>${escape(character.name)}</h3><p class="character-role">${escape(character.role)}</p><p>${escape(character.description)}</p></article>`).join('')}</div></section><section class="about-rules" aria-label="BPCの読み方"><div class="about-rule"><span class="eyebrow">01 / READ</span><strong>1話、3〜10フレーズ。</strong><p>会話の相手と場面ごとに、旅の中で使う言葉を覚えます。標準は1話6フレーズです。</p></div><div class="about-rule"><span class="eyebrow">02 / CONNECT</span><strong>用事も、人との関係も。</strong><p>宿や交通のやり取りから、気になる人を誘う言葉、別れの言葉まで。120の会話目標を計画しています。</p></div><div class="about-rule"><span class="eyebrow">03 / RETURN</span><strong>また戻りたくなる旅へ。</strong><p>第1制作群は12か国・144話。公開済みは第1話です。その先は世界の街へ。名所の先にある、日常と出会いを描きます。</p></div></section><div class="button-row"><a class="button button-gold" href="${routeFor(firstEpisode)}">第1話から旅に出る</a><a class="text-link" href="#/world">世界の旅の舞台を見る</a></div></div>`;
+}
+
+function renderWorld() {
+  document.title = '世界の旅の舞台帳 | BPC';
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">A WORLD OF CONVERSATIONS</span><h1>まだ知らない街で、<wbr>話の続きを。</h1><p>川沿いの宿、島へ渡る船、長い列車の相席。バックパッカーの旅を、世界の暮らしと出会いへ広げていくための舞台帳です。</p><p class="route-scope"><span>${worldRegions.length}地域・${worldAreaCount}の国や周遊ルート区分を、編集上の舞台候補として整理しています。</span></p></header><section class="world-scope" aria-labelledby="world-scope-title"><div><span class="eyebrow">FIRST STORIES, MORE JOURNEYS</span><h2 id="world-scope-title">最初の12か国から、世界へ。</h2><p>第1制作群は12か国・144話。漫画が読めるのはシンガポール編の第1話です。ほかの舞台候補は、これから取材や資料確認を重ねて物語を育てていきます。</p></div><a class="button button-outline" href="#/explore">第1制作群の話を探す</a></section><p class="world-editorial-note">${worldAreaCount}は国数ではなく、国や地域、周遊ルートをまとめた編集上の区分数です。人気順位や現在の渡航案内を示すものではありません。掲載漫画は架空の物語で、体験談の再現としては扱っていません。</p><section class="world-regions" aria-label="地域ごとの舞台候補">${worldRegions.map((region, index) => `<details class="world-region"><summary><span class="world-region-title"><span class="world-region-number">${pad(index + 1)}</span>${escape(region.name)}</span><span class="world-region-count">${region.areas.length}区分</span></summary><div class="world-area-grid">${region.areas.map(area => `<article class="world-area"><div class="world-area-heading"><h2>${escape(area.name)}</h2><span class="badge${area.countryId ? '' : ' badge-planned'}">${area.countryId ? '第1制作群' : '舞台候補'}</span></div><p class="world-area-places">${area.places.map(escape).join('・')}</p><p>${escape(area.experience)}</p>${area.countryId ? `<a class="text-link" href="#/explore?country=${encodeURIComponent(area.countryId)}">${escape(area.name)}編の計画を見る</a>` : ''}</article>`).join('')}</div></details>`).join('')}</section><section class="plan-published" aria-label="公開中の旅"><p>この旅の、最初の朝。<strong>第1話 ${escape(firstEpisode.title)}</strong></p><a class="button" href="${routeFor(firstEpisode)}">公開中の漫画を読む</a></section></div>`;
+}
+
+function renderNotFound() {
+  document.title = '旅のページを探しています | BPC';
+  main.innerHTML = `<div class="wrap not-found"><span class="eyebrow">A DIFFERENT WAY TO GO</span><h1>このページは見つかりませんでした。</h1><p>旅の目次から、読みたい場面を探せます。</p><a class="button" href="#/explore">旅の目次を開く</a></div>`;
+}
+
+function renderRoute({focus = false} = {}) {
+  const hash = location.hash.startsWith('#/') ? location.hash.slice(1) : '/';
+  const separator = hash.indexOf('?');
+  const path = separator < 0 ? hash : hash.slice(0,separator);
+  const params = new URLSearchParams(separator < 0 ? '' : hash.slice(separator + 1));
+  let parts;
+  try { parts = path.split('/').filter(Boolean).map(decodeURIComponent); } catch { parts = ['missing']; }
+  currentRoute = parts[0] || 'home';
+  currentEpisode = null;
+  cancelSpeech();
+  announce('');
+  if (!parts.length) renderHome();
+  else if (parts[0] === 'read' && parts.length === 2) renderReader(parts[1]);
+  else if (parts[0] === 'plan' && parts.length === 2) renderPlan(parts[1]);
+  else if (parts[0] === 'explore' && parts.length === 1) renderExplore(params);
+  else if (parts[0] === 'phrases' && parts.length === 1) renderPhrasebook();
+  else if (parts[0] === 'about' && parts.length === 1) renderAbout();
+  else if (parts[0] === 'world' && parts.length === 1) renderWorld();
+  else renderNotFound();
+  document.querySelectorAll('[data-nav]').forEach(link => {
+    const isCurrent = link.dataset.nav === currentRoute || (['plan', 'world'].includes(currentRoute) && link.dataset.nav === 'explore');
+    if (isCurrent) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
+  });
+  refreshStore();
+  if (focus) {
+    main.focus({preventScroll: true});
+    window.scrollTo({top: 0, behavior: 'instant'});
+  }
+}
+
+function cancelSpeech() {
+  speechToken += 1;
+  if ('speechSynthesis' in window) {
+    try { window.speechSynthesis.cancel(); } catch { /* Text remains usable. */ }
+  }
+}
+
+function speak(text) {
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance !== 'function') {
+    announce('このブラウザでは音声読み上げを利用できません。英語と和訳はそのまま読めます。', 6500);
+    return;
+  }
+  cancelSpeech();
+  const token = speechToken;
+  try {
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = 'en-US';
+    utterance.rate = 0.88;
+    const voices = window.speechSynthesis.getVoices();
+    const voice = voices.find(item => item.lang === 'en-US' && item.localService) || voices.find(item => /^en(-|_)/i.test(item.lang));
+    if (voice) utterance.voice = voice;
+    utterance.onstart = () => { if (token === speechToken) announce('ブラウザ音声で読み上げています。', 0); };
+    utterance.onend = () => { if (token === speechToken) announce('読み上げが終わりました。', 2000); };
+    utterance.onerror = () => { if (token === speechToken) announce('音声を再生できませんでした。もう一度お試しください。', 5500); };
+    window.speechSynthesis.speak(utterance);
+  } catch { announce('音声を再生できませんでした。英語と和訳はそのまま読めます。', 5500); }
+}
+
+function syncExploreUrl() {
+  const mapping = {query: 'q', countryId: 'country', personId: 'person', situationId: 'situation', category: 'category', status: 'status'};
+  const params = new URLSearchParams();
+  for (const [key, value] of Object.entries(exploreState)) if (value) params.set(mapping[key], value);
+  const suffix = params.toString();
+  history.replaceState(null, '', '#/explore' + (suffix ? '?' + suffix : ''));
+}
+
+main.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.dataset.savePhrase) {
+    const id = button.dataset.savePhrase;
+    const result = store.togglePhrase(id);
+    const isSaved = result.state.savedPhraseIds.includes(id);
+    if (result.ok) announce(isSaved ? 'この端末のことば帳に保存しました。' : 'ことば帳から外しました。');
+    else announce(result.error || result.state.notice || '端末に保存できませんでした。この画面を開いている間だけ記録します。', 6500);
+    if (currentRoute === 'phrases' && phraseView === 'saved') {
+      updatePhraseResults();
+      document.getElementById('phrase-results-title').setAttribute('tabindex', '-1');
+      document.getElementById('phrase-results-title').focus({preventScroll: true});
+    }
+  } else if (button.dataset.readEpisode) {
+    const result = store.toggleRead(button.dataset.readEpisode);
+    if (result.ok) announce(result.state.readEpisodeIds.includes(button.dataset.readEpisode) ? '読了を記録しました。次の旅でも、ひと言を。' : '読了の記録を外しました。');
+    else announce(result.error || result.state.notice || '端末に保存できませんでした。この画面を開いている間だけ記録します。', 6500);
+  } else if (button.dataset.speakPhrase) {
+    const phrase = phraseById.get(button.dataset.speakPhrase);
+    if (phrase) speak(phrase.en);
+  } else if (button.dataset.speakLine) {
+    const line = dialogueById.get(button.dataset.speakLine);
+    if (line) speak(line.en);
+  } else if (button.hasAttribute('data-translation-toggle')) {
+    showTranslation = !showTranslation;
+    button.setAttribute('aria-pressed', String(showTranslation));
+    button.textContent = `原稿の和訳 ${showTranslation ? 'ON' : 'OFF'}`;
+    document.querySelectorAll('.dialogue-translation').forEach(node => { node.hidden = !showTranslation; });
+  } else if (button.dataset.answer) {
+    const option = currentEpisode?.practice?.options.find(item => item.id === button.dataset.answer);
+    if (!option) return;
+    document.querySelectorAll('[data-answer]').forEach(node => node.classList.remove('is-correct', 'is-retry'));
+    button.classList.add(option.correct ? 'is-correct' : 'is-retry');
+    document.getElementById('practice-feedback').textContent = option.feedback || (option.correct ? 'その返答で、伝えたいことが伝わります。' : 'この場面に合う返答を、もう一度選んでみましょう。');
+  } else if (button.dataset.jump) {
+    const target = document.getElementById(button.dataset.jump);
+    if (target) {
+      target.setAttribute('tabindex', '-1');
+      target.focus({preventScroll: true});
+      target.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start'});
+    }
+  } else if (button.dataset.phraseView) {
+    phraseView = button.dataset.phraseView;
+    document.querySelectorAll('[data-phrase-view]').forEach(node => node.setAttribute('aria-pressed', String(node.dataset.phraseView === phraseView)));
+    updatePhraseResults();
+  } else if (button.id === 'load-more-episodes') {
+    exploreLimit += 12;
+    updateExploreResults();
+  }
+});
+
+main.addEventListener('input', event => {
+  if (event.target.closest('#explore-filters')) {
+    const form = document.getElementById('explore-filters');
+    const formData = new FormData(form);
+    for (const key of Object.keys(exploreState)) exploreState[key] = String(formData.get(key) || '');
+    exploreLimit = 12;
+    updateExploreResults();
+    syncExploreUrl();
+  } else if (event.target.id === 'phrase-query') {
+    phraseQuery = event.target.value;
+    updatePhraseResults();
+  }
+});
+
+main.addEventListener('submit', event => {
+  if (event.target.id === 'explore-filters') event.preventDefault();
+});
+
+main.addEventListener('reset', event => {
+  if (event.target.id !== 'explore-filters') return;
+  event.preventDefault();
+  exploreState = {query: '', countryId: '', personId: '', situationId: '', category: '', status: ''};
+  for (const key of Object.keys(exploreState)) event.target.elements.namedItem(key).value = '';
+  exploreLimit = 12;
+  updateExploreResults();
+  syncExploreUrl();
+});
+
+document.querySelector('.skip-link').addEventListener('click', event => {
+  event.preventDefault();
+  main.focus({preventScroll: true});
+  main.scrollIntoView({block: 'start'});
+});
+store.subscribe(refreshStore);
+window.addEventListener('hashchange', () => renderRoute({focus: true}));
+window.addEventListener('pagehide', cancelSpeech);
+renderRoute();

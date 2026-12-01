@@ -1,7 +1,8 @@
+import {sg04Audio} from './data/sg04-audio.mjs';
 import {sg03Audio} from './data/sg03-audio.mjs';
 import {sg02Audio} from './data/sg02-audio.mjs';
 import {episodeAudio} from './data/episode-audio.mjs';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=sg04';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs';
@@ -295,7 +296,7 @@ function voiceFor(voices, speaker, profile) {
 function speak(text, speaker, lineId) {
   cancelSpeech();
   const token = speechToken;
-  const clip = Object.hasOwn(episodeAudio, lineId) ? episodeAudio[lineId] : Object.hasOwn(sg02Audio, lineId) ? sg02Audio[lineId] : Object.hasOwn(sg03Audio, lineId) ? sg03Audio[lineId] : null;
+  const clip = Object.hasOwn(episodeAudio, lineId) ? episodeAudio[lineId] : Object.hasOwn(sg02Audio, lineId) ? sg02Audio[lineId] : Object.hasOwn(sg03Audio, lineId) ? sg03Audio[lineId] : Object.hasOwn(sg04Audio, lineId) ? sg04Audio[lineId] : null;
   if (!clip || typeof Audio !== 'function') {
     speakWithBrowser(text, speaker, lineId, token);
     return;
@@ -433,4 +434,5 @@ store.subscribe(refreshStore);
 window.addEventListener('hashchange', () => renderRoute({focus: true}));
 window.addEventListener('pagehide', cancelSpeech);
 renderRoute();
+
 

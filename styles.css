@@ -53,3 +53,6 @@ body{font-size:16px}
  .comic-portraits .comic-panel:not([data-panel-layout]){width:94%}
  .comic-portraits .comic-panel[data-panel-layout=quiet]{width:83%}
 }
+
+.noir-promo{margin-block:16px 26px;padding:clamp(18px,4vw,32px);display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#171d20;color:#f0ece1;border-left:3px solid #b89160}
+.noir-promo .eyebrow{color:#f0c895}.noir-promo h2{font-size:clamp(1.24rem,3.4vw,1.85rem);margin:.15em 0 .22em}.noir-promo p{color:#d5cdbf;margin:0}.noir-promo a{max-width:100%}.edition-link{margin:12px 0}

@@ -1,6 +1,6 @@
-import {sg04Phrases, sg04Dialogue, sg04Episode} from './sg04.mjs';
-import {sg03Phrases, sg03Dialogue, sg03Episode} from './sg03.mjs';
-import {sg02Phrases, sg02Dialogue, sg02Episode} from './sg02.mjs';
+import {sg04Phrases, sg04Dialogue, sg04Episode} from './sg04.mjs?v=panels-v1';
+import {sg03Phrases, sg03Dialogue, sg03Episode} from './sg03.mjs?v=panels-v1';
+import {sg02Phrases, sg02Dialogue, sg02Episode} from './sg02.mjs?v=panels-v1';
 import { goals } from './goals.mjs';
 export { goals };
 
@@ -68,7 +68,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage]) => ({id,episodeId:'sg-01',speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,4,5,6,7,7,7,7,7,8,8][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -293,9 +293,9 @@ const panelAlts = [
   'レンがおすすめを尋ねる。',
   'マヤがカヤトーストを勧める。',
   '聞き取れなかったレンが、もう一度言ってほしいと頼む。',
-  'マヤがセットの内容を説明する。',
+  'マヤが写真付きのメニューを示し、注文の候補をもう一度伝える。',
   'レンが注文し、店内で食べることとカード払いの希望を伝える。',
-  'カード払いを済ませ、朝食を楽しむレン。'
+  '朝のカフェの窓辺で、レンがカヤトーストとコーヒーを楽しむ。'
 ];
 
 export const episodes = countries.flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
@@ -310,7 +310,12 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...tagsForGoal(goalId),
     ...(episodePeople[id] ? {personIds:episodePeople[id]} : {}),
     ...(id === 'sg-01' ? {
-      panels:panelAlts.map((alt,i)=>({src:`./assets/comic/sg01-${String(i+1).padStart(2,'0')}.jpg`,alt})),
+      scriptedComic:true,
+      panels:panelAlts.map((alt,i)=>({
+        src:`./assets/panels/sg01-${String(i+1).padStart(2,'0')}.jpg`,alt,width:875,height:431,
+        layout:['wide','','quiet','','quiet','','','wide'][i],
+        caption:i===0 ? 'シンガポールに着いた。まずは、朝ごはんを探そう。' : i===7 ? '注文を終えると、窓際の席に朝の光が差していた。' : null
+      })),
       practice:{
         speaker:'マヤ（カフェ店員）',
         prompt:'For here or to go?',

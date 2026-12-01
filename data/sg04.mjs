@@ -35,7 +35,7 @@ export const sg04Episode={
   place:'リトル・インディアの架空の食堂',
   summary:'注文の流れが分からないレンは、辛さを聞き、カレーを別添えに。相席の人が、プラタの食べ方を教えてくれた。',
   phraseIds:sg04Phrases.map(x=>x.id),
-  panels:beats.map(([alt,caption,layout],i)=>({src:`./assets/comic/sg04-${String(i+1).padStart(2,'0')}.svg`,alt,caption,layout,width:layout==='wide'?960:720,height:layout==='wide'?470:720})),
+  panels:beats.map(([alt,caption,layout],i)=>({src:`./assets/panels/sg04-${String(i+1).padStart(2,'0')}.jpg`,alt,caption,layout,width:layout==='wide'?960:720,height:layout==='wide'?470:720})),
   storyEvidence:{status:'adapted',sourceIds:['web-sg-02'],confirmedFacts:['旅行者の記録では、リトル・インディアの裏通りで行列のある食堂を選び、注文の仕方が分からず、店員に手助けしてもらった。'],dramatization:['夜の出来事を朝に移した。店・登場人物・料理の組み合わせ・相席・食べ方の説明・会話は創作。']},
   source,fictionNote:'リトル・インディアで初めて入った食堂で、店員に注文を助けてもらったという旅行記が手がかりです。原話は夜。朝食の場面、店、人物、会話は創作です。',
   practice:{speaker:'カウンターで',prompt:'A little spicy.',instruction:'カレーは自分で量を加減したいので、別添えをお願いします。何と言いますか？',options:[

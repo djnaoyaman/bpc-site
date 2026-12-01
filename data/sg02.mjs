@@ -44,7 +44,7 @@ const beats = [
 export const sg02Episode = {
   status:'published', personIds:['staff','fellow-traveler'], situationIds:['arrival','transport','first-meeting'],
   phraseIds:[...sg02Phrases.slice(0,3).map(p=>p.id),'ask-repeat',...sg02Phrases.slice(3).map(p=>p.id)],
-  panels:beats.map(([alt,caption],i)=>({src:`./assets/comic/sg02-${String(i+1).padStart(2,'0')}.svg`,alt,caption,width:960,height:heights[i]})),
+  panels:beats.map(([alt,caption],i)=>({src:`./assets/panels/sg02-${String(i+1).padStart(2,'0')}.jpg`,alt,caption,width:960,height:heights[i]})),
   fictionNote:'実在するシンガポールの鉄道路線を舞台にした創作です。',
   practice:{speaker:'案内係',prompt:'Yes, but you’ll need to change trains.',instruction:'乗り換える駅を知りたいとき、どのひと言を使いますか？',options:[
     {id:'platform',en:sg02Phrases[3].en,ja:sg02Phrases[3].ja,correct:false,feedback:'これは乗るホームを尋ねる言葉です。'},

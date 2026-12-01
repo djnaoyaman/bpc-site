@@ -1,8 +1,4 @@
-import {sg04Audio} from './data/sg04-audio.mjs';
-import {sg03Audio} from './data/sg03-audio.mjs';
-import {sg02Audio} from './data/sg02-audio.mjs';
-import {episodeAudio} from './data/episode-audio.mjs';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=sg04';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=editorial-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs';
@@ -112,12 +108,12 @@ function renderHome() {
   main.innerHTML = `<div class="wrap">
     <section class="home-hero" aria-labelledby="home-title">
       <div class="hero-copy"><div class="kicker">旅の英語を、物語で。</div><h1 id="home-title">あの街に、<br>まだ話の続きがある。</h1><p>相部屋で、路地の食堂で、夜行バスを待つ間に。<br>ひと言が通じると、旅は少し違って見える。<br>フルカラーの冒険漫画と、あなたの旅で使える英語。</p><div class="button-row"><a class="button button-gold" href="${routeFor(episode)}">第1話から旅に出る</a><a class="text-link" href="${routeFor(latestEpisode)}">新着：第${latestEpisode.chapterNumber}話</a><a class="text-link" href="#/explore">場面から探す</a></div><div class="hero-note">1話で3〜10フレーズ。第1話は6つの会話から。</div></div>
-      <div class="hero-art" aria-label="シンガポール編のカラー漫画から"><div class="hero-art-sheet"><div class="hero-art-label"><span>HERO, SOLO TRAVEL.</span><span>CHAPTER 01 / SINGAPORE</span></div><img class="hero-panel-first" src="./assets/comic/sg01-01.jpg" alt="バックパックを背負ったレンがシンガポールの空港に降り立つ。" width="695" height="218" fetchpriority="high"><div class="hero-art-bottom"><div class="hero-quote"><small>FIRST CONVERSATION</small><strong lang="en">What do you<br>recommend?</strong><p>おすすめを聞く。<br>そこから、旅が始まる。</p></div><img src="./assets/comic/sg01-08.jpg" alt="カフェで注文を終え、カヤトーストとコーヒーを楽しむレン。" width="410" height="266"></div><div class="hero-art-caption"><span>ヒーロー、ひとり旅。</span><span>STORY & ENGLISH / BY MINA</span></div></div></div>
+      <div class="hero-art" aria-label="シンガポール編のカラー漫画から"><div class="hero-art-sheet"><div class="hero-art-label"><span>HERO, SOLO TRAVEL.</span><span>CHAPTER 01 / SINGAPORE</span></div><img class="hero-panel-first" src="./assets/panels/sg01-01.jpg" alt="バックパックを背負ったレンがシンガポールの空港に降り立つ。" width="695" height="218" fetchpriority="high"><div class="hero-art-bottom"><div class="hero-quote"><small>FIRST CONVERSATION</small><strong lang="en">What do you<br>recommend?</strong><p>おすすめを聞く。<br>そこから、旅が始まる。</p></div><img src="./assets/panels/sg01-08.jpg" alt="カフェで注文を終え、カヤトーストとコーヒーを楽しむレン。" width="410" height="266"></div><div class="hero-art-caption"><span>ヒーロー、ひとり旅。</span><span>STORY & ENGLISH / BY MINA</span></div></div></div>
     </section>
     <div class="introduction-line"><strong>読んだあと、誰かに話しかけたくなる。</strong><div class="intro-detail"><span>フルカラー漫画</span><span>旅の用事と、人との会話</span><span>第${latestEpisode.chapterNumber}話まで公開中</span></div></div>
     <section class="editorial-intro" aria-labelledby="travel-intro-title"><div><span class="eyebrow">THE REASON WE GO</span><h2 id="travel-intro-title">見た景色と、<br>交わした言葉が残る旅。</h2></div><div><p>明日には出るつもりだった街で、もう一泊。洗濯物が乾くのを待ちながら、知らない誰かの旅の話を聞く。お気に入りの食堂で、いつもの席に座る。</p><p>BPCが描くのは、そんな旅の時間です。主人公レンも、仲間に出会い、誰かに惹かれ、ときには失敗しながら、ひとり旅を続けていきます。</p></div></section>
     <div class="journey-strip"><article class="journey-note"><span>01 / STAY A LITTLE LONGER</span><h3>「もう一泊」が言えたら。</h3><p>宿の延泊、洗濯、次の町への移動。旅の毎日に必要な英語を、使う場面と一緒に。</p></article><article class="journey-note"><span>02 / GET A LITTLE CLOSER</span><h3>「もう少し話したい」を。</h3><p>相部屋の旅人、町で会った人、気になる相手。人との距離に合わせて、言葉を選ぶ。</p></article><article class="journey-note"><span>03 / SEE YOU SOMEWHERE</span><h3>「また会おう」の、その先へ。</h3><p>同じ街に戻る理由が、人になる。別れと再会も、この物語の大事な旅の一部です。</p></article></div>
-    <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">START YOUR JOURNEY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">第${latestEpisode.chapterNumber}話まで公開中</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="image-number">EPISODE 01</span><img src="./assets/comic/sg01-02.jpg" alt="レンがカフェの店員マヤにメニューをお願いする。" width="695" height="197" loading="lazy"></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>海外に降り立ったら、まずは腹ごしらえ。おすすめを聞いて、聞き返して、自分の言葉で注文する。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
+    <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">START YOUR JOURNEY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">第${latestEpisode.chapterNumber}話まで公開中</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="image-number">EPISODE 01</span><img src="./assets/panels/sg01-02.jpg" alt="レンがカフェの店員マヤにメニューをお願いする。" width="695" height="197" loading="lazy"></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>海外に降り立ったら、まずは腹ごしらえ。おすすめを聞いて、聞き返して、自分の言葉で注文する。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
     <section aria-labelledby="world-title"><div class="section-heading"><div><span class="eyebrow">STREETS WE WANT TO RETURN TO</span><h2 id="world-title">次は、どんな街へ。</h2></div><a class="text-link" href="#/world">世界の舞台を見る</a></div><div class="country-grid">${highlights.map(country => `<a class="country-card" href="#/explore?country=${encodeURIComponent(country.id)}"><div class="country-card-top"><span class="country-code">${pad(country.chapter)}</span>${statusBadge(country.id === firstEpisode.countryId ? 'published' : 'planned')}</div><span class="eyebrow">${escape(country.name)}</span><h3>${escape(country.title)}</h3><div class="country-places">${country.places.map(escape).join(' / ')}</div><p>${escape(country.longing || country.mood)}</p><div class="country-link"><span>この街の物語を見る</span><span>全12話の計画</span></div></a>`).join('')}</div><p class="world-note">第1制作群は12か国・144話。現在読める漫画はシンガポール編の第${latestEpisode.chapterNumber}話までです。その先の旅も、世界の街と出会いへ広げていきます。</p></section>
     <section class="author-banner" aria-labelledby="author-intro-title"><div class="author-monogram" aria-hidden="true">M</div><div><h2 id="author-intro-title">英語は、得意でした。でも、旅先では。</h2><p>何十カ国も旅をした作者 MINA が、この物語に込めた思い。</p></div><a class="text-link" href="#/about">作者の思いを読む</a></section>
   </div>`;
@@ -148,10 +144,9 @@ function renderReader(id) {
   const country = countryFor(episode);
   document.title = `第${episode.chapterNumber}話 ${episode.title} | BPC`;
   const episodePhrases = episode.phraseIds.map(phraseId => phraseById.get(phraseId)).filter(Boolean);
-  const scripted = episode.id === 'sg-02' || episode.scriptedComic;
   const nextEpisode = episodes.find(item => item.countryId === episode.countryId && item.chapterNumber === episode.chapterNumber + 1);
   main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
-    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-panels${scripted ? ' comic-scripted' : ''}${episode.scriptedComic ? ' comic-portraits' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>${(panel.caption || (scripted && dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1))) ? panelScript(episode, panel, index + 1) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}</section>${renderTranscript(episode)}</div>
+    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>${(panel.caption || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
     ${renderPractice(episode)}
     <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
@@ -271,69 +266,36 @@ function renderRoute({focus = false} = {}) {
 function cancelSpeech() {
   speechToken += 1;
   if (activeClip) { activeClip.pause(); activeClip = null; }
-  if ('speechSynthesis' in window) {
-    try { window.speechSynthesis.cancel(); } catch { /* Text remains usable. */ }
-  }
 }
 
-// Language, pace and pitch express the character without imitating an accent.
-const characterSpeech = {
-  'レン': {rate: 0.83, pitch: 0.91, names: /\b(?:Aaron|Alex|Daniel|Eddy|Fred|Guy|Jamie|Rishi|Tom)\b/i},
-  'マヤ': {rate: 0.96, pitch: 1.09, names: /\b(?:Ava|Fiona|Karen|Libby|Moira|Samantha|Serena|Tessa|Zira|Microsoft Jenny)\b|Google UK English Female/i},
-  'リナ': {rate: 0.91, pitch: 1.01, names: /\b(?:Allison|Catherine|Kate|Nicky|Samantha|Stephanie|Veena|Zira)\b/i},
-};
-const defaultSpeech = {rate: 0.88, pitch: 1};
-
-function voiceFor(voices, speaker, profile) {
-  const english = voices.filter(item => /^en(?:[-_]|$)/i.test(item.lang));
-  const us = english.filter(item => /^en[-_]US$/i.test(item.lang));
-  const pick = (items, re) => re && (items.find(item => item.localService && re.test(item.name)) || items.find(item => re.test(item.name)));
-  const regional = speaker === 'マヤ' || speaker === 'リナ' ? english.filter(item => /^en[-_]SG$/i.test(item.lang)) : [];
-  return pick(regional, profile.names) || pick(us, profile.names) || pick(english, profile.names)
-    || us.find(item => item.localService) || us[0] || english.find(item => item.localService) || english[0];
-}
-
-function speak(text, speaker, lineId) {
+// A fixed recording per line keeps pronunciation and cast consistent across devices.
+function speak(speaker, lineId) {
   cancelSpeech();
   const token = speechToken;
-  const clip = Object.hasOwn(episodeAudio, lineId) ? episodeAudio[lineId] : Object.hasOwn(sg02Audio, lineId) ? sg02Audio[lineId] : Object.hasOwn(sg03Audio, lineId) ? sg03Audio[lineId] : Object.hasOwn(sg04Audio, lineId) ? sg04Audio[lineId] : null;
-  if (!clip || typeof Audio !== 'function') {
-    speakWithBrowser(text, speaker, lineId, token);
+  const failure = '音声を再生できませんでした。通信状況を確認して、もう一度お試しください。';
+  if (!lineId || typeof Audio !== 'function') {
+    announce(failure, 5500);
     return;
   }
   try {
-    const audio = new Audio('data:audio/mpeg;base64,' + clip);
+    const url = new URL(`./assets/voice-v1/${encodeURIComponent(lineId)}.mp3`, import.meta.url);
+    const audio = new Audio(url.href);
     activeClip = audio;
+    const fail = () => {
+      if (token === speechToken && activeClip === audio) {
+        activeClip = null;
+        announce(failure, 5500);
+      }
+    };
     audio.addEventListener('playing', () => {
       if (token === speechToken) announce((speaker || '登場人物') + 'の音声を再生しています。', 0);
     });
     audio.addEventListener('ended', () => {
       if (token === speechToken) { activeClip = null; announce('再生が終わりました。', 2000); }
     });
-    audio.play().catch(() => {
-      if (token === speechToken) { activeClip = null; speakWithBrowser(text, speaker, lineId, token); }
-    });
-  } catch { speakWithBrowser(text, speaker, lineId, token); }
-}
-
-function speakWithBrowser(text, speaker, lineId, token) {
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance !== 'function') {
-    announce('このブラウザでは音声読み上げを利用できません。英語と和訳はそのまま読めます。', 6500);
-    return;
-  }
-  try {
-    const utterance = new SpeechSynthesisUtterance(text);
-    const profile = Object.hasOwn(characterSpeech, speaker) ? characterSpeech[speaker] : defaultSpeech;
-    const voice = voiceFor(window.speechSynthesis.getVoices(), speaker, profile);
-    utterance.lang = voice?.lang?.replace('_', '-') || 'en-US';
-    utterance.rate = lineId === 'maya-repeat' ? 0.84 : profile.rate;
-    utterance.pitch = profile.pitch;
-    if (voice) utterance.voice = voice;
-    utterance.onstart = () => { if (token === speechToken) announce('ブラウザ音声で読み上げています。', 0); };
-    utterance.onend = () => { if (token === speechToken) announce('読み上げが終わりました。', 2000); };
-    utterance.onerror = () => { if (token === speechToken) announce('音声を再生できませんでした。もう一度お試しください。', 5500); };
-    window.speechSynthesis.speak(utterance);
-  } catch { announce('音声を再生できませんでした。英語と和訳はそのまま読めます。', 5500); }
+    audio.addEventListener('error', fail, {once:true});
+    audio.play().catch(fail);
+  } catch { announce(failure, 5500); }
 }
 
 function syncExploreUrl() {
@@ -365,10 +327,10 @@ main.addEventListener('click', event => {
   } else if (button.dataset.speakPhrase) {
     const phrase = phraseById.get(button.dataset.speakPhrase);
     const line = lineByPhraseId.get(phrase?.id);
-    if (phrase) speak(phrase.en, line?.speaker, line?.id);
+    if (phrase) speak(line?.speaker, line?.id);
   } else if (button.dataset.speakLine) {
     const line = dialogueById.get(button.dataset.speakLine);
-    if (line) speak(line.en, line.speaker, line.id);
+    if (line) speak(line.speaker, line.id);
   } else if (button.hasAttribute('data-translation-toggle')) {
     showTranslation = !showTranslation;
     button.setAttribute('aria-pressed', String(showTranslation));

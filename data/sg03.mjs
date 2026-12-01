@@ -39,7 +39,7 @@ const sizes = [[960,470],[720,720],[720,720],[720,720],[720,720],[960,470],[720,
 export const sg03Episode = {
   status:'published',scriptedComic:true,personIds:['staff','local','someone-you-like'],situationIds:['stay','first-meeting'],
   phraseIds:[...sg03Phrases.map(p=>p.id),'ask-repeat'],
-  panels:beats.map(([alt,caption,layout],i)=>({src:`./assets/comic/sg03-${String(i+1).padStart(2,'0')}.svg`,alt,caption,layout,width:sizes[i][0],height:sizes[i][1]})),
+  panels:beats.map(([alt,caption,layout],i)=>({src:`./assets/panels/sg03-${String(i+1).padStart(2,'0')}.jpg`,alt,caption,layout,width:sizes[i][0],height:sizes[i][1]})),
   storyEvidence:{status:'adapted',sourceIds:['web-sg-03'],confirmedFacts:['本人の記録では、ジャラン・ベサールの宿に早く着くと受付に戻り時刻の案内があり、荷物を置いて後で戻った。'],dramatization:['実在の個室ホテルを架空のホステルに置き換えた。登場人物・会話・相部屋の上段・共用室での出会いは創作。']},
   source:{url:'https://www.nomadicnotes.com/haising-hotel-singapore/',label:'James Clark の宿泊記（Nomadic Notes、2024年）'},
   fictionNote:'ジャラン・ベサールの宿に早く着き、荷物を置いて出直したという旅行者の記録を手がかりにしました。宿と登場人物、リナとの出会い、会話は創作です。実在の宿の案内ではありません。',

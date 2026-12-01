@@ -71,3 +71,14 @@ body{font-size:16px}
  .comic-noir .comic-panel[data-panel-layout=standard]{width:94%}
  .comic-noir .comic-panel[data-panel-layout=quiet]{width:83%}
 }
+
+/* The cover is commissioned separately; no artwork from the reader doubles as a cover. */
+.bpc-cover{margin-top:0;margin-left:0;margin-bottom:0;min-width:0}
+.bpc-cover .hero-panel-first{height:auto;aspect-ratio:auto;object-fit:initial}
+.featured-image:has(.chapter-number-art){min-height:210px;display:grid;place-items:center;text-align:center;color:#ecd3a0;background:linear-gradient(142deg,#1b2323,#242a26)}
+.chapter-number-art{display:grid;line-height:1;padding:18px;font-weight:700;gap:10px}
+.chapter-number-art strong{font:400 clamp(60px,10vw,120px)/.88 Georgia,serif;letter-spacing:-.075em}
+.chapter-number-art small,.chapter-number-art span{font-size:11px;letter-spacing:.19em}
+@media(max-width:590px){.featured-image:has(.chapter-number-art){min-height:154px}}
+.bpc-cover .hero-art-label,.bpc-cover .hero-art-caption{color:#eee5cf}
+.bpc-cover .hero-art-label span:last-child,.bpc-cover .hero-art-caption span:last-child{color:#e0b576}

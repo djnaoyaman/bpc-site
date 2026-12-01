@@ -1,4 +1,4 @@
-import {noirArt} from './noir-art.mjs?v=light-shadow-1';
+import {noirArt} from './noir-art.mjs?v=noir-cuts-v2';
 import {sg06Phrases, sg06Dialogue, sg06Episode} from './sg06.mjs?v=sg06';
 import {sg05Phrases, sg05Dialogue, sg05Episode} from './sg05.mjs?v=sg05';
 import {sg04Phrases, sg04Dialogue, sg04Episode} from './sg04.mjs?v=panels-v1';

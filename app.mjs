@@ -280,6 +280,7 @@ function speak(speaker, lineId) {
   try {
     const url = new URL(`./assets/voice-v1/${encodeURIComponent(lineId)}.mp3`, import.meta.url);
     if (speaker === 'レン') url.searchParams.set('v','ren-young-v1');
+    if (lineId.startsWith('sg02-guide-')) url.searchParams.set('v','guide-female-v2');
     const audio = new Audio(url.href);
     activeClip = audio;
     const fail = () => {

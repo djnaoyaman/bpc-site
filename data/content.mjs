@@ -1,3 +1,4 @@
+import {finale,finalePhrases,finaleDialogue} from './sg-finale.mjs?v=sg-complete-v1';
 import {noirArt} from './noir-art.mjs?v=noir-cuts-v2';
 import {sg06Phrases, sg06Dialogue, sg06Episode} from './sg06.mjs?v=sg06';
 import {sg05Phrases, sg05Dialogue, sg05Episode} from './sg05.mjs?v=sg05';
@@ -55,7 +56,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -72,7 +73,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -80,6 +81,7 @@ export const characters = [
   {id:'ines',name:'イネス・ロハス',role:'輸送設備技師・親友',description:'32歳。ペルー出身。自分の仕事と仲間を守るために動く。レンを助け、冗談を言い合い、判断を任される存在。'},
   {id:'haru',name:'古賀ハル',role:'日本の工房を守る仲間',description:'32歳。レンの共同経営者。離れていても日常は続く。仕事の愚痴も旅の話も聞き合う。'},
   {id:'ritsu',name:'鷹見律',role:'保安調査員・ライバル',description:'35歳。証拠を守る判断と、今すぐ助けたいレンの判断がぶつかる。話し合って役割を託す関係へ。'},
+  {id:'farid',name:'ファリド',role:'シンガポールで出会う配達員',description:'レンとリナに相談しながら、何を話し、誰に見せるかを自分で決める。'},
   {id:'maya',name:'マヤ',role:'旅の最初に出会うカフェ店員',description:'日本旅行を計画している。最初は注文を助ける人。再会したときには、レンが日本の話をする番になる。'}
 ];
 
@@ -336,7 +338,8 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(id === 'sg-03' ? sg03Episode : {}),
     ...(id === 'sg-04' ? sg04Episode : {}),
     ...(id === 'sg-05' ? sg05Episode : {}),
-    ...(id === 'sg-06' ? sg06Episode : {})
+    ...(id === 'sg-06' ? sg06Episode : {}),
+    ...(finale[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

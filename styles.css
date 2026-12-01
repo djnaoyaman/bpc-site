@@ -82,3 +82,6 @@ body{font-size:16px}
 @media(max-width:590px){.featured-image:has(.chapter-number-art){min-height:154px}}
 .bpc-cover .hero-art-label,.bpc-cover .hero-art-caption{color:#eee5cf}
 .bpc-cover .hero-art-label span:last-child,.bpc-cover .hero-art-caption span:last-child{color:#e0b576}
+
+.arc-end{text-align:center;margin:26px auto 12px;padding:30px 16px 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.arc-end p{margin:8px 0 2px;font-family:var(--serif);font-size:clamp(20px,3vw,30px);font-weight:700}

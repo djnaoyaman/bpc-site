@@ -378,7 +378,7 @@ export const finale = {
           }
         ]
       },
-      "afterword": "写真の端で、銀色の角に短い斜めの傷が光っていた。",
+      "afterword": "写真の端に、斜めの傷。朝食もまだ頼んでいなかったあの空港で、似た傷を見た。",
       "fictionNote": "シンガポールの宿に共同で使える洗濯設備があることを参考に描いた創作です。描かれた宿、取材内容、会話は架空です。",
       "source": {
         "url": "https://www.thepodcapsulehotel.com/en/?lang=en",
@@ -1109,7 +1109,7 @@ export const finale = {
           }
         ]
       },
-      "afterword": "着けるはずの時刻を一つ手放した。次の便の番号より、窓越しに見える空席のほうが、いまは気になった。",
+      "afterword": "出発を一便遅らせた。写真だけを持ち帰っても、ファリドが届け出をした夜、その前に何があったのかは聞けない。",
       "fictionNote": "登場人物、カフェ、食堂、出来事はフィクションです。",
       "source": {
         "url": "https://www.ura.gov.sg/guidelines/conservation/historic-districts/",
@@ -2194,7 +2194,7 @@ export const finale = {
           }
         ]
       },
-      "afterword": "あの日、誰かのコーヒーが手つかずで冷めていた席で、今日は別れの挨拶をした。ケースは店に預けたまま。見たことと、知らないことは、最後まで別々だった。",
+      "afterword": "あの日、誰かのコーヒーが手つかずで冷めていた席で、今日は別れの挨拶をした。ケースは店に預けたまま。見たことと、知らないことは、最後まで別々だった。絵葉書の船着き場を、指でなぞった。",
       "fictionNote": "本文の登場人物、店、出来事や会話は創作です。実在の施設とは関係ありません。",
       "storyEvidence": {
         "status": "fiction",

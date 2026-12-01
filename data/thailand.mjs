@@ -69,7 +69,7 @@ export const thailand = {
         {
           "src": "./assets/noir-thailand/th-01-07.webp",
           "alt": "レンは北行きの予定を閉じる。",
-          "caption": "今から駅へ行けば、そのまま北へ行ける。レンは日暮れまで待つとノックに伝えた。",
+          "caption": "レンは北行きの予定を閉じた。古い船着き場を知っているノックの仕事が終わるのを、川べりで待つ。",
           "layout": "quiet",
           "width": 1120,
           "height": 1120
@@ -380,7 +380,7 @@ export const thailand = {
         {
           "src": "./assets/noir-thailand/th-02-07.webp",
           "alt": "ウェイクが去り、ノックの指から水が落ちる。",
-          "caption": "足音が消えるまで、ノックはコップを握ったままだった。",
+          "caption": "足音が消えるまで、ノックはコップを握ったままだった。次は、ウェイクがいないところで聞こう。",
           "layout": "quiet",
           "width": 1120,
           "height": 1120

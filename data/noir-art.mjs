@@ -7,7 +7,7 @@ export const noirArt = {
       "height": 470,
       "layout": "wide",
       "alt": "空港の大きな窓の前を、リュックを背負ったレンが歩く。",
-      "caption": "シンガポールに着いた。まずは、朝ごはんを探そう。"
+      "caption": "乗り継ぎの表示を横目に、街へ出る人の流れに入った。街へ出る前に、朝ごはん。"
     },
     {
       "src": "./noir/01/assets/p02.jpg",

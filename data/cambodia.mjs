@@ -347,7 +347,7 @@ export const cambodia = {
         {
           "src": "./assets/noir-cambodia/kh-26-07.jpg",
           "alt": "別の車の窓に田畑が映る。レンは黒い鞄を膝に置いている。",
-          "caption": "別の便が町を離れた。今度は、何を聞きに行くか分かっていた。",
+          "caption": "車窓の田畑が流れていく。バッタンバンまで行けば、切られる前の映像が残っている。昨夜は、幕の名前しか見ていなかった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

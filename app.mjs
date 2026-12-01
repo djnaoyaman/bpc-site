@@ -8,6 +8,10 @@ const countryById = new Map(countries.map(item => [item.id, item]));
 const episodeById = new Map(episodes.map(item => [item.id, item]));
 const phraseById = new Map(phrases.map(item => [item.id, item]));
 const dialogueById = new Map(dialogue.map(item => [item.id, item]));
+const lineByPhraseId = new Map();
+for (const line of dialogue) {
+  if (line.phraseId && !lineByPhraseId.has(line.phraseId)) lineByPhraseId.set(line.phraseId, line);
+}
 const goalById = new Map(goals.map(item => [item.id, item]));
 const publishedEpisodes = episodes.filter(item => item.status === 'published');
 const firstEpisode = publishedEpisodes[0];
@@ -90,7 +94,7 @@ function phraseCard(phrase, index, withSource = false) {
     <div class="phrase-heading"><span class="phrase-number">${pad(index + 1)}</span><strong class="phrase-en" lang="en">${escape(phrase.en)}</strong></div>
     <p class="phrase-ja">${escape(phrase.ja)}</p>
     ${phrase.note ? `<p class="phrase-note">${escape(phrase.note)}</p>` : ''}
-    <div class="phrase-tools"><button type="button" data-speak-phrase="${escape(phrase.id)}" aria-label="${escape(phrase.en)}をブラウザ音声で聞く">${icon('audio')}聞く</button><button type="button" data-save-phrase="${escape(phrase.id)}" aria-pressed="${saved}" aria-label="${escape(phrase.en)}を${saved ? 'ことば帳から外す' : 'ことば帳に保存'}">${icon('bookmark')}<span data-save-label>${saved ? '保存済み' : '保存'}</span></button></div>
+    <div class="phrase-tools"><button type="button" data-speak-phrase="${escape(phrase.id)}" aria-label="${escape(phrase.en)}を聞く">${icon('audio')}聞く</button><button type="button" data-save-phrase="${escape(phrase.id)}" aria-pressed="${saved}" aria-label="${escape(phrase.en)}を${saved ? 'ことば帳から外す' : 'ことば帳に保存'}">${icon('bookmark')}<span data-save-label>${saved ? '保存済み' : '保存'}</span></button></div>
     ${withSource && source ? `<p class="phrase-source"><a href="${routeFor(source)}">第${source.chapterNumber}話「${escape(source.title)}」で読む</a></p>` : ''}
   </article>`;
 }
@@ -115,7 +119,7 @@ function renderHome() {
 
 function renderTranscript(episode) {
   const lines = dialogue.filter(line => line.episodeId === episode.id);
-  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">会話を文字で読む</h2><button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">原稿の和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">店員とのやり取りを補った会話原稿です。和訳の切替は下の原稿に適用されます。漫画内の文字はそのまま表示されます。</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}をブラウザ音声で聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
+  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">会話を読む・聞く</h2><button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">原稿の和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">スピーカーを押すと、登場人物ごとの話し方で英語が聞けます。和訳の切替は下の原稿に適用されます。漫画内の文字はそのまま表示されます。</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
 }
 
 function renderPractice(episode) {
@@ -135,7 +139,7 @@ function renderReader(id) {
   const nextEpisode = episodes.find(item => item.countryId === episode.countryId && item.chapterNumber === episode.chapterNumber + 1);
   main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
     <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-panels">${episode.panels.map((panel, index) => `<figure class="comic-panel"><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${index > 1 ? ' loading="lazy"' : ''}></figure>`).join('')}</div>${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}</section>${renderTranscript(episode)}</div>
-    <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声はブラウザの読み上げです。声や発音は、ご利用の端末によって異なります。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
+    <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声は、登場人物ごとに声や話す速さを調整したブラウザ読み上げです。使える声は端末によって異なります。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
     ${renderPractice(episode)}
     <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
     <nav class="reading-next" aria-label="前後の話"><a href="#/explore?country=${encodeURIComponent(country.id)}" class="text-link">${escape(country.name)}編の目次</a>${nextEpisode ? `<div class="next-preview"><small>${nextEpisode.status === 'published' ? '次の話' : '次回の制作予定'}</small><p><a href="${routeFor(nextEpisode)}">${escape(nextEpisode.title)}</a></p></div>` : ''}</nav>
@@ -258,7 +262,24 @@ function cancelSpeech() {
   }
 }
 
-function speak(text) {
+// Language, pace and pitch express the character without imitating an accent.
+const characterSpeech = {
+  'レン': {rate: 0.83, pitch: 0.91, names: /\b(?:Aaron|Alex|Daniel|Eddy|Fred|Guy|Jamie|Rishi|Tom)\b/i},
+  'マヤ': {rate: 0.96, pitch: 1.09, names: /\b(?:Ava|Fiona|Karen|Libby|Moira|Samantha|Serena|Tessa|Zira|Microsoft Jenny)\b|Google UK English Female/i},
+  'リナ': {rate: 0.91, pitch: 1.01, names: /\b(?:Allison|Catherine|Kate|Nicky|Samantha|Stephanie|Veena|Zira)\b/i},
+};
+const defaultSpeech = {rate: 0.88, pitch: 1};
+
+function voiceFor(voices, speaker, profile) {
+  const english = voices.filter(item => /^en(?:[-_]|$)/i.test(item.lang));
+  const us = english.filter(item => /^en[-_]US$/i.test(item.lang));
+  const pick = (items, re) => re && (items.find(item => item.localService && re.test(item.name)) || items.find(item => re.test(item.name)));
+  const regional = speaker === 'マヤ' || speaker === 'リナ' ? english.filter(item => /^en[-_]SG$/i.test(item.lang)) : [];
+  return pick(regional, profile.names) || pick(us, profile.names) || pick(english, profile.names)
+    || us.find(item => item.localService) || us[0] || english.find(item => item.localService) || english[0];
+}
+
+function speak(text, speaker, lineId) {
   if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance !== 'function') {
     announce('このブラウザでは音声読み上げを利用できません。英語と和訳はそのまま読めます。', 6500);
     return;
@@ -267,10 +288,11 @@ function speak(text) {
   const token = speechToken;
   try {
     const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = 'en-US';
-    utterance.rate = 0.88;
-    const voices = window.speechSynthesis.getVoices();
-    const voice = voices.find(item => item.lang === 'en-US' && item.localService) || voices.find(item => /^en(-|_)/i.test(item.lang));
+    const profile = Object.hasOwn(characterSpeech, speaker) ? characterSpeech[speaker] : defaultSpeech;
+    const voice = voiceFor(window.speechSynthesis.getVoices(), speaker, profile);
+    utterance.lang = voice?.lang?.replace('_', '-') || 'en-US';
+    utterance.rate = lineId === 'maya-repeat' ? 0.84 : profile.rate;
+    utterance.pitch = profile.pitch;
     if (voice) utterance.voice = voice;
     utterance.onstart = () => { if (token === speechToken) announce('ブラウザ音声で読み上げています。', 0); };
     utterance.onend = () => { if (token === speechToken) announce('読み上げが終わりました。', 2000); };
@@ -307,10 +329,11 @@ main.addEventListener('click', event => {
     else announce(result.error || result.state.notice || '端末に保存できませんでした。この画面を開いている間だけ記録します。', 6500);
   } else if (button.dataset.speakPhrase) {
     const phrase = phraseById.get(button.dataset.speakPhrase);
-    if (phrase) speak(phrase.en);
+    const line = lineByPhraseId.get(phrase?.id);
+    if (phrase) speak(phrase.en, line?.speaker, line?.id);
   } else if (button.dataset.speakLine) {
     const line = dialogueById.get(button.dataset.speakLine);
-    if (line) speak(line.en);
+    if (line) speak(line.en, line.speaker, line.id);
   } else if (button.hasAttribute('data-translation-toggle')) {
     showTranslation = !showTranslation;
     button.setAttribute('aria-pressed', String(showTranslation));

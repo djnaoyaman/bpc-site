@@ -1,4 +1,4 @@
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=sg05-editorial-v1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=sg06-ren-young-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs';
@@ -279,6 +279,7 @@ function speak(speaker, lineId) {
   }
   try {
     const url = new URL(`./assets/voice-v1/${encodeURIComponent(lineId)}.mp3`, import.meta.url);
+    if (speaker === 'レン') url.searchParams.set('v','ren-young-v1');
     const audio = new Audio(url.href);
     activeClip = audio;
     const fail = () => {

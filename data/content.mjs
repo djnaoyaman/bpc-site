@@ -1,3 +1,4 @@
+import {thailand,thailandPhrases,thailandDialogue} from './thailand.mjs?v=thai-complete-v1';
 import {finale,finalePhrases,finaleDialogue} from './sg-finale.mjs?v=sg-complete-v1';
 import {noirArt} from './noir-art.mjs?v=noir-cuts-v2';
 import {sg06Phrases, sg06Dialogue, sg06Episode} from './sg06.mjs?v=sg06';
@@ -19,7 +20,7 @@ export const site = {
 
 export const countries = [
   {id:'sg',name:'シンガポール',chapter:1,title:'路地の朝食から、旅が始まる。',places:['ジャラン・ベサール','リトル・インディア／テッカ・センター','カンポン・グラム'],mood:'相部屋のベッドを整え、毎朝同じ食堂へ。街の輪郭が、誰かの顔に変わっていく。',longing:'空港の次に思い出すのは、名前を呼んでくれた店員だった。',villain:{name:'スプール',description:'配送の仕組みを悪用し、旅人と働く人の信頼を裂く。'},color:'#d99746'},
-  {id:'th',name:'タイ',chapter:2,title:'次の街は、昨夜聞いた話で決めた。',places:['バンコク／タラートノイ','夜行列車の車内','チェンマイ／ワット・ケット'],mood:'修理工場の路地から北へ。食堂車で教わった街に寄り道し、宿をもう一泊。',longing:'切符を買い直した理由は、まだ一緒に朝ごはんを食べたかったから。',villain:{name:'ウェイク',description:'積荷を奪い、乗員に事故だったと証言させる女性ヴィラン。'},color:'#527c6e'},
+  {id:'th',name:'タイ',chapter:2,title:'川は、荷物の名前を知らない。',places:['バンコク／ター・ティアン','チャオプラヤー川沿い','チェンマイへ向かう夜行列車'],mood:'宛名は「夜渡りへ」。絵葉書の船着き場を訪ねたレンは、届かなかった青い木箱をめぐる食い違いに出会う。',longing:'北へ向かうはずだったレンは、ひと晩だけ、川辺で待つことにした。',villain:{name:'ウェイク',description:'仕事を回すためだと言いながら、受け取りの名義を書き換えさせる調整役。'},color:'#527c6e'},
   {id:'kh',name:'カンボジア',chapter:3,title:'遺跡を見たあとにも、街は続く。',places:['シェムリアップの川沿い','バッタンバンの小さなアトリエ','公演帰りの食卓'],mood:'遺跡の余韻を持ち帰った宿で、今この街で作っている人に出会う。',longing:'写真に残らなかった、舞台のあとに分け合った夕飯。',villain:{name:'リライト',description:'持ち主の記録を書き換え、作り手の声を消そうとする女性ヴィラン。'},color:'#b96749'},
   {id:'vn',name:'ベトナム',chapter:4,title:'同じ椅子に、もう一度座る。',places:['ハノイ旧市街／ドンスアン市場周辺','長距離バスの休憩所','ホイアンの市場と宿'],mood:'低い椅子に腰を下ろし、コーヒーをゆっくり飲む。行き先の話が、暮らしの話になる。',longing:'何をしたかより、誰と黙って座っていたかを覚えている。',villain:{name:'リベット',description:'盗んだ機材を組み替える工場主。人まで交換可能な部品として扱う。'},color:'#5e8b89'},
   {id:'np',name:'ネパール',chapter:5,title:'山が見えない日も、ここにいる。',places:['カトマンズ／アサン','バンディプール','ポカラの宿と山への入口'],mood:'市場で道具をそろえ、丘の町で足を止める。雲が晴れるまで、予定を詰めない。',longing:'何もしない一日を、誰かと分け合えるようになった。',villain:{name:'サミット',description:'山の施設に目撃者を閉じ込め、孤立して耐えることだけを強さだと信じる。'},color:'#6b87a2'},
@@ -56,7 +57,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -73,7 +74,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -81,6 +82,11 @@ export const characters = [
   {id:'ines',name:'イネス・ロハス',role:'輸送設備技師・親友',description:'32歳。ペルー出身。自分の仕事と仲間を守るために動く。レンを助け、冗談を言い合い、判断を任される存在。'},
   {id:'haru',name:'古賀ハル',role:'日本の工房を守る仲間',description:'32歳。レンの共同経営者。離れていても日常は続く。仕事の愚痴も旅の話も聞き合う。'},
   {id:'ritsu',name:'鷹見律',role:'保安調査員・ライバル',description:'35歳。証拠を守る判断と、今すぐ助けたいレンの判断がぶつかる。話し合って役割を託す関係へ。'},
+  {id:'nok',name:'ノック',role:'バンコクの船着き場で働く',description:'船が出た朝のことを覚えている。自分が見たことは、自分の言葉で話したい。'},
+  {id:'rat',name:'ラット',role:'川沿いの店を営む',description:'青い木箱を待っていた荷主。船で働く人たちの手に、きちんと代金が渡ることを望む。'},
+  {id:'mai',name:'マイ',role:'バンコクの宿のスタッフ',description:'共用台所で鍋を洗い、空いたベッドを探す。長く泊まる人にも旅を急かさない。'},
+  {id:'pat',name:'パット',role:'川沿いの元受付係',description:'ときどき朝の締めに立ち会う。誰かの推測ではなく、自分が書き留めた時刻を話す。'},
+  {id:'wake',name:'ウェイク',role:'川辺の配送を取り仕切る調整役',description:'仕事は一つの窓口で回した方がいいと言う。聞かれる前に、代わりに答えることが多い。'},
   {id:'farid',name:'ファリド',role:'シンガポールで出会う配達員',description:'レンとリナに相談しながら、何を話し、誰に見せるかを自分で決める。'},
   {id:'maya',name:'マヤ',role:'旅の最初に出会うカフェ店員',description:'日本旅行を計画している。最初は注文を助ける人。再会したときには、レンが日本の話をする番になる。'}
 ];
@@ -339,7 +345,8 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(id === 'sg-04' ? sg04Episode : {}),
     ...(id === 'sg-05' ? sg05Episode : {}),
     ...(id === 'sg-06' ? sg06Episode : {}),
-    ...(finale[id]?.episode || {})
+    ...(finale[id]?.episode || {}),
+    ...(thailand[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

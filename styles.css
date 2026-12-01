@@ -85,3 +85,12 @@ body{font-size:16px}
 
 .arc-end{text-align:center;margin:26px auto 12px;padding:30px 16px 22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .arc-end p{margin:8px 0 2px;font-family:var(--serif);font-size:clamp(20px,3vw,30px);font-weight:700}
+
+/* Road Talk wordmark supplied as approved outlined SVG. */
+.brand{min-height:44px;max-width:100%}
+.brand-logo,.footer-logo{display:block;height:auto;max-width:100%}
+.brand-logo{width:202px}
+.footer-wordmark{display:flex;align-items:center;min-height:44px}
+.footer-logo{width:138px}
+@media(max-width:800px){.brand-logo{width:190px}}
+@media(max-width:590px){.footer-inner{grid-template-columns:minmax(0,112px) minmax(0,1fr);gap:16px}.footer-logo{width:112px}}

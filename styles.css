@@ -39,3 +39,17 @@ body{font-size:16px}
 .comic-scripted figcaption.transcript{box-sizing:border-box;width:100%;max-width:none;padding:12px clamp(10px,3vw,24px) 16px;gap:8px}
 .comic-scripted figcaption .transcript-note{font-size:13px;margin:0;padding:5px 0}
 .comic-scripted figcaption .dialogue-line{max-width:95%;min-width:min(190px,100%)}
+
+
+/* Episode 3: taller close-ups, wide scene changes, and readable dialogue on any screen. */
+.comic-portraits .comic-panel{width:100%;justify-self:center}
+.comic-portraits .comic-panel:not([data-panel-layout=wide]):not([data-panel-layout=full]){width:88%}
+.comic-portraits .comic-panel[data-panel-layout=quiet]{width:73%}
+.comic-portraits .comic-panel[data-panel-layout=wide] img{aspect-ratio:960/470;object-fit:cover}
+.comic-portraits .comic-panel[data-panel-layout=quiet] .transcript-note{line-height:1.85}
+.comic-portraits + .transcript-note{margin:20px 0 5px}
+.episode-source a{text-decoration:underline;text-underline-offset:.2em}
+@media(max-width:360px){
+ .comic-portraits .comic-panel:not([data-panel-layout=wide]):not([data-panel-layout=full]){width:94%}
+ .comic-portraits .comic-panel[data-panel-layout=quiet]{width:83%}
+}

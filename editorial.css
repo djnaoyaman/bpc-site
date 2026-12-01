@@ -110,3 +110,20 @@ main :where(a,button,input,select,summary):focus-visible {
   content: ""; position: absolute; left: 0; bottom: 0; height: 1px; width: 14px;
   background: currentColor; transform: rotate(-45deg); transform-origin: 0 50%;
 }
+
+/* Cambodia feature: the frame stays still; the inked cover responds to intent. */
+.cambodia-feature {display:grid;grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);background:#181e20;color:#f2eee8;border:1px solid #383b37;margin:clamp(24px,5vw,54px) 0;overflow:hidden}
+.cambodia-feature-cover {display:block;overflow:hidden;min-width:0;background:#17191a}
+.cambodia-feature-cover img {display:block;width:100%;height:100%;min-height:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 60%}
+.cambodia-feature-body {display:grid;align-content:center;justify-items:start;min-width:0;gap:14px;padding:clamp(18px,3.8vw,48px)}
+.cambodia-feature-body .eyebrow {color:#ffa572}
+.cambodia-feature-body h2 {margin:0;font-size:clamp(27px,4.2vw,53px);line-height:1.12;color:inherit}
+.cambodia-feature-body p {max-width:34em;margin:0;color:#d8d4ce}
+.cambodia-feature-body .text-link {color:#ffd2b7}
+.cambodia-feature-body .button-row {flex-wrap:wrap;row-gap:12px}
+.cambodia-feature-cover:focus-visible {outline:3px solid #ffa572;outline-offset:-5px}
+@media (min-width: 701px) and (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .cambodia-feature-cover img {transition:transform 220ms ease-out}
+  .cambodia-feature-cover:is(:hover,:focus-visible) img {transform:scale(1.025)}
+}
+@media (max-width:700px) {.cambodia-feature {grid-template-columns:minmax(0,1fr)}}

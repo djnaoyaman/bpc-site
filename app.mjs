@@ -111,14 +111,19 @@ function renderHome() {
   const newestComplete = completeArcs.has(newestCountry.id);
   main.innerHTML = `<div class="wrap">
     <section class="home-hero" aria-labelledby="home-title">
-      <div class="hero-copy"><div class="kicker">旅の英語を、物語で。</div><h1 id="home-title">あの街に、<br>まだ話の続きがある。</h1><p>相部屋で、路地の食堂で、夜行バスを待つ間に。<br>ひと言が通じると、旅は少し違って見える。<br>旅先の光と影を描く漫画と、あなたの旅で使える英語。</p><div class="button-row"><a class="button button-gold" href="${routeFor(episode)}">第1話から旅に出る</a><a class="text-link" href="${routeFor(latestEpisode)}">${escape(newestCountry.name)}編の${newestComplete ? "最終話" : "最新話"}</a><a class="text-link" href="#/explore?country=${encodeURIComponent(newestCountry.id)}">新着：${escape(newestCountry.name)}編${newestComplete ? " 全12話" : ""}</a><a class="text-link" href="#/explore">場面から探す</a></div><div class="hero-note">1話で3〜10フレーズ。第1話は6つの会話から。</div></div>
-      <figure class="hero-art bpc-cover"><div class="hero-art-sheet"><div class="hero-art-label"><span>HERO, SOLO TRAVEL.</span><span>SINGAPORE</span></div><img class="hero-panel-first" src="./assets/noir-cuts/singapore-cover.jpg" alt="雨上がりのシンガポール。店の灯りが水たまりに映り、レンが路地の先を見つめている。" width="1280" height="750" fetchpriority="high"><figcaption class="hero-art-caption"><span>ヒーロー、ひとり旅。</span><span>STORY &amp; ENGLISH / BY MINA</span></figcaption></div></figure>
+      <div class="hero-copy">
+        <p class="hero-route"><span>01 / DEPARTURE</span><span>旅のはじまり</span></p>
+        <h1 id="home-title">あの街に、<br><span>まだ話の続きがある。</span></h1>
+        <p class="hero-lead">朝の路地、相部屋の知らない誰か、夜行バスを待つ時間。ひとり旅は、予定にない出会いで面白くなる。</p>
+        <div class="button-row"><a class="button hero-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><a class="hero-chapters" href="#/explore">章を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
+      </div>
+      <figure class="hero-art bpc-cover"><div class="hero-art-sheet"><div class="hero-art-label"><span>STORY / 01</span><span>SINGAPORE</span></div><img class="hero-panel-first" src="./assets/noir-cuts/singapore-cover.jpg" alt="雨上がりのシンガポール。店の灯りが水たまりに映り、レンが路地の先を見つめている。" width="1280" height="750" fetchpriority="high"><figcaption class="hero-art-caption"><span>ヒーロー、ひとり旅。</span><span>BY MINA</span></figcaption></div></figure>
     </section>
-    <div class="introduction-line"><strong>読んだあと、誰かに話しかけたくなる。</strong><div class="intro-detail"><span>ノワール漫画</span><span>旅の用事と、人との会話</span><span>${publishedSummary}</span></div></div>
-    <section class="editorial-intro" aria-labelledby="travel-intro-title"><div><span class="eyebrow">THE REASON WE GO</span><h2 id="travel-intro-title">見た景色と、<br>交わした言葉が残る旅。</h2></div><div><p>明日には出るつもりだった街で、もう一泊。洗濯物が乾くのを待ちながら、知らない誰かの旅の話を聞く。お気に入りの食堂で、いつもの席に座る。</p><p>Road Talkが描くのは、そんな旅の時間です。主人公レンも、仲間に出会い、誰かに惹かれ、ときには失敗しながら、ひとり旅を続けていきます。</p></div></section>
+    <div class="introduction-line release-line"><span class="release-label">PUBLICATION LOG</span><strong>${publishedSummary}</strong><a class="text-link" href="${routeFor(latestEpisode)}">${escape(newestCountry.name)}編の${newestComplete ? '最終話' : '最新話'} <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
+    <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">02 / FIRST STORY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">${publishedSummary}</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="chapter-number-art" aria-hidden="true"><small>SINGAPORE</small><strong>01</strong><span>FIRST CONVERSATION</span></span></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>早朝の空港。初めての注文を終えたレンは、隣の客がひと口も飲まずに残したコーヒーに気づく。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
+    <section aria-labelledby="world-title"><div class="section-heading"><div><span class="eyebrow">03 / JOURNEY INDEX</span><h2 id="world-title">次は、どんな街へ。</h2></div><a class="text-link" href="#/world">世界の舞台を見る</a></div><div class="country-grid">${highlights.map(country => `<a class="country-card" href="#/explore?country=${encodeURIComponent(country.id)}"><div class="country-card-top"><span class="country-code">${pad(country.chapter)}</span>${statusBadge(publishedEpisodes.some(ep => ep.countryId === country.id) ? 'published' : 'planned')}</div><span class="eyebrow">${escape(country.name)}</span><h3>${escape(country.title)}</h3><div class="country-places">${country.places.map(escape).join(' / ')}</div><p>${escape(country.longing || country.mood)}</p><div class="country-link"><span>この街の物語を見る</span><span>${completeArcs.has(country.id) ? '全12話完結' : '全12話の計画'}</span></div></a>`).join('')}</div><p class="world-note">第1制作群は12か国・144話。シンガポール編とタイ編はそれぞれ全12話を読めます。その先の旅も、世界の街と出会いへ広げていきます。</p></section>
+    <section class="editorial-intro" aria-labelledby="travel-intro-title"><div><span class="eyebrow">04 / ENGLISH ON THE ROAD</span><h2 id="travel-intro-title">見た景色と、<br>交わした言葉が残る旅。</h2></div><div><p>明日には出るつもりだった街で、もう一泊。洗濯物が乾くのを待ちながら、知らない誰かの旅の話を聞く。お気に入りの食堂で、いつもの席に座る。</p><p>Road Talkが描くのは、そんな旅の時間です。主人公レンも、仲間に出会い、誰かに惹かれ、ときには失敗しながら、ひとり旅を続けていきます。</p><p>漫画のあとに、旅先で使う英語を読む・聞く。気になった言葉は、旅のことば帳へ。</p><a class="text-link" href="#/phrases">旅のことば帳を開く <span class="diagonal-arrow" aria-hidden="true"></span></a></div></section>
     <div class="journey-strip"><article class="journey-note"><span>01 / STAY A LITTLE LONGER</span><h3>「もう一泊」が言えたら。</h3><p>宿の延泊、洗濯、次の町への移動。旅の毎日に必要な英語を、使う場面と一緒に。</p></article><article class="journey-note"><span>02 / GET A LITTLE CLOSER</span><h3>「もう少し話したい」を。</h3><p>相部屋の旅人、町で会った人、気になる相手。人との距離に合わせて、言葉を選ぶ。</p></article><article class="journey-note"><span>03 / SEE YOU SOMEWHERE</span><h3>「また会おう」の、その先へ。</h3><p>同じ街に戻る理由が、人になる。別れと再会も、この物語の大事な旅の一部です。</p></article></div>
-    <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">START YOUR JOURNEY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">${publishedSummary}</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="chapter-number-art" aria-hidden="true"><small>SINGAPORE</small><strong>01</strong><span>FIRST CONVERSATION</span></span></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>早朝の空港。初めての注文を終えたレンは、隣の客がひと口も飲まずに残したコーヒーに気づく。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
-    <section aria-labelledby="world-title"><div class="section-heading"><div><span class="eyebrow">STREETS WE WANT TO RETURN TO</span><h2 id="world-title">次は、どんな街へ。</h2></div><a class="text-link" href="#/world">世界の舞台を見る</a></div><div class="country-grid">${highlights.map(country => `<a class="country-card" href="#/explore?country=${encodeURIComponent(country.id)}"><div class="country-card-top"><span class="country-code">${pad(country.chapter)}</span>${statusBadge(publishedEpisodes.some(ep => ep.countryId === country.id) ? 'published' : 'planned')}</div><span class="eyebrow">${escape(country.name)}</span><h3>${escape(country.title)}</h3><div class="country-places">${country.places.map(escape).join(' / ')}</div><p>${escape(country.longing || country.mood)}</p><div class="country-link"><span>この街の物語を見る</span><span>${completeArcs.has(country.id) ? '全12話完結' : '全12話の計画'}</span></div></a>`).join('')}</div><p class="world-note">第1制作群は12か国・144話。シンガポール編とタイ編はそれぞれ全12話を読めます。その先の旅も、世界の街と出会いへ広げていきます。</p></section>
     <section class="author-banner" aria-labelledby="author-intro-title"><div class="author-monogram" aria-hidden="true">M</div><div><h2 id="author-intro-title">英語は、得意でした。でも、旅先では。</h2><p>何十カ国も旅をした作者 MINA が、この物語に込めた思い。</p></div><a class="text-link" href="#/about">作者の思いを読む</a></section>
   </div>`;
 }
@@ -238,6 +243,7 @@ function renderNotFound() {
 }
 
 function renderRoute({focus = false} = {}) {
+  const previousRoute = currentRoute;
   const hash = location.hash.startsWith('#/') ? location.hash.slice(1) : '/';
   const separator = hash.indexOf('?');
   const path = separator < 0 ? hash : hash.slice(0,separator);
@@ -256,11 +262,18 @@ function renderRoute({focus = false} = {}) {
   else if (parts[0] === 'about' && parts.length === 1) renderAbout();
   else if (parts[0] === 'world' && parts.length === 1) renderWorld();
   else renderNotFound();
+  const brand = document.querySelector('.brand');
+  if (currentRoute === 'home') brand.setAttribute('aria-current','page'); else brand.removeAttribute('aria-current');
   document.querySelectorAll('[data-nav]').forEach(link => {
     const isCurrent = link.dataset.nav === currentRoute || (['plan', 'world'].includes(currentRoute) && link.dataset.nav === 'explore');
     if (isCurrent) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
   refreshStore();
+  // Animate only navigations to a different section, not initial/deep loads or reader panels.
+  main.classList.remove('route-enter');
+  if (focus && previousRoute !== currentRoute && !['read','plan'].includes(currentRoute)) {
+    main.classList.add('route-enter');
+  }
   if (focus) {
     main.focus({preventScroll: true});
     window.scrollTo({top: 0, behavior: 'instant'});

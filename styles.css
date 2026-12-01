@@ -54,5 +54,20 @@ body{font-size:16px}
  .comic-portraits .comic-panel[data-panel-layout=quiet]{width:83%}
 }
 
-.noir-promo{margin-block:16px 26px;padding:clamp(18px,4vw,32px);display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#171d20;color:#f0ece1;border-left:3px solid #b89160}
-.noir-promo .eyebrow{color:#f0c895}.noir-promo h2{font-size:clamp(1.24rem,3.4vw,1.85rem);margin:.15em 0 .22em}.noir-promo p{color:#d5cdbf;margin:0}.noir-promo a{max-width:100%}.edition-link{margin:12px 0}
+/* Approved Light and Shadow edition. Preserve full, uncropped art on every device. */
+:root{--ink:#1a2021;--paper:#f2eee4;--muted:#52605c;--line:#d7d0c0;--gold:#e0b576;--gold-dark:#664719;--white:#fdfbf5;--mint:#e8e9df}
+.noir-label{letter-spacing:.14em}
+.comic-controls{display:flex;justify-content:flex-end;margin:-4px 0 11px}
+.comic-controls .switch-button{min-height:44px}
+.comic-panels.comic-noir{gap:clamp(16px,3vw,28px)}
+.comic-noir .comic-panel[data-panel-layout=wide]{width:100%}
+.comic-noir .comic-panel[data-panel-layout=standard]{width:88%}
+.comic-noir .comic-panel[data-panel-layout=quiet]{width:72%}
+.comic-noir .comic-panel[data-panel-layout=wide] img,.comic-noir .comic-panel img{width:100%;height:auto;aspect-ratio:auto;object-fit:initial}
+.comic-noir .comic-panel{border-color:#615e51;background:var(--white)}
+.hero-art-sheet,.featured-image{background:#202525}
+.hero-art-bottom img{object-position:center;max-height:none}
+@media(max-width:590px){
+ .comic-noir .comic-panel[data-panel-layout=standard]{width:94%}
+ .comic-noir .comic-panel[data-panel-layout=quiet]{width:83%}
+}

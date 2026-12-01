@@ -1,3 +1,4 @@
+import {noirArt} from './noir-art.mjs?v=light-shadow-1';
 import {sg06Phrases, sg06Dialogue, sg06Episode} from './sg06.mjs?v=sg06';
 import {sg05Phrases, sg05Dialogue, sg05Episode} from './sg05.mjs?v=sg05';
 import {sg04Phrases, sg04Dialogue, sg04Episode} from './sg04.mjs?v=panels-v1';
@@ -63,6 +64,7 @@ export const dialogue = [
   ['maya-recommend','マヤ','Our kaya toast set is very popular.','カヤトーストのセットが人気ですよ。'],
   ['ren-repeat','レン','Could you say that again, please?','もう一度言ってもらえますか。','ask-repeat'],
   ['maya-repeat','マヤ','The kaya toast set.','カヤトーストのセットです。',null,'メニューの写真を指し、短く繰り返す。'],
+  ['noir01-stranger','隣の客','I’m on my way.','いま向かってる。'],
   ['ren-order','レン','I’ll have that, please.','それをお願いします。','order-that'],
   ['maya-here','マヤ','For here or to go?','店内ですか、お持ち帰りですか。'],
   ['ren-here','レン','For here, please.','店内でお願いします。','eat-here'],
@@ -70,7 +72,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,4,5,6,7,7,7,7,7,8,8][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -328,7 +330,7 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
           {id:'recommend',en:'What do you recommend?',ja:'おすすめは何ですか。',correct:false,feedback:'これはおすすめを聞く表現です。店内で食べる希望を伝える表現を、もう一度選んでみましょう。'}
         ]
       },
-      afterword:'まだ空港を出てもいない。それでも、聞き返して、選んで、朝ごはんを頼めた。レンの旅は、この小さな会話から始まる。次は、バックパックを背負って街へ。'
+      afterword:'注文は終わった。コーヒーを残した客は、もう見えない。レンはカヤトーストをひと口かじった。'
     } : {}),
     ...(id === 'sg-02' ? sg02Episode : {}),
     ...(id === 'sg-03' ? sg03Episode : {}),
@@ -336,6 +338,9 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(id === 'sg-05' ? sg05Episode : {}),
     ...(id === 'sg-06' ? sg06Episode : {})
   };
-}));
-
-
+})).map(episode => {
+  const art = noirArt[episode.id];
+  if (episode.status !== 'published' || !art) return episode;
+  if (art.length !== episode.panels.length) throw new Error('Noir art count: ' + episode.id);
+  return {...episode, scriptedComic:true, panels:episode.panels.map((p,i)=>({...p,...art[i]}))};
+});

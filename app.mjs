@@ -1,3 +1,4 @@
+import {episodeAudio} from './data/episode-audio.mjs';
 import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
@@ -28,6 +29,7 @@ let phraseView = 'all';
 let phraseQuery = '';
 let toastTimeout;
 let speechToken = 0;
+let activeClip = null;
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
 const pad = number => String(number).padStart(2, '0');
@@ -139,7 +141,7 @@ function renderReader(id) {
   const nextEpisode = episodes.find(item => item.countryId === episode.countryId && item.chapterNumber === episode.chapterNumber + 1);
   main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
     <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-panels">${episode.panels.map((panel, index) => `<figure class="comic-panel"><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${index > 1 ? ' loading="lazy"' : ''}></figure>`).join('')}</div>${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}</section>${renderTranscript(episode)}</div>
-    <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声は、登場人物ごとに声や話す速さを調整したブラウザ読み上げです。使える声は端末によって異なります。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
+    <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
     ${renderPractice(episode)}
     <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
     <nav class="reading-next" aria-label="前後の話"><a href="#/explore?country=${encodeURIComponent(country.id)}" class="text-link">${escape(country.name)}編の目次</a>${nextEpisode ? `<div class="next-preview"><small>${nextEpisode.status === 'published' ? '次の話' : '次回の制作予定'}</small><p><a href="${routeFor(nextEpisode)}">${escape(nextEpisode.title)}</a></p></div>` : ''}</nav>
@@ -197,7 +199,7 @@ function updatePhraseResults() {
 
 function renderPhrasebook() {
   document.title = '旅に持っていく、ことば帳 | BPC';
-  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">YOUR POCKET PHRASEBOOK</span><h1>旅に持っていく、ことば帳。</h1><p>使ってみたい言葉、もう一度聞きたい言葉。旅の途中で、すぐ取り出せる場所に。</p></header><div class="phrasebook-toolbar"><div class="segmented-control" aria-label="表示するフレーズ"><button type="button" data-phrase-view="all" aria-pressed="${phraseView === 'all'}">すべて ${phrases.length}</button><button type="button" data-phrase-view="saved" aria-pressed="${phraseView === 'saved'}">保存した言葉 <span data-saved-total>${store.getState().savedPhraseIds.length}</span></button></div><div class="phrasebook-search"><label for="phrase-query">英語・日本語で探す</label><input id="phrase-query" type="search" value="${escape(phraseQuery)}" placeholder="おすすめ、card、もう一度…" autocomplete="off"></div></div><div class="results-heading"><h2 id="phrase-results-title" aria-live="polite"></h2><p>公開中の漫画に登場する言葉</p></div><p class="phrasebook-note">保存はこの端末・ブラウザ内の記録です。音声はブラウザの読み上げで聞けます。</p><section id="phrase-results" class="phrasebook-grid" aria-labelledby="phrase-results-title"></section></div>`;
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">YOUR POCKET PHRASEBOOK</span><h1>旅に持っていく、ことば帳。</h1><p>使ってみたい言葉、もう一度聞きたい言葉。旅の途中で、すぐ取り出せる場所に。</p></header><div class="phrasebook-toolbar"><div class="segmented-control" aria-label="表示するフレーズ"><button type="button" data-phrase-view="all" aria-pressed="${phraseView === 'all'}">すべて ${phrases.length}</button><button type="button" data-phrase-view="saved" aria-pressed="${phraseView === 'saved'}">保存した言葉 <span data-saved-total>${store.getState().savedPhraseIds.length}</span></button></div><div class="phrasebook-search"><label for="phrase-query">英語・日本語で探す</label><input id="phrase-query" type="search" value="${escape(phraseQuery)}" placeholder="おすすめ、card、もう一度…" autocomplete="off"></div></div><div class="results-heading"><h2 id="phrase-results-title" aria-live="polite"></h2><p>公開中の漫画に登場する言葉</p></div><p class="phrasebook-note">保存はこの端末・ブラウザ内の記録です。音声はフレーズカードの「聞く」から再生できます。</p><section id="phrase-results" class="phrasebook-grid" aria-labelledby="phrase-results-title"></section></div>`;
   updatePhraseResults();
 }
 
@@ -257,6 +259,7 @@ function renderRoute({focus = false} = {}) {
 
 function cancelSpeech() {
   speechToken += 1;
+  if (activeClip) { activeClip.pause(); activeClip = null; }
   if ('speechSynthesis' in window) {
     try { window.speechSynthesis.cancel(); } catch { /* Text remains usable. */ }
   }
@@ -280,12 +283,33 @@ function voiceFor(voices, speaker, profile) {
 }
 
 function speak(text, speaker, lineId) {
+  cancelSpeech();
+  const token = speechToken;
+  const clip = Object.hasOwn(episodeAudio, lineId) ? episodeAudio[lineId] : null;
+  if (!clip || typeof Audio !== 'function') {
+    speakWithBrowser(text, speaker, lineId, token);
+    return;
+  }
+  try {
+    const audio = new Audio('data:audio/mpeg;base64,' + clip);
+    activeClip = audio;
+    audio.addEventListener('playing', () => {
+      if (token === speechToken) announce((speaker || '登場人物') + 'の音声を再生しています。', 0);
+    });
+    audio.addEventListener('ended', () => {
+      if (token === speechToken) { activeClip = null; announce('再生が終わりました。', 2000); }
+    });
+    audio.play().catch(() => {
+      if (token === speechToken) { activeClip = null; speakWithBrowser(text, speaker, lineId, token); }
+    });
+  } catch { speakWithBrowser(text, speaker, lineId, token); }
+}
+
+function speakWithBrowser(text, speaker, lineId, token) {
   if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance !== 'function') {
     announce('このブラウザでは音声読み上げを利用できません。英語と和訳はそのまま読めます。', 6500);
     return;
   }
-  cancelSpeech();
-  const token = speechToken;
   try {
     const utterance = new SpeechSynthesisUtterance(text);
     const profile = Object.hasOwn(characterSpeech, speaker) ? characterSpeech[speaker] : defaultSpeech;

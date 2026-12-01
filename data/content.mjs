@@ -1,3 +1,4 @@
+import {sg02Phrases, sg02Dialogue, sg02Episode} from './sg02.mjs';
 import { goals } from './goals.mjs';
 export { goals };
 
@@ -49,7 +50,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:['food'], episodeIds:['sg-01']}));
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02'] : ['sg-01']})).concat(sg02Phrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -65,7 +66,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage]) => ({id,episodeId:'sg-01',speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})}));
+].map(([id,speaker,en,ja,phraseId,stage]) => ({id,episodeId:'sg-01',speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -301,7 +302,7 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
   return {
     id, number:(country.chapter - 1) * 12 + index + 1, chapterNumber:index + 1, countryId:country.id,
     title,summary,place,travelerMoment,goalIds:goalId ? [goalId] : [],
-    phraseIds:id === 'sg-01' ? phrases.map(p=>p.id) : [],
+    phraseIds:id === 'sg-01' ? phrases.filter(p=>p.episodeIds.includes('sg-01')).map(p=>p.id) : [],
     status:id === 'sg-01' ? 'published' : 'planned',
     storyEvidence:{status:'needs-source',sourceIds:[],confirmedFacts:[],dramatization:[]},
     category:goalId ? (goalId.startsWith('T') ? 'travel' : 'relationships') : 'application',
@@ -320,6 +321,7 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
         ]
       },
       afterword:'まだ空港を出てもいない。それでも、聞き返して、選んで、朝ごはんを頼めた。レンの旅は、この小さな会話から始まる。次は、バックパックを背負って街へ。'
-    } : {})
+    } : {}),
+    ...(id === 'sg-02' ? sg02Episode : {})
   };
 }));

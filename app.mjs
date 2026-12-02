@@ -1,4 +1,4 @@
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=india-14-v1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=vietnam-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs';
@@ -107,7 +107,7 @@ function phraseCard(phrase, index, withSource = false) {
 
 function renderHome() {
   document.title = 'Road Talk — あの街に、まだ話の続きがある。';
-  const highlights = ['sg', 'th', 'kh', 'in'].map(id => countryById.get(id)).filter(Boolean);
+  const highlights = ['sg', 'th', 'kh', 'in', 'vn'].map(id => countryById.get(id)).filter(Boolean);
   const episode = firstEpisode;
   const newestCountry = countryFor(latestEpisode);
   const newestComplete = completeArcs.has(newestCountry.id);
@@ -129,6 +129,9 @@ function renderHome() {
       <div class="poster-footer"><p>あの街に、まだ話の続きがある。</p><div class="button-row"><a class="button poster-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><a class="hero-chapters" href="#/explore">章を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></a></div></div>
     </section>
     <div class="introduction-line release-line"><span class="release-label">PUBLICATION LOG</span><strong>${publishedSummary}</strong><a class="text-link" href="${routeFor(latestEpisode)}">${escape(newestCountry.name)}編の${newestComplete ? '最終話' : '最新話'} <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
+    <section class="cambodia-feature vietnam-feature" aria-labelledby="vietnam-feature-title">
+    <a class="cambodia-feature-cover" href="#/read/vn-01" aria-label="ベトナム編 第1話を読む"><img src="./assets/noir-vietnam/arc-cover.jpg" alt="夜明けのホイアン。仕立て屋の手元と石畳に長い影が伸びる。" width="1000" height="1500" loading="lazy"></a>
+    <div class="cambodia-feature-body"><span class="eyebrow">CHAPTER 05 / VIETNAM</span><h2 id="vietnam-feature-title">この名前で、縫い直す</h2><p>ハノイからホイアンへ。古いミシンは直った。けれど、仕立て屋リンの仕事場は閉じたままだった。</p><div class="button-row"><a class="button" href="#/read/vn-01">ベトナム編を読む${icon('chevron')}</a><a class="text-link" href="#/explore?country=vn&amp;status=published">全12話の目次</a></div></div></section>
     ${cambodiaFeature}
     <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">02 / FIRST STORY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">${publishedSummary}</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="chapter-number-art" aria-hidden="true"><small>SINGAPORE</small><strong>01</strong><span>FIRST CONVERSATION</span></span></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>早朝の空港。初めての注文を終えたレンは、隣の客がひと口も飲まずに残したコーヒーに気づく。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
     <section aria-labelledby="world-title"><div class="section-heading"><div><span class="eyebrow">03 / JOURNEY INDEX</span><h2 id="world-title">次は、どんな街へ。</h2></div><a class="text-link" href="#/world">世界の舞台を見る</a></div><div class="country-grid">${highlights.map(country => `<a class="country-card" href="#/explore?country=${encodeURIComponent(country.id)}"><div class="country-card-top"><span class="country-code">${pad(country.chapter)}</span>${statusBadge(publishedEpisodes.some(ep => ep.countryId === country.id) ? 'published' : 'planned')}</div><span class="eyebrow">${escape(country.name)}</span><h3>${escape(country.title)}</h3><div class="country-places">${country.places.map(escape).join(' / ')}</div><p>${escape(country.quest || country.longing || country.mood)}</p><div class="country-link"><span>この街の物語を見る</span><span>${completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話完結' : publishedIn(country.id) ? publishedIn(country.id) + '話公開中' : '全' + totalIn(country.id) + '話の計画'}</span></div></a>`).join('')}</div><p class="world-note">各章を第1話から読めます。その先の旅も、世界の街と出会いへ広げていきます。</p></section>
@@ -337,6 +340,7 @@ function speak(speaker, lineId) {
     if (lineId.startsWith('th-')) url.searchParams.set('v','thai-cast-v1');
     if (lineId.startsWith('kh-')) url.searchParams.set('v','cambodia-cast-v1');
     if (lineId.startsWith('in-')) url.searchParams.set('v','india-cast-v1');
+    if (lineId.startsWith('vn-')) url.searchParams.set('v','vietnam-cast-v1');
     const audio = new Audio(url.href);
     activeClip = audio;
     const fail = () => {

@@ -1,3 +1,4 @@
+import {indiaOpening,indiaPhrases,indiaDialogue} from './india.mjs?v=india-37-v1';
 import {cambodia,cambodiaPhrases,cambodiaDialogue} from './cambodia.mjs?v=journey-purpose-v1';
 import {thailand,thailandPhrases,thailandDialogue} from './thailand.mjs?v=journey-purpose-v1';
 import {finale,finalePhrases,finaleDialogue} from './sg-finale.mjs?v=journey-purpose-v1';
@@ -23,9 +24,9 @@ export const countries = [
   {id:'sg',name:'シンガポール',chapter:1,title:'路地の朝食から、旅が始まる。',places:['ジャラン・ベサール','リトル・インディア／テッカ・センター','カンポン・グラム'],mood:'空港のカフェで見かけた、傷のある銀色のケース。街で出会った配達員の荷も、なくなったままだという。',quest:'チャンギから街へ。ひと口も飲まれなかったコーヒーと、行き先のない銀色のケース。',longing:'空港の次に思い出すのは、名前を呼んでくれた店員だった。',villain:{name:'スプール',description:'配送の仕組みを悪用し、旅人と働く人の信頼を裂く。'},color:'#d99746'},
   {id:'th',name:'タイ',chapter:2,title:'川は、荷物の名前を知らない。',places:['バンコク／ター・ティアン','チャオプラヤー川沿い','チェンマイへ向かう夜行列車'],mood:'宛名は「夜渡りへ」。絵葉書の船着き場を訪ねたレンは、届かなかった青い木箱をめぐる食い違いに出会う。',quest:'北へ行く前に、絵葉書の船着き場へ。あの川では、誰が荷を受け取るのか。',longing:'北へ向かうはずだったレンは、ひと晩だけ、川辺で待つことにした。',villain:{name:'ウェイク',description:'仕事を回すためだと言いながら、受け取りの名義を書き換えさせる調整役。'},color:'#527c6e'},
   {id:'kh',name:'カンボジア',chapter:3,title:'消された名前',places:['シェムリアップ／アンコール・ワット','バッタンバン／プサー・ナット市場','サンカー川沿いの中庭'],mood:'上映を待つ幕に、ひとり分の空欄がある。すぐに名前を戻そうとするレンを、映画の作り手スレイ・レイが止めた。',quest:'遺跡の朝から、映画を撮る人たちの町へ。幕には、ひとり分の空欄があった。',longing:'川辺の小さな映画を追い、レンはシェムリアップからバッタンバンへ。辿り着いた中庭には、まだ客席がない。',villain:{name:'リライト',description:'上映を守るためには、作り手の名前を外してもいいと信じる。'},color:'#b96749'},
-  {id:'vn',name:'ベトナム',chapter:4,title:'同じ椅子に、もう一度座る。',places:['ハノイ旧市街／ドンスアン市場周辺','長距離バスの休憩所','ホイアンの市場と宿'],mood:'低い椅子に腰を下ろし、コーヒーをゆっくり飲む。行き先の話が、暮らしの話になる。',longing:'何をしたかより、誰と黙って座っていたかを覚えている。',villain:{name:'リベット',description:'盗んだ機材を組み替える工場主。人まで交換可能な部品として扱う。'},color:'#5e8b89'},
-  {id:'np',name:'ネパール',chapter:5,title:'山が見えない日も、ここにいる。',places:['カトマンズ／アサン','バンディプール','ポカラの宿と山への入口'],mood:'市場で道具をそろえ、丘の町で足を止める。雲が晴れるまで、予定を詰めない。',longing:'何もしない一日を、誰かと分け合えるようになった。',villain:{name:'サミット',description:'山の施設に目撃者を閉じ込め、孤立して耐えることだけを強さだと信じる。'},color:'#6b87a2'},
-  {id:'in',name:'インド',chapter:6,title:'わからないまま、話してみる。',places:['デリーの駅と待合室','バラナシの路地','アッシー・ガート近くの宿'],mood:'チャイを待つ間に聞いた、その人の仕事と家族の話。旅のペースを決め直す。',longing:'朝の音を思い出すと、あの屋上の椅子に戻りたくなる。',villain:{name:'スイッチ',description:'貨物の名義を偽り、無関係な作業員に責任を押しつける女性ヴィラン。'},color:'#b58042'},
+  {id:'in',name:'インド',chapter:4,title:'砂漠に、耳を澄ませ',places:['ジャイプール／ハワー・マハル','ジョードプル','ジャイサルメールとタール砂漠','ブッダガヤ'],mood:'録音機の左側だけが応えない。レンはデリー行きの切符をしまい、音響技師ナイナと西へ向かう。',quest:'壊れた録音機を抱え、西へ。砂漠の縁で、夜明けにだけ始まる演奏会へ。',color:'#b58042'},
+  {id:'vn',name:'ベトナム',chapter:5,title:'同じ椅子に、もう一度座る。',places:['ハノイ旧市街／ドンスアン市場周辺','長距離バスの休憩所','ホイアンの市場と宿'],mood:'低い椅子に腰を下ろし、コーヒーをゆっくり飲む。行き先の話が、暮らしの話になる。',longing:'何をしたかより、誰と黙って座っていたかを覚えている。',villain:{name:'リベット',description:'盗んだ機材を組み替える工場主。人まで交換可能な部品として扱う。'},color:'#5e8b89'},
+  {id:'np',name:'ネパール',chapter:6,title:'山が見えない日も、ここにいる。',places:['カトマンズ／アサン','バンディプール','ポカラの宿と山への入口'],mood:'市場で道具をそろえ、丘の町で足を止める。雲が晴れるまで、予定を詰めない。',longing:'何もしない一日を、誰かと分け合えるようになった。',villain:{name:'サミット',description:'山の施設に目撃者を閉じ込め、孤立して耐えることだけを強さだと信じる。'},color:'#6b87a2'},
   {id:'tr',name:'トルコ',chapter:7,title:'海を渡って、お茶をもう一杯。',places:['イスタンブール／カドゥキョイ','フェネルとバラト','カッパドキアの小さな宿'],mood:'フェリーの風、古本屋の寄り道、宿の台所。観光の合間が、いちばん長い思い出になる。',longing:'別れの時間だけが、少しずつ近づいてくる。',villain:{name:'コンパス',description:'組織を離れた業者を追い、誰の行動も把握しようとする追跡屋。'},color:'#566f91'},
   {id:'ma',name:'モロッコ',chapter:8,title:'迷った先にも、暮らしがある。',places:['マラケシュのメディナ','フェズの職人街','エッサウィラの港と路地'],mood:'道を教わり、パンを分け、工房で手が動くのを見ている。急がず相手の話を聞く。',longing:'地図には残せない、あの中庭での夕方。',villain:{name:'ミラージュ',description:'預かった荷物の権利を偽る女性ヴィラン。思い込みと見せかけを利用する。'},color:'#bc7958'},
   {id:'eg',name:'エジプト',chapter:9,title:'何もしない海辺に、もう一泊。',places:['カイロ／アル・ハイヤーミーヤ','ルクソールの町とナイル川沿い','ダハブの海辺と市場'],mood:'布の工房を訪ね、川を眺め、海辺で洗濯物を干す。予定を空けた日に会話が増える。',longing:'帰るつもりだった朝、もう一度同じ席へ。',villain:{name:'アジャスター',description:'盗品を事故で失ったと偽り、人の損失まで金額だけで処理する。'},color:'#ba9659'},
@@ -58,7 +59,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -75,7 +76,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -175,18 +176,20 @@ const chapterPlans = {
     ['R50','今日は、ここまでにします。','宿の夕食後','望まない誘いや距離には、自分の希望をはっきり伝える。','一人に戻る時間も、旅を好きでいるために必要だった。']
   ],
   in: [
-    ['T07','荷物は、どこに来ますか。','インド到着時の空港','到着した荷物の受取場所を聞く。急がず案内を確認する。','荷物を待つ時間に、隣の人と目が合う。'],
-    ['T21','出発まで、預けてもいいですか。','デリーの架空の宿','荷物預かりを相談し、身軽になって最後の街歩きへ。','背中が軽いだけで、歩いてみたい道が増える。'],
-    ['T30','頼んだものを、確かめてもいい？','バラナシの架空の食堂','違う料理が来たことを丁寧に伝え、注文を確かめ直す。','慌てず話せる自分に、少し驚く。'],
-    ['T47','つながらなくなりました。','通信サービスの窓口','接続できない状態を説明し、契約と設定を確認する。','通信が戻ったら、まず昨日の写真を送りたくなる。'],
-    [null,'誰が、いつ、何を見たのか。','架空の貨物事務所','作業員にかけられた疑いを、本人と記録担当者の話からたどる。','説明を待つことも、人を助ける行動になる。'],
-    ['R11','普段は、どんな仕事を？','バラナシの架空の茶店','仕事の話から、自分と相手の毎日を想像する。','チャイ一杯の間に、肩書きの向こうの顔が見える。'],
-    ['R12','僕の知っている日本なら。','宿の屋上','日本の暮らしを尋ねられ、自分の経験として答える。','旅先で初めて、自分の日常を面白がってもらう。'],
-    ['R15','僕は、少し違って感じた。','ガートから戻る路地','同じ景色の感想が違う。否定せず、自分の感じ方を伝える。','同じ旅をしても、同じ思い出になるとは限らない。'],
-    ['T58','薬について、相談したいです。','架空の薬局','困っていることと服用中の薬を伝え、専門家に確認する。','自分の状態を説明できると、旅を続ける判断もしやすい。'],
-    ['R51','少し、手伝ってもらえますか。','宿の受付','会話が行き詰まり、スタッフに間に入ってもらう。','全部を一人で言えなくても、話は続けられる。'],
-    [null,'責任の行き先を、戻す。','架空の貨物整理場','作業員が現場の記録を示す。スイッチを止めるため、レンと律の協力が試される。','仕事を取り戻した人の、いつもの帰り道を見送る。'],
-    ['R52','今日は、一人で歩きます。','アッシー・ガート近くの宿','自分の気持ちを伝えてその場を離れる。別れ方にも自分のペースを持つ。','誰とも話さない朝が、昨日の会話を深くする。']
+    [null, "風の宮殿で、片耳が死ぬ", "ジャイプール", "茶屋で音響技師に会い、予備のケーブルの行方を聞く。", "茶屋で音響技師に会い、予備のケーブルの行方を聞く。"],
+    [null, "録らない朝", "ジャイプール", "朝の祈りを前に、録音機を出さずに待つ。", "朝の祈りを前に、録音機を出さずに待つ。"],
+    [null, "貸した上着", "ジョードプルへ向かう車内", "寒い車内で、機材の運び方を考え直す。", "寒い車内で、機材の運び方を考え直す。"],
+    [null, "青い街の台所", "ジョードプル旧市街", "予備のケーブルを取りに、ナイナの姉の家を訪ねる。", "予備のケーブルを取りに、ナイナの姉の家を訪ねる。"],
+    [null, "市場が開く前に", "サルダール市場", "機材を直してもらう代わりに、荷下ろしを手伝う。", "機材を直してもらう代わりに、荷下ろしを手伝う。"],
+    [null, "姉は来ない", "ジョードプル", "姉の台所に、言わなくていいこともあった。", "姉の台所に、言わなくていいこともあった。"],
+    [null, "金の壁、その影", "ジャイサルメール", "金色の街で、演奏会の場所を探す。", "金色の街で、演奏会の場所を探す。"],
+    [null, "始まる時刻", "ジャイサルメール旧市街", "機材を借りる条件として、時刻を決めろと言われる。", "機材を借りる条件として、時刻を決めろと言われる。"],
+    [null, "風が変わる", "タール砂漠の縁", "舞台を立てられず、演奏家たちが別の場所を選ぶ。", "舞台を立てられず、演奏家たちが別の場所を選ぶ。"],
+    [null, "暗い道の迎え", "タール砂漠の縁", "レンは、土地を知る人と暗い道へ迎えに出る。", "レンは、土地を知る人と暗い道へ迎えに出る。"],
+    [null, "一人目の音", "砂漠の縁の庭", "電源は使えない。誰が、いつ鳴らすのか。", "電源は使えない。誰が、いつ鳴らすのか。"],
+    [null, "マイクをしまう", "砂漠からの帰り道", "帰り道の音まで持ち帰ろうとして、レンの手が止まる。", "帰り道の音まで持ち帰ろうとして、レンの手が止まる。"],
+    [null, "日本に帰ったら", "東へ向かう旅の途中", "日本に帰って最初に聞きたい音を、同行者に尋ねられる。", "日本に帰って最初に聞きたい音を、同行者に尋ねられる。"],
+    [null, "靴を脱ぐ朝", "ブッダガヤ", "朝の巡礼路で、レンは短い手紙を書く。", "朝の巡礼路で、レンは短い手紙を書く。"]
   ],
   tr: [
     ['T01','出発日は、少し動かせます。','次の移動を相談する窓口','希望の日時と条件を伝えて航空券を相談する。旅の予算を見直す。','自由な旅にも、決めるべきことがある。'],
@@ -311,10 +314,11 @@ const panelAlts = [
   '朝のカフェの窓辺で、レンがカヤトーストとコーヒーを楽しむ。'
 ];
 
+let seriesNumber = 0;
 export const episodes = countries.flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
   const id = `${country.id}-${String(index + 1).padStart(2,'0')}`;
   return {
-    id, number:(country.chapter - 1) * 12 + index + 1, chapterNumber:index + 1, countryId:country.id,
+    id, number:++seriesNumber, chapterNumber:index + 1, countryId:country.id,
     title,summary,place,travelerMoment,goalIds:goalId ? [goalId] : [],
     phraseIds:id === 'sg-01' ? phrases.filter(p=>p.episodeIds.includes('sg-01')).map(p=>p.id) : [],
     status:id === 'sg-01' ? 'published' : 'planned',
@@ -348,7 +352,8 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(id === 'sg-06' ? sg06Episode : {}),
     ...(finale[id]?.episode || {}),
     ...(thailand[id]?.episode || {}),
-    ...(cambodia[id]?.episode || {})
+    ...(cambodia[id]?.episode || {}),
+    ...(id === "in-01" ? indiaOpening : {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

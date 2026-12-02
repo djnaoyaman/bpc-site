@@ -1,3 +1,6 @@
+import {za,zaDialogue,zaPhrases} from './road-za.mjs?v=three-crossings-v1';
+import {mg,mgDialogue,mgPhrases} from './road-mg.mjs?v=three-crossings-v1';
+import {br,brDialogue,brPhrases} from './road-br.mjs?v=three-crossings-v1';
 import {sn,snDialogue,snPhrases} from './road-sn.mjs?v=three-coasts-v1';
 import {ke,keDialogue,kePhrases} from './road-ke.mjs?v=three-coasts-v1';
 import {zf,zfDialogue,zfPhrases} from './road-zf.mjs?v=three-coasts-v1';
@@ -53,7 +56,10 @@ export const countries = [
   {"id":"us","name":"アメリカ","chapter":15,"title":"音のない一拍","places":["ニューヨーク・ブロンクス","ロサンゼルス・ライマートパーク"],"mood":"三つの音のあと、なぜ一拍だけ空いたのだろう。レコードを探してニューヨークからロサンゼルスへ。","quest":"耳に残った三音と、その直後にできる一拍の間。盤を手に入れればあの間まで見つかる、とレンは思っている。","color":"#785a80"},
   {"id": "sn", "name": "セネガル", "chapter": 16, "title": "橋の向こうが客席", "places": ["ダカール", "サン＝ルイ"], "mood": "アワは、対岸を客席にするという。完成した舞台を前に、レンは客のいる場所から見直す。", "quest": "対岸からも見える影の劇を、どこにどう組むか。", "color": "#a45447"},
   {"id": "ke", "name": "ケニア", "chapter": 17, "title": "湯気の届く場所", "places": ["モンバサ・マジェンゴ", "マッキノン市場", "旧市街", "ママ・ンギナの海辺"], "mood": "仕事帰りに腰を下ろして、温かいものを一皿食べる。モンバサで、その席は見つかるか。", "quest": "料理人ムワナイディと、働く人が立ち寄れる夕食の場所を探す。", "color": "#826139"},
-  {"id": "zf", "name": "ザンビア・ジンバブエ", "chapter": 18, "title": "一枚では見えない滝", "places": ["リビングストン", "ヴィクトリアフォールズ"], "mood": "「一日で全部見える」。レンは広告に名前を貸す前に、同じ滝を両岸から歩いて確かめる。", "quest": "二つの岸から見える滝と、歩いてわかる距離を確かめる。", "color": "#626687"}
+  {"id": "zf", "name": "ザンビア・ジンバブエ", "chapter": 18, "title": "一枚では見えない滝", "places": ["リビングストン", "ヴィクトリアフォールズ"], "mood": "「一日で全部見える」。レンは広告に名前を貸す前に、同じ滝を両岸から歩いて確かめる。", "quest": "二つの岸から見える滝と、歩いてわかる距離を確かめる。", "color": "#626687"},
+  {"id": "za", "name": "南アフリカ", "chapter": 19, "title": "帰れない住所", "places": ["ケープタウン・第六地区"], "mood": "旧住所を書いた封筒を持つナディアは、道を知っている。レンは、兄妹がどこで再会できるのかを知ろうとする。", "quest": "旧住所を手放さず、兄に今の家の戸口を伝える。", "color": "#835e53"},
+  {"id": "mg", "name": "マダガスカル", "chapter": 20, "title": "木が道を隠す", "places": ["モロンダバ", "バオバブの並木道"], "mood": "夕景を追ったレンは、伝言を届けないまま雨に降られる。引き返した先で、今度は自分が待つことになる。", "quest": "観光地図の端から、苗を育てる人たちの暮らしをたどる。", "color": "#9d7049"},
+  {"id": "br", "name": "ブラジル", "chapter": 21, "title": "輪の外で待つ", "places": ["サルヴァドール・ペロウリーニョ"], "mood": "カポエイラの輪の外で、動きが止まる瞬間を見た。輪に入ったレンが見落とすのは、向かいにいる人の合図だった。", "quest": "サルヴァドールで、人がカポエイラの輪に入り直せる距離を知る。", "color": "#796652"}
 ];
 
 export const filters = {
@@ -80,7 +86,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -97,7 +103,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -812,6 +818,264 @@ const chapterPlans = {
     "両岸には別々の案内が残り、〈半券屋〉の広告にも一行だけ違う言葉が加わる。レンは次の旅を、一日で終えなくていいものとして選ぶ。",
     "両岸には別々の案内が残り、〈半券屋〉の広告にも一行だけ違う言葉が加わる。レンは次の旅を、一日で終えなくていいものとして選ぶ。"
   ]
+],
+  za: [
+  [
+    null,
+    "山を背にした宛先",
+    "ケープタウン・第六地区",
+    "レンはテーブルマウンテンの麓で、昔の住所を書いた封筒を拾う。",
+    "レンはテーブルマウンテンの麓で、昔の住所を書いた封筒を拾う。"
+  ],
+  [
+    null,
+    "角で止まる",
+    "ケープタウン・第六地区",
+    "レンの地図とナディアの足は、同じ角で別の向きを指す。",
+    "レンの地図とナディアの足は、同じ角で別の向きを指す。"
+  ],
+  [
+    null,
+    "暮らしている人",
+    "ケープタウン・第六地区",
+    "通りの新しい住まいを前に、レンは探している人のことを聞きそびれる。",
+    "通りの新しい住まいを前に、レンは探している人のことを聞きそびれる。"
+  ],
+  [
+    null,
+    "余白つきの地図",
+    "ケープタウン",
+    "ナディアの私物の地図に描かれていたのは、近道ではなく兄妹の遠回りだった。",
+    "ナディアの私物の地図に描かれていたのは、近道ではなく兄妹の遠回りだった。"
+  ],
+  [
+    null,
+    "日曜の着信",
+    "ケープタウン",
+    "レンが行方を案じていた兄は、決まった日にナディアへ電話をかけてくる。",
+    "レンが行方を案じていた兄は、決まった日にナディアへ電話をかけてくる。"
+  ],
+  [
+    null,
+    "二人の帰り先",
+    "ケープタウン",
+    "ナディアが兄と行きたい場所と、兄が妹と会いたい場所は違う。",
+    "ナディアが兄と行きたい場所と、兄が妹と会いたい場所は違う。"
+  ],
+  [
+    null,
+    "言っていない言葉",
+    "ケープタウン・第六地区",
+    "雨が来る前に兄妹を会わせたくて、レンは頼まれていない言葉を足す。",
+    "雨が来る前に兄妹を会わせたくて、レンは頼まれていない言葉を足す。"
+  ],
+  [
+    null,
+    "僕の言葉でした",
+    "ケープタウン",
+    "レンは兄妹の問題を説明するのをやめ、自分が言ったことだけを伝え直す。",
+    "レンは兄妹の問題を説明するのをやめ、自分が言ったことだけを伝え直す。"
+  ],
+  [
+    null,
+    "差出人の欄",
+    "ケープタウン",
+    "書き直したのは古い宛先ではなく、ナディアが今いる場所だ。",
+    "書き直したのは古い宛先ではなく、ナディアが今いる場所だ。"
+  ],
+  [
+    null,
+    "雨なら迎えに",
+    "ケープタウン",
+    "ユスフは帰れない家ではなく、妹の今の家へ向かうと決める。",
+    "ユスフは帰れない家ではなく、妹の今の家へ向かうと決める。"
+  ],
+  [
+    null,
+    "雨の日の食卓",
+    "ケープタウン",
+    "昔の家の思い出は食い違う。それでも、兄妹は同じ食卓についた。",
+    "昔の家の思い出は食い違う。それでも、兄妹は同じ食卓についた。"
+  ],
+  [
+    null,
+    "もう一通の封筒",
+    "ケープタウン",
+    "残す手紙と、これから出す手紙を、ナディアは同じ机で書き分ける。",
+    "残す手紙と、これから出す手紙を、ナディアは同じ机で書き分ける。"
+  ]
+],
+  mg: [
+  [
+    null,
+    "陽の落ちる方",
+    "モロンダバ近郊・バオバブ並木",
+    "レンは巨木の写真を撮る場所を探して、苗床で働くヴォラに会う。",
+    "レンは巨木の写真を撮る場所を探して、苗床で働くヴォラに会う。"
+  ],
+  [
+    null,
+    "午後の当番",
+    "モロンダバ近郊・共同苗床",
+    "ヴォラには明朝の予定があり、当番を弟のトヴォに頼むつもりだった。",
+    "ヴォラには明朝の予定があり、当番を弟のトヴォに頼むつもりだった。"
+  ],
+  [
+    null,
+    "ひと言だけ",
+    "モロンダバ近郊・分かれ道",
+    "レンは夕景へ向かう途中で、トヴォにヴォラの頼みを伝えると請け合う。",
+    "レンは夕景へ向かう途中で、トヴォにヴォラの頼みを伝えると請け合う。"
+  ],
+  [
+    null,
+    "あとで間に合う",
+    "モロンダバ近郊・バオバブ並木",
+    "レンは配達に出るトヴォを見かけながら、光が消える前に撮影を優先する。",
+    "レンは配達に出るトヴォを見かけながら、光が消える前に撮影を優先する。"
+  ],
+  [
+    null,
+    "雨の手前",
+    "モロンダバ近郊・架空の支道",
+    "追いつこうとしたレンは、ぬかるんだ支道の前で引き返す。",
+    "追いつこうとしたレンは、ぬかるんだ支道の前で引き返す。"
+  ],
+  [
+    null,
+    "軒にいる",
+    "モロンダバ近郊・苗床の近く",
+    "宿へ帰れば雨をしのげるのに、レンはヴォラとの待ち合わせ場所に残る。",
+    "宿へ帰れば雨をしのげるのに、レンはヴォラとの待ち合わせ場所に残る。"
+  ],
+  [
+    null,
+    "ふたつの仕事",
+    "モロンダバ近郊・街の作業小屋と苗床",
+    "レンが軒で待つ一方、トヴォは自分の最後の荷をきちんと届ける。",
+    "レンが軒で待つ一方、トヴォは自分の最後の荷をきちんと届ける。"
+  ],
+  [
+    null,
+    "僕のあと回し",
+    "モロンダバ近郊・苗床の軒先",
+    "配達を終えたトヴォに、レンは伝言が届かなかった理由を自分で話す。",
+    "配達を終えたトヴォに、レンは伝言が届かなかった理由を自分で話す。"
+  ],
+  [
+    null,
+    "今夜の鍵",
+    "モロンダバ近郊・日暮れの苗床",
+    "姉弟が翌朝の当番を話し直す。レンはその話を仕切らず、自分の翌朝だけを決める。",
+    "姉弟が翌朝の当番を話し直す。レンはその話を仕切らず、自分の翌朝だけを決める。"
+  ],
+  [
+    null,
+    "木の外側",
+    "モロンダバ近郊・朝の歩き道",
+    "翌朝、レンはヴォラと歩く。観光のスケッチになかったのは道よりも、その先で仕事をする人だった。",
+    "翌朝、レンはヴォラと歩く。観光のスケッチになかったのは道よりも、その先で仕事をする人だった。"
+  ],
+  [
+    null,
+    "水はここまで",
+    "モロンダバ近郊・共同苗床",
+    "ヴォラは自分のやり方でトヴォに当番を引き継ぎ、レンには空の盆だけを頼む。",
+    "ヴォラは自分のやり方でトヴォに当番を引き継ぎ、レンには空の盆だけを頼む。"
+  ],
+  [
+    null,
+    "待ち合わせの時刻",
+    "モロンダバ近郊・バオバブ並木と町",
+    "姉弟は別々の行き先へ。レンの手帳に、新しい待ち合わせ時刻だけが残る。",
+    "姉弟は別々の行き先へ。レンの手帳に、新しい待ち合わせ時刻だけが残る。"
+  ]
+],
+  br: [
+  [
+    null,
+    "降りる街",
+    "サルヴァドール・ペロウリーニョ",
+    "港を見に坂を下りたレンは、広場よりずっと小さな中庭の音に足を止める。",
+    "港を見に坂を下りたレンは、広場よりずっと小さな中庭の音に足を止める。"
+  ],
+  [
+    null,
+    "止まった手",
+    "サルヴァドール・中庭",
+    "奏者の手が止まった瞬間、レンは何かの罰だと思うが、止めたのは輪の外のルシアだった。",
+    "奏者の手が止まった瞬間、レンは何かの罰だと思うが、止めたのは輪の外のルシアだった。"
+  ],
+  [
+    null,
+    "入口はどこだ",
+    "サルヴァドール・上町",
+    "坂の向こうまで広がる景色とは逆に、レンには輪の入口がどこにあるのか分からない。",
+    "坂の向こうまで広がる景色とは逆に、レンには輪の入口がどこにあるのか分からない。"
+  ],
+  [
+    null,
+    "少しだけ",
+    "サルヴァドール・中庭",
+    "専用の稽古の時間を前に、レンは「見たこと」を「少しやったこと」に変えてしまう。",
+    "専用の稽古の時間を前に、レンは「見たこと」を「少しやったこと」に変えてしまう。"
+  ],
+  [
+    null,
+    "歩幅が合わない",
+    "サルヴァドール・中庭",
+    "相手の顔より先の動きばかり見ていたレンは、アンドレが距離を取りたがっていることに気づかない。",
+    "相手の顔より先の動きばかり見ていたレンは、アンドレが距離を取りたがっていることに気づかない。"
+  ],
+  [
+    null,
+    "輪の外の椅子",
+    "サルヴァドール・中庭",
+    "ルシアの古い椅子に座ってみると、レンの立っていた場所からは分からない動きが見える。",
+    "ルシアの古い椅子に座ってみると、レンの立っていた場所からは分からない動きが見える。"
+  ],
+  [
+    null,
+    "見ただけだ",
+    "サルヴァドール・旧市街",
+    "坂の途中で出会ったアンドレに、レンはようやく「経験した」のではなく「見ただけ」だと言う。",
+    "坂の途中で出会ったアンドレに、レンはようやく「経験した」のではなく「見ただけ」だと言う。"
+  ],
+  [
+    null,
+    "条件はひとつ",
+    "サルヴァドール・中庭",
+    "レンからではなく、アンドレのほうから次の稽古の話を切り出す。条件は「ゆっくりなら」。",
+    "レンからではなく、アンドレのほうから次の稽古の話を切り出す。条件は「ゆっくりなら」。"
+  ],
+  [
+    null,
+    "見返す",
+    "サルヴァドール・中庭",
+    "今度のレンは自分の動きではなく、アンドレが次にどうしたいかを見る。",
+    "今度のレンは自分の動きではなく、アンドレが次にどうしたいかを見る。"
+  ],
+  [
+    null,
+    "踏みとどまる",
+    "サルヴァドール・中庭",
+    "輪の中でアンドレが身を引く。奏者は音を止めない。レンは空いた場所へ踏み込まず、待つ。",
+    "輪の中でアンドレが身を引く。奏者は音を止めない。レンは空いた場所へ踏み込まず、待つ。"
+  ],
+  [
+    null,
+    "木戸の外側",
+    "サルヴァドール・ペロウリーニョ",
+    "坂へ帰るつもりだったレンは、いつの間にか戸口で次に来た人が通れるように立っている。",
+    "坂へ帰るつもりだったレンは、いつの間にか戸口で次に来た人が通れるように立っている。"
+  ],
+  [
+    null,
+    "輪の外で待つ",
+    "サルヴァドール・上町",
+    "最初は輪の真ん中しか見えなかったレンが、今は輪の外から、入る人と出る人の両方を見る。",
+    "最初は輪の真ん中しか見えなかったレンが、今は輪の外から、入る人と出る人の両方を見る。"
+  ]
 ]
 };
 
@@ -906,7 +1170,10 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(us[id]?.episode || {}),
     ...(sn[id]?.episode || {}),
     ...(ke[id]?.episode || {}),
-    ...(zf[id]?.episode || {})
+    ...(zf[id]?.episode || {}),
+    ...(za[id]?.episode || {}),
+    ...(mg[id]?.episode || {}),
+    ...(br[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

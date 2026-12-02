@@ -1,3 +1,6 @@
+import {turkey,turkeyPhrases,turkeyDialogue} from './turkey.mjs?v=three-arcs-v1';
+import {morocco,moroccoPhrases,moroccoDialogue} from './morocco.mjs?v=three-arcs-v1';
+import {egypt,egyptPhrases,egyptDialogue} from './egypt.mjs?v=three-arcs-v1';
 import {nepal,nepalPhrases,nepalDialogue} from './nepal.mjs?v=nepal-v1';
 import {vietnam,vietnamPhrases,vietnamDialogue} from './vietnam.mjs?v=vietnam-v1';
 import {indiaNext,indiaNextPhrases,indiaNextDialogue} from './india-next.mjs?v=india-14-v1';
@@ -30,9 +33,9 @@ export const countries = [
   {id:'in',name:'インド',chapter:4,title:'砂漠に、耳を澄ませ',places:['ジャイプール／ハワー・マハル','ジョードプル','ジャイサルメールとタール砂漠','ブッダガヤ'],mood:'録音機の左側だけが応えない。レンはデリー行きの切符をしまい、音響技師ナイナと西へ向かう。',quest:'壊れた録音機を抱え、西へ。砂漠の縁で、夜明けにだけ始まる演奏会へ。',color:'#b58042'},
   {id:'vn',name:'ベトナム',chapter:5,title:'この名前で、縫い直す',places:['ハノイ旧市街／ホアンキエム湖','ハイヴァン峠を越える列車','ホイアン市場と旧市街'],mood:'ハノイで直した古いミシンをホイアンの持ち主へ届ける。針は動くのに、仕立て屋の仕事場は閉じたままだ。',quest:'もう部品のない道具を直す手を見たくてハノイへ。その機械で働く人に会いに、海沿いの列車で南へ向かう。',longing:'自分の名前で仕事をする。そのための机を探し、帰る道も自分で選ぶ。',color:'#5e8b89'},
   {id:'np',name:'ネパール',chapter:6,title:'最後の日、山を見上げた',places:['ルクラとドゥード・コシの谷','ナムチェ・バザールとテンボチェ','ゴラクシェプとエベレスト・ベースキャンプ'],mood:'町で出会った少年と歩いた二週間。降り止まない雨の中、隣を歩く少年の足元はサンダルだった。',quest:'エベレストを自分の目で見たい。レンは、帰りを待つ人に山の形を描いて持ち帰りたい少年と歩く。',longing:'最後の日、ようやく辿り着いた。そこで終わると思っていた旅に、もう一つの行き先ができた。',color:'#6b87a2'},
-  {id:'tr',name:'トルコ',chapter:7,title:'海を渡って、お茶をもう一杯。',places:['イスタンブール／カドゥキョイ','フェネルとバラト','カッパドキアの小さな宿'],mood:'フェリーの風、古本屋の寄り道、宿の台所。観光の合間が、いちばん長い思い出になる。',longing:'別れの時間だけが、少しずつ近づいてくる。',villain:{name:'コンパス',description:'組織を離れた業者を追い、誰の行動も把握しようとする追跡屋。'},color:'#566f91'},
-  {id:'ma',name:'モロッコ',chapter:8,title:'迷った先にも、暮らしがある。',places:['マラケシュのメディナ','フェズの職人街','エッサウィラの港と路地'],mood:'道を教わり、パンを分け、工房で手が動くのを見ている。急がず相手の話を聞く。',longing:'地図には残せない、あの中庭での夕方。',villain:{name:'ミラージュ',description:'預かった荷物の権利を偽る女性ヴィラン。思い込みと見せかけを利用する。'},color:'#bc7958'},
-  {id:'eg',name:'エジプト',chapter:9,title:'何もしない海辺に、もう一泊。',places:['カイロ／アル・ハイヤーミーヤ','ルクソールの町とナイル川沿い','ダハブの海辺と市場'],mood:'布の工房を訪ね、川を眺め、海辺で洗濯物を干す。予定を空けた日に会話が増える。',longing:'帰るつもりだった朝、もう一度同じ席へ。',villain:{name:'アジャスター',description:'盗品を事故で失ったと偽り、人の損失まで金額だけで処理する。'},color:'#ba9659'},
+  {"id":"tr","name":"トルコ","chapter":7,"title":"ふたつの岸、ひとつの声","places":["イスタンブール／カドゥキョイ","ボスポラス海峡","カッパドキア／ギョレメ"],"mood":"渡し船の先で、レンは以前の同僚を探すセリンと、勤務記録を預かろうとする鷹見律に会う。","quest":"助けを届けたい。けれど、何を話すかは、助けを受ける人が決める。","color":"#907065"},
+  {"id":"ma","name":"モロッコ","chapter":8,"title":"青いタイル、空いた机","places":["フェズ旧市街／ブー・ジュルード門","フェズの工房と市場"],"mood":"レンがフェズで見た青いタイルには、別の人の名が添えられていた。","quest":"名前を正すだけでは、手仕事は続かない。若い職人は、次の人を迎えられる机を探す。","color":"#527794"},
+  {"id":"eg","name":"エジプト","chapter":9,"title":"幕が上がる前に","places":["ギザのピラミッド","カイロ旧市街／天幕職人の通り","ルクソール／ナイル川"],"mood":"旅芝居の舞台から、藍色の幕が消えた。レンは継ぎ当てを手がかりに、カイロからナイル沿いをたどる。","quest":"幕は人前に戻せる。そこへ案内してくれた人の名前まで、明かす必要があるだろうか。","color":"#9f7848"},
   {id:'mx',name:'メキシコ',chapter:10,title:'好きな人と、いつもの市場へ。',places:['メキシコシティの宿','オアハカ／ハラトラコ','オアハカの市場'],mood:'壁の色より、相手が何に足を止めるかが気になる。買い出しから始まる、二人の一日。',longing:'特別な場所より、二人で歩いた帰り道。',villain:{name:'ドリフト',description:'危険な偽造部品を売り、責任から逃れようとする女性ヴィラン。'},color:'#a75e6d'},
   {id:'pe',name:'ペルー',chapter:11,title:'もう少し先のことを、話そう。',places:['クスコ／サン・ブラス','サン・ペドロ市場','聖なる谷／ピサック'],mood:'坂道で息を整え、市場で買った材料で夕飯を作る。旅の終わりの話を、少しずつ。',longing:'帰国したあとの自分にも、この人たちがいてほしい。',villain:{name:'カストディアン',description:'偽造品の出荷を管理し、守るという名目で内部告発者を囲い込む。'},color:'#837756'},
   {id:'bo',name:'ボリビア',chapter:12,title:'さよならの先に、また会おう。',places:['ラパスのバスターミナル','コパカバーナ／チチカカ湖畔','ウユニの町と塩原'],mood:'早朝の到着、湯気の立つ食事、相乗りで知り合った仲間。旅の最後まで新しい顔に会う。',longing:'世界を思い出すとき、街の名前と一緒に人の名前が浮かぶ。',villain:{name:'マーチャント',description:'犯罪網ブラック・リレーの創設者。人との関係を取引で測る。'},color:'#7e8d9b'}
@@ -62,7 +65,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -79,7 +82,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -360,7 +363,10 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(id === "in-01" ? indiaOpening : {}),
     ...(indiaNext[id]?.episode || {}),
     ...(vietnam[id]?.episode || {}),
-    ...(nepal[id]?.episode || {})
+    ...(nepal[id]?.episode || {}),
+    ...(turkey[id]?.episode || {}),
+    ...(morocco[id]?.episode || {}),
+    ...(egypt[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

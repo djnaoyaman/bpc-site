@@ -1,3 +1,4 @@
+import {nepal,nepalPhrases,nepalDialogue} from './nepal.mjs?v=nepal-v1';
 import {vietnam,vietnamPhrases,vietnamDialogue} from './vietnam.mjs?v=vietnam-v1';
 import {indiaNext,indiaNextPhrases,indiaNextDialogue} from './india-next.mjs?v=india-14-v1';
 import {indiaOpening,indiaPhrases,indiaDialogue} from './india.mjs?v=india-37-v1';
@@ -28,7 +29,7 @@ export const countries = [
   {id:'kh',name:'カンボジア',chapter:3,title:'消された名前',places:['シェムリアップ／アンコール・ワット','バッタンバン／プサー・ナット市場','サンカー川沿いの中庭'],mood:'上映を待つ幕に、ひとり分の空欄がある。すぐに名前を戻そうとするレンを、映画の作り手スレイ・レイが止めた。',quest:'遺跡の朝から、映画を撮る人たちの町へ。幕には、ひとり分の空欄があった。',longing:'川辺の小さな映画を追い、レンはシェムリアップからバッタンバンへ。辿り着いた中庭には、まだ客席がない。',villain:{name:'リライト',description:'上映を守るためには、作り手の名前を外してもいいと信じる。'},color:'#b96749'},
   {id:'in',name:'インド',chapter:4,title:'砂漠に、耳を澄ませ',places:['ジャイプール／ハワー・マハル','ジョードプル','ジャイサルメールとタール砂漠','ブッダガヤ'],mood:'録音機の左側だけが応えない。レンはデリー行きの切符をしまい、音響技師ナイナと西へ向かう。',quest:'壊れた録音機を抱え、西へ。砂漠の縁で、夜明けにだけ始まる演奏会へ。',color:'#b58042'},
   {id:'vn',name:'ベトナム',chapter:5,title:'この名前で、縫い直す',places:['ハノイ旧市街／ホアンキエム湖','ハイヴァン峠を越える列車','ホイアン市場と旧市街'],mood:'ハノイで直した古いミシンをホイアンの持ち主へ届ける。針は動くのに、仕立て屋の仕事場は閉じたままだ。',quest:'もう部品のない道具を直す手を見たくてハノイへ。その機械で働く人に会いに、海沿いの列車で南へ向かう。',longing:'自分の名前で仕事をする。そのための机を探し、帰る道も自分で選ぶ。',color:'#5e8b89'},
-  {id:'np',name:'ネパール',chapter:6,title:'山が見えない日も、ここにいる。',places:['カトマンズ／アサン','バンディプール','ポカラの宿と山への入口'],mood:'市場で道具をそろえ、丘の町で足を止める。雲が晴れるまで、予定を詰めない。',longing:'何もしない一日を、誰かと分け合えるようになった。',villain:{name:'サミット',description:'山の施設に目撃者を閉じ込め、孤立して耐えることだけを強さだと信じる。'},color:'#6b87a2'},
+  {id:'np',name:'ネパール',chapter:6,title:'最後の日、山を見上げた',places:['ルクラとドゥード・コシの谷','ナムチェ・バザールとテンボチェ','ゴラクシェプとエベレスト・ベースキャンプ'],mood:'町で出会った少年と歩いた二週間。降り止まない雨の中、隣を歩く少年の足元はサンダルだった。',quest:'エベレストを自分の目で見たい。レンは、帰りを待つ人に山の形を描いて持ち帰りたい少年と歩く。',longing:'最後の日、ようやく辿り着いた。そこで終わると思っていた旅に、もう一つの行き先ができた。',color:'#6b87a2'},
   {id:'tr',name:'トルコ',chapter:7,title:'海を渡って、お茶をもう一杯。',places:['イスタンブール／カドゥキョイ','フェネルとバラト','カッパドキアの小さな宿'],mood:'フェリーの風、古本屋の寄り道、宿の台所。観光の合間が、いちばん長い思い出になる。',longing:'別れの時間だけが、少しずつ近づいてくる。',villain:{name:'コンパス',description:'組織を離れた業者を追い、誰の行動も把握しようとする追跡屋。'},color:'#566f91'},
   {id:'ma',name:'モロッコ',chapter:8,title:'迷った先にも、暮らしがある。',places:['マラケシュのメディナ','フェズの職人街','エッサウィラの港と路地'],mood:'道を教わり、パンを分け、工房で手が動くのを見ている。急がず相手の話を聞く。',longing:'地図には残せない、あの中庭での夕方。',villain:{name:'ミラージュ',description:'預かった荷物の権利を偽る女性ヴィラン。思い込みと見せかけを利用する。'},color:'#bc7958'},
   {id:'eg',name:'エジプト',chapter:9,title:'何もしない海辺に、もう一泊。',places:['カイロ／アル・ハイヤーミーヤ','ルクソールの町とナイル川沿い','ダハブの海辺と市場'],mood:'布の工房を訪ね、川を眺め、海辺で洗濯物を干す。予定を空けた日に会話が増える。',longing:'帰るつもりだった朝、もう一度同じ席へ。',villain:{name:'アジャスター',description:'盗品を事故で失ったと偽り、人の損失まで金額だけで処理する。'},color:'#ba9659'},
@@ -61,7 +62,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -78,7 +79,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -358,7 +359,8 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(cambodia[id]?.episode || {}),
     ...(id === "in-01" ? indiaOpening : {}),
     ...(indiaNext[id]?.episode || {}),
-    ...(vietnam[id]?.episode || {})
+    ...(vietnam[id]?.episode || {}),
+    ...(nepal[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

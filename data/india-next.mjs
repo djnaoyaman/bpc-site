@@ -1261,6 +1261,112 @@ const indiaEditions = {
         "title": "ガヤ地区公式：鉄道と道路でのアクセス"
       }
     ]
+  },
+  "in-14": {
+    "title": "靴を脱ぐ朝",
+    "place": "ビハール州・ブッダガヤ／マハーボーディ寺院",
+    "summary": "ブッダが悟りを開いたと伝わる場所で、朝の音を聞いてみたい。靴を脱いで境内に入ったレンは、列車で出会ったサヴィタと再会し、帰ったら最初にしたいことを手紙に書く。",
+    "panels": [
+      {
+        "alt": "夜明けのブッダガヤにそびえるマハーボーディ寺院の塔。入口へ向かうレンの背中。",
+        "caption": "ブッダが悟りを開いたと伝わる場所で、朝を迎えてみたかった。タール砂漠では、日の出の前に楽器が鳴った。ここでは何が聞こえるだろう。"
+      },
+      {
+        "alt": "寺院の入口でレンが靴を脱ぐ。石の上に素足が触れる。",
+        "caption": "靴を脱ぐと、石が思っていたより冷たかった。"
+      },
+      {
+        "alt": "入口のそばで、レンとサヴィタが顔を見合わせる。",
+        "caption": "名前を呼ばれた。昨日、列車で向かいに座っていたサヴィタだ。"
+      },
+      {
+        "alt": "マハーボーディ寺院の境内。木陰で巡礼者が静かに座り、少し離れてレンとサヴィタも腰を下ろす。",
+        "caption": "日なたと木陰の境目が、少しずつ動いた。素足で立つ人の衣擦れがした。レンは目を閉じて、その人が通り過ぎるまで待った。"
+      },
+      {
+        "alt": "寺院から出たあと、サヴィタがレンにペンを貸す。",
+        "caption": "寺院を出たところで、紙を一枚出した。昨日、列車では答えられなかったことを、書けそうな気がした。"
+      },
+      {
+        "alt": "石の縁に置いた短い手紙を見つめるレン。木漏れ日が紙の端を照らす。",
+        "caption": "『ハルへ。帰ったら工房でお茶をいれよう。今度は、そっちの話を聞きたい。』紙を二つに折った。通りの向こうで湯が沸く音がした。"
+      }
+    ],
+    "dialogue": [
+      {
+        "panel": 3,
+        "speaker": "サヴィタ",
+        "en": "I thought I might see you here.",
+        "ja": "ここで会えるかもしれないと思ってました。",
+        "note": "I thought I might ～ は「ひょっとしたら〜かと思っていた」。再会した相手に。",
+        "id": "in-14-line-01"
+      },
+      {
+        "panel": 3,
+        "speaker": "レン",
+        "en": "Is there somewhere quiet to sit?",
+        "ja": "どこか静かに座れる場所はありますか？",
+        "note": "Is there somewhere ... to ～? で、あることができる場所を尋ねる。",
+        "id": "in-14-line-02"
+      },
+      {
+        "panel": 3,
+        "speaker": "サヴィタ",
+        "en": "There’s some shade over there.",
+        "ja": "あそこに日陰がありますよ。",
+        "note": "some shade は「日陰になるところ」。over there で離れた場所を指す。",
+        "id": "in-14-line-03"
+      },
+      {
+        "panel": 3,
+        "speaker": "レン",
+        "en": "Thanks for showing me.",
+        "ja": "教えてくれて、ありがとうございます。",
+        "id": "in-14-line-04"
+      },
+      {
+        "panel": 5,
+        "speaker": "レン",
+        "en": "Could you lend me something to write with?",
+        "ja": "何か書くものを貸していただけますか？",
+        "note": "lend me は「私に貸す」。something to write with は「ペンや鉛筆など、書くためのもの」。",
+        "id": "in-14-line-05"
+      },
+      {
+        "panel": 5,
+        "speaker": "サヴィタ",
+        "en": "Of course. Who are you writing to?",
+        "ja": "もちろん。どなたに書くんですか？",
+        "note": "Who are you writing to? は手紙やメッセージの相手を聞く言い方。",
+        "id": "in-14-line-06"
+      },
+      {
+        "panel": 5,
+        "speaker": "レン",
+        "en": "A friend back home. We run a repair shop together.",
+        "ja": "日本にいる友人です。一緒に修理工房をやっています。",
+        "note": "back home は旅先から見た「地元・自分の国で」。run a shop は「店を営む」。",
+        "id": "in-14-line-07"
+      },
+      {
+        "panel": 5,
+        "speaker": "サヴィタ",
+        "en": "Then I’ll give you a minute.",
+        "ja": "じゃあ、ごゆっくり。",
+        "id": "in-14-line-08"
+      }
+    ],
+    "fictionNote": "ブッダガヤのマハーボーディ寺院は実在します。ビハール州観光局は入場前に履物を脱ぐよう案内しています。登場人物・会話・手紙は創作です。",
+    "sources": [
+      {
+        "url": "https://tourism.bihar.gov.in/in/en/home/destinations/gaya/mahabodhi-temple",
+        "title": "ビハール州観光局：マハーボーディ寺院と参拝時の案内"
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/1056/",
+        "title": "UNESCO：ブッダガヤのマハーボーディ寺院群"
+      }
+    ]
   }
 };
 export const indiaNext = Object.fromEntries(Object.entries(indiaEditions).map(([id,e])=>{

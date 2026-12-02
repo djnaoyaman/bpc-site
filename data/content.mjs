@@ -1,4 +1,4 @@
-import {indiaNext,indiaNextPhrases,indiaNextDialogue} from './india-next.mjs?v=india-02-13-v1';
+import {indiaNext,indiaNextPhrases,indiaNextDialogue} from './india-next.mjs?v=india-14-v1';
 import {indiaOpening,indiaPhrases,indiaDialogue} from './india.mjs?v=india-37-v1';
 import {cambodia,cambodiaPhrases,cambodiaDialogue} from './cambodia.mjs?v=journey-purpose-v1';
 import {thailand,thailandPhrases,thailandDialogue} from './thailand.mjs?v=journey-purpose-v1';

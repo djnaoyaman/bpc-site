@@ -1,3 +1,6 @@
+import {mx,mxDialogue,mxPhrases} from './road-mx.mjs?v=americas-v1';
+import {pe,peDialogue,pePhrases} from './road-pe.mjs?v=americas-v1';
+import {bo,boDialogue,boPhrases} from './road-bo.mjs?v=americas-v1';
 import {turkey,turkeyPhrases,turkeyDialogue} from './turkey.mjs?v=three-arcs-v1';
 import {morocco,moroccoPhrases,moroccoDialogue} from './morocco.mjs?v=three-arcs-v1';
 import {egypt,egyptPhrases,egyptDialogue} from './egypt.mjs?v=three-arcs-v1';
@@ -36,9 +39,9 @@ export const countries = [
   {"id":"tr","name":"トルコ","chapter":7,"title":"ふたつの岸、ひとつの声","places":["イスタンブール／カドゥキョイ","ボスポラス海峡","カッパドキア／ギョレメ"],"mood":"渡し船の先で、レンは以前の同僚を探すセリンと、勤務記録を預かろうとする鷹見律に会う。","quest":"助けを届けたい。けれど、何を話すかは、助けを受ける人が決める。","color":"#907065"},
   {"id":"ma","name":"モロッコ","chapter":8,"title":"青いタイル、空いた机","places":["フェズ旧市街／ブー・ジュルード門","フェズの工房と市場"],"mood":"レンがフェズで見た青いタイルには、別の人の名が添えられていた。","quest":"名前を正すだけでは、手仕事は続かない。若い職人は、次の人を迎えられる机を探す。","color":"#527794"},
   {"id":"eg","name":"エジプト","chapter":9,"title":"幕が上がる前に","places":["ギザのピラミッド","カイロ旧市街／天幕職人の通り","ルクソール／ナイル川"],"mood":"旅芝居の舞台から、藍色の幕が消えた。レンは継ぎ当てを手がかりに、カイロからナイル沿いをたどる。","quest":"幕は人前に戻せる。そこへ案内してくれた人の名前まで、明かす必要があるだろうか。","color":"#9f7848"},
-  {id:'mx',name:'メキシコ',chapter:10,title:'好きな人と、いつもの市場へ。',places:['メキシコシティの宿','オアハカ／ハラトラコ','オアハカの市場'],mood:'壁の色より、相手が何に足を止めるかが気になる。買い出しから始まる、二人の一日。',longing:'特別な場所より、二人で歩いた帰り道。',villain:{name:'ドリフト',description:'危険な偽造部品を売り、責任から逃れようとする女性ヴィラン。'},color:'#a75e6d'},
-  {id:'pe',name:'ペルー',chapter:11,title:'もう少し先のことを、話そう。',places:['クスコ／サン・ブラス','サン・ペドロ市場','聖なる谷／ピサック'],mood:'坂道で息を整え、市場で買った材料で夕飯を作る。旅の終わりの話を、少しずつ。',longing:'帰国したあとの自分にも、この人たちがいてほしい。',villain:{name:'カストディアン',description:'偽造品の出荷を管理し、守るという名目で内部告発者を囲い込む。'},color:'#837756'},
-  {id:'bo',name:'ボリビア',chapter:12,title:'さよならの先に、また会おう。',places:['ラパスのバスターミナル','コパカバーナ／チチカカ湖畔','ウユニの町と塩原'],mood:'早朝の到着、湯気の立つ食事、相乗りで知り合った仲間。旅の最後まで新しい顔に会う。',longing:'世界を思い出すとき、街の名前と一緒に人の名前が浮かぶ。',villain:{name:'マーチャント',description:'犯罪網ブラック・リレーの創設者。人との関係を取引で測る。'},color:'#7e8d9b'}
+  {id:'mx',name:'メキシコ',chapter:10,title:'好きな人と、いつもの市場へ。',places:['メキシコシティ／ベジャス・アルテス宮殿','オアハカ／ハラトラコ','オアハカの市場'],mood:"オアハカで止まった送迎車。市場の朝を取り戻したいレンは、リナに聞かず、二人分の席を取る。",quest:"オアハカの市場に人と荷物を戻すこと。レンは、自分が決めてはいけない行き先まで決めてしまう。",longing:'特別な場所より、二人で歩いた帰り道。',villain:{name:'ドリフト',description:"安全が確かめられていない代車を売り込み、運休を取りやめさせようとする。"},color:'#a75e6d'},
+  {id:'pe',name:'ペルー',chapter:11,title:'もう少し先のことを、話そう。',places:['クスコ／サン・ブラス','サン・ペドロ市場','聖なる谷／ピサック'],mood:"聖なる谷で、エレナは勤め先が用意した帰りの車を断り、自分の工房へ向かう。レンは約束した上映を逃す。",quest:"エレナの工具が、彼女自身の工房へ届くまで。レンが選んだ時間には、もう一つ行くべき場所があった。",longing:'帰国したあとの自分にも、この人たちがいてほしい。',villain:{name:'カストディアン',description:"安全上の理由で作業車を止める責任者。エレナも職場に残るはずだと決めつける。"},color:'#837756'},
+  {id:'bo',name:'ボリビア',chapter:12,title:'さよならの先に、また会おう。',places:['ラパスのバスターミナル','コパカバーナ／チチカカ湖畔','ウユニの町と塩原'],mood:"ウユニで足止めされた旅人たち。レンのためだけの車は来る。ここで乗るか、自分の荷を降ろすか。",quest:"ウユニから確かに帰れる足を探す。お金で買った約束を、今度はレン自身が手放す。",longing:'世界を思い出すとき、街の名前と一緒に人の名前が浮かぶ。',villain:{name:'マーチャント',description:"来るか確かめていない便の席を約束する仲介人。レンには、高い別の車を用意する。"},color:'#7e8d9b'}
 ];
 
 export const filters = {
@@ -65,7 +68,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -82,7 +85,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -366,7 +369,10 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(nepal[id]?.episode || {}),
     ...(turkey[id]?.episode || {}),
     ...(morocco[id]?.episode || {}),
-    ...(egypt[id]?.episode || {})
+    ...(egypt[id]?.episode || {}),
+    ...(mx[id]?.episode || {}),
+    ...(pe[id]?.episode || {}),
+    ...(bo[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

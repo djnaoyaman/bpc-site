@@ -117,14 +117,16 @@ function renderHome() {
     <div class="cambodia-feature-body"><span class="eyebrow">CHAPTER 03 / CAMBODIA</span><h2 id="cambodia-feature-title">消された名前</h2><p>川辺で映画を観る。ただそれだけの夜をつくるために、レンはバッタンバンの裏通りまで来た。スクリーンには、ひとり分の名前が足りない。</p>
     <div class="button-row"><a class="button" href="${routeFor(cambodiaOpening)}">カンボジア編を読む${icon('chevron')}</a><a class="text-link" href="#/explore?country=kh">全12話の目次</a></div></div></section>` : '';
   main.innerHTML = `<div class="wrap">
-    <section class="home-hero" aria-labelledby="home-title">
-      <div class="hero-copy">
-        <p class="hero-route"><span>01 / DEPARTURE</span><span>旅のはじまり</span></p>
-        <h1 id="home-title">あの街に、<br><span>まだ話の続きがある。</span></h1>
-        <p class="hero-lead">朝の空港に飲み残されたコーヒー。川の向こうに、絵葉書の船着き場。レンは気になることがひとつ増えるたび、次の便のことを考え直す。</p>
-        <div class="button-row"><a class="button hero-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><a class="hero-chapters" href="#/explore">章を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
+    <section class="home-hero journey-poster" aria-labelledby="home-title">
+      <div class="poster-mast"><span>CONVERSATIONS ON THE ROAD</span><span>GRAPHIC SERIAL / BY MINA</span></div>
+      <div class="poster-frames" aria-label="旅の章を選ぶ">
+        <a class="poster-frame poster-sg" href="${routeFor(episode)}"><img src="./assets/noir-cuts/singapore-cover.jpg" alt="" width="1280" height="750" fetchpriority="high"><span class="poster-label"><b>01</b><span>シンガポール</span></span></a>
+        <a class="poster-frame poster-th" href="#/read/th-01"><img src="./assets/noir-thailand/th-01-06.webp" alt="" width="1120" height="747"><span class="poster-label"><b>02</b><span>タイ</span></span></a>
+        <a class="poster-frame poster-kh" href="#/read/kh-01"><img src="./assets/noir-cambodia/kh-25-03.jpg" alt="" width="1000" height="667"><span class="poster-label"><b>03</b><span>カンボジア</span></span></a>
+        <a class="poster-frame poster-in" href="#/read/in-01"><img src="./assets/noir-india/in-37-03.jpg" alt="" width="1000" height="667"><span class="poster-label"><b>04</b><span>インド</span></span></a>
       </div>
-      <figure class="hero-art bpc-cover"><div class="hero-art-sheet"><div class="hero-art-label"><span>STORY / 01</span><span>SINGAPORE</span></div><img class="hero-panel-first" src="./assets/noir-cuts/singapore-cover.jpg" alt="雨上がりのシンガポール。店の灯りが水たまりに映り、レンが路地の先を見つめている。" width="1280" height="750" fetchpriority="high"><figcaption class="hero-art-caption"><span>ヒーロー、ひとり旅。</span><span>BY MINA</span></figcaption></div></figure>
+      <div class="poster-title"><p>漫画で旅する / A GRAPHIC JOURNEY</p><h1 id="home-title">ヒーロー、ひとり旅。</h1></div>
+      <div class="poster-footer"><p>あの街に、まだ話の続きがある。</p><div class="button-row"><a class="button poster-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><a class="hero-chapters" href="#/explore">章を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></a></div></div>
     </section>
     <div class="introduction-line release-line"><span class="release-label">PUBLICATION LOG</span><strong>${publishedSummary}</strong><a class="text-link" href="${routeFor(latestEpisode)}">${escape(newestCountry.name)}編の${newestComplete ? '最終話' : '最新話'} <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
     ${cambodiaFeature}

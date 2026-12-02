@@ -162,3 +162,111 @@ main :where(a,button,input,select,summary):focus-visible {
  .poster-footer{padding-block:11px}
  .poster-footer .button-row .button{padding-inline:10px;font-size:13px}
 }
+
+/* Road Talk print system: page furniture only. The comic, its controls,
+   captions and before/after artwork keep their existing appearance. */
+:root {
+  --rt-black:#191919;
+  --rt-orange:#ef5218;
+  --rt-rust:#9c2b0d;
+  --rt-proof:#e9e4db;
+  --rt-white:#fffdf7;
+  --rt-rule:#b8afa3;
+  --rt-sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  --rt-mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+.site-header .header-inner{border-bottom:0}
+.site-header .main-nav a{white-space:nowrap}
+.site-header .main-nav .nav-count{background:#302824;color:#ffd6c0}
+.site-footer{border-top:4px solid var(--rt-orange)}
+.site-footer .footer-inner{gap:16px 28px}
+.site-footer .footer-links a{color:var(--rt-white);text-underline-offset:.26em}
+.site-footer .footer-links span{font-family:var(--rt-mono);color:#d3ccc4}
+.page-intro{
+  padding:0;display:grid;grid-template-columns:minmax(0,1fr);
+  background:var(--rt-black);color:var(--rt-white);
+  border:0;margin:clamp(22px,3vw,40px) 0 clamp(24px,4vw,44px);
+}
+.page-intro > .eyebrow{
+  display:block;padding:11px clamp(14px,3.4vw,42px);margin:0;
+  color:#ffd4bd;font:800 11px/1.5 var(--rt-mono);letter-spacing:.12em;
+}
+.page-intro > h1{
+  padding:clamp(12px,2vw,25px) clamp(14px,3.4vw,42px);margin:0;max-width:none;
+  background:var(--rt-orange);color:#19120e;
+  font:900 clamp(27px,5vw,61px)/1.22 var(--rt-sans);letter-spacing:-.04em;overflow-wrap:anywhere;
+}
+.page-intro > p{padding:15px clamp(14px,3.4vw,42px) 19px;margin:0;color:var(--rt-white);line-height:1.8;max-width:75ch}
+.page-intro > p.route-scope{padding-top:0;padding-bottom:15px;color:#ddd3c7;border:0;background:none}
+.page-intro > p.route-scope .text-link{color:#ffd4bd}
+.page-intro > .breadcrumb,.page-intro > .reader-topline{margin:0;padding:10px clamp(14px,3.4vw,42px);color:#efe3d6}
+.page-intro > .breadcrumb a{color:#ffd4bd}
+.section-heading h2,.about-series > h2,.world-scope h2,.not-found h1{font-family:var(--rt-sans);font-weight:900;letter-spacing:-.035em}
+.section-heading,.results-heading{border-bottom:2px solid var(--rt-black)}
+.section-heading .eyebrow,.results-heading p,.country-link,.country-code{color:var(--rt-rust)}
+.featured-episode .featured-body .button,.cambodia-feature .button,.plan-published .button,.not-found .button,
+.about-series ~ .button-row .button{background:var(--rt-orange);border-color:var(--rt-orange);color:#1d140f;border-radius:0;font-weight:800}
+.country-card{background:var(--rt-white);border:1px solid var(--rt-rule);border-top:4px solid var(--rt-black)}
+.country-card:is(:hover,:focus-visible){border-top-color:var(--rt-orange)}
+.country-card h3,.featured-body h3{font-family:var(--rt-sans);font-weight:850;letter-spacing:-.025em}
+.country-card .eyebrow,.country-card .country-places{color:var(--rt-rust)}
+.country-card .badge,.featured-episode .pill{background:var(--rt-proof);color:#29231e;border:1px solid var(--rt-rule);border-radius:0}
+.journey-note > span,.author-banner .text-link{color:var(--rt-rust)}
+.author-banner{border-top:3px solid var(--rt-black)}
+.author-banner h2{font-family:var(--rt-sans)}
+.filters-panel,.phrasebook-toolbar{
+  background:var(--rt-proof);border:1px solid var(--rt-rule);border-top:4px solid var(--rt-black);
+}
+.phrasebook-toolbar{padding:clamp(12px,2vw,24px)}
+.filters-panel h2,.chapter-summary h2,.results-heading h2,.episode-card h3{font-family:var(--rt-sans);font-weight:850;letter-spacing:-.025em}
+.filters-panel :is(input,select),.phrasebook-search input{background:var(--rt-white);border-color:var(--rt-rule);border-radius:0;min-width:0;max-width:100%;min-height:44px}
+.filters-reset,.load-more{border-radius:0;color:var(--rt-rust)}
+.chapter-summary{background:var(--rt-white);border-left:5px solid var(--rt-orange)}
+.chapter-summary .eyebrow,.chapter-summary .chapter-places,.episode-card .episode-place,.episode-cta{color:var(--rt-rust)}
+.episode-card{background:var(--rt-white);border:1px solid var(--rt-rule);border-top:3px solid var(--rt-black);padding:clamp(12px,2vw,23px);min-width:0}
+.episode-card:is(:hover,:focus-visible){border-top-color:var(--rt-orange)}
+.episode-position,.phrase-number,.world-region-number{font-family:var(--rt-mono);font-style:normal;font-weight:800;color:var(--rt-rust)}
+.episode-card :is(.pill,.badge),.world-area .badge{border-radius:0;background:var(--rt-proof);border:1px solid var(--rt-rule);color:#30261f}
+.segmented-control{border-radius:0;background:var(--rt-white);border-color:var(--rt-rule)}
+.segmented-control button{border-radius:0;min-height:44px}
+.segmented-control button[aria-pressed=true]{background:var(--rt-black);color:var(--rt-white)}
+.phrasebook-grid .phrase-card{border-top:3px solid var(--rt-black)}
+.phrasebook-grid .phrase-en,.reading-sidebar .phrase-en{font-weight:750;letter-spacing:-.025em}
+.phrasebook-grid .phrase-tools button,.reading-sidebar .phrase-tools button{
+  border-radius:0;background:var(--rt-white);border-color:var(--rt-rule);color:var(--rt-rust);min-height:44px;
+}
+.phrasebook-grid .phrase-tools button[aria-pressed=true],.reading-sidebar .phrase-tools button[aria-pressed=true]{background:var(--rt-black);color:var(--rt-white)}
+.phrasebook-grid .phrase-source a,.world-area .text-link{color:var(--rt-rust)}
+.world-scope,.about-opening,.plan-note{background:var(--rt-white);border-top:4px solid var(--rt-black);padding:clamp(15px,3vw,42px)}
+.world-scope .eyebrow,.about-rule .eyebrow{color:var(--rt-rust)}
+.world-region summary{background:var(--rt-proof);padding-inline:clamp(9px,2vw,22px)}
+.world-region summary:hover{background:#e4dbce}
+.world-region[open] summary{background:var(--rt-black);color:var(--rt-white)}
+.world-region[open] summary :is(.world-region-number,.world-region-count),.world-region[open] summary:after{color:#ffd4bd}
+.world-region summary:after{color:var(--rt-rust)}
+.world-area,.character-card{background:var(--rt-white);border-top:3px solid var(--rt-black)}
+.about-opening h2{font-family:var(--rt-sans);font-weight:900;letter-spacing:-.04em}
+.author-prose{min-width:0}
+.author-signature{border-top:1px solid var(--rt-rule);padding-top:12px}
+.character-card .character-monogram{background:var(--rt-black);color:var(--rt-white);border-radius:0}
+.about-rules{border-top:3px solid var(--rt-black)}
+.not-found{margin-block:clamp(25px,4vw,48px);padding:clamp(18px,4vw,50px);background:var(--rt-white);border-top:4px solid var(--rt-orange)}
+/* Reader tools are siblings of the comic; intentionally do not target #comic. */
+.reader-heading{border-top:5px solid var(--rt-orange);margin-top:clamp(14px,3vw,30px)}
+.reader-heading h1{font-family:var(--rt-sans);font-weight:900;letter-spacing:-.035em}
+.reader-heading :is(.badge,.pill){border:1px solid var(--rt-rule);border-radius:0;background:var(--rt-white);color:var(--rt-black)}
+.reader-heading .reader-jumps a,.reader-heading .breadcrumb a{color:var(--rt-rust)}
+.transcript-section .transcript-header,.reading-sidebar > section{border-top:3px solid var(--rt-black)}
+.transcript-section .transcript-header{padding-top:12px}
+.transcript-section .switch-button,.transcript-section .dialogue-sound{border-radius:0;color:var(--rt-rust)}
+.transcript-section .dialogue-speaker,.reading-sidebar .eyebrow{color:var(--rt-rust)}
+.transcript-section .dialogue-bubble{border-radius:0}
+.reading-sidebar > section{padding-top:11px}
+.reading-sidebar .read-button{border-radius:0;background:var(--rt-black);border-color:var(--rt-black);color:var(--rt-white)}
+.reading-next:not(.comic-next){border-top:3px solid var(--rt-black)}
+@media(max-width:800px){.site-header .main-nav{border-top-color:#615850}}
+@media(max-width:620px){
+  .page-intro > p{font-size:14px}
+  .phrasebook-toolbar{gap:10px}
+  .phrasebook-toolbar > *{min-width:0;max-width:100%}
+}

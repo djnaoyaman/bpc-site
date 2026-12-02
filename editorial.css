@@ -287,3 +287,18 @@ main :where(a,button,input,select,summary):focus-visible {
 .mina-site-link strong,.mina-site-link small{display:block}
 .mina-site-link small{color:var(--rt-rust);font-size:.84rem;letter-spacing:normal;text-decoration:underline;text-underline-offset:.2em}
 .mina-site-link:focus-visible{outline:2px solid var(--rt-rust);outline-offset:4px}
+
+/* Compact opening-episode links; keep the illustrated journey index below. */
+button.hero-chapters{border:0;background:none;padding:0;font-family:inherit;cursor:pointer}
+.home-chapter-index{margin:26px 0 12px;padding:clamp(14px,2.4vw,25px);border:1px solid var(--line);border-top:3px solid var(--signal-dark);background:var(--white)}
+.home-chapter-heading{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 15px;margin:0 0 12px}
+.home-chapter-heading .eyebrow{color:var(--signal-dark)}
+.home-chapter-heading h2{margin:0;font-size:clamp(19px,2.4vw,25px);scroll-margin-top:16px}
+.home-chapter-heading p{margin:0;color:var(--muted);font-size:13px}
+.home-chapter-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 14px;padding:0;margin:0;list-style:none}
+.home-chapter-list a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px;align-items:center;min-height:48px;padding:5px 6px;border-top:1px solid var(--line);font-weight:700;font-size:14px;line-height:1.35;text-decoration:none;color:var(--ink)}
+.home-chapter-list a:is(:hover,:focus-visible){color:var(--signal-dark);background:var(--paper);text-decoration:underline;text-underline-offset:3px}
+.home-chapter-list svg{width:13px;height:13px;color:var(--signal-dark)}
+.chapter-shortcut-number{font-size:11px;color:var(--signal-dark);font-variant-numeric:tabular-nums}
+@media(max-width:940px){.home-chapter-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:590px){.home-chapter-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}.home-chapter-list a{padding-inline:3px;gap:4px;font-size:13px}.home-chapter-heading .eyebrow{flex-basis:100%}}

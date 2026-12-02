@@ -110,6 +110,11 @@ function phraseCard(phrase, index, withSource = false) {
 function renderHome() {
   document.title = 'Road Talk — あの街に、まだ話の続きがある。';
   const highlights = publishedCountries;
+  const chapterShortcuts = publishedCountries
+    .map(country => ({country, opening: publishedEpisodes.find(ep => ep.countryId === country.id)}))
+    .sort((a, b) => a.country.chapter - b.country.chapter)
+    .map(({country, opening}) => `<li><a href="${routeFor(opening)}"><span class="chapter-shortcut-number" aria-hidden="true">${pad(country.chapter)}</span><span>${escape(country.name)}編</span><span class="sr-only"> 第1話を読む</span>${icon('chevron')}</a></li>`)
+    .join('');
   const newChapters = ['we', 'ee', 'us'].map(id => countryById.get(id)).filter(country => country && publishedIn(country.id));
   const episode = firstEpisode;
   const newestCountry = countryFor(latestEpisode);
@@ -129,9 +134,13 @@ function renderHome() {
         <a class="poster-frame poster-in" href="#/read/in-01"><img src="./assets/noir-india/in-37-03.jpg" alt="" width="1000" height="667"><span class="poster-label"><b>04</b><span>インド</span></span></a>
       </div>
       <div class="poster-title"><p>漫画で旅する / A GRAPHIC JOURNEY</p><h1 id="home-title">ヒーロー、ひとり旅。</h1></div>
-      <div class="poster-footer"><p>あの街に、まだ話の続きがある。</p><div class="button-row"><a class="button poster-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><a class="hero-chapters" href="#/explore">章を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></a></div></div>
+      <div class="poster-footer"><p>あの街に、まだ話の続きがある。</p><div class="button-row"><a class="button poster-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><button type="button" class="hero-chapters" data-home-chapters>各編を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></button></div></div>
     </section>
     <div class="introduction-line release-line"><span class="release-label">PUBLICATION LOG</span><strong>${publishedSummary}</strong><a class="text-link" href="${routeFor(latestEpisode)}">${escape(newestCountry.name)}編の${newestComplete ? '最終話' : '最新話'} <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
+    <nav class="home-chapter-index" aria-labelledby="home-chapter-title">
+      <div class="home-chapter-heading"><span class="eyebrow" lang="en">CHAPTER INDEX</span><h2 id="home-chapter-title" tabindex="-1">各編を読む</h2><p>どの編も第1話から読めます。</p></div>
+      <ol class="home-chapter-list" role="list">${chapterShortcuts}</ol>
+    </nav>
     ${newChapters.length ? `<section class="section-space" aria-labelledby="new-arcs-title"><div class="section-heading"><div><span class="eyebrow">CHAPTERS 13–15 / NEW STORIES</span><h2 id="new-arcs-title">三つの旅へ。</h2></div></div><div class="country-grid">${newChapters.map(country => `<article class="country-card"><span class="eyebrow">${escape(country.name)}編 / ${completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話' : publishedIn(country.id) + '話公開中'}</span><h3>${escape(country.title)}</h3><p>${escape(country.mood)}</p><div class="button-row"><a class="text-link" href="${routeFor(publishedEpisodes.find(episode => episode.countryId === country.id))}" aria-label="${escape(country.name)}編を第1話から読む">第1話から読む</a><a class="text-link" href="${chapterUrl(country.id, 'published')}" aria-label="${escape(country.name)}編の目次">目次</a></div></article>`).join('')}</div></section>` : ''}
     <section class="cambodia-feature nepal-feature" aria-labelledby="nepal-feature-title">
     <a class="cambodia-feature-cover" href="#/read/np-01" aria-label="ネパール編 第1話を読む"><img src="./assets/noir-nepal/arc-cover.jpg" alt="雨の谷道で、レンと少年が並んで歩く。" width="1000" height="1500" loading="lazy"></a>
@@ -382,6 +391,12 @@ function syncExploreUrl() {
 main.addEventListener('click', event => {
   const button = event.target.closest('button');
   if (!button) return;
+  if (button.hasAttribute('data-home-chapters')) {
+    const heading = document.getElementById('home-chapter-title');
+    heading?.focus({preventScroll: true});
+    heading?.scrollIntoView({block: 'start', behavior: 'instant'});
+    return;
+  }
   if (button.dataset.savePhrase) {
     const id = button.dataset.savePhrase;
     const result = store.togglePhrase(id);

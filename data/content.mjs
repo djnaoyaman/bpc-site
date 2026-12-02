@@ -1,3 +1,6 @@
+import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=three-ways-v1';
+import {cl,clDialogue,clPhrases} from './road-cl.mjs?v=three-ways-v1';
+import {nz,nzDialogue,nzPhrases} from './road-nz.mjs?v=three-ways-v1';
 import {za,zaDialogue,zaPhrases} from './road-za.mjs?v=three-crossings-v1';
 import {mg,mgDialogue,mgPhrases} from './road-mg.mjs?v=three-crossings-v1';
 import {br,brDialogue,brPhrases} from './road-br.mjs?v=three-crossings-v1';
@@ -59,7 +62,10 @@ export const countries = [
   {"id": "zf", "name": "ザンビア・ジンバブエ", "chapter": 18, "title": "一枚では見えない滝", "places": ["リビングストン", "ヴィクトリアフォールズ"], "mood": "「一日で全部見える」。レンは広告に名前を貸す前に、同じ滝を両岸から歩いて確かめる。", "quest": "二つの岸から見える滝と、歩いてわかる距離を確かめる。", "color": "#626687"},
   {"id": "za", "name": "南アフリカ", "chapter": 19, "title": "帰れない住所", "places": ["ケープタウン・第六地区"], "mood": "旧住所を書いた封筒を持つナディアは、道を知っている。レンは、兄妹がどこで再会できるのかを知ろうとする。", "quest": "旧住所を手放さず、兄に今の家の戸口を伝える。", "color": "#835e53"},
   {"id": "mg", "name": "マダガスカル", "chapter": 20, "title": "木が道を隠す", "places": ["モロンダバ", "バオバブの並木道"], "mood": "夕景を追ったレンは、伝言を届けないまま雨に降られる。引き返した先で、今度は自分が待つことになる。", "quest": "観光地図の端から、苗を育てる人たちの暮らしをたどる。", "color": "#9d7049"},
-  {"id": "br", "name": "ブラジル", "chapter": 21, "title": "輪の外で待つ", "places": ["サルヴァドール・ペロウリーニョ"], "mood": "カポエイラの輪の外で、動きが止まる瞬間を見た。輪に入ったレンが見落とすのは、向かいにいる人の合図だった。", "quest": "サルヴァドールで、人がカポエイラの輪に入り直せる距離を知る。", "color": "#796652"}
+  {"id": "br", "name": "ブラジル", "chapter": 21, "title": "輪の外で待つ", "places": ["サルヴァドール・ペロウリーニョ"], "mood": "カポエイラの輪の外で、動きが止まる瞬間を見た。輪に入ったレンが見落とすのは、向かいにいる人の合図だった。", "quest": "サルヴァドールで、人がカポエイラの輪に入り直せる距離を知る。", "color": "#796652"},
+  {"id": "ar", "name": "アルゼンチン", "chapter": 22, "title": "走る文字をつかまえろ", "places": ["ブエノスアイレス・ラ・ボカ"], "mood": "止まって読める看板が、歩くと読めない。ラ・ボカの看板職人ピラールとレンは、開店までに、歩く人が店の存在に気づく一枚を仕上げる。", "quest": "歩く人の目に届く看板を、ラ・ボカの通りで試す。", "color": "#866146"},
+  {"id": "cl", "name": "チリ", "chapter": 23, "title": "坂の上に港がある", "places": ["バルパライソ"], "mood": "地図で隣にある札が、実は頭上の路地にある。地元の案内人カミラとレンは、港町の高低差を味方につけて徒歩競技に挑む。", "quest": "港と丘の間を歩き、平面の地図にない高低差を読む。", "color": "#557674"},
+  {"id": "nz", "name": "ニュージーランド", "chapter": 24, "title": "星が消えた地図", "places": ["テカポ湖"], "mood": "湖畔の雲間に、小さな十字が現れる。南十字星だと思ったレンは、エヴァと二つの十字を見比べ、本当に見えたものを確かめる。", "quest": "テカポ湖の暗い空で、似た星の並びの違いを見つける。", "color": "#565f7b"}
 ];
 
 export const filters = {
@@ -86,7 +92,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -103,7 +109,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -1076,6 +1082,264 @@ const chapterPlans = {
     "最初は輪の真ん中しか見えなかったレンが、今は輪の外から、入る人と出る人の両方を見る。",
     "最初は輪の真ん中しか見えなかったレンが、今は輪の外から、入る人と出る人の両方を見る。"
   ]
+],
+  ar: [
+  [
+    null,
+    "坂ではなく、色の通り",
+    "ブエノスアイレス・ラ・ボカ",
+    "レンはラ・ボカの色に目を奪われ、開店準備中の店で看板職人と出会う。",
+    "レンはラ・ボカの色に目を奪われ、開店準備中の店で看板職人と出会う。"
+  ],
+  [
+    null,
+    "止まったままでは",
+    "ブエノスアイレス・ラ・ボカ",
+    "立ち止まった写真と、歩きながら見たときとでは看板が違って見える。",
+    "立ち止まった写真と、歩きながら見たときとでは看板が違って見える。"
+  ],
+  [
+    null,
+    "目の端の渦",
+    "ブエノスアイレス・ラ・ボカ",
+    "目に飛び込んできたのは、店の名前ではなく看板の渦だった。",
+    "目に飛び込んできたのは、店の名前ではなく看板の渦だった。"
+  ],
+  [
+    null,
+    "大きくすれば",
+    "ブエノスアイレス・ラ・ボカ",
+    "試し板を大きくした。それでも近づく方向によって隠れてしまう。",
+    "試し板を大きくした。それでも近づく方向によって隠れてしまう。"
+  ],
+  [
+    null,
+    "名前はあとで",
+    "ブエノスアイレス・ラ・ボカ",
+    "名前だけを大きくする案に、ピラールはもう一度試す時間を求める。",
+    "名前だけを大きくする案に、ピラールはもう一度試す時間を求める。"
+  ],
+  [
+    null,
+    "川まで歩こう",
+    "ブエノスアイレス・ブエルタ・デ・ロチャ",
+    "リアチュエロ川沿いで、ピラールはレンに、停まった車を歩きながら見てもらう。",
+    "リアチュエロ川沿いで、ピラールはレンに、停まった車を歩きながら見てもらう。"
+  ],
+  [
+    null,
+    "先に見えるもの",
+    "ブエノスアイレス・ラ・ボカ",
+    "斜めからでも見える外側の形を試す。最後の一晩をどう使うか、三人で決める。",
+    "斜めからでも見える外側の形を試す。最後の一晩をどう使うか、三人で決める。"
+  ],
+  [
+    null,
+    "店主に歩かせる",
+    "ブエノスアイレス・ラ・ボカ",
+    "お客の代わりに歩くのは、今度は店主。レンは声をかけずに見ている。",
+    "お客の代わりに歩くのは、今度は店主。レンは声をかけずに見ている。"
+  ],
+  [
+    null,
+    "その線は消さない",
+    "ブエノスアイレス・ラ・ボカ",
+    "店主が求める余白と、職人が残したい赤い曲線。ピラールはどちらか一つにはしない。",
+    "店主が求める余白と、職人が残したい赤い曲線。ピラールはどちらか一つにはしない。"
+  ],
+  [
+    null,
+    "夜のうちの一筆",
+    "ブエノスアイレス・ラ・ボカ",
+    "翌朝までに間に合うよう、仕上げる人と、店開けを支える人に分かれる。",
+    "翌朝までに間に合うよう、仕上げる人と、店開けを支える人に分かれる。"
+  ],
+  [
+    null,
+    "そのまま入ってくる",
+    "ブエノスアイレス・ラ・ボカ",
+    "開店。通りかかった人は看板に気づき、通り過ぎる前に戸口へ向きを変えた。",
+    "開店。通りかかった人は看板に気づき、通り過ぎる前に戸口へ向きを変えた。"
+  ],
+  [
+    null,
+    "街は足を止めない",
+    "ブエノスアイレス・ラ・ボカ",
+    "レンは別れ際、初日の看板から受け取った赤い尾を、別の街へ持っていく。",
+    "レンは別れ際、初日の看板から受け取った赤い尾を、別の街へ持っていく。"
+  ]
+],
+  cl: [
+  [
+    null,
+    "港の鐘まで",
+    "バルパライソ・コンセプシオンの丘",
+    "太平洋の港と急斜面の街で、カミラがレンを徒歩競技に誘う。",
+    "太平洋の港と急斜面の街で、カミラがレンを徒歩競技に誘う。"
+  ],
+  [
+    null,
+    "紙の最短",
+    "バルパライソ・コンセプシオンの丘",
+    "レンは地図でいちばん短く見える線を選ぶ。",
+    "レンは地図でいちばん短く見える線を選ぶ。"
+  ],
+  [
+    null,
+    "頭の上の札",
+    "バルパライソ・コンセプシオンの丘",
+    "地図で隣の青い札は、実はレンの頭上にあった。",
+    "地図で隣の青い札は、実はレンの頭上にあった。"
+  ],
+  [
+    null,
+    "置いてきた時間",
+    "バルパライソ・コンセプシオンの丘",
+    "引き返す時間は戻らない。カミラがまず足取りを読む。",
+    "引き返す時間は戻らない。カミラがまず足取りを読む。"
+  ],
+  [
+    null,
+    "先に息をつく",
+    "バルパライソ・コンセプシオンの丘",
+    "鐘までの時間を気にしながら、レンは遠回りの歩きやすさを知る。",
+    "鐘までの時間を気にしながら、レンは遠回りの歩きやすさを知る。"
+  ],
+  [
+    null,
+    "青は一枚",
+    "バルパライソ・コンセプシオンの丘",
+    "青い札を手にすると、レンは道の長さを違うものさしで考え始める。",
+    "青い札を手にすると、レンは道の長さを違うものさしで考え始める。"
+  ],
+  [
+    null,
+    "カミラの線",
+    "バルパライソ・コンセプシオンの丘",
+    "残る二枚を取る順番を、カミラが決める。",
+    "残る二枚を取る順番を、カミラが決める。"
+  ],
+  [
+    null,
+    "黄色の陰",
+    "バルパライソ・コンセプシオンの丘",
+    "斜面の影が札を隠す。地図の外にある目印を二人が拾う。",
+    "斜面の影が札を隠す。地図の外にある目印を二人が拾う。"
+  ],
+  [
+    null,
+    "赤い札の階段",
+    "バルパライソ・コンセプシオンの丘",
+    "最後の札は短い階段の先。レンは先へ急ぐよりも歩幅を合わせる。",
+    "最後の札は短い階段の先。レンは先へ急ぐよりも歩幅を合わせる。"
+  ],
+  [
+    null,
+    "帰りの長さ",
+    "バルパライソ・コンセプシオンの丘",
+    "港は見えるが、真下へ落ちる道はない。カミラが帰りの角を選ぶ。",
+    "港は見えるが、真下へ落ちる道はない。カミラが帰りの角を選ぶ。"
+  ],
+  [
+    null,
+    "鐘のひと振り",
+    "バルパライソ・コンセプシオンの丘",
+    "広場の鐘が動く。最後の歩幅が結果を決める。",
+    "広場の鐘が動く。最後の歩幅が結果を決める。"
+  ],
+  [
+    null,
+    "上から見えるもの",
+    "バルパライソ・コンセプシオンの丘",
+    "順位表とは別に、カミラは翌年につながる道を示す。",
+    "順位表とは別に、カミラは翌年につながる道を示す。"
+  ]
+],
+  nz: [
+  [
+    null,
+    "湖が空を受け止める",
+    "ニュージーランド・テカポ湖",
+    "レンがテカポ湖へ到着し、閉店前のパン屋でエヴァに会う。",
+    "レンがテカポ湖へ到着し、閉店前のパン屋でエヴァに会う。"
+  ],
+  [
+    null,
+    "明日の先生",
+    "ニュージーランド・テカポ湖",
+    "明晩の星空会を任されたエヴァは、借り物の説明ではなく自分が見た空を話したい。",
+    "明晩の星空会を任されたエヴァは、借り物の説明ではなく自分が見た空を話したい。"
+  ],
+  [
+    null,
+    "ここに載っていない",
+    "ニュージーランド・テカポ湖",
+    "レンが北半球で描き慣れた古いノートには、今夜の空がない。",
+    "レンが北半球で描き慣れた古いノートには、今夜の空がない。"
+  ],
+  [
+    null,
+    "十字を見つけた",
+    "ニュージーランド・テカポ湖",
+    "雲間の形を見て、レンは早々に南十字星だと決める。",
+    "雲間の形を見て、レンは早々に南十字星だと決める。"
+  ],
+  [
+    null,
+    "似た形がある",
+    "ニュージーランド・テカポ湖",
+    "エヴァは似て見える形を示し、何が見えれば確かめられるかを相談する。",
+    "エヴァは似て見える形を示し、何が見えれば確かめられるかを相談する。"
+  ],
+  [
+    null,
+    "先に片づける灯り",
+    "ニュージーランド・テカポ湖",
+    "見えないまま断言しないため、エヴァは観察の場を整える。",
+    "見えないまま断言しないため、エヴァは観察の場を整える。"
+  ],
+  [
+    null,
+    "同じ空、違う返事",
+    "ニュージーランド・テカポ湖",
+    "一つの形を見たとき、二人が別々に答える。",
+    "一つの形を見たとき、二人が別々に答える。"
+  ],
+  [
+    null,
+    "もう一つ隣",
+    "ニュージーランド・テカポ湖",
+    "雲はほとんど閉じるが、二つ目の目印が姿を現す。",
+    "雲はほとんど閉じるが、二つ目の目印が姿を現す。"
+  ],
+  [
+    null,
+    "見えた、とだけ書く",
+    "ニュージーランド・テカポ湖",
+    "記憶が混ざる前に、エヴァは二人が別々に確かめた範囲を留める。",
+    "記憶が混ざる前に、エヴァは二人が別々に確かめた範囲を留める。"
+  ],
+  [
+    null,
+    "話すのは私",
+    "ニュージーランド・テカポ湖",
+    "翌日の夕方、エヴァは誰かの答えを借りずに、自分で説明する準備をする。",
+    "翌日の夕方、エヴァは誰かの答えを借りずに、自分で説明する準備をする。"
+  ],
+  [
+    null,
+    "曇りでも開く会",
+    "ニュージーランド・テカポ湖",
+    "星が再び雲に隠れても、エヴァは「見えなかった」を自分の言葉で話す。",
+    "星が再び雲に隠れても、エヴァは「見えなかった」を自分の言葉で話す。"
+  ],
+  [
+    null,
+    "地図の空欄",
+    "ニュージーランド・テカポ湖",
+    "レンは地図を完成させず、見分けられた夜と見えなかった余白を残す。",
+    "レンは地図を完成させず、見分けられた夜と見えなかった余白を残す。"
+  ]
 ]
 };
 
@@ -1173,7 +1437,10 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(zf[id]?.episode || {}),
     ...(za[id]?.episode || {}),
     ...(mg[id]?.episode || {}),
-    ...(br[id]?.episode || {})
+    ...(br[id]?.episode || {}),
+    ...(ar[id]?.episode || {}),
+    ...(cl[id]?.episode || {}),
+    ...(nz[id]?.episode || {})
   };
 })).map(episode => {
   const art = noirArt[episode.id];

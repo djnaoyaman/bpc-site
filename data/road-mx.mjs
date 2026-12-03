@@ -652,7 +652,7 @@ export const mx={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-mx/mx-03-panel-04.jpg",
+          "src": "./assets/noir-mx/mx-03-panel-04.jpg?v=noir-face-v1",
           "alt": "アーケードを抜ける二人。リナが片方の袋を取る",
           "caption": "片方は自分たちの朝食ではない。",
           "width": 1000,
@@ -1820,7 +1820,7 @@ export const mx={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-mx/mx-07-panel-06.jpg",
+          "src": "./assets/noir-mx/mx-07-panel-06.jpg?v=noir-face-v1",
           "alt": "暖かい陽の差す卓上にレンが腕時計を置く。リナは向かいに座る",
           "caption": "腕時計を外しても、失った朝は戻らなかった。",
           "width": 1000,
@@ -3231,7 +3231,7 @@ export const mx={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-mx/mx-12-panel-03.jpg",
+          "src": "./assets/noir-mx/mx-12-panel-03.jpg?v=noir-face-v1",
           "alt": "人の流れを背にしたリナの顔に陽が当たり、残る片側は影",
           "caption": "先に聞いてほしかった。リナが言ったのはそれだった。",
           "width": 1000,

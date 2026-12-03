@@ -7,7 +7,7 @@ const nepalEditions = {
     "panels": [
       {
         "alt": "朝のルクラ。段々に並ぶ石造りの宿や家の向こうを、雲が低く流れる。",
-        "caption": "一日目、ルクラ。ホイアンでミシンを届けたあと、地図にひとつだけ丸をつけた。エベレストを、自分の目で見たかった。"
+        "caption": "一日目、ルクラ。ホイアンでミシンを届けたあと、地図にひとつだけ丸をつけた。エベレストを、自分の目で見たかった。ハルには、山の写真を一枚送ると言ってきた。"
       },
       {
         "alt": "石段の途中で、レンが紙の地図を見ながら少年テンジンに声をかける。",
@@ -332,8 +332,8 @@ const nepalEditions = {
         "caption": "五日目の朝。テンジンは白いページを開いていた。窓の外は昨日のままだった。"
       },
       {
-        "alt": "静かな宿の内側から、窓の向こうの雲に沈む町を見下ろす。",
-        "caption": "もう一晩。そう決めたあと、レンはまだ冷たい靴に手を伸ばさなかった。"
+        "alt": "雲に沈むナムチェを背に、赤紫の四角いバイザーをつけた写真売りが、晴れた山を描いた白い台紙を差し出す。",
+        "caption": "宿に来た写真売りは、窓の外を一度も見ずに、晴れたエベレストの絵はがきを押し出した。これなら、山が見えたと言って帰れる。レンは財布を出しかけて、台紙をそっと押し返した。"
       }
     ],
     "dialogue": [
@@ -941,7 +941,7 @@ const nepalEditions = {
       },
       {
         "alt": "薄暗い室内で、窓の冷たい光がレンの顔の片側に落ちる。",
-        "caption": "レンは、来た道を家で誰かに話すところまで考えた。言い出すなら、どんな一言になるだろう。"
+        "caption": "明日も雲が切れなければ、ハルには「見えなかった」の一行しか送れない。ナムチェであの台紙を買っていれば、今ごろ荷物の底にあった。"
       },
       {
         "alt": "レンが掌を広げ、テンジンの横には閉じた黄褐色のスケッチ帳が置かれている。",
@@ -1043,7 +1043,7 @@ const nepalEditions = {
       },
       {
         "alt": "レンが息を止めたように山を見上げている。背後ではテンジンが手袋を直す。",
-        "caption": ""
+        "caption": "カメラは鞄の中にあった。取り出すあいだに雲が戻るかもしれない。レンは山から目をそらさなかった。ハルには、写真じゃなく、見えたことを自分の言葉で書こう。"
       },
       {
         "alt": "テンジンが小さなスケッチ帳に、白い尾根とその奥の頂を鉛筆で描く。",
@@ -1149,7 +1149,7 @@ const nepalEditions = {
       },
       {
         "alt": "パサンが来た方へ体を向ける。テンジンが手袋を引き上げ、レンが立ち上がる。",
-        "caption": ""
+        "caption": "今朝は頂が見えて、ここでは氷河が見える。次に行くイスタンブールでも、一つの岸から見ただけで分かった気になりたくなかった。"
       },
       {
         "alt": "氷河の光を映したレンの横顔。山頂は画面にはない。",
@@ -1244,7 +1244,7 @@ export const nepal = Object.fromEntries(Object.entries(nepalEditions).map(([id,e
     personIds,situationIds,goalIds:[],phraseIds:phrases.map(p=>p.id),fictionNote:e.fictionNote,
     ...(n===12?{arcEnd:true}:{}),source:{label:'ネパール観光局：エベレスト・ベースキャンプ方面',url:'https://ntb.gov.np/everest-base-camp'},
     storyEvidence:{status:'source-grounded-fiction',sourceIds:[],confirmedFacts:['実在の地名および風景を参照'],dramatization:['作者の記憶をもとに、登場人物・会話・旅程を創作。'],sources:e.sources},
-    panels:e.panels.map(({alt,caption},i)=>({alt,caption,src:'./assets/noir-nepal/'+id+'-panel-'+String(i+1).padStart(2,'0')+'.jpg',width:1000,height:667,layout:i===0||i===e.panels.length-1?'wide':'standard'}))
+    panels:e.panels.map(({alt,caption},i)=>({alt,caption,src:'./assets/noir-nepal/'+id+'-panel-'+String(i+1).padStart(2,'0')+(id==='np-04'&&i===5?'-portrait-v1':'')+'.jpg',width:1000,height:667,layout:i===0||i===e.panels.length-1?'wide':'standard'}))
   };return [id,{episode,dialogue,phrases}];
 }));
 export const nepalPhrases=Object.values(nepal).flatMap(e=>e.phrases);

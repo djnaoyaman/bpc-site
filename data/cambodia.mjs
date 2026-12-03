@@ -34,17 +34,17 @@ export const cambodia = {
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-cambodia/kh-25-03.jpg",
-          "alt": "片目を光で切り取られたリライトの手に、真鍮の頭がついた黒い鉛筆。",
+          "src": "./assets/noir-cambodia/kh-25-03-rewrite-v1.jpg",
+          "alt": "銀髪の一房が斜めに走る。片目に映写光を受けたリライトの手には、真鍮の頭がついた黒い鉛筆。",
           "caption": "",
           "width": 1000,
           "height": 667,
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-cambodia/kh-25-04.jpg",
-          "alt": "白い欄の上で、リライトの黒い鉛筆が止まる。",
-          "caption": "余白には、まだ何も書かれていない。",
+          "src": "./assets/noir-cambodia/kh-25-04-rewrite-v1.jpg",
+          "alt": "空白の名義欄に、リライトが黒い鉛筆を横たえる。",
+          "caption": "鉛筆が、名前の入る場所を横切った。",
           "width": 1000,
           "height": 1000,
           "layout": "standard"
@@ -347,7 +347,7 @@ export const cambodia = {
         {
           "src": "./assets/noir-cambodia/kh-26-07.jpg",
           "alt": "別の車の窓に田畑が映る。レンは黒い鞄を膝に置いている。",
-          "caption": "車窓の田畑が流れていく。バッタンバンまで行けば、切られる前の映像が残っている。昨夜は、幕の名前しか見ていなかった。",
+          "caption": "バッタンバンに、切られる前の映像が残っている。もう一度、人に見せるなら、映っている人が何を許したのか、本人に聞かなくちゃいけない。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1657,7 +1657,7 @@ export const cambodia = {
         {
           "src": "./assets/noir-cambodia/kh-31-01.jpg",
           "alt": "上映会場の窓から光が消え、雨の中に濡れた中庭が取り残される。",
-          "caption": "上映が止まると、雨音だけが戻ってきた。",
+          "caption": "上映は取りやめになった。軒を打つ雨の音が、やけに大きい。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1679,9 +1679,9 @@ export const cambodia = {
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-cambodia/kh-31-04.jpg",
-          "alt": "反対側に立つリライトの片目に四角い光が当たる。",
-          "caption": "リライトは口をはさまなかった。",
+          "src": "./assets/noir-cambodia/kh-31-04-rewrite-v1.jpg",
+          "alt": "雨を背にしたリライトが、小さな黒いケースを開く。中は空で、脇に鉛筆がある。",
+          "caption": "リライトが空のケースを開いた。差し出せと言われた気がした。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

@@ -1,3 +1,4 @@
+import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-01';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1';
 import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1';
 import {createStore} from './lib/storage.mjs';
@@ -315,7 +316,8 @@ function speak(speaker, lineId) {
     return;
   }
   try {
-    const url = new URL(`./assets/voice-v1/${encodeURIComponent(lineId)}.mp3`, import.meta.url);
+    const voiceDirectory = speaker === 'レン' && renKebin.has(lineId) ? 'voice-ren-kebin-v1' : 'voice-v1';
+    const url = new URL(`./assets/${voiceDirectory}/${encodeURIComponent(lineId)}.mp3`, import.meta.url);
     if (speaker === 'レン') url.searchParams.set('v','ren-young-v1');
     if (lineId.startsWith('sg02-guide-')) url.searchParams.set('v','guide-female-v2');
     if (lineId.startsWith('th-')) url.searchParams.set('v','thai-cast-v1');

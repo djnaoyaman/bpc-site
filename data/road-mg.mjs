@@ -598,7 +598,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-03-panel-04.jpg",
           "alt": "小屋の外でトヴォが後輪を持ち上げている。",
-          "caption": "レンには、まだ間に合うように見えた。",
+          "caption": "小屋の前にトヴォがいた。ひと言かける時間はいくらでもあると、そのときは思っていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1393,7 +1393,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-06-panel-04.jpg",
           "alt": "レンが立ったまま宿の鍵を手のひらに返す。",
-          "caption": "宿へ帰る理由は、いくつもあった。",
+          "caption": "宿の鍵は手の中にあった。ここで帰れば、トヴォには何も伝えられないままだ。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1650,7 +1650,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-07-panel-03.jpg",
           "alt": "ヴォラが軒の端で小さな葉を見る。",
-          "caption": "ヴォラも、レンを待ってばかりいたわけではない。",
+          "caption": "ヴォラは空ではなく、雨を受けた小さな葉を見ていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2999,7 +2999,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-12-panel-06.jpg",
           "alt": "レンが手帳を閉じてから、町に戻る。",
-          "caption": "名所の丸印のそばに、待ち合わせの時刻がひとつ。次の町では、地図に丸をつけなかった方にも歩いてみる。",
+          "caption": "名所の丸印のそばに、今度は人と会う場所を書いた。次の町でも、丸印の外を歩いてみよう。まずは明日の八時、作業台の前。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

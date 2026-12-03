@@ -49,7 +49,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-01-panel-01.jpg",
           "alt": "開きかけた屋台と朝の通り",
-          "caption": "焼きたての匂いで足が止まる。店の奥から年上の料理人の声がした。",
+          "caption": "サン＝ルイでは、仕事が終わると通りに椅子を出すと聞いた。モンバサでは、焼きたての匂いに足が止まった。店の奥から年上の料理人の声がした。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1685,7 +1685,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-07-panel-03.jpg",
           "alt": "入口から通りを見渡すレン",
-          "caption": "日暮れまでに来られるはずだと、僕はまだ地図の印を信じていた。",
+          "caption": "中庭を使えるのは日暮れまで。ファリダは、仕事が終わる時刻は毎日同じじゃないと言っていた。それでも僕は、地図の印のほうを信じた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2241,7 +2241,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-09-panel-05-folio.jpg",
           "alt": "ムワナイディが中庭の戸口から通りを見る。地図売りの前を、仕事帰りの人たちが通り過ぎる。",
-          "caption": "〈時刻押し〉が地図を畳んだ。通る時刻は合っていた。ただ、みんな店とは逆の方へ急いでいた。",
+          "caption": "〈時刻押し〉が地図を畳んだ。印の時刻どおり、人は通った。店の前を、帰り道の方へ。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2511,7 +2511,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-10-panel-05.jpg",
           "alt": "明るい通りの軒下に空の腰掛け",
-          "caption": "まっすぐ帰る道に、立ち話を止める空きがあった。",
+          "caption": "僕は座る場所を探していた。帰り道で足を止められる場所を知っていたのは、ファリダだった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2765,7 +2765,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-11-panel-03.jpg",
           "alt": "借り手と貸し手が最後に椅子を重ねる",
-          "caption": "一晩は借りられた。来月も、とは言わずに礼を言う。",
+          "caption": "月ぎめなら、来月も同じ場所で開けた。ムワナイディは、一晩ぶんの礼だけを言った。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

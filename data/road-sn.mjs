@@ -2446,7 +2446,7 @@ export const sn={
         {
           "src": "./assets/noir-sn/sn-10-panel-01.jpg",
           "alt": "アワが折った紹介文を、レンはもう一度広げる。",
-          "caption": "僕の名前がいちばん上にあった。",
+          "caption": "紹介文のいちばん上に、僕の名前があった。そのままなら、幕が開くときに客の前で話せた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

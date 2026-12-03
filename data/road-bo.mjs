@@ -80,7 +80,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-01-panel-05.jpg",
           "alt": "予定表の空いている一日をレンの指が確かめる。",
-          "caption": "帰国の翌日には、工房を開ける。",
+          "caption": "予定どおり帰国できれば、その翌朝に工房を開ける。町を出る常連に、ハルと二人で直した時計を渡す。三人で会える最後の朝だった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -643,8 +643,8 @@ export const bo={
         },
         {
           "src": "./assets/noir-bo/bo-03-panel-05.jpg",
-          "alt": "ルシアの手元に、小さな真鍮の鍵と湯飲み。",
-          "caption": "食べ終わってから、ルシアが鍵をコップのそばに置いた。",
+          "alt": "ルシアの手元に、小さな真鍮の鍵と水の入ったグラス。",
+          "caption": "食べ終わると、ルシアは鍵をグラスのそばに置いていた。町に着いたら、誰かが壊れた物を一つ持ってくる。その一つを、今度は自分の作業台で受け取りたいと言った。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -932,7 +932,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-04-panel-05.jpg",
           "alt": "レンが仲介人に自分の分だけ現金を渡す手元。",
-          "caption": "いつもの便より、ずっと高かった。",
+          "caption": "いつもの便よりずっと高い。帰りに残しておいたお金を、そこで全部渡した。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -940,7 +940,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-04-panel-06.jpg",
           "alt": "レンが乾いた市街の人だまりに背を向け、領収書を折ってしまう。",
-          "caption": "レンは、残り一日の方を選んだ。",
+          "caption": "ハルに任せることもできた。でも、待っている人に、僕の手で時計を渡すと決めていた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1015,8 +1015,8 @@ export const bo={
         "episodeId": "bo-04",
         "panel": 5,
         "speaker": "マーチャント",
-        "en": "Tomorrow morning. Payment in advance.",
-        "ja": "明日の朝。支払いは先です。"
+        "en": "Three days from now, in the morning. You pay up front.",
+        "ja": "三日後の朝。前払いです。"
       },
       {
         "id": "bo-04-line-08",
@@ -1223,7 +1223,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-05-panel-06.jpg",
           "alt": "窓口の外でレンが、専用車の領収書を上着の中にしまう。",
-          "caption": "レンの財布には、もう一枚の紙だけがあった。",
+          "caption": "専用車の領収書はあった。けれど、窓口の空欄も、僕の飛行機に間に合うかどうかも、その紙では変わらなかった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1498,7 +1498,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-06-panel-05.jpg",
           "alt": "レンが開いた予定表画面を何も入力せず閉じる。",
-          "caption": "カレンダーは、まだ空白のまま。",
+          "caption": "リナと会う日は、空白のままでいい。ハルとの約束は、なぜそう思えないんだろう。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1747,7 +1747,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-07-panel-01.jpg",
           "alt": "レンの手元、スマホの画面が地図から連絡先に切り替わる。",
-          "caption": "地図の写真を閉じ、レンは一人の名前を探した。",
+          "caption": "前払いしてから一日。地図の写真を閉じ、レンは一人の名前を探した。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2052,7 +2052,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-08-panel-04.jpg",
           "alt": "レンが手帳の週末を指で押さえながら電話を聞く。",
-          "caption": "時計の針じゃなく、互いの暮らしを見ながら。",
+          "caption": "時計の針じゃなく、互いの暮らしを見ながら。なのに工房の時計のことは、ハルに相談もしていなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2068,7 +2068,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-08-panel-06.jpg",
           "alt": "レンが朝日の伸びる乾いた歩道を歩き出す。",
-          "caption": "レンは電話をしまい、それぞれの時刻へ戻った。",
+          "caption": "通りへ出てから、ハルに遅れるかもしれないとだけ送った。任せたいとは、まだ書けなかった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2351,7 +2351,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-09-panel-06.jpg",
           "alt": "夕方の案内所の外で、トマスとレンが話す。",
-          "caption": "今夜のことは、まだ誰にも分からない。",
+          "caption": "今夜のことは、まだ誰にも分からない。トマスに言えなかった「間に合う」を、自分にも言わずにいられるだろうか。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2629,7 +2629,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-10-panel-05.jpg",
           "alt": "ルシアの上着のポケットから真鍮の鍵が見える。",
-          "caption": "ルシアは、ポケットから鍵を出した。",
+          "caption": "ルシアが指をかけた真鍮の鍵が、ポケットからのぞいた。自分の町へ、自分の決めた日に帰る。工房の扉が開くとき、僕がいる必要はなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2898,7 +2898,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-11-panel-04.jpg",
           "alt": "レンが乾いた後部荷台から自分のタン色のザックを両手で取る。",
-          "caption": "レンは、自分のザックだけを降ろした。",
+          "caption": "迎えは確かに来た。今なら乗れる。金は戻らない。それでも、僕だけの迎えには乗らなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2913,8 +2913,8 @@ export const bo={
         },
         {
           "src": "./assets/noir-bo/bo-11-panel-06.jpg",
-          "alt": "レンがザックを足元に置き、乾いた乗り場の暗がりの列で待つ。",
-          "caption": "すぐには乗れなかった。それでも、もう別の迎えは買わない。",
+          "alt": "レンがザックを背負ったまま、乾いた乗り場の列で待つ。",
+          "caption": "待つあいだに、ハルに頼んだ。「僕を待たずに、時計は渡しておいて」。間に合うふりは、ここでやめた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -3159,7 +3159,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-12-panel-01.jpg",
           "alt": "日本の小さな修理工房。朝、レンが古い鍵を回す。",
-          "caption": "鍵は、前と同じところにつかえた。",
+          "caption": "鍵は、前と同じところにつかえた。僕が戻る前の朝、工房を開けたのはハル一人だった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -3167,7 +3167,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-12-panel-02.jpg",
           "alt": "作業服の大人ハルとレンが、工具の並ぶ作業台を前に話す。",
-          "caption": "ハルの机には、慣れた位置に工具が並んでいる。",
+          "caption": "時計は無事に渡った。その人はもう町を出た。失くしたのは時計じゃない。手渡して別れを言える朝だった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -3199,7 +3199,7 @@ export const bo={
         {
           "src": "./assets/noir-bo/bo-12-panel-06.jpg",
           "alt": "レンが肩の力を抜き、工房の暖色灯の下で電話する。",
-          "caption": "次の旅を、先に予約しなかった。",
+          "caption": "次の旅は、先に予約しなかった。数日後、ノラから便りが来た。「ロンドンでまず、一枚見てほしい絵がある」。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

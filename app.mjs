@@ -1,4 +1,4 @@
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-earliest-v1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-bolivia-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1';
@@ -432,6 +432,7 @@ function speak(speaker, lineId) {
     if (/^(sn|ke|zf)-/.test(lineId)) url.searchParams.set('v','three-coasts-v1');
     if (/^(we|ee|us)-/.test(lineId)) url.searchParams.set('v','trips-182-cast-v1');
     if (/^(mx|pe|bo)-/.test(lineId)) url.searchParams.set('v','americas-cast-v1');
+    if (lineId === 'bo-04-line-07') url.searchParams.set('v','folio-bo-merchant-v1');
     if (/^(tr|ma|eg)-/.test(lineId)) url.searchParams.set('v','three-arcs-cast-v1');
     const audio = new Audio(url.href);
     activeClip = audio;

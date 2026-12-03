@@ -941,7 +941,7 @@ const vietnamEditions = {
   "vn-10": {
     "title": "古い縫い目",
     "place": "ホイアン旧市街・架空の共同作業場",
-    "summary": "朝、リンは自分で残していた足踏み台に、ハノイから戻ったミシンを載せる。最初の一着を渡すころ、路地でレンは見覚えのある切り欠きに気づく。",
+    "summary": "朝、リンは自分で残していた足踏み台に、ハノイから戻ったミシンを載せる。最初の客に雨合羽の縫い目を見せるころ、路地でレンは見覚えのある切り欠きに気づく。",
     "panels": [
       {
         "alt": "中庭の朝、リンとレンが黒いミシンを、青い包み布から足踏み台に移している。",
@@ -956,15 +956,15 @@ const vietnamEditions = {
         "caption": "糸がほどけたところから、針を入れた。継ぎ目をずらせば、まだ閉じている縫い目までほどくことになる。"
       },
       {
-        "alt": "リンが直した雨合羽を客に渡す。少し離れたところでレンが見守る。",
-        "caption": "客は、リンの手から受け取った。レンは、挨拶以上のことを言わずにいた。"
+        "alt": "リンが雨合羽を両手で広げ、客に縫い目を見せる。少し離れたところでレンが見守る。",
+        "caption": "リンは直した縫い目を見せた。着て確かめるのは、翌朝だ。"
       },
       {
         "alt": "中庭の端でレンが顔を上げ、細い横道を横切る人影を見る。",
         "caption": "糸を切る小さな音が止んで、路地の足音が聞こえた。"
       },
       {
-        "alt": "路地へ消える人の手に、右端がV字に切り欠かれた無地の生成り色の切符入れが見える。",
+        "alt": "雨上がりの路地。青黒いコートの人物が、右端にV字の切り欠きがある生成り色の切符入れを指先でつまむ。顔は見えない。",
         "caption": "右端のＶ字。ハノイで受け取った切符入れにも、同じ形の切り欠きがあった。顔を見る前に、その手は角の向こうへ消えた。"
       }
     ],
@@ -1055,7 +1055,7 @@ const vietnamEditions = {
       },
       {
         "alt": "リンが、縫い直した灰青色の雨合羽を子どもに手渡す。",
-        "caption": "最初に来たのは、あの雨合羽の子だった。フードをかぶっても、もう袖口は引っかからない。"
+        "caption": "朝いちばんに来たのは、きのう縫い目を見に来た子だった。今度は袖を通して、それを着て帰る。"
       },
       {
         "alt": "修繕台の上で、客の手が代金を置く。リンが領収書にペンを走らせる。",
@@ -1071,7 +1071,7 @@ const vietnamEditions = {
       },
       {
         "alt": "レンの手に、右縁がV字に切り欠かれたクリーム色の切符入れがある。",
-        "caption": "行きの切符は、ちゃんと入っていた。帰りに必要だと言われたのは、旅の日付じゃなかった。"
+        "caption": "電話一本で済むと思っていた。名前を聞かれて、リンがさっき領収書に書いた字が浮かんだ。あれは、彼女が自分で渡した名前だ。"
       }
     ],
     "dialogue": [
@@ -1165,11 +1165,11 @@ const vietnamEditions = {
       },
       {
         "alt": "ダナンの架空の交通ターミナルで、レンが窓口から切符を受け取る。",
-        "caption": "ダナンに着いて、別の窓口に並んだ。次の町までの切符に、特別な封筒はいらなかった。"
+        "caption": "ダナンまで自分で出て、窓口に並んだ。僕の番が来て初めて、次の便に空きがあると分かった。"
       },
       {
         "alt": "光の差すターミナルの通路を、茶色いリュックを背負ったレンが歩いていく。",
-        "caption": "財布に切符をしまった。ミシンのぶんだけ、荷物は軽かった。"
+        "caption": "切符を財布にしまう。ミシンのぶんだけ、肩が軽かった。地図では、ずっと先の山に丸をつけた。エベレストを、自分の目で見たい。"
       },
       {
         "alt": "架空のターミナル脇の路地に立つ、青黒いコートの人物。顔の半分に、縁がV字に欠けた象牙色の仮面が見える。",
@@ -1260,7 +1260,7 @@ export const vietnam = Object.fromEntries(Object.entries(vietnamEditions).map(([
     category:n === 4 || n === 5 ? 'travel' : 'relationships',personIds,situationIds,goalIds:[],
     phraseIds:phrases.map(p=>p.id),fictionNote:e.fictionNote,
     storyEvidence:{status:'source-grounded-fiction',sourceIds:[],confirmedFacts:['実在の街・景観の参考'],dramatization:['登場人物・修理・取引・会話は創作。'],sources:e.sources},
-    panels:e.panels.map(({alt,caption},i)=>({alt,caption,src:'./assets/noir-vietnam/'+id+'-panel-'+String(i+1).padStart(2,'0')+'.jpg',width:1000,height:667,layout:i===0||i===e.panels.length-1?'wide':'standard'}))
+    panels:e.panels.map(({alt,caption},i)=>({alt,caption,src:'./assets/noir-vietnam/'+id+'-panel-'+String(i+1).padStart(2,'0')+(['vn-10','vn-12'].includes(id)&&i===5?'-notch-v1':'')+'.jpg',width:1000,height:667,layout:i===0||i===e.panels.length-1?'wide':'standard'}))
   };
   return [id,{episode,dialogue,phrases}];
 }));

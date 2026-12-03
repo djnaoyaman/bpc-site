@@ -542,8 +542,8 @@ const indiaEditions = {
         "caption": "ナイナは看板でなく、日陰の切れ目を目印に曲がった。"
       },
       {
-        "alt": "舞台の縁に赤いケースがある。白い縦線が一本。その向こうにスイッチが立つ。",
-        "caption": "赤いケースの白い線だけが、影に入ってもよく見えた。"
+        "alt": "白い縦線が入った赤いケースのふたに、黒いボブのスイッチが二本の指を置く。",
+        "caption": "赤いケースには白い線が一本。女は僕らを見るなり、その真上に指を二本置いた。"
       },
       {
         "alt": "中庭の薄い光の中で、スイッチがナイナの目を見て答える。レンは端で話を聞く。",
@@ -551,7 +551,7 @@ const indiaEditions = {
       },
       {
         "alt": "小さなケースの上に、ナイナが電源を切った録音機を置く。",
-        "caption": "ナイナは録音機を出した。電源は入れなかった。"
+        "caption": "ナイナは直った録音機を出した。手のひらに載るその小ささが、あの赤いケースを見たあとでは急に心細かった。"
       },
       {
         "alt": "中庭を横切る長い影。左にレン、右に赤いケースを置いたスイッチが立つ。",
@@ -648,12 +648,12 @@ const indiaEditions = {
         "caption": "ケースより先に、紙が出てきた。"
       },
       {
-        "alt": "黄土色のベストのスイッチが、石の台を越えて紙を差し出す。",
+        "alt": "黄土色のベストのスイッチが、演奏順のいちばん上の空欄を二本の指で押さえ、ナイナに紙を差し出す。",
         "caption": ""
       },
       {
         "alt": "ナイナが差し出された紙の手前で手のひらを開く。レンは後ろにいる。",
-        "caption": "答えを出す前に、話を聞く相手がいた。"
+        "caption": "一人目の名前なら、僕にも書けると思った。デリー行きを見送って、ここまで来た。最初の音を逃したくなかった。"
       },
       {
         "alt": "ナイナの手に折った紙、レンの手には藍の布を結んだ小さなケース。",
@@ -661,7 +661,7 @@ const indiaEditions = {
       },
       {
         "alt": "城塞の階段を、ナイナとレンが並んで下りていく。",
-        "caption": "順番を紙に書けば、機材は借りられる。でも、最初に音を鳴らす人には、誰もまだ聞いていなかった。"
+        "caption": "城塞の階段を下りても、あの二本の指が目に残った。"
       }
     ],
     "dialogue": [
@@ -1376,7 +1376,7 @@ export const indiaNext = Object.fromEntries(Object.entries(indiaEditions).map(([
     title:e.title,place:e.place,summary:e.summary,travelerMoment:e.summary,status:'published',scriptedComic:true,
     category:'relationships',personIds:['local','creator','fellow-traveler'],situationIds:['experience','interests','transport'],
     phraseIds:phrases.map(p=>p.id),
-    panels:e.panels.map(({alt,caption},i)=>({alt,caption,src:'./assets/noir-india/'+id+'-panel-'+String(i+1).padStart(2,'0')+'.jpg',width:1000,height:667,layout:i===0||i===e.panels.length-1?'wide':'standard'})),
+    panels:e.panels.map(({alt,caption},i)=>({alt,caption,src:'./assets/noir-india/'+id+'-panel-'+String(i+1).padStart(2,'0')+(['in-07','in-08'].includes(id)&&i===2?'-switch-v1':'')+'.jpg',width:1000,height:667,layout:i===0||i===e.panels.length-1?'wide':'standard'})),
     fictionNote:e.fictionNote||'登場人物と会話は創作です。実在する街や風景を舞台にしています。',
   };
   return [id,{episode,dialogue,phrases}];

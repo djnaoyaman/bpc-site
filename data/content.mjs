@@ -18,7 +18,7 @@ import {morocco,moroccoPhrases,moroccoDialogue} from './morocco.mjs?v=folio-medi
 import {egypt,egyptPhrases,egyptDialogue} from './egypt.mjs?v=folio-medina-v1';
 import {nepal,nepalPhrases,nepalDialogue} from './nepal.mjs?v=nepal-v1';
 import {vietnam,vietnamPhrases,vietnamDialogue} from './vietnam.mjs?v=folio-earliest-v1';
-import {indiaNext,indiaNextPhrases,indiaNextDialogue} from './india-next.mjs?v=folio-earliest-v1';
+import {indiaNext,indiaNextPhrases,indiaNextDialogue} from './india-next.mjs?v=folio-switch-v1';
 import {indiaOpening,indiaPhrases,indiaDialogue} from './india.mjs?v=folio-earliest-v1';
 import {cambodia,cambodiaPhrases,cambodiaDialogue} from './cambodia.mjs?v=folio-rewrite-v1';
 import {thailand,thailandPhrases,thailandDialogue} from './thailand.mjs?v=folio-wake-v1';
@@ -45,7 +45,7 @@ export const countries = [
   {id:'sg',name:'シンガポール',chapter:1,title:'路地の朝食から、旅が始まる。',places:['ジャラン・ベサール','リトル・インディア／テッカ・センター','カンポン・グラム'],mood:'空港のカフェで見かけた、傷のある銀色のケース。街で出会った配達員の荷も、なくなったままだという。',quest:'チャンギから街へ。ひと口も飲まれなかったコーヒーと、行き先のない銀色のケース。',longing:'空港の次に思い出すのは、名前を呼んでくれた店員だった。',villain:{name:'スプール',description:'配送の仕組みを悪用し、旅人と働く人の信頼を裂く。'},color:'#d99746'},
   {id:'th',name:'タイ',chapter:2,title:'川は、荷物の名前を知らない。',places:['バンコク／ター・ティアン','チャオプラヤー川沿い','チェンマイへ向かう夜行列車'],mood:'宛名は「夜渡りへ」。絵葉書の船着き場を訪ねたレンは、届かなかった青い木箱をめぐる食い違いに出会う。',quest:'北へ行く前に、絵葉書の船着き場へ。あの川では、誰が荷を受け取るのか。',longing:'北へ向かうはずだったレンは、ひと晩だけ、川辺で待つことにした。',villain:{name:'ウェイク',description:'仕事を回すためだと言いながら、受け取りの名義を書き換えさせる調整役。'},color:'#527c6e'},
   {id:'kh',name:'カンボジア',chapter:3,title:'消された名前',places:['シェムリアップ／アンコール・ワット','バッタンバン／プサー・ナット市場','サンカー川沿いの中庭'],mood:'上映を待つ幕に、ひとり分の空欄がある。すぐに名前を戻そうとするレンを、映画の作り手スレイ・レイが止めた。',quest:'遺跡の朝から、映画を撮る人たちの町へ。幕には、ひとり分の空欄があった。',longing:'川辺の小さな映画を追い、レンはシェムリアップからバッタンバンへ。辿り着いた中庭には、まだ客席がない。',villain:{name:'リライト',description:'上映を守るためには、作り手の名前を外してもいいと信じる。'},color:'#b96749'},
-  {id:'in',name:'インド',chapter:4,title:'砂漠に、耳を澄ませ',places:['ジャイプール／ハワー・マハル','ジョードプル','ジャイサルメールとタール砂漠','ブッダガヤ'],mood:'録音機の左側だけが応えない。レンはデリー行きの切符をしまい、音響技師ナイナと西へ向かう。',quest:'壊れた録音機を抱え、西へ。砂漠の縁で、夜明けにだけ始まる演奏会へ。',color:'#b58042'},
+  {id:'in',name:'インド',chapter:4,title:'砂漠に、耳を澄ませ',places:['ジャイプール／ハワー・マハル','ジョードプル','ジャイサルメールとタール砂漠','ブッダガヤ'],mood:'録音機の左側だけが応えない。レンはデリー行きの切符をしまい、音響技師ナイナと西へ向かう。',quest:'壊れた録音機を抱え、西へ。砂漠の縁で、夜明けにだけ始まる演奏会へ。',villain:{name:'スイッチ',description:'機材を貸す代わりに、そこにいない演奏者の出番を先に決めさせようとする。'},color:'#b58042'},
   {id:'vn',name:'ベトナム',chapter:5,title:'この名前で、縫い直す',places:['ハノイ旧市街／ホアンキエム湖','ハイヴァン峠を越える列車','ホイアン市場と旧市街'],mood:'ハノイで直した古いミシンをホイアンの持ち主へ届ける。針は動くのに、仕立て屋の仕事場は閉じたままだ。',quest:'もう部品のない道具を直す手を見たくてハノイへ。その機械で働く人に会いに、海沿いの列車で南へ向かう。',longing:'自分の名前で仕事をする。そのための机を探し、帰る道も自分で選ぶ。',color:'#5e8b89'},
   {id:'np',name:'ネパール',chapter:6,title:'最後の日、山を見上げた',places:['ルクラとドゥード・コシの谷','ナムチェ・バザールとテンボチェ','ゴラクシェプとエベレスト・ベースキャンプ'],mood:'町で出会った少年と歩いた二週間。降り止まない雨の中、隣を歩く少年の足元はサンダルだった。',quest:'エベレストを自分の目で見たい。レンは、帰りを待つ人に山の形を描いて持ち帰りたい少年と歩く。',longing:'最後の日、ようやく辿り着いた。そこで終わると思っていた旅に、もう一つの行き先ができた。',color:'#6b87a2'},
   {"id":"tr","name":"トルコ","chapter":7,"title":"ふたつの岸、ひとつの声","places":["イスタンブール／カドゥキョイ","ボスポラス海峡","カッパドキア／ギョレメ"],"mood":"渡し船の先で、レンは以前の同僚を探すセリンと、勤務記録を預かろうとする鷹見律に会う。","quest":"助けを届けたい。けれど、何を話すかは、助けを受ける人が決める。","color":"#907065"},

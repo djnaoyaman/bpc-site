@@ -1,4 +1,4 @@
-import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=folio-pilot-v1';
+import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=folio-laboca-v2';
 import {cl,clDialogue,clPhrases} from './road-cl.mjs?v=folio-pilot-v1';
 import {nz,nzDialogue,nzPhrases} from './road-nz.mjs?v=three-ways-v1';
 import {za,zaDialogue,zaPhrases} from './road-za.mjs?v=folio-pilot-v1';

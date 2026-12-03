@@ -77,7 +77,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-01-panel-05.jpg",
           "alt": "ピラールが片目を影に入れて戸口から通りを見る。",
-          "caption": "",
+          "caption": "配達の手伝いを始めた頃は、両手とも箱でふさがっていた、とピラールが言った。荷物を置かずに、目指す戸口が分かる。そういう目印が欲しかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -325,9 +325,9 @@ export const ar={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-ar/ar-02-panel-03.jpg",
-          "alt": "レンの写真の中では、店の板がくっきり見える。",
-          "caption": "",
+          "src": "./assets/noir-ar/ar-02-panel-03-folio-frame.jpg",
+          "alt": "レンのスマートフォンには看板がくっきり映る。戸口の奥で〈額縁屋〉が黒い見本台を正面に向ける。",
+          "caption": "戸口の内側で〈額縁屋〉は、店名しか見せない黒い見本を正面に向けた。僕も足を止めていた。写真の中では、板の端までくっきり見えた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -881,9 +881,9 @@ export const ar={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-ar/ar-04-panel-06.jpg",
-          "alt": "ピラールが試し板を裏返す。",
-          "caption": "手も赤い縁も切り取った写真なら、まだ間に合う。僕は写真を送らず、自分の掲載枠を返した。",
+          "src": "./assets/noir-ar/ar-04-panel-06-folio-frame.jpg",
+          "alt": "〈額縁屋〉が自分の見本の真鍮板を倒す。向かいのピラールは自分の試し板を裏返す。",
+          "caption": "〈額縁屋〉は見本の真鍮板を倒し、赤い線を隠そうとした。ピラールは自分の板を裏返した。僕は撮った写真を送らず、小冊子の掲載枠を返した。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1141,7 +1141,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-05-panel-05.jpg",
           "alt": "ピラールが片目を光に向けて考え込む。",
-          "caption": "朝には、〈額縁屋〉の欄はもう別の店で埋まっていた。ピラールは、飾りを外した板で済ませず、残り一日でもう一度試すと決めた。",
+          "caption": "翌朝には、僕の掲載枠は別の店に回っていた。ピラールは飾りを外した板で済ませず、開店までの一日でもう一度試すと決めた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

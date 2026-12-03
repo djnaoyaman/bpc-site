@@ -66,7 +66,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-01-panel-03.jpg",
           "alt": "夜明け前、機内の窓を背にレンが片耳にイヤホンを差す",
-          "caption": "市場が目を覚ます音。椅子を引く音。シャッターの震える音。",
+          "caption": "椅子を引く音。金属のシャッターが震える音。店は開く前から、こんなにうるさい。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -74,7 +74,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-01-panel-04.jpg",
           "alt": "アラメダ・セントラルに隣接するベジャス・アルテス宮殿の白い正面と金橙色のドーム、その前を歩くレン",
-          "caption": "ベジャス・アルテス宮殿の屋根に、午後の光が残っていた。",
+          "caption": "メキシコシティ。ベジャス・アルテス宮殿の金色の屋根に、午後の光が残っていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -90,7 +90,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-01-panel-06.jpg",
           "alt": "夕方の通り、壁際で携帯を耳に当てるレンの横顔",
-          "caption": "消えた音は、次の街で待っていた。",
+          "caption": "オアハカの市場で、リナは開店の音を録っていた。でも迎えを待つ人の朝は、市場にいても聞こえない。彼女はその人たちの話を探していた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -630,7 +630,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-03-panel-01.jpg",
           "alt": "朝のメルカド・ベインテ・デ・ノビエンブレ。煉瓦で縁どられた入口の前でリナとレンが合流する",
-          "caption": "オアハカの市場は、入口からもう人の声でいっぱいだった。",
+          "caption": "オアハカの11月20日市場。煉瓦のアーチに、客を呼ぶ声がもう届いていた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -638,7 +638,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-03-panel-02.jpg",
           "alt": "赤い炭火と青いタイル、売り場で紙包みを指さすレン",
-          "caption": "炭のはぜる音が、録音の続きを思い出させた。",
+          "caption": "炭がはぜた。録音で聞いたよりずっと近く、紙包みを開く手のそばで。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1501,7 +1501,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-06-panel-02.jpg",
           "alt": "壁画の脇、レンが電話で丘の方を見て話す",
-          "caption": "一人にもまだ聞いていないのに、二人来ると言った。",
+          "caption": "窓口に言った『二人』を、先にリナに聞くべきだった。僕の中では、リナの返事はもう「行く」になっていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1798,7 +1798,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-07-panel-03.jpg",
           "alt": "シャッターが閉じた取材先。リナが録音バッグを肩に掛け、すでに去る車の後端を見る",
-          "caption": "リナが話を聞ける時間は、すでに過ぎていた。",
+          "caption": "取材相手は朝のうちに発たなければならなかった。僕が切符を返しても、その人の車は戻ってこない。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2073,7 +2073,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-08-panel-01.jpg",
           "alt": "市場の搬入口、リナが夕方の受け取りに来た女性の歩調に合わせる",
-          "caption": "リナは別の話を聞きに、荷の着く場所へ回った。",
+          "caption": "リナは朝に聞けなかった相手を追わなかった。荷の着く時刻を聞いて、夕方の搬入口へ回った。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2380,7 +2380,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-09-panel-04.jpg",
           "alt": "リナの指が写真の端の箱へ。細い黄土色の帯が写る",
-          "caption": "写すつもりのなかった画面の端に、細い帯が残っていた。",
+          "caption": "空箱を回収していた車にも、よく似た細い帯があった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2669,7 +2669,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-10-panel-04.jpg",
           "alt": "市場へ続く細い歩道。別々の方向へ荷を運ぶ三人の足元",
-          "caption": "裏路地を抜ける足音が、一つではなくなった。",
+          "caption": "先に行き先を決めるのは、もうやめた。角の店まで、とルペが言う。僕は箱を持って、その方へ歩いた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2953,15 +2953,15 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-11-panel-03.jpg",
           "alt": "ドリフトが代車の鍵を並べる。顔の片側だけ街灯に照らされる女性",
-          "caption": "代わりの車は、鍵だけならすぐに手に入る。",
+          "caption": "ドリフトは街灯の下、鍵の輪をそっと卓に置いた。今日だけなら、これで店を開けられる。そう思いかけたとき、ルペが安全のことを聞いた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
         },
         {
           "src": "./assets/noir-mx/mx-11-panel-04.jpg",
-          "alt": "車のフロントガラスに向かい合う二人の反射、ドリフトは鍵を手の中へ戻す",
-          "caption": "その鍵も、保証にはならなかった。",
+          "alt": "車の側面の窓に向かい合う二人の反射。ドリフトは鍵を手の中へ戻す。",
+          "caption": "するとドリフトは、ごまかす代わりに鍵を引いた。車の側面の窓に、二人の顔が残った。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -3217,7 +3217,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-12-panel-01.jpg",
           "alt": "市場の奥。遅れて開いた店の向こうに空のまな板が残る",
-          "caption": "遅れて開いた店の隣で、一枚だけ乾いたまな板が残った。",
+          "caption": "角の店では支度の音が戻った。隣のまな板は乾いたまま。オアハカに来て初めて、録音に入らなかった朝がどういうものか、少しわかった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -3249,7 +3249,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-12-panel-05.jpg",
           "alt": "車庫でイネスが以前の同僚から来た私信を読み、机の端の古い工具を指でなぞる",
-          "caption": "エレナの名前が届いたのは、積荷とは何の関係もない私信だった。",
+          "caption": "エレナの知らせは積荷と関係のない私信だった。イネスの指は、かつてエレナと使った古い工具の上で止まった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -3257,7 +3257,7 @@ export const mx={
         {
           "src": "./assets/noir-mx/mx-12-panel-06.jpg",
           "alt": "店じまい前の路地、夕闇の中でレンが振り返る。空の店の明かりはつかない",
-          "caption": "店を閉める音が、夕方の市場を横切った。",
+          "caption": "シャッターが下りる音が路地を渡った。朝に開かなかった店の前には、閉める音もなかった。クスコからの知らせが気になった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

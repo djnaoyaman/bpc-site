@@ -52,7 +52,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-01-panel-02.jpg",
           "alt": "レンがカメラを持つ手を下ろして、伸びた影を見る。",
-          "caption": "",
+          "caption": "手帳に貼った夕景では、巨木の足もとまで写っていなかった。僕は同じ光を探していた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -845,9 +845,9 @@ export const mg={
           "layout": "wide"
         },
         {
-          "src": "./assets/noir-mg/mg-04-panel-02.jpg",
-          "alt": "あいだの空き地に斜めの光が差す。",
-          "caption": "",
+          "src": "./assets/noir-mg/mg-04-panel-02-folio.jpg",
+          "alt": "女性写真家が銀の枠を掲げ、赤土に差す夕光を指す。奥の小屋には自転車を押すトヴォ。",
+          "caption": "〈影取り〉が、赤土に残ったひと筋の光を指す。持ち上げた銀の枠に、トヴォは入らなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -855,7 +855,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-04-panel-03.jpg",
           "alt": "レンのカメラに一本目の巨木が入る。",
-          "caption": "",
+          "caption": "僕もカメラを持ち上げた。巨木の足もとが、ファインダーから外れた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -879,7 +879,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-04-panel-06.jpg",
           "alt": "道が空になり、レンはカメラを胸に戻す。",
-          "caption": "",
+          "caption": "あの光は戻らない。出発前のトヴォに声をかけることも、もうできない。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2188,7 +2188,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-09-panel-04.jpg",
           "alt": "二人がいる部屋の外に、格子越しにレンが見える。",
-          "caption": "僕が白状したあとも、二人の予定は続いた。",
+          "caption": "格子の内側で、姉弟が明朝の当番を決めた。僕の返事は要らなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2726,7 +2726,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-11-panel-05.jpg",
           "alt": "ヴォラが空の盆を指し、レンが両手を空ける。",
-          "caption": "",
+          "caption": "苗には手を伸ばさず、盆を運べるように両手を空けた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2983,7 +2983,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-12-panel-04.jpg",
           "alt": "小さな葉が鉢の縁から朝の光に伸びる。",
-          "caption": "",
+          "caption": "昨日、夕景の画面から切った高さに、今朝は苗床の葉が光っていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2999,7 +2999,7 @@ export const mg={
         {
           "src": "./assets/noir-mg/mg-12-panel-06.jpg",
           "alt": "レンが手帳を閉じてから、町に戻る。",
-          "caption": "名所の丸印のそばに、待ち合わせの時刻がひとつ。",
+          "caption": "名所の丸印のそばに、待ち合わせの時刻がひとつ。次の町では、地図に丸をつけなかった方にも歩いてみる。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

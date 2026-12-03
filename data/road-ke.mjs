@@ -889,9 +889,9 @@ export const ke={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-ke/ke-04-panel-05.jpg",
-          "alt": "歩道が広がり人の足が流れる景色",
-          "caption": "図では一つの通りに見えた。足の向きは二つあった。",
+          "src": "./assets/noir-ke/ke-04-panel-05-folio.jpg",
+          "alt": "レンとハミシの前で、地図売りが脇道を示す線に四角い判を押す。",
+          "caption": "地図売りの〈時刻押し〉は、人がいちばん通る時刻に印をつけた。脇道を示す線には、四角い判を重ねた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -899,7 +899,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-04-panel-06.jpg",
           "alt": "地図を折るレンと、荷車の向きを変えるハミシ",
-          "caption": "角を一つ覚える代わりに、寄り道しない理由を聞くことにした。",
+          "caption": "通りを人が通る時刻を、座って食べられる時刻だと、僕は勝手に読み替えた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1415,7 +1415,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-06-panel-03.jpg",
           "alt": "指で予定を示しかけてやめるレン",
-          "caption": "レンは時刻をひとつ答えれば済む気がしていた。",
+          "caption": "ファリダの話を聞いても、地図の印が当てになると思っていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1685,7 +1685,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-07-panel-03.jpg",
           "alt": "入口から通りを見渡すレン",
-          "caption": "レンには、日暮れ前でも遅いように思えた。",
+          "caption": "日暮れまでに来られるはずだと、僕はまだ地図の印を信じていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2217,7 +2217,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-09-panel-02.jpg",
           "alt": "無人の椅子の座面に腕時計の影",
-          "caption": "四つの椅子は、客より早く着いた。",
+          "caption": "腕時計を見た。地図の印なら、そろそろ人が通る頃だ。椅子は四つとも空いていた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2239,9 +2239,9 @@ export const ke={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-ke/ke-09-panel-05.jpg",
-          "alt": "戸口で見える仕事帰りの流れ",
-          "caption": "外の人の足は速い。ここだけ時間の流れが違うみたいだ。",
+          "src": "./assets/noir-ke/ke-09-panel-05-folio.jpg",
+          "alt": "ムワナイディが中庭の戸口から通りを見る。地図売りの前を、仕事帰りの人たちが通り過ぎる。",
+          "caption": "〈時刻押し〉が地図を畳んだ。通る時刻は合っていた。ただ、みんな店とは逆の方へ急いでいた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2487,7 +2487,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-10-panel-02.jpg",
           "alt": "シャッターに鍵を回すファリダ",
-          "caption": "中庭の席を返す時間に、向こうでも鍵が回った。",
+          "caption": "中庭で椅子を片づける時刻に、ファリダが整備場のシャッターに鍵をかけた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2495,7 +2495,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-10-panel-03.jpg",
           "alt": "腕時計を見ずに扉同士のずれを語るレン",
-          "caption": "「遅かったね」と言いかけて、やめた。",
+          "caption": "「遅かったね」と言いかけて、やめた。中庭を使えたのは日暮れまでだった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2749,7 +2749,7 @@ export const ke={
         {
           "src": "./assets/noir-ke/ke-11-panel-01.jpg",
           "alt": "朝の水で中庭の椅子の跡をぬぐう手",
-          "caption": "翌朝、椅子の脚の跡まで拭いてから鍵を出した。",
+          "caption": "翌朝、ムワナイディは椅子の脚の跡まで拭き、借りた鍵を返しに行った。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

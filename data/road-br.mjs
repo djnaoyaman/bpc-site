@@ -65,7 +65,7 @@ export const br={
         {
           "src": "./assets/noir-br/br-01-panel-03.jpg",
           "alt": "半開きの木戸から、弓形の楽器を持つ人の手が見える。",
-          "caption": "",
+          "caption": "港へ下る道はわかった。それでも、音のする戸口で足を止めた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

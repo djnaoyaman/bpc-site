@@ -61,7 +61,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-01-panel-06.jpg",
           "alt": "窓にレンの半顔と背景の柱が映る。小さな家族写真はミラの手元に残る。",
-          "caption": "駅かどうかは分からない。でも、手前に一本、柱がある。",
+          "caption": "『駅』はミラの字だ。写真の建物の名前とは限らない。レンはまず、半分だけ写った柱を探すことにした。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -843,7 +843,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-04-panel-01.jpg",
           "alt": "ミリャツカ川にかかるラテン橋。石のアーチと遠くに三人。",
-          "caption": "サラエヴォ。ミリャツカ川にかかる石橋を渡り、ミラの知人に会いに行った。",
+          "caption": "ミリャツカ川の石橋を渡る。サラエヴォには、あの日のことを覚えているという人がいた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1117,7 +1117,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-05-panel-01.jpg",
           "alt": "バシュチャルシヤのセビリを遠くから。石畳の広場と小さな三人。",
-          "caption": "旧市街の市場を通り、三人はもう一度、古い封筒を開けることにした。",
+          "caption": "旧市街の市場を通り、古い封筒をもう一度開けることにした。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1705,7 +1705,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-07-panel-06.jpg",
           "alt": "階段下の逆光、アダとレン、技師は後ろの踊り場。",
-          "caption": "階段を降りてからも、レンは用途の欄を空けておいた。",
+          "caption": "用途の欄は空けたままにした。次に探すのは、家族の話に出たプリズレンの中庭だ。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1979,7 +1979,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-08-panel-06.jpg",
           "alt": "石柱の接写、角の欠けとアダの指先、窓の反射は一部しか見えない。",
-          "caption": "アダは建物全体より、柱の根元に目を留めた。",
+          "caption": "柱の根元で、アダの指が止まった。手帳に写した角と、似た欠けがあった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2519,7 +2519,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-10-panel-05.jpg",
           "alt": "レンの手帳の白い余白、隣には柱と段の小さなスケッチ。",
-          "caption": "欄に入れるのは、写っている場所の名前だけだった。",
+          "caption": "場所を記す欄は一行で足りる。ミラが駅で待った話は、そこに押し込まなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2785,7 +2785,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-11-panel-04.jpg",
           "alt": "門の内外を分ける縦構図。ミラがアダの肩に短く触れ、出口はすでに開いている。",
-          "caption": "二人は、席の話と待ち合わせの話を混ぜなかった。",
+          "caption": "グダニスクで手帳に丸をつけた日だ。ミラはアダを引き留めなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2793,7 +2793,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-11-panel-05.jpg",
           "alt": "外側から門を広角。アダの後ろ姿が離れ、ミラと友人の影が背後で重なる。",
-          "caption": "レンは門を開けたまま、アダの横に立った。",
+          "caption": "三人で見つけた場所だった。でも『映画が始まるまで』とは言わず、レンは門のところでアダを見送った。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -3067,7 +3067,7 @@ export const ee={
         {
           "src": "./assets/noir-ee/ee-12-panel-05.jpg",
           "alt": "レンの手元を斜め上から。写真の範囲とスケッチの続く段を離して描く。",
-          "caption": "ノートの端を越えて、石段は続いた。",
+          "caption": "ノートの端を越えて、石段は続いた。次はニューヨーク。レコードだけでは聴けない、あの街の音を聴きに行く。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

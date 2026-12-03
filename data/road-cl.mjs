@@ -45,7 +45,7 @@ export const cl={
         {
           "src": "./assets/noir-cl/cl-01-panel-01.jpg",
           "alt": "レンがコンセプシオンの丘から港を見下ろす。",
-          "caption": "",
+          "caption": "ピラールが赤い尾を描いたカードは、ここへ来る前にカミラに渡した。彼女が教えてくれた坂の上まで来ると、屋根の先に港が開けた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -61,7 +61,7 @@ export const cl={
         {
           "src": "./assets/noir-cl/cl-01-panel-03.jpg",
           "alt": "見晴らしの壁で二人が話す。",
-          "caption": "",
+          "caption": "ピラールの紹介は、ここまで。ここから先はカミラが、自分の足で試したい道だった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

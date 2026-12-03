@@ -2995,15 +2995,15 @@ export const zf={
         {
           "src": "./assets/noir-zf/zf-12-panel-04.jpg",
           "alt": "テンダイが紙を一枚だけ、レンではなく棚へ置く。",
-          "caption": "",
+          "caption": "棚に置かれた一枚には、テンダイが歩いて確かめた側だけが載っていた。僕は、ケープタウンまでの予定表を思い出した。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
         },
         {
           "src": "./assets/noir-zf/zf-12-panel-05.jpg",
-          "alt": "レンが次の行き先を決めずに、背負ったバッグを直す。",
-          "caption": "予定に書かなかった一日が、旅の方を向いていた。",
+          "alt": "レンがリュックの口に手をかける。",
+          "caption": "そうして空ける一日は、第六地区を歩く日にしよう。古い地図にある曲がり角を、いまの地図では見つけられなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

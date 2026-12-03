@@ -85,7 +85,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-01-panel-06.jpg",
           "alt": "机の上に、鉛筆と赤い絵具が並ぶ。",
-          "caption": "",
+          "caption": "小冊子の開店案内に載せる写真を、一枚頼まれていた。差出人は〈額縁屋〉。注文は短かった。「手も縁も切って。店名だけでいい」",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -609,7 +609,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-03-panel-05.jpg",
           "alt": "ピラールが端材の一筆をなぞる。",
-          "caption": "",
+          "caption": "配達を手伝い始めた頃、ピラールは師匠から、この赤い曲線を探せと教わった。店の名を読む前に、曲がる角が分かる。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -883,7 +883,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-04-panel-06.jpg",
           "alt": "ピラールが試し板を裏返す。",
-          "caption": "",
+          "caption": "手も赤い縁も切り取った写真なら、まだ間に合う。僕は写真を送らず、自分の掲載枠を返した。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1141,7 +1141,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-05-panel-05.jpg",
           "alt": "ピラールが片目を光に向けて考え込む。",
-          "caption": "",
+          "caption": "朝には、〈額縁屋〉の欄はもう別の店で埋まっていた。ピラールは、飾りを外した板で済ませず、残り一日でもう一度試すと決めた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1399,7 +1399,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-06-panel-04.jpg",
           "alt": "車輪をかすめる低い目線。傷のある車体に、赤と藍の曲線が残っている。",
-          "caption": "",
+          "caption": "車体の色はところどころ剥げていた。それでも、通り過ぎるときに一本だけ目に残った。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2205,7 +2205,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-09-panel-05.jpg",
           "alt": "紙を外すと、赤と青の飾りに挟まれた広い余白が現れる。",
-          "caption": "",
+          "caption": "白い楕円に、名前を入れる場所は残った。赤い尾は、立ち止まらない人のために。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -2713,7 +2713,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-11-panel-02.jpg",
           "alt": "通りかかった人が戸口へ曲がる。出迎える声を聞きながら、ピラールがその様子を見守る。",
-          "caption": "",
+          "caption": "最初の客は、赤い尾の先へ、半歩だけ向きを変えた。立ち止まって読んだわけじゃなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -3011,7 +3011,7 @@ export const ar={
         {
           "src": "./assets/noir-ar/ar-12-panel-06.jpg",
           "alt": "暮れかけた川を背に、レンが手帳を持って歩く。",
-          "caption": "",
+          "caption": "カードの裏にピラールが名前を書いてくれた。チリのバルパライソ、カミラ。坂を歩く人の目には何が残るか、彼女に聞いてみてほしいという。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

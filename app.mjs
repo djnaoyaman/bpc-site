@@ -1,4 +1,4 @@
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-spool-v1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-wake-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1';
@@ -339,7 +339,7 @@ const castPortraits = {
   rat: ['./assets/noir-thailand/th-05-03.webp', 164, 53, 0, 108],
   mai: ['./assets/noir-thailand/th-09-02.webp', 246, 123, 28, 122],
   pat: ['./assets/noir-thailand/th-08-04.webp', 246, 126, 20, 120],
-  wake: ['./assets/noir-thailand/th-02-04.webp', 246, 132, 1, 112],
+  wake: ['./assets/noir-thailand/th-02-04-wake-v1.webp', 246, 132, 1, 112],
   farid: ['./assets/noir-finale/sg12-03.jpg', 164, 12, 3, 140],
   maya: ['./noir/01/assets/p05.jpg', 164, 43, 4, 119]
 };

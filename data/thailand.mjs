@@ -354,24 +354,24 @@ export const thailand = {
           "height": 1120
         },
         {
-          "src": "./assets/noir-thailand/th-02-04.webp",
-          "alt": "庇の影からウェイクが椅子と水を差し出す。",
+          "src": "./assets/noir-thailand/th-02-04-wake-v1.webp",
+          "alt": "黒い上着の左前に暗い朱色の布をあしらったウェイクが、川辺で椅子と水を差し出す。",
           "caption": null,
           "layout": "standard",
           "width": 1120,
           "height": 747
         },
         {
-          "src": "./assets/noir-thailand/th-02-05.webp",
-          "alt": "ウェイクが作業台の受取票を手にする。",
-          "caption": "「受取人が間違っていた」。ノックが話すより先に、ウェイクが言った。",
+          "src": "./assets/noir-thailand/th-02-05-wake-v1.webp",
+          "alt": "白い右袖をのぞかせたウェイクが、ラットの手元の受取票に手を伸ばす。",
+          "caption": "「何かの手違いでしょう」。ノックより先に、ウェイクが答えた。",
           "layout": "standard",
           "width": 1120,
           "height": 747
         },
         {
-          "src": "./assets/noir-thailand/th-02-06.webp",
-          "alt": "桟橋の出口でレンとノックが立ち止まる。",
+          "src": "./assets/noir-thailand/th-02-06-wake-v2.webp",
+          "alt": "桟橋の出口。レンとノックが足を止め、ウェイクが手を開いて口を挟む。",
           "caption": null,
           "layout": "wide",
           "width": 1120,
@@ -1857,16 +1857,16 @@ export const thailand = {
           "height": 747
         },
         {
-          "src": "./assets/noir-thailand/th-07-05.webp",
-          "alt": "人の通る場所でウェイクが封筒を渡そうとする。",
-          "caption": null,
+          "src": "./assets/noir-thailand/th-07-05-wake-v1.webp",
+          "alt": "人通りのある川沿い。ウェイクが白い右袖をのぞかせ、レンに封筒を差し出す。",
+          "caption": "ノックと話していた僕のほうへ、ウェイクが封筒を差し出した。",
           "layout": "standard",
           "width": 1120,
           "height": 747
         },
         {
           "src": "./assets/noir-thailand/th-07-06.webp",
-          "alt": "ノックは封を開けずに押し戻す。",
+          "alt": "青い布を手首に巻いたノックが、閉じた封筒をウェイクへ押し戻す。",
           "caption": null,
           "layout": "quiet",
           "width": 1120,
@@ -2711,15 +2711,15 @@ export const thailand = {
           "height": 640
         },
         {
-          "src": "./assets/noir-thailand/th-10-03.webp",
-          "alt": "伏せた名刺の隣。ウェイクが未署名の欄を押さえる。",
+          "src": "./assets/noir-thailand/th-10-03-wake-v1.webp",
+          "alt": "名刺の裏を手にしたウェイクが、白い右袖をのぞかせ、空の署名欄を指す。",
           "caption": "〔受取票〕元の宛先への引き渡し完了。署名欄は空白。",
           "layout": "quiet",
           "width": 960,
           "height": 960
         },
         {
-          "src": "./assets/noir-thailand/th-10-04.webp",
+          "src": "./assets/noir-thailand/th-10-04-wake-v2.webp",
           "alt": "レンは列の端に椅子をずらし、ウェイクに尋ねる。",
           "caption": null,
           "layout": "standard",
@@ -2727,7 +2727,7 @@ export const thailand = {
           "height": 640
         },
         {
-          "src": "./assets/noir-thailand/th-10-05.webp",
+          "src": "./assets/noir-thailand/th-10-05-wake-v1.webp",
           "alt": "ラットの指が用紙の支払い欄へ移る。",
           "caption": "名義を一つにすれば、船員たちはウェイクを通さず精算できなくなる。",
           "layout": "standard",
@@ -2743,9 +2743,9 @@ export const thailand = {
           "height": 960
         },
         {
-          "src": "./assets/noir-thailand/th-10-07.webp",
-          "alt": "ウェイクがレンの方へ、署名を求める紙を滑らせる。",
-          "caption": "「旅行者なら公平でしょう」。レンが署名すれば、見ていない引き渡しが、済んだことにされる。",
+          "src": "./assets/noir-thailand/th-10-07-wake-v2.webp",
+          "alt": "ウェイクが、署名を求める受取票を卓上でレンの方へ滑らせる。",
+          "caption": "「旅行者なら公平でしょう」。ここに名前を書けば、また北へ行くことだけ考えていられる。見ていない引き渡しを、済んだことにして。",
           "layout": "wide",
           "width": 960,
           "height": 640
@@ -3020,9 +3020,9 @@ export const thailand = {
           "height": 608
         },
         {
-          "src": "./assets/noir-thailand/th-11-04.webp",
-          "alt": "ノックはウェイクの前で、票と船の順を説明する。",
-          "caption": null,
+          "src": "./assets/noir-thailand/th-11-04-wake-v1.webp",
+          "alt": "ノックが票と船の順を説明する。ウェイクの両手は机の自分の側にある。",
+          "caption": "今度は遮られても、ノックは見たことを最後まで話した。",
           "layout": "standard",
           "width": 1080,
           "height": 720
@@ -3038,14 +3038,14 @@ export const thailand = {
         {
           "src": "./assets/noir-thailand/th-11-06.webp",
           "alt": "白い紐が残る青い木箱を係員がラットに示す。",
-          "caption": "名義が違ったため、箱は渡されず保留棚にあった。開けると、署名済みの配達控えが揃っていた。",
+          "caption": "箱は船に乗っていなかった。名義が違って、保留棚に残っていた。中には、署名済みの配達控えが揃っていた。",
           "layout": "standard",
           "width": 1080,
           "height": 720
         },
         {
-          "src": "./assets/noir-thailand/th-11-07.webp",
-          "alt": "船はいつもどおり客を乗せて出る。ウェイクは見送る。",
+          "src": "./assets/noir-thailand/th-11-07-wake-v1.webp",
+          "alt": "ウェイクは窓辺に立ち、対岸を背に走り去る船を見送る。",
           "caption": "船はいつもどおり出た。机の上に、ペンが一本残った。",
           "layout": "wide",
           "width": 1080,
@@ -3332,7 +3332,7 @@ export const thailand = {
         {
           "src": "./assets/noir-thailand/th-12-07.webp",
           "alt": "レンが絵葉書を荷物にしまう。折れた角だけが見える。",
-          "caption": null,
+          "caption": "北を回ったら、シェムリアップの小さな上映室へ行ってみよう。旅の映像を扱う人たちなら、この川を撮った人に心当たりがあるかもしれない。見せるのは、絵葉書の写真の面だけだ。",
           "layout": "quiet",
           "width": 1080,
           "height": 1080

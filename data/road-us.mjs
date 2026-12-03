@@ -29,7 +29,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-01-panel-02.jpg",
           "alt": "市内の地下鉄改札で、紙の地図を手に女性の係員に尋ねるレン。",
-          "caption": "市内に入っても、レンは頭のなかでさっきの十秒を流していた。",
+          "caption": "まずはブロンクスへ。さっきの十秒が、盤の上でも同じように聞こえるのか確かめたかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -601,7 +601,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-03-panel-06.jpg",
           "alt": "曇った窓から入る光の下、レコードの箱の上でレンがメモを取る。",
-          "caption": "それでもレンは、黄土色のジャケットのほうに丸をつけた。",
+          "caption": "黄土色のジャケットに丸をつけた。あの間はない。でも、三つの音には戻れた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1141,7 +1141,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-05-panel-06.jpg",
           "alt": "冷たい灯りの架線の歩道橋を、レンがザックとメモを持って歩く。",
-          "caption": "今度の手掛かりは、盤ではなく、人が集まる場所だった。",
+          "caption": "三つの音は盤で見つかった。その先の間を知りたくて、今度は二人のいるロサンゼルスへ向かう。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1673,7 +1673,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-07-panel-05.jpg",
           "alt": "Close on Ren's open notebook, blank lines and an unlabeled small circle after three drawn beats. His dark sleeve and tan strap are visible. No actual writing.",
-          "caption": "レンは、手帳の「盤」の横に細い線を引き、その外に小さな丸を置く。",
+          "caption": "いま聴いた半拍と小さな音を、レンは手帳の「盤」の外に書いた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1951,7 +1951,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-08-panel-06.jpg",
           "alt": "Extreme low right of stage lip, matching two plain sleeves on the table, Ren climbing the single low stage step behind; distant foot-level crowd, empty space above, no readable writing.",
-          "caption": "明かりが落ちる。二枚の端が机から同じだけ出ている。",
+          "caption": "二枚の端が机から同じだけ出ている。レンはまだ、どちらにも針を落とすつもりだった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2221,7 +2221,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-09-panel-06.jpg",
           "alt": "Raking orange light over two blank sleeves against dark table, Ren's hand stops between them. The second sleeve stays on the table, clear in silhouette.",
-          "caption": "レンが二枚目のジャケットへ伸ばした手を止める。",
+          "caption": "つなぐつもりで選んだ二枚目。レンはそのジャケットに伸ばした手を止めた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2451,7 +2451,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-10-panel-01.jpg",
           "alt": "High close diagonal: plain generic countdown display with NO glyphs (add numbers later) and Ren's hand withdrawing his second plain record sleeve. Orange booth practicals, black ink.",
-          "caption": "残りは九十秒。レンは用意した二曲目をジャケットごと手前に引いた。",
+          "caption": "あと九十秒。二枚目の頭には針を落とせた。レンは、盤をジャケットごと手前へ引いた。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2729,7 +2729,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-11-panel-02.jpg",
           "alt": "Counter-height close on untouched second sleeve tucked under Ren's arm as he steps off the low stage, distinct woodgrain and rain-blue reflected light; no lettering.",
-          "caption": "レンは二枚目をかけていない。ジャケットのまま持って脇に退く。近くでソルの声が聞こえる。",
+          "caption": "二枚目はジャケットのまま脇に抱えた。もう一音は足さず、レイラに場を空けた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -3023,7 +3023,7 @@ export const us={
         {
           "src": "./assets/noir-us/us-12-panel-05.jpg",
           "alt": "Generous exterior from opposite sidewalk: grounded Leimert Park low-rise streetscape, subdued stucco shopfronts and rain-dark texture, street furniture and palms, Ren small walking alone with tan backpack towards dark foreground.",
-          "caption": "外へ。レンはザックを背負い直す。通りに夜風が抜ける。",
+          "caption": "ザックを背負い直す。ダカールでは、誰が、どこから舞台を見ているのか。その街で確かめてみたい。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

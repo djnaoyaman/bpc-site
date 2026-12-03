@@ -27,7 +27,7 @@ const editions = {
       },
       {
         "alt": "フェリーが離れる。二人は岸に残る。",
-        "caption": "海の向こうへ行くつもりで来た。船が出たとき、レンはまだこっちの岸にいた。"
+        "caption": "先の船は出た。手を貸すと決めた僕に、セリンは「この岸で、もう一人会いたい人がいる」と言った。"
       }
     ],
     "dialogue": [
@@ -240,8 +240,9 @@ const editions = {
         "caption": "三人が揃っても、そこにケマルはいなかった。"
       },
       {
-        "alt": "船が残した波が静かになり、古い街並みが遠くに見える。",
-        "caption": "返事は、本人からまだ来ていない。"
+        "alt": "海峡の柵際。暗い上着から白い袖口を見せた引き札屋が、セリンに二つ折りの座席票を差し出す。",
+        "caption": "柵の陰から、仕事の相談を取り次ぐ〈引き札屋〉が出てきた。セリンが元同僚を待っていると知り、翌朝の相談の仮の座席票を差し出した。",
+        "assetSuffix": "-folio"
       }
     ],
     "dialogue": [
@@ -306,6 +307,13 @@ const editions = {
         "ja": "じゃあ、あちらへ行きましょう。",
         "note": "over there は少し離れた場所を指す。",
         "id": "tr-03-line-08"
+      },
+      {
+        "id": "tr-03-line-09",
+        "panel": 6,
+        "speaker": "引き札屋",
+        "en": "Give me his name by tonight, and I’ll save you a seat for tomorrow morning.",
+        "ja": "今夜中に彼の名前を教えてくれたら、明日の朝の席を取っておきます。"
       }
     ],
     "fictionNote": "トルコ・イスタンブールの実在する地名と風景を参考にしています。作業所、登場人物、出来事、会話は創作で、航路・時刻や手続きの案内ではありません。",
@@ -332,7 +340,7 @@ const editions = {
       },
       {
         "alt": "携帯を見るセリンの横顔。",
-        "caption": "閉まる時刻が変わった、とセリンが言った。"
+        "caption": "閉まる時刻が変わった、とセリンが言った。翌朝の相談席を申し込めるのは、今夜までだった。"
       },
       {
         "alt": "茶店の卓上。手を離したままのノートを囲む三人。",
@@ -439,7 +447,7 @@ const editions = {
       },
       {
         "alt": "岸壁脇の長椅子で、間隔を空けて座るレンとセリン。",
-        "caption": "セリンは海を見たまま聞いた。"
+        "caption": "仕事の相談席を先に押さえてしまえばいい、と僕は言った。渡し船の切符を取るくらいのつもりだった。セリンは海を見たまま、ケマルに何を伝えるつもりか聞いた。"
       },
       {
         "alt": "石の欄干に置かれる一杯の茶。薄い湯気が上る。",
@@ -546,7 +554,7 @@ const editions = {
       },
       {
         "alt": "今日は使われなかった椅子。テーブルの端に茶のグラス。",
-        "caption": "向かいの椅子に、コートを掛けずにおいた。"
+        "caption": "ケマルのための椅子には、何も置かなかった。セリンは自分の座席票にも、最後まで彼の名前を書かなかった。"
       },
       {
         "alt": "レンとセリンが海沿いの柵に立ち、対岸を見上げる。",
@@ -558,11 +566,12 @@ const editions = {
       },
       {
         "alt": "茶店のテーブルに、封を切っていない封筒を置くセリンの手。",
-        "caption": "封筒は開けなかった。セリンが自分で持ち帰る。"
+        "caption": "ケマル宛てのクリーム色の封筒は開けず、セリンが自分で鞄に戻した。"
       },
       {
-        "alt": "三人が茶店を出て、波止場へ向かう。",
-        "caption": "次に誰が話す番なのか。今夜、それだけは決まった。"
+        "alt": "青い夕闇の茶店の出口。セリンが、白い袖口の引き札屋の開いた手に二つ折りの座席票を返す。",
+        "caption": "出口でセリンは二つ折りの票を返した。これで彼女は翌朝の仕事相談には行けない。ケマルが来るかは、彼が決める。",
+        "assetSuffix": "-folio"
       }
     ],
     "dialogue": [
@@ -627,6 +636,13 @@ const editions = {
         "en": "All right. Let’s head back.",
         "ja": "わかりました。帰りましょう。",
         "id": "tr-06-line-08"
+      },
+      {
+        "id": "tr-06-line-09",
+        "panel": 6,
+        "speaker": "セリン",
+        "en": "I’ll give up my place.",
+        "ja": "この席は手放します。"
       }
     ],
     "fictionNote": "トルコ・イスタンブールの実在する地名と風景を参考にしています。作業所、登場人物、出来事、会話は創作で、航路・時刻や手続きの案内ではありません。",
@@ -669,7 +685,7 @@ const editions = {
       },
       {
         "alt": "雨粒のついたガラス越しに、茶店の席が見える。",
-        "caption": "返事は明日でいい、とセリンは言った。お茶が冷める前に、ケマルは一口飲んだ。"
+        "caption": "返事は明日でいい、とセリンは言った。ケマルは、今日はただ会って話せばいいと知ってから、ようやくお茶を一口飲んだ。"
       }
     ],
     "dialogue": [
@@ -855,7 +871,7 @@ const editions = {
     "panels": [
       {
         "alt": "車窓の枠の向こうに続く、アナトリアの丘。",
-        "caption": "あれから数日。海が窓から消え、ゆるい丘が幾重にも続いた。レンは、岩をくり抜いて家にした人たちが、どんなところに窓を開けたのか見てみたかった。"
+        "caption": "あれから数日。ケマルの次の返事は、彼に任せた。海が窓から消えた。内陸では、岩をくり抜いて家にした人たちがどこに窓を開けたのか、見てみたかった。"
       },
       {
         "alt": "窓際で荷の肩ひもを調整するレンの手。",
@@ -978,7 +994,7 @@ const editions = {
       },
       {
         "alt": "石の床を横切る二人の長い影。",
-        "caption": "昼までは中庭が空いている。二人は、先に朝食をとることにした。"
+        "caption": "セリンから短い知らせがあった。票を返した翌朝の相談には、やはり行けなかったという。僕と律は朝食に向かった。"
       }
     ],
     "dialogue": [
@@ -1077,7 +1093,7 @@ const editions = {
       },
       {
         "alt": "クリーム色の封筒に紙を折って入れる手元。",
-        "caption": ""
+        "caption": "律は宿で用意した別の封筒に、その一枚を入れた。開けるときにも、ケマルが許した範囲は変わらない。"
       },
       {
         "alt": "空の中庭。石の出窓に封筒だけがある。",
@@ -1180,11 +1196,11 @@ const editions = {
       },
       {
         "alt": "石畳に置き去りの木の荷札。端に小さな四つの尖りを持つ星がある。",
-        "caption": "落ちていた古い荷札に、小さな星が彫られていた。方位磁針の印に似ている。誰のものかは、わからなかった。"
+        "caption": "石畳の古い荷札には、先が四つある星が彫られていた。そのままにして、形だけ覚えて帰った。"
       },
       {
         "alt": "レンは岩に腰を下ろしている。暮れる空の下、谷にギョレメの町が広がる。",
-        "caption": "日が暮れるまで、この町にいた。次の道は、明日、自分で選べばいい。"
+        "caption": "日が暮れるまで谷を見ていた。宿に戻って、星を手帳に描いた。フェズでは、土のかけらをどう組み合わせたら同じ形ができるのか、聞いてみよう。"
       }
     ],
     "dialogue": [
@@ -1268,7 +1284,7 @@ export const turkey = Object.fromEntries(Object.entries(editions).map(([id,e])=>
  const episode={title:e.title,place:e.place,summary:e.summary,travelerMoment:e.summary,status:'published',scriptedComic:true,category:n===1||n===9?'travel':'relationships',goalIds:[],personIds,situationIds,
  phraseIds:phrases.map(p=>p.id),fictionNote:e.fictionNote, source:{label:'UNESCO：舞台となった地域',url:e.source}, ...(n===12?{arcEnd:true}:{}),
  storyEvidence:{status:'source-grounded-fiction',sourceIds:[],confirmedFacts:['実在の街と文化遺産を参照'],dramatization:['人物・会話・施設での出来事は創作。'],sources:e.sources},
- panels:e.panels.map(({alt,caption},i)=>({src:'./assets/noir-turkey/'+id+'-panel-'+String(i+1).padStart(2,'0')+'.jpg',alt,caption,width:1000,height:667,layout:i===0||i===5?'wide':'standard'}))};
+ panels:e.panels.map(({alt,caption,assetSuffix},i)=>({src:'./assets/noir-turkey/'+id+'-panel-'+String(i+1).padStart(2,'0')+(assetSuffix||'')+'.jpg',alt,caption,width:1000,height:667,layout:i===0||i===5?'wide':'standard'}))};
  return [id,{episode,dialogue,phrases}];
 }));
 export const turkeyPhrases=Object.values(turkey).flatMap(e=>e.phrases);

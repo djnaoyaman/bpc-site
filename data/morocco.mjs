@@ -7,7 +7,7 @@ const editions = {
     "panels": [
       {
         "alt": "ブー・ジュルード門。青い装飾の下をレンがくぐる。",
-        "caption": "青い門を入る。欲しかったのは土産ではない。土のかけらが、どうすればあんな模様になるのか、手元を見てみたかった。"
+        "caption": "ギョレメの石畳で見た四つの尖りを、青い門をくぐるときに思い出した。木に刻んだ星は、土のかけらを合わせると、どんな手つきでできるのだろう。"
       },
       {
         "alt": "細い石段を上る人たちと、石壁に寄って道を譲るレン。",
@@ -126,7 +126,7 @@ const editions = {
       },
       {
         "alt": "イドリスの作業を眺めているレンに、ヤスミンが話す。",
-        "caption": "つぎの一片に進むまでの間が、思っていたより長い。"
+        "caption": "次の一片を待つあいだに、ヤスミンは天板の縁を指でなぞった。教える手と覚える手が並ぶには、この幅がいるという。"
       },
       {
         "alt": "手元を見下ろす。指で青と白の陶片を分ける。",
@@ -229,7 +229,7 @@ const editions = {
       },
       {
         "alt": "棚の高さから、商品と腰をかがめたレンを見上げる。",
-        "caption": "値段の上に、別の名前があった。"
+        "caption": "値段の上に、別の名前があった。レンはその名前を、作った人の名前だと思った。"
       },
       {
         "alt": "レンの肩越しに、店の奥を見つめるイドリスが見える。",
@@ -336,7 +336,7 @@ const editions = {
       },
       {
         "alt": "棚を背にしたラシードが、手を広げて答える。",
-        "caption": "ラシードは札を取りに行かなかった。"
+        "caption": "ラシードは札を取りに行かなかった。あの名前を誰からどう聞いたか、先に確かめたがった。レンは、名が書いてあれば作った人の名だと思い込んでいた。"
       },
       {
         "alt": "店の戸口から、先に外へ出たイドリスの背中が見える。",
@@ -438,8 +438,9 @@ const editions = {
         "caption": "言葉を探している間、イドリスは庭の水を見ていた。"
       },
       {
-        "alt": "アーチの下を工房の方へ歩いていく二人。",
-        "caption": "外に出ると、細い道にまた靴音が戻ってきた。"
+        "alt": "フェズ旧市街の石のアーチの下。濃い葡萄色の長衣の型取り屋が、紙型の角を指でそろえてイドリスに注文の条件を持ちかける。",
+        "caption": "工房に戻る途中、型取り屋に呼び止められた。彼は二つ折りの紙型の角をそろえ、イドリスに条件を出した。",
+        "asset": "ma-05-panel-05-folio-v1.jpg"
       },
       {
         "alt": "ヤスミンが工房の机に寄りかかり、戻った二人を迎える。",
@@ -508,6 +509,13 @@ const editions = {
         "en": "Thanks. I’ll sit for a bit.",
         "ja": "ありがとう。少し座ります。",
         "id": "ma-05-line-08"
+      },
+      {
+        "id": "ma-05-line-09",
+        "panel": 5,
+        "speaker": "型取り屋",
+        "en": "I’ll place another order if it goes under my shop’s name.",
+        "ja": "次も私の店の名前で出すなら、追加で注文します。"
       }
     ],
     "fictionNote": "フェズ旧市街は実在します。工房・店舗・登場人物・出来事・会話は創作です。",
@@ -526,7 +534,7 @@ const editions = {
     "panels": [
       {
         "alt": "ヤスミンが、空いた作業台に古い布を広げる。",
-        "caption": "ヤスミンが棚を一段空けた。イドリスは廊下にあった台を見つめている。"
+        "caption": "ヤスミンは空いた台に古い布を広げた。イドリスは追加の注文が来たら使うつもりだった時間を数えていた。"
       },
       {
         "alt": "作業台に空の椅子が二脚。イドリスが片方を示す。",
@@ -645,7 +653,7 @@ const editions = {
       },
       {
         "alt": "イドリスがレンに向き直り、店を指ささずに話す。",
-        "caption": "レンは、まだラシードを訪ねなかった。"
+        "caption": "店に戻るのは、レンじゃない。札に名前があっても、その人が作ったとは言い切れない。レンは今度こそイドリスを待った。"
       },
       {
         "alt": "工房の奥の作業台。格子を通った光が表面を斜めに照らす。",
@@ -740,7 +748,7 @@ const editions = {
       },
       {
         "alt": "工房の空いた台のそばでヤスミンが腕を組む。",
-        "caption": "戻ると、奥の台にまだ道具が載っていなかった。"
+        "caption": "戻ると、ヤスミンが奥の台で箱をよける場所を決めていた。自分が教えられるときなら、見習いを迎えられる。"
       },
       {
         "alt": "明るい壁を背に話すイドリスの顔。",
@@ -858,8 +866,9 @@ const editions = {
         "caption": "星ではなく、ひし形で縁をつくった。真ん中はまだ空けてある。初めて来る人も、途中から手を入れられる。"
       },
       {
-        "alt": "作業台の両端。古い青い作品は布に包まれ、新しい見本は光の中にある。",
-        "caption": "机の端で、ふたつの青がそれぞれの場所を取った。"
+        "alt": "工房の台の向こうで、濃い葡萄色の袖を着た型取り屋が紙型を閉じる。台には古い星の布包みと新しい青と白のひし形の見本が離れて置かれている。",
+        "caption": "古い星と新しい見本を台に並べたまま、イドリスは伝えた。別の店の名で同じ星を増やす注文は受けない。",
+        "asset": "ma-09-panel-06-folio-v1.jpg"
       }
     ],
     "dialogue": [
@@ -924,6 +933,13 @@ const editions = {
         "en": "I think this is the one.",
         "ja": "これがよさそうです。",
         "id": "ma-09-line-08"
+      },
+      {
+        "id": "ma-09-line-09",
+        "panel": 6,
+        "speaker": "型取り屋",
+        "en": "Then I won’t place another order with you.",
+        "ja": "では、追加の注文はしません。"
       }
     ],
     "fictionNote": "フェズの旧市街と工芸を参照した創作です。工房、人物、作品や札をめぐるやり取りは架空で、実在する店や職人を描いたものではありません。",
@@ -950,7 +966,7 @@ const editions = {
       },
       {
         "alt": "ラシードが札を前に、横からの光を浴びて話す。",
-        "caption": ""
+        "caption": "ラシードが控えを持ってきた。札にあったのは、連絡を取るために控えた、品を持ち込んだ人の名前だった。作り手の名はどこにもなかった。"
       },
       {
         "alt": "ラシードの手が札をイドリスの方へ押す。隣には新しい見本。",
@@ -966,7 +982,7 @@ const editions = {
       },
       {
         "alt": "棚の端で古い作品と新しい見本のそばにそれぞれ札が置かれる。",
-        "caption": "同じ青でも、同じ札をのせる必要はなかった。"
+        "caption": "古い札は棚から外して、連絡用の控えに戻すことにした。古い星には分からない作者の名を足さない。新しい見本の名と、誰が台を使うかは別に決めた。"
       }
     ],
     "dialogue": [
@@ -1049,7 +1065,7 @@ const editions = {
     "panels": [
       {
         "alt": "床すれすれから見た工房の戸口。二人の若い見習いの靴が敷居を越える。",
-        "caption": "時間になると、戸の外に二人現れた。練習はヤスミンがそばにいるときだけ、と決めてある。"
+        "caption": "追加の注文を見込んで空けた時間に、注文は来なかった。ヤスミンが教える時間になると、戸の外に二人現れた。"
       },
       {
         "alt": "見習いの目の高さで、ヤスミンが机に載った練習用の陶片を指す。",
@@ -1172,7 +1188,7 @@ const editions = {
       },
       {
         "alt": "人が去った後の工房。開いた戸から光が入り、奥の作業台に落ちる。",
-        "caption": "タイルより先に、その台を思い出す気がした。手を置く場所が、まだ空いていた。"
+        "caption": "人が去っても、台には次の手を置く場所が空いていた。カイロの小さな劇場には、色より先に縫い目を覚える人がいる。ヤスミンがそう教えてくれた。"
       }
     ],
     "dialogue": [
@@ -1256,8 +1272,8 @@ export const morocco = Object.fromEntries(Object.entries(editions).map(([id,e])=
  const episode={title:e.title,place:e.place,summary:e.summary,travelerMoment:e.summary,status:'published',scriptedComic:true,category:n===1||n===9?'travel':'relationships',goalIds:[],personIds,situationIds,
  phraseIds:phrases.map(p=>p.id),fictionNote:e.fictionNote, source:{label:'UNESCO：舞台となった地域',url:e.source}, ...(n===12?{arcEnd:true}:{}),
  storyEvidence:{status:'source-grounded-fiction',sourceIds:[],confirmedFacts:['実在の街と文化遺産を参照'],dramatization:['人物・会話・施設での出来事は創作。'],sources:e.sources},
- panels:e.panels.map(({alt,caption},i)=>({src:'./assets/noir-morocco/'+id+'-panel-'+String(i+1).padStart(2,'0')+'.jpg',alt,caption,width:1000,height:667,layout:i===0||i===5?'wide':'standard'}))};
- return [id,{episode,dialogue,phrases}];
+ panels:e.panels.map(({alt,caption,asset},i)=>({src:'./assets/noir-morocco/'+(asset||id+'-panel-'+String(i+1).padStart(2,'0')+'.jpg'),alt,caption,width:1000,height:667,layout:i===0||i===5?'wide':'standard'}))};
+ return [id,{episode,dialogue:[...dialogue].sort((a,b)=>a.panel-b.panel),phrases}];
 }));
 export const moroccoPhrases=Object.values(morocco).flatMap(e=>e.phrases);
 export const moroccoDialogue=Object.values(morocco).flatMap(e=>e.dialogue);

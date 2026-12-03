@@ -1,4 +1,4 @@
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-laboca-v2';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-spool-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1';

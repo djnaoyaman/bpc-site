@@ -10,11 +10,11 @@ export const noirArt = {
       "caption": "乗り継ぎの表示を横目に、街へ出る人の流れに入った。街へ出る前に、朝ごはん。"
     },
     {
-      "src": "./noir/01/assets/p02.jpg",
+      "src": "./assets/noir-sg1/sg-01-panel-02-spool.jpg",
       "width": 720,
       "height": 720,
       "layout": "standard",
-      "alt": "レンがカフェのカウンターへ。隣の客の足元に銀色のケースがある。",
+      "alt": "レンがマヤのカウンターへ。灰色の客と銀色のケースの奥に、片肩に欠けた青い輪のような襟を持つ別の客がいる。",
       "caption": null
     },
     {
@@ -42,12 +42,12 @@ export const noirArt = {
       "caption": null
     },
     {
-      "src": "./noir/01/assets/p06.jpg",
+      "src": "./assets/noir-sg1/sg-01-panel-06-spool.jpg",
       "width": 720,
       "height": 720,
       "layout": "standard",
-      "alt": "隣の客が電話に出て、銀色のケースを手に席を立つ。",
-      "caption": null
+      "alt": "青い襟の客が自分の卓で琥珀色の駒を指で止める。別の席の灰色の客が、携帯を耳に当て、銀色のケースを手に奥へ歩く。",
+      "caption": "青い襟の男が琥珀色の駒を指で止めた。そのとき、隣の椅子が鳴った。"
     },
     {
       "src": "./assets/noir-cuts/sg01-07.jpg",
@@ -187,7 +187,8 @@ export const noirArt = {
       "src": "./assets/noir/sg03-09.jpg",
       "width": 681,
       "height": 572,
-      "layout": "quiet"
+      "layout": "quiet",
+      "caption": "道順の隣に、空港で見たケースの傷を一本だけ描いた。"
     },
     {
       "src": "./assets/noir/sg03-10.jpg",

@@ -378,7 +378,7 @@ export const finale = {
           }
         ]
       },
-      "afterword": "写真の端に、斜めの傷。朝食もまだ頼んでいなかったあの空港で、似た傷を見た。",
+      "afterword": "写真の端に、空港で見たような斜めの傷。あの青い襟と、椅子が鳴った音まで思い出した。",
       "fictionNote": "シンガポールの宿に共同で使える洗濯設備があることを参考に描いた創作です。描かれた宿、取材内容、会話は架空です。",
       "source": {
         "url": "https://www.thepodcapsulehotel.com/en/?lang=en",
@@ -1019,7 +1019,7 @@ export const finale = {
         {
           "src": "./assets/noir-finale/sg09-01.jpg",
           "alt": "雨に濡れたカンポン・グラムの路地。カフェの窓にリナとレン、二人の向かいに空席が見える。",
-          "caption": "約束の時刻を過ぎた。席は、まだ空いている。",
+          "caption": "十時には来なかった。昼を食べて戻っても、向かいの席は空いたままだった。",
           "layout": "wide",
           "width": 1080,
           "height": 608
@@ -1075,7 +1075,7 @@ export const finale = {
         {
           "src": "./assets/noir-finale/sg09-08.jpg",
           "alt": "夕方のカフェへ戻ってきた二人。リナは窓際へ向かい、レンは奥の入口を振り返る。",
-          "caption": "出発は次の便に。いま出れば、僕の話は写真だけでできあがってしまう。向かいの席は、まだ空けておいた。",
+          "caption": "空港へ向かうバスは次の便に。いま出れば、僕の話は写真だけでできあがってしまう。向かいの席は、まだ空けておいた。",
           "layout": "wide",
           "width": 1080,
           "height": 608
@@ -1775,9 +1775,9 @@ export const finale = {
           "height": 720
         },
         {
-          "src": "./assets/noir-finale/sg11-03.jpg",
-          "alt": "窓際の椅子の脇に銀色のケース。斜めの傷が光り、灰色の上着の客は奥の通路へ歩いていく。",
-          "caption": "斜めの傷。見覚えはあった。けれど、置いた理由までは分からない。",
+          "src": "./assets/noir-sg1/sg-11-panel-03-spool.jpg",
+          "alt": "窓際に傷のある銀色のケース。灰色の客が奥へ歩く。その手前で、青い襟の男がこちらに掌を向ける。",
+          "caption": "斜めの傷。見覚えがある。灰色の客が遠ざかる。その手前で、あの青い襟の男が僕に手を差し出した。",
           "layout": "quiet",
           "width": 1080,
           "height": 720
@@ -1793,7 +1793,7 @@ export const finale = {
         {
           "src": "./assets/noir-finale/sg11-05.jpg",
           "alt": "ファリドが床に座り、しゃがんだレンとリナに落ち着いて答える。",
-          "caption": null,
+          "caption": "追えば、あの男に聞ける。僕は通路に背を向け、ファリドのそばにしゃがんだ。",
           "layout": "standard",
           "width": 1080,
           "height": 720
@@ -2150,9 +2150,9 @@ export const finale = {
           "height": 860
         },
         {
-          "src": "./assets/noir-finale/sg12-07.jpg",
-          "alt": "カフェの入口からレンがテーブルを見る。さっきの席には一枚の絵葉書。",
-          "caption": "カフェの前をもう一度通ると、さっきまで何もなかったテーブルに、一枚の絵葉書があった。",
+          "src": "./assets/noir-sg1/sg-12-panel-07-spool.jpg",
+          "alt": "欠けた青い襟の男が、窓際の空いたテーブルに絵葉書を置く。",
+          "caption": "レンがカフェの前をもう一度通る、ほんの少し前。",
           "layout": "wide",
           "width": 960,
           "height": 640
@@ -2160,7 +2160,7 @@ export const finale = {
         {
           "src": "./assets/noir-finale/sg12-08.jpg",
           "alt": "窓の光が落ちるテーブル。レンの指先の下に差出人のない絵葉書がある。",
-          "caption": "宛名は「夜渡りへ」。差出人の名はなかった。",
+          "caption": "さっきの席に、絵葉書が一枚。宛名は「夜渡りへ」。差出人の名はなかった。",
           "layout": "quiet",
           "width": 960,
           "height": 480

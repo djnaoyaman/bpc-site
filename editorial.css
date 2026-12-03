@@ -133,17 +133,30 @@ main :where(a,button,input,select,summary):focus-visible {
 .author-signature{display:flex;align-items:center;gap:12px;margin:30px 0 4px;color:var(--ink);font-weight:700;letter-spacing:.12em}
 .author-signature img{display:block;width:64px;height:64px}
 
-/* Home: a four-frame graphic-serial poster; chapter art itself stays intact. */
+/* Home: a swipeable four-frame poster; chapter art itself stays intact. */
 .home-hero.journey-poster{display:block;padding:0;border:0;background:var(--ink);color:#fffdf7}
 .poster-mast{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding:11px clamp(12px,2.1vw,28px);color:#f5eddf;font:700 11px/1.45 ui-monospace,monospace;letter-spacing:.08em}
-.poster-frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-inline:4px}
+.poster-viewport{display:flex;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.poster-viewport::-webkit-scrollbar{display:none}
+.poster-viewport:focus-visible{outline:2px solid #ffd0b6;outline-offset:-2px}
+.poster-frames{box-sizing:border-box;flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-inline:4px}
 .poster-frame{display:grid;grid-template-rows:minmax(0,1fr) auto;min-width:0;color:#fffdf7;background:#111;text-decoration:none}
-.poster-frame img{display:block;width:100%;height:auto;aspect-ratio:4/4.25;object-fit:cover;filter:grayscale(1);min-height:0}
+.poster-frame img,.poster-art-placeholder{display:block;width:100%;height:auto;aspect-ratio:4/4.25;object-fit:cover;filter:grayscale(1);min-height:0}
 .poster-sg img{object-position:38% 50%}.poster-th img{object-position:56% 50%}.poster-kh img{object-position:49% 43%}.poster-in img{object-position:33% 45%}
 .poster-label{display:flex;align-items:center;gap:8px;padding:8px 9px;min-height:36px;font:700 11px/1.25 var(--sans,system-ui,sans-serif)}
 .poster-label b{color:#ff9c72;font:800 13px/1 ui-monospace,monospace}
 .poster-frame:is(:hover,:focus-visible) .poster-label{background:#34302d;color:#fff}
 .journey-poster .poster-frame:focus-visible{position:relative;z-index:1;outline:3px solid #ffd0b6;outline-offset:-3px}
+.poster-controls{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 clamp(9px,2.1vw,28px);color:#eee6d7}
+.poster-controls p{margin:0;font-size:12px;font-weight:700}
+.poster-pagination{display:flex;align-items:center;gap:4px;flex:none}
+.poster-pagination button{display:grid;place-items:center;width:44px;height:44px;color:#fffdf7;background:none;border:0;padding:0;cursor:pointer}
+.poster-pagination button[aria-disabled="true"]{color:#9e9285;cursor:default}
+.poster-pagination button:not([aria-disabled="true"]):hover{color:#ff9c72}
+.poster-pagination button:focus-visible{outline-offset:-4px}
+.poster-pagination svg{width:20px;height:20px}
+.poster-pagination button:first-child svg{transform:rotate(180deg)}
+.poster-page{min-width:6ch;text-align:center;font:700 12px/1 ui-monospace,monospace;white-space:nowrap}
 .poster-title{padding:clamp(10px,2vw,23px) clamp(12px,2.8vw,36px);background:#ef5218;color:#16110e}
 .poster-title p{margin:0 0 3px;font:800 11px/1.45 ui-monospace,monospace;letter-spacing:.09em}
 .journey-poster .poster-title h1{margin:0;font:900 clamp(26px,5.4vw,68px)/1.19 var(--sans,system-ui,sans-serif);letter-spacing:-.035em;color:#16110e}
@@ -156,7 +169,7 @@ main :where(a,button,input,select,summary):focus-visible {
 @media(max-width:620px){
  .poster-mast{font-size:9px;letter-spacing:.03em;padding-block:8px}
  .poster-frames{grid-template-columns:repeat(2,minmax(0,1fr))}
- .poster-frame img{aspect-ratio:1.57}
+ .poster-frame img,.poster-art-placeholder{aspect-ratio:1.57}
  .poster-label{min-height:24px;padding-block:5px}
  .poster-title p{font-size:9px}
  .poster-footer{padding-block:11px}

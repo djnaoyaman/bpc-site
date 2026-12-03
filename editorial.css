@@ -318,3 +318,27 @@ button.hero-chapters{border:0;background:none;padding:0;font-family:inherit;curs
 .footer-links > :where(button,a).text-link { color: inherit; border: 0; border-bottom: 1px solid currentColor; background: transparent; padding: 0; align-self: start; min-height: 44px; text-align: left; }
 .share-link-fallback { min-width: 0; width: min(100%, 24rem); font-size: 1rem; }
 .site-footer { padding-bottom: env(safe-area-inset-bottom, 0); }
+/* Map controls are ordinary buttons; the list below works without map gestures. */
+.journey-map{margin:0 0 clamp(22px,4vw,48px);background:#222321;color:#fff8ef;border:1px solid #474942}
+.journey-map-graphic{position:relative;isolation:isolate;background:#232923}
+.journey-map-graphic img{width:100%;height:auto;display:block}
+.journey-pin{position:absolute;left:var(--map-x);top:var(--map-y);transform:translate(-50%,-50%);width:44px;height:44px;display:grid;place-items:center;padding:0;border:0;color:#21170f;background:transparent}
+.journey-pin b{display:grid;place-items:center;width:clamp(21px,4vw,32px);aspect-ratio:1;border-radius:50%;background:#f4e8ce;border:2px solid #322a21;font:800 clamp(10px,1.65vw,14px)/1 system-ui;box-shadow:0 1px 4px #0008}
+.journey-pin[aria-pressed="true"] b,.journey-pin:hover b{background:#ff8557;color:#20160f}
+.journey-map button:focus-visible,.journey-map a:focus-visible{outline:2px solid #ffc5ad;outline-offset:3px}
+.journey-map-controls{padding:clamp(13px,3vw,32px)}
+.journey-map-controls>p{margin:0 0 9px;font-size:.9rem}
+.journey-region-list{display:flex;flex-wrap:wrap;gap:6px}
+.journey-region-switch{display:inline-flex;align-items:center;gap:5px;min-height:44px;border:1px solid #717166;background:#282b24;color:#fff8ef;padding:4px 8px;font-size:.83rem}
+.journey-region-switch b{font:800 .75rem/1 system-ui;color:#ffb89d}
+.journey-region-switch[aria-pressed="true"]{background:#f9eada;color:#1b1916;border-color:#f9eada}
+.journey-region-switch[aria-pressed="true"] b{color:#842d11}
+.journey-map-heading{margin:16px 0 5px;font-size:1rem}
+.journey-map-links{margin:0 0 8px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:3px 16px}
+.journey-map-links a{display:flex;align-items:center;gap:8px;min-height:44px;padding:3px 0;border-bottom:1px solid #54554c;font-size:.9rem}
+.journey-map-links a:hover{color:#ffad8d}
+.journey-map .journey-map-credit{margin:12px 0 0;color:#c7c2b5;font-size:.73rem}
+.journey-flags{display:inline-flex;gap:3px;flex:none;vertical-align:middle;align-items:center}
+.journey-flag{display:block;width:20px;height:15px;border-radius:1px;outline:1px solid #80766a78;outline-offset:-1px;background:url("./assets/journey-flags.png") var(--flag-offset) 50%/3100% 100% no-repeat}
+.journey-flag-label{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}
+@media(max-width:420px){.journey-map-links{grid-template-columns:1fr 1fr;gap:0 10px}.journey-flag{width:16px;height:12px}.journey-map-links a{gap:5px;flex-wrap:wrap}}

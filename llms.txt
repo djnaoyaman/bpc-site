@@ -1,0 +1,10 @@
+# Road Talk | ヒーロー、ひとり旅。
+
+> MINAの旅の経験に着想を得たフィクション漫画。街の光と影、旅先の会話を、日本語と英語で描きます。渡航案内や実在人物の記録ではありません。
+
+## 入口
+
+- [トップ](https://djnaoyaman.github.io/bpc-site/)
+- [旅の目次](https://djnaoyaman.github.io/bpc-site/#/explore)
+- [作者について](https://djnaoyaman.github.io/bpc-site/#/about)
+- [各編の紹介](https://djnaoyaman.github.io/bpc-site/llms-full.txt)

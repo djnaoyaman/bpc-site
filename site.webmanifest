@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "Road Talk | ヒーロー、ひとり旅。",
+  "short_name": "Road Talk",
+  "description": "あの街に、まだ話の続きがある。旅先の光と影を描く漫画と、旅先で使える英会話。",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#191919",
+  "theme_color": "#191919",
+  "icons": [
+    {
+      "src": "./assets/rt-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/rt-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/rt-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}

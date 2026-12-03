@@ -3,6 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHT3VKJ2"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta name="theme-color" content="#191919">
     <meta name="description" content="あの街に、まだ話の続きがある。旅先の光と影を描く漫画と、旅先で使える英会話。Road Talk（正式英題：Conversations on the Road）。">
     <link rel="canonical" href="https://djnaoyaman.github.io/bpc-site/">
@@ -10,9 +18,29 @@
     <meta property="og:site_name" content="Road Talk">
     <meta property="og:title" content="Road Talk | Conversations on the Road">
     <meta property="og:image" content="https://djnaoyaman.github.io/bpc-site/assets/noir-cuts/singapore-cover.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:description" content="あの街に、まだ話の続きがある。旅先の光と影を描く漫画と、旅先で使える英会話。">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="750">
+    <meta property="og:image:alt" content="旅の始まりを描いた、シンガポール編のコミック表紙">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Road Talk | ヒーロー、ひとり旅。">
+    <meta name="twitter:description" content="あの街に、まだ話の続きがある。旅先の光と影を描く漫画と、旅先で使える英会話。">
+    <meta name="twitter:image" content="https://djnaoyaman.github.io/bpc-site/assets/noir-cuts/singapore-cover.jpg">
+    <meta name="twitter:image:alt" content="旅の始まりを描いた、シンガポール編のコミック表紙">
+    <link rel="icon" href="./favicon.ico" sizes="any">
+    <link rel="icon" href="./assets/rt-icon.svg" type="image/svg+xml">
+    <link rel="icon" href="./assets/rt-icon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="./assets/rt-icon-180.png" sizes="180x180">
+    <link rel="mask-icon" href="./assets/rt-pin.svg" color="#ef5218">
+    <link rel="manifest" href="./site.webmanifest">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://djnaoyaman.github.io/bpc-site/#website","url":"https://djnaoyaman.github.io/bpc-site/","name":"Road Talk","alternateName":"Conversations on the Road","description":"あの街に、まだ話の続きがある。旅先の光と影を描く漫画と、旅先で使える英会話。","inLanguage":"ja"},{"@type":"CreativeWorkSeries","name":"ヒーロー、ひとり旅。","alternateName":"Conversations on the Road","url":"https://djnaoyaman.github.io/bpc-site/","inLanguage":["ja","en"],"image":"https://djnaoyaman.github.io/bpc-site/assets/noir-cuts/singapore-cover.jpg","author":{"@type":"Person","name":"MINA"}}]}</script>
+    <script type="module" src="./launch.mjs"></script>
     <title>Road Talk — あの街に、まだ話の続きがある。</title>
     <link rel="stylesheet" href="./styles.css?v=mina-author-v1">
-    <link rel="stylesheet" href="./editorial.css?v=hero-swipe-v1">
+    <link rel="stylesheet" href="./editorial.css?v=launch-pack-v1">
     <script type="module" src="./app.mjs?v=folio-notch-v1"></script>
   </head>
   <body>
@@ -36,9 +64,10 @@
     </main>
     <noscript><p class="noscript">このサイトの漫画とことば帳を開くには、ブラウザのJavaScriptを有効にしてください。</p></noscript>
     <footer class="site-footer">
-      <div class="footer-inner"><a href="#/" class="footer-wordmark" aria-label="Road Talk ホーム"><img class="footer-logo" src="./assets/road-talk.svg" width="518" height="120" alt="" loading="lazy" decoding="async"></a><p>言葉がなくても旅はできる。<br>言葉があると、もっといい。</p><div class="footer-links"><a href="#/about">作者 MINA の思い</a><span lang="en">Conversations on the Road</span></div></div>
+      <div class="footer-inner"><a href="#/" class="footer-wordmark" aria-label="Road Talk ホーム"><img class="footer-logo" src="./assets/road-talk.svg" width="518" height="120" alt="" loading="lazy" decoding="async"></a><p>言葉がなくても旅はできる。<br>言葉があると、もっといい。</p><div class="footer-links"><a href="#/about">作者 MINA の思い</a><button class="text-link" type="button" id="share-road-talk" hidden>このページを共有</button><a class="text-link" href="#main" id="back-to-top">ページの先頭へ</a><span lang="en">Conversations on the Road</span></div></div>
     </footer>
     <div id="live-message" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <div id="launch-message" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
   </body>
 </html>
 

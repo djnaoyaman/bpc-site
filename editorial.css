@@ -315,3 +315,6 @@ button.hero-chapters{border:0;background:none;padding:0;font-family:inherit;curs
 .chapter-shortcut-number{font-size:11px;color:var(--signal-dark);font-variant-numeric:tabular-nums}
 @media(max-width:940px){.home-chapter-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:590px){.home-chapter-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}.home-chapter-list a{padding-inline:3px;gap:4px;font-size:13px}.home-chapter-heading .eyebrow{flex-basis:100%}}
+.footer-links > :where(button,a).text-link { color: inherit; border: 0; border-bottom: 1px solid currentColor; background: transparent; padding: 0; align-self: start; min-height: 44px; text-align: left; }
+.share-link-fallback { min-width: 0; width: min(100%, 24rem); font-size: 1rem; }
+.site-footer { padding-bottom: env(safe-area-inset-bottom, 0); }

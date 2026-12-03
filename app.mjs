@@ -1,8 +1,9 @@
+import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1';
 import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1';
-import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs';
+import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=film-gate-v1';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -108,123 +109,16 @@ function phraseCard(phrase, index, withSource = false) {
   </article>`;
 }
 
-const posterArt = {
-  sg: ['./assets/noir-cuts/singapore-cover.jpg', 1280, 750],
-  th: ['./assets/noir-thailand/th-01-06.webp', 1120, 747],
-  kh: ['./assets/noir-cambodia/kh-25-03.jpg', 1000, 667],
-  in: ['./assets/noir-india/in-37-03.jpg', 1000, 667],
-  mx: ['./assets/noir-mx/mx-01-panel-04.jpg', 1000, 667],
-  pe: ['./assets/noir-pe/pe-01-panel-05.jpg', 1000, 667],
-  bo: ['./assets/noir-bo/bo-10-panel-01.jpg', 1000, 667],
-  us: ['./assets/noir-us/us-06-panel-01.jpg', 1000, 667],
-  sn: ['./assets/noir-sn/sn-12-panel-01.jpg', 1000, 667],
-  ke: ['./assets/noir-ke/ke-03-panel-01.jpg', 1000, 667],
-  nz: ['./assets/noir-nz/nz-01-panel-02.jpg', 1000, 667]
-};
-
-function renderPoster(chapters) {
-  const size = 4;
-  const pageCount = Math.ceil(chapters.length / size);
-  const pages = Array.from({length: pageCount}, (_, page) =>
-    `<div class="poster-frames" role="group" aria-label="${page + 1} / ${pageCount}">${chapters.slice(page * size, (page + 1) * size).map(({country, opening}) => {
-      const panel = opening.panels.find(item => item.src);
-      const art = posterArt[country.id] || (panel && [panel.src, panel.width, panel.height]);
-      return `<a class="poster-frame poster-${escape(country.id)}" href="${routeFor(opening)}" aria-label="${escape(country.name)}編 第1話を読む">
-        ${art ? `<img src="${escape(art[0])}" alt=""${art[1] && art[2] ? ` width="${art[1]}" height="${art[2]}"` : ''}${country.chapter === 1 ? ' fetchpriority="high"' : page ? ' loading="lazy" decoding="async"' : ' decoding="async"'}>` : '<span class="poster-art-placeholder" aria-hidden="true"></span>'}
-        <span class="poster-label"><b>${pad(country.chapter)}</b><span>${escape(country.name)}</span></span></a>`;
-    }).join('')}</div>`).join('');
-  return `<div class="poster-carousel" role="region" aria-label="漫画の各編">
-    <div class="poster-viewport" id="poster-viewport" tabindex="0" role="group" aria-label="公開中の全${chapters.length}編" aria-describedby="poster-hint">${pages}</div>
-    <div class="poster-controls">
-      <p id="poster-hint">左右にスワイプで各編を見る</p>
-      <div class="poster-pagination">
-        <button type="button" data-poster-prev aria-label="前の4編" aria-controls="poster-viewport" aria-disabled="true">${icon('chevron')}</button>
-        <span class="poster-page" role="status"><span class="sr-only">表示ページ </span><span data-poster-page>01</span> / ${pad(pageCount)}</span>
-        <button type="button" data-poster-next aria-label="次の4編" aria-controls="poster-viewport" aria-disabled="${pageCount < 2}">${icon('chevron')}</button>
-      </div>
-    </div>
-  </div>`;
-}
-
-function bindPoster() {
-  const viewport = document.getElementById('poster-viewport');
-  const carousel = viewport.closest('.poster-carousel');
-  const prev = carousel.querySelector('[data-poster-prev]');
-  const next = carousel.querySelector('[data-poster-next]');
-  const page = carousel.querySelector('[data-poster-page]');
-  const last = viewport.children.length - 1;
-  let current = 0;
-  const index = () => Math.min(last, Math.max(0, Math.round(viewport.scrollLeft / (viewport.clientWidth || 1))));
-  function update() {
-    const active = index();
-    if (active === current) return;
-    current = active;
-    page.textContent = pad(active + 1);
-    prev.setAttribute('aria-disabled', String(active === 0));
-    next.setAttribute('aria-disabled', String(active === last));
-  }
-  function go(target) {
-    if (target < 0 || target > last || target === index()) return;
-    const motion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    viewport.scrollTo({left: target * viewport.clientWidth, behavior: motion ? 'instant' : 'smooth'});
-  }
-  viewport.addEventListener('scroll', update, {passive: true});
-  prev.addEventListener('click', () => go(index() - 1));
-  next.addEventListener('click', () => go(index() + 1));
-  viewport.addEventListener('keydown', event => {
-    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    const target = {ArrowLeft: index() - 1, ArrowRight: index() + 1, Home: 0, End: last}[event.key];
-    if (typeof target !== 'number') return;
-    event.preventDefault();
-    go(target);
-  });
-}
-
 function renderHome() {
   document.title = 'Road Talk — あの街に、まだ話の続きがある。';
-  const highlights = publishedCountries;
   const chapters = publishedCountries
     .map(country => ({country, opening: publishedEpisodes.find(ep => ep.countryId === country.id)}))
     .sort((a, b) => a.country.chapter - b.country.chapter);
-  const chapterShortcuts = chapters
-    .map(({country, opening}) => `<li><a href="${routeFor(opening)}"><span class="chapter-shortcut-number" aria-hidden="true">${pad(country.chapter)}</span><span class="journey-flag-label">${chapterFlags(country.id)}${escape(country.name)}編</span><span class="sr-only"> 第1話を読む</span>${icon('chevron')}</a></li>`)
-    .join('');
-  const newChapters = ['ar', 'cl', 'nz'].map(id => countryById.get(id)).filter(country => country && publishedIn(country.id));
-  const episode = firstEpisode;
-  const newestCountry = countryFor(latestEpisode);
-  const newestComplete = completeArcs.has(newestCountry.id);
-  const cambodiaOpening = episodeById.get('kh-01');
-  const cambodiaFeature = cambodiaOpening?.status === 'published' ? `<section class="cambodia-feature" aria-labelledby="cambodia-feature-title">
-    <a class="cambodia-feature-cover" href="${routeFor(cambodiaOpening)}" aria-label="カンボジア編 第1話を読む"><img src="./assets/noir-cambodia/arc-cover.jpg" alt="映写機の光が川辺の夜を切り取る、カンボジア編の扉絵。" width="1000" height="1500" loading="lazy"></a>
-    <div class="cambodia-feature-body"><span class="eyebrow">CHAPTER 03 / CAMBODIA</span><h2 id="cambodia-feature-title">消された名前</h2><p>川辺で映画を観る。ただそれだけの夜をつくるために、レンはバッタンバンの裏通りまで来た。スクリーンには、ひとり分の名前が足りない。</p>
-    <div class="button-row"><a class="button" href="${routeFor(cambodiaOpening)}">カンボジア編を読む${icon('chevron')}</a><a class="text-link" href="#/explore?country=kh">全12話の目次</a></div></div></section>` : '';
-  main.innerHTML = `<div class="wrap">
-    <section class="home-hero journey-poster" aria-labelledby="home-title">
-      <div class="poster-mast"><span>CONVERSATIONS ON THE ROAD</span><span>GRAPHIC SERIAL / BY MINA</span></div>
-      ${renderPoster(chapters)}
-      <div class="poster-title"><p>漫画で旅する / A GRAPHIC JOURNEY</p><h1 id="home-title">ヒーロー、ひとり旅。</h1></div>
-      <div class="poster-footer"><p>あの街に、まだ話の続きがある。</p><div class="button-row"><a class="button poster-start" href="${routeFor(episode)}">第1話から旅に出る${icon('chevron')}</a><button type="button" class="hero-chapters" data-home-chapters>各編を選ぶ <span class="diagonal-arrow" aria-hidden="true"></span></button></div></div>
-    </section>
-    <div class="introduction-line release-line"><span class="release-label">PUBLICATION LOG</span><strong>${publishedSummary}</strong><a class="text-link" href="${routeFor(latestEpisode)}">${escape(newestCountry.name)}編の${newestComplete ? '最終話' : '最新話'} <span class="diagonal-arrow" aria-hidden="true"></span></a></div>
-    <nav class="home-chapter-index" aria-labelledby="home-chapter-title">
-      <div class="home-chapter-heading"><span class="eyebrow" lang="en">CHAPTER INDEX</span><h2 id="home-chapter-title" tabindex="-1">各編を読む</h2><p>どの編も第1話から読めます。</p></div>
-      <ol class="home-chapter-list" role="list">${chapterShortcuts}</ol>
-    </nav>
-    ${newChapters.length ? `<section class="section-space" aria-labelledby="new-arcs-title"><div class="section-heading"><div><span class="eyebrow">CHAPTERS 22–24 / NEW STORIES</span><h2 id="new-arcs-title">三つの旅へ。</h2></div></div><div class="country-grid">${newChapters.map(country => `<article class="country-card"><span class="eyebrow">${escape(country.name)}編 / ${completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話' : publishedIn(country.id) + '話公開中'}</span><h3>${escape(country.title)}</h3><p>${escape(country.mood)}</p><div class="button-row"><a class="text-link" href="${routeFor(publishedEpisodes.find(episode => episode.countryId === country.id))}" aria-label="${escape(country.name)}編を第1話から読む">第1話から読む</a><a class="text-link" href="${chapterUrl(country.id, 'published')}" aria-label="${escape(country.name)}編の目次">目次</a></div></article>`).join('')}</div></section>` : ''}
-    <section class="cambodia-feature nepal-feature" aria-labelledby="nepal-feature-title">
-    <a class="cambodia-feature-cover" href="#/read/np-01" aria-label="ネパール編 第1話を読む"><img src="./assets/noir-nepal/arc-cover.jpg" alt="雨の谷道で、レンと少年が並んで歩く。" width="1000" height="1500" loading="lazy"></a>
-    <div class="cambodia-feature-body"><span class="eyebrow">CHAPTER 06 / NEPAL</span><h2 id="nepal-feature-title">最後の日、山を見上げた</h2><p>作者 MINA がネパールで少年と歩いた二週間の記憶から。雨で凍える道の先で、レンはエベレストを見上げる。</p><div class="button-row"><a class="button" href="#/read/np-01">ネパール編を読む${icon('chevron')}</a><a class="text-link" href="#/explore?country=np&amp;status=published">全12話の目次</a></div></div></section>
-    <section class="cambodia-feature vietnam-feature" aria-labelledby="vietnam-feature-title">
-    <a class="cambodia-feature-cover" href="#/read/vn-01" aria-label="ベトナム編 第1話を読む"><img src="./assets/noir-vietnam/arc-cover.jpg" alt="夜明けのホイアン。仕立て屋の手元と石畳に長い影が伸びる。" width="1000" height="1500" loading="lazy"></a>
-    <div class="cambodia-feature-body"><span class="eyebrow">CHAPTER 05 / VIETNAM</span><h2 id="vietnam-feature-title">この名前で、縫い直す</h2><p>ハノイからホイアンへ。古いミシンは直った。けれど、仕立て屋リンの仕事場は閉じたままだった。</p><div class="button-row"><a class="button" href="#/read/vn-01">ベトナム編を読む${icon('chevron')}</a><a class="text-link" href="#/explore?country=vn&amp;status=published">全12話の目次</a></div></div></section>
-    ${cambodiaFeature}
-    <section class="section-space" aria-labelledby="first-episode-title"><div class="section-heading"><div><span class="eyebrow">02 / FIRST STORY</span><h2 id="first-episode-title">最初のひと言から。</h2></div><span class="badge">${publishedSummary}</span></div><article class="featured-episode"><a class="featured-image" href="${routeFor(episode)}" aria-label="第1話 ${escape(episode.title)}を読む"><span class="chapter-number-art" aria-hidden="true"><small>SINGAPORE</small><strong>01</strong><span>FIRST CONVERSATION</span></span></a><div class="featured-body"><div class="eyebrow">SINGAPORE / 旅のはじまり</div><h3>${titleMarkup(episode.title)}</h3><p>早朝の空港。初めての注文を終えたレンは、隣の客がひと口も飲まずに残したコーヒーに気づく。</p><div class="feature-meta"><span class="pill">${escape(episode.place)}</span><span class="pill">6フレーズ</span><span class="pill">聞き返す・注文する</span></div><a class="button" href="${routeFor(episode)}">漫画と会話を読む</a></div></article></section>
-    <section aria-labelledby="world-title"><div class="section-heading"><div><span class="eyebrow">03 / JOURNEY INDEX</span><h2 id="world-title">次は、どんな街へ。</h2></div><a class="text-link" href="#/world">世界の舞台を見る</a></div>${journeyMap(chapters, routeFor, escape)}<div class="country-grid">${highlights.map(country => `<a class="country-card" href="${chapterUrl(country.id, 'published')}"><div class="country-card-top"><span class="country-code">${pad(country.chapter)}</span>${statusBadge(publishedEpisodes.some(ep => ep.countryId === country.id) ? 'published' : 'planned')}</div><span class="eyebrow journey-flag-label">${chapterFlags(country.id)}${escape(country.name)}</span><h3>${escape(country.title)}</h3><div class="country-places">${country.places.map(escape).join(' / ')}</div><p>${escape(country.quest || country.longing || country.mood)}</p><div class="country-link"><span>この街の物語を見る</span><span>${completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話完結' : publishedIn(country.id) ? publishedIn(country.id) + '話公開中' : '全' + totalIn(country.id) + '話の計画'}</span></div></a>`).join('')}</div><p class="world-note">各章を第1話から読めます。その先の旅も、世界の街と出会いへ広げていきます。</p></section>
-    <section class="editorial-intro" aria-labelledby="travel-intro-title"><div><span class="eyebrow">04 / ENGLISH ON THE ROAD</span><h2 id="travel-intro-title">見た景色と、<br>交わした言葉が残る旅。</h2></div><div><p>明日には出るつもりだった街で、もう一泊。洗濯物が乾くのを待ちながら、知らない誰かの旅の話を聞く。お気に入りの食堂で、いつもの席に座る。</p><p>Road Talkが描くのは、そんな旅の時間です。主人公レンも、仲間に出会い、誰かに惹かれ、ときには失敗しながら、ひとり旅を続けていきます。</p><p>漫画のあとに、旅先で使う英語を読む・聞く。気になった言葉は、旅のことば帳へ。</p><a class="text-link" href="#/phrases">旅のことば帳を開く <span class="diagonal-arrow" aria-hidden="true"></span></a></div></section>
-    <div class="journey-strip"><article class="journey-note"><span>01 / STAY A LITTLE LONGER</span><h3>「もう一泊」が言えたら。</h3><p>宿の延泊、洗濯、次の町への移動。旅の毎日に必要な英語を、使う場面と一緒に。</p></article><article class="journey-note"><span>02 / GET A LITTLE CLOSER</span><h3>「もう少し話したい」を。</h3><p>相部屋の旅人、町で会った人、気になる相手。人との距離に合わせて、言葉を選ぶ。</p></article><article class="journey-note"><span>03 / SEE YOU SOMEWHERE</span><h3>「また会おう」の、その先へ。</h3><p>同じ街に戻る理由が、人になる。別れと再会も、この物語の大事な旅の一部です。</p></article></div>
-    <section class="author-banner" aria-labelledby="author-intro-title"><img class="author-mark" src="./assets/mina-logo.svg" alt="" width="56" height="56" loading="lazy"><div><h2 id="author-intro-title">英語は、得意でした。でも、旅先では。</h2><p>何十カ国も旅をした作者 MINA が、この物語に込めた思い。</p></div><a class="text-link" href="#/about">作者の思いを読む</a></section>
-  </div>`;
-  bindPoster();
+  main.innerHTML = filmHome({chapters, first:firstEpisode, latest:latestEpisode,
+    latestCountry:countryFor(latestEpisode), recent:chapters.slice(-3).map(x=>x.country.id),
+    route:routeFor, indexUrl:id=>chapterUrl(id,'published'), journeyMap, escape,
+    publishedSummary, sample:dialogueById.get('ren-menu')});
+  bindFilmHome(main);
 }
 
 function renderTranscript(episode) {
@@ -376,6 +270,7 @@ function renderRoute({focus = false} = {}) {
   let parts;
   try { parts = path.split('/').filter(Boolean).map(decodeURIComponent); } catch { parts = ['missing']; }
   currentRoute = parts[0] || 'home';
+  document.body.classList.toggle('route-film-home', !parts.length);
   currentEpisode = null;
   cancelSpeech();
   announce('');

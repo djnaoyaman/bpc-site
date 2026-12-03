@@ -39,6 +39,7 @@ let phraseQuery = '';
 let toastTimeout;
 let speechToken = 0;
 let activeClip = null;
+let sequenceActive = false;
 
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[char]));
 const pad = number => String(number).padStart(2, '0');
@@ -122,9 +123,13 @@ function renderHome() {
   bindFilmHome(main);
 }
 
+function renderSequenceButton() {
+  return `<button type="button" class="switch-button" data-play-episode aria-pressed="false" aria-label="この話の英語台詞を一括再生"><span data-sequence-label>英語を一括再生</span></button>`;
+}
+
 function renderTranscript(episode) {
   const lines = dialogue.filter(line => line.episodeId === episode.id);
-  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">会話を読む・聞く</h2><button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">スピーカーを押すと、登場人物ごとの話し方で英語が聞けます。和訳は各コマとこの会話原稿で切り替えられます。</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
+  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">会話を読む・聞く</h2>${lines.length ? renderSequenceButton() : ''}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">スピーカーを押すと、登場人物ごとの話し方で英語が聞けます。和訳は各コマとこの会話原稿で切り替えられます。</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
 }
 
 function renderPractice(episode) {
@@ -152,7 +157,7 @@ function renderReader(id) {
     ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>次の話へ <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
     : '';
   main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
-    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-controls"><button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>${(panel.caption || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
+    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-controls">${renderSequenceButton()}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>${(panel.caption || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
     ${renderPractice(episode)}
     <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
@@ -304,18 +309,20 @@ function renderRoute({focus = false} = {}) {
 function cancelSpeech() {
   speechToken += 1;
   if (activeClip) { activeClip.pause(); activeClip = null; }
+  setSequenceActive(false);
 }
 
-// A fixed recording per line keeps pronunciation and cast consistent across devices.
-function speak(speaker, lineId) {
-  cancelSpeech();
-  const token = speechToken;
-  const failure = '音声を再生できませんでした。通信状況を確認して、もう一度お試しください。';
-  if (!lineId || typeof Audio !== 'function') {
-    announce(failure, 5500);
-    return;
-  }
-  try {
+function setSequenceActive(playing) {
+  sequenceActive = playing;
+  main.querySelectorAll('[data-play-episode]').forEach(button => {
+    button.setAttribute('aria-pressed', String(playing));
+    button.setAttribute('aria-label', playing ? '英語の一括再生を停止' : 'この話の英語台詞を一括再生');
+    button.querySelector('[data-sequence-label]').textContent = playing ? '一括再生を停止' : '英語を一括再生';
+  });
+}
+
+// Single lines and full episodes use the same fixed cast recordings.
+function recordingUrl(speaker, lineId) {
     const voiceDirectory = speaker === 'レン' && renKebin.has(lineId) ? 'voice-ren-kebin-v1' : 'voice-v1';
     const url = new URL(`./assets/${voiceDirectory}/${encodeURIComponent(lineId)}.mp3`, import.meta.url);
     if (speaker === 'レン') url.searchParams.set('v','ren-young-v1');
@@ -332,23 +339,68 @@ function speak(speaker, lineId) {
     if (/^(mx|pe|bo)-/.test(lineId)) url.searchParams.set('v','americas-cast-v1');
     if (lineId === 'bo-04-line-07') url.searchParams.set('v','folio-bo-merchant-v1');
     if (/^(tr|ma|eg)-/.test(lineId)) url.searchParams.set('v','three-arcs-cast-v1');
-    const audio = new Audio(url.href);
-    activeClip = audio;
-    const fail = () => {
-      if (token === speechToken && activeClip === audio) {
-        activeClip = null;
-        announce(failure, 5500);
-      }
-    };
-    audio.addEventListener('playing', () => {
-      if (token === speechToken) announce((speaker || '登場人物') + 'の音声を再生しています。', 0);
-    });
-    audio.addEventListener('ended', () => {
-      if (token === speechToken) { activeClip = null; announce('再生が終わりました。', 2000); }
-    });
-    audio.addEventListener('error', fail, {once:true});
+  return url;
+}
+
+function playRecording(audio, speaker, lineId, token, onEnd, progress = '') {
+  const failure = '音声を再生できませんでした。通信状況を確認して、もう一度お試しください。';
+  const current = () => token === speechToken && activeClip === audio;
+  const fail = () => {
+    if (!current()) return;
+    cancelSpeech();
+    announce(failure, 5500);
+  };
+  if (!lineId || !current()) { fail(); return; }
+  audio.onplaying = () => { if (current()) announce(progress + (speaker || '登場人物') + 'の音声を再生しています。', 0); };
+  audio.onended = () => { if (current()) onEnd(); };
+  audio.onerror = fail;
+  try {
+    audio.src = recordingUrl(speaker, lineId).href;
     audio.play().catch(fail);
-  } catch { announce(failure, 5500); }
+  } catch { fail(); }
+}
+
+function speak(speaker, lineId) {
+  cancelSpeech();
+  if (!lineId || typeof Audio !== 'function') {
+    announce('このフレーズには再生できる音声がありません。', 5500);
+    return;
+  }
+  const token = speechToken;
+  const audio = new Audio();
+  activeClip = audio;
+  playRecording(audio, speaker, lineId, token, () => {
+    activeClip = null;
+    announce('再生が終わりました。', 2000);
+  });
+}
+
+function toggleEpisodePlayback() {
+  if (sequenceActive) {
+    cancelSpeech();
+    announce('一括再生を停止しました。', 2000);
+    return;
+  }
+  if (!currentEpisode || typeof Audio !== 'function') return;
+  const lines = dialogue.filter(line => line.episodeId === currentEpisode.id)
+    .sort((a, b) => (a.panel ?? Number.MAX_SAFE_INTEGER) - (b.panel ?? Number.MAX_SAFE_INTEGER));
+  if (!lines.length) return;
+  cancelSpeech();
+  const token = speechToken;
+  const audio = new Audio();
+  activeClip = audio;
+  setSequenceActive(true);
+  function next(index) {
+    if (token !== speechToken) return;
+    if (index >= lines.length) {
+      cancelSpeech();
+      announce('この話の英語台詞をすべて再生しました。', 3500);
+      return;
+    }
+    const line = lines[index];
+    playRecording(audio, line.speaker, line.id, token, () => next(index + 1), `${index + 1} / ${lines.length}：`);
+  }
+  next(0);
 }
 
 function syncExploreUrl() {
@@ -384,6 +436,8 @@ main.addEventListener('click', event => {
     const result = store.toggleRead(button.dataset.readEpisode);
     if (result.ok) announce(result.state.readEpisodeIds.includes(button.dataset.readEpisode) ? '読了を記録しました。次の旅でも、ひと言を。' : '読了の記録を外しました。');
     else announce(result.error || result.state.notice || '端末に保存できませんでした。この画面を開いている間だけ記録します。', 6500);
+  } else if (button.hasAttribute('data-play-episode')) {
+    toggleEpisodePlayback();
   } else if (button.dataset.speakPhrase) {
     const phrase = phraseById.get(button.dataset.speakPhrase);
     const line = lineByPhraseId.get(phrase?.id);

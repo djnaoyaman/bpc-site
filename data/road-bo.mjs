@@ -1472,7 +1472,7 @@ export const bo={
           "layout": "wide"
         },
         {
-          "src": "./assets/noir-bo/bo-06-panel-02.jpg",
+          "src": "./assets/noir-bo/bo-06-panel-02.jpg?v=noir-bo-rina-v1",
           "alt": "リナが録音機の前の机で携帯を耳に当てる。",
           "caption": "リナは別の街で、取材音声を仕分けていた。",
           "width": 1000,
@@ -1488,7 +1488,7 @@ export const bo={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-bo/bo-06-panel-04.jpg",
+          "src": "./assets/noir-bo/bo-06-panel-04.jpg?v=noir-bo-rina-v1",
           "alt": "リナがペンを横向きに置いて電話を聞いている。",
           "caption": "リナは、持っていたペンを机に置いた。",
           "width": 1000,
@@ -2034,7 +2034,7 @@ export const bo={
           "layout": "wide"
         },
         {
-          "src": "./assets/noir-bo/bo-08-panel-02.jpg",
+          "src": "./assets/noir-bo/bo-08-panel-02.jpg?v=noir-bo-rina-v1",
           "alt": "シンガポールの夜の窓。リナが片手で閉める。",
           "caption": "電話の向こうで、リナが窓を閉めた。",
           "width": 1000,
@@ -2058,7 +2058,7 @@ export const bo={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-bo/bo-08-panel-05.jpg",
+          "src": "./assets/noir-bo/bo-08-panel-05.jpg?v=noir-bo-rina-v1",
           "alt": "リナが電話の横で温かいカップを持ち上げる。",
           "caption": "先のことは、まだ何も決めない。",
           "width": 1000,

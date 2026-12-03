@@ -2187,7 +2187,7 @@ export const zf={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-zf/zf-09-panel-03.jpg",
+          "src": "./assets/noir-zf/zf-09-panel-03.jpg?v=noir-zf-ren-v1",
           "alt": "向かいの屋根に昨日の水滴が残る。レンが宿の鍵を返す。",
           "caption": "先の移動を一日ずらしたことは、自分のことでしかなかった。",
           "width": 1000,

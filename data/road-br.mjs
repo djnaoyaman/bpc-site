@@ -65,7 +65,7 @@ export const br={
         {
           "src": "./assets/noir-br/br-01-panel-03.jpg",
           "alt": "半開きの木戸から、弓形の楽器を持つ人の手が見える。",
-          "caption": "港へ下る道はわかった。それでも、音のする戸口で足を止めた。",
+          "caption": "港へ下る道はわかった。それでも、音のする戸口で足を止めた。この奥へ入っていいか、誰に聞けばいいんだろう。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1168,7 +1168,7 @@ export const br={
         {
           "src": "./assets/noir-br/br-05-panel-06.jpg",
           "alt": "広く感じるようになった中庭に、レンの影だけが残る。",
-          "caption": "",
+          "caption": "追いかければ、もう一度くらいは頼めた。でも、それでは「今日はここまで」を聞いたことにならない。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2485,7 +2485,7 @@ export const br={
         {
           "src": "./assets/noir-br/br-10-panel-02.jpg",
           "alt": "レンの靴は、空いた場所へ踏み込まず止まっている。",
-          "caption": "",
+          "caption": "レンは、空いた場所を自分の番にしなかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

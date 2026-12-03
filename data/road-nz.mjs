@@ -68,7 +68,7 @@ export const nz={
         {
           "src": "./assets/noir-nz/nz-01-panel-04.jpg",
           "alt": "レンの古いノートが、レジ前の台からはみ出す。",
-          "caption": "",
+          "caption": "ノートには、北の旅で描いた空ばかり。テカポでは、そこにない南の空を、自分の目で確かめたかった。",
           "width": 1000,
           "height": 667,
           "layout": "standard"
@@ -1144,7 +1144,7 @@ export const nz={
         {
           "src": "./assets/noir-nz/nz-05-panel-06.jpg",
           "alt": "エヴァは二枚の紙を一緒に持って立つ。",
-          "caption": "",
+          "caption": "明日の会が迫る。エヴァの手には、まだ名前を書いていない二枚の紙。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -2469,7 +2469,7 @@ export const nz={
         {
           "src": "./assets/noir-nz/nz-10-panel-06.jpg",
           "alt": "レンは、何も言わずに聞き続ける。",
-          "caption": "",
+          "caption": "答えを足すほうが、黙って聞くより簡単だった。それでもレンは口を挟まなかった。",
           "width": 1000,
           "height": 667,
           "layout": "wide"

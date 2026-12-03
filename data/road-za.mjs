@@ -855,7 +855,7 @@ export const za={
         {
           "src": "./assets/noir-za/za-04-panel-01.jpg",
           "alt": "二人はディストリクト・シックス博物館の外を通る。",
-          "caption": "彼女は博物館の前を通り過ぎ、自分の地図を出せる席を探した。",
+          "caption": "第六地区では、アパルトヘイトのもとで、多くの住民が家を追われた。ナディアは博物館の前を通り過ぎ、自分の地図を出せる席を探した。",
           "width": 1000,
           "height": 667,
           "layout": "wide"
@@ -1963,7 +1963,7 @@ export const za={
         {
           "src": "./assets/noir-za/za-08-panel-05.jpg",
           "alt": "レンは濡れた手帳を、強く握るのをやめる。",
-          "caption": "",
+          "caption": "またふたりの予定を決めそうになって、レンは手帳を握る指をゆるめた。",
           "width": 1000,
           "height": 667,
           "layout": "standard"

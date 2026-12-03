@@ -2999,7 +2999,7 @@ export const cambodia = {
         {
           "src": "./assets/noir-cambodia/kh-36-06.jpg",
           "alt": "レンが、古い店家の並ぶ川沿いの小道を一人で歩き出す。",
-          "caption": "インドのことが、ふと頭に浮かんだ。川から離れても、ここで聞いた声はしばらく残りそうだった。",
+          "caption": "バッタンバンを出る。次の街では、どんな音が朝を始めるのか、自分の耳で確かめたくなった。",
           "width": 1000,
           "height": 563,
           "layout": "standard"

@@ -964,4 +964,9 @@ export const renKebin = new Set([
   "nz-12-line-03",
   "nz-12-line-05",
   "nz-12-line-08",
+  "ee-08-line-02",
+  "zf-06-line-03",
+  "za-04-line-06",
+  "ar-12-line-04",
+  "cl-10-line-01",
 ]);

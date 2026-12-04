@@ -1937,8 +1937,8 @@ export const zf={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-zf/zf-08-panel-05.jpg",
-          "alt": "紙が一枚、レンから離れていく。",
+          "src": "./assets/noir-zf/zf-08-panel-05-v2.jpg",
+          "alt": "〈半券屋〉の白い手袋が薄紙をめくる。印刷見本には滝と鉄橋が一枚に描かれている。",
           "caption": "",
           "width": 1000,
           "height": 667,

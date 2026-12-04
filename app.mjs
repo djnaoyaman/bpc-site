@@ -1,7 +1,7 @@
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-ma-v1';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1';

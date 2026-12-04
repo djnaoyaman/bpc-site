@@ -1929,7 +1929,7 @@ export const zf={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-zf/zf-08-panel-04.jpg",
+          "src": "./assets/noir-zf/zf-08-panel-04-ink-v3.jpg",
           "alt": "レンの顔の半分が窓の枠の暗がりに入る。",
           "caption": "口に出せば、あの大きさで名前は残らない。",
           "width": 1000,
@@ -1945,7 +1945,7 @@ export const zf={
           "layout": "standard"
         },
         {
-          "src": "./assets/noir-zf/zf-08-panel-06.jpg",
+          "src": "./assets/noir-zf/zf-08-panel-06-ink-v3.jpg",
           "alt": "ドーラの指は、表紙ではなく二枚の小さい紙の間に止まる。",
           "caption": "紙が減って、ようやく席がひとつ空いた。",
           "width": 1000,

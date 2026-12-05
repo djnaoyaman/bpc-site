@@ -1,1 +1,1 @@
-export const releasedStaticVideos = new Set(["sg-01", "sg-02", "sg-03", "sg-04", "sg-05", "sg-06", "sg-07", "sg-08", "sg-09", "sg-10", "sg-11", "sg-12"]);
+export const releasedStaticVideos = new Set(["sg-01", "sg-02", "sg-03", "sg-04", "sg-05", "sg-06", "sg-07", "sg-08", "sg-09", "sg-10", "sg-11", "sg-12", "th-01", "th-02", "th-03", "th-04", "th-05", "th-06", "th-07", "th-08", "th-09", "th-10", "th-11", "th-12"]);

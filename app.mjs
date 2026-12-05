@@ -1,4 +1,4 @@
-import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-15';
+import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-16';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1';

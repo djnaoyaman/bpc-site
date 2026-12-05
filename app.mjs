@@ -140,9 +140,9 @@ function renderPractice(episode) {
   return `<section id="practice" class="side-section" aria-labelledby="practice-title"><span class="eyebrow">03 / YOUR TURN</span><h2 id="practice-title">今度は、あなたの番。</h2><p>${escape(practice.instruction || `${practice.speaker}の言葉に、何と答えますか。`)}</p><div class="practice-question"><span class="practice-speaker">${escape(practice.speaker)}</span><span lang="${episode.countryId === 'th' ? 'ja' : 'en'}">${escape(practice.prompt)}</span></div><div class="practice-options">${practice.options.map(option => `<button type="button" lang="en" data-answer="${escape(option.id)}">${escape(option.en)}</button>`).join('')}</div><p id="practice-feedback" class="practice-feedback" role="status" aria-live="polite"></p></section>`;
 }
 
-function panelScript(episode, panel, number, typeDemo = false) {
+function panelScript(episode, panel, number, animateCaption = false) {
   const items = dialogue.filter(line => line.episodeId === episode.id && line.panel === number);
-  const caption = panel.caption ? `<p class="transcript-note"${typeDemo ? ' data-typewritten-caption' : ''}>${escape(panel.caption)}</p>` : '';
+  const caption = panel.caption ? `<p class="transcript-note"${animateCaption ? ' data-typewritten-caption' : ''}>${escape(panel.caption)}</p>` : '';
   return `<figcaption class="transcript">${caption}${items.map(line => `<div class="dialogue-line${line.speaker === 'レン' ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</figcaption>`;
 }
 
@@ -156,11 +156,12 @@ function renderEpisodeVideo(episode) {
   return `<details class="vn-episode-film" data-vietnam-film-url="${escape(videoUrl)}" data-video-poster="${escape(poster)}" data-video-label="${escape(label)}"><summary>字幕つき動画を見る <span class="vn-episode-film-meta">英語音声・日英字幕</span></summary><div class="vn-episode-film-body"><div data-vietnam-video-slot></div><p>元のコマを順に表示します。<a href="${escape(videoUrl)}">動画ファイルを開く</a></p></div></details>`;
 }
 
-function renderReader(id, typeDemo = false) {
+function renderReader(id) {
   const episode = episodeById.get(id);
   if (!episode) return renderNotFound();
   if (episode.status !== 'published') return renderPlan(id);
   currentEpisode = episode;
+  const hasCaptions = episode.panels.some(panel => Boolean(panel.caption));
   const country = countryFor(episode);
   document.title = `第${episode.chapterNumber}話 ${episode.title} | Road Talk`;
   const episodePhrases = episode.phraseIds.map(phraseId => phraseById.get(phraseId)).filter(Boolean);
@@ -169,7 +170,7 @@ function renderReader(id, typeDemo = false) {
     ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>次の話へ <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
     : '';
   main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div>${renderEpisodeVideo(episode)}</header>
-    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-controls">${renderSequenceButton()}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>${typeDemo ? '<div class="comic-controls" aria-label="地の文の表示サンプル"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button><a href="#/read/mg-04" class="text-link">通常表示</a></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>${(panel.caption || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, typeDemo) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
+    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2><div class="comic-controls">${renderSequenceButton()}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>${hasCaptions ? '<div class="comic-controls" role="group" aria-label="地の文の表示"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}><img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>${(panel.caption || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, hasCaptions) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> 今日の${episodePhrases.length}フレーズ</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。</p></section>
     ${renderPractice(episode)}
     <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
@@ -279,7 +280,7 @@ function renderNotFound() {
   main.innerHTML = `<div class="wrap not-found"><span class="eyebrow">A DIFFERENT WAY TO GO</span><h1>このページは見つかりませんでした。</h1><p>旅の目次から、読みたい場面を探せます。</p><a class="button" href="#/explore">旅の目次を開く</a></div>`;
 }
 
-function bindCaptionTypeDemo() {
+function bindCaptionTyping() {
   const captions = Array.from(main.querySelectorAll('[data-typewritten-caption]'));
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const reveal = main.querySelector('[data-caption-reveal]');
@@ -352,11 +353,11 @@ function bindCaptionTypeDemo() {
   };
 }
 
-let stopCaptionTypeDemo = () => {};
+let stopCaptionTyping = () => {};
 
 function renderRoute({focus = false} = {}) {
-  stopCaptionTypeDemo();
-  stopCaptionTypeDemo = () => {};
+  stopCaptionTyping();
+  stopCaptionTyping = () => {};
   const previousRoute = currentRoute;
   const hash = location.hash.startsWith('#/') ? location.hash.slice(1) : '/';
   const separator = hash.indexOf('?');
@@ -370,17 +371,14 @@ function renderRoute({focus = false} = {}) {
   cancelSpeech();
   announce('');
   if (!parts.length) renderHome();
-  else if (parts[0] === 'read' && parts.length === 2) {
-    const typeDemo = parts[1] === 'mg-04' && params.get('caption') === 'type';
-    renderReader(parts[1], typeDemo);
-    if (typeDemo) stopCaptionTypeDemo = bindCaptionTypeDemo();
-  }
+  else if (parts[0] === 'read' && parts.length === 2) renderReader(parts[1]);
   else if (parts[0] === 'plan' && parts.length === 2) renderPlan(parts[1]);
   else if (parts[0] === 'explore' && parts.length === 1) renderExplore(params);
   else if (parts[0] === 'phrases' && parts.length === 1) renderPhrasebook();
   else if (parts[0] === 'about' && parts.length === 1) renderAbout();
   else if (parts[0] === 'world' && parts.length === 1) renderWorld();
   else renderNotFound();
+  if (main.querySelector('[data-typewritten-caption]')) stopCaptionTyping = bindCaptionTyping();
   const brand = document.querySelector('.brand');
   if (currentRoute === 'home') brand.setAttribute('aria-current','page'); else brand.removeAttribute('aria-current');
   document.querySelectorAll('[data-nav]').forEach(link => {

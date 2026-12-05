@@ -1,0 +1,8 @@
+.vn-episode-film{border:1px solid currentColor;border-color:var(--line,rgba(132,132,132,.45));margin:1rem 0 0;max-width:54rem;background:var(--surface,#f6efe4)}
+.vn-episode-film>summary{padding:.75rem 1rem;cursor:pointer;min-height:44px;font-weight:700;line-height:1.45;overflow-wrap:anywhere}
+.vn-episode-film>summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.vn-episode-film-meta{font-size:.84em;font-weight:500;margin-inline-start:.62em;color:inherit}
+.vn-episode-film-body{padding:0 clamp(.65rem,2vw,1rem) .85rem;min-width:0}
+.vn-episode-film-body video{aspect-ratio:16/9;display:block;width:100%;height:auto;max-width:100%;background:#101010;object-fit:contain;border-radius:0}
+.vn-episode-film-body p{font-size:.84em;margin:.65rem 0 0;line-height:1.55}
+@media(max-width:380px){.vn-episode-film-meta{display:block;margin-inline-start:1.2em}}

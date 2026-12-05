@@ -6,3 +6,10 @@
 .vn-episode-film-body video{aspect-ratio:16/9;display:block;width:100%;height:auto;max-width:100%;background:#101010;object-fit:contain;border-radius:0}
 .vn-episode-film-body p{font-size:.84em;margin:.65rem 0 0;line-height:1.55}
 @media(max-width:380px){.vn-episode-film-meta{display:block;margin-inline-start:1.2em}}
+/* Complete arc player: episode film selectors and styles stay unchanged. */
+#chapter-film[hidden],.arc-film [hidden]{display:none}
+.arc-film{margin:0 0 22px}
+.arc-film summary{box-sizing:border-box;min-height:44px}
+.arc-film [data-play-arc-film]{min-height:44px;max-width:100%;white-space:normal}
+.arc-film [data-arc-film-video]:empty{display:none}
+.arc-film [data-arc-film-video] video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0d0e10;margin-top:12px}

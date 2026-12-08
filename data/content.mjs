@@ -1,5 +1,5 @@
 import {nevaEpisodes,nevaDialogue,nevaPhrases} from './road-neva.mjs';
-import {uzEpisodes,uzDialogue,uzPhrases} from './road-uz.mjs';
+import {uzEpisodes,uzDialogue,uzPhrases} from './road-uz.mjs?v=uz-bridge1';
 import {twEpisodes,twDialogue,twPhrases} from './road-tw.mjs';
 import {au,auDialogue,auPhrases} from './road-au.mjs';
 import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=folio-laboca-v2';

@@ -34,7 +34,8 @@ export const uzEpisodes=[
         "width": 1536,
         "height": 1024,
         "layout": "wide",
-        "locationLabel": "市内のある作業場（架空）"
+        "locationLabel": "市内のある作業場（架空）",
+        "caption": "鹿港でリンから預かった紙は、まだ鞄にある。箱の蓋を見て、「表だけなら」と言ったリンを思い出した。"
       },
       {
         "src": "./assets/noir-uz/uz-frame-03.jpg",

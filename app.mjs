@@ -1,12 +1,12 @@
 import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-27-neva8';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322';
-import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298';
+import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru';
 import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322';
+import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -121,7 +121,7 @@ function renderHome() {
     .sort((a, b) => a.country.chapter - b.country.chapter);
   main.innerHTML = filmHome({chapters, first:firstEpisode, latest:latestEpisode,
     latestCountry:countryFor(latestEpisode), recent:chapters.slice(-3).map(x=>x.country.id),
-    route:routeFor, indexUrl:id=>chapterUrl(id,'published'), journeyMap, escape,
+    route:routeFor, indexUrl:id=>chapterUrl(id,'published'), journeyMap, separateFlag, escape,
     publishedSummary, sample:dialogueById.get('ren-menu')});
   bindFilmHome(main);
 }

@@ -111,7 +111,8 @@ export const uzEpisodes=[
       }
     ],
     "phraseIds": [
-      "uz-02-phrase-01"
+      "uz-02-phrase-01",
+      "uz-02-phrase-dialogue-v0-1"
     ]
   },
   {
@@ -156,7 +157,9 @@ export const uzEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "uz-03-phrase-dialogue-v0-1"
+    ]
   },
   {
     "id": "uz-04",
@@ -440,7 +443,11 @@ export const uzEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": [],
+    "phraseIds": [
+      "uz-08-phrase-dialogue-v0-1",
+      "uz-08-phrase-dialogue-v0-2",
+      "uz-08-phrase-dialogue-v0-3"
+    ],
     "arcEnd": true
   }
 ];
@@ -473,6 +480,24 @@ export const uzDialogue=[
     "phraseId": "uz-02-phrase-01"
   },
   {
+    "id": "uz-02-line-dialogue-v0-1",
+    "episodeId": "uz-02",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "Yes. Leave it in the box.",
+    "ja": "はい。箱からは出さないでください。",
+    "phraseId": "uz-02-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "uz-03-line-dialogue-v0-1",
+    "episodeId": "uz-03",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "I haven't decided what to show yet.",
+    "ja": "何を展示するかは、まだ決めていません。",
+    "phraseId": "uz-03-phrase-dialogue-v0-1"
+  },
+  {
     "id": "uz-05-line-01",
     "episodeId": "uz-05",
     "panel": 5,
@@ -480,6 +505,33 @@ export const uzDialogue=[
     "en": "Should I leave those two open?",
     "ja": "その二つは塞がないほうがいいですか？",
     "phraseId": "uz-05-phrase-01"
+  },
+  {
+    "id": "uz-08-line-dialogue-v0-1",
+    "episodeId": "uz-08",
+    "panel": 1,
+    "speaker": "ナヴォ",
+    "en": "Take a look at this.",
+    "ja": "これを見て。",
+    "phraseId": "uz-08-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "uz-08-line-dialogue-v0-2",
+    "episodeId": "uz-08",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Can I take the photo with me?",
+    "ja": "この写真、持っていってもいいですか？",
+    "phraseId": "uz-08-phrase-dialogue-v0-2"
+  },
+  {
+    "id": "uz-08-line-dialogue-v0-3",
+    "episodeId": "uz-08",
+    "panel": 2,
+    "speaker": "ナヴォ",
+    "en": "Yes. The test sheet stays here.",
+    "ja": "ええ。試し紙はここに置いておきます。",
+    "phraseId": "uz-08-phrase-dialogue-v0-3"
   }
 ];
 export const uzPhrases=[
@@ -546,5 +598,85 @@ export const uzPhrases=[
     "en": "Should I leave those two open?",
     "ja": "その二つは塞がないほうがいいですか？",
     "note": "leave … open は「開いた状態のままにしておく」。穴を塞がずに残すときにも使える。"
+  },
+  {
+    "id": "uz-02-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "uz-02"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Yes. Leave it in the box.",
+    "ja": "はい。箱からは出さないでください。",
+    "note": "leave it in … は、物を「…の中に入れたままにしておく」。"
+  },
+  {
+    "id": "uz-03-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "uz-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I haven't decided what to show yet.",
+    "ja": "何を展示するかは、まだ決めていません。",
+    "note": "I haven’t decided … yet は、まだ決めていないことを伝える。"
+  },
+  {
+    "id": "uz-08-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "uz-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Take a look at this.",
+    "ja": "これを見て。",
+    "note": "Take a look at … は、相手に何かを見てほしいときの言い方。"
+  },
+  {
+    "id": "uz-08-phrase-dialogue-v0-2",
+    "category": "travel",
+    "episodeIds": [
+      "uz-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Can I take the photo with me?",
+    "ja": "この写真、持っていってもいいですか？",
+    "note": "Can I take … with me? は、その場から物を持ち出してよいか尋ねる。"
+  },
+  {
+    "id": "uz-08-phrase-dialogue-v0-3",
+    "category": "travel",
+    "episodeIds": [
+      "uz-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Yes. The test sheet stays here.",
+    "ja": "ええ。試し紙はここに置いておきます。",
+    "note": "stays here は、動かさず「ここに置いておく」という意味。"
   }
 ];

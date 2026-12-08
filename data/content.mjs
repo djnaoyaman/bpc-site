@@ -1,3 +1,4 @@
+import {uzEpisodes,uzDialogue,uzPhrases} from './road-uz.mjs';
 import {twEpisodes,twDialogue,twPhrases} from './road-tw.mjs';
 import {au,auDialogue,auPhrases} from './road-au.mjs';
 import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=folio-laboca-v2';
@@ -72,6 +73,8 @@ export const countries = [
   {id:"au", name:"オーストラリア", chapter:25, title:"二つの正面", places:["ブロークンヒル"], mood:"二つの控えには、5時半と6時。ネルは古いホールの正面を確かめる。", quest:"二つの入口で待っていた二人が、なぜ会えなかったのかを調べる。", color:"#91503e"}
 ,
   {id:"tw", name:"台湾・鹿港", chapter:26, title:"鹿港編", places:["鹿港"], mood:"古い案内図と木の模型。どちらが、かつての荷の入口を示すのか。", quest:"鹿港の工房に残った二つの資料を照らし合わせ、何を公開するか選ぶ。", color:"#784c3b"}
+,
+  {id:"uz", name:"ウズベキスタン", chapter:27, title:"紙の裏に海がある", places:["サマルカンド"], mood:"古い紙には六つの穴。ナヴォは、穴の並びを新しい紙に写してみる。", quest:"六つの穴に何ができるかを確かめ、試し紙を誰の名で残すか見届ける。", color:"#835936"}
 ];
 
 export const filters = {
@@ -98,7 +101,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases, auPhrases, twPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases, auPhrases, twPhrases, uzPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -115,7 +118,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue, twDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue, twDialogue, uzDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -1388,7 +1391,7 @@ const panelAlts = [
 ];
 
 let seriesNumber = 0;
-export const episodes = countries.filter(country => country.id !== "au" && country.id !== "tw").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
+export const episodes = countries.filter(country => country.id !== "au" && country.id !== "tw" && country.id !== "uz").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
   const id = `${country.id}-${String(index + 1).padStart(2,'0')}`;
   return {
     id, number:++seriesNumber, chapterNumber:index + 1, countryId:country.id,
@@ -1449,7 +1452,7 @@ export const episodes = countries.filter(country => country.id !== "au" && count
     ...(cl[id]?.episode || {}),
     ...(nz[id]?.episode || {})
   };
-})).concat(Object.values(au).map(({episode}) => episode), twEpisodes).map(episode => {
+})).concat(Object.values(au).map(({episode}) => episode), twEpisodes, uzEpisodes).map(episode => {
   const art = noirArt[episode.id];
   if (episode.status !== 'published' || !art) return episode;
   if (art.length !== episode.panels.length) throw new Error('Noir art count: ' + episode.id);

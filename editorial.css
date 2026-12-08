@@ -348,3 +348,6 @@ button.hero-chapters{border:0;background:none;padding:0;font-family:inherit;curs
 
 /* Two lettering layers from the approved Lukang reader. */
 .locked-art-label{position:relative;width:100%}.locked-art-label>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+/* Instant prop text for the Uzbekistan reader, distinct from speech and typed narration. */
+.comic-prop[data-comic-prop]{background:#e2cda7;color:#291f15;border-left:3px solid #896033;padding:.58rem .78rem}.comic-prop small{display:block;font-size:.75rem;font-weight:700;margin-bottom:.15rem}.comic-prop p{margin:0;overflow-wrap:anywhere}

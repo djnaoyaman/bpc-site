@@ -1003,4 +1003,7 @@ export const renKebin = new Set([
   "tw-05-line-01",
   "tw-06-line-01",
   "tw-06-line-03",
+  "uz-01-line-01",
+  "uz-02-line-01",
+  "uz-05-line-01",
 ]);

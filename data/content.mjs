@@ -1,3 +1,4 @@
+import {au,auDialogue,auPhrases} from './road-au.mjs';
 import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=folio-laboca-v2';
 import {cl,clDialogue,clPhrases} from './road-cl.mjs?v=folio-pilot-v1';
 import {nz,nzDialogue,nzPhrases} from './road-nz.mjs?v=three-ways-v1-lastread1';
@@ -66,6 +67,8 @@ export const countries = [
   {"id": "ar", "name": "アルゼンチン", "chapter": 22, "title": "走る文字をつかまえろ", "places": ["ブエノスアイレス・ラ・ボカ"], "mood": "止まって読める看板が、歩くと読めない。ラ・ボカの看板職人ピラールとレンは、開店までに、歩く人が店の存在に気づく一枚を仕上げる。", "quest": "歩く人の目に届く看板を、ラ・ボカの通りで試す。", "color": "#866146"},
   {"id": "cl", "name": "チリ", "chapter": 23, "title": "坂の上に港がある", "places": ["バルパライソ"], "mood": "地図で隣にある札が、実は頭上の路地にある。地元の案内人カミラとレンは、港町の高低差を味方につけて徒歩競技に挑む。", "quest": "港と丘の間を歩き、平面の地図にない高低差を読む。", "color": "#557674"},
   {"id": "nz", "name": "ニュージーランド", "chapter": 24, "title": "星が消えた地図", "places": ["テカポ湖"], "mood": "湖畔の雲間に、小さな十字が現れる。南十字星だと思ったレンは、エヴァと二つの十字を見比べ、本当に見えたものを確かめる。", "quest": "テカポ湖の暗い空で、似た星の並びの違いを見つける。", "color": "#565f7b"}
+,
+  {id:"au", name:"オーストラリア", chapter:25, title:"二つの正面", places:["ブロークンヒル"], mood:"二つの控えには、5時半と6時。ネルは古いホールの正面を確かめる。", quest:"二つの入口で待っていた二人が、なぜ会えなかったのかを調べる。", color:"#91503e"}
 ];
 
 export const filters = {
@@ -92,7 +95,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases, auPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -109,7 +112,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -1382,7 +1385,7 @@ const panelAlts = [
 ];
 
 let seriesNumber = 0;
-export const episodes = countries.flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
+export const episodes = countries.filter(country => country.id !== "au").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
   const id = `${country.id}-${String(index + 1).padStart(2,'0')}`;
   return {
     id, number:++seriesNumber, chapterNumber:index + 1, countryId:country.id,
@@ -1443,7 +1446,7 @@ export const episodes = countries.flatMap(country => chapterPlans[country.id].ma
     ...(cl[id]?.episode || {}),
     ...(nz[id]?.episode || {})
   };
-})).map(episode => {
+})).concat(Object.values(au).map(({episode}) => episode)).map(episode => {
   const art = noirArt[episode.id];
   if (episode.status !== 'published' || !art) return episode;
   if (art.length !== episode.panels.length) throw new Error('Noir art count: ' + episode.id);

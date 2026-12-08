@@ -1011,4 +1011,7 @@ export const renKebin = new Set([
   "uz-08-line-dialogue-v0-2",
   "neva-01-line-dialogue-v0-1",
   "neva-03-line-dialogue-v0-1",
+  "oman-01-line-ren-01",
+  "oman-06-line-ren-01",
+  "oman-07-line-ren-01",
 ]);

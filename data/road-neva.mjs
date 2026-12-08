@@ -43,7 +43,9 @@ export const nevaEpisodes=[
       }
     ],
     "phraseIds": [
-      "neva-01-phrase-01"
+      "neva-01-phrase-01",
+      "neva-01-phrase-dialogue-v0-1",
+      "neva-01-phrase-dialogue-v0-2"
     ]
   },
   {
@@ -111,7 +113,9 @@ export const nevaEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "neva-03-phrase-dialogue-v0-1"
+    ]
   },
   {
     "id": "neva-04",
@@ -169,7 +173,9 @@ export const nevaEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "neva-04-phrase-dialogue-v0-1"
+    ]
   },
   {
     "id": "neva-05",
@@ -213,7 +219,10 @@ export const nevaEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "neva-05-phrase-dialogue-v0-1",
+      "neva-05-phrase-dialogue-v0-2"
+    ]
   },
   {
     "id": "neva-06",
@@ -265,7 +274,8 @@ export const nevaEpisodes=[
       }
     ],
     "phraseIds": [
-      "neva-06-phrase-01"
+      "neva-06-phrase-01",
+      "neva-06-phrase-dialogue-v0-1"
     ]
   },
   {
@@ -317,7 +327,9 @@ export const nevaEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "neva-07-phrase-dialogue-v0-1"
+    ]
   },
   {
     "id": "neva-08",
@@ -364,6 +376,24 @@ export const nevaEpisodes=[
 ];
 export const nevaDialogue=[
   {
+    "id": "neva-01-line-dialogue-v0-1",
+    "episodeId": "neva-01",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "Does this look familiar?",
+    "ja": "この写真、見覚えはありますか？",
+    "phraseId": "neva-01-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-01-line-dialogue-v0-2",
+    "episodeId": "neva-01",
+    "panel": 1,
+    "speaker": "ヴェーラ",
+    "en": "Let me have a look.",
+    "ja": "ちょっと見せて。",
+    "phraseId": "neva-01-phrase-dialogue-v0-2"
+  },
+  {
     "id": "neva-01-line-01",
     "episodeId": "neva-01",
     "panel": 3,
@@ -373,6 +403,42 @@ export const nevaDialogue=[
     "phraseId": "neva-01-phrase-01"
   },
   {
+    "id": "neva-03-line-dialogue-v0-1",
+    "episodeId": "neva-03",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "It looks like a boat from here.",
+    "ja": "ここからだと、船に見える。",
+    "phraseId": "neva-03-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-04-line-dialogue-v0-1",
+    "episodeId": "neva-04",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Come and look from here.",
+    "ja": "こっちから見てみて。",
+    "phraseId": "neva-04-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-05-line-dialogue-v0-1",
+    "episodeId": "neva-05",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Do you have a moment?",
+    "ja": "少しお時間いいですか？",
+    "phraseId": "neva-05-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-05-line-dialogue-v0-2",
+    "episodeId": "neva-05",
+    "panel": 3,
+    "speaker": "作り手",
+    "en": "Just a moment.",
+    "ja": "もう少し待って。",
+    "phraseId": "neva-05-phrase-dialogue-v0-2"
+  },
+  {
     "id": "neva-06-line-01",
     "episodeId": "neva-06",
     "panel": 2,
@@ -380,6 +446,24 @@ export const nevaDialogue=[
     "en": "Could we switch the order?",
     "ja": "順番を入れ替えられますか？",
     "phraseId": "neva-06-phrase-01"
+  },
+  {
+    "id": "neva-06-line-dialogue-v0-1",
+    "episodeId": "neva-06",
+    "panel": 3,
+    "speaker": "ヴェーラ",
+    "en": "I'll go first.",
+    "ja": "私が先に出るね。",
+    "phraseId": "neva-06-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-07-line-dialogue-v0-1",
+    "episodeId": "neva-07",
+    "panel": 4,
+    "speaker": "作り手",
+    "en": "Take this with you.",
+    "ja": "これを持っていって。",
+    "phraseId": "neva-07-phrase-dialogue-v0-1"
   }
 ];
 export const nevaPhrases=[
@@ -414,5 +498,133 @@ export const nevaPhrases=[
     "en": "Could we switch the order?",
     "ja": "順番を入れ替えられますか？",
     "note": "switch the order は「順番を入れ替える」。Could we …? と一緒に使うと、相談として提案できます。"
+  },
+  {
+    "id": "neva-01-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "neva-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Does this look familiar?",
+    "ja": "この写真、見覚えはありますか？",
+    "note": "Does this look familiar? は、見覚えがあるか尋ねる。"
+  },
+  {
+    "id": "neva-01-phrase-dialogue-v0-2",
+    "category": "travel",
+    "episodeIds": [
+      "neva-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Let me have a look.",
+    "ja": "ちょっと見せて。",
+    "note": "Let me have a look は、相手の手元のものを見せてもらうときに使える。"
+  },
+  {
+    "id": "neva-03-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "neva-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "It looks like a boat from here.",
+    "ja": "ここからだと、船に見える。",
+    "note": "from here は「ここから見ると」。見える位置を示す。"
+  },
+  {
+    "id": "neva-04-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "neva-04"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Come and look from here.",
+    "ja": "こっちから見てみて。",
+    "note": "Come and look from here は、こちらへ来て同じ位置から見てほしいときに使える。"
+  },
+  {
+    "id": "neva-05-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "neva-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Do you have a moment?",
+    "ja": "少しお時間いいですか？",
+    "note": "Do you have a moment? は、相手が少し時間を取れるか尋ねる。"
+  },
+  {
+    "id": "neva-05-phrase-dialogue-v0-2",
+    "category": "travel",
+    "episodeIds": [
+      "neva-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Just a moment.",
+    "ja": "もう少し待って。",
+    "note": "Just a moment は、相手に少し待ってもらうときの言い方。"
+  },
+  {
+    "id": "neva-06-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "neva-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I'll go first.",
+    "ja": "私が先に出るね。",
+    "note": "I’ll go first は、自分が先に出ると伝える言い方。"
+  },
+  {
+    "id": "neva-07-phrase-dialogue-v0-1",
+    "category": "travel",
+    "episodeIds": [
+      "neva-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Take this with you.",
+    "ja": "これを持っていって。",
+    "note": "Take this with you は、これを携えていくよう相手に伝える。"
   }
 ];

@@ -1,0 +1,418 @@
+// Road Talk: Neva · Night before the curtain.
+export const nevaEpisodes=[
+  {
+    "id": "neva-01",
+    "number": 315,
+    "chapterNumber": 1,
+    "title": "古い舞台写真",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "サマルカンドから持ってきた舞台写真を、レンがヴェーラに見せる。",
+    "travelerMoment": "サマルカンドから持ってきた舞台写真を、レンがヴェーラに見せる。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-01-panel-01.jpg",
+        "alt": "レンが白い縁のある古い舞台写真を手に持つ。 舞台袖のヴェーラが、写真の船のような輪郭に目を向ける。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-01-panel-02.jpg",
+        "alt": "ヴェーラが先に床の白線の手前で止まる。レンも古い写真を手に一歩後ろに止まる。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-01-panel-03.jpg",
+        "alt": "ヴェーラとレンが床の白線の手前に立つ。椅子の奥に黒い船のような輪郭が見える。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": [
+      "neva-01-phrase-01"
+    ]
+  },
+  {
+    "id": "neva-02",
+    "number": 316,
+    "chapterNumber": 2,
+    "title": "空席への一礼",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "誰も座っていない椅子に、黒い長上着の男が頭を下げる。",
+    "travelerMoment": "誰も座っていない椅子に、黒い長上着の男が頭を下げる。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-02-panel-01.jpg",
+        "alt": "肩が横に張り出した黒い長上着の男が、誰も座っていない木の椅子に向かい、深く頭を下げている。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-02-panel-02.jpg",
+        "alt": "男が空の椅子に背を向け、閉じた幕へ片手を伸ばす。手のひらは上向きで、指先は幕に届いていない。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": []
+  },
+  {
+    "id": "neva-03",
+    "number": 317,
+    "chapterNumber": 3,
+    "title": "客席から",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "レンが客席へ。舞台の暗がりに、船のような輪郭が見える。",
+    "travelerMoment": "レンが客席へ。舞台の暗がりに、船のような輪郭が見える。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-03-panel-01.jpg",
+        "alt": "レンが客席の通路に立つ。その先の暗い舞台に、低い一隻の船のような輪郭が横に伸びる。左に空の木の椅子がある。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": []
+  },
+  {
+    "id": "neva-04",
+    "number": 318,
+    "chapterNumber": 4,
+    "title": "白線のそば",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "白線のそばで、ヴェーラが右へ一歩動く。",
+    "travelerMoment": "白線のそばで、ヴェーラが右へ一歩動く。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-04-panel-01.jpg",
+        "alt": "椅子と床の白線の先に、ひとつの船のような黒い輪郭が見える。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-04-panel-02.jpg",
+        "alt": "椅子の前を、ヴェーラが白線に沿って右へ一歩移る。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-04-panel-03.jpg",
+        "alt": "ヴェーラの肩越しに、船のような黒い輪郭の途中に細い光が縦に差して見える。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-04-panel-04.jpg",
+        "alt": "椅子と柱が左寄りに見える。黒い二つの輪郭の間に床と木の支えがのぞく。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-04-panel-05.jpg",
+        "alt": "手前と奥、別々の木の支えが同じ床に触れる。支えの間を床板が続く。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": []
+  },
+  {
+    "id": "neva-05",
+    "number": 319,
+    "chapterNumber": 5,
+    "title": "舞台袖の作り手",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "舞台袖に作り手がいる。木の台には折った紙と鉛筆がある。",
+    "travelerMoment": "舞台袖に作り手がいる。木の台には折った紙と鉛筆がある。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-05-panel-01.jpg",
+        "alt": "舞台の袖に座る作り手。木の台には折った紙と鉛筆がある。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-05-panel-02.jpg",
+        "alt": "舞台の袖。前掛け姿の作り手の近くで、ヴェーラが立ち止まる。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-05-panel-03.jpg",
+        "alt": "ヴェーラが待つあいだ、板に手を置いた作り手は舞台の明かりに目を向ける。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": []
+  },
+  {
+    "id": "neva-06",
+    "number": 320,
+    "chapterNumber": 6,
+    "title": "舞台に出る順番",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "先に舞台へ出かけたレンが、ヴェーラに順番を尋ねる。",
+    "travelerMoment": "先に舞台へ出かけたレンが、ヴェーラに順番を尋ねる。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-06-panel-01.jpg",
+        "alt": "舞台袖からレンが片足を白線の向こうへ出しかける。ヴェーラは両足を袖に残している。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-06-panel-02.jpg",
+        "alt": "舞台袖で、レンがヴェーラに顔を向ける。ヴェーラはその場で耳を傾ける。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-06-panel-03.jpg",
+        "alt": "ヴェーラが床の白線を越えて、左奥の明かりへ歩く。レンは白線の手前にとどまる。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-06-panel-04.jpg",
+        "alt": "舞台袖の影に退いたレンが、前掛けの作り手に頭を下げる。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": [
+      "neva-06-phrase-01"
+    ]
+  },
+  {
+    "id": "neva-07",
+    "number": 321,
+    "chapterNumber": 7,
+    "title": "折った紙",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "作り手が、折っておいた紙を取る。",
+    "travelerMoment": "作り手が、折っておいた紙を取る。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-07-panel-01.jpg",
+        "alt": "舞台袖の木台に折った紙が置かれている。前掛けの作り手が鉛筆を持ち、奥のレンは舞台の方を見ている。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-07-panel-02.jpg",
+        "alt": "台に鉛筆を置いた作り手が、折った紙の角をつまんで少し持ち上げる。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-07-panel-03.jpg",
+        "alt": "折った紙を作り手が胸元に持つ。舞台の白線の向こうで、レンが作り手へ一歩近づく。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-07-panel-04.jpg",
+        "alt": "前掛けの作り手が折った紙を差し出し、レンは下で手を開いて待つ。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": []
+  },
+  {
+    "id": "neva-08",
+    "number": 322,
+    "chapterNumber": 8,
+    "title": "図面と白夜",
+    "countryId": "neva",
+    "place": "ロシア・サンクトペテルブルク",
+    "summary": "折り目を開いて図面を見る。外には白夜のネヴァ川。",
+    "travelerMoment": "折り目を開いて図面を見る。外には白夜のネヴァ川。",
+    "status": "published",
+    "scriptedComic": true,
+    "category": "travel",
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "fictionNote": "サンクトペテルブルクを舞台にした創作です。劇場・人物・舞台装置・資料は架空です。",
+    "panels": [
+      {
+        "src": "./assets/noir-neva/neva-08-panel-01.jpg",
+        "alt": "レンが木台の上で小さな紙を開いて押さえる。作り手が、奥に見える舞台板と同じ曲線と支えを描いた図に鉛筆を当てる。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-08-panel-02.jpg",
+        "alt": "白夜のネヴァ川。欄干の向こうに閉じた宮殿橋があり、レンが手に折った紙を持って水面を見ている。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      }
+    ],
+    "phraseIds": [],
+    "arcEnd": true,
+    "source": {
+      "label": "ユネスコ世界遺産センター：サンクトペテルブルク歴史地区",
+      "url": "https://whc.unesco.org/en/list/540/"
+    }
+  }
+];
+export const nevaDialogue=[
+  {
+    "id": "neva-01-line-01",
+    "episodeId": "neva-01",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Where should I stand?",
+    "ja": "どこに立てばいいですか？",
+    "phraseId": "neva-01-phrase-01"
+  },
+  {
+    "id": "neva-06-line-01",
+    "episodeId": "neva-06",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Could we switch the order?",
+    "ja": "順番を入れ替えられますか？",
+    "phraseId": "neva-06-phrase-01"
+  }
+];
+export const nevaPhrases=[
+  {
+    "id": "neva-01-phrase-01",
+    "category": "travel",
+    "episodeIds": [
+      "neva-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Where should I stand?",
+    "ja": "どこに立てばいいですか？",
+    "note": "Where should I …? は、自分がどこに立てばよいか相手の案内を求めるときに使えます。"
+  },
+  {
+    "id": "neva-06-phrase-01",
+    "category": "travel",
+    "episodeIds": [
+      "neva-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Could we switch the order?",
+    "ja": "順番を入れ替えられますか？",
+    "note": "switch the order は「順番を入れ替える」。Could we …? と一緒に使うと、相談として提案できます。"
+  }
+];

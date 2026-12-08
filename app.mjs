@@ -1,12 +1,12 @@
 import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-26-uz8';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
-import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314';
+import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314';
+import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -132,7 +132,7 @@ function renderSequenceButton() {
 
 function renderTranscript(episode) {
   const lines = dialogue.filter(line => line.episodeId === episode.id);
-  if (episode.countryId === 'uz' && !lines.length) return '<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><h2 id="transcript-title">台詞のない話</h2><p class="transcript-note">この話はコマと小道具の描写で進みます。</p></section>';
+  if (['uz','neva'].includes(episode.countryId) && !lines.length) return '<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><h2 id="transcript-title">台詞のない話</h2><p class="transcript-note">この話はコマと小道具の描写で進みます。</p></section>';
   return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">会話を読む・聞く</h2>${lines.length ? renderSequenceButton() : ''}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">スピーカーを押すと、登場人物ごとの話し方で英語が聞けます。和訳は各コマとこの会話原稿で切り替えられます。</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
 }
 
@@ -175,7 +175,7 @@ function renderReader(id) {
   if (!episode) return renderNotFound();
   if (episode.status !== 'published') return renderPlan(id);
   currentEpisode = episode;
-  const withoutDialogue = episode.countryId === "uz" && !dialogue.some(line => line.episodeId === id);
+  const withoutDialogue = ["uz","neva"].includes(episode.countryId) && !dialogue.some(line => line.episodeId === id);
   const hasCaptions = episode.panels.some(panel => Boolean(panel.caption));
   const country = countryFor(episode);
   document.title = `第${episode.chapterNumber}話 ${episode.title} | Road Talk`;

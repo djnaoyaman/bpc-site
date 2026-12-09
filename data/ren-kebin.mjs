@@ -1029,4 +1029,9 @@ export const renKebin = new Set([
   "neva-07-private-for-me",
   "neva-08-private-how-it-stands",
   "neva-08-private-thanks",
+  "uz-01-line-r2-02",
+  "uz-02-line-r2-03",
+  "uz-04-line-r2-07",
+  "uz-05-line-r2-09",
+  "uz-08-line-r2-15",
 ]);

@@ -54,7 +54,9 @@ export const uzEpisodes=[
     ],
     "phraseIds": [
       "uz-01-phrase-01",
-      "uz-01-phrase-02"
+      "uz-01-phrase-02",
+      "uz-01-phrase-r2-01",
+      "uz-01-phrase-r2-02"
     ],
     "source": {
       "label": "ユネスコ世界遺産センター：文化交差路サマルカンド",
@@ -112,7 +114,9 @@ export const uzEpisodes=[
     ],
     "phraseIds": [
       "uz-02-phrase-01",
-      "uz-02-phrase-dialogue-v0-1"
+      "uz-02-phrase-dialogue-v0-1",
+      "uz-02-phrase-r2-03",
+      "uz-02-phrase-r2-04"
     ]
   },
   {
@@ -158,7 +162,9 @@ export const uzEpisodes=[
       }
     ],
     "phraseIds": [
-      "uz-03-phrase-dialogue-v0-1"
+      "uz-03-phrase-dialogue-v0-1",
+      "uz-03-phrase-r2-05",
+      "uz-03-phrase-r2-06"
     ]
   },
   {
@@ -224,7 +230,10 @@ export const uzEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "uz-04-phrase-r2-07",
+      "uz-04-phrase-r2-08"
+    ]
   },
   {
     "id": "uz-05",
@@ -297,7 +306,9 @@ export const uzEpisodes=[
       }
     ],
     "phraseIds": [
-      "uz-05-phrase-01"
+      "uz-05-phrase-01",
+      "uz-05-phrase-r2-09",
+      "uz-05-phrase-r2-10"
     ]
   },
   {
@@ -359,7 +370,12 @@ export const uzEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "uz-06-phrase-r2-11",
+      "uz-06-phrase-r2-12",
+      "uz-06-phrase-r2-13",
+      "uz-06-phrase-r2-14"
+    ]
   },
   {
     "id": "uz-07",
@@ -446,12 +462,32 @@ export const uzEpisodes=[
     "phraseIds": [
       "uz-08-phrase-dialogue-v0-1",
       "uz-08-phrase-dialogue-v0-2",
-      "uz-08-phrase-dialogue-v0-3"
+      "uz-08-phrase-dialogue-v0-3",
+      "uz-08-phrase-r2-15",
+      "uz-08-phrase-r2-16"
     ],
     "arcEnd": true
   }
 ];
 export const uzDialogue=[
+  {
+    "id": "uz-01-line-r2-01",
+    "episodeId": "uz-01",
+    "panel": 2,
+    "speaker": "ナヴォ",
+    "en": "I could use a second pair of eyes.",
+    "ja": "ちょっと一緒に見てもらえますか？",
+    "phraseId": "uz-01-phrase-r2-01"
+  },
+  {
+    "id": "uz-01-line-r2-02",
+    "episodeId": "uz-01",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "What's in the box?",
+    "ja": "箱の中には何が？",
+    "phraseId": "uz-01-phrase-r2-02"
+  },
   {
     "id": "uz-01-line-01",
     "episodeId": "uz-01",
@@ -489,6 +525,42 @@ export const uzDialogue=[
     "phraseId": "uz-02-phrase-dialogue-v0-1"
   },
   {
+    "id": "uz-02-line-r2-03",
+    "episodeId": "uz-02",
+    "panel": 4,
+    "speaker": "レン",
+    "en": "Are you making a copy?",
+    "ja": "写しを作るんですか？",
+    "phraseId": "uz-02-phrase-r2-03"
+  },
+  {
+    "id": "uz-02-line-r2-04",
+    "episodeId": "uz-02",
+    "panel": 4,
+    "speaker": "ナヴォ",
+    "en": "Just the positions of the holes.",
+    "ja": "穴の位置だけです。",
+    "phraseId": "uz-02-phrase-r2-04"
+  },
+  {
+    "id": "uz-03-line-r2-05",
+    "episodeId": "uz-03",
+    "panel": 2,
+    "speaker": "無地屋",
+    "en": "I brought a frame for the show.",
+    "ja": "展示用の額を持ってきました。",
+    "phraseId": "uz-03-phrase-r2-05"
+  },
+  {
+    "id": "uz-03-line-r2-06",
+    "episodeId": "uz-03",
+    "panel": 2,
+    "speaker": "無地屋",
+    "en": "Which piece will you show?",
+    "ja": "どれを展示するつもりですか？",
+    "phraseId": "uz-03-phrase-r2-06"
+  },
+  {
     "id": "uz-03-line-dialogue-v0-1",
     "episodeId": "uz-03",
     "panel": 3,
@@ -496,6 +568,42 @@ export const uzDialogue=[
     "en": "I haven't decided what to show yet.",
     "ja": "何を展示するかは、まだ決めていません。",
     "phraseId": "uz-03-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "uz-04-line-r2-07",
+    "episodeId": "uz-04",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "Do the holes have to line up?",
+    "ja": "穴の位置、ぴったり合わせるんですか？",
+    "phraseId": "uz-04-phrase-r2-07"
+  },
+  {
+    "id": "uz-04-line-r2-08",
+    "episodeId": "uz-04",
+    "panel": 2,
+    "speaker": "ナヴォ",
+    "en": "Yes. In exactly the same spots.",
+    "ja": "ええ。まったく同じ位置に。",
+    "phraseId": "uz-04-phrase-r2-08"
+  },
+  {
+    "id": "uz-05-line-r2-09",
+    "episodeId": "uz-05",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "It slides right in.",
+    "ja": "すっと入るんですね。",
+    "phraseId": "uz-05-phrase-r2-09"
+  },
+  {
+    "id": "uz-05-line-r2-10",
+    "episodeId": "uz-05",
+    "panel": 4,
+    "speaker": "ナヴォ",
+    "en": "And you can still take it out.",
+    "ja": "それに、また外せます。",
+    "phraseId": "uz-05-phrase-r2-10"
   },
   {
     "id": "uz-05-line-01",
@@ -507,6 +615,42 @@ export const uzDialogue=[
     "phraseId": "uz-05-phrase-01"
   },
   {
+    "id": "uz-06-line-r2-11",
+    "episodeId": "uz-06",
+    "panel": 2,
+    "speaker": "無地屋",
+    "en": "Why not just show the finished piece?",
+    "ja": "完成品だけを見せればいいのでは？",
+    "phraseId": "uz-06-phrase-r2-11"
+  },
+  {
+    "id": "uz-06-line-r2-12",
+    "episodeId": "uz-06",
+    "panel": 2,
+    "speaker": "無地屋",
+    "en": "People won't stop for a scrap of paper.",
+    "ja": "紙切れ一枚じゃ、足を止めませんよ。",
+    "phraseId": "uz-06-phrase-r2-12"
+  },
+  {
+    "id": "uz-06-line-r2-13",
+    "episodeId": "uz-06",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "I want them to see how we got there.",
+    "ja": "どう作ったかも、見てもらいたいんです。",
+    "phraseId": "uz-06-phrase-r2-13"
+  },
+  {
+    "id": "uz-06-line-r2-14",
+    "episodeId": "uz-06",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "And I want the makers' names next to the work.",
+    "ja": "作った人の名前も、作品のそばに置きたいんです。",
+    "phraseId": "uz-06-phrase-r2-14"
+  },
+  {
     "id": "uz-08-line-dialogue-v0-1",
     "episodeId": "uz-08",
     "panel": 1,
@@ -514,6 +658,24 @@ export const uzDialogue=[
     "en": "Take a look at this.",
     "ja": "これを見て。",
     "phraseId": "uz-08-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "uz-08-line-r2-15",
+    "episodeId": "uz-08",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "Is that a stage?",
+    "ja": "舞台ですか？",
+    "phraseId": "uz-08-phrase-r2-15"
+  },
+  {
+    "id": "uz-08-line-r2-16",
+    "episodeId": "uz-08",
+    "panel": 1,
+    "speaker": "ナヴォ",
+    "en": "Look at the dark shape.",
+    "ja": "黒く見えるところを見て。",
+    "phraseId": "uz-08-phrase-r2-16"
   },
   {
     "id": "uz-08-line-dialogue-v0-2",
@@ -678,5 +840,261 @@ export const uzPhrases=[
     "en": "Yes. The test sheet stays here.",
     "ja": "ええ。試し紙はここに置いておきます。",
     "note": "stays here は、動かさず「ここに置いておく」という意味。"
+  },
+  {
+    "id": "uz-01-phrase-r2-01",
+    "category": "travel",
+    "episodeIds": [
+      "uz-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I could use a second pair of eyes.",
+    "ja": "ちょっと一緒に見てもらえますか？",
+    "note": "A second pair of eyes は「もう一人の目」。一人では見落としそうなとき、確認を頼む言い方。"
+  },
+  {
+    "id": "uz-01-phrase-r2-02",
+    "category": "travel",
+    "episodeIds": [
+      "uz-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "What's in the box?",
+    "ja": "箱の中には何が？",
+    "note": "What’s in …? は、箱や袋などの中身を尋ねる言い方。"
+  },
+  {
+    "id": "uz-02-phrase-r2-03",
+    "category": "travel",
+    "episodeIds": [
+      "uz-02"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Are you making a copy?",
+    "ja": "写しを作るんですか？",
+    "note": "Are you making a copy? は、写しを作っているのか目の前で尋ねる言い方。"
+  },
+  {
+    "id": "uz-02-phrase-r2-04",
+    "category": "travel",
+    "episodeIds": [
+      "uz-02"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Just the positions of the holes.",
+    "ja": "穴の位置だけです。",
+    "note": "Just the positions of … は「…の位置だけ」。何を写すのか、範囲を絞って答える。"
+  },
+  {
+    "id": "uz-03-phrase-r2-05",
+    "category": "travel",
+    "episodeIds": [
+      "uz-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I brought a frame for the show.",
+    "ja": "展示用の額を持ってきました。",
+    "note": "I brought … for … は、何のために何を持ってきたか伝える言い方。"
+  },
+  {
+    "id": "uz-03-phrase-r2-06",
+    "category": "travel",
+    "episodeIds": [
+      "uz-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Which piece will you show?",
+    "ja": "どれを展示するつもりですか？",
+    "note": "Which piece will you show? は、候補の中からどの作品を見せるか尋ねる。"
+  },
+  {
+    "id": "uz-04-phrase-r2-07",
+    "category": "travel",
+    "episodeIds": [
+      "uz-04"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Do the holes have to line up?",
+    "ja": "穴の位置、ぴったり合わせるんですか？",
+    "note": "Do … have to line up? は、穴や目印などの位置を合わせる必要があるか尋ねる。"
+  },
+  {
+    "id": "uz-04-phrase-r2-08",
+    "category": "travel",
+    "episodeIds": [
+      "uz-04"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Yes. In exactly the same spots.",
+    "ja": "ええ。まったく同じ位置に。",
+    "note": "In exactly the same spots. は「まったく同じ位置に」。目の前の印を指しながら使える。"
+  },
+  {
+    "id": "uz-05-phrase-r2-09",
+    "category": "travel",
+    "episodeIds": [
+      "uz-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "It slides right in.",
+    "ja": "すっと入るんですね。",
+    "note": "It slides right in. は「すっと入る」。部品やカードが引っかからずに入ったときに。"
+  },
+  {
+    "id": "uz-05-phrase-r2-10",
+    "category": "travel",
+    "episodeIds": [
+      "uz-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "And you can still take it out.",
+    "ja": "それに、また外せます。",
+    "note": "Take it out は「それを取り出す」。はめた部品をまた外せる場面でも使える。"
+  },
+  {
+    "id": "uz-06-phrase-r2-11",
+    "category": "travel",
+    "episodeIds": [
+      "uz-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Why not just show the finished piece?",
+    "ja": "完成品だけを見せればいいのでは？",
+    "note": "Why not just …? は「…だけにしたらどうでしょう」。今の案を絞る提案。"
+  },
+  {
+    "id": "uz-06-phrase-r2-12",
+    "category": "travel",
+    "episodeIds": [
+      "uz-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "People won't stop for a scrap of paper.",
+    "ja": "紙切れ一枚じゃ、足を止めませんよ。",
+    "note": "Won’t stop for … は、目の前の何かのためには足を止めない、という見立て。"
+  },
+  {
+    "id": "uz-06-phrase-r2-13",
+    "category": "travel",
+    "episodeIds": [
+      "uz-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I want them to see how we got there.",
+    "ja": "どう作ったかも、見てもらいたいんです。",
+    "note": "How we got there は、ここでは出来上がるまでの過程。場所への行き方の意味ではない。"
+  },
+  {
+    "id": "uz-06-phrase-r2-14",
+    "category": "travel",
+    "episodeIds": [
+      "uz-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "And I want the makers' names next to the work.",
+    "ja": "作った人の名前も、作品のそばに置きたいんです。",
+    "note": "Next to the work は「作品のそばに」。展示のラベルや名前を置く場所の指定に。"
+  },
+  {
+    "id": "uz-08-phrase-r2-15",
+    "category": "travel",
+    "episodeIds": [
+      "uz-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Is that a stage?",
+    "ja": "舞台ですか？",
+    "note": "Is that a stage? は、見えているものが舞台か確かめる短い言い方。"
+  },
+  {
+    "id": "uz-08-phrase-r2-16",
+    "category": "travel",
+    "episodeIds": [
+      "uz-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Look at the dark shape.",
+    "ja": "黒く見えるところを見て。",
+    "note": "Look at … は、物のどの部分に注目してほしいか伝える言い方。"
   }
 ];

@@ -1,12 +1,12 @@
-import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-27-neva8-oman323330-fr331short';
+import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-27-neva8-oman323330-fr331short-es332short';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
-import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short';
+import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short';
+import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short-es332short';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));

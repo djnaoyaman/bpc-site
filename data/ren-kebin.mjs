@@ -1015,4 +1015,5 @@ export const renKebin = new Set([
   "oman-06-line-ren-01",
   "oman-07-line-ren-01",
   "fr-one-shot-line-ren-01",
+  "es-one-shot-line-ren-01",
 ]);

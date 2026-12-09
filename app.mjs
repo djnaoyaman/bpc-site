@@ -210,7 +210,7 @@ function updateArcFilm(country) {
   slot.dataset.arcId = film ? id : '';
   slot.hidden = !film;
   if (!film) { slot.replaceChildren(); return; }
-  const url = new URL(`./assets/arc-films/${film.file}`, import.meta.url).href + (id === "tw" ? "?v=tw-language-r2" : id === "oman" ? "?v=oman-language1" : id === "uz" ? "?v=uz-language-r2" : id === "neva" ? "?v=neva-language-r2" : "");
+  const url = new URL(`../bpc-media/arc-films/${film.file}`, import.meta.url).href + (id === "tw" ? "?v=tw-language-r2" : id === "oman" ? "?v=oman-language1" : id === "uz" ? "?v=uz-language-r2" : id === "neva" ? "?v=neva-language-r2" : "");
   const label = `${country.name}編「${country.title}」の全話動画`;
   slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">全${film.episodes}話・日英字幕</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、英語音声と日英字幕で見られます。</p><p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
 }

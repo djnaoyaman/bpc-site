@@ -43,9 +43,11 @@ export const nevaEpisodes=[
       }
     ],
     "phraseIds": [
-      "neva-01-phrase-01",
+      "neva-01-phrase-r2-brought-photo",
       "neva-01-phrase-dialogue-v0-1",
-      "neva-01-phrase-dialogue-v0-2"
+      "neva-01-phrase-dialogue-v0-2",
+      "neva-01-phrase-01",
+      "neva-01-phrase-r2-beside-me"
     ]
   },
   {
@@ -111,10 +113,19 @@ export const nevaEpisodes=[
         "width": 1536,
         "height": 1024,
         "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-neva/neva-03-panel-02-r2.jpg",
+        "alt": "客席の通路で、レンが写真を胸元に下ろし、座席の背に手を置くヴェーラへ顔を向ける。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
       }
     ],
     "phraseIds": [
-      "neva-03-phrase-dialogue-v0-1"
+      "neva-03-phrase-dialogue-v0-1",
+      "neva-03-phrase-r2-photo-boat",
+      "neva-03-phrase-r2-ask-angle"
     ]
   },
   {
@@ -221,7 +232,9 @@ export const nevaEpisodes=[
     ],
     "phraseIds": [
       "neva-05-phrase-dialogue-v0-1",
-      "neva-05-phrase-dialogue-v0-2"
+      "neva-05-phrase-r2-has-question",
+      "neva-05-phrase-dialogue-v0-2",
+      "neva-05-phrase-r2-take-your-time"
     ]
   },
   {
@@ -275,6 +288,7 @@ export const nevaEpisodes=[
     ],
     "phraseIds": [
       "neva-06-phrase-01",
+      "neva-06-phrase-r2-talk-first",
       "neva-06-phrase-dialogue-v0-1"
     ]
   },
@@ -306,6 +320,13 @@ export const nevaEpisodes=[
         "layout": "wide"
       },
       {
+        "src": "./assets/noir-neva/neva-07-panel-01a-r2.jpg",
+        "alt": "舞台袖の木台で作り手が鉛筆を持ったまま顔を上げる。白線のそばで、足を止めたレンが振り向く。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
         "src": "./assets/noir-neva/neva-07-panel-02.jpg",
         "alt": "台に鉛筆を置いた作り手が、折った紙の角をつまんで少し持ち上げる。",
         "width": 1536,
@@ -328,6 +349,10 @@ export const nevaEpisodes=[
       }
     ],
     "phraseIds": [
+      "neva-07-phrase-r2-one-piece",
+      "neva-07-phrase-r2-boards-move",
+      "neva-07-phrase-r2-stayed-there",
+      "neva-07-phrase-r2-for-me",
       "neva-07-phrase-dialogue-v0-1"
     ]
   },
@@ -366,7 +391,11 @@ export const nevaEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": [],
+    "phraseIds": [
+      "neva-08-phrase-r2-how-it-stands",
+      "neva-08-phrase-r2-brace",
+      "neva-08-phrase-r2-thanks"
+    ],
     "arcEnd": true,
     "source": {
       "label": "ユネスコ世界遺産センター：サンクトペテルブルク歴史地区",
@@ -375,6 +404,15 @@ export const nevaEpisodes=[
   }
 ];
 export const nevaDialogue=[
+  {
+    "id": "neva-01-private-brought-photo",
+    "episodeId": "neva-01",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "I brought it from Samarkand.",
+    "ja": "サマルカンドから持ってきたんです。",
+    "phraseId": "neva-01-phrase-r2-brought-photo"
+  },
   {
     "id": "neva-01-line-dialogue-v0-1",
     "episodeId": "neva-01",
@@ -403,6 +441,15 @@ export const nevaDialogue=[
     "phraseId": "neva-01-phrase-01"
   },
   {
+    "id": "neva-01-private-beside-me",
+    "episodeId": "neva-01",
+    "panel": 3,
+    "speaker": "ヴェーラ",
+    "en": "Right here, next to me.",
+    "ja": "ここ、私の隣です。",
+    "phraseId": "neva-01-phrase-r2-beside-me"
+  },
+  {
     "id": "neva-03-line-dialogue-v0-1",
     "episodeId": "neva-03",
     "panel": 1,
@@ -410,6 +457,24 @@ export const nevaDialogue=[
     "en": "It looks like a boat from here.",
     "ja": "ここからだと、船に見える。",
     "phraseId": "neva-03-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-03-private-photo-boat",
+    "episodeId": "neva-03",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Could that be the boat in the photo?",
+    "ja": "写真に写っていた舟ですかね？",
+    "phraseId": "neva-03-phrase-r2-photo-boat"
+  },
+  {
+    "id": "neva-03-private-ask-angle",
+    "episodeId": "neva-03",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Hard to tell from this angle.",
+    "ja": "この角度じゃ、よくわからないわ。",
+    "phraseId": "neva-03-phrase-r2-ask-angle"
   },
   {
     "id": "neva-04-line-dialogue-v0-1",
@@ -430,6 +495,15 @@ export const nevaDialogue=[
     "phraseId": "neva-05-phrase-dialogue-v0-1"
   },
   {
+    "id": "neva-05-private-has-question",
+    "episodeId": "neva-05",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "My friend has a question about the set.",
+    "ja": "連れが舞台装置のことで聞きたいことがあるそうです。",
+    "phraseId": "neva-05-phrase-r2-has-question"
+  },
+  {
     "id": "neva-05-line-dialogue-v0-2",
     "episodeId": "neva-05",
     "panel": 3,
@@ -437,6 +511,15 @@ export const nevaDialogue=[
     "en": "Just a moment.",
     "ja": "もう少し待って。",
     "phraseId": "neva-05-phrase-dialogue-v0-2"
+  },
+  {
+    "id": "neva-05-private-take-your-time",
+    "episodeId": "neva-05",
+    "panel": 3,
+    "speaker": "ヴェーラ",
+    "en": "Sure. Take your time.",
+    "ja": "ええ。急がなくて大丈夫です。",
+    "phraseId": "neva-05-phrase-r2-take-your-time"
   },
   {
     "id": "neva-06-line-01",
@@ -448,6 +531,15 @@ export const nevaDialogue=[
     "phraseId": "neva-06-phrase-01"
   },
   {
+    "id": "neva-06-private-talk-first",
+    "episodeId": "neva-06",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "I'd like to ask him about the boat.",
+    "ja": "あの舟のことを、あの人に聞きたいんだ。",
+    "phraseId": "neva-06-phrase-r2-talk-first"
+  },
+  {
     "id": "neva-06-line-dialogue-v0-1",
     "episodeId": "neva-06",
     "panel": 3,
@@ -457,13 +549,76 @@ export const nevaDialogue=[
     "phraseId": "neva-06-phrase-dialogue-v0-1"
   },
   {
-    "id": "neva-07-line-dialogue-v0-1",
+    "id": "neva-07-private-one-piece",
+    "episodeId": "neva-07",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "I thought it was all one piece.",
+    "ja": "一枚の板かと思ってました。",
+    "phraseId": "neva-07-phrase-r2-one-piece"
+  },
+  {
+    "id": "neva-07-private-boards-move",
+    "episodeId": "neva-07",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Did those boards move?",
+    "ja": "あの板、動いたんですか？",
+    "phraseId": "neva-07-phrase-r2-boards-move"
+  },
+  {
+    "id": "neva-07-private-stayed-there",
+    "episodeId": "neva-07",
+    "panel": 2,
+    "speaker": "作り手",
+    "en": "No. They stayed right there.",
+    "ja": "いや。ずっとあそこに置いたままだ。",
+    "phraseId": "neva-07-phrase-r2-stayed-there"
+  },
+  {
+    "id": "neva-07-private-for-me",
     "episodeId": "neva-07",
     "panel": 4,
+    "speaker": "レン",
+    "en": "Is that for me?",
+    "ja": "それ、僕にですか？",
+    "phraseId": "neva-07-phrase-r2-for-me"
+  },
+  {
+    "id": "neva-07-line-dialogue-v0-1",
+    "episodeId": "neva-07",
+    "panel": 5,
     "speaker": "作り手",
     "en": "Take this with you.",
     "ja": "これを持っていって。",
     "phraseId": "neva-07-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-08-private-how-it-stands",
+    "episodeId": "neva-08",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "Could you show me how it stands up?",
+    "ja": "これがどうやって立っているか、見せてもらえますか？",
+    "phraseId": "neva-08-phrase-r2-how-it-stands"
+  },
+  {
+    "id": "neva-08-private-brace",
+    "episodeId": "neva-08",
+    "panel": 1,
+    "speaker": "作り手",
+    "en": "That little triangle at the back holds it up.",
+    "ja": "奥にある小さな三角の支えで立ってるんだ。",
+    "phraseId": "neva-08-phrase-r2-brace"
+  },
+  {
+    "id": "neva-08-private-thanks",
+    "episodeId": "neva-08",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "I hadn’t noticed that. Thank you.",
+    "ja": "そこは見落としてました。ありがとうございます。",
+    "phraseId": "neva-08-phrase-r2-thanks"
   }
 ];
 export const nevaPhrases=[
@@ -626,5 +781,229 @@ export const nevaPhrases=[
     "en": "Take this with you.",
     "ja": "これを持っていって。",
     "note": "Take this with you は、これを携えていくよう相手に伝える。"
+  },
+  {
+    "id": "neva-01-phrase-r2-brought-photo",
+    "category": "travel",
+    "episodeIds": [
+      "neva-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I brought it from Samarkand.",
+    "ja": "サマルカンドから持ってきたんです。",
+    "note": "I brought it from … は、品物をどこから持ってきたか説明するときに使えます。"
+  },
+  {
+    "id": "neva-01-phrase-r2-beside-me",
+    "category": "travel",
+    "episodeIds": [
+      "neva-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Right here, next to me.",
+    "ja": "ここ、私の隣です。",
+    "note": "next to me は「私の隣に」。立ち位置や座る場所を案内できます。"
+  },
+  {
+    "id": "neva-03-phrase-r2-photo-boat",
+    "category": "travel",
+    "episodeIds": [
+      "neva-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Could that be the boat in the photo?",
+    "ja": "写真に写っていた舟ですかね？",
+    "note": "Could that be …? は、見えているものが思い当たるものか確かめる言い方。"
+  },
+  {
+    "id": "neva-03-phrase-r2-ask-angle",
+    "category": "travel",
+    "episodeIds": [
+      "neva-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Hard to tell from this angle.",
+    "ja": "この角度じゃ、よくわからないわ。",
+    "note": "Hard to tell は「よくはわからない」。この角度や距離では判断できないときに。"
+  },
+  {
+    "id": "neva-05-phrase-r2-has-question",
+    "category": "travel",
+    "episodeIds": [
+      "neva-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "My friend has a question about the set.",
+    "ja": "連れが舞台装置のことで聞きたいことがあるそうです。",
+    "note": "I have a question about … は、まず何について聞きたいか伝えられます。"
+  },
+  {
+    "id": "neva-05-phrase-r2-take-your-time",
+    "category": "travel",
+    "episodeIds": [
+      "neva-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Sure. Take your time.",
+    "ja": "ええ。急がなくて大丈夫です。",
+    "note": "Take your time は、相手を急かしたくないときの「ごゆっくり」。"
+  },
+  {
+    "id": "neva-06-phrase-r2-talk-first",
+    "category": "travel",
+    "episodeIds": [
+      "neva-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I'd like to ask him about the boat.",
+    "ja": "あの舟のことを、あの人に聞きたいんだ。",
+    "note": "I’d like to ask him about … は、本人に何について尋ねたいか添える言い方。"
+  },
+  {
+    "id": "neva-07-phrase-r2-one-piece",
+    "category": "travel",
+    "episodeIds": [
+      "neva-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I thought it was all one piece.",
+    "ja": "一枚の板かと思ってました。",
+    "note": "all one piece は、分かれずひとつにつながったもののこと。"
+  },
+  {
+    "id": "neva-07-phrase-r2-boards-move",
+    "category": "travel",
+    "episodeIds": [
+      "neva-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Did those boards move?",
+    "ja": "あの板、動いたんですか？",
+    "note": "Did … move? は、今見たものが動いたか相手に確かめる質問。"
+  },
+  {
+    "id": "neva-07-phrase-r2-stayed-there",
+    "category": "travel",
+    "episodeIds": [
+      "neva-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "No. They stayed right there.",
+    "ja": "いや。ずっとあそこに置いたままだ。",
+    "note": "stayed right there は、まさに同じ場所にいた、または置かれたままだったこと。"
+  },
+  {
+    "id": "neva-07-phrase-r2-for-me",
+    "category": "travel",
+    "episodeIds": [
+      "neva-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Is that for me?",
+    "ja": "それ、僕にですか？",
+    "note": "Is that for me? は、差し出されたものが自分宛てかを確かめます。"
+  },
+  {
+    "id": "neva-08-phrase-r2-how-it-stands",
+    "category": "travel",
+    "episodeIds": [
+      "neva-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Could you show me how it stands up?",
+    "ja": "これがどうやって立っているか、見せてもらえますか？",
+    "note": "Could you show me how …? は、言葉だけでなく物や動きで示してもらう頼み方。"
+  },
+  {
+    "id": "neva-08-phrase-r2-brace",
+    "category": "travel",
+    "episodeIds": [
+      "neva-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "That little triangle at the back holds it up.",
+    "ja": "奥にある小さな三角の支えで立ってるんだ。",
+    "note": "holds it up は「それを支える」。たとえば棒が棚を支えるときにも。"
+  },
+  {
+    "id": "neva-08-phrase-r2-thanks",
+    "category": "travel",
+    "episodeIds": [
+      "neva-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I hadn’t noticed that. Thank you.",
+    "ja": "そこは見落としてました。ありがとうございます。",
+    "note": "I hadn’t noticed that は、言われて初めて気づいたときの自然な返事。"
   }
 ];

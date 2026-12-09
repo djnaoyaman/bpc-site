@@ -1021,4 +1021,12 @@ export const renKebin = new Set([
   "oman-03-line-r1-ren-02",
   "oman-03-line-r1-ren-04",
   "oman-07-line-r1-ren-02",
+  "neva-01-private-brought-photo",
+  "neva-03-private-photo-boat",
+  "neva-06-private-talk-first",
+  "neva-07-private-one-piece",
+  "neva-07-private-boards-move",
+  "neva-07-private-for-me",
+  "neva-08-private-how-it-stands",
+  "neva-08-private-thanks",
 ]);

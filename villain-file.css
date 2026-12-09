@@ -34,3 +34,7 @@
 .villain-file .villain-card--two-needles .villain-card__art img{object-position:50% 60%}
 .villain-file .villain-card--two-needles .villain-card__art::after{background:linear-gradient(0deg,#070706 0%,#07070642 12%,transparent 26%),linear-gradient(180deg,#070706af,transparent 31%)}
 @media(max-width:42rem){.villain-file .villain-card--two-needles .villain-card__identity{inset-block-end:.1rem}.villain-file .villain-card--two-needles .villain-card__identity p{transform:translateY(3px)}}
+
+.villain-file .villain-card--white-sail .villain-card__art{aspect-ratio:4 / 5}
+.villain-file .villain-card--white-sail .villain-card__art::after{background:linear-gradient(0deg,#070706e6,transparent 16%),linear-gradient(180deg,#070706af,transparent 27%)}
+.villain-file .villain-card--white-sail .villain-card__identity{text-align:right;inset-block-end:.35rem}

@@ -1,12 +1,12 @@
-import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-27-neva8-oman323330';
+import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-27-neva8-oman323330-fr331short';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
-import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330';
-import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330';
+import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short';
+import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330';
+import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -61,6 +61,7 @@ const icon = name => {
 const labelFor = (list, id) => list.find(item => item.id === id)?.label || id;
 const countryFor = episode => countryById.get(episode.countryId);
 const routeFor = episode => episode.status === 'published' ? `#/read/${encodeURIComponent(episode.id)}` : `#/plan/${encodeURIComponent(episode.id)}`;
+const episodeLabel = episode => episode.oneShot ? "読み切り" : `第${episode.chapterNumber}話`;
 const statusBadge = status => `<span class="badge${status === 'published' ? '' : ' badge-planned'}">${status === 'published' ? '公開中' : '制作予定'}</span>`;
 const titleMarkup = title => String(title).split('、').map((part, index, parts) => `<span class="title-phrase">${escape(part)}${index < parts.length - 1 ? '、' : ''}</span>`).join('<wbr>');
 const options = (list, selected, firstLabel) => `<option value="">${escape(firstLabel)}</option>${list.map(item => `<option value="${escape(item.id)}"${item.id === selected ? ' selected' : ''}>${escape(item.label ?? item.name)}</option>`).join('')}`;
@@ -110,7 +111,7 @@ function phraseCard(phrase, index, withSource = false) {
     <p class="phrase-ja">${escape(phrase.ja)}</p>
     ${phrase.note ? `<p class="phrase-note">${escape(phrase.note)}</p>` : ''}
     <div class="phrase-tools"><button type="button" data-speak-phrase="${escape(phrase.id)}" aria-label="${escape(phrase.en)}を聞く">${icon('audio')}聞く</button><button type="button" data-save-phrase="${escape(phrase.id)}" aria-pressed="${saved}" aria-label="${escape(phrase.en)}を${saved ? 'ことば帳から外す' : 'ことば帳に保存'}">${icon('bookmark')}<span data-save-label>${saved ? '保存済み' : '保存'}</span></button></div>
-    ${withSource && source ? `<p class="phrase-source"><a href="${routeFor(source)}">第${source.chapterNumber}話「${escape(source.title)}」で読む</a></p>` : ''}
+    ${withSource && source ? `<p class="phrase-source"><a href="${routeFor(source)}">${episodeLabel(source)}「${escape(source.title)}」で読む</a></p>` : ''}
   </article>`;
 }
 
@@ -166,7 +167,7 @@ function renderEpisodeVideo(episode) {
   const dir = vietnam ? 'episode-films-vn' : 'episode-films';
   const videoUrl = new URL(`./assets/${dir}/${episode.id}.mp4`, import.meta.url).href + (episode.id === "uz-01" ? "?v=uz-bridge1" : ["uz-02","uz-03","uz-08"].includes(episode.id) ? "?v=uz-dialogue2" : ["neva-01","neva-03","neva-04","neva-05","neva-06","neva-07"].includes(episode.id) ? "?v=neva-dialogue2" : "");
   const poster = episode.panels[0]?.src || '';
-  const label = `第${episode.chapterNumber}話 ${episode.title}の字幕つき動画`;
+  const label = `${episodeLabel(episode)} ${episode.title}の字幕つき動画`;
   return `<details class="vn-episode-film" data-vietnam-film-url="${escape(videoUrl)}" data-video-poster="${escape(poster)}" data-video-label="${escape(label)}"><summary>字幕つき動画を見る <span class="vn-episode-film-meta">${episode.countryId === 'oman' && !dialogue.some(line => line.episodeId === episode.id) ? (episode.panels.some(panel => panel.caption || panel.prop) ? '地の文・字幕' : 'コマで見る無言の回') : '英語音声・日英字幕'}</span></summary><div class="vn-episode-film-body"><div data-vietnam-video-slot></div><p>元のコマを順に表示します。<a href="${escape(videoUrl)}">動画ファイルを開く</a></p></div></details>`;
 }
 
@@ -178,13 +179,13 @@ function renderReader(id) {
   const withoutDialogue = ["uz","neva","oman"].includes(episode.countryId) && !dialogue.some(line => line.episodeId === id);
   const hasCaptions = episode.panels.some(panel => Boolean(panel.caption));
   const country = countryFor(episode);
-  document.title = `第${episode.chapterNumber}話 ${episode.title} | Road Talk`;
+  document.title = `${episodeLabel(episode)} ${episode.title} | Road Talk`;
   const episodePhrases = episode.phraseIds.map(phraseId => phraseById.get(phraseId)).filter(Boolean);
   const nextEpisode = episodes.find(item => item.number === episode.number + 1 && (item.countryId === episode.countryId || item.status === 'published'));
   const nextAfterComic = nextEpisode?.status === 'published'
-    ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>次の話へ <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
+    ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>${nextEpisode.oneShot ? escape(countryFor(nextEpisode).name) + '編・読み切りへ' : '次の話へ'} <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
     : '';
-  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: '第' + episode.chapterNumber + '話'}])}<div class="reader-topline"><span class="badge">第${episode.chapterNumber}話</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div>${renderEpisodeVideo(episode)}</header>
+  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: episodeLabel(episode)}])}<div class="reader-topline"><span class="badge">${episodeLabel(episode)}</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div>${renderEpisodeVideo(episode)}</header>
     <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2>${withoutDialogue ? '' : `<div class="comic-controls">${renderSequenceButton()}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>`}${hasCaptions ? '<div class="comic-controls" role="group" aria-label="地の文の表示"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}>${panelArt(episode, panel, index)}${(panel.locationLabel || panel.caption || panel.prop || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, hasCaptions) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND',oman:'OMAN'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> ${withoutDialogue ? 'この話は台詞なし' : `今日の${episodePhrases.length}フレーズ`}</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">${withoutDialogue ? '絵と小道具を見ながら、次の話に進めます。' : '音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。'}</p></section>
     ${renderPractice(episode)}
@@ -196,7 +197,7 @@ function renderReader(id) {
 function renderEpisodeCard(episode) {
   const country = countryFor(episode);
   const peopleLabels = episode.personIds.slice(0, 1).map(id => labelFor(filters.people, id));
-  return `<a class="episode-card" href="${routeFor(episode)}"><div class="episode-card-top"><span class="episode-position journey-flag-label">${chapterFlags(country?.id)}${escape(country?.name)} / 第${episode.chapterNumber}話</span>${statusBadge(episode.status)}</div><h3>${escape(episode.title)}</h3><p>${escape(episode.travelerMoment || episode.summary)}</p><div class="episode-place">${icon('pin')}<span>${escape(episode.place)}</span></div><div class="episode-tags"><span class="pill">${escape(categoryLabels[episode.category])}</span>${peopleLabels.map(label => `<span class="pill">${escape(label)}</span>`).join('')}</div><span class="episode-cta">${episode.status === 'published' ? '漫画と会話を読む' : 'この話の計画を見る'}</span></a>`;
+  return `<a class="episode-card" href="${routeFor(episode)}"><div class="episode-card-top"><span class="episode-position journey-flag-label">${chapterFlags(country?.id)}${escape(country?.name)} / ${episodeLabel(episode)}</span>${statusBadge(episode.status)}</div><h3>${escape(episode.title)}</h3><p>${escape(episode.travelerMoment || episode.summary)}</p><div class="episode-place">${icon('pin')}<span>${escape(episode.place)}</span></div><div class="episode-tags"><span class="pill">${escape(categoryLabels[episode.category])}</span>${peopleLabels.map(label => `<span class="pill">${escape(label)}</span>`).join('')}</div><span class="episode-cta">${episode.status === 'published' ? '漫画と会話を読む' : 'この話の計画を見る'}</span></a>`;
 }
 
 function updateArcFilm(country) {
@@ -259,7 +260,7 @@ function updateExploreResults() {
   const country = countryById.get(exploreState.countryId);
   const summary = document.getElementById('chapter-summary');
   summary.hidden = !country;
-  summary.innerHTML = country ? `<span class="eyebrow">CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span><h2>${escape(country.title)}</h2><p>${escape(country.mood)}</p><p class="chapter-places">${completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話完結' : publishedIn(country.id) ? publishedIn(country.id) + '話公開中' : '制作予定'}</p><p class="chapter-places">${country.places.map(escape).join(' / ')}</p>` : '';
+  summary.innerHTML = country ? `<span class="eyebrow">CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span><h2>${escape(country.title)}</h2><p>${escape(country.mood)}</p><p class="chapter-places">${country.oneShot ? '読み切り・完結' : completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話完結' : publishedIn(country.id) ? publishedIn(country.id) + '話公開中' : '制作予定'}</p><p class="chapter-places">${country.places.map(escape).join(' / ')}</p>` : '';
   updateArcFilm(country);
 }
 

@@ -1,4 +1,3 @@
-import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-releases-27-neva8-oman323330-fr331short-es332short';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
@@ -161,16 +160,6 @@ function panelScript(episode, panel, number, animateCaption = false) {
   return `<figcaption class="transcript">${locationLabel}${caption}${prop}${items.map(line => `<div class="dialogue-line${line.speaker === 'レン' ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p><button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button><p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</figcaption>`;
 }
 
-function renderEpisodeVideo(episode) {
-  const vietnam = /^vn-(?:0[1-9]|1[0-2])$/.test(episode.id);
-  if (!vietnam && !releasedStaticVideos.has(episode.id)) return '';
-  const dir = vietnam ? 'episode-films-vn' : 'episode-films';
-  const videoUrl = new URL(`./assets/${dir}/${episode.id}.mp4`, import.meta.url).href + (episode.countryId === "tw" ? "?v=tw-language-r2" : episode.countryId === "oman" ? "?v=oman-language1" : ["uz-01","uz-02","uz-03","uz-04","uz-05","uz-06","uz-08"].includes(episode.id) ? "?v=uz-language-r2" : ["neva-01","neva-03","neva-05","neva-06","neva-07","neva-08"].includes(episode.id) ? "?v=neva-language-r2" : episode.id === "neva-04" ? "?v=neva-dialogue2" : "");
-  const poster = episode.panels[0]?.src || '';
-  const label = `${episodeLabel(episode)} ${episode.title}の字幕つき動画`;
-  return `<details class="vn-episode-film" data-vietnam-film-url="${escape(videoUrl)}" data-video-poster="${escape(poster)}" data-video-label="${escape(label)}"><summary>字幕つき動画を見る <span class="vn-episode-film-meta">${episode.countryId === 'oman' && !dialogue.some(line => line.episodeId === episode.id) ? (episode.panels.some(panel => panel.caption || panel.prop) ? '地の文・字幕' : 'コマで見る無言の回') : '英語音声・日英字幕'}</span></summary><div class="vn-episode-film-body"><div data-vietnam-video-slot></div><p>元のコマを順に表示します。<a href="${escape(videoUrl)}">動画ファイルを開く</a></p></div></details>`;
-}
-
 function renderReader(id) {
   const episode = episodeById.get(id);
   if (!episode) return renderNotFound();
@@ -185,7 +174,7 @@ function renderReader(id) {
   const nextAfterComic = nextEpisode?.status === 'published'
     ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>${nextEpisode.oneShot ? escape(countryFor(nextEpisode).name) + '編・読み切りへ' : '次の話へ'} <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
     : '';
-  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: episodeLabel(episode)}])}<div class="reader-topline"><span class="badge">${episodeLabel(episode)}</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div>${renderEpisodeVideo(episode)}</header>
+  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: episodeLabel(episode)}])}<div class="reader-topline"><span class="badge">${episodeLabel(episode)}</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
     <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2>${withoutDialogue ? '' : `<div class="comic-controls">${renderSequenceButton()}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>`}${hasCaptions ? '<div class="comic-controls" role="group" aria-label="地の文の表示"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}>${panelArt(episode, panel, index)}${(panel.locationLabel || panel.caption || panel.prop || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, hasCaptions) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND',oman:'OMAN'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> ${withoutDialogue ? 'この話は台詞なし' : `今日の${episodePhrases.length}フレーズ`}</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">${withoutDialogue ? '絵と小道具を見ながら、次の話に進めます。' : '音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。'}</p></section>
     ${renderPractice(episode)}
@@ -570,34 +559,14 @@ function syncExploreUrl() {
 
 main.addEventListener('toggle', event => {
   const details = event.target;
-  if (!(details instanceof HTMLDetailsElement)) return;
-  if (details.hasAttribute('data-arc-film-url')) {
-    if (!details.open) details.querySelector('video')?.pause();
-    return;
+  if (details instanceof HTMLDetailsElement && details.hasAttribute('data-arc-film-url') && !details.open) {
+    details.querySelector('video')?.pause();
   }
-  if (!details.hasAttribute('data-vietnam-film-url')) return;
-  const existing = details.querySelector('video');
-  if (!details.open) { existing?.pause(); return; }
-  if (existing) return;
-  const video = document.createElement('video');
-  video.controls = true;
-  video.playsInline = true;
-  video.preload = 'none';
-  video.width = 960;
-  video.height = 540;
-  video.setAttribute('data-vietnam-film-player', '');
-  video.setAttribute('aria-label', details.dataset.videoLabel);
-  if (details.dataset.videoPoster) video.poster = details.dataset.videoPoster;
-  const source = document.createElement('source');
-  source.src = details.dataset.vietnamFilmUrl;
-  source.type = 'video/mp4';
-  video.append(source);
-  details.querySelector('[data-vietnam-video-slot]').append(video);
 }, true);
 main.addEventListener('play', event => {
-  if (event.target.matches?.('video[data-vietnam-film-player],video[data-arc-film-player]')) {
+  if (event.target.matches?.('video[data-arc-film-player]')) {
     cancelSpeech();
-    main.querySelectorAll('video[data-vietnam-film-player],video[data-arc-film-player]').forEach(video => {
+    main.querySelectorAll('video[data-arc-film-player]').forEach(video => {
       if (video !== event.target) video.pause();
     });
   }
@@ -608,7 +577,7 @@ main.addEventListener('click', event => {
   if (!button) return;
   if (button.matches('[data-play-arc-film]')) { void playArcFilm(button); return; }
   if (button.matches('[data-play-episode], [data-speak-phrase], [data-speak-line]')) {
-    main.querySelectorAll('video[data-vietnam-film-player],video[data-arc-film-player]').forEach(video => video.pause());
+    main.querySelectorAll('video[data-arc-film-player]').forEach(video => video.pause());
   }
   if (button.hasAttribute('data-map-region')) { setJourneyRegion(button); return; }
   if (button.hasAttribute('data-home-chapters')) {

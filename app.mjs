@@ -2,7 +2,7 @@ import {releasedStaticVideos} from './data/episode-static-videos.mjs?v=static-re
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
@@ -165,7 +165,7 @@ function renderEpisodeVideo(episode) {
   const vietnam = /^vn-(?:0[1-9]|1[0-2])$/.test(episode.id);
   if (!vietnam && !releasedStaticVideos.has(episode.id)) return '';
   const dir = vietnam ? 'episode-films-vn' : 'episode-films';
-  const videoUrl = new URL(`./assets/${dir}/${episode.id}.mp4`, import.meta.url).href + (episode.id === "uz-01" ? "?v=uz-bridge1" : ["uz-02","uz-03","uz-08"].includes(episode.id) ? "?v=uz-dialogue2" : ["neva-01","neva-03","neva-04","neva-05","neva-06","neva-07"].includes(episode.id) ? "?v=neva-dialogue2" : "");
+  const videoUrl = new URL(`./assets/${dir}/${episode.id}.mp4`, import.meta.url).href + (episode.id === "oman-08" ? "?v=oman330art2" : episode.id === "uz-01" ? "?v=uz-bridge1" : ["uz-02","uz-03","uz-08"].includes(episode.id) ? "?v=uz-dialogue2" : ["neva-01","neva-03","neva-04","neva-05","neva-06","neva-07"].includes(episode.id) ? "?v=neva-dialogue2" : "");
   const poster = episode.panels[0]?.src || '';
   const label = `${episodeLabel(episode)} ${episode.title}の字幕つき動画`;
   return `<details class="vn-episode-film" data-vietnam-film-url="${escape(videoUrl)}" data-video-poster="${escape(poster)}" data-video-label="${escape(label)}"><summary>字幕つき動画を見る <span class="vn-episode-film-meta">${episode.countryId === 'oman' && !dialogue.some(line => line.episodeId === episode.id) ? (episode.panels.some(panel => panel.caption || panel.prop) ? '地の文・字幕' : 'コマで見る無言の回') : '英語音声・日英字幕'}</span></summary><div class="vn-episode-film-body"><div data-vietnam-video-slot></div><p>元のコマを順に表示します。<a href="${escape(videoUrl)}">動画ファイルを開く</a></p></div></details>`;
@@ -210,7 +210,7 @@ function updateArcFilm(country) {
   slot.dataset.arcId = film ? id : '';
   slot.hidden = !film;
   if (!film) { slot.replaceChildren(); return; }
-  const url = new URL(`./assets/arc-films/${film.file}`, import.meta.url).href + (id === "uz" ? "?v=uz-dialogue2" : id === "neva" ? "?v=neva-dialogue2" : "");
+  const url = new URL(`./assets/arc-films/${film.file}`, import.meta.url).href + (id === "oman" ? "?v=oman330art2" : id === "uz" ? "?v=uz-dialogue2" : id === "neva" ? "?v=neva-dialogue2" : "");
   const label = `${country.name}編「${country.title}」の全話動画`;
   slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">全${film.episodes}話・日英字幕</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、英語音声と日英字幕で見られます。</p><p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
 }

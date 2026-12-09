@@ -440,7 +440,7 @@ export const omanEpisodes=[
     "fictionNote": "オマーンのスールを舞台にした創作です。工房、人物、模型、書類は架空です。",
     "panels": [
       {
-        "src": "./assets/noir-oman/oman-08-panel-01.jpg",
+        "src": "./assets/noir-oman/oman-08-panel-01-v2.jpg",
         "alt": "翌朝の工房で、作業台に載せる長い淡色の板を手で支えている。戸口の外に組み上げ途中の舟が見える。",
         "width": 1536,
         "height": 1024,

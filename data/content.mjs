@@ -1,5 +1,5 @@
 import {frEpisodes,frDialogue,frPhrases} from './road-fr-short.mjs?v=fr331short';
-import {omanEpisodes,omanDialogue,omanPhrases} from './road-oman.mjs?v=oman323330';
+import {omanEpisodes,omanDialogue,omanPhrases} from './road-oman.mjs?v=oman323330-oman330art2';
 import {nevaEpisodes,nevaDialogue,nevaPhrases} from './road-neva.mjs?v=neva-dialogue2';
 import {uzEpisodes,uzDialogue,uzPhrases} from './road-uz.mjs?v=uz-dialogue2';
 import {twEpisodes,twDialogue,twPhrases} from './road-tw.mjs';

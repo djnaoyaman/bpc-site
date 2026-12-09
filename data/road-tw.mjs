@@ -73,7 +73,9 @@ export const tw={
         }
       ],
       "phraseIds": [
-        "tw-01-phrase-01"
+        "tw-01-phrase-01",
+        "tw-01-phrase-r2-09",
+        "tw-01-phrase-r2-10"
       ],
       "id": "tw-01",
       "source": {
@@ -102,6 +104,28 @@ export const tw={
         "ja": "案内には、こっちからと。",
         "cueId": "TW-299-02",
         "voiceSlot": "lin-pending"
+      },
+      {
+        "id": "tw-01-line-r2-09",
+        "episodeId": "tw-01",
+        "panel": 4,
+        "speaker": "リン",
+        "en": "The exhibit opens tomorrow.",
+        "ja": "展示は明日からなんです。",
+        "phraseId": "tw-01-phrase-r2-09",
+        "cueId": "TW-299-R2-09",
+        "voiceSlot": "Rina"
+      },
+      {
+        "id": "tw-01-line-r2-10",
+        "episodeId": "tw-01",
+        "panel": 4,
+        "speaker": "レン",
+        "en": "Is that what the exhibit will say?",
+        "ja": "展示でもそう説明するんですか？",
+        "phraseId": "tw-01-phrase-r2-10",
+        "cueId": "TW-299-R2-10",
+        "voiceSlot": "Kebin"
       },
       {
         "id": "tw-01-line-03",
@@ -140,6 +164,38 @@ export const tw={
         "en": "Which side did the cargo come in from?",
         "ja": "荷はどちら側から入れたんですか？",
         "note": "which side … from は、どちらの側からかを尋ねる。"
+      },
+      {
+        "id": "tw-01-phrase-r2-09",
+        "episodeIds": [
+          "tw-01"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "The exhibit opens tomorrow.",
+        "ja": "展示は明日からなんです。",
+        "note": "opens tomorrow は、展示やお店が明日始まるという意味。"
+      },
+      {
+        "id": "tw-01-phrase-r2-10",
+        "episodeIds": [
+          "tw-01"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Is that what the exhibit will say?",
+        "ja": "展示でもそう説明するんですか？",
+        "note": "what … will say は、案内や記事に何と書くのか聞くときにも使える。"
       }
     ]
   },
@@ -215,7 +271,9 @@ export const tw={
       ],
       "phraseIds": [
         "tw-02-phrase-01",
-        "tw-02-phrase-02"
+        "tw-02-phrase-02",
+        "tw-02-phrase-r2-11",
+        "tw-02-phrase-r2-12"
       ],
       "id": "tw-02"
     },
@@ -229,6 +287,28 @@ export const tw={
         "ja": "あとから足したところを見せてもらえますか？",
         "phraseId": "tw-02-phrase-01",
         "cueId": "TW-300-05",
+        "voiceSlot": "Kebin"
+      },
+      {
+        "id": "tw-02-line-r2-11",
+        "episodeId": "tw-02",
+        "panel": 2,
+        "speaker": "リン",
+        "en": "Look at the arrow first.",
+        "ja": "まずは矢印を見て。",
+        "phraseId": "tw-02-phrase-r2-11",
+        "cueId": "TW-300-R2-11",
+        "voiceSlot": "Rina"
+      },
+      {
+        "id": "tw-02-line-r2-12",
+        "episodeId": "tw-02",
+        "panel": 4,
+        "speaker": "レン",
+        "en": "Should we check it against the model?",
+        "ja": "模型と照らし合わせてみますか？",
+        "phraseId": "tw-02-phrase-r2-12",
+        "cueId": "TW-300-R2-12",
         "voiceSlot": "Kebin"
       },
       {
@@ -285,6 +365,38 @@ export const tw={
         "en": "Do you want me to photograph it?",
         "ja": "これ、撮っておきますか？",
         "note": "Do you want me to …? は、自分が何かをする必要があるか尋ねる。"
+      },
+      {
+        "id": "tw-02-phrase-r2-11",
+        "episodeIds": [
+          "tw-02"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Look at the arrow first.",
+        "ja": "まずは矢印を見て。",
+        "note": "Look at … first. は、最初に注目してほしいものを示す。"
+      },
+      {
+        "id": "tw-02-phrase-r2-12",
+        "episodeIds": [
+          "tw-02"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Should we check it against the model?",
+        "ja": "模型と照らし合わせてみますか？",
+        "note": "check A against B は、Bと照らし合わせてAを確かめること。"
       }
     ]
   },
@@ -359,11 +471,36 @@ export const tw={
         }
       ],
       "phraseIds": [
-        "tw-03-phrase-01"
+        "tw-03-phrase-01",
+        "tw-03-phrase-r2-01",
+        "tw-03-phrase-r2-02",
+        "tw-03-phrase-r2-03"
       ],
       "id": "tw-03"
     },
     "dialogue": [
+      {
+        "id": "tw-03-line-r2-01",
+        "episodeId": "tw-03",
+        "panel": 2,
+        "speaker": "係員",
+        "en": "Is this the display layout?",
+        "ja": "展示はこの配置ですか？",
+        "phraseId": "tw-03-phrase-r2-01",
+        "cueId": "TW-301-R2-01",
+        "voiceSlot": "Elias"
+      },
+      {
+        "id": "tw-03-line-r2-02",
+        "episodeId": "tw-03",
+        "panel": 3,
+        "speaker": "表紙屋",
+        "en": "We'll only fund the exhibit if you show just one map.",
+        "ja": "案内図を一枚だけ展示するなら、展示の資金を出します。",
+        "phraseId": "tw-03-phrase-r2-02",
+        "cueId": "TW-301-R2-02",
+        "voiceSlot": "Martin"
+      },
       {
         "id": "tw-03-line-01",
         "episodeId": "tw-03",
@@ -374,6 +511,17 @@ export const tw={
         "phraseId": "tw-03-phrase-01",
         "cueId": "TW-301-08",
         "voiceSlot": "lin-pending"
+      },
+      {
+        "id": "tw-03-line-r2-03",
+        "episodeId": "tw-03",
+        "panel": 5,
+        "speaker": "レン",
+        "en": "There's another map underneath.",
+        "ja": "下にもう一枚、地図があります。",
+        "phraseId": "tw-03-phrase-r2-03",
+        "cueId": "TW-301-R2-03",
+        "voiceSlot": "Kebin"
       }
     ],
     "phrases": [
@@ -392,6 +540,54 @@ export const tw={
         "en": "Can you lift that corner?",
         "ja": "その角を少し持ち上げてもらえますか？",
         "note": "lift that corner は「その角を持ち上げる」。"
+      },
+      {
+        "id": "tw-03-phrase-r2-01",
+        "episodeIds": [
+          "tw-03"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Is this the display layout?",
+        "ja": "展示はこの配置ですか？",
+        "note": "layout は、展示物や家具などの配置を指す。"
+      },
+      {
+        "id": "tw-03-phrase-r2-02",
+        "episodeIds": [
+          "tw-03"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "We'll only fund the exhibit if you show just one map.",
+        "ja": "案内図を一枚だけ展示するなら、展示の資金を出します。",
+        "note": "only if は、実行するために欠かせない条件を示す。just one map は「地図を一枚だけ」。"
+      },
+      {
+        "id": "tw-03-phrase-r2-03",
+        "episodeIds": [
+          "tw-03"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "There's another map underneath.",
+        "ja": "下にもう一枚、地図があります。",
+        "note": "underneath は、何かに重なって隠れている下。"
       }
     ]
   },
@@ -468,7 +664,9 @@ export const tw={
       ],
       "phraseIds": [
         "tw-04-phrase-01",
-        "tw-04-phrase-02"
+        "tw-04-phrase-02",
+        "tw-04-phrase-r2-13",
+        "tw-04-phrase-r2-14"
       ],
       "id": "tw-04",
       "source": {
@@ -477,6 +675,17 @@ export const tw={
       }
     },
     "dialogue": [
+      {
+        "id": "tw-04-line-r2-13",
+        "episodeId": "tw-04",
+        "panel": 3,
+        "speaker": "レン",
+        "en": "Would this be enough for the display?",
+        "ja": "展示には、これだけで足りますか？",
+        "phraseId": "tw-04-phrase-r2-13",
+        "cueId": "TW-302-R2-13",
+        "voiceSlot": "Kebin"
+      },
       {
         "id": "tw-04-line-01",
         "episodeId": "tw-04",
@@ -498,6 +707,17 @@ export const tw={
         "phraseId": "tw-04-phrase-02",
         "cueId": "TW-302-10",
         "voiceSlot": "lin-pending"
+      },
+      {
+        "id": "tw-04-line-r2-14",
+        "episodeId": "tw-04",
+        "panel": 5,
+        "speaker": "リン",
+        "en": "The rest stays in the envelope.",
+        "ja": "残りは封筒に入れたままにします。",
+        "phraseId": "tw-04-phrase-r2-14",
+        "cueId": "TW-302-R2-14",
+        "voiceSlot": "Rina"
       }
     ],
     "phrases": [
@@ -532,6 +752,38 @@ export const tw={
         "en": "Only the part I mark.",
         "ja": "私が印をつける部分だけ。",
         "note": "only the part … で許可の範囲を限定する。"
+      },
+      {
+        "id": "tw-04-phrase-r2-13",
+        "episodeIds": [
+          "tw-04"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Would this be enough for the display?",
+        "ja": "展示には、これだけで足りますか？",
+        "note": "Would this be enough for …? は、目的に対してこれで足りるかを聞く。"
+      },
+      {
+        "id": "tw-04-phrase-r2-14",
+        "episodeIds": [
+          "tw-04"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "The rest stays in the envelope.",
+        "ja": "残りは封筒に入れたままにします。",
+        "note": "the rest は、取り出したものや選んだもの以外の残りを指す。"
       }
     ]
   },
@@ -605,10 +857,35 @@ export const tw={
           "layout": "standard"
         }
       ],
-      "phraseIds": [],
+      "phraseIds": [
+        "tw-05-phrase-r2-15",
+        "tw-05-phrase-r2-16"
+      ],
       "id": "tw-05"
     },
     "dialogue": [
+      {
+        "id": "tw-05-line-r2-15",
+        "episodeId": "tw-05",
+        "panel": 3,
+        "speaker": "レン",
+        "en": "Is that where they unloaded the goods?",
+        "ja": "あそこで荷を下ろしたんですか？",
+        "phraseId": "tw-05-phrase-r2-15",
+        "cueId": "TW-303-R2-15",
+        "voiceSlot": "Kebin"
+      },
+      {
+        "id": "tw-05-line-r2-16",
+        "episodeId": "tw-05",
+        "panel": 3,
+        "speaker": "リン",
+        "en": "Let's check the delivery record.",
+        "ja": "荷受けの控えを見てみましょう。",
+        "phraseId": "tw-05-phrase-r2-16",
+        "cueId": "TW-303-R2-16",
+        "voiceSlot": "Rina"
+      },
       {
         "id": "tw-05-line-01",
         "episodeId": "tw-05",
@@ -630,7 +907,40 @@ export const tw={
         "voiceSlot": "lin-pending"
       }
     ],
-    "phrases": []
+    "phrases": [
+      {
+        "id": "tw-05-phrase-r2-15",
+        "episodeIds": [
+          "tw-05"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Is that where they unloaded the goods?",
+        "ja": "あそこで荷を下ろしたんですか？",
+        "note": "Is that where …? は、目の前の場所が、何かが起きた場所かを確かめる。"
+      },
+      {
+        "id": "tw-05-phrase-r2-16",
+        "episodeIds": [
+          "tw-05"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Let's check the delivery record.",
+        "ja": "荷受けの控えを見てみましょう。",
+        "note": "Let's check … は、手元の記録を一緒に確かめようと誘う言い方。"
+      }
+    ]
   },
   "tw-06": {
     "episode": {
@@ -704,11 +1014,25 @@ export const tw={
         }
       ],
       "phraseIds": [
-        "tw-06-phrase-01"
+        "tw-06-phrase-01",
+        "tw-06-phrase-r2-17",
+        "tw-06-phrase-r2-18",
+        "tw-06-phrase-r2-19"
       ],
       "id": "tw-06"
     },
     "dialogue": [
+      {
+        "id": "tw-06-line-r2-17",
+        "episodeId": "tw-06",
+        "panel": 1,
+        "speaker": "レン",
+        "en": "I've got a slot for the article today.",
+        "ja": "今日、記事を載せる枠があるんです。",
+        "phraseId": "tw-06-phrase-r2-17",
+        "cueId": "TW-304-R2-17",
+        "voiceSlot": "Kebin"
+      },
       {
         "id": "tw-06-line-01",
         "episodeId": "tw-06",
@@ -739,6 +1063,28 @@ export const tw={
         "ja": "なら、その枠は手放します。",
         "cueId": "TW-304-15",
         "voiceSlot": "Kebin"
+      },
+      {
+        "id": "tw-06-line-r2-18",
+        "episodeId": "tw-06",
+        "panel": 5,
+        "speaker": "リン",
+        "en": "Does that mean no article?",
+        "ja": "じゃあ、記事は出ないんですか？",
+        "phraseId": "tw-06-phrase-r2-18",
+        "cueId": "TW-304-R2-18",
+        "voiceSlot": "Rina"
+      },
+      {
+        "id": "tw-06-line-r2-19",
+        "episodeId": "tw-06",
+        "panel": 5,
+        "speaker": "レン",
+        "en": "I can still write it. I just won't use today's slot.",
+        "ja": "記事は書けます。今日の掲載枠を使わないだけです。",
+        "phraseId": "tw-06-phrase-r2-19",
+        "cueId": "TW-304-R2-19",
+        "voiceSlot": "Kebin"
       }
     ],
     "phrases": [
@@ -758,6 +1104,57 @@ export const tw={
         "en": "Could you hold the article until Lin decides what to show?",
         "ja": "リンが何を見せるか決めるまで、掲載を待ってもらえますか？",
         "note": "hold the article はこの文脈では「記事の掲載を待つ」。"
+      },
+      {
+        "id": "tw-06-phrase-r2-17",
+        "episodeIds": [
+          "tw-06"
+        ],
+        "personIds": [
+          "local",
+          "creator",
+          "professional"
+        ],
+        "situationIds": [
+          "trouble"
+        ],
+        "en": "I've got a slot for the article today.",
+        "ja": "今日、記事を載せる枠があるんです。",
+        "note": "a slot は、割り当てられた時間や掲載枠などを指す。"
+      },
+      {
+        "id": "tw-06-phrase-r2-18",
+        "episodeIds": [
+          "tw-06"
+        ],
+        "personIds": [
+          "local",
+          "creator",
+          "professional"
+        ],
+        "situationIds": [
+          "trouble"
+        ],
+        "en": "Does that mean no article?",
+        "ja": "じゃあ、記事は出ないんですか？",
+        "note": "Does that mean …? は、相手の決断や説明が何を意味するかを聞く。"
+      },
+      {
+        "id": "tw-06-phrase-r2-19",
+        "episodeIds": [
+          "tw-06"
+        ],
+        "personIds": [
+          "local",
+          "creator",
+          "professional"
+        ],
+        "situationIds": [
+          "trouble"
+        ],
+        "en": "I can still write it. I just won't use today's slot.",
+        "ja": "記事は書けます。今日の掲載枠を使わないだけです。",
+        "note": "I won't use … は、与えられた枠や選択肢を自分の判断で使わないと伝える。"
       }
     ]
   },
@@ -831,10 +1228,35 @@ export const tw={
           "layout": "wide"
         }
       ],
-      "phraseIds": [],
+      "phraseIds": [
+        "tw-07-phrase-r2-04",
+        "tw-07-phrase-r2-05"
+      ],
       "id": "tw-07"
     },
     "dialogue": [
+      {
+        "id": "tw-07-line-r2-04",
+        "episodeId": "tw-07",
+        "panel": 2,
+        "speaker": "レン",
+        "en": "Why did you put the old map up too?",
+        "ja": "どうして古い図も並べたんですか？",
+        "phraseId": "tw-07-phrase-r2-04",
+        "cueId": "TW-305-R2-04",
+        "voiceSlot": "Kebin"
+      },
+      {
+        "id": "tw-07-line-r2-05",
+        "episodeId": "tw-07",
+        "panel": 2,
+        "speaker": "リン",
+        "en": "So people can see what we changed.",
+        "ja": "何を直したか、見てもらえるように。",
+        "phraseId": "tw-07-phrase-r2-05",
+        "cueId": "TW-305-R2-05",
+        "voiceSlot": "Rina"
+      },
       {
         "id": "tw-07-line-01",
         "episodeId": "tw-07",
@@ -846,7 +1268,40 @@ export const tw={
         "voiceSlot": "lin-pending"
       }
     ],
-    "phrases": []
+    "phrases": [
+      {
+        "id": "tw-07-phrase-r2-04",
+        "episodeIds": [
+          "tw-07"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Why did you put the old map up too?",
+        "ja": "どうして古い図も並べたんですか？",
+        "note": "put … up は、掲示物を貼る・掛けるという意味。too を添えると「それも」の意味になる。"
+      },
+      {
+        "id": "tw-07-phrase-r2-05",
+        "episodeIds": [
+          "tw-07"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "So people can see what we changed.",
+        "ja": "何を直したか、見てもらえるように。",
+        "note": "So people can … は、そうした目的を伝える言い方。"
+      }
+    ]
   },
   "tw-08": {
     "episode": {
@@ -919,11 +1374,47 @@ export const tw={
         }
       ],
       "phraseIds": [
-        "tw-08-phrase-01"
+        "tw-08-phrase-01",
+        "tw-08-phrase-r2-06",
+        "tw-08-phrase-r2-07",
+        "tw-08-phrase-r2-08"
       ],
       "id": "tw-08"
     },
     "dialogue": [
+      {
+        "id": "tw-08-line-r2-06",
+        "episodeId": "tw-08",
+        "panel": 2,
+        "speaker": "来場者",
+        "en": "Was this the side that faced the river?",
+        "ja": "ここが、昔は川に面していた側ですか？",
+        "phraseId": "tw-08-phrase-r2-06",
+        "cueId": "TW-306-R2-06",
+        "voiceSlot": "Lara"
+      },
+      {
+        "id": "tw-08-line-r2-07",
+        "episodeId": "tw-08",
+        "panel": 2,
+        "speaker": "リン",
+        "en": "Yes. The cargo came in on this side.",
+        "ja": "ええ。荷物はこっち側から入ってきたんです。",
+        "phraseId": "tw-08-phrase-r2-07",
+        "cueId": "TW-306-R2-07",
+        "voiceSlot": "Rina"
+      },
+      {
+        "id": "tw-08-line-r2-08",
+        "episodeId": "tw-08",
+        "panel": 4,
+        "speaker": "レン",
+        "en": "Can I take this with me?",
+        "ja": "これ、持っていってもいいですか？",
+        "phraseId": "tw-08-phrase-r2-08",
+        "cueId": "TW-306-R2-08",
+        "voiceSlot": "Kebin"
+      },
       {
         "id": "tw-08-line-01",
         "episodeId": "tw-08",
@@ -952,6 +1443,54 @@ export const tw={
         "en": "You can show the front to the next person.",
         "ja": "表だけなら、次の人に見せていいよ。",
         "note": "the next person you meet は「次に会う人」。"
+      },
+      {
+        "id": "tw-08-phrase-r2-06",
+        "episodeIds": [
+          "tw-08"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Was this the side that faced the river?",
+        "ja": "ここが、昔は川に面していた側ですか？",
+        "note": "face the river は「川に面する」。建物の向きや昔の位置関係を表せる。"
+      },
+      {
+        "id": "tw-08-phrase-r2-07",
+        "episodeIds": [
+          "tw-08"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Yes. The cargo came in on this side.",
+        "ja": "ええ。荷物はこっち側から入ってきたんです。",
+        "note": "come in on this side は、こちら側から入ってくること。"
+      },
+      {
+        "id": "tw-08-phrase-r2-08",
+        "episodeIds": [
+          "tw-08"
+        ],
+        "personIds": [
+          "local",
+          "creator"
+        ],
+        "situationIds": [
+          "experience"
+        ],
+        "en": "Can I take this with me?",
+        "ja": "これ、持っていってもいいですか？",
+        "note": "take this with me は、差し出されたものを持っていってよいか尋ねる。"
       }
     ]
   }

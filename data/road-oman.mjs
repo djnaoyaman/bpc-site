@@ -1,4 +1,4 @@
-// Road Talk: Sur, Oman. Adapted from the approved eight-episode reader.
+// Reviewed bilingual Oman revision. Original episode, artwork, and phrase IDs are preserved where unchanged.
 export const omanEpisodes=[
   {
     "id": "oman-01",
@@ -49,11 +49,19 @@ export const omanEpisodes=[
         "width": 1536,
         "height": 1024,
         "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-oman/323-P4b.jpg",
+        "alt": "スールの工房。レンが閉じた木箱を両手で持ち、作業台の端を確かめる。サルマと視線が合い、端に布、台の中央は空いている。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
       }
     ],
     "phraseIds": [
       "oman-01-phrase-01",
-      "oman-01-phrase-02"
+      "oman-01-phrase-02",
+      "oman-01-r1-phrase-03"
     ]
   },
   {
@@ -88,11 +96,19 @@ export const omanEpisodes=[
         "alt": "見習いが作業台の下段から長い板を引きかけ、手を止めて見上げる。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "台の上にレンの箱。台の下では、見習いが長い板を引きかけていた。"
       },
       {
         "src": "./assets/noir-oman/oman-02-panel-03.jpg",
         "alt": "サルマはレンにではなく、見習いを見て声をかける。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-oman/324-P3b.jpg",
+        "alt": "見習いが台の下に半分入った長い板の端に手を置いてサルマを見上げる。台の上には別の閉じた木箱があり、通路を空けている。",
         "width": 1536,
         "height": 1024,
         "layout": "wide"
@@ -106,7 +122,9 @@ export const omanEpisodes=[
       }
     ],
     "phraseIds": [
-      "oman-02-phrase-01"
+      "oman-02-phrase-01",
+      "oman-02-r1-phrase-02",
+      "oman-02-r1-phrase-03"
     ]
   },
   {
@@ -150,6 +168,13 @@ export const omanEpisodes=[
         }
       },
       {
+        "src": "./assets/noir-oman/325-P2b.jpg",
+        "alt": "作業台の左にレン、右に白帆侯。二人の間に骨組みが見える舟の模型、後ろに開いた木箱、白帆侯側に一枚の折った紙。",
+        "width": 1536,
+        "height": 1024,
+        "layout": "wide"
+      },
+      {
         "src": "./assets/noir-oman/oman-03-panel-03.jpg",
         "alt": "白帆侯は模型の方を向いたまま、展示で借りたい形を伝える。",
         "width": 1536,
@@ -165,7 +190,8 @@ export const omanEpisodes=[
       }
     ],
     "phraseIds": [
-      "oman-03-phrase-01"
+      "oman-03-phrase-01",
+      "oman-03-r1-phrase-02"
     ]
   },
   {
@@ -194,7 +220,7 @@ export const omanEpisodes=[
         "width": 1536,
         "height": 1024,
         "layout": "wide",
-        "caption": "手前の試し溝も、舟の作業口と同じように閉じられる。閉じたあとでも、木片は通るだろうか。"
+        "caption": "サルマが使ったのは、舟の模型とは別の試し台だった。まず、何にも当たらずに木片が動くか試す。"
       },
       {
         "src": "./assets/noir-oman/oman-04-panel-02.jpg",
@@ -239,7 +265,10 @@ export const omanEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "oman-04-r1-phrase-01",
+      "oman-04-r1-phrase-02"
+    ]
   },
   {
     "id": "oman-05",
@@ -266,14 +295,16 @@ export const omanEpisodes=[
         "alt": "夕方の工房で、見習いが加工途中の長い木の板を作業台の下の棚へ置く。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "夕方、見習いは一度、長い板を台の下へ戻した。"
       },
       {
         "src": "./assets/noir-oman/oman-05-panel-02.jpg",
         "alt": "同じ工房の戸口に、片袖の広い白い上着を着た男が立ち、中を見る。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "戸口に、あの白い袖が見えた。"
       },
       {
         "src": "./assets/noir-oman/oman-05-panel-03.jpg",
@@ -290,7 +321,10 @@ export const omanEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": []
+    "phraseIds": [
+      "oman-05-r1-phrase-01",
+      "oman-05-r1-phrase-02"
+    ]
   },
   {
     "id": "oman-06",
@@ -317,7 +351,8 @@ export const omanEpisodes=[
         "alt": "朝の工房。作業台の開いた下棚に長い板が見える。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "朝、台の下には、見習いが前の日に扱っていた長い板があった。"
       },
       {
         "src": "./assets/noir-oman/oman-06-panel-02.jpg",
@@ -386,7 +421,8 @@ export const omanEpisodes=[
         "alt": "白い帆布の袖から伸びた手が、小さく折った紙を木の作業台の端へ滑らせる。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "板を見せるなら、この工房で。けれど、旅費の話は別だった。"
       },
       {
         "src": "./assets/noir-oman/oman-07-panel-02.jpg",
@@ -416,7 +452,7 @@ export const omanEpisodes=[
       }
     ],
     "phraseIds": [
-      "oman-07-phrase-01"
+      "oman-07-r1-phrase-01"
     ]
   },
   {
@@ -444,7 +480,8 @@ export const omanEpisodes=[
         "alt": "翌朝の工房で、作業台に載せる長い淡色の板を手で支えている。戸口の外に組み上げ途中の舟が見える。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "翌朝。見習いは、台の下に残した長い板へ手を伸ばした。"
       },
       {
         "src": "./assets/noir-oman/oman-08-panel-02.jpg",
@@ -461,7 +498,10 @@ export const omanEpisodes=[
         "layout": "wide"
       }
     ],
-    "phraseIds": [],
+    "phraseIds": [
+      "oman-08-r1-phrase-01",
+      "oman-08-r1-phrase-02"
+    ],
     "arcEnd": true
   }
 ];
@@ -485,6 +525,47 @@ export const omanDialogue=[
     "phraseId": "oman-01-phrase-02"
   },
   {
+    "id": "oman-01-line-r1-ren-03",
+    "episodeId": "oman-01",
+    "panel": 5,
+    "speaker": "レン",
+    "en": "Here, by the cloth?",
+    "ja": "布のそばですね？"
+  },
+  {
+    "id": "oman-01-line-r1-salma-04",
+    "episodeId": "oman-01",
+    "panel": 5,
+    "speaker": "サルマ",
+    "en": "Yes. I need the middle clear.",
+    "ja": "ええ。真ん中は空けておいて。"
+  },
+  {
+    "id": "oman-01-line-r1-ren-05",
+    "episodeId": "oman-01",
+    "panel": 5,
+    "speaker": "レン",
+    "en": "Shall I open it for you?",
+    "ja": "箱は開けましょうか？",
+    "phraseId": "oman-01-r1-phrase-03"
+  },
+  {
+    "id": "oman-01-line-r1-salma-06",
+    "episodeId": "oman-01",
+    "panel": 5,
+    "speaker": "サルマ",
+    "en": "Not yet. Set it down first.",
+    "ja": "まだ。まずそこに置いて。"
+  },
+  {
+    "id": "oman-02-line-r1-apprentice-01",
+    "episodeId": "oman-02",
+    "panel": 2,
+    "speaker": "見習い",
+    "en": "Shall I take this one out?",
+    "ja": "この板を出しましょうか？"
+  },
+  {
     "id": "oman-02-line-salma-01",
     "episodeId": "oman-02",
     "panel": 3,
@@ -494,13 +575,188 @@ export const omanDialogue=[
     "phraseId": "oman-02-phrase-01"
   },
   {
-    "id": "oman-03-line-patron-01",
+    "id": "oman-02-line-r1-apprentice-03",
+    "episodeId": "oman-02",
+    "panel": 4,
+    "speaker": "見習い",
+    "en": "Can I leave this end sticking out a little?",
+    "ja": "こっちの端は少し出しておいてもいいですか？",
+    "phraseId": "oman-02-r1-phrase-02"
+  },
+  {
+    "id": "oman-02-line-r1-salma-04",
+    "episodeId": "oman-02",
+    "panel": 4,
+    "speaker": "サルマ",
+    "en": "A little. Leave room to get past.",
+    "ja": "少しならね。人が通れるようにして。",
+    "phraseId": "oman-02-r1-phrase-03"
+  },
+  {
+    "id": "oman-02-line-r1-apprentice-05",
+    "episodeId": "oman-02",
+    "panel": 4,
+    "speaker": "見習い",
+    "en": "Will I have to move the box?",
+    "ja": "箱はどかさないといけませんか？"
+  },
+  {
+    "id": "oman-02-line-r1-salma-06",
+    "episodeId": "oman-02",
+    "panel": 4,
+    "speaker": "サルマ",
+    "en": "No. Leave the box there. Just make sure you can reach the plank from this side.",
+    "ja": "箱はそのまま。こっちから板の端に手が届くようにして。"
+  },
+  {
+    "id": "oman-03-line-r1-patron-01",
     "episodeId": "oman-03",
     "panel": 3,
+    "speaker": "白帆侯",
+    "en": "Is this the model I heard about?",
+    "ja": "聞いていた模型はこれですか？"
+  },
+  {
+    "id": "oman-03-line-r1-ren-02",
+    "episodeId": "oman-03",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Yes. You can see the ribs from here.",
+    "ja": "はい。ここから骨組みが見えます。"
+  },
+  {
+    "id": "oman-03-line-patron-01",
+    "episodeId": "oman-03",
+    "panel": 4,
     "speaker": "白帆侯",
     "en": "Could I borrow the model for tomorrow’s display? I’d like to show it closed.",
     "ja": "明日の展示に、その模型をお借りできますか。閉じた姿で見せたいんです。",
     "phraseId": "oman-03-phrase-01"
+  },
+  {
+    "id": "oman-03-line-r1-ren-04",
+    "episodeId": "oman-03",
+    "panel": 4,
+    "speaker": "レン",
+    "en": "Why show it closed?",
+    "ja": "なぜ、閉じた姿で？"
+  },
+  {
+    "id": "oman-03-line-r1-patron-05",
+    "episodeId": "oman-03",
+    "panel": 4,
+    "speaker": "白帆侯",
+    "en": "So visitors can see what the finished boat would look like.",
+    "ja": "見に来た人に、完成した舟の姿を見せたいからです。"
+  },
+  {
+    "id": "oman-03-line-r1-salma-06",
+    "episodeId": "oman-03",
+    "panel": 5,
+    "speaker": "サルマ",
+    "en": "Here, let me show you what we use that opening for.",
+    "ja": "ほら、この作業口を何に使うか、見てください。",
+    "phraseId": "oman-03-r1-phrase-02"
+  },
+  {
+    "id": "oman-04-line-r1-salma-01",
+    "episodeId": "oman-04",
+    "panel": 1,
+    "speaker": "サルマ",
+    "en": "Let’s try it with this offcut.",
+    "ja": "この端材で試そう。"
+  },
+  {
+    "id": "oman-04-line-r1-apprentice-02",
+    "episodeId": "oman-04",
+    "panel": 1,
+    "speaker": "見習い",
+    "en": "This little one, by the model?",
+    "ja": "模型のそばの、この小さいの？"
+  },
+  {
+    "id": "oman-04-line-r1-salma-03",
+    "episodeId": "oman-04",
+    "panel": 2,
+    "speaker": "サルマ",
+    "en": "That one. I’ll slide it along the groove before we move the short board.",
+    "ja": "それ。短い板を動かす前に、私が溝に沿って滑らせるよ。"
+  },
+  {
+    "id": "oman-04-line-r1-apprentice-04",
+    "episodeId": "oman-04",
+    "panel": 3,
+    "speaker": "見習い",
+    "en": "Can it go all the way to the end?",
+    "ja": "端まで行けますか？",
+    "phraseId": "oman-04-r1-phrase-01"
+  },
+  {
+    "id": "oman-04-line-r1-salma-05",
+    "episodeId": "oman-04",
+    "panel": 4,
+    "speaker": "サルマ",
+    "en": "Yes. Now I’ll put it back where I started.",
+    "ja": "うん。じゃあ、最初の位置に戻すよ。"
+  },
+  {
+    "id": "oman-04-line-r1-apprentice-06",
+    "episodeId": "oman-04",
+    "panel": 4,
+    "speaker": "見習い",
+    "en": "Right. So we start from the same spot?",
+    "ja": "なるほど。次も同じ位置から始めるんですね？",
+    "phraseId": "oman-04-r1-phrase-02"
+  },
+  {
+    "id": "oman-05-line-r1-apprentice-01",
+    "episodeId": "oman-05",
+    "panel": 1,
+    "speaker": "見習い",
+    "en": "Is that it for today?",
+    "ja": "今日はこれで終わりですか？"
+  },
+  {
+    "id": "oman-05-line-r1-salma-02",
+    "episodeId": "oman-05",
+    "panel": 1,
+    "speaker": "サルマ",
+    "en": "Almost. Could you show me how you check the edge?",
+    "ja": "もう少し。板の縁をどう確かめるか、見せてくれる？"
+  },
+  {
+    "id": "oman-05-line-r1-salma-03",
+    "episodeId": "oman-05",
+    "panel": 3,
+    "speaker": "サルマ",
+    "en": "Can I get a shot of you checking the edge?",
+    "ja": "板の縁を確かめているところを撮ってもいい？",
+    "phraseId": "oman-05-r1-phrase-01"
+  },
+  {
+    "id": "oman-05-line-r1-apprentice-04",
+    "episodeId": "oman-05",
+    "panel": 3,
+    "speaker": "見習い",
+    "en": "Just my hands, please.",
+    "ja": "手元だけならいいです。",
+    "phraseId": "oman-05-r1-phrase-02"
+  },
+  {
+    "id": "oman-05-line-r1-salma-05",
+    "episodeId": "oman-05",
+    "panel": 3,
+    "speaker": "サルマ",
+    "en": "Of course. I’ll keep your face out of the shot.",
+    "ja": "もちろん。顔は写さないよ。"
+  },
+  {
+    "id": "oman-05-line-r1-apprentice-06",
+    "episodeId": "oman-05",
+    "panel": 4,
+    "speaker": "見習い",
+    "en": "Hold on. Let me get a better grip.",
+    "ja": "ちょっと待って。持ち直しますね。"
   },
   {
     "id": "oman-06-line-patron-01",
@@ -510,6 +766,22 @@ export const omanDialogue=[
     "en": "Could I borrow the long plank under the workbench too? I’d like to show it as a sample.",
     "ja": "作業台の下の長い板もお借りできますか。見本として置きたいんです。",
     "phraseId": "oman-06-phrase-01"
+  },
+  {
+    "id": "oman-06-line-r1-salma-02",
+    "episodeId": "oman-06",
+    "panel": 3,
+    "speaker": "サルマ",
+    "en": "The full-size plank, not the one in the model?",
+    "ja": "模型の板じゃなくて、実物の板ですか？"
+  },
+  {
+    "id": "oman-06-line-r1-patron-03",
+    "episodeId": "oman-06",
+    "panel": 3,
+    "speaker": "白帆侯",
+    "en": "Yes. I want them to see the wood up close.",
+    "ja": "ええ。木を間近で見てもらいたいんです。"
   },
   {
     "id": "oman-06-line-salma-01",
@@ -530,8 +802,83 @@ export const omanDialogue=[
     "phraseId": "oman-06-phrase-03"
   },
   {
-    "id": "oman-07-line-ren-01",
+    "id": "oman-06-line-r1-salma-06",
+    "episodeId": "oman-06",
+    "panel": 5,
+    "speaker": "サルマ",
+    "en": "They can come by once we’re done. The plank stays here. So does the model.",
+    "ja": "作業が終わってからなら、ここを訪ねてもらっていい。板はここに置いたまま。模型もね。"
+  },
+  {
+    "id": "oman-07-line-r1-patron-01",
     "episodeId": "oman-07",
+    "panel": 1,
+    "speaker": "白帆侯",
+    "en": "All right. I’ll tell them to come here. This is for you.",
+    "ja": "分かりました。ここに来るよう伝えます。これは、あなたに。"
+  },
+  {
+    "id": "oman-07-line-r1-ren-02",
+    "episodeId": "oman-07",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "I understand. The plank stays here.",
+    "ja": "分かりました。板はここに置いたままです。",
+    "phraseId": "oman-07-r1-phrase-01"
+  },
+  {
+    "id": "oman-08-line-r1-apprentice-01",
+    "episodeId": "oman-08",
+    "panel": 1,
+    "speaker": "見習い",
+    "en": "Can I put the long plank up here now?",
+    "ja": "長い板は、もう台に上げていいですか？"
+  },
+  {
+    "id": "oman-08-line-r1-salma-02",
+    "episodeId": "oman-08",
+    "panel": 1,
+    "speaker": "サルマ",
+    "en": "Yes, but keep this end of the bench clear.",
+    "ja": "うん。でも台のこっちの端は空けておいて。"
+  },
+  {
+    "id": "oman-08-line-r1-apprentice-03",
+    "episodeId": "oman-08",
+    "panel": 2,
+    "speaker": "見習い",
+    "en": "For the little test piece?",
+    "ja": "試しに通した、あの木片のためですか？"
+  },
+  {
+    "id": "oman-08-line-r1-salma-04",
+    "episodeId": "oman-08",
+    "panel": 2,
+    "speaker": "サルマ",
+    "en": "Yes. There has to be room for it to slide through.",
+    "ja": "うん。木片が通れるだけの場所がいるから。"
+  },
+  {
+    "id": "oman-08-line-r1-apprentice-05",
+    "episodeId": "oman-08",
+    "panel": 2,
+    "speaker": "見習い",
+    "en": "Can you hold the tray steady for me?",
+    "ja": "試し台が動かないよう、押さえてもらえますか？",
+    "phraseId": "oman-08-r1-phrase-01"
+  },
+  {
+    "id": "oman-08-line-r1-salma-06",
+    "episodeId": "oman-08",
+    "panel": 2,
+    "speaker": "サルマ",
+    "en": "Sure. Go ahead when you’re ready.",
+    "ja": "いいよ。用意ができたら、どうぞ。",
+    "phraseId": "oman-08-r1-phrase-02"
+  },
+  {
+    "id": "oman-07-line-ren-01",
+    "episodeId": "oman-07-archive",
     "panel": 3,
     "speaker": "レン",
     "en": "I can’t agree to take the plank away.",
@@ -667,5 +1014,181 @@ export const omanPhrases=[
     "en": "I can’t agree to take the plank away.",
     "ja": "その板を持ち出すことには同意できません。",
     "note": "I can’t agree to … は、提案や条件に同意できないことを明確に伝えます。"
+  },
+  {
+    "id": "oman-01-r1-phrase-03",
+    "category": "travel",
+    "episodeIds": [
+      "oman-01"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Shall I open it for you?",
+    "ja": "箱は開けましょうか？",
+    "note": "Shall I … for you? は、相手のために何かをしようか申し出る表現です。ここでは、箱を開けること。"
+  },
+  {
+    "id": "oman-02-r1-phrase-02",
+    "category": "travel",
+    "episodeIds": [
+      "oman-02"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Can I leave this end sticking out a little?",
+    "ja": "こっちの端は少し出しておいてもいいですか？",
+    "note": "leave this end sticking out は「この端を出したままにしておく」。置き方について許可を取っています。"
+  },
+  {
+    "id": "oman-02-r1-phrase-03",
+    "category": "travel",
+    "episodeIds": [
+      "oman-02"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "A little. Leave room to get past.",
+    "ja": "少しならね。人が通れるようにして。",
+    "note": "leave room to get past は「通れるだけの場所を空ける」。人が通ることを伝えて注意を促します。"
+  },
+  {
+    "id": "oman-03-r1-phrase-02",
+    "category": "travel",
+    "episodeIds": [
+      "oman-03"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Here, let me show you what we use that opening for.",
+    "ja": "ほら、この作業口を何に使うか、見てください。",
+    "note": "Let me show you … は、説明だけでなく、実際に見せたいときの申し出です。"
+  },
+  {
+    "id": "oman-04-r1-phrase-01",
+    "category": "travel",
+    "episodeIds": [
+      "oman-04"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Can it go all the way to the end?",
+    "ja": "端まで行けますか？",
+    "note": "all the way to the end は「端までずっと」。どこまで届くのかを尋ねます。"
+  },
+  {
+    "id": "oman-04-r1-phrase-02",
+    "category": "travel",
+    "episodeIds": [
+      "oman-04"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Right. So we start from the same spot?",
+    "ja": "なるほど。次も同じ位置から始めるんですね？",
+    "note": "from the same spot は「同じ位置から」。二度目も同じ場所から始めるかを確かめます。"
+  },
+  {
+    "id": "oman-05-r1-phrase-01",
+    "category": "travel",
+    "episodeIds": [
+      "oman-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Can I get a shot of you checking the edge?",
+    "ja": "板の縁を確かめているところを撮ってもいい？",
+    "note": "Can I get a shot of …? は、何を撮るかを伝えてから、撮影の許可を取るときに使えます。"
+  },
+  {
+    "id": "oman-05-r1-phrase-02",
+    "category": "travel",
+    "episodeIds": [
+      "oman-05"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Just my hands, please.",
+    "ja": "手元だけならいいです。",
+    "note": "Just my hands, please. の just には「ほかは入れず、手元だけ」の意味があります。"
+  },
+  {
+    "id": "oman-07-r1-phrase-01",
+    "category": "travel",
+    "episodeIds": [
+      "oman-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "I understand. The plank stays here.",
+    "ja": "分かりました。板はここに置いたままです。",
+    "note": "I understand. は望まない結果にも使える「分かりました」。次の文で受け止めた後の選択を伝えます。"
+  },
+  {
+    "id": "oman-08-r1-phrase-01",
+    "category": "travel",
+    "episodeIds": [
+      "oman-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Can you hold the tray steady for me?",
+    "ja": "試し台が動かないよう、押さえてもらえますか？",
+    "note": "hold … steady は「……が動かないように押さえる」。相手に手を貸してほしいときの表現です。"
+  },
+  {
+    "id": "oman-08-r1-phrase-02",
+    "category": "travel",
+    "episodeIds": [
+      "oman-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Sure. Go ahead when you’re ready.",
+    "ja": "いいよ。用意ができたら、どうぞ。",
+    "note": "Go ahead when you’re ready. は、相手の準備ができしだい始めていいと伝えます。"
   }
 ];

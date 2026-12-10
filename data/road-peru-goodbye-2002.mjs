@@ -391,7 +391,7 @@ export const peruEpisodes = [
     "place": "アグアス・カリエンテス",
     "panels": [
       {
-        "src": "./assets/noir-peru-goodbye-2002/peru-goodbye-2002-07-01.webp",
+        "src": "./assets/noir-peru-goodbye-2002/peru-goodbye-2002-07-01.webp?v=pose2",
         "alt": "前扉へ向かいかけた赤茶色の服の少年が、通路で振り返る。",
         "width": 1140,
         "height": 760

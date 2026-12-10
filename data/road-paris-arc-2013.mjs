@@ -478,7 +478,7 @@ export const parisEpisodes = [
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-paris-arc-2013/paris-arc-2013-07-06.webp",
+        "src": "./assets/noir-paris-arc-2013/paris-arc-2013-07-06.webp?v=pose2",
         "alt": "芝際から引く、洋一の蛍光色の靴とレンの落ち着いた色の靴。",
         "width": 1140,
         "height": 760,
@@ -723,8 +723,8 @@ export const parisEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-paris-arc-2013/paris-arc-2013-11-01.webp",
-        "alt": "馬群が直線へ向かう。白い柵のそばに観客が立って見ている。",
+        "src": "./assets/noir-paris-arc-2013/paris-arc-2013-11-01.webp?v=pose2",
+        "alt": "馬群が内柵を右に、カーブを回って直線へ向かう。手前でレンと洋一が見守る。",
         "width": 1140,
         "height": 760,
         "layout": "wide"

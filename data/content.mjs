@@ -1,5 +1,5 @@
-import {peruEpisodes,peruDialogue,peruPhrases} from './road-peru-goodbye-2002.mjs?v=peru2002-v1';
-import {parisEpisodes,parisDialogue,parisPhrases} from './road-paris-arc-2013.mjs?v=paris2013-01';
+import {peruEpisodes,peruDialogue,peruPhrases} from './road-peru-goodbye-2002.mjs?v=peru2002-v1-pose2';
+import {parisEpisodes,parisDialogue,parisPhrases} from './road-paris-arc-2013.mjs?v=paris2013-01-pose2';
 import {siberiaEpisodes,siberiaDialogue,siberiaPhrases} from './road-siberia.mjs?v=siberia12-v1-winter2000-v1-corridor1';
 import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-note1';
 import {esEpisodes,esDialogue,esPhrases} from './road-es-short.mjs?v=es332short';

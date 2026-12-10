@@ -35,7 +35,7 @@ export const okEpisodes=[
         "width": 1320,
         "height": 880,
         "layout": "wide",
-        "caption": "Yukiとは先輩と後輩だけど、気の合う旅仲間だ。"
+        "caption": "Yukiはアクティブな後輩"
       },
       {
         "src": "./assets/noir-okinawa/okinawa-01-03.webp",
@@ -486,10 +486,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-07-03-kit-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-07-03-proportions-v1.webp",
         "alt": "赤い提灯が連なる夜の路地を、離れて歩く二人。赤と橙の灯りが地面に映る。",
-        "width": 1320,
-        "height": 1095,
+        "width": 1377,
+        "height": 1142,
         "layout": "wide"
       },
       {

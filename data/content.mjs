@@ -1,4 +1,4 @@
-import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-goldfish-v1';
+import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-goldfish-friends2';
 import {esEpisodes,esDialogue,esPhrases} from './road-es-short.mjs?v=es332short';
 import {frEpisodes,frDialogue,frPhrases} from './road-fr-short.mjs?v=fr331short';
 import {omanEpisodes,omanDialogue,omanPhrases} from './road-oman.mjs?v=oman323330-oman330art2-oman-language1-oman-practice1';
@@ -89,7 +89,7 @@ export const countries = [
 ,
   {"id": "es", "name": "スペイン", "chapter": 31, "title": "机の端", "places": ["バルセロナ"], "mood": "バルセロナの工房で、レンは古い布に伸ばしかけた手を止める。机には、もう一枚の布がある。", "color": "#725941", "oneShot": true}
 ,
-  {id:"okinawa", name:"沖縄", chapter:32, title:"金魚の光", places:["那覇","読谷（会話）","沖縄本島北部","コザ","斎場御嶽","久高島"], mood:"Yukiは気になった方へ、どんどん歩いていく。コザの夜を抜け、久高島の白い道で、レンは初めて自分の速さで追いつく。", color:"#8c4f43"}
+  {id:"okinawa", name:"沖縄", chapter:32, title:"金魚の光", places:["那覇","読谷（会話）","沖縄本島北部","コザ","斎場御嶽","久高島"], mood:"気の合う先輩と後輩の沖縄ドライブ。恐竜に乗って笑い、コザでは音のする方へ。久高島の白い道は、それぞれのペースで。", color:"#8c4f43"}
 ];
 
 export const filters = {

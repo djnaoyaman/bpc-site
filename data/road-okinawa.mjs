@@ -30,11 +30,12 @@ export const okEpisodes=[
         "locationLabel": "1日目・夜、ステーキ屋からそれぞれのホテルへ"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-01-02.webp",
-        "alt": "鉄板から上がる湯気の上に、レンがスマホを構える。Yukiの手にはもうフォークがある。",
-        "width": 484,
-        "height": 300,
-        "layout": "wide"
+        "src": "./assets/noir-okinawa/okinawa-01-02-faces2.webp",
+        "alt": "煉瓦の壁を背に、離れて座った二人。レンは鉄板の前でスマホを構え、Yukiはフォークを持ったまま、くすっと笑う。",
+        "width": 1320,
+        "height": 880,
+        "layout": "wide",
+        "caption": "Yukiとは先輩と後輩の間柄だけど、こういう店では遠慮がない。"
       },
       {
         "src": "./assets/noir-okinawa/okinawa-01-03.webp",
@@ -74,7 +75,7 @@ export const okEpisodes=[
       "okinawa-01-phrase-05",
       "okinawa-01-phrase-06"
     ],
-    "fictionNote": "沖縄での旅の記憶をもとに、会話や場面を再構成した漫画です。"
+    "fictionNote": "沖縄を旅した先輩と後輩の実話をもとに、会話や場面を再構成した漫画です。"
   },
   {
     "id": "okinawa-02",
@@ -127,10 +128,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-02-05.webp",
-        "alt": "車の窓の向こうで木が高くなり、道が葉陰に入っていく。",
-        "width": 504,
-        "height": 403,
+        "src": "./assets/noir-okinawa/okinawa-02-05-faces2.webp",
+        "alt": "昼の車内。レンの横顔は前の道を向き、助手席のYukiはスマホの地図を見ている。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide"
       },
       {
@@ -267,10 +268,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-04-04.webp",
-        "alt": "恐竜の模型に座ったYukiが肩をすくめ、膝の上で黒いコートを握る。",
-        "width": 1524,
-        "height": 496,
+        "src": "./assets/noir-okinawa/okinawa-04-04-faces2.webp",
+        "alt": "恐竜の背で立てた片膝に手を置いたYukiが、肩越しに撮影するレンを見る。風で前髪が動き、笑いをこらえたような目元が見える。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide"
       },
       {
@@ -341,10 +342,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-05-04.webp",
-        "alt": "遊びのあと、レンが息を整える隣でYukiの肩が笑いで揺れる。",
-        "width": 424,
-        "height": 310,
+        "src": "./assets/noir-okinawa/okinawa-05-04-faces2.webp",
+        "alt": "遊んだあとの木漏れ日の道。膝に手をついて息を整えるレンと、少し離れて腕を組んだYukiが顔を見合わせる。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide"
       },
       {
@@ -567,11 +568,12 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-08-04.webp",
-        "alt": "青く照らされた客席。レンが黒いコートの袖をそっと引く。",
-        "width": 455,
-        "height": 380,
-        "layout": "wide"
+        "src": "./assets/noir-okinawa/okinawa-08-04-faces2.webp",
+        "alt": "ライブの店。レンが手のひらで明かりのある出口を示す。隣のYukiは手の先へ視線を向ける。",
+        "width": 1320,
+        "height": 880,
+        "layout": "wide",
+        "caption": "レンが出口を示すと、Yukiもそちらを見た。"
       },
       {
         "src": "./assets/noir-okinawa/okinawa-08-05.webp",
@@ -642,10 +644,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-09-04.webp",
-        "alt": "木漏れ日がゆれる道で、二人は少し離れて立ち止まる。",
-        "width": 424,
-        "height": 312,
+        "src": "./assets/noir-okinawa/okinawa-09-04-faces2.webp",
+        "alt": "朝の木漏れ日の道。隣を歩くレンがYukiへ顔を向け、Yukiは葉の向こうを見る。二人の間には少し間がある。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide"
       },
       {
@@ -866,10 +868,10 @@ export const okEpisodes=[
         "caption": "子どもの頃も、こういう空を見た気がした。"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-12-04.webp",
-        "alt": "少し先の白い道をこぐYukiの後ろ姿。顔は髪に隠れている。",
-        "width": 422,
-        "height": 308,
+        "src": "./assets/noir-okinawa/okinawa-12-04-faces2.webp",
+        "alt": "久高島の白い道。先を走り出したYukiが自分の自転車の上で振り向き、少し後ろで足をついたレンが片手を上げる。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide"
       },
       {
@@ -972,8 +974,8 @@ export const okDialogue=[
     "episodeId": "okinawa-01",
     "panel": 5,
     "speaker": "レン",
-    "en": "See you in the morning?",
-    "ja": "明日の朝ね？",
+    "en": "Meet at the car in the morning?",
+    "ja": "明日の朝、車のところで落ち合う？",
     "audioAvailable": false,
     "phraseId": "okinawa-01-phrase-06"
   },
@@ -982,8 +984,8 @@ export const okDialogue=[
     "episodeId": "okinawa-01",
     "panel": 5,
     "speaker": "Yuki",
-    "en": "Yeah. Get some sleep.",
-    "ja": "うん。ちゃんと寝てね。",
+    "en": "Yep. See you there.",
+    "ja": "うん。じゃあ、そこで。",
     "audioAvailable": false
   },
   {
@@ -1294,8 +1296,8 @@ export const okDialogue=[
     "episodeId": "okinawa-05",
     "panel": 5,
     "speaker": "レン",
-    "en": "If I'd come alone, I'd probably be back in the car by now.",
-    "ja": "一人で来てたら、たぶんもう車に戻ってたな。",
+    "en": "Good call. I'd have gone back to the car on my own.",
+    "ja": "やって正解だったな。一人なら、もう車に戻ってたよ。",
     "audioAvailable": false
   },
   {
@@ -1898,9 +1900,9 @@ export const okPhrases=[
     "situationIds": [
       "food"
     ],
-    "en": "See you in the morning?",
-    "ja": "明日の朝ね？",
-    "note": "上がり調子で言うと、翌朝に会うことの軽い確認になります。"
+    "en": "Meet at the car in the morning?",
+    "ja": "明日の朝、車のところで落ち合う？",
+    "note": "Meet at …? は、朝の集合場所を短く確認するときにも。"
   },
   {
     "id": "okinawa-02-phrase-01",

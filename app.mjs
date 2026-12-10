@@ -1,7 +1,7 @@
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
@@ -329,14 +329,15 @@ const castPortraits = {
   pat: ['./assets/noir-thailand/th-08-04.webp', 246, 126, 20, 120],
   wake: ['./assets/noir-thailand/th-02-04-wake-v1.webp', 246, 132, 1, 112],
   farid: ['./assets/noir-finale/sg12-03.jpg', 164, 12, 3, 140],
-  maya: ['./noir/01/assets/p05.jpg', 164, 43, 4, 119]
+  maya: ['./noir/01/assets/p05.jpg', 164, 43, 4, 119],
+  yuki: ['./assets/noir-okinawa/okinawa-07-04-casual-friends-v1.webp', 1320, 655, 278, 362]
 };
 
 function renderCharacterCard(character, index) {
   const [src, sourceW, x, y, cropW, firstLook] = castPortraits[character.id] ?? [];
   const framing = src ? `--cast-w:${100 * sourceW / cropW}%;--cast-x:${-100 * x / cropW}%;--cast-y:${-120 * y / cropW}%` : '';
   const profileIndex = String(index + 1).padStart(2, '0');
-  return `<article class="character-card"><div class="cast-portrait" style="${framing}">${src ? `<img src="${src}" alt="${escape(character.name)}の肖像" loading="lazy" decoding="async">` : ''}<span class="cast-index" aria-hidden="true">${profileIndex}</span></div><div class="cast-copy">${firstLook ? '<span class="cast-first-look">先行ビジュアル</span>' : ''}<h3>${escape(character.name)}</h3><p class="character-role">${escape(character.role)}</p><p>${escape(character.description)}</p>${character.id === 'ritsu' && episodeById.get('tr-03')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('tr-03'))}">登場回：トルコ編 第3話</a>` : ''}</div></article>`;
+  return `<article class="character-card"><div class="cast-portrait" style="${framing}">${src ? `<img src="${src}" alt="${escape(character.name)}の肖像" loading="lazy" decoding="async">` : ''}<span class="cast-index" aria-hidden="true">${profileIndex}</span></div><div class="cast-copy">${firstLook ? '<span class="cast-first-look">先行ビジュアル</span>' : ''}<h3>${escape(character.name)}</h3><p class="character-role">${escape(character.role)}</p><p>${escape(character.description)}</p>${character.id === 'yuki' && episodeById.get('okinawa-01')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('okinawa-01'))}">登場回：沖縄編 第1話</a>` : ''}${character.id === 'ritsu' && episodeById.get('tr-03')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('tr-03'))}">登場回：トルコ編 第3話</a>` : ''}</div></article>`;
 }
 
 function renderAbout() {

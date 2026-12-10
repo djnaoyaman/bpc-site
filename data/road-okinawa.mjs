@@ -11,7 +11,7 @@ export const okEpisodes=[
     "travelerMoment": "鉄板の前でひと口ずつ味見をする。明日は、朝から車で北へ向かう。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -88,7 +88,7 @@ export const okEpisodes=[
     "travelerMoment": "北へ車を走らせる途中、Yukiが読谷の海の話をする。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -162,7 +162,7 @@ export const okEpisodes=[
     "travelerMoment": "アトラクションの抽選には外れた。画面から目を上げると、恐竜がいた。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -236,7 +236,7 @@ export const okEpisodes=[
     "travelerMoment": "恐竜の背で写真を撮る。見返した一枚には、しっぽが半分。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -310,7 +310,7 @@ export const okEpisodes=[
     "travelerMoment": "もう一つ遊んでから帰ることにする。先に走りだしたのはYukiだった。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -384,7 +384,7 @@ export const okEpisodes=[
     "travelerMoment": "帰りの車で、Yukiが窓の外の青い灯りについて、聞いた話をする。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -460,7 +460,7 @@ export const okEpisodes=[
     "travelerMoment": "コザの夜。角を曲がった先から楽器の音が聞こえる。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -535,7 +535,7 @@ export const okEpisodes=[
     "travelerMoment": "音のする店に入った二人。しばらくして、レンは外へ出る。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -612,7 +612,7 @@ export const okEpisodes=[
     "travelerMoment": "翌朝、斎場御嶽の木陰で、二人は歩く速さを落とす。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -685,7 +685,7 @@ export const okEpisodes=[
     "travelerMoment": "斎場御嶽のあと、二人で海を渡って久高島へ向かう。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -759,7 +759,7 @@ export const okEpisodes=[
     "travelerMoment": "久高島に渡った二人が、島の御嶽のそばで足を止める。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -838,7 +838,7 @@ export const okEpisodes=[
     "travelerMoment": "久高島の白い道を、自転車で進む。空を見上げたレンが、少しだけ足を止める。",
     "status": "published",
     "scriptedComic": true,
-    "audioAvailable": false,
+    "audioAvailable": true,
     "category": "travel",
     "personIds": [
       "friend"
@@ -912,7 +912,7 @@ export const okDialogue=[
     "speaker": "店員",
     "en": "Careful, the plate's still hot.",
     "ja": "鉄板はまだ熱いので、お気をつけください。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-01-phrase-01"
   },
   {
@@ -922,7 +922,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Thanks.",
     "ja": "ありがとうございます。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-01-line-03",
@@ -931,7 +931,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Give me a second. I want to get a picture before we dig in.",
     "ja": "ちょっと待って。食べ始める前に一枚撮らせて。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-01-phrase-02"
   },
   {
@@ -941,7 +941,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Okay. One picture.",
     "ja": "いいよ。一枚だけね。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-01-line-05",
@@ -950,7 +950,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Can I try a bite of yours?",
     "ja": "そっちも一口いい？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-01-phrase-03"
   },
   {
@@ -960,7 +960,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Go ahead.",
     "ja": "どうぞ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-01-phrase-04"
   },
   {
@@ -970,7 +970,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Here. Try mine too.",
     "ja": "ほら、私のも食べてみて。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-01-phrase-05"
   },
   {
@@ -980,7 +980,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Here we are. See you tomorrow.",
     "ja": "着いたよ。また明日。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-01-phrase-06"
   },
   {
@@ -990,7 +990,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Thanks for the ride.",
     "ja": "送ってくれてありがとう。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-02-line-01",
@@ -999,7 +999,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "How much farther is it?",
     "ja": "あとどれくらい？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-02-phrase-01"
   },
   {
@@ -1009,7 +1009,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "We've still got a ways to go.",
     "ja": "まだけっこうあるよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-02-phrase-02"
   },
   {
@@ -1019,7 +1019,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Have you been to Yomitan?",
     "ja": "読谷には行ったことある？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-02-phrase-03"
   },
   {
@@ -1029,7 +1029,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Not that I remember.",
     "ja": "覚えてる限りでは、ないな。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-02-phrase-04"
   },
   {
@@ -1039,7 +1039,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "The water there is beautiful.",
     "ja": "あそこの海、すごくきれいなんだよ。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-02-line-06",
@@ -1048,7 +1048,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Say the name again?",
     "ja": "地名、もう一回言って。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-02-phrase-05"
   },
   {
@@ -1058,7 +1058,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Yomitan. I'll type it in so you don't have to remember the spelling.",
     "ja": "読谷。綴りを覚えなくていいように、打っておくね。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-02-line-08",
@@ -1067,7 +1067,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Can you save it on the map for me?",
     "ja": "あとで行けるように、地図に保存しといてくれる？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-02-phrase-06"
   },
   {
@@ -1077,7 +1077,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Already did.",
     "ja": "もうしたよ。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-03-line-01",
@@ -1086,7 +1086,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "It doesn't look that busy.",
     "ja": "そんなに混んでなさそうだね。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-03-phrase-01"
   },
   {
@@ -1096,7 +1096,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Let's see what the app says.",
     "ja": "アプリを見てみよう。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-03-phrase-02"
   },
   {
@@ -1106,7 +1106,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Did we miss the deadline?",
     "ja": "申し込みに間に合わなかった？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-03-phrase-03"
   },
   {
@@ -1116,7 +1116,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "No, we entered on time. We just didn’t get picked.",
     "ja": "ううん、間に合ったよ。抽選に外れただけ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-03-phrase-04"
   },
   {
@@ -1126,7 +1126,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Should I see what else we can book?",
     "ja": "ほかに取れるのがあるか見ようか？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-03-phrase-05"
   },
   {
@@ -1136,7 +1136,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Wait. Look up.",
     "ja": "待って。顔上げて。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-03-line-07",
@@ -1145,7 +1145,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Is that what you were looking at?",
     "ja": "さっきから見てたの、あれ？",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-03-line-08",
@@ -1154,7 +1154,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Come over here. You'll see it better.",
     "ja": "こっち来て。ここからの方がよく見えるよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-03-phrase-06"
   },
   {
@@ -1164,7 +1164,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "You already found a spot.",
     "ja": "もういい場所を見つけてたんだ。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-04-line-02",
@@ -1173,7 +1173,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "You’ve got the best angle from there.",
     "ja": "そこからがいちばんよく撮れるよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-04-phrase-01"
   },
   {
@@ -1183,7 +1183,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Did you get the dinosaur in the shot?",
     "ja": "恐竜もちゃんと入った？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-04-phrase-02"
   },
   {
@@ -1193,7 +1193,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "I got you and half a tail.",
     "ja": "Yukiと、しっぽ半分は入った。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-04-phrase-03"
   },
   {
@@ -1203,7 +1203,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "One more. I wasn't ready.",
     "ja": "もう一枚。まだちゃんと構えてなかった。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-04-phrase-04"
   },
   {
@@ -1213,7 +1213,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "All right. Ready when you are.",
     "ja": "分かった。準備できたら撮るよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-04-phrase-05"
   },
   {
@@ -1223,7 +1223,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Hold on. I’m trying not to laugh.",
     "ja": "待って。笑うのこらえてるから。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-04-phrase-06"
   },
   {
@@ -1233,7 +1233,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Too late. Now I’m the one laughing.",
     "ja": "だめだ。今度は俺が笑っちゃった。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-05-line-01",
@@ -1242,7 +1242,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Want to try one more thing?",
     "ja": "もう一つ、やってみる？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-05-phrase-01"
   },
   {
@@ -1252,7 +1252,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "What did you have in mind?",
     "ja": "何か考えてる？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-05-phrase-02"
   },
   {
@@ -1262,7 +1262,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "You coming or what?",
     "ja": "ほら、行くよ？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-05-phrase-03"
   },
   {
@@ -1272,7 +1272,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Hang on. Let me get this on.",
     "ja": "ちょっと待って。これかぶるから。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-05-phrase-04"
   },
   {
@@ -1282,7 +1282,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Try to keep up!",
     "ja": "ついてきてよ！",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-05-phrase-05"
   },
   {
@@ -1292,7 +1292,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Hey, wait up!",
     "ja": "おーい、待ってくれ！",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-05-phrase-06"
   },
   {
@@ -1302,7 +1302,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Good call. I'd have gone back to the car on my own.",
     "ja": "やって正解だったな。一人なら、もう車に戻ってたよ。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-05-line-08",
@@ -1311,7 +1311,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Then who would’ve taken my picture?",
     "ja": "じゃあ、誰が私の写真撮ってくれたの？",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-06-line-01",
@@ -1320,7 +1320,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Do you know why those lights are blue?",
     "ja": "レン、あの照明がなんで青いのか知ってる？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-06-phrase-01"
   },
   {
@@ -1330,7 +1330,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Maybe it has something to do with the wavelength and the heat?",
     "ja": "暑い土地だから、光の波長とかが関係してるのかと思った。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-06-phrase-02"
   },
   {
@@ -1340,7 +1340,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "That's not what I heard.",
     "ja": "私が聞いたのは違うよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-06-phrase-03"
   },
   {
@@ -1350,7 +1350,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "I heard they were put up to try to prevent sexual assaults by U.S. service members.",
     "ja": "米兵による性暴力を防ごうとして、あの照明をつけたって聞いたよ。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-06-line-05",
@@ -1359,7 +1359,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Those particular lights?",
     "ja": "あの灯りのこと？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-06-phrase-04"
   },
   {
@@ -1369,7 +1369,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "That's what I was told. I don't know who put them up.",
     "ja": "そう聞いた。誰が設置したのかまでは知らない。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-06-phrase-05"
   },
   {
@@ -1379,7 +1379,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "I hadn't heard that before.",
     "ja": "それは、知らなかった。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-06-phrase-06"
   },
   {
@@ -1389,7 +1389,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Want to take a look around before we head back?",
     "ja": "帰る前に少し見ていかない？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-07-phrase-01"
   },
   {
@@ -1399,7 +1399,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Sure. Let’s walk a bit.",
     "ja": "いいね。少し歩こう。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-07-phrase-02"
   },
   {
@@ -1409,7 +1409,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Coming?",
     "ja": "来る？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-07-phrase-03"
   },
   {
@@ -1419,7 +1419,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "I’m right behind you.",
     "ja": "すぐ後ろにいるよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-07-phrase-04"
   },
   {
@@ -1429,7 +1429,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Take your time. I’m just looking around.",
     "ja": "ゆっくりでいいよ。ちょっと見て回りたいだけ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-07-phrase-05"
   },
   {
@@ -1439,7 +1439,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Wait. Do you hear that?",
     "ja": "待って。あの音、聞こえる？",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-07-line-07",
@@ -1448,7 +1448,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Is that a live band?",
     "ja": "あれ、生演奏？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-07-phrase-06"
   },
   {
@@ -1458,7 +1458,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Let’s find out. I think it’s around the corner.",
     "ja": "行ってみよう。あの角を曲がったところだと思う。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-08-line-01",
@@ -1467,7 +1467,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "It’s coming from in here.",
     "ja": "この中からだ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-08-phrase-01"
   },
   {
@@ -1477,7 +1477,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Come on. Let’s go in.",
     "ja": "ほら、入ってみよう。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-08-phrase-02"
   },
   {
@@ -1487,7 +1487,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Is that what you heard from outside?",
     "ja": "外で聞こえたの、これだった？",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-08-line-04",
@@ -1496,7 +1496,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "I can barely hear you over the music.",
     "ja": "音が大きくて、Yukiの声がほとんど聞こえない。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-08-phrase-03"
   },
   {
@@ -1506,7 +1506,7 @@ export const okDialogue=[
     "speaker": "ボーカル",
     "en": "Fuck! Death! Hell!",
     "ja": "クソ！ 死！ 地獄！",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-08-line-06",
@@ -1515,7 +1515,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "I need some air.",
     "ja": "ちょっと外の空気を吸いたい。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-08-phrase-04"
   },
   {
@@ -1525,7 +1525,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "You okay?",
     "ja": "大丈夫？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-08-phrase-05"
   },
   {
@@ -1535,7 +1535,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Yeah, I’m okay out here. I think I’m ready to call it a night.",
     "ja": "うん、外に出たら大丈夫。今日はもう帰ろう。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-08-phrase-06"
   },
   {
@@ -1545,7 +1545,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Okay. Let’s head back.",
     "ja": "分かった。帰ろう。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-09-line-01",
@@ -1554,7 +1554,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "You feeling any better this morning?",
     "ja": "今朝は少し楽になった？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-09-phrase-01"
   },
   {
@@ -1564,7 +1564,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Yeah. A lot better.",
     "ja": "うん。だいぶ楽になった。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-09-phrase-02"
   },
   {
@@ -1574,7 +1574,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "What kind of place is an utaki?",
     "ja": "御嶽って、どういう場所？",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-09-line-04",
@@ -1583,7 +1583,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "It’s a sacred place. People have come to pray here for a long time.",
     "ja": "聖地だよ。昔から人が祈りに来た場所。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-09-phrase-03"
   },
   {
@@ -1593,7 +1593,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "It’s so quiet. You can hear the leaves.",
     "ja": "静かだね。葉っぱの音まで聞こえる。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-09-line-06",
@@ -1602,7 +1602,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Yeah. We don’t have to hurry through it.",
     "ja": "うん。急いで通り過ぎなくていいよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-09-phrase-04"
   },
   {
@@ -1612,7 +1612,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Can we stay a minute longer?",
     "ja": "もう少し、ここにいていい？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-09-phrase-05"
   },
   {
@@ -1622,7 +1622,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Of course.",
     "ja": "いいよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-09-phrase-06"
   },
   {
@@ -1632,7 +1632,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Where are we going next?",
     "ja": "次はどこへ行くの？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-10-phrase-01"
   },
   {
@@ -1642,7 +1642,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Kudaka Island. Across the water.",
     "ja": "久高島。海の向こうだよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-10-phrase-02"
   },
   {
@@ -1652,7 +1652,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Have you heard any stories about the island?",
     "ja": "島の話、何か聞いたことある？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-10-phrase-03"
   },
   {
@@ -1662,7 +1662,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "There’s an old story about how the islands began.",
     "ja": "島々がどう始まったかっていう昔話があるよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-10-phrase-04"
   },
   {
@@ -1672,7 +1672,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "In the story, a goddess comes down to Kudaka.",
     "ja": "その話では、神さまが久高島に降り立つんだって。",
-    "audioAvailable": false
+    "audioAvailable": true
   },
   {
     "id": "okinawa-10-line-06",
@@ -1681,7 +1681,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "That’s the island we’re heading to?",
     "ja": "今から行くのが、その島？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-10-phrase-05"
   },
   {
@@ -1691,7 +1691,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "That’s the one.",
     "ja": "そう、あの島。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-10-phrase-06"
   },
   {
@@ -1701,7 +1701,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Is every utaki open to visitors?",
     "ja": "御嶽って、どこでも見学できるの？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-11-phrase-01"
   },
   {
@@ -1711,7 +1711,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "No. Some aren’t open to visitors at all.",
     "ja": "ううん。見学で入れないところもあるよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-11-phrase-02"
   },
   {
@@ -1721,7 +1721,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Should we check before we go any farther?",
     "ja": "この先へ行く前に、確かめようか？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-11-phrase-03"
   },
   {
@@ -1731,7 +1731,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Yeah. Let’s stop here for now.",
     "ja": "うん。今はここで止まろう。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-11-phrase-04"
   },
   {
@@ -1741,7 +1741,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Do you mind if we stay out here a little longer?",
     "ja": "ここでもう少しだけ立ち止まってもいい？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-11-phrase-05"
   },
   {
@@ -1751,7 +1751,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Not at all. I’m in no rush.",
     "ja": "もちろん。急いでないよ。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-11-phrase-06"
   },
   {
@@ -1761,7 +1761,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "This way?",
     "ja": "こっち？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-12-phrase-01"
   },
   {
@@ -1771,7 +1771,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Yeah. Let’s see where this road goes.",
     "ja": "うん。この道がどこまで続くか行ってみよう。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-12-phrase-02"
   },
   {
@@ -1781,7 +1781,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "You ready?",
     "ja": "行ける？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-12-phrase-03"
   },
   {
@@ -1791,7 +1791,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Give me a second. I just want to take it all in.",
     "ja": "ちょっと待って。この景色をもう少し見ていたい。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-12-phrase-04"
   },
   {
@@ -1801,7 +1801,7 @@ export const okDialogue=[
     "speaker": "Yuki",
     "en": "Want me to wait up ahead?",
     "ja": "先で待ってようか？",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-12-phrase-05"
   },
   {
@@ -1811,7 +1811,7 @@ export const okDialogue=[
     "speaker": "レン",
     "en": "Go on. I'll catch up.",
     "ja": "先に行って。追いつくから。",
-    "audioAvailable": false,
+    "audioAvailable": true,
     "phraseId": "okinawa-12-phrase-06"
   }
 ];

@@ -1,4 +1,4 @@
-import {siberiaEpisodes,siberiaDialogue,siberiaPhrases} from './road-siberia.mjs?v=siberia12-v1-winter2000-v1';
+import {siberiaEpisodes,siberiaDialogue,siberiaPhrases} from './road-siberia.mjs?v=siberia12-v1-winter2000-v1-corridor1';
 import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-note1';
 import {esEpisodes,esDialogue,esPhrases} from './road-es-short.mjs?v=es332short';
 import {frEpisodes,frDialogue,frPhrases} from './road-fr-short.mjs?v=fr331short';

@@ -11,19 +11,19 @@
   "theme_color": "#191919",
   "icons": [
     {
-      "src": "./assets/rt-icon-192.png",
+      "src": "https://djnaoyaman.github.io/bpc-images/assets/rt-icon-192.png",
       "type": "image/png",
       "sizes": "192x192",
       "purpose": "any"
     },
     {
-      "src": "./assets/rt-icon-512.png",
+      "src": "https://djnaoyaman.github.io/bpc-images/assets/rt-icon-512.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "any"
     },
     {
-      "src": "./assets/rt-icon-512.png",
+      "src": "https://djnaoyaman.github.io/bpc-images/assets/rt-icon-512.png",
       "type": "image/png",
       "sizes": "512x512",
       "purpose": "maskable"

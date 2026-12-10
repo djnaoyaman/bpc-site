@@ -339,12 +339,12 @@ button.hero-chapters{border:0;background:none;padding:0;font-family:inherit;curs
 .journey-map-links a:hover{color:#ffad8d}
 .journey-map .journey-map-credit{margin:12px 0 0;color:#c7c2b5;font-size:.73rem}
 .journey-flags{display:inline-flex;gap:3px;flex:none;vertical-align:middle;align-items:center}
-.journey-flag{display:block;width:20px;height:15px;border-radius:1px;outline:1px solid #80766a78;outline-offset:-1px;background:url("./assets/journey-flags.png") var(--flag-offset) 50%/3100% 100% no-repeat}
+.journey-flag{display:block;width:20px;height:15px;border-radius:1px;outline:1px solid #80766a78;outline-offset:-1px;background:url("https://djnaoyaman.github.io/bpc-images/assets/journey-flags.png") var(--flag-offset) 50%/3100% 100% no-repeat}
 .journey-flag-label{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:0}
 @media(max-width:420px){.journey-map-links{grid-template-columns:1fr 1fr;gap:0 10px}.journey-flag{width:16px;height:12px}.journey-map-links a{gap:5px;flex-wrap:wrap}}
 
 /* New individual flag avoids shifting the released sprite positions. */
-.journey-flag.journey-flag-au{background:url('./assets/journey-flag-au.svg') center/cover no-repeat}
+.journey-flag.journey-flag-au{background:url('https://djnaoyaman.github.io/bpc-images/assets/journey-flag-au.svg') center/cover no-repeat}
 
 /* Two lettering layers from the approved Lukang reader. */
 .locked-art-label{position:relative;width:100%}.locked-art-label>svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}

@@ -1,11 +1,12 @@
-import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1';
+import {roadImage} from './lib/image-origin.mjs?v=1';
+import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
-import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1';
+import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short-es332short-okinawa-goldfish1-siberia12-v1';
+import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short-es332short-okinawa-goldfish1-siberia12-v1-mediahosts1';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -25,7 +26,7 @@ const publishedIn = id => publishedEpisodes.filter(ep => ep.countryId === id).le
 const completeArcs = new Set(countries.filter(country => totalIn(country.id) > 0 && publishedIn(country.id) === totalIn(country.id)).map(country => country.id));
 const publishedCountries = countries.filter(country => publishedIn(country.id));
 const publishedSummary = `全${publishedCountries.length}編・${publishedEpisodes.length}話公開中`;
-const arcFilms = Object.freeze({sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
+const arcFilms = Object.freeze({siberia: {episodes: 12, file: 'siberia-full.mp4', length: '5分29秒'}, sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
 const chapterUrl = (id, status = '') => '#/explore?country=' + encodeURIComponent(id) + (status ? '&amp;status=' + status : '');
 const categoryLabels = {travel: '旅の用事', relationships: '人との会話', application: '組み合わせて使う'};
 let storage;
@@ -147,7 +148,7 @@ const artLabels = {
   'tw-06-3': `<svg aria-hidden="true" viewBox="0 0 600 400"><g transform="rotate(4 479 208)"><rect x="450" y="164" width="57" height="73" rx="2" fill="#e9e9e1"></rect><rect x="455" y="173" width="28" height="2" fill="#65665d"></rect><text x="455" y="193" font-family="sans-serif" font-size="8" fill="#242723">先行掲載枠</text><rect x="456" y="203" width="40" height="16" fill="#fff" stroke="#858579"></rect></g></svg>`,
 };
 function panelArt(episode, panel, index) {
- const image = `<img src="${escape(panel.src)}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>`;
+ const image = `<img src="${escape(roadImage(panel.src))}" alt="${escape(panel.alt)}"${panel.width ? ` width="${panel.width}" height="${panel.height}"` : ''}${index > 1 ? ' loading="lazy"' : ''}>`;
  const annotation = artLabels[`${episode.id}-${index+1}`];
  return annotation ? `<div class="locked-art-label">${image}${annotation}</div>` : image;
 }
@@ -199,7 +200,7 @@ function updateArcFilm(country) {
   slot.dataset.arcId = film ? id : '';
   slot.hidden = !film;
   if (!film) { slot.replaceChildren(); return; }
-  const url = new URL(`../bpc-media/arc-films/${film.file}`, import.meta.url).href + (id === "tw" ? "?v=tw-language-r2" : id === "oman" ? "?v=oman-language1" : id === "uz" ? "?v=uz-language-r2" : id === "neva" ? "?v=neva-language-r2" : id === "okinawa" ? "?v=okinawa-yuki-intro1" : "");
+  const url = new URL(`../bpc-media/arc-films/${film.file}`, import.meta.url).href + (id === "tw" ? "?v=tw-language-r2" : id === "oman" ? "?v=oman-language1" : id === "uz" ? "?v=uz-language-r2" : id === "neva" ? "?v=neva-language-r2" : id === "okinawa" ? "?v=okinawa-yuki-intro1" : id === "siberia" ? "?v=2026-winter-corridor1" : "");
   const label = `${country.name}編「${country.title}」の全話動画`;
   slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">全${film.episodes}話・日英字幕</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、英語音声と日英字幕で見られます。</p><p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
 }
@@ -318,31 +319,31 @@ function renderPlan(id) {
 
 // Coordinates are authored against the original crops; the reader's images are untouched.
 const castPortraits = {
-  ren: ['./noir/01/assets/p08.jpg', 246, 126, 1, 119],
-  rina: ['./assets/noir-finale/sg12-06.jpg', 164, 12, 2, 142],
-  ines: ['./assets/cast/first-look.webp', 440, 0, 12, 142, true],
-  haru: ['./assets/cast/first-look.webp', 440, 147, 20, 142, true],
-  ritsu: ['./assets/noir-turkey/tr-03-panel-02.jpg', 1000, 123, 3, 750],
-  nok: ['./assets/noir-thailand/th-06-04.webp', 246, 35, 0, 163],
-  rat: ['./assets/noir-thailand/th-05-03.webp', 164, 53, 0, 108],
-  mai: ['./assets/noir-thailand/th-09-02.webp', 246, 123, 28, 122],
-  pat: ['./assets/noir-thailand/th-08-04.webp', 246, 126, 20, 120],
-  wake: ['./assets/noir-thailand/th-02-04-wake-v1.webp', 246, 132, 1, 112],
-  farid: ['./assets/noir-finale/sg12-03.jpg', 164, 12, 3, 140],
-  maya: ['./noir/01/assets/p05.jpg', 164, 43, 4, 119],
-  yuki: ['./assets/noir-okinawa/okinawa-07-04-casual-friends-v1.webp', 1320, 655, 278, 362]
+  ren: ['https://djnaoyaman.github.io/bpc-images/noir/01/assets/p08.jpg', 246, 126, 1, 119],
+  rina: ['https://djnaoyaman.github.io/bpc-images/assets/noir-finale/sg12-06.jpg', 164, 12, 2, 142],
+  ines: ['https://djnaoyaman.github.io/bpc-images/assets/cast/first-look.webp', 440, 0, 12, 142, true],
+  haru: ['https://djnaoyaman.github.io/bpc-images/assets/cast/first-look.webp', 440, 147, 20, 142, true],
+  ritsu: ['https://djnaoyaman.github.io/bpc-images/assets/noir-turkey/tr-03-panel-02.jpg', 1000, 123, 3, 750],
+  nok: ['https://djnaoyaman.github.io/bpc-images/assets/noir-thailand/th-06-04.webp', 246, 35, 0, 163],
+  rat: ['https://djnaoyaman.github.io/bpc-images/assets/noir-thailand/th-05-03.webp', 164, 53, 0, 108],
+  mai: ['https://djnaoyaman.github.io/bpc-images/assets/noir-thailand/th-09-02.webp', 246, 123, 28, 122],
+  pat: ['https://djnaoyaman.github.io/bpc-images/assets/noir-thailand/th-08-04.webp', 246, 126, 20, 120],
+  wake: ['https://djnaoyaman.github.io/bpc-images/assets/noir-thailand/th-02-04-wake-v1.webp', 246, 132, 1, 112],
+  farid: ['https://djnaoyaman.github.io/bpc-images/assets/noir-finale/sg12-03.jpg', 164, 12, 3, 140],
+  maya: ['https://djnaoyaman.github.io/bpc-images/noir/01/assets/p05.jpg', 164, 43, 4, 119],
+  yuki: ['https://djnaoyaman.github.io/bpc-images/assets/noir-okinawa/okinawa-07-04-casual-friends-v1.webp', 1320, 655, 278, 362]
 };
 
 function renderCharacterCard(character, index) {
   const [src, sourceW, x, y, cropW, firstLook] = castPortraits[character.id] ?? [];
   const framing = src ? `--cast-w:${100 * sourceW / cropW}%;--cast-x:${-100 * x / cropW}%;--cast-y:${-120 * y / cropW}%` : '';
   const profileIndex = String(index + 1).padStart(2, '0');
-  return `<article class="character-card"><div class="cast-portrait" style="${framing}">${src ? `<img src="${src}" alt="${escape(character.name)}の肖像" loading="lazy" decoding="async">` : ''}<span class="cast-index" aria-hidden="true">${profileIndex}</span></div><div class="cast-copy">${firstLook ? '<span class="cast-first-look">先行ビジュアル</span>' : ''}<h3>${escape(character.name)}</h3><p class="character-role">${escape(character.role)}</p><p>${escape(character.description)}</p>${character.id === 'yuki' && episodeById.get('okinawa-01')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('okinawa-01'))}">登場回：沖縄編 第1話</a>` : ''}${character.id === 'ritsu' && episodeById.get('tr-03')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('tr-03'))}">登場回：トルコ編 第3話</a>` : ''}</div></article>`;
+  return `<article class="character-card"><div class="cast-portrait" style="${framing}">${src ? `<img src="${escape(roadImage(src))}" alt="${escape(character.name)}の肖像" loading="lazy" decoding="async">` : ''}<span class="cast-index" aria-hidden="true">${profileIndex}</span></div><div class="cast-copy">${firstLook ? '<span class="cast-first-look">先行ビジュアル</span>' : ''}<h3>${escape(character.name)}</h3><p class="character-role">${escape(character.role)}</p><p>${escape(character.description)}</p>${character.id === 'yuki' && episodeById.get('okinawa-01')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('okinawa-01'))}">登場回：沖縄編 第1話</a>` : ''}${character.id === 'ritsu' && episodeById.get('tr-03')?.status === 'published' ? `<a class="text-link" href="${routeFor(episodeById.get('tr-03'))}">登場回：トルコ編 第3話</a>` : ''}</div></article>`;
 }
 
 function renderAbout() {
   document.title = 'この旅について — 作者 MINA の思い | Road Talk';
-  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">A NOTE FROM MINA</span><h1>どうぞ、あなたの旅のために。</h1><p><span lang="en">Road Talk</span> / 正式英題：<span lang="en">Conversations on the Road</span></p></header><section class="about-opening" aria-labelledby="about-author-title"><h2 id="about-author-title">言葉がなくても<br>旅はできる。<br>言葉があると、<br>もっといい。</h2><div class="author-prose">${authorParagraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('')}<div class="author-signature"><a class="mina-site-link" href="https://djnaoyaman.github.io/"><img src="./assets/mina-logo.svg" alt="" width="64" height="64"><span><strong>MINA</strong><small>MINAの公式サイトを見る <span aria-hidden="true">↗</span></small></span></a></div></div></section><section class="about-series" aria-labelledby="series-title"><span class="eyebrow">THE STORY</span><h2 id="series-title">${escape(site.seriesName)}</h2><p>日本の修理工房で働く渡瀬レンが、バックパックを背負って世界へ。昼は、旅の会話に戸惑う一人の旅行者。夜は、出会った人のために動くオリジナルヒーロー「夜渡り」。各国の敵と向き合いながら、人を頼ること、思いを伝えることを覚えていきます。</p><p>作者の旅への思いをもとにした、架空の冒険物語です。仲間にも、惹かれる相手にも、ライバルにも、それぞれの旅と生き方があります。</p><h3 id="cast-heading" class="cast-heading"><span lang="en">CAST FILE</span> 登場人物</h3><div class="characters">${characters.filter(character => !villainIds.has(character.id)).map(renderCharacterCard).join('')}</div></section>${renderVillainFile()}<section class="about-rules" aria-label="Road Talkの読み方"><div class="about-rule"><span class="eyebrow">01 / READ</span><strong>1話、3〜10フレーズ。</strong><p>会話の相手と場面ごとに、旅の中で使う言葉を覚えます。標準は1話6フレーズです。</p></div><div class="about-rule"><span class="eyebrow">02 / CONNECT</span><strong>用事も、人との関係も。</strong><p>宿や交通のやり取りから、気になる人を誘う言葉、別れの言葉まで。120の会話目標を計画しています。</p></div><div class="about-rule"><span class="eyebrow">03 / RETURN</span><strong>また戻りたくなる旅へ。</strong><p>${publishedSummary}です。その先は世界の街へ。名所の先にある、日常と出会いを描きます。</p></div></section><div class="button-row"><a class="button button-gold" href="${routeFor(firstEpisode)}">第1話から旅に出る</a><a class="text-link" href="#/world">世界の旅の舞台を見る</a></div></div>`;
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">A NOTE FROM MINA</span><h1>どうぞ、あなたの旅のために。</h1><p><span lang="en">Road Talk</span> / 正式英題：<span lang="en">Conversations on the Road</span></p></header><section class="about-opening" aria-labelledby="about-author-title"><h2 id="about-author-title">言葉がなくても<br>旅はできる。<br>言葉があると、<br>もっといい。</h2><div class="author-prose">${authorParagraphs.map(paragraph => `<p>${escape(paragraph)}</p>`).join('')}<div class="author-signature"><a class="mina-site-link" href="https://djnaoyaman.github.io/"><img src="https://djnaoyaman.github.io/bpc-images/assets/mina-logo.svg" alt="" width="64" height="64"><span><strong>MINA</strong><small>MINAの公式サイトを見る <span aria-hidden="true">↗</span></small></span></a></div></div></section><section class="about-series" aria-labelledby="series-title"><span class="eyebrow">THE STORY</span><h2 id="series-title">${escape(site.seriesName)}</h2><p>日本の修理工房で働く渡瀬レンが、バックパックを背負って世界へ。昼は、旅の会話に戸惑う一人の旅行者。夜は、出会った人のために動くオリジナルヒーロー「夜渡り」。各国の敵と向き合いながら、人を頼ること、思いを伝えることを覚えていきます。</p><p>作者の旅への思いをもとにした、架空の冒険物語です。仲間にも、惹かれる相手にも、ライバルにも、それぞれの旅と生き方があります。</p><h3 id="cast-heading" class="cast-heading"><span lang="en">CAST FILE</span> 登場人物</h3><div class="characters">${characters.filter(character => !villainIds.has(character.id)).map(renderCharacterCard).join('')}</div></section>${renderVillainFile()}<section class="about-rules" aria-label="Road Talkの読み方"><div class="about-rule"><span class="eyebrow">01 / READ</span><strong>1話、3〜10フレーズ。</strong><p>会話の相手と場面ごとに、旅の中で使う言葉を覚えます。標準は1話6フレーズです。</p></div><div class="about-rule"><span class="eyebrow">02 / CONNECT</span><strong>用事も、人との関係も。</strong><p>宿や交通のやり取りから、気になる人を誘う言葉、別れの言葉まで。120の会話目標を計画しています。</p></div><div class="about-rule"><span class="eyebrow">03 / RETURN</span><strong>また戻りたくなる旅へ。</strong><p>${publishedSummary}です。その先は世界の街へ。名所の先にある、日常と出会いを描きます。</p></div></section><div class="button-row"><a class="button button-gold" href="${routeFor(firstEpisode)}">第1話から旅に出る</a><a class="text-link" href="#/world">世界の旅の舞台を見る</a></div></div>`;
 }
 
 function renderWorld() {

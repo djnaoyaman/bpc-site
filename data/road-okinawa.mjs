@@ -52,7 +52,7 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-01-05-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-01-05-kit-v1.webp",
         "alt": "夜のホテルの車寄せで左の助手席ドアが開き、Yukiが歩道から振り返る。レンは右の運転席に残る。",
         "width": 1320,
         "height": 880,
@@ -172,10 +172,10 @@ export const okEpisodes=[
     ],
     "panels": [
       {
-        "src": "./assets/noir-okinawa/okinawa-03-01-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-03-01-kit-v1.webp",
         "alt": "白いシャツのレンと黒いフリースとパンツのYukiが、間を空けて入口の奥へ歩く。",
-        "width": 484,
-        "height": 301,
+        "width": 1320,
+        "height": 821,
         "layout": "wide",
         "caption": "列を探したけれど、見える範囲にはなかった。",
         "locationLabel": "2日目・ジャングリア、入園後"
@@ -188,17 +188,17 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-03-03-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-03-03-kit-v1.webp",
         "alt": "レンがスマホを見ている手前で、Yukiは端末を下げて画面の外に目を向ける。",
-        "width": 458,
-        "height": 380,
+        "width": 1320,
+        "height": 1095,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-03-04-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-03-04-kit-v1.webp",
         "alt": "二人の視界に、柵の向こうの大きな恐竜の展示が入る。",
-        "width": 486,
-        "height": 401,
+        "width": 1320,
+        "height": 1089,
         "layout": "wide"
       },
       {
@@ -209,7 +209,7 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-03-06-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-03-06-kit-v1.webp",
         "alt": "柵の手前でレンがスマホをポケットにしまい、顔を上げる。柵の向こうに恐竜の模型が見える。",
         "width": 1320,
         "height": 880,
@@ -254,17 +254,17 @@ export const okEpisodes=[
         "locationLabel": "2日目・ジャングリア、恐竜の背中"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-04-02-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-04-02-kit-v1.webp",
         "alt": "レンがスマホを横に構える。恐竜の模型の背で、Yukiがポーズを変える。",
-        "width": 420,
-        "height": 274,
+        "width": 1320,
+        "height": 861,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-04-03-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-04-03-kit-v1.webp",
         "alt": "恐竜の背に座ったYukiが横を向く。笑いをこらえる肩と、顔にかかった黒い髪。",
-        "width": 419,
-        "height": 274,
+        "width": 1320,
+        "height": 863,
         "layout": "wide"
       },
       {
@@ -275,10 +275,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-04-05-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-04-05-kit-v1.webp",
         "alt": "シャッターを切る直前、笑ったレンの肩が揺れる。横に構えたスマホの画面はレンのほうを向いている。",
-        "width": 1100,
-        "height": 719,
+        "width": 1320,
+        "height": 863,
         "layout": "wide"
       },
       {
@@ -320,10 +320,10 @@ export const okEpisodes=[
     ],
     "panels": [
       {
-        "src": "./assets/noir-okinawa/okinawa-05-01-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-05-01-kit-v1.webp",
         "alt": "木立の小さな案内板のそばで、Yukiが脇道を指す。白いシャツのレンは離れてその先を見る。",
-        "width": 880,
-        "height": 654,
+        "width": 1320,
+        "height": 981,
         "layout": "wide",
         "locationLabel": "2日目・ジャングリア、サバイバルゲーム"
       },
@@ -335,24 +335,24 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-05-03-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-05-03-kit-v1.webp",
         "alt": "橙色のヘルメットをかぶったYukiが木立の小道へ駆け出す。レンも少し遅れて走り出す。",
-        "width": 1120,
-        "height": 551,
+        "width": 1320,
+        "height": 650,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-05-04-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-05-04-kit-v1.webp",
         "alt": "遊んだあとの木漏れ日の道。膝に手をついて息を整えるレンと、少し離れて腕を組んだYukiが顔を見合わせる。",
         "width": 1320,
         "height": 880,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-05-05-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-05-05-kit-v1.webp",
         "alt": "二人が午後の木漏れ日の中を歩く。レンは一度だけ、曲がり角の方を見返す。",
-        "width": 880,
-        "height": 726,
+        "width": 1320,
+        "height": 1089,
         "layout": "wide"
       },
       {
@@ -486,10 +486,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-07-03-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-07-03-kit-v1.webp",
         "alt": "赤い提灯が連なる夜の路地を、離れて歩く二人。赤と橙の灯りが地面に映る。",
-        "width": 880,
-        "height": 730,
+        "width": 1320,
+        "height": 1095,
         "layout": "wide"
       },
       {
@@ -501,10 +501,10 @@ export const okEpisodes=[
         "caption": "光の中で振り向いたYukiは、金魚みたいだった。"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-07-05-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-07-05-kit-v1.webp",
         "alt": "曲がり角で黒いパンツの脚と靴が止まる。奥の路地はネオン色。",
-        "width": 874,
-        "height": 750,
+        "width": 1320,
+        "height": 1132,
         "layout": "wide"
       },
       {
@@ -554,10 +554,10 @@ export const okEpisodes=[
         "locationLabel": "2日目・コザ、音のする店から帰り道へ"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-08-02-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-08-02-kit-v1.webp",
         "alt": "店に入ったYukiが声をかける。青紫の光に手と後ろ姿だけが浮かぶ。",
-        "width": 880,
-        "height": 730,
+        "width": 1320,
+        "height": 1095,
         "layout": "wide"
       },
       {
@@ -568,7 +568,7 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-08-04-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-08-04-kit-v1.webp",
         "alt": "ライブの店で白いシャツのレンが明かりのある出口を手のひらで示す。少し離れたYukiは出口を見る。",
         "width": 1320,
         "height": 880,
@@ -584,10 +584,10 @@ export const okEpisodes=[
         "caption": "扉の外に出て、少し先まで歩いた。"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-08-06-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-08-06-kit-v1.webp",
         "alt": "夜の歩道を遠ざかる二人の後ろ姿。",
-        "width": 880,
-        "height": 733,
+        "width": 1320,
+        "height": 1098,
         "layout": "wide"
       }
     ],
@@ -622,7 +622,7 @@ export const okEpisodes=[
     ],
     "panels": [
       {
-        "src": "./assets/noir-okinawa/okinawa-09-01-travelmates-v2.webp",
+        "src": "./assets/noir-okinawa/okinawa-09-01-kit-v1.webp",
         "alt": "先に歩くYukiが振り返る。数歩後ろのレンが、白い石の道を歩きながら親指を軽く立てる。",
         "width": 1320,
         "height": 880,
@@ -630,10 +630,10 @@ export const okEpisodes=[
         "locationLabel": "3日目・斎場御嶽（せーふぁうたき）"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-09-02-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-09-02-kit-v1.webp",
         "alt": "レンが枝の向こうの遠い木々を見る。",
-        "width": 880,
-        "height": 587,
+        "width": 1320,
+        "height": 881,
         "layout": "wide"
       },
       {
@@ -644,7 +644,7 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-09-04-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-09-04-kit-v1.webp",
         "alt": "朝の木漏れ日の道。白いシャツのレンと黒いフリースのYukiが、離れて木立を見ながら歩く。",
         "width": 1320,
         "height": 880,
@@ -658,10 +658,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-09-06-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-09-06-kit-v1.webp",
         "alt": "木陰から空が開ける方へ歩いていく二人の後ろ姿。",
-        "width": 880,
-        "height": 587,
+        "width": 1320,
+        "height": 881,
         "layout": "wide"
       }
     ],
@@ -711,10 +711,10 @@ export const okEpisodes=[
         "caption": "斎場御嶽をあとにして、海を渡った。"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-10-03-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-10-03-kit-v1.webp",
         "alt": "船の手すりのそばで、二人は同じ水面を眺める。",
-        "width": 880,
-        "height": 587,
+        "width": 1320,
+        "height": 881,
         "layout": "wide"
       },
       {
@@ -769,7 +769,7 @@ export const okEpisodes=[
     ],
     "panels": [
       {
-        "src": "./assets/noir-okinawa/okinawa-11-01-travelmates-v2.webp",
+        "src": "./assets/noir-okinawa/okinawa-11-01-kit-v1.webp",
         "alt": "木漏れ日の落ちる久高島の道。先を歩くYukiがふと振り返り、少し後ろでレンが片手を開いて尋ねる。",
         "width": 1320,
         "height": 880,
@@ -785,10 +785,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-11-03-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-11-03-kit-v1.webp",
         "alt": "久高島の道。白いシャツのレンはスマホを下げ、黒いフリースのYukiとは少し間を空けて立つ。",
-        "width": 880,
-        "height": 587,
+        "width": 1320,
+        "height": 881,
         "layout": "wide"
       },
       {
@@ -799,8 +799,8 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-11-05-travelmates-v2.webp",
-        "alt": "道の手前で鞄の紐を持つレンと、少し後ろでフリースのポケットに手を入れたYukiが、それぞれ木立を見上げる。",
+        "src": "./assets/noir-okinawa/okinawa-11-05-kit-v1.webp",
+        "alt": "道の手前で紫のリュックの肩ひもを持つレンと、少し後ろでフリースのポケットに手を入れたYukiが、それぞれ木立を見上げる。",
         "width": 1320,
         "height": 880,
         "layout": "wide"
@@ -857,10 +857,10 @@ export const okEpisodes=[
         "locationLabel": "3日目・久高島の白い道"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-12-02-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-12-02-kit-v1.webp",
         "alt": "ペダルに片足を乗せ、もう片方の靴で白い道を蹴るYuki。",
-        "width": 880,
-        "height": 587,
+        "width": 1320,
+        "height": 881,
         "layout": "wide"
       },
       {
@@ -872,7 +872,7 @@ export const okEpisodes=[
         "caption": "子どもの頃も、こういう空を見た気がした。"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-12-04-casual-friends-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-12-04-kit-v1.webp",
         "alt": "久高島の白い道。先を走り出したYukiが自分の自転車の上で振り向き、少し後ろで足をついたレンが片手を上げる。",
         "width": 1320,
         "height": 880,

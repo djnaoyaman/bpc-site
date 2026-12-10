@@ -1,4 +1,4 @@
-import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-english-audio1';
+import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-english-audio1-okinawa-kit1';
 import {esEpisodes,esDialogue,esPhrases} from './road-es-short.mjs?v=es332short';
 import {frEpisodes,frDialogue,frPhrases} from './road-fr-short.mjs?v=fr331short';
 import {omanEpisodes,omanDialogue,omanPhrases} from './road-oman.mjs?v=oman323330-oman330art2-oman-language1-oman-practice1';

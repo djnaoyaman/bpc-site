@@ -1,7 +1,7 @@
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
 import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';

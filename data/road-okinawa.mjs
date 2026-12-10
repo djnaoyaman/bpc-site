@@ -486,7 +486,7 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-07-03-proportions-v1.webp",
+        "src": "./assets/noir-okinawa/okinawa-07-03-balanced-v2.webp",
         "alt": "赤い提灯が連なる夜の路地を、離れて歩く二人。赤と橙の灯りが地面に映る。",
         "width": 1377,
         "height": 1142,

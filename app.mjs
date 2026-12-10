@@ -206,9 +206,19 @@ function updateArcFilm(country) {
 
 async function playArcFilm(button) {
   const details = button.closest('[data-arc-film-url]');
-  if (!details?.open) return;
+  if (!details?.open || button.dataset.arcFilmStarting) return;
   const slot = details.querySelector('[data-arc-film-video]');
   const status = details.querySelector('[data-arc-film-status]');
+  const showFailure = (video, message) => {
+    if (slot.querySelector('video') !== video || !details.isConnected) return;
+    button.hidden = false;
+    button.textContent = 'もう一度再生する';
+    status.hidden = false;
+    status.textContent = message;
+    if (details.open && document.activeElement === video) {
+      button.focus({preventScroll: true});
+    }
+  };
   let video = slot.querySelector('video');
   if (!video || video.error) {
     video = document.createElement('video');
@@ -220,19 +230,30 @@ async function playArcFilm(button) {
     video.tabIndex = 0;
     video.dataset.arcFilmPlayer = '';
     video.setAttribute('aria-label', details.dataset.arcFilmLabel);
+    const player = video;
+    player.addEventListener('error', () => {
+      const message = player.dataset.arcFilmStarted
+        ? '再生が途中で止まりました。通信状況を確認して、もう一度お試しください。'
+        : '再生を始められませんでした。通信状況を確認して、もう一度お試しください。';
+      showFailure(player, message);
+    });
     video.src = details.dataset.arcFilmUrl;
     slot.replaceChildren(video);
   }
   status.hidden = true;
+  button.dataset.arcFilmStarting = 'true';
   try {
     await video.play();
     if (!details.open || !video.isConnected) { video.pause(); return; }
+    if (video.error) return;
+    video.dataset.arcFilmStarted = 'true';
     video.focus({preventScroll: true});
     button.hidden = true;
-  } catch {
-    if (!details.open || !video.isConnected) return;
-    status.textContent = '再生を始められませんでした。もう一度お試しください。';
-    status.hidden = false;
+  } catch (error) {
+    if (!details.open || !video.isConnected || error?.name === 'AbortError' || !status.hidden) return;
+    showFailure(video, '再生を始められませんでした。もう一度お試しください。');
+  } finally {
+    delete button.dataset.arcFilmStarting;
   }
 }
 

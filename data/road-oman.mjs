@@ -393,7 +393,9 @@ export const omanEpisodes=[
     "phraseIds": [
       "oman-06-phrase-01",
       "oman-06-phrase-02",
-      "oman-06-phrase-03"
+      "oman-06-phrase-03",
+      "oman-06-practice-up-close",
+      "oman-06-practice-come-by"
     ]
   },
   {
@@ -452,7 +454,8 @@ export const omanEpisodes=[
       }
     ],
     "phraseIds": [
-      "oman-07-r1-phrase-01"
+      "oman-07-r1-phrase-01",
+      "oman-07-practice-tell-them"
     ]
   },
   {
@@ -500,7 +503,10 @@ export const omanEpisodes=[
     ],
     "phraseIds": [
       "oman-08-r1-phrase-01",
-      "oman-08-r1-phrase-02"
+      "oman-08-r1-phrase-02",
+      "oman-08-practice-put-here",
+      "oman-08-practice-keep-clear",
+      "oman-08-practice-room-for"
     ],
     "arcEnd": true
   }
@@ -781,7 +787,8 @@ export const omanDialogue=[
     "panel": 3,
     "speaker": "白帆侯",
     "en": "Yes. I want them to see the wood up close.",
-    "ja": "ええ。木を間近で見てもらいたいんです。"
+    "ja": "ええ。木を間近で見てもらいたいんです。",
+    "phraseId": "oman-06-practice-up-close"
   },
   {
     "id": "oman-06-line-salma-01",
@@ -807,7 +814,8 @@ export const omanDialogue=[
     "panel": 5,
     "speaker": "サルマ",
     "en": "They can come by once we’re done. The plank stays here. So does the model.",
-    "ja": "作業が終わってからなら、ここを訪ねてもらっていい。板はここに置いたまま。模型もね。"
+    "ja": "作業が終わってからなら、ここを訪ねてもらっていい。板はここに置いたまま。模型もね。",
+    "phraseId": "oman-06-practice-come-by"
   },
   {
     "id": "oman-07-line-r1-patron-01",
@@ -815,7 +823,8 @@ export const omanDialogue=[
     "panel": 1,
     "speaker": "白帆侯",
     "en": "All right. I’ll tell them to come here. This is for you.",
-    "ja": "分かりました。ここに来るよう伝えます。これは、あなたに。"
+    "ja": "分かりました。ここに来るよう伝えます。これは、あなたに。",
+    "phraseId": "oman-07-practice-tell-them"
   },
   {
     "id": "oman-07-line-r1-ren-02",
@@ -832,7 +841,8 @@ export const omanDialogue=[
     "panel": 1,
     "speaker": "見習い",
     "en": "Can I put the long plank up here now?",
-    "ja": "長い板は、もう台に上げていいですか？"
+    "ja": "長い板は、もう台に上げていいですか？",
+    "phraseId": "oman-08-practice-put-here"
   },
   {
     "id": "oman-08-line-r1-salma-02",
@@ -840,7 +850,8 @@ export const omanDialogue=[
     "panel": 1,
     "speaker": "サルマ",
     "en": "Yes, but keep this end of the bench clear.",
-    "ja": "うん。でも台のこっちの端は空けておいて。"
+    "ja": "うん。でも台のこっちの端は空けておいて。",
+    "phraseId": "oman-08-practice-keep-clear"
   },
   {
     "id": "oman-08-line-r1-apprentice-03",
@@ -856,7 +867,8 @@ export const omanDialogue=[
     "panel": 2,
     "speaker": "サルマ",
     "en": "Yes. There has to be room for it to slide through.",
-    "ja": "うん。木片が通れるだけの場所がいるから。"
+    "ja": "うん。木片が通れるだけの場所がいるから。",
+    "phraseId": "oman-08-practice-room-for"
   },
   {
     "id": "oman-08-line-r1-apprentice-05",
@@ -1190,5 +1202,101 @@ export const omanPhrases=[
     "en": "Sure. Go ahead when you’re ready.",
     "ja": "いいよ。用意ができたら、どうぞ。",
     "note": "Go ahead when you’re ready. は、相手の準備ができしだい始めていいと伝えます。"
+  },
+  {
+    "id": "oman-06-practice-up-close",
+    "category": "travel",
+    "episodeIds": [
+      "oman-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Yes. I want them to see the wood up close.",
+    "ja": "ええ。木を間近で見てもらいたいんです。",
+    "note": "up close は「間近で」。美術館で作品を近くから見たいなら “I’d like to see it up close.” と言えます。"
+  },
+  {
+    "id": "oman-06-practice-come-by",
+    "category": "travel",
+    "episodeIds": [
+      "oman-06"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "They can come by once we’re done. The plank stays here. So does the model.",
+    "ja": "作業が終わってからなら、ここを訪ねてもらっていい。板はここに置いたまま。模型もね。",
+    "note": "come by は「立ち寄る」、once we’re done は「こちらの作業が終わったら」。来てもらえる時間を伝えるなら “You can come by once we’re done.”"
+  },
+  {
+    "id": "oman-07-practice-tell-them",
+    "category": "travel",
+    "episodeIds": [
+      "oman-07"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "All right. I’ll tell them to come here. This is for you.",
+    "ja": "分かりました。ここに来るよう伝えます。これは、あなたに。",
+    "note": "tell ＋ 人 ＋ to do で「人に〜するよう伝える」。待ち合わせ場所を伝言するなら “I’ll tell them to meet us here.”"
+  },
+  {
+    "id": "oman-08-practice-put-here",
+    "category": "travel",
+    "episodeIds": [
+      "oman-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Can I put the long plank up here now?",
+    "ja": "長い板は、もう台に上げていいですか？",
+    "note": "Can I put … here? は、物をここに置いていいか聞く言い方。荷物なら “Can I put my bag here?”"
+  },
+  {
+    "id": "oman-08-practice-keep-clear",
+    "category": "travel",
+    "episodeIds": [
+      "oman-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Yes, but keep this end of the bench clear.",
+    "ja": "うん。でも台のこっちの端は空けておいて。",
+    "note": "keep … clear は「…をふさがないでおく」。通路なら “Please keep the aisle clear.”"
+  },
+  {
+    "id": "oman-08-practice-room-for",
+    "category": "travel",
+    "episodeIds": [
+      "oman-08"
+    ],
+    "personIds": [
+      "creator"
+    ],
+    "situationIds": [
+      "experience"
+    ],
+    "en": "Yes. There has to be room for it to slide through.",
+    "ja": "うん。木片が通れるだけの場所がいるから。",
+    "note": "room はここでは「部屋」でなく「余裕・すき間」。人が通れる幅なら “There has to be room for people to get through.”"
   }
 ];

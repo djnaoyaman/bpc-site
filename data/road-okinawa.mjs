@@ -493,10 +493,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-07-04.webp",
-        "alt": "振り返るYukiの髪とコートの肩を、コザの橙色の灯りが細く縁取る。濡れた道に赤い光が映る。",
-        "width": 1524,
-        "height": 499,
+        "src": "./assets/noir-okinawa/okinawa-07-04-lanterns4.webp",
+        "alt": "丸い橙色の提灯が連なるコザの軒下で、黒いコートのYukiが振り返る。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide",
         "caption": "光の中で振り向いたYukiは、金魚みたいだった。"
       },
@@ -508,10 +508,10 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-07-06.webp",
-        "alt": "コザの横丁に入るYukiの後ろ姿。店に沿う橙色の灯りがコートの輪郭を縁取る。",
-        "width": 455,
-        "height": 378,
+        "src": "./assets/noir-okinawa/okinawa-07-06-mural4.webp",
+        "alt": "夜のコザ。赤いバラと大きなドクロが描かれた壁の前に、黒いコートのYukiがいる。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide"
       }
     ],

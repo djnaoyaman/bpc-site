@@ -21,46 +21,46 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-01-01.webp",
-        "alt": "ウラジオストク駅前。茶色のつばの帽子と紺の縦縞シャツのレンが駅を見上げる。",
+        "src": "./assets/noir-siberia/siberia-01-01.webp?v=siberia-winter2000-v1",
+        "alt": "薄く雪が積もったウラジオストク駅前。茶色の帽子と紺の縦縞シャツのレンが駅を見上げる。",
         "width": 1140,
         "height": 760,
         "layout": "wide",
-        "caption": "ウラジオストクから、モスクワへ。着くまで、およそ一週間。"
+        "caption": "2000年ごろ、冬。ウラジオストクから、モスクワへ。着くまで、およそ一週間。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-01-02.webp",
-        "alt": "茶色の帽子をかぶったレンが、乗降口にいる係の人に切符を見せる。",
+        "src": "./assets/noir-siberia/siberia-01-02.webp?v=siberia-winter2000-v1",
+        "alt": "茶色の帽子をかぶったレンが、雪のホームで乗降口の係員に紙の切符を見せる。",
         "width": 1140,
         "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-01-03.webp",
-        "alt": "レンは一枚の切符を胸元に持ち、係の人のそばで乗降口の段に足をかける。",
-        "width": 1139,
-        "height": 760,
-        "layout": "wide"
-      },
-      {
-        "src": "./assets/noir-siberia/siberia-01-04.webp",
-        "alt": "白いTシャツに紺の縦縞シャツを重ねたレンが、黒いかばんを持ってテーブルの脇にかがむ。向かいの男は膝に荷物を置く。",
+        "src": "./assets/noir-siberia/siberia-01-03.webp?v=siberia-winter2000-v1",
+        "alt": "レンが切符を持ったまま、雪の積もるホームから、木目の壁の車内へ足をかける。",
         "width": 1140,
         "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-01-05.webp",
-        "alt": "帽子を外したレンが青いジーンズ姿で座り、窓の向こうのなだらかな丘を眺める。",
+        "src": "./assets/noir-siberia/siberia-01-04.webp?v=siberia-winter2000-v1",
+        "alt": "白いTシャツに紺の縦縞シャツを重ねたレンが、えんじ色の寝台の脇で黒いかばんを下ろす。窓寄りの男はひざに荷物を置く。窓の外には雪。",
+        "width": 1140,
+        "height": 760,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-siberia/siberia-01-05.webp?v=siberia-winter2000-v1",
+        "alt": "帽子を外したレンがえんじ色の寝台に腰を下ろし、霜のついた窓越しに雪の丘を眺める。",
         "width": 1140,
         "height": 760,
         "layout": "wide",
         "caption": "景色はどんどん変わった。座る場所は、変わらなかった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-01-06.webp",
-        "alt": "縦縞の袖のレンが、閉じた小さな手帳に両手を置いて窓の外を眺める。",
-        "width": 1139,
+        "src": "./assets/noir-siberia/siberia-01-06.webp?v=siberia-winter2000-v1",
+        "alt": "紺の縦縞シャツのレンが、閉じた手帳に両手を置き、雪の白樺を眺める。",
+        "width": 1140,
         "height": 760,
         "layout": "wide"
       }
@@ -69,7 +69,7 @@ export const siberiaEpisodes = [
       "siberia-01-phrase-01",
       "siberia-01-phrase-02"
     ],
-    "fictionNote": "ウラジオストクからモスクワへ向かった旅をもとに、会話や場面を再構成しています。"
+    "fictionNote": "ウラジオストクからモスクワへ向かった旅をもとに、年代と季節を設定し、会話や一部の場面を再構成しています。"
   },
   {
     "id": "siberia-02",
@@ -92,47 +92,47 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-02-01.webp",
+        "src": "./assets/noir-siberia/siberia-02-01.webp?v=siberia-winter2000-v1",
         "alt": "窓から昼の光が入り、白いTシャツのレンが、脱いだ濃紺の縦縞の上着を膝に置いている。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "次の日。昼の十二時が、だんだん楽しみになった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-02-02.webp",
+        "src": "./assets/noir-siberia/siberia-02-02.webp?v=siberia-winter2000-v1",
         "alt": "係の人が、蓋の閉じた透明な弁当箱を盆に載せて運ぶ。窓側の先客にも一つ置いてある。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-02-03.webp",
+        "src": "./assets/noir-siberia/siberia-02-03.webp?v=siberia-winter2000-v1",
         "alt": "レンが係の人に顔を向ける。レンの弁当はまだ盆にあり、先客の弁当は窓側にある。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-02-04.webp",
+        "src": "./assets/noir-siberia/siberia-02-04.webp?v=siberia-winter2000-v1",
         "alt": "係の人が、レンの手前に蓋の閉じた弁当箱を置き、空いた盆を脇に持つ。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-02-05.webp",
+        "src": "./assets/noir-siberia/siberia-02-05.webp?v=siberia-winter2000-v1",
         "alt": "通路から見た窓辺の二人。卓の上に、透明な蓋の閉じた弁当箱が二つある。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "朝から初めて、窓の外を見ていなかった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-02-06.webp",
+        "src": "./assets/noir-siberia/siberia-02-06.webp?v=siberia-winter2000-v1",
         "alt": "レンが空いた窓側の席を見る。先客は荷物を膝に引き寄せ、手前の弁当箱は二つとも閉じたまま。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       }
     ],
@@ -161,48 +161,48 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-03-01.webp",
+        "src": "./assets/noir-siberia/siberia-03-01.webp?v=siberia-winter2000-v1",
         "alt": "白いTシャツのレンが、透明な三仕切りの弁当箱を見つめる。蓋は閉じていて、列車の窓が反射している。",
-        "width": 1100,
-        "height": 733,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "列車では、外を見ているだけで一時間が過ぎた。弁当の前の十分だけは、なかなか過ぎなかった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-03-02.webp",
+        "src": "./assets/noir-siberia/siberia-03-02.webp?v=siberia-winter2000-v1",
         "alt": "レンが窓側の空いた座席を示す。相席の男は自分のかばんを寄せ、卓にある弁当箱の蓋は閉じている。",
-        "width": 1100,
-        "height": 734,
-        "layout": "wide"
-      },
-      {
-        "src": "./assets/noir-siberia/siberia-03-03.webp",
-        "alt": "レンの白い袖と素手が左から入り、透明な三仕切りの弁当箱の蓋を片手で持ち上げる。",
-        "width": 1100,
-        "height": 734,
-        "layout": "wide"
-      },
-      {
-        "src": "./assets/noir-siberia/siberia-03-04.webp",
-        "alt": "窓側から通路を見返す。同じ透明な弁当箱の向こうに、畳んだナプキンの三角の端がのぞく。",
-        "width": 1139,
-        "height": 760,
-        "layout": "wide"
-      },
-      {
-        "src": "./assets/noir-siberia/siberia-03-05.webp",
-        "alt": "相席の男が身をかがめて透明な弁当箱をのぞく。白いTシャツのレンは膝に手を置く。",
         "width": 1140,
         "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-03-06.webp",
+        "src": "./assets/noir-siberia/siberia-03-03.webp?v=siberia-winter2000-v1",
+        "alt": "レンの白い袖と素手が左から入り、透明な三仕切りの弁当箱の蓋を片手で持ち上げる。",
+        "width": 1140,
+        "height": 760,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-siberia/siberia-03-04.webp?v=siberia-winter2000-v1",
+        "alt": "窓側から通路を見返す。同じ透明な弁当箱の向こうに、畳んだナプキンの三角の端がのぞく。",
+        "width": 1140,
+        "height": 760,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-siberia/siberia-03-05.webp?v=siberia-winter2000-v1",
+        "alt": "相席の男が身をかがめ、窓際の透明な弁当箱をのぞく。白いTシャツのレンの手はひざの上。窓の外は雪。",
+        "width": 1140,
+        "height": 760,
+        "layout": "wide"
+      },
+      {
+        "src": "./assets/noir-siberia/siberia-03-06.webp?v=siberia-winter2000-v1",
         "alt": "窓の光の中、白いTシャツのレンが箸を口元へ運ぶ。透明な箱の縁が手前に見える。",
-        "width": 1139,
+        "width": 1140,
         "height": 760,
         "layout": "wide",
-        "caption": "一口目は、もう熱くなかった。それでも、今日ここまででいちばんうまかった。"
+        "caption": "ようやくひと口。今日ここまでで、いちばんうまかった。"
       }
     ],
     "phraseIds": [
@@ -230,17 +230,17 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-04-01.webp",
-        "alt": "食べ終えた弁当の卓に座るレンが顔を上げる。通路に立つ若い学生は手に小さなノートを持っている。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-04-01.webp?v=siberia-winter2000-v1",
+        "alt": "雪景色の見える寝台の小部屋。レンが、通路から小さなノートを持って来た学生を見上げる。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-04-02.webp",
-        "alt": "向かい合わせに腰を下ろした二人。レンが透明の空き箱を窓側に寄せ、学生の手元に空間をつくる。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-04-02.webp?v=siberia-winter2000-v1",
+        "alt": "雪の白樺を背に二人が向かい合う。レンが空になった三仕切りの弁当箱を窓側に寄せる。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
@@ -251,24 +251,24 @@ export const siberiaEpisodes = [
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-04-04.webp",
-        "alt": "向かいに座る京都大学の学生が、小さなノートをレンの方へ傾ける。レンは細かく書き込まれたページに目を落とす。テーブルの奥に透明な弁当箱と湯のみがある。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-04-04.webp?v=siberia-winter2000-v1",
+        "alt": "学生が綴じた小さな日記を開いてレンに見せる。窓の外は雪、卓に湯のみと弁当の空き箱。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-04-05.webp",
-        "alt": "車内が揺れ、学生とレンがそれぞれ自分の湯のみに手を添える。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-04-05.webp?v=siberia-winter2000-v1",
+        "alt": "揺れる車内で二人がそれぞれの湯のみに手を添える。左の湯のみからだけ湯気が立つ。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-04-06.webp",
-        "alt": "夕暮れの車内で話す二人。学生が小さなノートを閉じ、レンが自分の席で肩の力を抜く。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-04-06.webp?v=siberia-winter2000-v1",
+        "alt": "雪の暮れかかる車窓。学生が卓のノートを閉じ、レンが自分の席で肩の力を抜く。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "それから、車内で見かけると、どちらからともなく声をかけるようになった。"
       }
@@ -299,46 +299,46 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-05-01.webp",
-        "alt": "車内の寝台で、学生が毛布をかぶって横になっている。レンが顔を向け、卓には閉じた手帳が残っている。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-05-01.webp?v=siberia-winter2000-v1",
+        "alt": "雪の駅が見える寝台の部屋。学生が毛布をかぶって横になり、レンが顔を向ける。卓には閉じた手帳が残っている。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-05-02.webp",
-        "alt": "寝台の脇で腰を落としたレンが、学生の手の届くところに水の入ったカップを置く。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-05-02.webp?v=siberia-winter2000-v1",
+        "alt": "寝台の脇でレンが学生の手の届くところに水の入ったカップを置く。外は雪。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "熱っぽく、インフルエンザに似た症状だった。病名はわからない。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-05-03.webp",
-        "alt": "列車が駅で停まった。レンがつばのある茶色の帽子を手に、学生の方を振り返る。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-05-03.webp?v=siberia-winter2000-v1",
+        "alt": "雪の駅に停まった列車。レンがつばのある茶色の帽子を手に、学生の方を振り返る。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-05-04.webp",
-        "alt": "途中の駅から出た町で、茶色の帽子、濃紺の縦縞の羽織りと白いTシャツ、ゆったりしたジーンズに青系の紐靴を合わせたレンが、角の店先を見上げる。",
-        "width": 1200,
-        "height": 800,
+        "src": "./assets/noir-siberia/siberia-05-04.webp?v=siberia-winter2000-v1",
+        "alt": "雪の残る町の通りで、レンが薬局の出入口に掲げられた十字の看板を見上げる。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-05-05.webp",
-        "alt": "薄暗い店のカウンター。店の人が小さな無地の紙袋をレンに渡す。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-05-05.webp?v=siberia-winter2000-v1",
+        "alt": "店の人から一つの小さな紙包みを受け取るレンの手。店の窓越しに雪が見える。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-05-06.webp",
-        "alt": "停車した列車へ戻り、レンが手すりを握って段を上がる。もう一方の手に、小さな紙袋を持っている。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-05-06.webp?v=siberia-winter2000-v1",
+        "alt": "レンが小さな紙包みを持って、雪のホームから濃い緑の列車に戻る。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "町で買えたのは、アスピリンだった。"
       }
@@ -369,48 +369,48 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-06-01.webp",
-        "alt": "列車に戻ったレンが、卓に紙袋を置いて学生に水を差し出す。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-06-01.webp?v=siberia-winter2000-v1",
+        "alt": "帽子をかぶったレンが、毛布を掛けた学生に水の入ったグラスを差し出す。窓の外に雪。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "買ってきたアスピリンを渡すと、学生は水と一緒に飲んだ。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-06-02.webp",
-        "alt": "茶色い帽子を壁に掛けたレンが、伏せた学生の足元の毛布を掛け直す。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-06-02.webp?v=siberia-winter2000-v1",
+        "alt": "帽子を壁に掛けたレンが、寝台に横になった学生の毛布を持ち上げて掛け直す。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-06-03.webp",
-        "alt": "学生の小さなノートには触れず、窓をはさんだ向かいの席でレンが待つ。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-06-03.webp?v=siberia-winter2000-v1",
+        "alt": "レンが寝台の端に座り、雪の平原を見つめる。学生のそばの卓には手帳とグラス。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-06-04.webp",
-        "alt": "正午を指す時計と、窓辺の卓に置かれた透明な三つ仕切りの弁当箱。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-06-04.webp?v=siberia-winter2000-v1",
+        "alt": "雪の車窓を背景に、正午を指した懐中時計と蓋の閉じた透明な三仕切りの弁当箱。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "十二時。いつもの弁当が来た。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-06-05.webp",
-        "alt": "茶色のつば帽と紺の縦縞のシャツのレンが手帳に一行書く。手前の弁当箱は蓋と留め具が閉じている。",
-        "width": 1100,
-        "height": 733,
+        "src": "./assets/noir-siberia/siberia-06-05.webp?v=siberia-winter2000-v1",
+        "alt": "雪景色を横に、茶色の帽子のレンが自分の日記に書き始める。手前の弁当は蓋が閉じている。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "あの小さな字を思い出して、自分の手帳を開いた。『昼十二時。窓のそばで弁当。』"
       },
       {
-        "src": "./assets/noir-siberia/siberia-06-06.webp",
-        "alt": "レンが蓋を閉じたままの弁当を前に、自分のノートへもう一行だけ書き足す。",
-        "width": 1152,
-        "height": 768,
+        "src": "./assets/noir-siberia/siberia-06-06.webp?v=siberia-winter2000-v1",
+        "alt": "レンの肩越しに見た、書き出したばかりの日記と透明な弁当箱。窓の縁に霜。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       }
     ],
@@ -440,7 +440,7 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-07-01.webp",
+        "src": "./assets/noir-siberia/siberia-07-01.webp?v=siberia-winter2000-v1",
         "alt": "空いた窓側の席。木のテーブルに透明な弁当箱が二つ、蓋を閉じたまま並ぶ。",
         "width": 1140,
         "height": 760,
@@ -448,9 +448,9 @@ export const siberiaEpisodes = [
         "caption": "次の日も、昼になった。窓辺の席がひとつ、空いていた。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-07-02.webp",
+        "src": "./assets/noir-siberia/siberia-07-02.webp?v=siberia-winter2000-v1",
         "alt": "空の盆を持つ係が戸口に立つ。オリーブ色の服の相席の男が、手前の透明な弁当箱に手を添える。",
-        "width": 1139,
+        "width": 1140,
         "height": 760,
         "layout": "wide"
       },
@@ -462,21 +462,21 @@ export const siberiaEpisodes = [
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-07-04.webp",
+        "src": "./assets/noir-siberia/siberia-07-04.webp?v=siberia-winter2000-v1",
         "alt": "相席の男が手前の透明な弁当箱を指し、空の盆を持つ係に目を向ける。",
-        "width": 1139,
+        "width": 1140,
         "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-07-05.webp",
+        "src": "./assets/noir-siberia/siberia-07-05.webp?v=siberia-winter2000-v1",
         "alt": "二つの閉じた透明な弁当箱がテーブルに残る。白いTシャツのレンが机に顔を向ける。",
-        "width": 1139,
+        "width": 1140,
         "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-07-06.webp",
+        "src": "./assets/noir-siberia/siberia-07-06.webp?v=siberia-winter2000-v1",
         "alt": "窓から光が差す。手前右と奥左の透明な弁当箱のそばに、同じ三角に折った紙ナプキンが一枚ずつある。",
         "width": 1140,
         "height": 760,
@@ -509,46 +509,46 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-08-01.webp",
+        "src": "./assets/noir-siberia/siberia-08-01.webp?v=siberia-winter2000-v1",
         "alt": "窓側の卓に蓋の閉じた透明な弁当箱が二つ。通路側の座面には黒いかばんがある。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "蓋を開ける前に、入口で足音が止まった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-08-02.webp",
+        "src": "./assets/noir-siberia/siberia-08-02.webp?v=siberia-winter2000-v1",
         "alt": "濃紺の上着の乗客が入り口で白い湯のみを持つ。通路側の座面にはまだ黒いかばんがある。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-08-03.webp",
+        "src": "./assets/noir-siberia/siberia-08-03.webp?v=siberia-winter2000-v1",
         "alt": "相席の男が卓の下で膝に手を置く。卓の上の透明な弁当箱二つは、蓋を閉じたまま。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-08-04.webp",
-        "alt": "白いTシャツのレンが入り口の乗客を見上げ、座面に置いた自分の黒い布かばんの短い持ち手に手を添える。",
-        "width": 1020,
-        "height": 680,
+        "src": "./assets/noir-siberia/siberia-08-04.webp?v=siberia-winter2000-v1",
+        "alt": "白いTシャツのレンが、白い湯のみを持つ乗客を見上げる。座席の黒い手提げかばんは、短い持ち手が二つ。",
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-08-05.webp",
+        "src": "./assets/noir-siberia/siberia-08-05.webp?v=siberia-winter2000-v1",
         "alt": "レンが黒いかばんを足元に下ろす。通路側の席が空き、入り口には白い湯のみを持つ乗客がいる。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-08-06.webp",
+        "src": "./assets/noir-siberia/siberia-08-06.webp?v=siberia-winter2000-v1",
         "alt": "濃紺の袖の乗客が白い湯のみを包む。透明な弁当箱は二つとも閉じたままで、かばんは足元にある。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "弁当の蓋は、まだ開いていなかった。でも、もう待ち時間という気がしなかった。"
       }
@@ -579,45 +579,45 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-09-01.webp",
+        "src": "./assets/noir-siberia/siberia-09-01.webp?v=siberia-winter2000-v1",
         "alt": "窓は右。紺の袖の乗客が手前左で湯のみを持つ。右手前と左奥の透明な弁当箱は閉じ、かばんはレンの足元にある。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "窓の光が、少しずつ机の縁へずれていった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-09-02.webp",
+        "src": "./assets/noir-siberia/siberia-09-02.webp?v=siberia-winter2000-v1",
         "alt": "紺の袖の乗客が卓の端で湯のみを包む。二つの透明な弁当箱は閉じたまま。",
-        "width": 1020,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-09-03.webp",
+        "src": "./assets/noir-siberia/siberia-09-03.webp?v=siberia-winter2000-v1",
         "alt": "白いTシャツのレンが、閉じた右手前の弁当箱を触らずに指で示す。向かいに紺の上着の乗客。",
-        "width": 1019,
-        "height": 680,
+        "width": 1140,
+        "height": 761,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-09-04.webp",
+        "src": "./assets/noir-siberia/siberia-09-04.webp?v=siberia-winter2000-v1",
         "alt": "紺の上着の乗客が右手前にあった透明な弁当箱を自分の側に引き寄せる。左奥の箱は動かない。",
-        "width": 1019,
-        "height": 680,
+        "width": 1140,
+        "height": 761,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-09-05.webp",
+        "src": "./assets/noir-siberia/siberia-09-05.webp?v=siberia-winter2000-v1",
         "alt": "紺の袖の乗客が片手で手前の箱を押さえ、もう片方の手で透明な蓋を開ける。左奥の箱は閉じたまま。",
-        "width": 1019,
-        "height": 680,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-09-06.webp",
+        "src": "./assets/noir-siberia/siberia-09-06.webp?v=siberia-winter2000-v1",
         "alt": "左手前の弁当箱が開き、紺の袖の手が透明な蓋を支える。右の窓の光は、何も置いていない卓の端に落ちる。",
-        "width": 1139,
+        "width": 1140,
         "height": 760,
         "layout": "wide",
         "caption": "蓋がひらいた。その小さな音が、列車の音の中でも聞こえた。"
@@ -649,31 +649,31 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-10-01.webp",
+        "src": "./assets/noir-siberia/siberia-10-01.webp?v=siberia-winter2000-v1",
         "alt": "列車の向かいの席の女性が大きな図版を広げる。レンの手前には透明な弁当箱。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-10-02.webp",
+        "src": "./assets/noir-siberia/siberia-10-02.webp?v=siberia-winter2000-v1",
         "alt": "女性が大判の図版の斜めの線を指し、レンが向かいの席からのぞく。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-10-03.webp",
+        "src": "./assets/noir-siberia/siberia-10-03.webp?v=siberia-winter2000-v1",
         "alt": "女性の指の先に、下から見上げた建物の梁。レンが奥へ伸びる線を目でたどる。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-10-04.webp",
+        "src": "./assets/noir-siberia/siberia-10-04.webp?v=siberia-winter2000-v1",
         "alt": "サンクトペテルブルク出身の女性が車内の卓で大きな二枚の図版を見せ、斜めに走る線を示す。レンは小さな旅日記を開いて聞く。図版は実物ではなく、この場面のための創作。",
-        "width": 1152,
-        "height": 768,
+        "width": 1140,
+        "height": 760,
         "layout": "wide",
         "caption": "図版はこの場面のために描き起こしたイメージです。"
       },
@@ -720,37 +720,37 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-11-01.webp",
-        "alt": "黒い窓枠の外に、畑と遠い林。窓のすぐ下の野は横に流れる。",
-        "width": 760,
-        "height": 428,
+        "src": "./assets/noir-siberia/siberia-11-01.webp?v=siberia-winter2000-v1",
+        "alt": "車窓の縁に細い霜。外では日の傾いた空の下、雪原が流れていく。",
+        "width": 1140,
+        "height": 642,
         "layout": "wide",
         "caption": "昼がすぎると、また窓の外が長くなった。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-11-02.webp",
+        "src": "./assets/noir-siberia/siberia-11-02.webp?v=siberia-winter2000-v1",
         "alt": "車内通路。左の戸口に紺の縦縞シャツと青いジーンズのレン。右の窓側に白い湯のみと長い紺の上着の乗客。",
         "width": 1140,
         "height": 642,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-11-03.webp",
+        "src": "./assets/noir-siberia/siberia-11-03.webp?v=siberia-winter2000-v1",
         "alt": "戸口の内側に一歩引いたレンが、白い湯のみを持つ乗客に低く手のひらを向ける。",
         "width": 1140,
         "height": 642,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-11-04.webp",
+        "src": "./assets/noir-siberia/siberia-11-04.webp?v=siberia-winter2000-v1",
         "alt": "白い湯のみを持つ乗客の紺の上着と革靴が通路を横切る。青いジーンズと明るいひもの登山靴のレンは左の戸口の内側にいる。",
         "width": 1140,
         "height": 642,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-11-05.webp",
-        "alt": "乗客の姿がなくなった通路に右の窓から光が差す。戸口の陰にレンの縦縞の肩と後ろ姿が小さく見える。",
+        "src": "./assets/noir-siberia/siberia-11-05.webp?v=siberia-winter2000-v1",
+        "alt": "木目の扉が並ぶ通路に低い日差しが斜めに落ちる。窓の外には雪と白樺。手前左からレンがのぞく。",
         "width": 1140,
         "height": 642,
         "layout": "wide"
@@ -790,22 +790,22 @@ export const siberiaEpisodes = [
     ],
     "panels": [
       {
-        "src": "./assets/noir-siberia/siberia-12-01.webp",
-        "alt": "茶色のつば帽と紺の縦縞シャツのレンが、黒い布かばんを手に駅を出て広場に向かう。",
+        "src": "./assets/noir-siberia/siberia-12-01.webp?v=siberia-winter2000-v1",
+        "alt": "茶色のつば帽のレンが、黒い手提げかばんを持って駅を出る。広場に雪が残る。",
         "width": 1140,
         "height": 642,
         "layout": "wide",
         "caption": "モスクワに着いた。駅の外では、自分で歩く速さを決められた。"
       },
       {
-        "src": "./assets/noir-siberia/siberia-12-02.webp",
+        "src": "./assets/noir-siberia/siberia-12-02.webp?v=siberia-winter2000-v1",
         "alt": "青いジーンズに茶色の帽子のレンが食堂の窓の前で立ち止まる。窓の内側に白い器と椅子。",
         "width": 1140,
         "height": 642,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-12-03.webp",
+        "src": "./assets/noir-siberia/siberia-12-03.webp?v=siberia-winter2000-v1",
         "alt": "カウンターの向こうで店員が、紙袋と盆の間に手のひらを出す。左の手前にレンの縦縞の肩、その奥に空いた椅子。",
         "width": 1140,
         "height": 642,
@@ -819,14 +819,14 @@ export const siberiaEpisodes = [
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-12-05.webp",
+        "src": "./assets/noir-siberia/siberia-12-05.webp?v=siberia-winter2000-v1",
         "alt": "白いTシャツに紺の羽織のレンが窓辺に座る。卓に盆と白い器、足元に黒い布かばん。",
         "width": 1140,
         "height": 642,
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-siberia/siberia-12-06.webp",
+        "src": "./assets/noir-siberia/siberia-12-06.webp?v=siberia-winter2000-v1",
         "alt": "紺の縦縞の袖から出た手が、白い器の上でスプーンを持つ。奥の窓の向こうに通行人の影。",
         "width": 1140,
         "height": 642,
@@ -1010,8 +1010,8 @@ export const siberiaDialogue = [
     "episodeId": "siberia-03",
     "panel": 5,
     "speaker": "レン",
-    "en": "I was letting it cool. Then I noticed the lid.",
-    "ja": "冷ましてたんです。そのうち蓋が気になって。",
+    "en": "I was about to. Then I noticed the lid.",
+    "ja": "食べようとしたら、蓋が気になって。",
     "audioAvailable": true,
     "sourceCueId": "RU-TRAIN-03-P05-REN-V2-02"
   },
@@ -1020,8 +1020,8 @@ export const siberiaDialogue = [
     "episodeId": "siberia-03",
     "panel": 5,
     "speaker": "相席の男",
-    "en": "Better eat while it’s still warm.",
-    "ja": "温かいうちに食べたほうがいいよ。",
+    "en": "Go on. The lid can wait.",
+    "ja": "ほら、食べなよ。蓋はあとでいい。",
     "audioAvailable": true,
     "sourceCueId": "RU-TRAIN-03-P05-SEATMATE-V2-03"
   },

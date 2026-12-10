@@ -42,3 +42,7 @@
 .villain-file .villain-card--mujiya .villain-card__art{aspect-ratio:4 / 5}
 .villain-file .villain-card--mujiya .villain-card__art::after{background:linear-gradient(0deg,#070706e6,transparent 17%),linear-gradient(180deg,#0707069e,transparent 25%)}
 .villain-file .villain-card--mujiya .villain-card__identity{text-align:right;inset-block-end:.35rem}
+
+.villain-file .villain-card--cover-maker .villain-card__art{aspect-ratio:4 / 5}
+.villain-file .villain-card--cover-maker .villain-card__art::after{background:linear-gradient(0deg,#070706e6,transparent 17%),linear-gradient(180deg,#0707069e,transparent 25%)}
+.villain-file .villain-card--cover-maker .villain-card__identity{text-align:right;inset-block-end:.35rem}

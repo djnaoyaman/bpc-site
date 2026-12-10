@@ -75,7 +75,7 @@ export const okEpisodes=[
       "okinawa-01-phrase-05",
       "okinawa-01-phrase-06"
     ],
-    "fictionNote": "沖縄を旅した先輩と後輩の実話をもとに、会話や場面を再構成した漫画です。"
+    "fictionNote": "沖縄を旅した後輩との実話をもとに、会話や場面を再構成した漫画です。"
   },
   {
     "id": "okinawa-02",

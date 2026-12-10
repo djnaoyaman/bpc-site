@@ -622,10 +622,10 @@ export const okEpisodes=[
     ],
     "panels": [
       {
-        "src": "./assets/noir-okinawa/okinawa-09-01.webp",
-        "alt": "木の影が落ちる白い石の道で、二人の足が止まる。",
-        "width": 455,
-        "height": 378,
+        "src": "./assets/noir-okinawa/okinawa-09-01-travelmates-v2.webp",
+        "alt": "先に歩くYukiが振り返る。数歩後ろのレンが、白い石の道を歩きながら親指を軽く立てる。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide",
         "locationLabel": "3日目・斎場御嶽（せーふぁうたき）"
       },
@@ -769,10 +769,10 @@ export const okEpisodes=[
     ],
     "panels": [
       {
-        "src": "./assets/noir-okinawa/okinawa-11-01.webp",
-        "alt": "葉の落ちた道のふちで、二人の靴が止まる。",
-        "width": 420,
-        "height": 274,
+        "src": "./assets/noir-okinawa/okinawa-11-01-travelmates-v2.webp",
+        "alt": "木漏れ日の落ちる久高島の道。先を歩くYukiがふと振り返り、少し後ろでレンが片手を開いて尋ねる。",
+        "width": 1320,
+        "height": 880,
         "layout": "wide",
         "caption": "久高島に渡ってから、もう一つの御嶽のそばで足を止めた。道の先に木が重なり、風で手前の葉だけが揺れた。",
         "locationLabel": "3日目・久高島の御嶽"
@@ -799,8 +799,8 @@ export const okEpisodes=[
         "layout": "wide"
       },
       {
-        "src": "./assets/noir-okinawa/okinawa-11-05-casual-friends-v1.webp",
-        "alt": "道から木立を眺める二人の後ろ姿。レンとYukiは立つ場所を分け、木立の中へは入らない。",
+        "src": "./assets/noir-okinawa/okinawa-11-05-travelmates-v2.webp",
+        "alt": "道の手前で鞄の紐を持つレンと、少し後ろでフリースのポケットに手を入れたYukiが、それぞれ木立を見上げる。",
         "width": 1320,
         "height": 880,
         "layout": "wide"

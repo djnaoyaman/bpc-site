@@ -1,3 +1,4 @@
+import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-goldfish-v1';
 import {esEpisodes,esDialogue,esPhrases} from './road-es-short.mjs?v=es332short';
 import {frEpisodes,frDialogue,frPhrases} from './road-fr-short.mjs?v=fr331short';
 import {omanEpisodes,omanDialogue,omanPhrases} from './road-oman.mjs?v=oman323330-oman330art2-oman-language1-oman-practice1';
@@ -87,6 +88,8 @@ export const countries = [
   {"id": "fr", "name": "フランス", "chapter": 30, "title": "戸口で、あと少し", "places": ["ジュラ地方"], "mood": "雨の石橋を渡ったレンが、小さな上映会に立ち寄る。帰りぎわ、戸口でようやく口を開く。", "color": "#6d5964", "oneShot": true}
 ,
   {"id": "es", "name": "スペイン", "chapter": 31, "title": "机の端", "places": ["バルセロナ"], "mood": "バルセロナの工房で、レンは古い布に伸ばしかけた手を止める。机には、もう一枚の布がある。", "color": "#725941", "oneShot": true}
+,
+  {id:"okinawa", name:"沖縄", chapter:32, title:"金魚の光", places:["那覇","読谷（会話）","沖縄本島北部","コザ","斎場御嶽","久高島"], mood:"Yukiは気になった方へ、どんどん歩いていく。コザの夜を抜け、久高島の白い道で、レンは初めて自分の速さで追いつく。", color:"#8c4f43"}
 ];
 
 export const filters = {
@@ -113,7 +116,7 @@ export const phrases = [
   {id:'order-that',en:'I’ll have that, please.',ja:'それをお願いします。',note:'おすすめや写真を指して、その一品を注文する。'},
   {id:'eat-here',en:'For here, please.',ja:'店内でお願いします。',note:'For here or to go? と聞かれたときの返事。'},
   {id:'pay-card',en:'Can I pay by card?',ja:'カードで支払えますか。',note:'使える支払い方法を確認する。'}
-].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases, auPhrases, twPhrases, uzPhrases, nevaPhrases, omanPhrases, frPhrases, esPhrases);
+].map(phrase => ({...phrase, personIds:['staff'], situationIds:phrase.id === 'ask-repeat' ? ['food','transport','stay'] : ['food'], episodeIds:phrase.id === 'ask-repeat' ? ['sg-01','sg-02','sg-03'] : ['sg-01']})).concat(sg02Phrases, sg03Phrases, sg04Phrases, sg05Phrases, sg06Phrases, finalePhrases, thailandPhrases, cambodiaPhrases, indiaPhrases, indiaNextPhrases, vietnamPhrases, nepalPhrases, turkeyPhrases, moroccoPhrases, egyptPhrases, mxPhrases, pePhrases, boPhrases, wePhrases, eePhrases, usPhrases, snPhrases, kePhrases, zfPhrases, zaPhrases, mgPhrases, brPhrases, arPhrases, clPhrases, nzPhrases, auPhrases, twPhrases, uzPhrases, nevaPhrases, omanPhrases, frPhrases, esPhrases, okPhrases);
 
 export const dialogue = [
   ['ren-menu','レン','Could I see the menu, please?','メニューを見せてもらえますか。','ask-menu'],
@@ -130,7 +133,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue, twDialogue, uzDialogue, nevaDialogue, omanDialogue, frDialogue, esDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue, twDialogue, uzDialogue, nevaDialogue, omanDialogue, frDialogue, esDialogue, okDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -1403,7 +1406,7 @@ const panelAlts = [
 ];
 
 let seriesNumber = 0;
-export const episodes = countries.filter(country => country.id !== "au" && country.id !== "tw" && country.id !== "uz" && country.id !== "neva" && country.id !== "oman" && country.id !== "fr" && country.id !== "es").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
+export const episodes = countries.filter(country => country.id !== "au" && country.id !== "tw" && country.id !== "uz" && country.id !== "neva" && country.id !== "oman" && country.id !== "fr" && country.id !== "es" && country.id !== "okinawa").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
   const id = `${country.id}-${String(index + 1).padStart(2,'0')}`;
   return {
     id, number:++seriesNumber, chapterNumber:index + 1, countryId:country.id,
@@ -1464,7 +1467,7 @@ export const episodes = countries.filter(country => country.id !== "au" && count
     ...(cl[id]?.episode || {}),
     ...(nz[id]?.episode || {})
   };
-})).concat(Object.values(au).map(({episode}) => episode), twEpisodes, uzEpisodes, nevaEpisodes, omanEpisodes, frEpisodes, esEpisodes).map(episode => {
+})).concat(Object.values(au).map(({episode}) => episode), twEpisodes, uzEpisodes, nevaEpisodes, omanEpisodes, frEpisodes, esEpisodes, okEpisodes).map(episode => {
   const art = noirArt[episode.id];
   if (episode.status !== 'published' || !art) return episode;
   if (art.length !== episode.panels.length) throw new Error('Noir art count: ' + episode.id);

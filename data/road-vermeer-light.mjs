@@ -476,6 +476,311 @@ const v={
       "endCard": "「ふつう」はそのまま消さず、横に「ここから見る」と書き足した。",
       "endCardEn": "He leaves the word “ordinary” where he wrote it. He adds: “Look from here.”",
       "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
+    },
+    {
+      "id": "vermeer-05",
+      "number": 390,
+      "chapterNumber": 5,
+      "countryId": "vermeer-light",
+      "title": "冬に咲く黄色",
+      "titleEn": "Yellow in Winter",
+      "place": "オランダ・アムステルダム",
+      "placeEn": "Amsterdam, the Netherlands",
+      "dateEn": "Early January 2002",
+      "summary": "《ひまわり》の黄色い輪郭は、背景と混ざらない。アムステルダムでレンは、絵具の盛り上がりと一本の筆の跡に目を凝らす。",
+      "summaryEn": "Up close, the yellow petals break into strokes. Ren takes another step back, just as he did in front of Vermeer.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "caption": "灰色の朝。冷たい指のまま入ったレンは、急に暖かい部屋へ入ったように足を止めた。",
+          "captionEn": "A gray morning. Ren goes in with cold fingers, and stops as if he’s just walked into a warmer room.",
+          "src": "./assets/noir-vermeer/vermeer-05-p01.webp",
+          "alt": "Ren pauses just inside the museum on a gray winter morning.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "artwork-whole",
+          "caption": "花びんも背景も花びらも、同じ黄色の仲間だ。それでも、花びらの縁は背景に溶けていない。",
+          "captionEn": "The vase, background, and petals are all in the yellow family. But the edges of the petals don’t disappear into the background.",
+          "src": "./assets/noir-vermeer/sunflowers-vgm-f458-full.jpg",
+          "alt": "Sunflowers by Vincent van Gogh, the whole Amsterdam painting F458",
+          "width": 1920,
+          "height": 2533,
+          "artwork": {
+            "title": "Sunflowers",
+            "titleJa": "ひまわり",
+            "artist": "Vincent van Gogh",
+            "collection": "Van Gogh Museum, Amsterdam",
+            "credit": "Vincent van Gogh · January 1889 · Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation) · s0031V1962 / F458 · Google Art Project via Wikimedia Commons",
+            "record": "https://www.vangoghmuseum.nl/en/prints/collection/s0031V1962",
+            "original": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Zonnebloemen_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The complete image, without cropping.",
+            "noteJa": "作品の全図。切り抜きなし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "近づくと、絵具の盛り上がりがある。ベンチからは花びらだったものが、近くでは手の動きの跡に見える。",
+          "captionEn": "Up close the paint has ridges. A stroke that looked like a petal from the bench looks like a mark made by a hand.",
+          "src": "./assets/noir-vermeer/vermeer-05-p03.webp",
+          "alt": "Ren turns his head to look at the paint from a different angle.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "artwork-detail",
+          "caption": "盛り上がりが、また花の中に戻っていく。フェルメールのパンを見て、近づいたり離れたりしたことを思い出す。",
+          "captionEn": "The ridges fall back into the flower. He thinks of going close to Vermeer’s bread and then stepping away.",
+          "src": "./assets/noir-vermeer/sunflowers-vgm-f458-detail-petal-edge.webp",
+          "alt": "A detail of the yellow sunflower petals against the yellow ground.",
+          "width": 760,
+          "height": 800,
+          "artwork": {
+            "title": "Sunflowers",
+            "titleJa": "ひまわり",
+            "artist": "Vincent van Gogh",
+            "collection": "Van Gogh Museum, Amsterdam",
+            "credit": "Vincent van Gogh · January 1889 · Van Gogh Museum, Amsterdam (Vincent van Gogh Foundation) · s0031V1962 / F458 · Google Art Project via Wikimedia Commons",
+            "record": "https://www.vangoghmuseum.nl/en/prints/collection/s0031V1962",
+            "original": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Zonnebloemen_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "detail",
+            "note": "Cropped from the credited whole image. No color changes.",
+            "noteJa": "全図から切り出した細部。色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "外に出ても、空は灰色のまま。レンはまだ、背景と混ざらなかった黄色の話をしている。",
+          "captionEn": "Back outside, the sky is still gray. Ren is still talking about the yellow that stayed distinct from the background.",
+          "src": "./assets/noir-vermeer/vermeer-05-p05.webp",
+          "alt": "Ren steps outside into the gray light, finishing his thought about the painting.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "「粗い」と「丁寧」を反対の言葉のように使っていた。ノートでは、二つを隣り合わせに書いた。",
+          "captionEn": "He had treated rough and careful as opposites. He puts them side by side on the page.",
+          "src": "./assets/noir-vermeer/vermeer-05-p06.webp",
+          "alt": "Ren holds his notebook and makes a small mark between two written words.",
+          "width": 1536,
+          "height": 1024
+        }
+      ],
+      "endCard": "図録は閉じた。それでも、違いを誰かに話したくてたまらない。",
+      "endCardEn": "He folds the catalogue shut but keeps trying to explain the difference.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
+    },
+    {
+      "id": "vermeer-06",
+      "number": 391,
+      "chapterNumber": 6,
+      "countryId": "vermeer-light",
+      "title": "運河の朝ごはん",
+      "titleEn": "Breakfast by the Canal",
+      "place": "オランダ・アムステルダム",
+      "placeEn": "Amsterdam, the Netherlands",
+      "dateEn": "Early January 2002",
+      "summary": "朝食の相席で、絵のどこを見たのかと聞かれる。言葉に詰まったレンの前で、皿を置く手に冬の光が当たる。",
+      "summaryEn": "At a table by the canal, a question stops Ren in his tracks. Then the light catches the server’s hand.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "caption": "窓を自転車が横切る。朝食の長いテーブルに、一席だけ空いていた。",
+          "captionEn": "A bicycle rolls past the window. There’s one seat left at a long breakfast table.",
+          "src": "./assets/noir-vermeer/vermeer-06-p01.webp",
+          "alt": "A bicycle passes outside the window as Ren asks about a seat at a long table.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "昨日は絵具の話が止まらなかった。座るか座らないかのうちに、またその話を始める。",
+          "captionEn": "Yesterday he couldn’t stop talking about paint. He’s barely sat down before he starts again.",
+          "src": "./assets/noir-vermeer/vermeer-06-p02.webp",
+          "alt": "Ren slides a catalogue and notebook onto the breakfast table.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "画家を二人、絵を三枚なら挙げられる。見たものを一つと言われると、一瞬、言葉が出てこなかった。",
+          "captionEn": "Ren can name two painters and three paintings. For a second he can’t name one thing he saw.",
+          "src": "./assets/noir-vermeer/vermeer-06-p03.webp",
+          "alt": "Ren pauses at the table without looking at his catalogue.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "店の人が皿を置く。手は影に入ったまま、指先の縁だけが窓の光を拾った。",
+          "captionEn": "A server sets down a plate. One finger catches the window light while the rest of the hand stays in shadow.",
+          "src": "./assets/noir-vermeer/vermeer-06-p04.webp",
+          "alt": "Light from the window catches the edge of the server’s hand as she sets down a plate.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "二人が見る。手はじきに皿から離れていった。",
+          "captionEn": "Both of them look, just long enough for the hand to move away again.",
+          "src": "./assets/noir-vermeer/vermeer-06-p05.webp",
+          "alt": "Ren and the other diner look toward the side of the server’s hand.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "次の町の名前を書く前に、レンはテーブルで起きたことをノートに残した。",
+          "captionEn": "Ren writes down what happened at the table before he writes down the next town.",
+          "src": "./assets/noir-vermeer/vermeer-06-p06.webp",
+          "alt": "Beside a paper timetable, Ren writes a note after breakfast.",
+          "width": 1536,
+          "height": 1024
+        }
+      ],
+      "endCard": "縁に、ひと筋。まず、それだけでよかった。",
+      "endCardEn": "One bright edge. That was enough to begin with.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
+    },
+    {
+      "id": "vermeer-07",
+      "number": 392,
+      "chapterNumber": 7,
+      "countryId": "vermeer-light",
+      "title": "先に来た人",
+      "titleEn": "Someone Got Here First",
+      "place": "オランダ・ハーグ",
+      "placeEn": "The Hague, the Netherlands",
+      "dateEn": "Early January 2002",
+      "summary": "ハーグの美術館で、見覚えのある暗いコートが目に入る。《真珠の耳飾りの少女》の前でレンは、名前のわからない顔を見つめる。",
+      "summaryEn": "A familiar coat catches Ren’s eye in The Hague. In front of the girl with the pearl earring, he discovers how much a tiny spot of light can do.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "caption": "ノートには「ハーグ」と書いてある。折り地図を開き、角を一度間違えて、ようやく入口に着いた。",
+          "captionEn": "Ren has “The Hague” in his notebook. It takes a folded map and one wrong turn to get him to the door.",
+          "src": "./assets/noir-vermeer/vermeer-07-p01.webp",
+          "alt": "Ren checks a paper map beside the water while a person stands near the museum.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "暗いコートに見覚えがあった。レンの目には、アムステルダムのあの女性が、また先に来ていたように見えた。",
+          "captionEn": "Ren recognizes the dark coat from Amsterdam. To him, it looks like she got here first again.",
+          "src": "./assets/noir-vermeer/vermeer-07-p02.webp",
+          "alt": "From behind Ren, a woman in a dark coat is visible near the end of a gallery.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "artwork-whole",
+          "caption": "いま振り向いたような顔。暗い地のなかで、耳の下の明るいところが手に取れそうに見えた。",
+          "captionEn": "Her head has just turned. Against the dark, the bright part under her ear seems close enough to catch.",
+          "src": "./assets/noir-vermeer/girl-mauritshuis-670-full.jpg",
+          "alt": "Girl with a Pearl Earring by Johannes Vermeer, complete image",
+          "width": 1000,
+          "height": 1197,
+          "artwork": {
+            "title": "Girl with a Pearl Earring",
+            "titleJa": "真珠の耳飾りの少女",
+            "artist": "Johannes Vermeer",
+            "collection": "Mauritshuis, The Hague",
+            "credit": "Johannes Vermeer · Girl with a Pearl Earring · c. 1665 · Mauritshuis, The Hague · 670 · Web Gallery of Art via Wikimedia Commons",
+            "record": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_WGA24666.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The complete image, without cropping.",
+            "noteJa": "作品の全図。切り抜きなし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "耳飾りの外側を目でなぞり、金具を探す。小さな光のほうがずっと見つけやすい。",
+          "captionEn": "He looks for the outside edge of the earring, then for a hook. The little patch of light is much easier to find.",
+          "src": "./assets/noir-vermeer/vermeer-07-p04.webp",
+          "alt": "Ren looks off to his right, keeping his eye on the painted light.",
+          "width": 1536,
+          "height": 1024,
+          "detail": {
+            "src": "./assets/noir-vermeer/girl-mauritshuis-670-detail-earring.webp",
+            "alt": "A small, bright patch beneath the ear in Girl with a Pearl Earring.",
+            "width": 238,
+            "height": 270,
+            "artwork": {
+              "title": "Girl with a Pearl Earring",
+              "titleJa": "真珠の耳飾りの少女",
+              "artist": "Johannes Vermeer",
+              "collection": "Mauritshuis, The Hague",
+              "credit": "Johannes Vermeer · Girl with a Pearl Earring · c. 1665 · Mauritshuis, The Hague · 670 · Web Gallery of Art via Wikimedia Commons",
+              "record": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
+              "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_with_a_Pearl_Earring_-_WGA24666.jpg",
+              "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "rightsText": "Public Domain Mark 1.0",
+              "kind": "detail",
+              "note": "Cropped from the credited whole image. No color changes.",
+              "noteJa": "全図の図版から切り出した細部。色調変更なし。"
+            }
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "図録では「トローニー」と呼んでいた。誰の顔かを伝える肖像画とは違い、顔立ちや人物の型を描く絵だ。",
+          "captionEn": "The catalogue calls it a tronie: a study of a face or a type, not a portrait meant to tell you who the sitter was.",
+          "src": "./assets/noir-vermeer/vermeer-07-p05.webp",
+          "alt": "Ren holds open a paper catalogue, with the dark-coated woman at the edge of his view.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "wide",
+          "caption": "もう一度見る。題名を思い出すと耳へ、描かれた光を見ると顔へ、目が戻る。",
+          "captionEn": "Ren looks again. The title sends him to the earring. The painted light sends him back to her face.",
+          "src": "./assets/noir-vermeer/vermeer-07-p06.webp",
+          "alt": "Ren keeps his notebook open and looks down the gallery.",
+          "width": 1536,
+          "height": 1024
+        }
+      ],
+      "endCard": "名前を書くつもりだった場所に、小さな光の点を打った。",
+      "endCardEn": "He draws a tiny highlight where he’d meant to write a name.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
     }
   ],
   "dialogue": [
@@ -720,6 +1025,213 @@ const v={
       "speaker": "レン",
       "en": "I’ll look at the doorway first next time.",
       "ja": "次は、戸口から見てみます。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L01",
+      "episodeId": "vermeer-05",
+      "panel": 1,
+      "speaker": "鑑賞者",
+      "en": "It pulls you in, doesn’t it?",
+      "ja": "引き寄せられますよね。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L02",
+      "episodeId": "vermeer-05",
+      "panel": 1,
+      "speaker": "レン",
+      "en": "I thought it was one yellow.",
+      "ja": "黄色は一色だと思ってました。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L03",
+      "episodeId": "vermeer-05",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "From here, I can see where the brush stopped.",
+      "ja": "ここからだと、筆が止まったところが見えます。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L04",
+      "episodeId": "vermeer-05",
+      "panel": 3,
+      "speaker": "鑑賞者",
+      "en": "Try taking a step back.",
+      "ja": "一歩下がってみてください。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L05",
+      "episodeId": "vermeer-05",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "Vermeer did that to me, too. I kept changing where I stood.",
+      "ja": "フェルメールのときもそうでした。何度も立つ場所を変えたんです。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L06",
+      "episodeId": "vermeer-05",
+      "panel": 4,
+      "speaker": "鑑賞者",
+      "en": "Different marks. Same step back.",
+      "ja": "跡は違うけれど、下がる一歩は同じですね。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-05-L07",
+      "episodeId": "vermeer-05",
+      "panel": 5,
+      "speaker": "レン",
+      "en": "A rough stroke can put an edge exactly where it needs to be.",
+      "ja": "ざっくりした一筆でも、必要なところにきっちり輪郭ができるんですね。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L01",
+      "episodeId": "vermeer-06",
+      "panel": 1,
+      "speaker": "レン",
+      "en": "Is this seat taken?",
+      "ja": "ここ、空いてますか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L02",
+      "episodeId": "vermeer-06",
+      "panel": 1,
+      "speaker": "相席の客",
+      "en": "No, go ahead.",
+      "ja": "空いてますよ。どうぞ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L03",
+      "episodeId": "vermeer-06",
+      "panel": 2,
+      "speaker": "レン",
+      "en": "I spent yesterday looking at Vermeer and Van Gogh. The way they use light is completely different.",
+      "ja": "昨日はフェルメールとゴッホを見てました。光の使い方がまるで違って。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L04",
+      "episodeId": "vermeer-06",
+      "panel": 2,
+      "speaker": "相席の客",
+      "en": "Which part did you actually see?",
+      "ja": "実際、どの部分を見たんですか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L05",
+      "episodeId": "vermeer-06",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "Give me a second. I know I saw something.",
+      "ja": "ちょっと待ってください。何か見たのは確かなんです。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L06",
+      "episodeId": "vermeer-06",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "Look. Just the edge of her hand.",
+      "ja": "ほら、あの手の縁だけ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L07",
+      "episodeId": "vermeer-06",
+      "panel": 5,
+      "speaker": "相席の客",
+      "en": "That part I can see.",
+      "ja": "それなら、僕にも見えます。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-06-L08",
+      "episodeId": "vermeer-06",
+      "panel": 5,
+      "speaker": "レン",
+      "en": "That’s where I should’ve started.",
+      "ja": "そこから話せばよかった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L01",
+      "episodeId": "vermeer-07",
+      "panel": 1,
+      "speaker": "レン",
+      "en": "Excuse me, is this the entrance?",
+      "ja": "すみません、入口はここですか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L02",
+      "episodeId": "vermeer-07",
+      "panel": 1,
+      "speaker": "通りがかりの人",
+      "en": "Yes, through that door.",
+      "ja": "はい、そこの扉です。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L03",
+      "episodeId": "vermeer-07",
+      "panel": 2,
+      "speaker": "レン",
+      "en": "You got here before me again.",
+      "ja": "また先に来てたんですね。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L04",
+      "episodeId": "vermeer-07",
+      "panel": 2,
+      "speaker": "女性",
+      "en": "What did you come to see?",
+      "ja": "何を見に来たの？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L05",
+      "episodeId": "vermeer-07",
+      "panel": 2,
+      "speaker": "レン",
+      "en": "The girl with the pearl.",
+      "ja": "真珠の耳飾りの少女です。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L06",
+      "episodeId": "vermeer-07",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "I can see the shine. I can barely see what’s holding it up.",
+      "ja": "光は見えるのに、どうやって下がっているのか、ほとんど見えない。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L07",
+      "episodeId": "vermeer-07",
+      "panel": 5,
+      "speaker": "レン",
+      "en": "I was looking for a name.",
+      "ja": "僕、誰の顔なのかばかり考えてました。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-07-L08",
+      "episodeId": "vermeer-07",
+      "panel": 5,
+      "speaker": "女性",
+      "en": "What do you see without one?",
+      "ja": "名前がなくても、何が見える？",
       "audioAvailable": false
     }
   ]

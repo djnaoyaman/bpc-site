@@ -275,6 +275,38 @@ function updateExploreResults() {
   updateArcFilm(country);
 }
 
+// Editorial selection; use canonical reader routes and never list an unpublished episode.
+const artJourneyGroups = [
+  {id: 'west', label: '絵を追う', title: '西ヨーロッパの絵画の旅', description: 'ロンドンからリスボンへ。同じ主題をたどると、街が変わるたび構図も変わる。西欧編から、作品に出会う3話を選びました。', arc: 'we', entries: [
+    ['we-01', 4, 'ロンドン｜ナショナル・ギャラリー', '天使が現れる通りに目が止まる。レンが追いかけるのは、絵の背景にあった小さな街。'],
+    ['we-03', 2, 'シャルトル｜大聖堂', '同じ場面を今度はステンドグラスで見上げる。青い光の先で、レンは案内文を書き直すマルゴに出会う。'],
+    ['we-08', 2, 'マドリード｜プラド美術館', '同じ主題でも、庭と柱廊の置き方で目の行き先が変わる。レンは二つの構図を見比べる。'],
+  ]},
+  {id: 'encounters', label: 'つくる人と出会う', title: '列車の図版、パリの版画', description: '車内で開かれた図版と、アトリエで乾くのを待つ紙。別々の旅で、美術との距離がふっと縮まった二つの話。', entries: [
+    ['siberia-10', 4, 'シベリア鉄道｜アリスの図版', '向かいの席でアリスが図版を広げる。ロトチェンコの斜めの線は、後年のレンの制作にも残る。'],
+    ['paris-arc-2013-03', 3, 'パリ凱旋門賞編｜龍司さんのアトリエ', 'パリに着いたレンと洋一が、龍司さんのアトリエを訪ねる。机の上にはまだ乾いていない版画。'],
+  ]},
+];
+
+function renderArtJourney() {
+  document.title = '美術を見る旅 | Road Talk';
+  const groups = artJourneyGroups.map(group => {
+    const cards = group.entries.map(([id, panel, location, description]) => {
+      const episode = episodeById.get(id);
+      const illustration = episode?.panels?.[panel - 1];
+      if (episode?.status !== 'published' || !illustration) return '';
+      return `<a class="art-journey-card" href="${routeFor(episode)}">
+        <img src="${escape(roadImage(illustration.src))}" alt="${escape(illustration.alt)}" width="${illustration.width || 1140}" height="${illustration.height || 760}" loading="lazy" decoding="async">
+        <div class="art-journey-copy"><p class="eyebrow">${escape(location)}</p><h3>${escape(episode.title)}</h3><p>${escape(description)}</p><span class="episode-cta">${escape(episodeLabel(episode))}を読む</span></div>
+      </a>`;
+    }).filter(Boolean);
+    if (!cards.length) return '';
+    const arcLink = group.arc && publishedIn(group.arc) ? `<a class="text-link" href="${chapterUrl(group.arc, 'published')}">西欧編を全話見る</a>` : '';
+    return `<section class="art-journey-group" aria-labelledby="art-journey-${group.id}"><header><span class="eyebrow">${escape(group.label)}</span><h2 id="art-journey-${group.id}">${escape(group.title)}</h2><p>${escape(group.description)}</p>${arcLink}</header><div class="art-journey-grid">${cards.join('')}</div></section>`;
+  }).join('');
+  main.innerHTML = `<div class="wrap art-journey">${breadcrumb([{label: '場面を探す', href: '#/explore'}, {label: '美術を見る旅'}])}<header class="page-intro"><span class="eyebrow" lang="en">ART JOURNEYS</span><h1>美術を見る旅</h1><p>美術館や大聖堂、版画家のアトリエ、列車の向かいの席。絵や図版を前に立ち止まった話を、旅の順番を越えて集めました。</p></header>${groups || '<p>現在、この特集で紹介できる公開話はありません。</p>'}</div>`;
+}
+
 function renderExplore(params) {
   document.title = '旅の場面を探す | Road Talk';
   exploreState = {
@@ -287,7 +319,7 @@ function renderExplore(params) {
   if (!Object.hasOwn(categoryLabels, exploreState.category)) exploreState.category = '';
   if (!['published', 'planned'].includes(exploreState.status)) exploreState.status = '';
   exploreLimit = 12;
-  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>公開中の漫画と、今後の舞台・エピソードの候補を掲載しています。</span><a class="text-link" href="#/world">世界の旅の舞台を見る</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">公開中の漫画は、現在${publishedEpisodes.length}話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div id="chapter-film" data-arc-id="" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>公開中の漫画と、今後の舞台・エピソードの候補を掲載しています。</span><a class="text-link" href="#/world">世界の旅の舞台を見る</a><a class="text-link" href="#/art">美術を見る旅</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">公開中の漫画は、現在${publishedEpisodes.length}話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div id="chapter-film" data-arc-id="" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
   updateExploreResults();
 }
 
@@ -451,6 +483,7 @@ function renderRoute({focus = false} = {}) {
   else if (parts[0] === 'read' && parts.length === 2) renderReader(parts[1]);
   else if (parts[0] === 'plan' && parts.length === 2) renderPlan(parts[1]);
   else if (parts[0] === 'explore' && parts.length === 1) renderExplore(params);
+  else if (parts[0] === 'art' && parts.length === 1) renderArtJourney();
   else if (parts[0] === 'phrases' && parts.length === 1) renderPhrasebook();
   else if (parts[0] === 'about' && parts.length === 1) renderAbout();
   else if (parts[0] === 'world' && parts.length === 1) renderWorld();
@@ -459,7 +492,7 @@ function renderRoute({focus = false} = {}) {
   const brand = document.querySelector('.brand');
   if (currentRoute === 'home') brand.setAttribute('aria-current','page'); else brand.removeAttribute('aria-current');
   document.querySelectorAll('[data-nav]').forEach(link => {
-    const isCurrent = link.dataset.nav === currentRoute || (['plan', 'world'].includes(currentRoute) && link.dataset.nav === 'explore');
+    const isCurrent = link.dataset.nav === currentRoute || (['plan', 'world', 'art'].includes(currentRoute) && link.dataset.nav === 'explore');
     if (isCurrent) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
   });
   refreshStore();

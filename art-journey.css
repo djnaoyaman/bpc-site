@@ -1,0 +1,14 @@
+.art-journey { padding-bottom: clamp(3rem, 8vw, 7rem); }
+.art-journey-group { margin-top: clamp(2.75rem, 5vw, 5rem); padding-top: clamp(1.25rem, 3vw, 2rem); border-top: 1px solid currentColor; }
+.art-journey-group > header { max-width: 43rem; margin-bottom: 1.3rem; }
+.art-journey-group h2 { margin: .3rem 0; font-size: clamp(1.45rem, 3.4vw, 2.35rem); }
+.art-journey-group header p { margin: .55rem 0; }
+.art-journey-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: clamp(1rem, 2vw, 1.5rem); }
+.art-journey-card { min-width: 0; display: flex; flex-direction: column; color: inherit; text-decoration: none; border: 1px solid color-mix(in srgb, currentColor 26%, transparent); transition: border-color .2s; overflow-wrap: anywhere; }
+.art-journey-card:hover, .art-journey-card:focus-visible { border-color: currentColor; }
+.art-journey-card img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+.art-journey-copy { flex: 1; display: flex; flex-direction: column; gap: .5rem; padding: clamp(.85rem, 2.4vw, 1.4rem); }
+.art-journey-copy p, .art-journey-copy h3 { margin: 0; }
+.art-journey-copy h3 { font-size: clamp(1.12rem, 2.4vw, 1.55rem); line-height: 1.4; }
+.art-journey-copy .episode-cta { margin-top: auto; padding-top: .45rem; align-self: flex-start; }
+@media (prefers-reduced-motion: reduce) { .art-journey-card { transition: none; } }

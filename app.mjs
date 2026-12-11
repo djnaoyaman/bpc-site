@@ -1,14 +1,15 @@
+import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=1';
 import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=1';
-import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1';
+import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1-vermeer-light1';
 import {roadImage} from './lib/image-origin.mjs?v=1';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
-import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1-mina-publication1-flags-unified1';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211-clarity2-20261211-budapest2003-v1-adachi-one-plate-v1-adachi-en-v2-adachi-english-dub-v1';
+import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1-mina-publication1-flags-unified1-vermeer-light1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211-clarity2-20261211-budapest2003-v1-adachi-one-plate-v1-adachi-en-v2-adachi-english-dub-v1-vermeer-light1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=shared-country-flags1';
+import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=shared-country-flags1-vermeer-light1';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -25,7 +26,7 @@ const firstEpisode = publishedEpisodes[0];
 const latestEpisode = publishedEpisodes[publishedEpisodes.length - 1];
 const totalIn = id => episodes.filter(ep => ep.countryId === id).length;
 const publishedIn = id => publishedEpisodes.filter(ep => ep.countryId === id).length;
-const completeArcs = new Set(countries.filter(country => totalIn(country.id) > 0 && publishedIn(country.id) === totalIn(country.id)).map(country => country.id));
+const completeArcs = new Set(countries.filter(country => totalIn(country.id) > 0 && publishedIn(country.id) >= (country.plannedEpisodes || totalIn(country.id))).map(country => country.id));
 const publishedCountries = countries.filter(country => publishedIn(country.id));
 const publishedSummary = `全${publishedCountries.length}編・${publishedEpisodes.length}話公開中`;
 const arcFilms = Object.freeze({'adachi-one-plate': {episodes:1,file:'adachi-one-plate-full.mp4',length:'2分24秒',audioLanguage:'en',fourActs:true}, 'budapest-kiraly-2003': {episodes:8,file:'budapest-kiraly-2003-full.mp4',length:'3分39秒'}, 'peru-goodbye-2002': {episodes: 8,file: 'peru-goodbye-2002-full.mp4',length: "3分38秒"}, 'paris-arc-2013': {episodes: 12, file: 'paris-arc-2013-full.mp4', length: "5分00秒"}, siberia: {episodes: 12, file: 'siberia-full.mp4', length: '5分29秒'}, sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
@@ -206,6 +207,13 @@ function renderReader(id) {
   if (!episode) return renderNotFound();
   if (episode.status !== 'published') return renderPlan(id);
   currentEpisode = episode;
+  if (episode.artJourney) {
+    const country=countryFor(episode), list=publishedEpisodes.filter(e=>e.countryId===episode.countryId), idx=list.findIndex(e=>e.id===id);
+    document.title=`${episodeLabel(episode)} ${episode.title} | Road Talk`;
+    main.innerHTML=vermeerReader(episode,country,episodeLines(id),{next:list[idx+1],prev:list[idx-1],interactive:true});
+    bindVermeerReader(main);
+    return;
+  }
   if (episode.localLanguage === "ja") return renderJapaneseShort(episode);
   const withoutDialogue = ["uz","neva","oman"].includes(episode.countryId) && !dialogue.some(line => line.episodeId === id);
   const hasCaptions = episode.panels.some(panel => Boolean(panel.caption));

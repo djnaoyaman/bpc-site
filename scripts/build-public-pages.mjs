@@ -12,6 +12,7 @@ const out=path.resolve(flags.get('--output')||root);
 const template=fs.readFileSync(path.resolve(flags.get('--template')||path.join(root,'index.html')),'utf8');
 const {countries,episodes,dialogue,site}=await import(pathToFileURL(path.join(root,'data/content.mjs')));
 const {roadImage}=await import(pathToFileURL(path.join(root,'lib/image-origin.mjs')));
+const {vermeerReader}=await import(pathToFileURL(path.join(root,'lib/vermeer-reader.mjs')));
 const {chapterFlags}=await import(pathToFileURL(path.join(root,'lib/journey-map.mjs')));
 const previewsPath=path.resolve(flags.get('--jpeg-map')||path.join(root,'data/public-preview-jpegs.json'));
 const fallback=fs.existsSync(previewsPath)?JSON.parse(fs.readFileSync(previewsPath,'utf8')):{};
@@ -39,9 +40,9 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&
 const ident=s=>{if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s))throw Error('Invalid identifier: '+s);return s;};
 const arcURL=c=>indexUrl+ident(c.id)+'/';
 const episodeURL=e=>arcURL(lookup.get(e.countryId))+ident(e.id)+'/';
-const nameFor=c=>c.title===c.name||c.title===c.name+'編'?c.name+'編':c.name+'編「'+c.title+'」';
+const nameFor=c=>c.seriesLabel|| (c.title===c.name||c.title===c.name+'編'?c.name+'編':c.name+'編「'+c.title+'」');
 const epLabel=e=>e.oneShot?'読み切り':'第'+e.chapterNumber+'話';
-const epName=e=> lookup.get(e.countryId).name+'・'+epLabel(e)+'「'+e.title+'」';
+const epName=e=> (lookup.get(e.countryId).seriesLabel||lookup.get(e.countryId).name)+'・'+epLabel(e)+'「'+e.title+'」';
 const graphic=p=>new URL(roadImage(p?.src||homeImage),base).href;
 const format=u=>/\.png(?:$|\?)/i.test(u)?'image/png':/\.webp(?:$|\?)/i.test(u)?'image/webp':/\.jpe?g(?:$|\?)/i.test(u)?'image/jpeg':'';
 const legacyPic=/\.(?:jpg|jpeg|png)(?:$|\?)/i;
@@ -77,7 +78,7 @@ const titleMeta=(name,url,summary,images,kind)=>{
 const breadcrumb=items=>({'@type':'BreadcrumbList',itemListElement:items.map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))});
 const author={'@type':'Person',name:site.author||'MINA'};
 const summaryFor=(e,c)=>[e.summary,e.place,`『${c.title}』${epLabel(e)}。${e.localLanguage==="ja" ? (e.titleEn ? "英語と日本語で読むRoad Talkの漫画。完全創作。" : "Road Talkの日本語漫画。完全創作。") : "Road Talkの旅漫画と日英の会話。"}`].filter(Boolean).join(' ');
-const textFor=c=>[c.mood||c.quest,c.places?.length?'舞台：'+c.places.join('、')+'。':null,`全${group.get(c.id).length}話を掲載。`].filter(Boolean).join(' ');
+const textFor=c=>[c.mood||c.quest,c.places?.length?'舞台：'+c.places.join('、')+'。':null,c.plannedEpisodes?`漫画${group.get(c.id).length}話公開／全${c.plannedEpisodes}話予定。`:`全${group.get(c.id).length}話を掲載。`].filter(Boolean).join(' ');
 const short=s=>[...s].slice(0,210).join('');
 const card=(url,label,description)=>`<li><a href="${esc(new URL(url).pathname)}">${esc(label)}</a>${description?`<p>${esc(description)}</p>`:''}</li>`;
 const navbar=(pairs)=>`<nav aria-label="旅の導線">${pairs.filter(Boolean).map(([url,label])=>`<a href="${esc(new URL(url).pathname)}">${esc(label)}</a>`).join('')}</nav>`;
@@ -126,7 +127,7 @@ for(const c of sorted) {
   const links=[[arcURL(c),c.name+'編の全話'],prev?[episodeURL(prev),'前の話']:null,next?[episodeURL(next),'次の話']:null];
   const originalNarration=e.narrationInPanels && e.panels.find(p=>p.narrationAudio);
   const originalNarrationPlayer=originalNarration ? `<details><summary>この話の英語ナレーションを聞く（初回公開版）</summary><audio controls preload="none" style="max-width:100%" aria-label="この話の英語ナレーション" style="max-width:100%" src="${esc(originalNarration.narrationAudio)}"></audio>${originalNarration.narrationRecordingText?`<p lang="en">${esc(originalNarration.narrationRecordingText)}</p>`:''}</details>` : '';
-  const body=`<article class="road-static-reading"><header><p class="journey-flag-label">${chapterFlags(c.id)}<span>${esc(c.name)}・${esc(epLabel(e))}</span></p><h1>${esc(e.title)}</h1>${e.titleEn?`<p lang="en"><strong>${esc(e.titleEn)}</strong></p><p lang="en">${esc(e.summaryEn)}</p><p>英語と日本語で読めます。台詞の音声は英語です。</p>`:''}<p>${esc(e.summary)}</p>${navbar(links)}</header><section aria-label="漫画">${panels}${originalNarrationPlayer}</section>${e.endCardEn?`<p class="comic-afterword" lang="en">${esc(e.endCardEn)}</p>${e.audioLanguage==='en'?'<audio controls preload="none" style="max-width:100%" aria-label="結びの英語音声" src="${rootPath}assets/voice-adachi-one-plate-en/end.mp3"></audio>'.replace('${rootPath}',rootPath):''}`:''}${e.endCard?`<p class="comic-afterword">${esc(e.endCard)}</p>`: ''}${e.fictionNoteEn?`<p lang="en">${esc(e.fictionNoteEn)}</p>`:''}${e.fictionNote?`<p>${esc(e.fictionNote)}</p>`:''}${e.studyExpressions?.length ? `<section aria-label="場面をもとにした旅の英語"><h2>場面をもとにした旅の英語</h2><ul>${e.studyExpressions.map(x=>`<li><span lang="en">${esc(x.en)}</span><br>${esc(x.ja)}</li>`).join('')}</ul></section>`:''}${navbar(links)}</article>`;
+  const body=e.artJourney?vermeerReader(e,c,subs.get(e.id)||[],{next,prev}):`<article class="road-static-reading"><header><p class="journey-flag-label">${chapterFlags(c.id)}<span>${esc(c.name)}・${esc(epLabel(e))}</span></p><h1>${esc(e.title)}</h1>${e.titleEn?`<p lang="en"><strong>${esc(e.titleEn)}</strong></p><p lang="en">${esc(e.summaryEn)}</p><p>英語と日本語で読めます。台詞の音声は英語です。</p>`:''}<p>${esc(e.summary)}</p>${navbar(links)}</header><section aria-label="漫画">${panels}${originalNarrationPlayer}</section>${e.endCardEn?`<p class="comic-afterword" lang="en">${esc(e.endCardEn)}</p>${e.audioLanguage==='en'?'<audio controls preload="none" style="max-width:100%" aria-label="結びの英語音声" src="${rootPath}assets/voice-adachi-one-plate-en/end.mp3"></audio>'.replace('${rootPath}',rootPath):''}`:''}${e.endCard?`<p class="comic-afterword">${esc(e.endCard)}</p>`: ''}${e.fictionNoteEn?`<p lang="en">${esc(e.fictionNoteEn)}</p>`:''}${e.fictionNote?`<p>${esc(e.fictionNote)}</p>`:''}${e.studyExpressions?.length ? `<section aria-label="場面をもとにした旅の英語"><h2>場面をもとにした旅の英語</h2><ul>${e.studyExpressions.map(x=>`<li><span lang="en">${esc(x.en)}</span><br>${esc(x.ja)}</li>`).join('')}</ul></section>`:''}${navbar(links)}</article>`;
   emit(url,name,desc,images,'article',body,[{'@type':'Article',headline:e.title,name,url,mainEntityOfPage:url,description:short(desc),image:images.map(i=>i.url),inLanguage:(e.titleEn||e.narrationInPanels)?['ja','en']:'ja',author,isPartOf:{'@type':'CreativeWorkSeries',name:nameFor(c),url:arcURL(c)},position:e.chapterNumber},breadcrumb([...bc,[epLabel(e)+'「'+e.title+'」',url]])]);
  }
 }

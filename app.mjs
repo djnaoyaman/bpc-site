@@ -1,7 +1,7 @@
 import {roadImage} from './lib/image-origin.mjs?v=1';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
-import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1';
+import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-archive1';
 import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
@@ -118,10 +118,10 @@ function phraseCard(phrase, index, withSource = false) {
 function renderHome() {
   document.title = 'Road Talk — あの街に、まだ話の続きがある。';
   const chapters = publishedCountries
-    .map(country => ({country, opening: publishedEpisodes.find(ep => ep.countryId === country.id)}))
+    .map(country => ({country, opening: publishedEpisodes.find(ep => ep.countryId === country.id), count:publishedIn(country.id)}))
     .sort((a, b) => a.country.chapter - b.country.chapter);
   main.innerHTML = filmHome({chapters, first:firstEpisode, latest:latestEpisode,
-    latestCountry:countryFor(latestEpisode), recent:chapters.slice(-3).map(x=>x.country.id),
+    latestCountry:countryFor(latestEpisode), artPreview:publishedEpisodes.find(episode => episode.id === 'we-03'),
     route:routeFor, indexUrl:id=>chapterUrl(id,'published'), journeyMap, separateFlag, escape,
     publishedSummary, sample:dialogueById.get('ren-menu')});
   bindFilmHome(main);

@@ -2,7 +2,7 @@ import {roadImage} from './lib/image-origin.mjs?v=1';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
 import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
@@ -128,14 +128,18 @@ function renderHome() {
   bindFilmHome(main);
 }
 
-function renderSequenceButton() {
-  return `<button type="button" class="switch-button" data-play-episode aria-pressed="false" aria-label="この話の英語台詞を一括再生"><span data-sequence-label>英語を一括再生</span></button>`;
+const episodeLines = id => dialogue.filter(line => line.episodeId === id);
+function renderSequenceButton(episode, lines = episodeLines(episode.id)) {
+  if (episode.audioAvailable === false || !lines.some(line => line.audioAvailable !== false)) return '';
+  const label = lines.some(line => line.audioAvailable === false) ? '収録済みの英語を一括再生' : '英語を一括再生';
+  return `<button type="button" class="switch-button" data-play-episode data-rest-label="${label}" aria-pressed="false" aria-label="${label}"><span data-sequence-label>${label}</span></button>`;
 }
 
 function renderTranscript(episode) {
-  const lines = dialogue.filter(line => line.episodeId === episode.id);
+  const lines = episodeLines(episode.id);
+  const onlyRecorded = lines.some(line => line.audioAvailable === false);
   if (['uz','neva','oman'].includes(episode.countryId) && !lines.length) return '<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><h2 id="transcript-title">台詞のない話</h2><p class="transcript-note">この話はコマと小道具の描写で進みます。</p></section>';
-  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">${episode.audioAvailable === false ? '会話を読む' : '会話を読む・聞く'}</h2>${lines.length && episode.audioAvailable !== false ? renderSequenceButton() : ''}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">${episode.audioAvailable === false ? 'この編は漫画と日英対訳で読めます。和訳は各コマとこの会話原稿で切り替えられます。' : 'スピーカーを押すと、登場人物ごとの話し方で英語が聞けます。和訳は各コマとこの会話原稿で切り替えられます。'}</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p>${line.audioAvailable === false ? '' : `<button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button>`}<p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
+  return `<section class="transcript-section" id="conversation" aria-labelledby="transcript-title"><div class="transcript-header"><h2 id="transcript-title">${episode.audioAvailable === false ? '会話を読む' : '会話を読む・聞く'}</h2>${lines.length && episode.audioAvailable !== false ? renderSequenceButton(episode) : ''}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div><p class="transcript-note">${onlyRecorded ? '新しく加えた台詞は日英対訳で読めます。音声は収録済みの台詞だけ再生できます。' : episode.audioAvailable === false ? 'この編は漫画と日英対訳で読めます。和訳は各コマとこの会話原稿で切り替えられます。' : 'スピーカーを押すと、登場人物ごとの話し方で英語が聞けます。和訳は各コマとこの会話原稿で切り替えられます。'}</p><div class="transcript">${lines.map(line => `<div class="dialogue-line${/レン|Ren/i.test(line.speaker) ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p>${line.audioAvailable === false ? '' : `<button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button>`}<p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</div></section>`;
 }
 
 function renderPractice(episode) {
@@ -177,7 +181,7 @@ function renderReader(id) {
     ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>${nextEpisode.oneShot ? escape(countryFor(nextEpisode).name) + '編・読み切りへ' : '次の話へ'} <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
     : '';
   main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: episodeLabel(episode)}])}<div class="reader-topline"><span class="badge">${episodeLabel(episode)}</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
-    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2>${withoutDialogue ? '' : `<div class="comic-controls">${episode.audioAvailable === false ? '' : renderSequenceButton()}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>`}${hasCaptions ? '<div class="comic-controls" role="group" aria-label="地の文の表示"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}>${panelArt(episode, panel, index)}${(panel.locationLabel || panel.caption || panel.prop || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, hasCaptions) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND',oman:'OMAN',okinawa:'OKINAWA'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
+    <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2>${withoutDialogue ? '' : `<div class="comic-controls">${episode.audioAvailable === false ? '' : renderSequenceButton(episode)}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>`}${hasCaptions ? '<div class="comic-controls" role="group" aria-label="地の文の表示"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}>${panelArt(episode, panel, index)}${(panel.locationLabel || panel.caption || panel.prop || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, hasCaptions) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND',oman:'OMAN',okinawa:'OKINAWA'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> ${withoutDialogue ? 'この話は台詞なし' : `今日の${episodePhrases.length}フレーズ`}</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">${withoutDialogue ? '絵と小道具を見ながら、次の話に進めます。' : episode.audioAvailable === false ? '保存したフレーズは、このブラウザのことば帳で開けます。' : '音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。'}</p></section>
     ${renderPractice(episode)}
     <section class="side-section" aria-labelledby="record-title"><span class="eyebrow">04 / TRAVEL JOURNAL</span><h2 id="record-title">旅の記録</h2><p class="record-count" data-episode-saved-count="${escape(episode.id)}"></p><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button><p class="sound-help">読了はこの端末に記録します。何度でも読み返せます。</p></section></aside></div>
@@ -203,7 +207,8 @@ function updateArcFilm(country) {
   if (!film) { slot.replaceChildren(); return; }
   const url = new URL(`../bpc-media/arc-films/${film.file}`, import.meta.url).href + (id === "tw" ? "?v=tw-language-r2" : id === "oman" ? "?v=oman-language1" : id === "uz" ? "?v=uz-language-r2" : id === "neva" ? "?v=neva-language-r2" : id === "okinawa" ? "?v=okinawa-yuki-intro1" : id === "siberia" ? "?v=2026-winter-corridor1" : "");
   const label = `${country.name}編「${country.title}」の全話動画`;
-  slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">全${film.episodes}話・日英字幕</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、英語音声と日英字幕で見られます。</p><p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
+  const releasedBeforeEdit = id === 'uz' || id === 'neva';
+  slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">全${film.episodes}話・日英字幕</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、英語音声と日英字幕で見られます。</p>${releasedBeforeEdit ? '<p class="transcript-note">通し動画は改稿前の版です。追加した台詞と地の文は、漫画の各話で読めます。</p>' : ''}<p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
 }
 
 async function playArcFilm(button) {
@@ -526,8 +531,8 @@ function setSequenceActive(playing) {
   sequenceActive = playing;
   main.querySelectorAll('[data-play-episode]').forEach(button => {
     button.setAttribute('aria-pressed', String(playing));
-    button.setAttribute('aria-label', playing ? '英語の一括再生を停止' : 'この話の英語台詞を一括再生');
-    button.querySelector('[data-sequence-label]').textContent = playing ? '一括再生を停止' : '英語を一括再生';
+    button.setAttribute('aria-label', playing ? '英語の一括再生を停止' : button.dataset.restLabel);
+    button.querySelector('[data-sequence-label]').textContent = playing ? '一括再生を停止' : button.dataset.restLabel;
   });
 }
 
@@ -597,7 +602,8 @@ function toggleEpisodePlayback() {
     return;
   }
   if (!currentEpisode || typeof Audio !== 'function') return;
-  const lines = dialogue.filter(line => line.episodeId === currentEpisode.id)
+  const all = episodeLines(currentEpisode.id);
+  const lines = all.filter(line => line.audioAvailable !== false)
     .sort((a, b) => (a.panel ?? Number.MAX_SAFE_INTEGER) - (b.panel ?? Number.MAX_SAFE_INTEGER));
   if (!lines.length) return;
   cancelSpeech();
@@ -609,7 +615,7 @@ function toggleEpisodePlayback() {
     if (token !== speechToken) return;
     if (index >= lines.length) {
       cancelSpeech();
-      announce('この話の英語台詞をすべて再生しました。', 3500);
+      announce(lines.length !== all.length ? '収録済みの英語を再生しました。' : 'この話の英語台詞をすべて再生しました。', 3500);
       return;
     }
     const line = lines[index];

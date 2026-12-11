@@ -25,7 +25,8 @@ export const nevaEpisodes=[
         "alt": "レンが白い縁のある古い舞台写真を手に持つ。 舞台袖のヴェーラが、写真の船のような輪郭に目を向ける。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "サンクトペテルブルク。ナヴォから借りた写真を手に、レンは劇場技師のヴェーラを訪ねた。"
       },
       {
         "src": "./assets/noir-neva/neva-01-panel-02.jpg",
@@ -181,7 +182,8 @@ export const nevaEpisodes=[
         "alt": "手前と奥、別々の木の支えが同じ床に触れる。支えの間を床板が続く。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "ふたつの支えを隔てる床板が、暗がりの奥まで続いていた。"
       }
     ],
     "phraseIds": [
@@ -213,7 +215,8 @@ export const nevaEpisodes=[
         "alt": "舞台の袖に座る作り手。木の台には折った紙と鉛筆がある。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "舟に見えたのは、離れて立つ二枚の板だった。どうしてこの位置に置いたのか、ヴェーラは舞台袖の作り手に聞くことにした。"
       },
       {
         "src": "./assets/noir-neva/neva-05-panel-02.jpg",
@@ -262,7 +265,8 @@ export const nevaEpisodes=[
         "alt": "舞台袖からレンが片足を白線の向こうへ出しかける。ヴェーラは両足を袖に残している。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "出番を待っていたレンが、白線の向こうへ片足を出しかけた。"
       },
       {
         "src": "./assets/noir-neva/neva-06-panel-02.jpg",
@@ -381,7 +385,8 @@ export const nevaEpisodes=[
         "alt": "レンが木台の上で小さな紙を開いて押さえる。作り手が、奥に見える舞台板と同じ曲線と支えを描いた図に鉛筆を当てる。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "折り目の向こうに、客席からは見えなかった支えの位置が描かれていた。"
       },
       {
         "src": "./assets/noir-neva/neva-08-panel-02.jpg",
@@ -432,6 +437,24 @@ export const nevaDialogue=[
     "phraseId": "neva-01-phrase-dialogue-v0-2"
   },
   {
+    "id": "neva-01-clarity-20261211-01",
+    "episodeId": "neva-01",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "I’m trying to find out what made that shape onstage.",
+    "ja": "舞台の上の、あの輪郭が何だったのか調べてるんです。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-01-clarity-20261211-02",
+    "episodeId": "neva-01",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Hold on. Let’s stay this side of the white line.",
+    "ja": "ちょっと待って。白い線の手前にいましょう。",
+    "audioAvailable": false
+  },
+  {
     "id": "neva-01-line-01",
     "episodeId": "neva-01",
     "panel": 3,
@@ -450,6 +473,15 @@ export const nevaDialogue=[
     "phraseId": "neva-01-phrase-r2-beside-me"
   },
   {
+    "id": "neva-01-clarity-20261211-03",
+    "episodeId": "neva-01",
+    "panel": 3,
+    "speaker": "ヴェーラ",
+    "en": "Now look past the chair. What do you see?",
+    "ja": "じゃあ、椅子の向こうを見て。何に見えます？",
+    "audioAvailable": false
+  },
+  {
     "id": "neva-03-line-dialogue-v0-1",
     "episodeId": "neva-03",
     "panel": 1,
@@ -457,6 +489,15 @@ export const nevaDialogue=[
     "en": "It looks like a boat from here.",
     "ja": "ここからだと、船に見える。",
     "phraseId": "neva-03-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-03-clarity-20261211-01",
+    "episodeId": "neva-03",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "The outline’s just like the one in the photo.",
+    "ja": "輪郭が、写真の形とそっくりだ。",
+    "audioAvailable": false
   },
   {
     "id": "neva-03-private-photo-boat",
@@ -477,6 +518,42 @@ export const nevaDialogue=[
     "phraseId": "neva-03-phrase-r2-ask-angle"
   },
   {
+    "id": "neva-03-clarity-20261211-02",
+    "episodeId": "neva-03",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Could we look at it from somewhere else?",
+    "ja": "別の場所から見てみませんか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-03-clarity-20261211-03",
+    "episodeId": "neva-03",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Yes. Come back to the white line with me.",
+    "ja": "ええ。白い線のところに戻りましょう。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-03-clarity-20261211-04",
+    "episodeId": "neva-03",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Keep the photo handy. We’ll compare it again.",
+    "ja": "写真は出しておいて。もう一度見比べます。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-04-clarity-20261211-01",
+    "episodeId": "neva-04",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "It still looks like one piece.",
+    "ja": "まだひとつながりに見えます。",
+    "audioAvailable": false
+  },
+  {
     "id": "neva-04-line-dialogue-v0-1",
     "episodeId": "neva-04",
     "panel": 2,
@@ -484,6 +561,42 @@ export const nevaDialogue=[
     "en": "Come and look from here.",
     "ja": "こっちから見てみて。",
     "phraseId": "neva-04-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "neva-04-clarity-20261211-02",
+    "episodeId": "neva-04",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "One step this way. That's enough.",
+    "ja": "こっちへ一歩。それで十分。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-04-clarity-20261211-03",
+    "episodeId": "neva-04",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "There’s light coming through the middle.",
+    "ja": "真ん中から光が漏れてます。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-04-clarity-20261211-04",
+    "episodeId": "neva-04",
+    "panel": 4,
+    "speaker": "レン",
+    "en": "Wait. There’s a gap between them.",
+    "ja": "待って。間に隙間がある。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-04-clarity-20261211-05",
+    "episodeId": "neva-04",
+    "panel": 5,
+    "speaker": "ヴェーラ",
+    "en": "Yes. Each piece has a brace of its own.",
+    "ja": "ええ。それぞれに別の支えがあります。",
+    "audioAvailable": false
   },
   {
     "id": "neva-05-line-dialogue-v0-1",
@@ -504,6 +617,15 @@ export const nevaDialogue=[
     "phraseId": "neva-05-phrase-r2-has-question"
   },
   {
+    "id": "neva-05-clarity-20261211-01",
+    "episodeId": "neva-05",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "I'd like to know why the boards are set so far apart.",
+    "ja": "どうして板をあんなに離したのか、聞きたいんです。",
+    "audioAvailable": false
+  },
+  {
     "id": "neva-05-line-dialogue-v0-2",
     "episodeId": "neva-05",
     "panel": 3,
@@ -522,6 +644,42 @@ export const nevaDialogue=[
     "phraseId": "neva-05-phrase-r2-take-your-time"
   },
   {
+    "id": "neva-05-clarity-20261211-02",
+    "episodeId": "neva-05",
+    "panel": 3,
+    "speaker": "作り手",
+    "en": "Let me finish checking the set first.",
+    "ja": "まず舞台装置の確認を済ませるよ。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-05-clarity-20261211-03",
+    "episodeId": "neva-05",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Of course. I can wait here.",
+    "ja": "もちろん。ここで待っています。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-06-clarity-20261211-01",
+    "episodeId": "neva-06",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Was I meant to go first?",
+    "ja": "僕が先に出ることになってた？",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-06-clarity-20261211-02",
+    "episodeId": "neva-06",
+    "panel": 2,
+    "speaker": "ヴェーラ",
+    "en": "Yes. That was the plan.",
+    "ja": "ええ。そのつもりでした。",
+    "audioAvailable": false
+  },
+  {
     "id": "neva-06-line-01",
     "episodeId": "neva-06",
     "panel": 2,
@@ -538,6 +696,15 @@ export const nevaDialogue=[
     "en": "I'd like to ask him about the boat.",
     "ja": "あの舟のことを、あの人に聞きたいんだ。",
     "phraseId": "neva-06-phrase-r2-talk-first"
+  },
+  {
+    "id": "neva-06-clarity-20261211-03",
+    "episodeId": "neva-06",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "If you go out now, can I stay here and talk to him?",
+    "ja": "先に出てもらって、僕はここであの人と話してもいい？",
+    "audioAvailable": false
   },
   {
     "id": "neva-06-line-dialogue-v0-1",
@@ -574,6 +741,33 @@ export const nevaDialogue=[
     "en": "No. They stayed right there.",
     "ja": "いや。ずっとあそこに置いたままだ。",
     "phraseId": "neva-07-phrase-r2-stayed-there"
+  },
+  {
+    "id": "neva-07-clarity-20261211-01",
+    "episodeId": "neva-07",
+    "panel": 2,
+    "speaker": "作り手",
+    "en": "They only meet when you’re looking from the seats.",
+    "ja": "ひとつにつながるのは、客席から見たときだけだ。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-07-clarity-20261211-02",
+    "episodeId": "neva-07",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Could I see how you set them up?",
+    "ja": "どう立てたか、見せてもらえますか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-07-clarity-20261211-03",
+    "episodeId": "neva-07",
+    "panel": 4,
+    "speaker": "作り手",
+    "en": "I’ve got a sketch here.",
+    "ja": "ここに見取り図がある。",
+    "audioAvailable": false
   },
   {
     "id": "neva-07-private-for-me",
@@ -619,6 +813,33 @@ export const nevaDialogue=[
     "en": "I hadn’t noticed that. Thank you.",
     "ja": "そこは見落としてました。ありがとうございます。",
     "phraseId": "neva-08-phrase-r2-thanks"
+  },
+  {
+    "id": "neva-08-clarity-20261211-01",
+    "episodeId": "neva-08",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "Can I keep the drawing with the photograph?",
+    "ja": "この図、写真と一緒に持っていてもいいですか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-08-clarity-20261211-02",
+    "episodeId": "neva-08",
+    "panel": 1,
+    "speaker": "作り手",
+    "en": "Of course. Tell them where it came from.",
+    "ja": "もちろん。どこの舞台の図か伝えてくれ。",
+    "audioAvailable": false
+  },
+  {
+    "id": "neva-08-clarity-20261211-03",
+    "episodeId": "neva-08",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "I will. I’d like the next maker to see the back, too.",
+    "ja": "はい。次の作り手にも、裏側まで見てもらいたい。",
+    "audioAvailable": false
   }
 ];
 export const nevaPhrases=[

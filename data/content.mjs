@@ -5,8 +5,8 @@ import {okEpisodes,okDialogue,okPhrases} from './road-okinawa.mjs?v=okinawa-engl
 import {esEpisodes,esDialogue,esPhrases} from './road-es-short.mjs?v=es332short';
 import {frEpisodes,frDialogue,frPhrases} from './road-fr-short.mjs?v=fr331short';
 import {omanEpisodes,omanDialogue,omanPhrases} from './road-oman.mjs?v=oman323330-oman330art2-oman-language1-oman-practice1';
-import {nevaEpisodes,nevaDialogue,nevaPhrases} from './road-neva.mjs?v=neva-language-r2';
-import {uzEpisodes,uzDialogue,uzPhrases} from './road-uz.mjs?v=uz-language-r2';
+import {nevaEpisodes,nevaDialogue,nevaPhrases} from './road-neva.mjs?v=neva-language-r2-clarity20261211';
+import {uzEpisodes,uzDialogue,uzPhrases} from './road-uz.mjs?v=uz-language-r2-clarity20261211';
 import {twEpisodes,twDialogue,twPhrases} from './road-tw.mjs?v=tw-language-r2';
 import {au,auDialogue,auPhrases} from './road-au.mjs';
 import {ar,arDialogue,arPhrases} from './road-ar.mjs?v=folio-laboca-v2';

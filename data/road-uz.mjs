@@ -26,7 +26,8 @@ export const uzEpisodes=[
         "width": 1536,
         "height": 1024,
         "layout": "wide",
-        "locationLabel": "ウズベキスタン・サマルカンド　レギスタン広場"
+        "locationLabel": "ウズベキスタン・サマルカンド　レギスタン広場",
+        "caption": "サマルカンド。展示に出す紙を一緒に見てほしいと、紙を扱うナヴォの作業場に呼ばれた。"
       },
       {
         "src": "./assets/noir-uz/uz-frame-02.jpg",
@@ -88,7 +89,8 @@ export const uzEpisodes=[
         "alt": "ナヴォが箱の蓋を開ける。布の上の古い紙に、左に四つ、右に二つの穴がある。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "箱を開けたのは、紙を預かるナヴォだった。"
       },
       {
         "src": "./assets/noir-uz/uz-frame-06.jpg",
@@ -144,7 +146,8 @@ export const uzEpisodes=[
         "alt": "戸口に大きく丸い象牙色の肩が現れる。黒手袋の指が、椅子に置かれた布の端をそろえる。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "展示の話を持ってきた無地屋が、戸口に現れた。"
       },
       {
         "src": "./assets/noir-uz/uz-frame-10.jpg",
@@ -220,7 +223,8 @@ export const uzEpisodes=[
         "alt": "左の四つに四角い留め具が入る。指が左手前の一つを押さえ、右の二つの穴は開いたまま。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "四角い留め具は、左の四つに収まった。右の二つは形も間隔も違う。"
       },
       {
         "src": "./assets/noir-uz/uz-frame-17.jpg",
@@ -348,7 +352,8 @@ export const uzEpisodes=[
           "label": "無地屋が差し出した紙",
           "text": "展示は完成品ひとつ。作者名はひとりだけ。",
           "lang": "ja"
-        }
+        },
+        "caption": "無地屋が滑らせたのは、展示の条件を書いた紙。ナヴォはまだ手を伸ばさない。"
       },
       {
         "src": "./assets/noir-uz/uz-frame-27.jpg",
@@ -407,7 +412,8 @@ export const uzEpisodes=[
           "label": "試し紙の署名",
           "text": "Navó",
           "lang": "uz"
-        }
+        },
+        "caption": "試し紙を作ったナヴォが、まず自分の名前を書いた。右の二つは、次に手を動かす人のために空けておく。"
       }
     ],
     "phraseIds": []
@@ -456,7 +462,8 @@ export const uzEpisodes=[
         "alt": "古い写真が机に残っている。写真の舞台の上に、舟のような黒い輪郭がひとつ伸びる。",
         "width": 1536,
         "height": 1024,
-        "layout": "wide"
+        "layout": "wide",
+        "caption": "試し紙はナヴォの机に残った。レンが確かめにいくのは、写真の黒い輪郭だ。行き先はサンクトペテルブルク。"
       }
     ],
     "phraseIds": [
@@ -489,6 +496,33 @@ export const uzDialogue=[
     "phraseId": "uz-01-phrase-r2-02"
   },
   {
+    "id": "uz-01-clarity-20261211-01",
+    "episodeId": "uz-01",
+    "panel": 2,
+    "speaker": "ナヴォ",
+    "en": "An old sheet with six holes. I can’t tell if they’re damage.",
+    "ja": "穴が六つある古い紙です。傷なのか、まだ判断できなくて。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-01-clarity-20261211-02",
+    "episodeId": "uz-01",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "You want to know whether someone put them there?",
+    "ja": "誰かがわざと開けたのか、知りたいんですね？",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-01-clarity-20261211-03",
+    "episodeId": "uz-01",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "Exactly. That changes what I can do with it.",
+    "ja": "ええ。それで、この紙をどう扱うかが変わります。",
+    "audioAvailable": false
+  },
+  {
     "id": "uz-01-line-01",
     "episodeId": "uz-01",
     "panel": 3,
@@ -505,6 +539,15 @@ export const uzDialogue=[
     "en": "Me. Leave it closed for now.",
     "ja": "私に。今は閉じたままで。",
     "phraseId": "uz-01-phrase-02"
+  },
+  {
+    "id": "uz-02-clarity-20261211-01",
+    "episodeId": "uz-02",
+    "panel": 1,
+    "speaker": "ナヴォ",
+    "en": "Four on the left. Two more over here.",
+    "ja": "左に四つ。こっちにも二つ。",
+    "audioAvailable": false
   },
   {
     "id": "uz-02-line-01",
@@ -525,6 +568,15 @@ export const uzDialogue=[
     "phraseId": "uz-02-phrase-dialogue-v0-1"
   },
   {
+    "id": "uz-02-clarity-20261211-02",
+    "episodeId": "uz-02",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "I can test a copy without risking the original.",
+    "ja": "写しなら、元の紙を傷めずに試せます。",
+    "audioAvailable": false
+  },
+  {
     "id": "uz-02-line-r2-03",
     "episodeId": "uz-02",
     "panel": 4,
@@ -541,6 +593,15 @@ export const uzDialogue=[
     "en": "Just the positions of the holes.",
     "ja": "穴の位置だけです。",
     "phraseId": "uz-02-phrase-r2-04"
+  },
+  {
+    "id": "uz-02-clarity-20261211-03",
+    "episodeId": "uz-02",
+    "panel": 4,
+    "speaker": "レン",
+    "en": "So we can make mistakes on the new sheet.",
+    "ja": "失敗してもいいのは、新しい紙のほうですね。",
+    "audioAvailable": false
   },
   {
     "id": "uz-03-line-r2-05",
@@ -561,6 +622,15 @@ export const uzDialogue=[
     "phraseId": "uz-03-phrase-r2-06"
   },
   {
+    "id": "uz-03-clarity-20261211-01",
+    "episodeId": "uz-03",
+    "panel": 2,
+    "speaker": "無地屋",
+    "en": "I'd like one piece I can put straight on the wall.",
+    "ja": "そのまま壁に掛けられる一枚が欲しいんです。",
+    "audioAvailable": false
+  },
+  {
     "id": "uz-03-line-dialogue-v0-1",
     "episodeId": "uz-03",
     "panel": 3,
@@ -568,6 +638,33 @@ export const uzDialogue=[
     "en": "I haven't decided what to show yet.",
     "ja": "何を展示するかは、まだ決めていません。",
     "phraseId": "uz-03-phrase-dialogue-v0-1"
+  },
+  {
+    "id": "uz-03-clarity-20261211-02",
+    "episodeId": "uz-03",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Would the new sheet work?",
+    "ja": "新しい紙ではだめですか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-03-clarity-20261211-03",
+    "episodeId": "uz-03",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "Not yet. I still need it for the test.",
+    "ja": "まだ試しに使うので、今は出せません。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-03-clarity-20261211-04",
+    "episodeId": "uz-03",
+    "panel": 3,
+    "speaker": "無地屋",
+    "en": "Let me know when you’ve made up your mind.",
+    "ja": "決まったら知らせてください。",
+    "audioAvailable": false
   },
   {
     "id": "uz-04-line-r2-07",
@@ -588,6 +685,60 @@ export const uzDialogue=[
     "phraseId": "uz-04-phrase-r2-08"
   },
   {
+    "id": "uz-04-clarity-20261211-01",
+    "episodeId": "uz-04",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Then we’ll only make holes in the copy.",
+    "ja": "じゃあ穴を開けるのは、写しだけですね。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-04-clarity-20261211-02",
+    "episodeId": "uz-04",
+    "panel": 3,
+    "speaker": "ナヴォ",
+    "en": "I’ll hold this edge so the sheet doesn’t slip.",
+    "ja": "紙がずれないように、端を押さえます。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-04-clarity-20261211-03",
+    "episodeId": "uz-04",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "And you put the tool right on the mark.",
+    "ja": "それから、印に道具の先を合わせるんですね。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-04-clarity-20261211-04",
+    "episodeId": "uz-04",
+    "panel": 5,
+    "speaker": "レン",
+    "en": "Those four fit. What about the other two?",
+    "ja": "四つは合いましたね。残りの二つは？",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-04-clarity-20261211-05",
+    "episodeId": "uz-04",
+    "panel": 6,
+    "speaker": "ナヴォ",
+    "en": "Let’s try this piece before we decide.",
+    "ja": "決める前に、この部材を試してみましょう。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-05-clarity-20261211-01",
+    "episodeId": "uz-05",
+    "panel": 1,
+    "speaker": "ナヴォ",
+    "en": "Try the one with two pegs.",
+    "ja": "脚が二本のほうを試してみて。",
+    "audioAvailable": false
+  },
+  {
     "id": "uz-05-line-r2-09",
     "episodeId": "uz-05",
     "panel": 3,
@@ -595,6 +746,24 @@ export const uzDialogue=[
     "en": "It slides right in.",
     "ja": "すっと入るんですね。",
     "phraseId": "uz-05-phrase-r2-09"
+  },
+  {
+    "id": "uz-05-clarity-20261211-02",
+    "episodeId": "uz-05",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "It goes back in the same way.",
+    "ja": "外しても、同じ位置に戻せる。",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-05-clarity-20261211-03",
+    "episodeId": "uz-05",
+    "panel": 4,
+    "speaker": "ナヴォ",
+    "en": "If we glue it down, no one can try another piece.",
+    "ja": "接着したら、次の人が別の部材を試せません。",
+    "audioAvailable": false
   },
   {
     "id": "uz-05-line-r2-10",
@@ -633,6 +802,15 @@ export const uzDialogue=[
     "phraseId": "uz-06-phrase-r2-12"
   },
   {
+    "id": "uz-06-clarity-20261211-01",
+    "episodeId": "uz-06",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "Can the test sheet go beside the finished work?",
+    "ja": "試し紙も、完成した作品の横に置けますか？",
+    "audioAvailable": false
+  },
+  {
     "id": "uz-06-line-r2-13",
     "episodeId": "uz-06",
     "panel": 3,
@@ -649,6 +827,24 @@ export const uzDialogue=[
     "en": "And I want the makers' names next to the work.",
     "ja": "作った人の名前も、作品のそばに置きたいんです。",
     "phraseId": "uz-06-phrase-r2-14"
+  },
+  {
+    "id": "uz-06-clarity-20261211-02",
+    "episodeId": "uz-06",
+    "panel": 3,
+    "speaker": "無地屋",
+    "en": "You’d put the test sheet on the wall, too?",
+    "ja": "試し紙にも、壁の場所を取るんですか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-06-clarity-20261211-03",
+    "episodeId": "uz-06",
+    "panel": 4,
+    "speaker": "ナヴォ",
+    "en": "Yes. If the names come off, I won’t agree to it.",
+    "ja": "ええ。作り手の名前を外すなら、この案には同意しません。",
+    "audioAvailable": false
   },
   {
     "id": "uz-08-line-dialogue-v0-1",
@@ -678,6 +874,24 @@ export const uzDialogue=[
     "phraseId": "uz-08-phrase-r2-16"
   },
   {
+    "id": "uz-08-clarity-20261211-01",
+    "episodeId": "uz-08",
+    "panel": 2,
+    "speaker": "レン",
+    "en": "It looks like a boat. Do you know where it was taken?",
+    "ja": "舟みたいだ。どこで撮ったか知ってますか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "uz-08-clarity-20261211-02",
+    "episodeId": "uz-08",
+    "panel": 2,
+    "speaker": "ナヴォ",
+    "en": "It came from a theatre in St Petersburg.",
+    "ja": "サンクトペテルブルクの劇場から来た写真です。",
+    "audioAvailable": false
+  },
+  {
     "id": "uz-08-line-dialogue-v0-2",
     "episodeId": "uz-08",
     "panel": 2,
@@ -694,6 +908,15 @@ export const uzDialogue=[
     "en": "Yes. The test sheet stays here.",
     "ja": "ええ。試し紙はここに置いておきます。",
     "phraseId": "uz-08-phrase-dialogue-v0-3"
+  },
+  {
+    "id": "uz-08-clarity-20261211-03",
+    "episodeId": "uz-08",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Then I’ll ask what they had onstage.",
+    "ja": "じゃあ、舞台に何が置いてあったのか聞いてみます。",
+    "audioAvailable": false
   }
 ];
 export const uzPhrases=[

@@ -1,3 +1,5 @@
+import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=1';
+import {publicPages} from './data/public-pages.mjs';
 import {roadImage} from './lib/image-origin.mjs?v=1';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
@@ -27,7 +29,10 @@ const completeArcs = new Set(countries.filter(country => totalIn(country.id) > 0
 const publishedCountries = countries.filter(country => publishedIn(country.id));
 const publishedSummary = `全${publishedCountries.length}編・${publishedEpisodes.length}話公開中`;
 const arcFilms = Object.freeze({'peru-goodbye-2002': {episodes: 8,file: 'peru-goodbye-2002-full.mp4',length: "3分38秒"}, 'paris-arc-2013': {episodes: 12, file: 'paris-arc-2013-full.mp4', length: "5分00秒"}, siberia: {episodes: 12, file: 'siberia-full.mp4', length: '5分29秒'}, sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
-const chapterUrl = (id, status = '') => '#/explore?country=' + encodeURIComponent(id) + (status ? '&amp;status=' + status : '');
+const knownEpisode = ep => ep?.status === 'published' && Object.hasOwn(publicPages.episodes, ep.id) && publicPages.episodes[ep.id] === ep.countryId;
+const knownArc = id => publicPages.journeys.includes(id) && publishedIn(id) > 0;
+const chapterUrl = (id, status = '') => knownArc(id) && (!status || status === 'published') ? arcPath(id) 
+  : oldPath('#/explore?country=' + encodeURIComponent(id) + (status ? '&status=' + status : ''));
 const categoryLabels = {travel: '旅の用事', relationships: '人との会話', application: '組み合わせて使う'};
 let storage;
 try { storage = window.localStorage; } catch { storage = null; }
@@ -60,7 +65,8 @@ const icon = name => {
 };
 const labelFor = (list, id) => list.find(item => item.id === id)?.label || id;
 const countryFor = episode => countryById.get(episode.countryId);
-const routeFor = episode => episode.status === 'published' ? `#/read/${encodeURIComponent(episode.id)}` : `#/plan/${encodeURIComponent(episode.id)}`;
+const routeFor = episode => knownEpisode(episode) ? episodePath(episode.countryId, episode.id)
+  : oldPath(episode.status === 'published' ? `#/read/${encodeURIComponent(episode.id)}` : `#/plan/${encodeURIComponent(episode.id)}`);
 const episodeLabel = episode => episode.oneShot ? "読み切り" : `第${episode.chapterNumber}話`;
 const statusBadge = status => `<span class="badge${status === 'published' ? '' : ' badge-planned'}">${status === 'published' ? '公開中' : '制作予定'}</span>`;
 const titleMarkup = title => String(title).split('、').map((part, index, parts) => `<span class="title-phrase">${escape(part)}${index < parts.length - 1 ? '、' : ''}</span>`).join('<wbr>');
@@ -180,7 +186,7 @@ function renderReader(id) {
   const nextAfterComic = nextEpisode?.status === 'published'
     ? `<nav class="reading-next comic-next" aria-label="漫画を読み終えたら"><a class="button" href="${routeFor(nextEpisode)}">${chapterFlags(nextEpisode.countryId)}<span>${nextEpisode.oneShot ? escape(countryFor(nextEpisode).name) + '編・読み切りへ' : '次の話へ'} <span aria-hidden="true">／</span> ${escape(nextEpisode.title)}</span>${icon('chevron')}</a></nav>`
     : '';
-  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: episodeLabel(episode)}])}<div class="reader-topline"><span class="badge">${episodeLabel(episode)}</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
+  main.innerHTML = `<div class="wrap"><header class="reader-heading">${breadcrumb([{label: country.name + '編', href: '#/explore?country=' + country.id}, {label: episodeLabel(episode)}])}<div class="reader-topline"><span class="badge">${episodeLabel(episode)}</span><span>CHAPTER ${pad(country.chapter)} / ${escape(country.name)}${country.chapter > 1 ? ' ・ 通算' + episode.number + '話' : ''}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><div class="reader-meta"><div class="reader-tags"><span class="pill">${escape(episode.place)}</span><span class="pill">${episodePhrases.length}フレーズ</span><span class="pill">${escape(categoryLabels[episode.category])}</span></div><div class="reader-jumps"><button type="button" data-jump="comic">漫画</button><button type="button" class="switch-button" data-road-share>この話を共有</button>${withoutDialogue ? '' : '<button type="button" data-jump="conversation">会話原稿</button><button type="button" data-jump="episode-phrases">フレーズ</button>'}${episode.practice ? '<button type="button" data-jump="practice">練習</button>' : ''}</div></div></header>
     <div class="reader-grid"><div class="reading-main"><section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> STORY / 漫画を読む</h2>${withoutDialogue ? '' : `<div class="comic-controls">${episode.audioAvailable === false ? '' : renderSequenceButton(episode)}<button type="button" class="switch-button" data-translation-toggle aria-pressed="${showTranslation}">和訳 ${showTranslation ? 'ON' : 'OFF'}</button></div>`}${hasCaptions ? '<div class="comic-controls" role="group" aria-label="地の文の表示"><button type="button" class="switch-button" data-caption-replay>地の文をもう一度</button><button type="button" class="switch-button" data-caption-reveal>全文を表示</button></div>' : ''}<div class="comic-panels comic-scripted${episode.scriptedComic ? ' comic-portraits comic-noir' : ''}">${episode.panels.map((panel, index) => `<figure class="comic-panel"${panel.layout ? ` data-panel-layout="${escape(panel.layout)}"` : ''}>${panelArt(episode, panel, index)}${(panel.locationLabel || panel.caption || panel.prop || dialogue.some(line => line.episodeId === episode.id && line.panel === index + 1)) ? panelScript(episode, panel, index + 1, hasCaptions) : ''}</figure>`).join('')}</div>${episode.fictionNote ? `<p class="transcript-note">${escape(episode.fictionNote)}</p>` : ''}${episode.source ? `<p class="transcript-note episode-source">参考：<a href="${escape(episode.source.url)}">${escape(episode.source.label)}</a></p>` : ''}${episode.afterword ? `<p class="comic-afterword">${escape(episode.afterword)}</p>` : ''}${episode.arcEnd ? `<div class="arc-end"><span class="eyebrow" lang="en">END OF THE ${({sg:'SINGAPORE',th:'THAILAND',kh:'CAMBODIA',np:'NEPAL',tr:'TURKEY',ma:'MOROCCO',eg:'EGYPT',mx:'MEXICO',pe:'PERU',bo:'BOLIVIA',we:'WESTERN EUROPE',ee:'EASTERN EUROPE',us:'UNITED STATES',sn:'SENEGAL',ke:'KENYA',zf:'ZAMBIA–ZIMBABWE',za:'SOUTH AFRICA',mg:'MADAGASCAR',br:'BRAZIL',ar:'ARGENTINA',cl:'CHILE',nz:'NEW ZEALAND',oman:'OMAN',okinawa:'OKINAWA'})[country.id] || escape(country.name)} ARC</span><p>${escape(country.name)}編・完</p><a class="text-link" href="#/read/${escape(country.id)}-01">第1話から読み返す</a></div>` : ''}${nextAfterComic}</section>${renderTranscript(episode)}</div>
     <aside class="reading-sidebar" aria-label="この話の英会話"><section class="phrase-section" id="episode-phrases" aria-labelledby="phrases-title"><h2 id="phrases-title" class="section-label"><span>02</span> ${withoutDialogue ? 'この話は台詞なし' : `今日の${episodePhrases.length}フレーズ`}</h2><div class="phrase-stack">${episodePhrases.map((phrase, index) => phraseCard(phrase, index)).join('')}</div><p class="sound-help">${withoutDialogue ? '絵と小道具を見ながら、次の話に進めます。' : episode.audioAvailable === false ? '保存したフレーズは、このブラウザのことば帳で開けます。' : '音声は、登場人物に合わせた合成音声です。英語の台詞ごとに聞けます。保存したフレーズは、このブラウザのことば帳で開けます。'}</p></section>
     ${renderPractice(episode)}
@@ -313,8 +319,15 @@ function renderArtJourney() {
   main.innerHTML = `<div class="wrap art-journey">${breadcrumb([{label: '場面を探す', href: '#/explore'}, {label: '美術を見る旅'}])}<header class="page-intro"><span class="eyebrow" lang="en">CROSS-SERIES COLLECTION</span><h1>美術を見る旅</h1><p>西欧・シベリア・パリの既刊から、美術に出会う5話を集めた特集です。「美術探究の旅編」の本編とは別に、各作品の元のページで読めます。</p><p><a class="text-link" href="#/?section=art">美術探究の旅編の紹介へ</a></p></header>${groups || '<p>現在、この特集で紹介できる公開話はありません。</p>'}</div>`;
 }
 
+function renderJourneyDirectory() {
+  document.title = '公開中の旅の目次 | Road Talk';
+  const entries = publishedCountries.map(c =>
+    `<li><a href="${escape(chapterUrl(c.id, 'published'))}"><strong>${escape([c.name, c.title].filter(Boolean).join(' / '))}</strong></a> <span>${publishedIn(c.id)}話</span><p>${escape(c.mood || c.quest || '')}</p></li>`);
+  main.innerHTML = `<div class="wrap static-road-main"><header class="page-intro"><span class="eyebrow" lang="en">JOURNEY INDEX</span><h1>公開中の旅の目次</h1><p>${publishedSummary}。国や旅を選ぶと、各話に進めます。</p><p><a class="text-link" href="${oldPath('#/explore')}">場面やキーワードから探す</a></p></header><ol>${entries.join('')}</ol></div>`;
+}
+
 function renderExplore(params) {
-  document.title = '旅の場面を探す | Road Talk';
+  document.title = knownArc(params.get('country')) ? `${countryById.get(params.get('country')).name}編「${countryById.get(params.get('country')).title}」 | Road Talk` : '旅の場面を探す | Road Talk';
   exploreState = {
     query: params.get('q') || '', countryId: params.get('country') || '', personId: params.get('person') || '',
     situationId: params.get('situation') || '', category: params.get('category') || '', status: params.get('status') || ''
@@ -325,7 +338,7 @@ function renderExplore(params) {
   if (!Object.hasOwn(categoryLabels, exploreState.category)) exploreState.category = '';
   if (!['published', 'planned'].includes(exploreState.status)) exploreState.status = '';
   exploreLimit = 12;
-  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>公開中の漫画と、今後の舞台・エピソードの候補を掲載しています。</span><a class="text-link" href="#/world">世界の旅の舞台を見る</a><a class="text-link" href="#/art">美術を見る旅（既刊特集）</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">公開中の漫画は、現在${publishedEpisodes.length}話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div id="chapter-film" data-arc-id="" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>公開中の漫画と、今後の舞台・エピソードの候補を掲載しています。</span><a class="text-link" href="#/world">世界の旅の舞台を見る</a><a class="text-link" href="#/art">美術を見る旅（既刊特集）</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">公開中の漫画は、現在${publishedEpisodes.length}話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div class="road-arc-share" id="road-arc-share" hidden><button type="button" class="switch-button" data-road-share>この旅を共有</button></div><div id="chapter-film" data-arc-id="" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
   updateExploreResults();
 }
 
@@ -473,7 +486,7 @@ function renderRoute({focus = false} = {}) {
   stopCaptionTyping();
   stopCaptionTyping = () => {};
   const previousRoute = currentRoute;
-  const hash = location.hash.startsWith('#/') ? location.hash.slice(1) : '/';
+  const hash = legacyRoute(new URL(location.href));
   const separator = hash.indexOf('?');
   const path = separator < 0 ? hash : hash.slice(0,separator);
   const params = new URLSearchParams(separator < 0 ? '' : hash.slice(separator + 1));
@@ -488,12 +501,20 @@ function renderRoute({focus = false} = {}) {
   if (!parts.length) renderHome();
   else if (parts[0] === 'read' && parts.length === 2) renderReader(parts[1]);
   else if (parts[0] === 'plan' && parts.length === 2) renderPlan(parts[1]);
+  else if (parts[0] === 'journeys' && parts.length === 1) renderJourneyDirectory();
   else if (parts[0] === 'explore' && parts.length === 1) renderExplore(params);
   else if (parts[0] === 'art' && parts.length === 1) renderArtJourney();
   else if (parts[0] === 'phrases' && parts.length === 1) renderPhrasebook();
   else if (parts[0] === 'about' && parts.length === 1) renderAbout();
   else if (parts[0] === 'world' && parts.length === 1) renderWorld();
   else renderNotFound();
+  if (location.hash.startsWith('#/')) {
+    const plainArc = currentRoute === 'explore' && knownArc(exploreState.countryId) && [...params.keys()].every(key => key === 'country' || (key === 'status' && params.get(key) === 'published'));
+    const exact = currentRoute === 'read' && knownEpisode(currentEpisode) && !params.size ? routeFor(currentEpisode) : plainArc ? arcPath(exploreState.countryId) : '';
+    if (exact) history.replaceState(null, '', exact);
+  }
+  normalizeOldLinks(document);
+  refreshShareTarget();
   if (main.querySelector('[data-typewritten-caption]')) stopCaptionTyping = bindCaptionTyping();
   const brand = document.querySelector('.brand');
   if (currentRoute === 'home') brand.setAttribute('aria-current','page'); else brand.removeAttribute('aria-current');
@@ -624,12 +645,50 @@ function toggleEpisodePlayback() {
   next(0);
 }
 
+function normalizeOldLinks(root) {
+  if (!location.pathname.startsWith(journeyIndexPath())) return;
+  root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', oldPath(a.getAttribute('href'))));
+}
+
+function refreshShareTarget() {
+  const arc = currentRoute === 'explore' && knownArc(exploreState.countryId) ? countryById.get(exploreState.countryId) : null;
+  let url = new URL(location.href);
+  let title = document.title;
+  let label = 'このページを共有';
+  if (currentRoute === 'read' && currentEpisode) {
+    url = new URL(routeFor(currentEpisode), roadRoot);
+    label = 'この話を共有';
+  } else if (arc) {
+    url = new URL(arcPath(arc.id), roadRoot);
+    title = `${arc.name}編「${arc.title}」 | Road Talk`;
+    label = 'この旅を共有';
+  } else if (currentRoute === 'journeys' || (currentRoute === 'explore' && !exploreState.countryId)) {
+    url = new URL(journeyIndexPath(), roadRoot);
+    title = '旅の目次 | Road Talk';
+  }
+  if (currentRoute === 'explore') {
+    const heading = main.querySelector('header h1');
+    if (heading) heading.textContent = arc ? `${arc.name}編「${arc.title}」` : 'どこで、誰と、話そう。';
+    if (arc) document.title = title;
+  }
+  document.body.dataset.roadShareUrl = url.href;
+  document.body.dataset.roadShareTitle = title;
+  const chapterButton = document.getElementById('road-arc-share');
+  if (chapterButton) chapterButton.hidden = !arc;
+  const button = document.getElementById('share-road-talk');
+  if (button) button.textContent = label;
+}
+
 function syncExploreUrl() {
   const mapping = {query: 'q', countryId: 'country', personId: 'person', situationId: 'situation', category: 'category', status: 'status'};
   const params = new URLSearchParams();
   for (const [key, value] of Object.entries(exploreState)) if (value) params.set(mapping[key], value);
   const suffix = params.toString();
-  history.replaceState(null, '', '#/explore' + (suffix ? '?' + suffix : ''));
+  const id = exploreState.countryId;
+  const plainArc = knownArc(id) && [...params.keys()].every(key => key === 'country' || (key === 'status' && params.get(key) === 'published'));
+  history.replaceState(null, '', plainArc ? arcPath(id) : oldPath('#/explore' + (suffix ? '?' + suffix : '')));
+  refreshShareTarget();
+  normalizeOldLinks(document);
 }
 
 main.addEventListener('toggle', event => {

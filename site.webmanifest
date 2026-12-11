@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Road Talk | ヒーロー、ひとり旅。",
+  "name": "Road Talk | Conversations on the Road",
   "short_name": "Road Talk",
-  "description": "あの街に、まだ話の続きがある。旅先の光と影を描く漫画と、旅先で使える英会話。",
+  "description": "ひとりの旅、仲間との旅、美術を探究する旅を描く漫画と、旅先で交わす英語。",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",

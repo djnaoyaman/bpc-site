@@ -1,0 +1,137 @@
+/* node scripts/build-public-pages.mjs --source . --output /absolute/staging
+ * Build and deploy these paths via the same Pages release as the main reader.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
+
+const flags = new Map();
+for (let i=2;i<process.argv.length;i+=2) flags.set(process.argv[i],process.argv[i+1]);
+const root=path.resolve(flags.get('--source')||'.');
+const out=path.resolve(flags.get('--output')||root);
+const template=fs.readFileSync(path.resolve(flags.get('--template')||path.join(root,'index.html')),'utf8');
+const {countries,episodes,dialogue,site}=await import(pathToFileURL(path.join(root,'data/content.mjs')));
+const {roadImage}=await import(pathToFileURL(path.join(root,'lib/image-origin.mjs')));
+const previewsPath=path.resolve(flags.get('--jpeg-map')||path.join(root,'data/public-preview-jpegs.json'));
+const fallback=fs.existsSync(previewsPath)?JSON.parse(fs.readFileSync(previewsPath,'utf8')):{};
+
+const base='https://djnaoyaman.github.io/bpc-site/';
+const rootPath=new URL(base).pathname;
+const indexUrl=base+'journeys/';
+const homeImage='https://djnaoyaman.github.io/bpc-images/assets/noir-cuts/singapore-cover.jpg';
+const lookup=new Map(countries.map(c=>[c.id,c]));
+const group=new Map(), subs=new Map(), allPages=[];
+const byEpisode=new Map();
+for (const e of episodes) if (e.status==='published') {
+  if (!lookup.has(e.countryId)||byEpisode.has(e.id)) throw new Error('Invalid published row: '+e.id);
+  byEpisode.set(e.id,e);
+  if(!group.has(e.countryId)) group.set(e.countryId,[]);
+  group.get(e.countryId).push(e);
+}
+for(const list of group.values())list.sort((a,b)=>a.chapterNumber-b.chapterNumber);
+for (const d of dialogue) if (byEpisode.has(d.episodeId)) {
+ if (!subs.has(d.episodeId))subs.set(d.episodeId,[]);
+ subs.get(d.episodeId).push(d);
+}
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
+const ident=s=>{if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s))throw Error('Invalid identifier: '+s);return s;};
+const arcURL=c=>indexUrl+ident(c.id)+'/';
+const episodeURL=e=>arcURL(lookup.get(e.countryId))+ident(e.id)+'/';
+const nameFor=c=>c.title===c.name||c.title===c.name+'編'?c.name+'編':c.name+'編「'+c.title+'」';
+const epLabel=e=>e.oneShot?'読み切り':'第'+e.chapterNumber+'話';
+const epName=e=> lookup.get(e.countryId).name+'・'+epLabel(e)+'「'+e.title+'」';
+const graphic=p=>new URL(roadImage(p?.src||homeImage),base).href;
+const format=u=>/\.png(?:$|\?)/i.test(u)?'image/png':/\.webp(?:$|\?)/i.test(u)?'image/webp':/\.jpe?g(?:$|\?)/i.test(u)?'image/jpeg':'';
+const legacyPic=/\.(?:jpg|jpeg|png)(?:$|\?)/i;
+const cover=e=>{
+ const p=e.panels.find(x=>legacyPic.test(x.src))||e.panels.find(x=>x.src);
+ const image=graphic(p);if(!format(image))throw Error('No social image for '+e.id);
+ const img={url:image,alt:p?.alt||epName(e),type:format(image),w:p?.width,h:p?.height};
+ const compatible=fallback[e.countryId];
+ if (format(image)==='image/webp'&&compatible) return [{...compatible,type:'image/jpeg'},img];
+ return [img];
+};
+const titleMeta=(name,url,summary,images,kind)=>{
+ const metas=[
+  `<title>${esc(name)} | Road Talk</title>`,
+  `<meta name="description" content="${esc(summary)}">`,
+  `<link rel="canonical" href="${esc(url)}">`,
+  '<meta name="robots" content="index,follow,max-image-preview:large">',
+  '<meta property="og:site_name" content="Road Talk">',
+  '<meta property="og:locale" content="ja_JP">',
+  `<meta property="og:type" content="${kind}">`,
+  `<meta property="og:title" content="${esc(name)} | Road Talk">`,
+  `<meta property="og:description" content="${esc(summary)}">`,
+  `<meta property="og:url" content="${esc(url)}">`
+ ];
+ for (const im of images) {
+  metas.push(`<meta property="og:image" content="${esc(im.url)}">`,`<meta property="og:image:alt" content="${esc(im.alt)}">`,`<meta property="og:image:type" content="${esc(im.type)}">`);
+  if(im.w&&im.h)metas.push(`<meta property="og:image:width" content="${im.w}">`,`<meta property="og:image:height" content="${im.h}">`);
+ }
+ const social=images.at(-1);
+ metas.push('<meta name="twitter:card" content="summary_large_image">',`<meta name="twitter:title" content="${esc(name)} | Road Talk">`,`<meta name="twitter:description" content="${esc(summary)}">`,`<meta name="twitter:image" content="${esc(social.url)}">`,`<meta name="twitter:image:alt" content="${esc(social.alt)}">`);
+ return metas.join('\n    ');
+};
+const breadcrumb=items=>({'@type':'BreadcrumbList',itemListElement:items.map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))});
+const author={'@type':'Person',name:site.author||'MINA'};
+const summaryFor=(e,c)=>[e.summary,e.place,`『${c.title}』${epLabel(e)}。Road Talkの旅漫画と日英の会話。`].filter(Boolean).join(' ');
+const textFor=c=>[c.mood||c.quest,c.places?.length?'舞台：'+c.places.join('、')+'。':null,`全${group.get(c.id).length}話を掲載。`].filter(Boolean).join(' ');
+const short=s=>[...s].slice(0,210).join('');
+const card=(url,label,description)=>`<li><a href="${esc(new URL(url).pathname)}">${esc(label)}</a>${description?`<p>${esc(description)}</p>`:''}</li>`;
+const navbar=(pairs)=>`<nav aria-label="旅の導線">${pairs.filter(Boolean).map(([url,label])=>`<a href="${esc(new URL(url).pathname)}">${esc(label)}</a>`).join('')}</nav>`;
+
+const drop=template.replace(/<title>[\s\S]*?<\/title>/i,'')
+ .replace(/<link\b[^>]*\brel="canonical"[^>]*>\s*/ig,'')
+ .replace(/<meta\b[^>]*\b(?:name|property)="(?:description|robots|og:[^"]+|twitter:[^"]+)"[^>]*>\s*/ig,'')
+ .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>\s*/ig,'')
+ .replace(/((?:src|href)=")\.\//g,'$1'+rootPath)
+ .replace(/(href=")(#\/)/g,'$1'+rootPath+'$2')
+ .replace(/<noscript>[\s\S]*?<\/noscript>\s*/i,'');
+const json=x=>JSON.stringify(x).replace(/</g,'\\u003c');
+function emit(url,name,summary,images,kind,body,objects) {
+ const directory=new URL(url).pathname.slice(rootPath.length);
+ const fp=path.join(out,directory,'index.html');
+ if(!fp.startsWith(path.join(out,'journeys')+path.sep))throw Error('Unexpected path '+fp);
+ const code=titleMeta(name,url,short(summary),images,kind)+`\n    <script type="application/ld+json">${json({'@context':'https://schema.org','@graph':objects})}</script>\n  `;
+ const rendered=drop.replace('</head>',code+'</head>').replace(/(<main\b[^>]*>)[\s\S]*?(<\/main>)/,(_,open,close)=>
+  open+'\n<div class="wrap static-road-main">'+body+'</div>\n'+close);
+ fs.mkdirSync(path.dirname(fp),{recursive:true});
+ fs.writeFileSync(fp,rendered);
+ allPages.push({url,images,path:directory+'index.html'});
+}
+
+const headBreadcrumb=[['Road Talk',base],['旅の目次',indexUrl]];
+const sorted=[...group.keys()].map(id=>lookup.get(id)).sort((a,b)=>a.chapter-b.chapter);
+emit(indexUrl,'公開中の旅の目次',`Road Talkの公開済み${sorted.length}編・${byEpisode.size}話。旅と各話の固有ページへ。`,[{url:homeImage,w:1280,h:750,alt:'旅の始まり、シンガポール編の表紙',type:'image/jpeg'}],
+ 'website',`<h1>公開中の旅の目次</h1><p>Road Talkの公開済み${sorted.length}編・${byEpisode.size}話。</p><ol>${sorted.map(c=>card(arcURL(c),nameFor(c),c.mood||c.quest)).join('')}</ol>`,
+ [{'@type':'CollectionPage',name:'公開中の旅の目次',url:indexUrl,mainEntity:{'@type':'ItemList',itemListElement:sorted.map((c,i)=>({'@type':'ListItem',position:i+1,url:arcURL(c),name:nameFor(c)}))}},breadcrumb(headBreadcrumb)]);
+for(const c of sorted) {
+ const rows=group.get(c.id), url=arcURL(c), name=nameFor(c), desc=textFor(c), images=cover(rows[0]);
+ const bc=[...headBreadcrumb,[name,url]];
+ const coverPanel=rows[0].panels.find(x=>x.src);
+ emit(url,name,desc,images,'website',`<h1>${esc(name)}</h1><p>${esc(desc)}</p><figure><img src="${esc(graphic(coverPanel))}" alt="${esc(coverPanel?.alt)}"${coverPanel?.width&&coverPanel?.height?` width="${coverPanel.width}" height="${coverPanel.height}"`:''}></figure>${navbar([[indexUrl,'旅の目次'],[episodeURL(rows[0]),'最初の話を読む']])}<h2>各話</h2><ol>${rows.map(e=>card(episodeURL(e),epLabel(e)+'「'+e.title+'」',e.summary)).join('')}</ol>`,
+ [{'@type':'CollectionPage',name,url,description:short(desc),image:images.map(i=>i.url),author,mainEntity:{'@type':'ItemList',itemListElement:rows.map((e,i)=>({'@type':'ListItem',position:i+1,url:episodeURL(e),name:epName(e)}))}},breadcrumb(bc)]);
+ for (let i=0;i<rows.length;i++) {
+  const e=rows[i], name=epName(e), url=episodeURL(e), desc=summaryFor(e,c), images=cover(e), next=rows[i+1], prev=rows[i-1];
+  const panels=e.panels.map((p,n)=>{
+   const lines=(subs.get(e.id)||[]).filter(d=>d.panel===n+1);
+   const cap=[p.locationLabel,p.caption,p.prop?.text].filter(Boolean).map(s=>`<p>${esc(s)}</p>`).join('')+
+     lines.map(d=>`<p><strong>${esc(d.speaker)}</strong><br><span lang="en">${esc(d.en)}</span><br>${esc(d.ja)}</p>`).join('');
+   return `<figure><img src="${esc(graphic(p))}" alt="${esc(p.alt)}"${p.width&&p.height?` width="${p.width}" height="${p.height}"`:''}${n>0?' loading="lazy"':''} decoding="async">${cap?`<figcaption>${cap}</figcaption>`:''}</figure>`;
+  }).join('');
+  const links=[[arcURL(c),c.name+'編の全話'],prev?[episodeURL(prev),'前の話']:null,next?[episodeURL(next),'次の話']:null];
+  const body=`<article class="road-static-reading"><header><p>${esc(c.name)}・${esc(epLabel(e))}</p><h1>${esc(e.title)}</h1><p>${esc(e.summary)}</p>${navbar(links)}</header><section aria-label="漫画">${panels}</section>${e.fictionNote?`<p>${esc(e.fictionNote)}</p>`:''}${navbar(links)}</article>`;
+  emit(url,name,desc,images,'article',body,[{'@type':'Article',headline:e.title,name,url,mainEntityOfPage:url,description:short(desc),image:images.map(i=>i.url),inLanguage:'ja',author,isPartOf:{'@type':'CreativeWorkSeries',name:nameFor(c),url:arcURL(c)},position:e.chapterNumber},breadcrumb([...bc,[epLabel(e)+'「'+e.title+'」',url]])]);
+ }
+}
+const registry={journeys:sorted.map(c=>c.id),episodes:Object.fromEntries([...byEpisode.values()].map(e=>[e.id,e.countryId]))};
+fs.mkdirSync(path.join(out,'data'),{recursive:true});
+fs.writeFileSync(path.join(out,'data/public-pages.mjs'),'// Generated by scripts/build-public-pages.mjs. Published routes only.\nexport const publicPages = '+JSON.stringify(registry)+';\n');
+const siteURLs=[base,...allPages.map(p=>p.url)];
+if(new Set(siteURLs).size!==siteURLs.length)throw Error('Duplicate canonical');
+const siteXML=`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n  <url><loc>${base}</loc></url>\n${allPages.map(p=>`  <url><loc>${esc(p.url)}</loc><image:image><image:loc>${esc(p.images.at(-1).url)}</image:loc></image:image></url>`).join('\n')}\n</urlset>\n`;
+fs.writeFileSync(path.join(out,'sitemap.xml'),siteXML);
+const manifest={home:base,journeyCount:sorted.length,episodeCount:byEpisode.size,pages:allPages, sitemapCount:siteURLs.length};
+if(flags.has('--report'))fs.writeFileSync(flags.get('--report'),JSON.stringify(manifest,null,2)+'\n');
+console.log(JSON.stringify({journeyCount:manifest.journeyCount,episodeCount:manifest.episodeCount,sitemapCount:manifest.sitemapCount}));

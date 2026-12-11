@@ -94,3 +94,16 @@ body{font-size:16px}
 .footer-logo{width:138px}
 @media(max-width:800px){.brand-logo{width:190px}}
 @media(max-width:590px){.footer-inner{grid-template-columns:minmax(0,112px) minmax(0,1fr);gap:16px}.footer-logo{width:112px}}
+
+/* Public URLs: static reading fallback and contextual sharing buttons. */
+.static-road-main{padding-block:clamp(2rem,6vw,5rem)}
+.static-road-main h1{margin:0 0 .5rem;line-height:1.35;font-size:clamp(1.75rem,5vw,3.15rem);overflow-wrap:anywhere}
+.static-road-main .road-static-reading{max-width:55rem;margin-inline:auto}
+.static-road-main figure{margin:1.75rem 0}.static-road-main figure img{display:block;max-width:100%;height:auto}
+.static-road-main figcaption{margin-top:.8rem}
+.static-road-main figcaption p{margin:.4rem 0}
+.static-road-main a{text-decoration:underline;text-underline-offset:.2em}
+.static-road-main li{margin:.75rem 0}.static-road-main nav{display:flex;gap:.7rem 1.3rem;flex-wrap:wrap}
+.road-arc-share{margin:0 0 1.1rem}.road-arc-share[hidden]{display:none}
+:is(.reader-jumps,.road-arc-share) [data-road-share]{min-height:44px;font-family:inherit}
+:is(.reader-jumps,.road-arc-share) .share-link-fallback{max-width:100%}

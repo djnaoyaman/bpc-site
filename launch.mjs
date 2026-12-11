@@ -1,4 +1,3 @@
-const share = document.getElementById('share-road-talk');
 const topLink = document.getElementById('back-to-top');
 const toast = document.getElementById('launch-message');
 let reset;
@@ -16,33 +15,33 @@ const announce = message => {
 topLink?.addEventListener('click', event => {
   event.preventDefault();
   const main = document.querySelector('main');
-  main.focus({preventScroll:true});
+  main?.focus({preventScroll:true});
   window.scrollTo({top:0, behavior:'instant'});
 });
-if (share) {
-  share.hidden = false;
-  share.addEventListener('click', async () => {
-    const url = new URL(location.href);
-    url.search = '';
-    if (url.hash.startsWith('#/')) url.hash = url.hash.split('?')[0];
-    else url.hash = '';
-    if (typeof navigator.share === 'function') {
-      try { await navigator.share({title: document.title, url: url.href}); return; }
-      catch (error) { if (error?.name === 'AbortError') return; }
-    }
-    try { await navigator.clipboard.writeText(url.href); announce('リンクをコピーしました。'); }
-    catch {
-      // Selectable fallback for browsers where copying is disabled.
-      const field = document.createElement('input');
-      field.className = 'share-link-fallback';
-      field.readOnly = true;
-      field.setAttribute('aria-label','共有するURL');
-      field.value = url.href;
-      const existing = share.parentNode.querySelector('.share-link-fallback');
-      if (existing) existing.replaceWith(field); else share.after(field);
-      field.focus();
-      field.select();
-      announce('表示したURLを選択してコピーしてください。');
-    }
-  });
-}
+document.getElementById('share-road-talk')?.removeAttribute('hidden');
+document.addEventListener('click', async event => {
+  const share = event.target.closest?.('button[data-road-share], #share-road-talk');
+  if (!share || share.disabled) return;
+  // Existing filtered hash links keep their essential parameters if no public page is available.
+  const fallback = new URL(location.href);
+  if (!fallback.hash.startsWith('#/')) fallback.hash = '';
+  const url = new URL(document.body.dataset.roadShareUrl || fallback.href, location.origin).href;
+  const title = document.body.dataset.roadShareTitle || document.title;
+  if (typeof navigator.share === 'function') {
+    try { await navigator.share({title, url}); return; }
+    catch (error) { if (error?.name === 'AbortError') return; }
+  }
+  try { await navigator.clipboard.writeText(url); announce('リンクをコピーしました。'); }
+  catch {
+    const field = document.createElement('input');
+    field.className = 'share-link-fallback';
+    field.readOnly = true;
+    field.setAttribute('aria-label','共有するURL');
+    field.value = url;
+    const existing = share.parentElement.querySelector('.share-link-fallback');
+    if (existing) existing.replaceWith(field); else share.after(field);
+    field.focus();
+    field.select();
+    announce('表示したURLを選択してコピーしてください。');
+  }
+});

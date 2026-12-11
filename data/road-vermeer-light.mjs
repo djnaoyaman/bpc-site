@@ -347,6 +347,135 @@ const v={
       "endCard": "図録に何を好きになれと言われたわけじゃない。目を向ける場所が、ひとつ増えた。",
       "endCardEn": "The book hadn’t told him what to like. It had given his eyes somewhere else to go.",
       "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
+    },
+    {
+      "id": "vermeer-04",
+      "number": 389,
+      "chapterNumber": 4,
+      "countryId": "vermeer-light",
+      "title": "戸口から先",
+      "titleEn": "What a Door Lets In",
+      "place": "オランダ・アムステルダム",
+      "placeEn": "Amsterdam, the Netherlands",
+      "dateEn": "Early January 2002",
+      "summary": "通りの戸口と、部屋を隔てる戸口。《小路》と《恋文》を並べて読むと、どこに立って見るかで絵の印象が変わる。",
+      "summaryEn": "One doorway opens onto a street; another opens into a room. Looking at two Vermeers, Ren starts to notice where the painter has placed him.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "caption": "レンはまず「ふつうの通り」と書いた。少し後ろから、もう一人の鑑賞者が同じ絵を見ている。",
+          "captionEn": "At first Ren writes “ordinary street.” A visitor beside him catches the same picture from a little farther back.",
+          "src": "./assets/noir-vermeer/vermeer-04-p01.webp",
+          "alt": "Ren looks down at his open notebook; a visitor is a step behind him.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "artwork-whole",
+          "caption": "煉瓦の壁が画面のほとんどを占める。右の開いた戸口には、小さな暗がりが一つ。",
+          "captionEn": "The brick wall almost fills the painting. At the right, the open door makes a small dark shape of its own.",
+          "src": "./assets/noir-vermeer/little-street-rijks-full.jpg",
+          "alt": "The Little Street by Johannes Vermeer, full image",
+          "width": 1500,
+          "height": 1837,
+          "artwork": {
+            "title": "The Little Street",
+            "titleJa": "小路",
+            "artist": "Johannes Vermeer",
+            "collection": "Rijksmuseum, Amsterdam",
+            "credit": "Johannes Vermeer · Rijksmuseum, Amsterdam · SK-A-2860",
+            "record": "https://id.rijksmuseum.nl/200108371",
+            "original": "https://iiif.micr.io/wcmnK/full/1500,/0/default.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The complete image, without cropping.",
+            "noteJa": "作品の全図。切り抜きなし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "図録を読んで、絵が工房を出て、誰かの家に掛かるところを初めて思い浮かべた。買った人が何を感じたかまでは、書いていない。",
+          "captionEn": "The catalogue makes him picture a painting leaving a studio and going into someone’s house. It doesn’t tell him what that person felt.",
+          "src": "./assets/noir-vermeer/vermeer-04-p03.webp",
+          "alt": "The visitor holds both hands apart as Ren pauses over his notebook.",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "layout": "artwork-whole",
+          "caption": "二枚目は、暗い戸口の先に明るい部屋が見える。手紙は小さい。その手前に、部屋一つぶんの距離がある。",
+          "captionEn": "In the second painting, a dark doorway frames a lit room. The letter is small; the distance between the two rooms seems large.",
+          "src": "./assets/noir-vermeer/love-letter-rijks-full.jpg",
+          "alt": "The Love Letter by Johannes Vermeer, full image",
+          "width": 1500,
+          "height": 1712,
+          "artwork": {
+            "title": "The Love Letter",
+            "titleJa": "恋文",
+            "artist": "Johannes Vermeer",
+            "collection": "Rijksmuseum, Amsterdam",
+            "credit": "Johannes Vermeer · Rijksmuseum, Amsterdam · SK-A-1595",
+            "record": "https://id.rijksmuseum.nl/200108370",
+            "original": "https://iiif.micr.io/DwMQy/full/1500,/0/default.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The complete image, without cropping.",
+            "noteJa": "作品の全図。切り抜きなし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "手紙を見てから、手前の暗いところへ目を戻す。あの暗さがあるせいで、招かれていない場所からのぞいている気がする。",
+          "captionEn": "He looks at the letter, then goes back to the part in shadow. The shadow is what makes him feel he’s looking from somewhere he wasn’t invited.",
+          "src": "./assets/noir-vermeer/vermeer-04-p05.webp",
+          "alt": "Ren stands farther back, looking left; the visitor is behind him.",
+          "width": 1536,
+          "height": 1024,
+          "detail": {
+            "src": "./assets/noir-vermeer/love-letter-rijks-detail-threshold.png",
+            "alt": "A dark door frame opens onto two figures and a lit tiled room in The Love Letter.",
+            "width": 870,
+            "height": 1090,
+            "artwork": {
+              "title": "The Love Letter",
+              "titleJa": "恋文",
+              "artist": "Johannes Vermeer",
+              "collection": "Rijksmuseum, Amsterdam",
+              "credit": "Johannes Vermeer · Rijksmuseum, Amsterdam · SK-A-1595",
+              "record": "https://id.rijksmuseum.nl/200108370",
+              "original": "https://iiif.micr.io/DwMQy/full/1500,/0/default.jpg",
+              "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "rightsText": "Public Domain Mark 1.0",
+              "kind": "detail",
+              "note": "Cropped from the credited whole image. No color changes.",
+              "noteJa": "全図の図版から切り出した細部です。色調変更なし。"
+            }
+          }
+        },
+        {
+          "layout": "wide",
+          "caption": "レンは余白に四角を二つ描いた。通りに面した戸口と、部屋を隔てる戸口。二つは違うものを見せてくれる。",
+          "captionEn": "In the margin, Ren draws two rectangles: a door at the street, and a door between rooms. Each one lets him see a different thing.",
+          "src": "./assets/noir-vermeer/vermeer-04-p06.webp",
+          "alt": "Ren draws two small rectangles for doorways in the margin.",
+          "width": 1536,
+          "height": 1024
+        }
+      ],
+      "endCard": "「ふつう」はそのまま消さず、横に「ここから見る」と書き足した。",
+      "endCardEn": "He leaves the word “ordinary” where he wrote it. He adds: “Look from here.”",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
     }
   ],
   "dialogue": [
@@ -528,6 +657,69 @@ const v={
       "speaker": "鑑賞者",
       "en": "I missed it the first time, too.",
       "ja": "私も最初は見落としていました。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L01",
+      "episodeId": "vermeer-04",
+      "panel": 1,
+      "speaker": "鑑賞者",
+      "en": "What made you stop here?",
+      "ja": "どこが気になって、ここで立ち止まっているんですか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L02",
+      "episodeId": "vermeer-04",
+      "panel": 1,
+      "speaker": "レン",
+      "en": "I’m not quite sure yet.",
+      "ja": "まだ、自分でもわからないです。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L03",
+      "episodeId": "vermeer-04",
+      "panel": 3,
+      "speaker": "鑑賞者",
+      "en": "Imagine seeing that every morning at home.",
+      "ja": "家で、毎朝これを見るとしたら？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L04",
+      "episodeId": "vermeer-04",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "I’d probably start with the woman in the doorway.",
+      "ja": "僕ならたぶん、戸口の女の人から見ます。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L05",
+      "episodeId": "vermeer-04",
+      "panel": 5,
+      "speaker": "レン",
+      "en": "It feels like I’m in the next room.",
+      "ja": "隣の部屋から見ているみたいです。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L06",
+      "episodeId": "vermeer-04",
+      "panel": 5,
+      "speaker": "鑑賞者",
+      "en": "Right. You haven’t been asked in.",
+      "ja": "そう。入っていいとは、誰も言っていない。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-04-L07",
+      "episodeId": "vermeer-04",
+      "panel": 6,
+      "speaker": "レン",
+      "en": "I’ll look at the doorway first next time.",
+      "ja": "次は、戸口から見てみます。",
       "audioAvailable": false
     }
   ]

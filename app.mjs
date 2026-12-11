@@ -1,7 +1,7 @@
 import {roadImage} from './lib/image-origin.mjs?v=1';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
-import {filmHome, bindFilmHome} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-archive1';
+import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1';
 import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
@@ -116,12 +116,13 @@ function phraseCard(phrase, index, withSource = false) {
 }
 
 function renderHome() {
-  document.title = 'Road Talk — あの街に、まだ話の続きがある。';
+  document.title = 'Road Talk | Conversations on the Road';
   const chapters = publishedCountries
     .map(country => ({country, opening: publishedEpisodes.find(ep => ep.countryId === country.id), count:publishedIn(country.id)}))
     .sort((a, b) => a.country.chapter - b.country.chapter);
   main.innerHTML = filmHome({chapters, first:firstEpisode, latest:latestEpisode,
-    latestCountry:countryFor(latestEpisode), artPreview:publishedEpisodes.find(episode => episode.id === 'we-03'),
+    latestCountry:countryFor(latestEpisode), artPreview:publishedEpisodes.find(episode => episode.id === 'we-08'),
+    friendPreview:publishedEpisodes.find(episode => episode.id === 'okinawa-01'),
     route:routeFor, indexUrl:id=>chapterUrl(id,'published'), journeyMap, separateFlag, escape,
     publishedSummary, sample:dialogueById.get('ren-menu')});
   bindFilmHome(main);
@@ -289,7 +290,7 @@ const artJourneyGroups = [
 ];
 
 function renderArtJourney() {
-  document.title = '美術を見る旅 | Road Talk';
+  document.title = '美術を見る旅：既刊5話の特集 | Road Talk';
   const groups = artJourneyGroups.map(group => {
     const cards = group.entries.map(([id, panel, location, description]) => {
       const episode = episodeById.get(id);
@@ -304,7 +305,7 @@ function renderArtJourney() {
     const arcLink = group.arc && publishedIn(group.arc) ? `<a class="text-link" href="${chapterUrl(group.arc, 'published')}">西欧編を全話見る</a>` : '';
     return `<section class="art-journey-group" aria-labelledby="art-journey-${group.id}"><header><span class="eyebrow">${escape(group.label)}</span><h2 id="art-journey-${group.id}">${escape(group.title)}</h2><p>${escape(group.description)}</p>${arcLink}</header><div class="art-journey-grid">${cards.join('')}</div></section>`;
   }).join('');
-  main.innerHTML = `<div class="wrap art-journey">${breadcrumb([{label: '場面を探す', href: '#/explore'}, {label: '美術を見る旅'}])}<header class="page-intro"><span class="eyebrow" lang="en">ART JOURNEYS</span><h1>美術を見る旅</h1><p>美術館や大聖堂、版画家のアトリエ、列車の向かいの席。絵や図版を前に立ち止まった話を、旅の順番を越えて集めました。</p></header>${groups || '<p>現在、この特集で紹介できる公開話はありません。</p>'}</div>`;
+  main.innerHTML = `<div class="wrap art-journey">${breadcrumb([{label: '場面を探す', href: '#/explore'}, {label: '美術を見る旅'}])}<header class="page-intro"><span class="eyebrow" lang="en">CROSS-SERIES COLLECTION</span><h1>美術を見る旅</h1><p>西欧・シベリア・パリの既刊から、美術に出会う5話を集めた特集です。「美術探究の旅編」の本編とは別に、各作品の元のページで読めます。</p><p><a class="text-link" href="#/?section=art">美術探究の旅編の紹介へ</a></p></header>${groups || '<p>現在、この特集で紹介できる公開話はありません。</p>'}</div>`;
 }
 
 function renderExplore(params) {
@@ -319,7 +320,7 @@ function renderExplore(params) {
   if (!Object.hasOwn(categoryLabels, exploreState.category)) exploreState.category = '';
   if (!['published', 'planned'].includes(exploreState.status)) exploreState.status = '';
   exploreLimit = 12;
-  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>公開中の漫画と、今後の舞台・エピソードの候補を掲載しています。</span><a class="text-link" href="#/world">世界の旅の舞台を見る</a><a class="text-link" href="#/art">美術を見る旅</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">公開中の漫画は、現在${publishedEpisodes.length}話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div id="chapter-film" data-arc-id="" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
+  main.innerHTML = `<div class="wrap"><header class="page-intro"><span class="eyebrow">FIND YOUR CONVERSATION</span><h1>どこで、誰と、話そう。</h1><p>旅の順番に読み進めても、今使いたい会話から入っても。国、相手、場面を選んで、あなたの旅に必要なひと言を探せます。</p><p class="route-scope"><span>公開中の漫画と、今後の舞台・エピソードの候補を掲載しています。</span><a class="text-link" href="#/world">世界の旅の舞台を見る</a><a class="text-link" href="#/art">美術を見る旅（既刊特集）</a></p></header><div class="explore-layout"><aside class="filters-panel" aria-labelledby="filter-title"><h2 id="filter-title">場面を絞り込む</h2><form id="explore-filters" role="search"><div class="filters-grid"><label class="filter-field filter-field-search"><span>キーワード</span><input name="query" type="search" value="${escape(exploreState.query)}" placeholder="カフェ、延泊、気になる相手…" autocomplete="off"></label><label class="filter-field"><span>旅する国</span><select name="countryId">${options(countries, exploreState.countryId, 'すべての国')}</select></label><label class="filter-field"><span>話す相手</span><select name="personId">${options(filters.people, exploreState.personId, 'すべての相手')}</select></label><label class="filter-field"><span>会話の場面</span><select name="situationId">${options(filters.situations, exploreState.situationId, 'すべての場面')}</select></label><label class="filter-field"><span>会話の目的</span><select name="category">${options(Object.entries(categoryLabels).map(([id,label]) => ({id,label})), exploreState.category, 'すべての目的')}</select></label><label class="filter-field"><span>公開状況</span><select name="status">${options([{id: 'published', label: '公開中の漫画'}, {id: 'planned', label: '制作予定の話'}], exploreState.status, '公開中と制作予定')}</select></label></div><div class="filters-foot"><button class="filters-reset" type="reset">条件をクリア</button><p class="filter-description">公開中の漫画は、現在${publishedEpisodes.length}話です。</p></div></form></aside><section aria-labelledby="episode-results-title"><div class="chapter-summary" id="chapter-summary" hidden></div><div id="chapter-film" data-arc-id="" hidden></div><div class="results-heading"><h2 id="episode-results-title" aria-live="polite"></h2><p id="episode-results-count"></p></div><div id="episode-results" class="episode-list"></div><button type="button" id="load-more-episodes" class="button button-outline load-more">もっと見る</button></section></div></div>`;
   updateExploreResults();
 }
 
@@ -504,6 +505,14 @@ function renderRoute({focus = false} = {}) {
   if (focus) {
     main.focus({preventScroll: true});
     window.scrollTo({top: 0, behavior: 'instant'});
+  }
+  if (!parts.length && params.has('section')) {
+    const id=homeSectionId(params.get('section'));
+    const target=id && document.getElementById(id);
+    if(target){
+      target.focus({preventScroll:true});
+      target.scrollIntoView({block:'start',behavior:'instant'});
+    }
   }
 }
 

@@ -46,5 +46,11 @@
     "alt": "ワイナピチュの峰の手前に、石垣で区切られたマチュピチュの段々畑が広がる。",
     "source_image": "https://djnaoyaman.github.io/bpc-images/assets/noir-peru-goodbye-2002/peru-goodbye-2002-01-01.webp",
     "source_episode": "peru-goodbye-2002-01"
+  },
+  "budapest-kiraly-2003": {
+    "url": "https://djnaoyaman.github.io/bpc-images/assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-cover.jpg",
+    "alt": "丸天井から光が差す八角の湯船。手前の石に畳んだ白布と木札の鍵。",
+    "w": 1536,
+    "h": 1024
   }
 }

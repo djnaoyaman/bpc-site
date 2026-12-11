@@ -1,14 +1,14 @@
 import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=1';
-import {publicPages} from './data/public-pages.mjs';
+import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1';
 import {roadImage} from './lib/image-origin.mjs?v=1';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
 import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1-mina-publication1';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211-clarity2-20261211-budapest2003-v1';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211-clarity2-20261211-budapest2003-v1-adachi-one-plate-v1';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short-es332short-okinawa-goldfish1-siberia12-v1-mediahosts1-paris2013-01-peru2002-v1-budapest2003-v1';
+import {chapterFlags, journeyMap, setJourneyRegion, separateFlag} from './lib/journey-map.mjs?v=film-gate-v1-au291298-tw299306-uz307314-neva315322-flags-tw-uz-ru-oman323330-fr331short-es332short-okinawa-goldfish1-siberia12-v1-mediahosts1-paris2013-01-peru2002-v1-budapest2003-v1-adachi-one-plate-v1';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -28,7 +28,7 @@ const publishedIn = id => publishedEpisodes.filter(ep => ep.countryId === id).le
 const completeArcs = new Set(countries.filter(country => totalIn(country.id) > 0 && publishedIn(country.id) === totalIn(country.id)).map(country => country.id));
 const publishedCountries = countries.filter(country => publishedIn(country.id));
 const publishedSummary = `全${publishedCountries.length}編・${publishedEpisodes.length}話公開中`;
-const arcFilms = Object.freeze({'budapest-kiraly-2003': {episodes:8,file:'budapest-kiraly-2003-full.mp4',length:'3分39秒'}, 'peru-goodbye-2002': {episodes: 8,file: 'peru-goodbye-2002-full.mp4',length: "3分38秒"}, 'paris-arc-2013': {episodes: 12, file: 'paris-arc-2013-full.mp4', length: "5分00秒"}, siberia: {episodes: 12, file: 'siberia-full.mp4', length: '5分29秒'}, sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
+const arcFilms = Object.freeze({'adachi-one-plate': {episodes:1,file:'adachi-one-plate-full.mp4',length:'2分15秒',localLanguage:'ja'}, 'budapest-kiraly-2003': {episodes:8,file:'budapest-kiraly-2003-full.mp4',length:'3分39秒'}, 'peru-goodbye-2002': {episodes: 8,file: 'peru-goodbye-2002-full.mp4',length: "3分38秒"}, 'paris-arc-2013': {episodes: 12, file: 'paris-arc-2013-full.mp4', length: "5分00秒"}, siberia: {episodes: 12, file: 'siberia-full.mp4', length: '5分29秒'}, sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
 const knownEpisode = ep => ep?.status === 'published' && Object.hasOwn(publicPages.episodes, ep.id) && publicPages.episodes[ep.id] === ep.countryId;
 const knownArc = id => publicPages.journeys.includes(id) && publishedIn(id) > 0;
 const chapterUrl = (id, status = '') => knownArc(id) && (!status || status === 'published') ? arcPath(id) 
@@ -137,7 +137,8 @@ function renderHome() {
 const episodeLines = id => dialogue.filter(line => line.episodeId === id);
 function renderSequenceButton(episode, lines = episodeLines(episode.id)) {
   if (episode.audioAvailable === false || !lines.some(line => line.audioAvailable !== false)) return '';
-  const label = lines.some(line => line.audioAvailable === false) ? '収録済みの英語を一括再生' : '英語を一括再生';
+  const lang = episode.localLanguage === 'ja' ? '日本語音声' : '英語';
+  const label = (lines.some(line => line.audioAvailable === false) ? '収録済みの' : '') + lang + 'を一括再生';
   return `<button type="button" class="switch-button" data-play-episode data-rest-label="${label}" aria-pressed="false" aria-label="${label}"><span data-sequence-label>${label}</span></button>`;
 }
 
@@ -175,11 +176,33 @@ function panelScript(episode, panel, number, animateCaption = false) {
   return `<figcaption class="transcript">${locationLabel}${caption}${captionEn}${narrated}${prop}${items.map(line => `<div class="dialogue-line${line.speaker === 'レン' ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="en">${escape(line.en)}</p>${line.audioAvailable === false ? '' : `<button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.en)}を聞く">${icon('audio')}</button>`}<p class="dialogue-translation"${showTranslation ? '' : ' hidden'}>${escape(line.ja)}</p></div>${line.stage ? `<p class="dialogue-stage">${escape(line.stage)}</p>` : ''}</div>`).join('')}</figcaption>`;
 }
 
+function renderJapaneseShort(episode) {
+  const country=countryFor(episode), lines=episodeLines(episode.id);
+  const groups=[]; let group;
+  episode.panels.forEach((panel,i)=>{
+    if(panel.actTitle) groups.push(group={title:panel.actTitle,items:[]});
+    group.items.push([panel,i]);
+  });
+  const dialogueLine=line=>`<div class="dialogue-line${line.speaker === 'レン' ? ' is-ren' : ''}"><div class="dialogue-speaker">${escape(line.speaker)}</div><div class="dialogue-bubble"><p lang="ja">${escape(line.ja)}</p>${line.audioAvailable === false ? '' : `<button type="button" class="dialogue-sound" data-speak-line="${escape(line.id)}" aria-label="${escape(line.speaker+'：'+line.ja)}を聞く">${icon('audio')}</button>`}</div></div>`;
+  const figure=(panel,i)=>{
+    const rows=lines.filter(l=>l.panel===i+1);
+    const caption=panel.caption?`<p class="transcript-note" data-typewritten-caption>${escape(panel.caption)}</p>`:'';
+    return `<figure class="comic-panel" data-panel-layout="wide">${panelArt(episode,panel,i)}${rows.length||caption?`<figcaption class="transcript">${caption}${rows.map(dialogueLine).join('')}</figcaption>`:''}</figure>`;
+  };
+  const film=arcFilms[country.id];
+  main.innerHTML=`<div class="wrap" lang="ja"><header class="reader-heading">${breadcrumb([{label:'旅の目次',href:journeyIndexPath()},{label:'番外編・読み切り'}])}<div class="reader-topline"><span class="badge">番外編・読み切り</span><span>${escape(country.name)}</span></div><h1>${titleMarkup(episode.title)}</h1><p class="reader-description">${escape(episode.summary)}</p><p class="transcript-note">${escape(episode.fictionNote)}</p><div class="reader-jumps"><button type="button" data-jump="comic">漫画を読む</button><button type="button" class="switch-button" data-road-share>この話を共有</button>${film?`<a class="text-link" href="https://djnaoyaman.github.io/bpc-media/watch/adachi-one-plate.html">全四幕を動画で見る</a>`:''}</div></header>
+  <section id="comic" aria-labelledby="comic-title"><h2 id="comic-title" class="section-label"><span>01</span> 漫画を読む</h2><div class="comic-controls">${renderSequenceButton(episode)}<button type="button" class="switch-button" data-caption-reveal>地の文を全文表示</button></div>
+  ${groups.map(({title,items},i)=>`<section class="short-act" aria-labelledby="adachi-act-${i+1}"><h3 id="adachi-act-${i+1}" class="section-label">${escape(title)}</h3><div class="comic-panels comic-scripted comic-portraits comic-noir">${items.map(([p,j])=>figure(p,j)).join('')}</div></section>`).join('')}
+  <p class="comic-afterword">${escape(episode.endCard)}</p></section>
+  <nav class="reading-next" aria-label="読み終えたら"><a class="text-link" href="${journeyIndexPath()}">旅の目次へ</a><button type="button" class="button button-gold read-button" data-read-episode="${escape(episode.id)}" aria-pressed="false">この話を読み終えた</button></nav></div>`;
+}
+
 function renderReader(id) {
   const episode = episodeById.get(id);
   if (!episode) return renderNotFound();
   if (episode.status !== 'published') return renderPlan(id);
   currentEpisode = episode;
+  if (episode.localLanguage === "ja") return renderJapaneseShort(episode);
   const withoutDialogue = ["uz","neva","oman"].includes(episode.countryId) && !dialogue.some(line => line.episodeId === id);
   const hasCaptions = episode.panels.some(panel => Boolean(panel.caption));
   const country = countryFor(episode);
@@ -217,7 +240,7 @@ function updateArcFilm(country) {
   const url = new URL(`../bpc-media/arc-films/${film.file}`, import.meta.url).href + (id === "tw" ? "?v=tw-language-r2" : id === "oman" ? "?v=oman-language1" : id === "uz" ? "?v=uz-language-r2" : id === "neva" ? "?v=neva-language-r2" : id === "okinawa" ? "?v=okinawa-yuki-intro1" : id === "siberia" ? "?v=2026-winter-corridor1" : "");
   const label = `${country.name}編「${country.title}」の全話動画`;
   const releasedBeforeEdit = ['tw', 'uz', 'neva', 'oman'].includes(id);
-  slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">全${film.episodes}話・日英字幕</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、英語音声と日英字幕で見られます。</p>${releasedBeforeEdit ? '<p class="transcript-note">通し動画は改稿前の版です。追加した台詞と地の文は、漫画の各話で読めます。</p>' : ''}<p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
+  slot.innerHTML = `<details class="vn-episode-film arc-film" data-arc-film-url="${escape(url)}" data-arc-film-label="${escape(label)}"><summary>この編を最初から見る<span class="vn-episode-film-meta">${film.localLanguage === "ja" ? "四幕・日本語字幕" : "全"+film.episodes+"話・日英字幕"}</span></summary><div class="vn-episode-film-body"><button type="button" class="button button-outline" data-play-arc-film>動画を再生する</button><p>${escape(film.length)}。漫画のコマを順に、${film.localLanguage === "ja" ? "日本語音声と日本語字幕" : "英語音声と日英字幕"}で見られます。</p>${releasedBeforeEdit ? '<p class="transcript-note">通し動画は改稿前の版です。追加した台詞と地の文は、漫画の各話で読めます。</p>' : ''}<p role="status" data-arc-film-status hidden></p><div data-arc-film-video></div></div></details>`;
 }
 
 async function playArcFilm(button) {
@@ -555,13 +578,14 @@ function setSequenceActive(playing) {
   sequenceActive = playing;
   main.querySelectorAll('[data-play-episode]').forEach(button => {
     button.setAttribute('aria-pressed', String(playing));
-    button.setAttribute('aria-label', playing ? '英語の一括再生を停止' : button.dataset.restLabel);
+    button.setAttribute('aria-label', playing ? '音声の一括再生を停止' : button.dataset.restLabel);
     button.querySelector('[data-sequence-label]').textContent = playing ? '一括再生を停止' : button.dataset.restLabel;
   });
 }
 
 // Single lines and full episodes use the same fixed cast recordings.
 function recordingUrl(speaker, lineId) {
+  if (/^adachi-one-plate-\d{2}-L\d{2}$/.test(lineId)) return new URL(`./assets/voice-adachi-one-plate/${lineId}.mp3?v=adachi-one-plate-v1`,import.meta.url);
   if (/^budapest-kiraly-2003-\d{2}-line-\d{2}$/.test(lineId)) return new URL(`./assets/voice-budapest-kiraly-2003/${lineId}.mp3?v=budapest2003-v1`,import.meta.url);
   if (/^peru-goodbye-2002-\d{2}-line-\d{2}$/.test(lineId)) return new URL(`./assets/voice-peru-goodbye-2002/${lineId}.mp3?v=peru2002-v1`,import.meta.url);
   if (/^paris-arc-2013-\d{2}-line-\d{2}$/.test(lineId)) return new URL(`./assets/voice-paris-arc-2013/${lineId}.mp3?v=paris2013-01`,import.meta.url);
@@ -640,7 +664,8 @@ function toggleEpisodePlayback() {
     if (token !== speechToken) return;
     if (index >= lines.length) {
       cancelSpeech();
-      announce(lines.length !== all.length ? '収録済みの英語を再生しました。' : 'この話の英語台詞をすべて再生しました。', 3500);
+      const lang=currentEpisode.localLanguage === 'ja' ? '日本語' : '英語';
+      announce(lines.length !== all.length ? '収録済みの'+lang+'を再生しました。' : 'この話の'+lang+'の台詞をすべて再生しました。', 3500);
       return;
     }
     const line = lines[index];

@@ -1,3 +1,4 @@
+import {adachiEpisodes,adachiDialogue} from './road-adachi-one-plate.mjs?v=adachi-one-plate-v1';
 import {budapestEpisodes,budapestDialogue,budapestPhrases} from './road-budapest-kiraly-2003.mjs?v=budapest2003-v1';
 import {peruEpisodes,peruDialogue,peruPhrases} from './road-peru-goodbye-2002.mjs?v=peru2002-v1-pose2';
 import {parisEpisodes,parisDialogue,parisPhrases} from './road-paris-arc-2013.mjs?v=paris2013-01-pose2';
@@ -97,7 +98,8 @@ export const countries = [
   {"id": "siberia", "name": "シベリア鉄道", "chapter": 33, "title": "斜めに見る", "places": ["ウラジオストク", "シベリア鉄道", "モスクワ"], "mood": "窓の外は流れていく。正午の弁当を待つあいだ、レンは人の手帳をのぞき、初めての美術に出会う。", "color": "#544940"},
   {"id":"paris-arc-2013","name":"パリ・凱旋門賞","title":"馬の帽子を持って","chapter":34,"places":["パリ","ロンシャン競馬場","凱旋門"],"mood":"オルフェーヴルをこの目で見ようと、レンと洋一は馬の帽子を持ってパリへ。2013年の実話をもとにした全12話。","color":"#61443a"},
   {"id":"peru-goodbye-2002","name":"ペルー・マチュピチュ","title":"また、さよなら","chapter":35,"places":["マチュ・ピチュ","アグアス・カリエンテス"],"mood":"2002年。マチュ・ピチュから下るバスの窓に、一人の少年が何度も現れる。見えていたのは、手を振るときだけだった。","palette":"andes"},
-  {"id":"budapest-kiraly-2003","name":"ハンガリー・ブダペスト","title":"白布一枚","chapter":36,"places":["フェー通り","キラーイ温泉"],"mood":"2003年の冬。受付で渡されたのは、木札の鍵と白い布。レンの目が湯気に慣れるにつれ、初めて来た浴場の輪郭が見えてくる。","palette":"noir","coverArt":{"src":"./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-cover.webp","alt":"丸天井から光が差す八角の湯船。手前の石に畳んだ白布と木札の鍵。","width":1536,"height":1024}}
+  {"id":"budapest-kiraly-2003","name":"ハンガリー・ブダペスト","title":"白布一枚","chapter":36,"places":["フェー通り","キラーイ温泉"],"mood":"2003年の冬。受付で渡されたのは、木札の鍵と白い布。レンの目が湯気に慣れるにつれ、初めて来た浴場の輪郭が見えてくる。","palette":"noir","coverArt":{"src":"./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-cover.webp","alt":"丸天井から光が差す八角の湯船。手前の石に畳んだ白布と木札の鍵。","width":1536,"height":1024}},
+  {"id": "adachi-one-plate", "name": "東京・足立区", "chapter": 37, "title": "10年越しの「一人一皿」", "oneShot": true, "places": ["足立区"], "mood": "夕暮れの定食屋で、幼い兄妹が500円玉を一枚置いた。十年後、同じカウンターにもう一枚の硬貨が置かれる。", "color": "#795339", "coverArt": {"src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-01.webp", "alt": "足立区の住宅街。灯りのついた定食屋の前で、ひなが兄の顔を見る。レンが先に暖簾をくぐる。", "width": 1280, "height": 854, "layout": "wide", "actTitle": "第一幕　500円の定食"}}
 ];
 
 export const filters = {
@@ -141,7 +143,7 @@ export const dialogue = [
   ['ren-card','レン','Can I pay by card?','カードで支払えますか。','pay-card'],
   ['maya-card','マヤ','Yes. Tap your card here.','はい。こちらにカードをタッチしてください。',null,'決済端末を示す。'],
   ['ren-thanks','レン','Thank you.','ありがとうございます。']
-].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue, twDialogue, uzDialogue, nevaDialogue, omanDialogue, frDialogue, esDialogue, okDialogue, siberiaDialogue, parisDialogue, peruDialogue, budapestDialogue);
+].map(([id,speaker,en,ja,phraseId,stage],i) => ({id,episodeId:'sg-01',panel:[2,2,3,3,5,5,6,7,7,7,7,7,7,7][i],speaker,en,ja,...(phraseId ? {phraseId} : {}),...(stage ? {stage} : {})})).concat(sg02Dialogue, sg03Dialogue, sg04Dialogue, sg05Dialogue, sg06Dialogue, finaleDialogue, thailandDialogue, cambodiaDialogue, indiaDialogue, indiaNextDialogue, vietnamDialogue, nepalDialogue, turkeyDialogue, moroccoDialogue, egyptDialogue, mxDialogue, peDialogue, boDialogue, weDialogue, eeDialogue, usDialogue, snDialogue, keDialogue, zfDialogue, zaDialogue, mgDialogue, brDialogue, arDialogue, clDialogue, nzDialogue, auDialogue, twDialogue, uzDialogue, nevaDialogue, omanDialogue, frDialogue, esDialogue, okDialogue, siberiaDialogue, parisDialogue, peruDialogue, budapestDialogue, adachiDialogue);
 
 export const characters = [
   {id:'ren',name:'渡瀬レン／夜渡り',role:'主人公・日本人の一人旅',description:'32歳。修理工房を営む。英語は得意だったはずが、旅先では聞き返してばかり。人に頼る強さを覚えていく。'},
@@ -1415,7 +1417,7 @@ const panelAlts = [
 ];
 
 let seriesNumber = 0;
-export const episodes = countries.filter(country => country.id !== "au" && country.id !== "tw" && country.id !== "uz" && country.id !== "neva" && country.id !== "oman" && country.id !== "fr" && country.id !== "es" && country.id !== "okinawa" && country.id !== "siberia" && country.id !== "paris-arc-2013" && country.id !== "peru-goodbye-2002" && country.id !== "budapest-kiraly-2003").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
+export const episodes = countries.filter(country => country.id !== "au" && country.id !== "tw" && country.id !== "uz" && country.id !== "neva" && country.id !== "oman" && country.id !== "fr" && country.id !== "es" && country.id !== "okinawa" && country.id !== "siberia" && country.id !== "paris-arc-2013" && country.id !== "peru-goodbye-2002" && country.id !== "budapest-kiraly-2003" && country.id !== "adachi-one-plate").flatMap(country => chapterPlans[country.id].map(([goalId,title,place,summary,travelerMoment],index) => {
   const id = `${country.id}-${String(index + 1).padStart(2,'0')}`;
   return {
     id, number:++seriesNumber, chapterNumber:index + 1, countryId:country.id,
@@ -1476,7 +1478,7 @@ export const episodes = countries.filter(country => country.id !== "au" && count
     ...(cl[id]?.episode || {}),
     ...(nz[id]?.episode || {})
   };
-})).concat(Object.values(au).map(({episode}) => episode), twEpisodes, uzEpisodes, nevaEpisodes, omanEpisodes, frEpisodes, esEpisodes, okEpisodes, siberiaEpisodes, parisEpisodes, peruEpisodes, budapestEpisodes).map(episode => {
+})).concat(Object.values(au).map(({episode}) => episode), twEpisodes, uzEpisodes, nevaEpisodes, omanEpisodes, frEpisodes, esEpisodes, okEpisodes, siberiaEpisodes, parisEpisodes, peruEpisodes, budapestEpisodes, adachiEpisodes).map(episode => {
   const art = noirArt[episode.id];
   if (episode.status !== 'published' || !art) return episode;
   if (art.length !== episode.panels.length) throw new Error('Noir art count: ' + episode.id);

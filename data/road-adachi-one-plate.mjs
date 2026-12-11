@@ -1,4 +1,4 @@
-// One Japanese-language fiction short; narration and end card are not dialogue.
+// Bilingual fiction short. The preserved recorded dialogue is Japanese.
 export const adachiEpisodes=[
   {
     "id": "adachi-one-plate-01",
@@ -29,7 +29,8 @@ export const adachiEpisodes=[
         "width": 1280,
         "height": 854,
         "layout": "wide",
-        "actTitle": "第一幕　500円の定食"
+        "actTitle": "第一幕　500円の定食",
+        "actTitleEn": "Act I. A 500-Yen Meal"
       },
       {
         "src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-02.webp",
@@ -65,7 +66,8 @@ export const adachiEpisodes=[
         "width": 1280,
         "height": 854,
         "layout": "wide",
-        "actTitle": "第二幕　腹が減ったら"
+        "actTitle": "第二幕　腹が減ったら",
+        "actTitleEn": "Act II. When You’re Hungry"
       },
       {
         "src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-07.webp",
@@ -94,7 +96,8 @@ export const adachiEpisodes=[
         "width": 1280,
         "height": 854,
         "layout": "wide",
-        "caption": "父が入院していた半年、腹が減ると、ふたりであの暖簾をくぐった。父が退院して、引っ越した。大将には言えなかった。"
+        "caption": "父が入院していた半年、腹が減ると、ふたりであの暖簾をくぐった。父が退院して、引っ越した。大将には言えなかった。",
+        "captionEn": "Dad spent six months in the hospital. Whenever we got hungry, the two of us went back to that diner. When Dad got out, we moved away. I never got to tell the owner."
       },
       {
         "src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-11.webp",
@@ -102,7 +105,8 @@ export const adachiEpisodes=[
         "width": 1280,
         "height": 854,
         "layout": "wide",
-        "actTitle": "第三幕　十年後の500円"
+        "actTitle": "第三幕　十年後の500円",
+        "actTitleEn": "Act III. The 500 Yen, Ten Years Later"
       },
       {
         "src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-12.webp",
@@ -138,7 +142,8 @@ export const adachiEpisodes=[
         "width": 1280,
         "height": 854,
         "layout": "wide",
-        "actTitle": "第四幕　一人一皿"
+        "actTitle": "第四幕　一人一皿",
+        "actTitleEn": "Act IV. One Plate Each"
       },
       {
         "src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-17.webp",
@@ -169,7 +174,11 @@ export const adachiEpisodes=[
         "layout": "wide"
       }
     ],
-    "endCard": "恩は、形を変えて返ってくる。"
+    "endCard": "恩は、形を変えて返ってくる。",
+    "titleEn": "One Plate Each: Ten Years Later",
+    "summaryEn": "At dusk, a boy and his little sister put a single 500-yen coin on a diner counter. Ten years later, another coin lands on the same counter.",
+    "fictionNoteEn": "A fictional story about Ren’s childhood, set in Adachi, Tokyo.",
+    "endCardEn": "Kindness comes back in a different form."
   }
 ];
 export const adachiDialogue=[
@@ -179,7 +188,8 @@ export const adachiDialogue=[
     "panel": 2,
     "speaker": "レン",
     "ja": "すみません。500円しかないんですけど、唐揚げ定食を一つ。二人で食べます",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Excuse me. I only have 500 yen. Could we get one fried chicken meal? We’ll share it."
   },
   {
     "id": "adachi-one-plate-03-L01",
@@ -187,7 +197,8 @@ export const adachiDialogue=[
     "panel": 3,
     "speaker": "大将",
     "ja": "二人で一つ？　うちは一人一皿って決まりだ",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "One for both of you? The rule here is one plate each."
   },
   {
     "id": "adachi-one-plate-03-L02",
@@ -195,7 +206,8 @@ export const adachiDialogue=[
     "panel": 3,
     "speaker": "ひな",
     "ja": "でも、500円しか……",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "But we only have 500 yen…"
   },
   {
     "id": "adachi-one-plate-03-L03",
@@ -203,7 +215,8 @@ export const adachiDialogue=[
     "panel": 3,
     "speaker": "大将",
     "ja": "親はどうした",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Where are your parents?"
   },
   {
     "id": "adachi-one-plate-03-L04",
@@ -211,7 +224,8 @@ export const adachiDialogue=[
     "panel": 3,
     "speaker": "レン",
     "ja": "父さん、入院してて。退院したら、ちゃんと払いに来ます",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Dad’s in the hospital. I’ll come back and pay you when he gets out. I promise."
   },
   {
     "id": "adachi-one-plate-04-L01",
@@ -219,7 +233,8 @@ export const adachiDialogue=[
     "panel": 4,
     "speaker": "大将",
     "ja": "払うなら食ってからにしろ。名前は？",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Eat first. You can pay me later. What’s your name?"
   },
   {
     "id": "adachi-one-plate-04-L02",
@@ -227,7 +242,8 @@ export const adachiDialogue=[
     "panel": 4,
     "speaker": "レン",
     "ja": "レンです。妹は、ひな",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "I’m Ren. This is my sister, Hina."
   },
   {
     "id": "adachi-one-plate-05-L01",
@@ -235,7 +251,8 @@ export const adachiDialogue=[
     "panel": 5,
     "speaker": "大将",
     "ja": "ほら、冷めるぞ",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Go on. It’s getting cold."
   },
   {
     "id": "adachi-one-plate-07-L01",
@@ -243,7 +260,8 @@ export const adachiDialogue=[
     "panel": 7,
     "speaker": "レン",
     "ja": "ごちそうさまでした。……ここで働かせてください",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Thank you for the meal. Could I work here?"
   },
   {
     "id": "adachi-one-plate-07-L02",
@@ -251,7 +269,8 @@ export const adachiDialogue=[
     "panel": 7,
     "speaker": "大将",
     "ja": "ガキは雇わねえ",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "I don’t hire kids."
   },
   {
     "id": "adachi-one-plate-08-L01",
@@ -259,7 +278,8 @@ export const adachiDialogue=[
     "panel": 8,
     "speaker": "大将",
     "ja": "腹が減ったら、また飯は食いに来い",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "But if you’re hungry, come back for a meal."
   },
   {
     "id": "adachi-one-plate-12-L01",
@@ -267,7 +287,8 @@ export const adachiDialogue=[
     "panel": 12,
     "speaker": "レン",
     "ja": "大将。十年前の500円です。払いに来るって言ったんで",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Sir. Here’s the 500 yen I owed you ten years ago. I said I’d come back and pay."
   },
   {
     "id": "adachi-one-plate-12-L02",
@@ -275,7 +296,8 @@ export const adachiDialogue=[
     "panel": 12,
     "speaker": "大将",
     "ja": "お前……あのときの。今さらなんだ",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "You’re… you’re that kid. Why now?"
   },
   {
     "id": "adachi-one-plate-13-L01",
@@ -283,7 +305,8 @@ export const adachiDialogue=[
     "panel": 13,
     "speaker": "レン",
     "ja": "退院してすぐ田舎に引っ越したんです。親父、今は元気ですよ。あの半年、腹いっぱい温かい飯を食えたの、ここだけでした",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "We moved out to the country as soon as Dad got out of the hospital. He’s doing fine now. For those six months, this was the only place we got a hot meal that filled us up."
   },
   {
     "id": "adachi-one-plate-14-L01",
@@ -291,7 +314,8 @@ export const adachiDialogue=[
     "panel": 14,
     "speaker": "レン",
     "ja": "大将。今日だけ、厨房に入らせてもらえませんか",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Sir, could I help out in the kitchen? Just for today."
   },
   {
     "id": "adachi-one-plate-14-L02",
@@ -299,7 +323,8 @@ export const adachiDialogue=[
     "panel": 14,
     "speaker": "大将",
     "ja": "厨房は貸し物じゃねえ。……右で持つと、鍋が重くてな",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "I don’t lend out my kitchen. It’s just… my right hand can’t handle the pan like it used to."
   },
   {
     "id": "adachi-one-plate-15-L01",
@@ -307,7 +332,8 @@ export const adachiDialogue=[
     "panel": 15,
     "speaker": "大将",
     "ja": "……流しの横に、前掛けがある",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "…There’s an apron by the sink."
   },
   {
     "id": "adachi-one-plate-15-L02",
@@ -315,7 +341,8 @@ export const adachiDialogue=[
     "panel": 15,
     "speaker": "レン",
     "ja": "手、洗ってきます",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "I’ll go wash my hands."
   },
   {
     "id": "adachi-one-plate-17-L01",
@@ -323,7 +350,8 @@ export const adachiDialogue=[
     "panel": 17,
     "speaker": "ひな",
     "ja": "大将、お久しぶりです。私も一緒に、いただきます",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "It’s been a long time! Mind if I eat with you?"
   },
   {
     "id": "adachi-one-plate-18-L01",
@@ -331,7 +359,8 @@ export const adachiDialogue=[
     "panel": 18,
     "speaker": "大将",
     "ja": "おい、一つだけじゃねえのか？",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Hey, isn’t one enough?"
   },
   {
     "id": "adachi-one-plate-18-L02",
@@ -339,7 +368,8 @@ export const adachiDialogue=[
     "panel": 18,
     "speaker": "レン",
     "ja": "この店の決まりなんでしょ。一人一皿って",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "That’s the rule here, right? One plate each."
   },
   {
     "id": "adachi-one-plate-19-L01",
@@ -347,7 +377,8 @@ export const adachiDialogue=[
     "panel": 19,
     "speaker": "大将",
     "ja": "……来週も来るのか？",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "…You coming back next week?"
   },
   {
     "id": "adachi-one-plate-19-L02",
@@ -355,7 +386,8 @@ export const adachiDialogue=[
     "panel": 19,
     "speaker": "レン",
     "ja": "手が治るまで、毎週来ます。治ったら、金曜だけ",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "Every week till your hand gets better. After that, just Fridays."
   },
   {
     "id": "adachi-one-plate-19-L03",
@@ -363,7 +395,8 @@ export const adachiDialogue=[
     "panel": 19,
     "speaker": "大将",
     "ja": "給料は出せねえぞ",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "I can’t pay you."
   },
   {
     "id": "adachi-one-plate-19-L04",
@@ -371,7 +404,8 @@ export const adachiDialogue=[
     "panel": 19,
     "speaker": "レン",
     "ja": "十年前に、もうもらってますから",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "You already did. Ten years ago."
   },
   {
     "id": "adachi-one-plate-20-L01",
@@ -379,6 +413,7 @@ export const adachiDialogue=[
     "panel": 20,
     "speaker": "大将",
     "ja": "……うまいな",
-    "audioAvailable": true
+    "audioAvailable": true,
+    "en": "…That’s good."
   }
 ];

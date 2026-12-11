@@ -16,10 +16,11 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "二〇〇三年の冬、ブダペスト。ドナウのほうから吹いてくる風は、乾いた鉄と、石炭のような匂いがした。私は紙の地図を裏返した。探していた温泉は、さっきから目の前にあった。",
-        "captionEn": "Budapest, the winter of 2003. The wind off the Danube smelled of dry iron and something like coal. I turned my paper map over. The baths I’d been looking for had been right in front of me.",
         "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-01-narration-en.mp3",
-        "locationLabel": "2003年冬｜ブダペスト、キラーイ温泉"
+        "locationLabel": "2003年冬｜ブダペスト、キラーイ温泉",
+        "narrationRecordingText": "Budapest, the winter of 2003. The wind off the Danube smelled of dry iron and something like coal. I turned my paper map over. The baths I’d been looking for had been right in front of me.",
+        "caption": "二〇〇三年の冬、ブダペスト。ドナウの風には、乾いた鉄と石炭のような匂いがした。",
+        "captionEn": "Budapest, winter 2003. The wind off the Danube smelled of dry iron and something like coal."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-01-p02.webp",
@@ -33,7 +34,9 @@ export const budapestEpisodes = [
         "alt": "風の中で、レンが紙の地図を折り返す。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "紙の地図を裏返した。探していた温泉は、さっきから目の前にあった。",
+        "captionEn": "I turned my paper map over. The bathhouse I’d been looking for had been right in front of me."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-01-p04.webp",
@@ -54,7 +57,9 @@ export const budapestEpisodes = [
         "alt": "レンの手が、重い木の扉の取っ手にかかる。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "フェー通りの、煤けた壁に埋もれるような重い扉を押した。",
+        "captionEn": "On Fő Street, I pushed open a heavy door that almost disappeared into the soot-dark wall."
       }
     ],
     "summary": "冬のフェー通り。レンは探していた浴場の前を、一度通り過ぎる。",
@@ -75,7 +80,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-01-phrase-04",
       "budapest-kiraly-2003-01-phrase-05",
       "budapest-kiraly-2003-01-phrase-06"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-02",
@@ -94,9 +100,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "ガラスの向こうの係員は、何も言わなかった。窓口から鍵がひとつ。それから白い布が一枚。細い布を手に取ると、タオルではないことだけは分かった。",
-        "captionEn": "The attendant behind the glass didn’t say a word. A key slid through the opening, then a strip of white cloth. I picked it up. All I knew for sure was that it wasn’t a towel.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-02-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-02-narration-en.mp3",
+        "narrationRecordingText": "The attendant behind the glass didn’t say a word. A key slid through the opening, then a strip of white cloth. I picked it up. All I knew for sure was that it wasn’t a towel.",
+        "caption": "扉の内側に、ガラス窓のある受付があった。",
+        "captionEn": "Inside the door was a reception desk with a glass window."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-02-p02.webp",
@@ -110,7 +117,9 @@ export const budapestEpisodes = [
         "alt": "係員の手が、小さな木札のついた鍵を滑らせる。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "係員は一言も言わず、小さな木札のついた鍵を滑らせてきた。",
+        "captionEn": "Without a word, the attendant slid a key with a little wooden tag through the opening."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-02-p04.webp",
@@ -124,14 +133,18 @@ export const budapestEpisodes = [
         "alt": "レンが白布を両手で広げ、幅を確かめる。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "次に渡された白布は細長くて、ひもがついていた。タオルではなさそうだった。",
+        "captionEn": "Next came a narrow strip of white cloth with ties. It didn’t look like a towel."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-02-p06.webp",
         "alt": "係員の視線が、廊下のほうを示す。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "鍵と白布を手に、薄暗い更衣室へ向かった。",
+        "captionEn": "I took the key and the cloth into the dim changing room."
       }
     ],
     "summary": "無言の係員が、木札の鍵と細いひものついた白布を差し出す。",
@@ -167,7 +180,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-02-practice-02",
       "budapest-kiraly-2003-02-practice-03",
       "budapest-kiraly-2003-02-practice-04"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-03",
@@ -186,9 +200,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "この日は男だけだった。水着は見当たらない。腰に巻くのは、ハンガリー語でコテニ（kötény）という、前掛けのような白布だ。渡されたときには小さすぎると思った。それでも、結ぶときには落とさないよう真面目になった。",
-        "captionEn": "It was a men’s day. I didn’t see a single swimsuit. What you wore around your waist was a little white apron called a kötény. It looked much too small when they handed it to me. I still took care to tie it tight.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-03-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-03-narration-en.mp3",
+        "narrationRecordingText": "It was a men’s day. I didn’t see a single swimsuit. What you wore around your waist was a little white apron called a kötény. It looked much too small when they handed it to me. I still took care to tie it tight.",
+        "caption": "この日は男性専用だった。見渡しても、水着の人はひとりもいない。",
+        "captionEn": "It was a men’s day. I looked around and didn’t see a single swimsuit."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-03-p02.webp",
@@ -216,14 +231,18 @@ export const budapestEpisodes = [
         "alt": "レンが細いひもを腰の後ろで結ぶ。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "白い布はコテニ（kötény）という前掛け。腰に結ぶと、前だけが隠れた。",
+        "captionEn": "The white cloth was a little apron called a kötény. Tied at my waist, it covered only the front."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-03-p06.webp",
         "alt": "薄い湯気が漏れる浴室の入口。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "白布一枚で更衣室を抜けると、入口の奥から湯気が流れてきた。",
+        "captionEn": "I left the changing room in nothing but the apron. Steam drifted out through the doorway ahead."
       }
     ],
     "summary": "更衣室で、手にした白布をどう結ぶのか聞いてみる。",
@@ -244,7 +263,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-03-phrase-04",
       "budapest-kiraly-2003-03-phrase-05",
       "budapest-kiraly-2003-03-phrase-06"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-04",
@@ -263,9 +283,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "熱いのは、お湯より先に顔へ触れた空気だった。天井の穴から落ちた光は、湯気の途中で消えた。石段を一つずつ降りた。肩まで沈むと、背中の石だけがひんやりしていた。",
-        "captionEn": "The heat reached my face before I so much as touched the water. Light slipped through the little holes in the dome and vanished in the steam. I went down the steps one at a time. With the water up to my shoulders, the stone at my back was still cool.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-04-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-04-narration-en.mp3",
+        "narrationRecordingText": "The heat reached my face before I so much as touched the water. Light slipped through the little holes in the dome and vanished in the steam. I went down the steps one at a time. With the water up to my shoulders, the stone at my back was still cool.",
+        "caption": "浴室に入るなり、湯より先に熱い空気が顔に触れた。",
+        "captionEn": "The moment I stepped into the bath chamber, hot air hit my face, before I’d even touched the water."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-04-p02.webp",
@@ -279,7 +300,9 @@ export const budapestEpisodes = [
         "alt": "一筋の光が床に届く前に湯気へほどける。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "丸天井の小さな窓から落ちた光は、床に届く前に湯気の中で消えた。",
+        "captionEn": "Light fell through the little holes in the dome and vanished in the steam before it reached the floor."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-04-p04.webp",
@@ -293,14 +316,18 @@ export const budapestEpisodes = [
         "alt": "レンが石段の縁に手を置き、肩まで湯に浸かっている。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "八角形の湯船へ石段を降りた。ぬるい湯に肩まで浸かると、背中の石だけが冷たかった。",
+        "captionEn": "I took the stone steps down into the octagonal pool. The water was lukewarm up to my shoulders, but the stone at my back stayed cool."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-04-p06.webp",
         "alt": "水面のレンが天井を見上げる。向かいの人影は湯気にかすむ。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "丸天井を見上げていると、向かいの暗い隅で、水が揺れた。",
+        "captionEn": "As I looked up at the dome, the water stirred in the dark corner across from me."
       }
     ],
     "summary": "八角の湯船に身を沈め、湯気のなかでほどける光を見上げる。",
@@ -336,7 +363,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-04-practice-02",
       "budapest-kiraly-2003-04-practice-03",
       "budapest-kiraly-2003-04-practice-04"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-05",
@@ -355,9 +383,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "はじめは、誰かが湯の中で身体を伸ばしているのかと思った。暗がりに目が慣れると、肩の輪郭が二つ、重なって見えた。そこから柱をひとつ隔てた別の隅で、男が二人、湯気の向こうで口づけた。石に当たる水の音は、さっきと同じだった。",
-        "captionEn": "At first I thought someone was stretching in the water. As my eyes adjusted, two shoulders came into view, one partly in front of the other. Beyond the pillar, in a different corner, I saw two men kiss through the steam. The water made the same sound against the stone.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-05-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-05-narration-en.mp3",
+        "narrationRecordingText": "At first I thought someone was stretching in the water. As my eyes adjusted, two shoulders came into view, one partly in front of the other. Beyond the pillar, in a different corner, I saw two men kiss through the steam. The water made the same sound against the stone.",
+        "caption": "最初は、誰かが湯の中で身体を伸ばしているのかと思った。",
+        "captionEn": "At first, I thought someone was stretching in the water."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-05-p02.webp",
@@ -371,28 +400,36 @@ export const budapestEpisodes = [
         "alt": "柱の左の暗い隅に、遠く二つの肩の影が見える。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "暗がりに目が慣れると、二人の男が肩を重ねるほど身体を寄せ合っていた。",
+        "captionEn": "As my eyes adjusted, I saw two men pressed so close together that their shoulders seemed to overlap."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-05-p04.webp",
         "alt": "手前の石の縁に小さな波が触れる。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "水面の下で何かが動くたび、細かい波紋が私のいる側まで届いた。",
+        "captionEn": "Something moved beneath the surface. Each time it did, little ripples reached my side of the pool."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-05-p05.webp",
         "alt": "柱を隔てた右の奥に、湯気ごしに寄る二人の人影。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "柱の向こうの、また別の隅では、二人の男が湯気に顔を隠すように口づけを交わしていた。",
+        "captionEn": "In another corner, beyond the pillar, two men were kissing, their faces half hidden by the steam."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-05-p06.webp",
         "alt": "レンが目を上げ、再び丸天井からの光を見る。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "驚いて天井に目を戻した。聞こえたのは、さっきと同じ水の音だけだった。",
+        "captionEn": "Startled, I looked back up at the dome. All I could hear was the same sound of water against stone."
       }
     ],
     "summary": "石のふちに、遠くの水面から小さな波が届く。",
@@ -428,7 +465,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-05-practice-02",
       "budapest-kiraly-2003-05-practice-03",
       "budapest-kiraly-2003-05-practice-04"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-06",
@@ -447,9 +485,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "「なるほど、そういう場所か」と思った。声には出さなかった。聞こえたのは水が石に当たる小さな音だけだった。私はしばらく、石壁を伝うしずくを見ていた。",
-        "captionEn": "I thought, “Oh. I see.” I didn’t say it out loud. All I could hear was water softly lapping against the stone. For a little while, I watched a drop make its way down the wall.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-06-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-06-narration-en.mp3",
+        "narrationRecordingText": "I thought, “Oh. I see.” I didn’t say it out loud. All I could hear was water softly lapping against the stone. For a little while, I watched a drop make its way down the wall.",
+        "caption": "ぬれた白布に視線を落とした。私のまわりで、誰も声を上げなかった。",
+        "captionEn": "I looked down at the wet white cloth. No one around me said a word."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-06-p02.webp",
@@ -463,14 +502,18 @@ export const budapestEpisodes = [
         "alt": "石の浅いくぼみを一滴が伝う。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "石壁を伝うしずくを、しばらく眺めた。",
+        "captionEn": "For a while, I watched a drop make its way down the stone wall."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-06-p04.webp",
         "alt": "水面のすぐ上で、レンは声を出さずにいる。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "「なるほど、そういう場所だったのか」。声には出さなかった。私にはただの温泉に見えていた。けれどあの日、あの湯気の中では、男同士が身体を寄せ、口づけを交わしていた。誰も何も言わない。私が知らずに入ってきたのは、そんな親密さをわざわざ隠さなくていい場所だったのだ、とそのとき思った。",
+        "captionEn": "So that was what this place was, I thought. I didn’t say it out loud. I’d taken it for an ordinary bathhouse. But that day, under the dome, I saw men hold each other and kiss. No one said a word. It seemed to me I’d wandered into a place where the men I’d seen didn’t feel the need to hide their affection."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-06-p05.webp",
@@ -484,7 +527,9 @@ export const budapestEpisodes = [
         "alt": "湯船の右端に、湯の中まで続く石段が見える。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "のぼせた頭を冷やしたくて、石段を上がり、シャワーへ向かった。",
+        "captionEn": "I was getting light-headed. I climbed out of the pool and headed for the showers to cool off."
       }
     ],
     "summary": "どこに目を置いていいか分からず、レンは石段に手をつく。",
@@ -520,7 +565,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-06-practice-02",
       "budapest-kiraly-2003-06-practice-03",
       "budapest-kiraly-2003-06-practice-04"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-07",
@@ -539,9 +585,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "奥の扉を通りすぎた。すりガラスの下に、足が四本並んでいた。私は隣に入った。蛇口を回した途端、水が思ったより冷たくて、息を吸った。そこではじめて、湯船を出たときから少しふらついていたと気づいた。",
-        "captionEn": "I passed the door at the far end. Beneath the frosted glass, I caught a glimpse of four feet. I stepped into the next stall and turned the tap. The water came out colder than I expected. I gasped. Only then did I realize I’d been a little light-headed since I got out of the bath.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-07-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-07-narration-en.mp3",
+        "narrationRecordingText": "I passed the door at the far end. Beneath the frosted glass, I caught a glimpse of four feet. I stepped into the next stall and turned the tap. The water came out colder than I expected. I gasped. Only then did I realize I’d been a little light-headed since I got out of the bath.",
+        "caption": "ぬれたタイルの通路に、すりガラスの扉が並んでいた。",
+        "captionEn": "Frosted-glass doors lined the wet tiled passage."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-07-p02.webp",
@@ -555,14 +602,18 @@ export const budapestEpisodes = [
         "alt": "通りすがり、すりガラスの下に足が四本見える。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "奥のシャワー室を通りかかった。すりガラスの下の隙間に、男の裸足が四本。二人分の足が、ぴったり寄り添うように並んでいた。",
+        "captionEn": "I passed the shower stall at the far end. Beneath the frosted glass were four bare feet. Two pairs, standing close together."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-07-p04.webp",
         "alt": "レンの手が、隣の扉の取っ手にかかる。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "私は何も見なかったふりをして、隣の個室に入った。",
+        "captionEn": "I pretended I hadn’t seen anything and went into the next stall."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-07-p05.webp",
@@ -576,7 +627,9 @@ export const budapestEpisodes = [
         "alt": "冷たい水を浴び、濡れた髪のレンが息をのむ。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "肌に当たった水が思ったより冷たくて、息をのんだ。",
+        "captionEn": "The water was colder than I’d expected. I gasped."
       }
     ],
     "summary": "すりガラスの扉の列を抜け、冷たい水で頭を冷やす。",
@@ -612,7 +665,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-07-practice-02",
       "budapest-kiraly-2003-07-practice-03",
       "budapest-kiraly-2003-07-practice-04"
-    ]
+    ],
+    "narrationInPanels": true
   },
   {
     "id": "budapest-kiraly-2003-08",
@@ -631,9 +685,10 @@ export const budapestEpisodes = [
         "width": 1280,
         "height": 720,
         "layout": "",
-        "caption": "扉の外に出ると、まぶしくて、いったん立ち止まった。トラムが軋んだ。石畳では、誰かが早足で私を追い越した。振り返って見えたのは、来たときと同じ煤けた外壁だった。私はポケットに手を入れて、大通りへ歩いた。",
-        "captionEn": "Outside, the light stopped me in my tracks. A tram screeched. Someone hurried past me on the cobblestones. When I looked back, there was the same soot-dark wall I’d seen on my way in. I put my hands in my pockets and walked toward the main road.",
-        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-08-narration-en.mp3"
+        "narrationAudio": "/bpc-site/assets/voice-budapest-kiraly-2003/budapest-kiraly-2003-08-narration-en.mp3",
+        "narrationRecordingText": "Outside, the light stopped me in my tracks. A tram screeched. Someone hurried past me on the cobblestones. When I looked back, there was the same soot-dark wall I’d seen on my way in. I put my hands in my pockets and walked toward the main road.",
+        "caption": "上着を着て、受付に木札の鍵を返した。",
+        "captionEn": "I put on my coat and returned the key with its wooden tag."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-08-p02.webp",
@@ -647,14 +702,18 @@ export const budapestEpisodes = [
         "alt": "重い扉の向こうから、冬の午後の光が差し込む。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "重い扉を開けた。乾いた冬の風と、まぶしい光がいっぺんに来た。",
+        "captionEn": "I pushed open the heavy door. Dry winter wind and bright daylight hit me at once."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-08-p04.webp",
         "alt": "石畳の通りを人が足早に過ぎ、向こうにトラムが見える。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "トラムが軋み、誰かが石畳を早足で通り過ぎた。さっきまでのドームの底とは、別の世界みたいだった。",
+        "captionEn": "A tram screeched and someone hurried by on the cobblestones. It felt like a different world from the one under the dome."
       },
       {
         "src": "./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-08-p05.webp",
@@ -668,7 +727,9 @@ export const budapestEpisodes = [
         "alt": "コートのポケットに手を入れたレンが、明るい大通りへ歩いていく。",
         "width": 1280,
         "height": 720,
-        "layout": ""
+        "layout": "",
+        "caption": "振り返っても、煤けた外壁は来たときと同じだった。あの厚い壁の内側を思い浮かべながら、私は大通りへ歩いた。",
+        "captionEn": "I looked back. The soot-dark wall looked just as it had when I arrived. I walked toward the main road, thinking about what I’d seen on the other side of it."
       }
     ],
     "summary": "石のドームから、トラムの音がする明るい通りへ。",
@@ -714,7 +775,8 @@ export const budapestEpisodes = [
       "budapest-kiraly-2003-08-practice-04",
       "budapest-kiraly-2003-08-practice-05",
       "budapest-kiraly-2003-08-practice-06"
-    ]
+    ],
+    "narrationInPanels": true
   }
 ];
 export const budapestDialogue = [

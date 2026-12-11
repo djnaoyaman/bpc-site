@@ -41,7 +41,7 @@ export const tw={
         {
           "src": "./assets/noir-tw/tw-01-panel-03.jpg",
           "alt": "別の場所にある架空の工房。レンの背、吊りランプと灰色の木箱。",
-          "caption": "",
+          "caption": "鹿港の広場を抜け、リンの工房へ。明日の展示に向けて、荷が店のどちら側から入ったかを確かめる。",
           "width": 1536,
           "height": 1024,
           "layout": "wide",
@@ -279,6 +279,15 @@ export const tw={
     },
     "dialogue": [
       {
+        "id": "tw-02-clarity-20261211-01",
+        "episodeId": "tw-02",
+        "panel": 2,
+        "speaker": "レン",
+        "en": "Is that the old map under the tracing sheet?",
+        "ja": "その写しの下にあるのが、古い地図ですか？",
+        "audioAvailable": false
+      },
+      {
         "id": "tw-02-line-01",
         "episodeId": "tw-02",
         "panel": 2,
@@ -299,6 +308,15 @@ export const tw={
         "phraseId": "tw-02-phrase-r2-11",
         "cueId": "TW-300-R2-11",
         "voiceSlot": "Rina"
+      },
+      {
+        "id": "tw-02-clarity-20261211-02",
+        "episodeId": "tw-02",
+        "panel": 4,
+        "speaker": "リン",
+        "en": "The sign sends you to the front. I want to see if that arrow is right.",
+        "ja": "案内板の矢印は表を指してる。本当にそこだったか、確かめたいんです。",
+        "audioAvailable": false
       },
       {
         "id": "tw-02-line-r2-12",
@@ -502,6 +520,24 @@ export const tw={
         "voiceSlot": "Martin"
       },
       {
+        "id": "tw-03-clarity-20261211-01",
+        "episodeId": "tw-03",
+        "panel": 3,
+        "speaker": "リン",
+        "en": "Only the one on top? I haven’t finished checking that route.",
+        "ja": "上の一枚だけ？　その経路はまだ確かめてません。",
+        "audioAvailable": false
+      },
+      {
+        "id": "tw-03-clarity-20261211-02",
+        "episodeId": "tw-03",
+        "panel": 3,
+        "speaker": "表紙屋",
+        "en": "One map. Otherwise, there’s no deal.",
+        "ja": "一枚です。それが条件です。",
+        "audioAvailable": false
+      },
+      {
         "id": "tw-03-line-01",
         "episodeId": "tw-03",
         "panel": 5,
@@ -522,6 +558,15 @@ export const tw={
         "phraseId": "tw-03-phrase-r2-03",
         "cueId": "TW-301-R2-03",
         "voiceSlot": "Kebin"
+      },
+      {
+        "id": "tw-03-clarity-20261211-03",
+        "episodeId": "tw-03",
+        "panel": 5,
+        "speaker": "リン",
+        "en": "If we only show the top map, no one will know there was another one.",
+        "ja": "上の図だけ出したら、もう一枚あったことは誰にもわかりません。",
+        "audioAvailable": false
       }
     ],
     "phrases": [
@@ -709,6 +754,15 @@ export const tw={
         "voiceSlot": "lin-pending"
       },
       {
+        "id": "tw-04-clarity-20261211-01",
+        "episodeId": "tw-04",
+        "panel": 4,
+        "speaker": "リン",
+        "en": "I don’t want the whole map shown, even with the names taken out.",
+        "ja": "名前を消しても、地図を全部見せるつもりはないです。",
+        "audioAvailable": false
+      },
+      {
         "id": "tw-04-line-r2-14",
         "episodeId": "tw-04",
         "panel": 5,
@@ -718,6 +772,15 @@ export const tw={
         "phraseId": "tw-04-phrase-r2-14",
         "cueId": "TW-302-R2-14",
         "voiceSlot": "Rina"
+      },
+      {
+        "id": "tw-04-clarity-20261211-02",
+        "episodeId": "tw-04",
+        "panel": 5,
+        "speaker": "レン",
+        "en": "Got it. Only the part you mark. The rest stays here.",
+        "ja": "わかりました。リンが印をつけたところだけ。残りはここに。",
+        "audioAvailable": false
       }
     ],
     "phrases": [
@@ -865,6 +928,15 @@ export const tw={
     },
     "dialogue": [
       {
+        "id": "tw-05-clarity-20261211-01",
+        "episodeId": "tw-05",
+        "panel": 3,
+        "speaker": "リン",
+        "en": "See the loading platform? You can’t see it from the front.",
+        "ja": "あの荷下ろし台、見えますか？　表からは見えないんです。",
+        "audioAvailable": false
+      },
+      {
         "id": "tw-05-line-r2-15",
         "episodeId": "tw-05",
         "panel": 3,
@@ -905,6 +977,15 @@ export const tw={
         "ja": "この店についてはね。",
         "cueId": "TW-303-12",
         "voiceSlot": "lin-pending"
+      },
+      {
+        "id": "tw-05-clarity-20261211-02",
+        "episodeId": "tw-05",
+        "panel": 5,
+        "speaker": "レン",
+        "en": "So for this shop, the old sign has the entrance at the wrong end.",
+        "ja": "この店の場合、古い案内板は荷の入口を反対にしてるわけですね。",
+        "audioAvailable": false
       }
     ],
     "phrases": [
@@ -1063,6 +1144,15 @@ export const tw={
         "ja": "なら、その枠は手放します。",
         "cueId": "TW-304-15",
         "voiceSlot": "Kebin"
+      },
+      {
+        "id": "tw-06-clarity-20261211-01",
+        "episodeId": "tw-06",
+        "panel": 5,
+        "speaker": "リン",
+        "en": "I’m still deciding how much of the record I can show.",
+        "ja": "控えをどこまで見せられるか、まだ決めていません。",
+        "audioAvailable": false
       },
       {
         "id": "tw-06-line-r2-18",
@@ -1258,6 +1348,15 @@ export const tw={
         "voiceSlot": "Rina"
       },
       {
+        "id": "tw-07-clarity-20261211-01",
+        "episodeId": "tw-07",
+        "panel": 2,
+        "speaker": "レン",
+        "en": "The old arrow points left. The new one points the other way.",
+        "ja": "古い矢印は左。新しいのは反対ですね。",
+        "audioAvailable": false
+      },
+      {
         "id": "tw-07-line-01",
         "episodeId": "tw-07",
         "panel": 3,
@@ -1266,6 +1365,24 @@ export const tw={
         "ja": "二つの矢印を見て。荷はどっち側から入ったんでしょう？",
         "cueId": "TW-305-16",
         "voiceSlot": "lin-pending"
+      },
+      {
+        "id": "tw-07-clarity-20261211-02",
+        "episodeId": "tw-07",
+        "panel": 3,
+        "speaker": "レン",
+        "en": "From the side that used to face the river. That’s what the model and the delivery record both show.",
+        "ja": "昔の川があった側から。模型も、荷受けの控えも、そう示しています。",
+        "audioAvailable": false
+      },
+      {
+        "id": "tw-07-clarity-20261211-03",
+        "episodeId": "tw-07",
+        "panel": 5,
+        "speaker": "リン",
+        "en": "If the money comes with a one-map rule, I won’t take it.",
+        "ja": "一枚だけが条件なら、資金は受け取りません。",
+        "audioAvailable": false
       }
     ],
     "phrases": [
@@ -1405,6 +1522,15 @@ export const tw={
         "voiceSlot": "Rina"
       },
       {
+        "id": "tw-08-clarity-20261211-01",
+        "episodeId": "tw-08",
+        "panel": 4,
+        "speaker": "リン",
+        "en": "This is a piece of wrapping paper. I’m keeping the map here.",
+        "ja": "これは包み紙の切れ端です。地図はここに残します。",
+        "audioAvailable": false
+      },
+      {
         "id": "tw-08-line-r2-08",
         "episodeId": "tw-08",
         "panel": 4,
@@ -1425,6 +1551,15 @@ export const tw={
         "phraseId": "tw-08-phrase-01",
         "cueId": "TW-306-17",
         "voiceSlot": "lin-pending"
+      },
+      {
+        "id": "tw-08-clarity-20261211-02",
+        "episodeId": "tw-08",
+        "panel": 4,
+        "speaker": "レン",
+        "en": "Just the front. I won’t show anyone the back.",
+        "ja": "表だけ。裏は誰にも見せません。",
+        "audioAvailable": false
       }
     ],
     "phrases": [

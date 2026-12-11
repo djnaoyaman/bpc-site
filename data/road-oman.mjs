@@ -818,6 +818,15 @@ export const omanDialogue=[
     "phraseId": "oman-06-practice-come-by"
   },
   {
+    "id": "oman-07-clarity-20261211-01",
+    "episodeId": "oman-07",
+    "panel": 1,
+    "speaker": "レン",
+    "en": "So visitors can come here once the work is done?",
+    "ja": "では、見学の人は作業が終わってから、ここに？",
+    "audioAvailable": false
+  },
+  {
     "id": "oman-07-line-r1-patron-01",
     "episodeId": "oman-07",
     "panel": 1,
@@ -827,6 +836,24 @@ export const omanDialogue=[
     "phraseId": "oman-07-practice-tell-them"
   },
   {
+    "id": "oman-07-clarity-20261211-02",
+    "episodeId": "oman-07",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Does this mean I’ll have to pay my own way from here?",
+    "ja": "次の旅費は、自分で払うことになるんですか？",
+    "audioAvailable": false
+  },
+  {
+    "id": "oman-07-clarity-20261211-03",
+    "episodeId": "oman-07",
+    "panel": 3,
+    "speaker": "白帆侯",
+    "en": "Yes. I offered to cover your travel for the exhibition. Not for a workshop visit.",
+    "ja": "ええ。旅費を出すと言ったのは展示のためです。工房の見学だけなら、こちらでは出しません。",
+    "audioAvailable": false
+  },
+  {
     "id": "oman-07-line-r1-ren-02",
     "episodeId": "oman-07",
     "panel": 3,
@@ -834,6 +861,15 @@ export const omanDialogue=[
     "en": "I understand. The plank stays here.",
     "ja": "分かりました。板はここに置いたままです。",
     "phraseId": "oman-07-r1-phrase-01"
+  },
+  {
+    "id": "oman-07-clarity-20261211-04",
+    "episodeId": "oman-07",
+    "panel": 3,
+    "speaker": "レン",
+    "en": "Then I’ll work out the next leg myself.",
+    "ja": "じゃあ、ここから先は自分で考えます。",
+    "audioAvailable": false
   },
   {
     "id": "oman-08-line-r1-apprentice-01",

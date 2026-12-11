@@ -32,6 +32,8 @@ const publishedSummary = `全${publishedCountries.length}編・${publishedEpisod
 const arcFilms = Object.freeze({'adachi-one-plate': {episodes:1,file:'adachi-one-plate-full.mp4',length:'2分24秒',audioLanguage:'en',fourActs:true}, 'budapest-kiraly-2003': {episodes:8,file:'budapest-kiraly-2003-full.mp4',length:'3分39秒'}, 'peru-goodbye-2002': {episodes: 8,file: 'peru-goodbye-2002-full.mp4',length: "3分38秒"}, 'paris-arc-2013': {episodes: 12, file: 'paris-arc-2013-full.mp4', length: "5分00秒"}, siberia: {episodes: 12, file: 'siberia-full.mp4', length: '5分29秒'}, sg: {episodes: 12, file: 'sg-full.mp4', length: '10分16秒'}, mg: {episodes: 12, file: 'mg-full.mp4', length: '4分59秒'}, th: {episodes: 12, file: 'th-full.mp4', length: '6分05秒'}, kh: {episodes: 12, file: 'kh-full.mp4', length: '7分00秒'}, in: {episodes: 14, file: 'in-full.mp4', length: '8分20秒'}, vn: {episodes: 12, file: 'vn-full.mp4', length: '6分26秒'}, np: {episodes: 12, file: 'np-full.mp4', length: '7分10秒'}, tr: {episodes: 12, file: 'tr-full.mp4', length: '7分48秒'}, ma: {episodes: 12, file: 'ma-full.mp4', length: '7分57秒'}, eg: {episodes: 12, file: 'eg-full.mp4', length: '7分39秒'}, mx: {episodes: 12, file: 'mx-full.mp4', length: '8分11秒'}, pe: {episodes: 12, file: 'pe-full.mp4', length: '8分36秒'}, bo: {episodes: 12, file: 'bo-full.mp4', length: '8分13秒'}, we: {episodes: 12, file: 'we-full.mp4', length: '8分21秒'}, ee: {episodes: 12, file: 'ee-full.mp4', length: '8分13秒'}, us: {episodes: 12, file: 'us-full.mp4', length: '7分54秒'}, sn: {episodes: 12, file: 'sn-full.mp4', length: '5分16秒'}, ke: {episodes: 12, file: 'ke-full.mp4', length: '7分08秒'}, zf: {episodes: 12, file: 'zf-full.mp4', length: '5分49秒'}, za: {episodes: 12, file: 'za-full.mp4', length: '4分52秒'}, br: {episodes: 12, file: 'br-full.mp4', length: '4分31秒'}, ar: {episodes: 12, file: 'ar-full.mp4', length: '5分09秒'}, cl: {episodes: 12, file: 'cl-full.mp4', length: '5分05秒'}, nz: {episodes: 12, file: 'nz-full.mp4', length: '4分40秒'}, au: {episodes: 8, file: 'au-full.mp4', length: '6分43秒'}, tw: {episodes: 8, file: 'tw-full.mp4', length: '3分59秒'}, uz: {episodes: 8, file: 'uz-full.mp4', length: '3分02秒'}, neva: {episodes: 8, file: 'neva-full.mp4', length: '2分22秒'}, oman: {episodes: 8, file: 'oman-full.mp4', length: '5分00秒'}, okinawa: {episodes: 12, file: 'okinawa-full.mp4', length: '8分05秒'}});
 const knownEpisode = ep => ep?.status === 'published' && Object.hasOwn(publicPages.episodes, ep.id) && publicPages.episodes[ep.id] === ep.countryId;
 const knownArc = id => publicPages.journeys.includes(id) && publishedIn(id) > 0;
+const journeyTitle = c => c.seriesLabel || `${c.name}編「${c.title}」`;
+const escReleaseChapter = c => ` <span>${escape(c.releaseChapter || c.name)}</span>`;
 const chapterUrl = (id, status = '') => knownArc(id) && (!status || status === 'published') ? arcPath(id) 
   : oldPath('#/explore?country=' + encodeURIComponent(id) + (status ? '&status=' + status : ''));
 const categoryLabels = {travel: '旅の用事', relationships: '人との会話', application: '組み合わせて使う'};
@@ -328,7 +330,8 @@ function updateExploreResults() {
   const shown = results.slice(0, exploreLimit);
   const publishedCount = results.filter(item => item.status === 'published').length;
   document.getElementById('episode-results-title').textContent = `${results.length}話が見つかりました`;
-  document.getElementById('episode-results-count').textContent = `公開 ${publishedCount}話 / 制作予定 ${results.length - publishedCount}話`;
+  const planned = countryById.get(exploreState.countryId)?.plannedEpisodes;
+  document.getElementById('episode-results-count').textContent = planned ? `公開中の漫画 ${publishedCount}話（連載全${planned}話予定）` : `公開 ${publishedCount}話 / 制作予定 ${results.length - publishedCount}話`;
   document.getElementById('episode-results').innerHTML = shown.length ? shown.map(renderEpisodeCard).join('') : `<div class="empty-state"><div>${icon('search')}</div><h3>少し条件を変えてみましょう。</h3><p>キーワードを短くするか、相手や場面の選択を外すと、ほかの旅が見つかります。</p></div>`;
   const more = document.getElementById('load-more-episodes');
   more.hidden = results.length <= exploreLimit;
@@ -336,7 +339,7 @@ function updateExploreResults() {
   const country = countryById.get(exploreState.countryId);
   const summary = document.getElementById('chapter-summary');
   summary.hidden = !country;
-  summary.innerHTML = country ? `<span class="eyebrow">CHAPTER ${pad(country.chapter)} / ${escape(country.name)}</span><h2>${escape(country.title)}</h2><p>${escape(country.mood)}</p><p class="chapter-places">${country.oneShot ? '読み切り・完結' : completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話完結' : publishedIn(country.id) ? publishedIn(country.id) + '話公開中' : '制作予定'}</p><p class="chapter-places">${country.places.map(escape).join(' / ')}</p>` : '';
+  summary.innerHTML = country ? `<span class="eyebrow">${country.plannedEpisodes?chapterFlags(country.id)+escReleaseChapter(country):"CHAPTER "+pad(country.chapter)+" / "+escape(country.name)}</span><h2>${escape(country.title)}</h2><p>${escape(country.mood)}</p><p class="chapter-places">${country.plannedEpisodes ? publishedIn(country.id) + '／' + country.plannedEpisodes + '話公開中' : country.oneShot ? '読み切り・完結' : completeArcs.has(country.id) ? '全' + totalIn(country.id) + '話完結' : publishedIn(country.id) ? publishedIn(country.id) + '話公開中' : '制作予定'}</p><p class="chapter-places">${country.places.map(escape).join(' / ')}</p>` : '';
   updateArcFilm(country);
 }
 
@@ -380,7 +383,7 @@ function renderJourneyDirectory() {
 }
 
 function renderExplore(params) {
-  document.title = knownArc(params.get('country')) ? `${countryById.get(params.get('country')).name}編「${countryById.get(params.get('country')).title}」 | Road Talk` : '旅の場面を探す | Road Talk';
+  document.title = knownArc(params.get('country')) ? `${journeyTitle(countryById.get(params.get('country')))} | Road Talk` : '旅の場面を探す | Road Talk';
   exploreState = {
     query: params.get('q') || '', countryId: params.get('country') || '', personId: params.get('person') || '',
     situationId: params.get('situation') || '', category: params.get('category') || '', status: params.get('status') || ''
@@ -716,7 +719,7 @@ function refreshShareTarget() {
     label = 'この話を共有';
   } else if (arc) {
     url = new URL(arcPath(arc.id), roadRoot);
-    title = `${arc.name}編「${arc.title}」 | Road Talk`;
+    title = `${journeyTitle(arc)} | Road Talk`;
     label = 'この旅を共有';
   } else if (currentRoute === 'journeys' || (currentRoute === 'explore' && !exploreState.countryId)) {
     url = new URL(journeyIndexPath(), roadRoot);
@@ -724,7 +727,7 @@ function refreshShareTarget() {
   }
   if (currentRoute === 'explore') {
     const heading = main.querySelector('header h1');
-    if (heading) heading.textContent = arc ? `${arc.name}編「${arc.title}」` : 'どこで、誰と、話そう。';
+    if (heading) heading.textContent = arc ? journeyTitle(arc) : 'どこで、誰と、話そう。';
     if (arc) document.title = title;
   }
   document.body.dataset.roadShareUrl = url.href;

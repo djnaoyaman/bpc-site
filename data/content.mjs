@@ -1,4 +1,4 @@
-import {adachiEpisodes,adachiDialogue} from './road-adachi-one-plate.mjs?v=adachi-one-plate-en-v2';
+import {adachiEpisodes,adachiDialogue} from './road-adachi-one-plate.mjs?v=adachi-english-dub-v1';
 import {budapestEpisodes,budapestDialogue,budapestPhrases} from './road-budapest-kiraly-2003.mjs?v=budapest2003-panels-v2';
 import {peruEpisodes,peruDialogue,peruPhrases} from './road-peru-goodbye-2002.mjs?v=peru2002-v1-pose2';
 import {parisEpisodes,parisDialogue,parisPhrases} from './road-paris-arc-2013.mjs?v=paris2013-01-pose2';

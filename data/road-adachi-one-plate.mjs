@@ -1,4 +1,4 @@
-// Bilingual fiction short. The preserved recorded dialogue is Japanese.
+// Bilingual fiction short. English dialogue audio; the Japanese text is a translation.
 export const adachiEpisodes=[
   {
     "id": "adachi-one-plate-01",
@@ -11,6 +11,7 @@ export const adachiEpisodes=[
     "scriptedComic": true,
     "oneShot": true,
     "localLanguage": "ja",
+    "audioLanguage": "en",
     "place": "東京・足立区",
     "category": "relationships",
     "personIds": [

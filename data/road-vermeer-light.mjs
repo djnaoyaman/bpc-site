@@ -781,6 +781,313 @@ const v={
       "endCard": "名前を書くつもりだった場所に、小さな光の点を打った。",
       "endCardEn": "He draws a tiny highlight where he’d meant to write a name.",
       "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。"
+    },
+    {
+      "id": "vermeer-08",
+      "number": 393,
+      "chapterNumber": 8,
+      "countryId": "vermeer-light",
+      "title": "雲が動くまで",
+      "titleEn": "Until the Clouds Move",
+      "place": "オランダ・ハーグ",
+      "placeEn": "The Hague, the Netherlands",
+      "dateEn": "Early January 2002",
+      "summary": "地図で町の形を知ったレンは、《デルフトの眺望》の前で、画家が光をどこに置いたかを見直す。",
+      "summaryEn": "A map gives Ren the shape of Delft. In front of the painting, he starts to see what Vermeer chose to leave in shadow.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-08-p01.webp",
+          "alt": "レンと鑑賞者が紙の地図と図録を見比べる。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "図録の地図では、水辺に門が二つある。レンは指で岸をたどり、絵の中でその続きを探した。",
+          "captionEn": "On the map in his catalogue, two gates stand by the water. Ren traces the bank with his finger and looks for it again in the painting."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/delft-mauritshuis-92-full.jpg",
+          "alt": "フェルメール《デルフトの眺望》の全図。",
+          "width": 1211,
+          "height": 1000,
+          "caption": "《デルフトの眺望》。手前の水と屋根は暗い。その奥で、塔に日が当たっている。",
+          "captionEn": "View of Delft. The water and roofs in front are dark. Farther back, the sun catches a tower.",
+          "artwork": {
+            "title": "View of Delft",
+            "titleJa": "デルフトの眺望",
+            "artist": "Johannes Vermeer",
+            "collection": "Mauritshuis, The Hague",
+            "credit": "Mauritshuis, The Hague · 92 · c. 1660–1661 · Web Gallery of Art via Wikimedia Commons",
+            "record": "https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_WGA24643.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The complete image, without cropping.",
+            "noteJa": "作品の全図。切り抜きなし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-08-p03.webp",
+          "alt": "展示室で二人が絵に視線を向ける。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "港の位置が分かると、地図にはないものが気になった。レンは目を絵の下から上へ動かす。",
+          "captionEn": "Once he knows where the harbor is, Ren wants to know what the map can’t tell him. His eyes travel from the water up to the sky."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-08-p04.webp",
+          "alt": "暗い水面と日なたの壁を眺めるレンと鑑賞者。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "暗い水から、日なたの壁へ。レンの目は、絵を見直すたびに同じ道を通った。",
+          "captionEn": "From the dark water to the sunlit wall. Each time he looks again, his eyes take the same route.",
+          "detail": {
+            "layout": "wide",
+            "src": "./assets/noir-vermeer/delft-mauritshuis-92-detail-shadow-and-sun.webp",
+            "alt": "影の水面の先で建物に日が当たる。",
+            "width": 765,
+            "height": 440,
+            "artwork": {
+              "title": "View of Delft",
+              "titleJa": "デルフトの眺望",
+              "artist": "Johannes Vermeer",
+              "collection": "Mauritshuis, The Hague",
+              "credit": "Mauritshuis, The Hague · 92 · c. 1660–1661 · Web Gallery of Art via Wikimedia Commons",
+              "record": "https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft",
+              "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_View_of_Delft_-_WGA24643.jpg",
+              "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+              "rightsText": "Public Domain Mark 1.0",
+              "kind": "detail",
+              "note": "Detail from the same complete image. Cropped without changing the colors.",
+              "noteJa": "同じ全図から切り出した細部。色調は変えていません。"
+            }
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-08-p05.webp",
+          "alt": "ハーグの館外で二人が鉛色の雲を見上げる。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "雲が動くと、向こう岸の壁を照らす光も動いた。もう一度見上げたとき、その明るさはなくなっていた。",
+          "captionEn": "Outside, a cloud moves and the light shifts across the wall. When he looks up again, the bright patch is gone."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-08-p06.webp",
+          "alt": "レンが左に港の位置、右に影を描く。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "ノートの左に港の形を写す。右には、明るいところを白く残して影だけを描いた。",
+          "captionEn": "In his notebook, he copies the shape of the harbor on the left. On the right, he sketches only the shadows, leaving the light untouched."
+        }
+      ],
+      "endCard": "地図を読み直すと港の形が分かった。絵を読み直すと、なぜあの壁から目を離せなかったかが分かった。",
+      "endCardEn": "The map told him where the harbor was. Looking again told him why he’d kept coming back to that wall.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/",
+      "sources": []
+    },
+    {
+      "id": "vermeer-09",
+      "number": 394,
+      "chapterNumber": 9,
+      "countryId": "vermeer-light",
+      "title": "三枚目の顔",
+      "titleEn": "A Third Face",
+      "place": "オランダ・ハーグ",
+      "placeEn": "The Hague, the Netherlands",
+      "dateEn": "Early January 2002",
+      "summary": "真珠の耳飾りを描いたのと同じ画家が、神話の一場面を描いていた。レンが作者欄を確かめると、あの女性が初めて名乗る。",
+      "summaryEn": "The painter of the girl with the pearl also painted a scene from myth. As Ren checks the name in his catalogue, the woman in the dark coat tells him hers.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-09-p01.webp",
+          "alt": "展示室の入口で一人立ち止まるレン。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "レンは静かな部屋と、窓のそばの姿を思い浮かべながら展示室に入った。目の前の絵には、窓がなかった。",
+          "captionEn": "Ren goes in expecting a quiet room and a figure at a window. In this painting, there isn’t even a window."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/diana-mauritshuis-406-full.jpg",
+          "alt": "フェルメール《ディアナとニンフたち》の全図。",
+          "width": 1263,
+          "height": 1200,
+          "caption": "《ディアナとニンフたち》。腰を下ろした女神の足もとに、ひとりがかがむ。布のひだが重そうだ。",
+          "captionEn": "Diana and her Nymphs. One of the women bends down at the seated goddess’s feet. The folds of cloth look heavy.",
+          "artwork": {
+            "title": "Diana and her Nymphs",
+            "titleJa": "ディアナとニンフたち",
+            "artist": "Johannes Vermeer",
+            "collection": "Mauritshuis, The Hague",
+            "credit": "Mauritshuis, The Hague · 406 · c. 1653–1654 · Web Gallery of Art via Wikimedia Commons",
+            "record": "https://www.mauritshuis.nl/en/our-collection/artworks/406-diana-and-her-nymphs",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Diana_and_her_Companions_-_WGA24605.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The complete image, without cropping. Shown after the 1999–2000 restoration.",
+            "noteJa": "作品の全図。切り抜きなし。1999〜2000年の修復後の状態。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-09-p03.webp",
+          "alt": "紙の図録を開き、作者の名を確かめるレン。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "図録の作者欄を指で押さえる。同じ名前が、さっきまで自分が考えていたよりずっと大きく見えた。",
+          "captionEn": "He puts a finger on the artist’s name in his catalogue. It seems to cover a lot more ground than it did a moment ago."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-09-p04.webp",
+          "alt": "レンの肩越しに見えた暗いコートの女性。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "暗いコートが肩越しに見えた。レンは図録を閉じかけて、まだ同じページを指で押さえている。",
+          "captionEn": "A dark coat appears over his shoulder. Ren almost closes the catalogue, but his finger is still holding the page."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-09-p05.webp",
+          "alt": "同じ視点でルミールを見つめるレン。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "女性は絵から目を離して名前を言った。思わず聞き返しそうになるほど、小さな声だった。",
+          "captionEn": "The woman looks away from the painting and says her name. She says it so softly he almost asks her to repeat it."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-09-p06.webp",
+          "alt": "レンの指がノートに書いた絵の一覧をたどる。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "ノートを開く。《真珠の耳飾りの少女》《デルフトの眺望》《ディアナとニンフたち》。三行とも同じ画家だ。レンは最初の頁の余白を見た。",
+          "captionEn": "He opens his notebook. Girl with a Pearl Earring. View of Delft. Diana and her Nymphs. Three lines, one painter. Ren looks at the space he left beside the first entry."
+        }
+      ],
+      "endCard": "書き足せるように、画家の名前の横には何も書かずにおいた。",
+      "endCardEn": "He left the space beside the painter’s name empty. There would be more to put there.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/",
+      "sources": []
+    },
+    {
+      "id": "vermeer-10",
+      "number": 395,
+      "chapterNumber": 10,
+      "countryId": "vermeer-light",
+      "title": "地図に引いた線",
+      "titleEn": "A Line on the Map",
+      "place": "オランダからドイツへ",
+      "placeEn": "From the Netherlands toward Germany",
+      "dateEn": "Early January 2002",
+      "summary": "次は《地理学者》を見る。レンはフランクフルトに線を引き、新しい硬貨に手間取りながら列車へ乗る。",
+      "summaryEn": "Ren draws a line to Frankfurt to see The Geographer. The route is clear. The handful of new coins is another matter.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-10-p01.webp",
+          "alt": "机に広げた折り地図とノート。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "折り目の深い地図の横に、ノートを置いた。最初の日より、地図よりもノートを開いている時間が長い。",
+          "captionEn": "He lays his notebook beside the creased map. He spends more time with the notebook open now than he did on his first day."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-10-p02.webp",
+          "alt": "レンが鉛筆でフランクフルトの方へ線を伸ばす。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "《地理学者》があるのはフランクフルト。そこまで鉛筆で線を引く。次に見る一枚を、今回は自分で決めた。",
+          "captionEn": "The Geographer is in Frankfurt. He draws a pencil line toward it. This time he picks the next painting himself."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-10-p03.webp",
+          "alt": "駅売店でレンがコーヒーの代金を数える。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "駅の売店で、小銭を手のひらに広げた。ユーロの硬貨を一枚つまんで、裏表を見比べる。",
+          "captionEn": "At the station counter, he spreads the coins out in his palm. Ren picks out a euro coin and turns it over."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-10-p04.webp",
+          "alt": "駅の売店でレンが紙コップを受け取る。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "紙コップを受け取ってから、レンは行き先を話した。コーヒー一杯の代金を払うより、その話はすらすら出てきた。",
+          "captionEn": "With the paper cup in his hand, Ren starts talking about where he’s headed. The words come much more easily than the right change had."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-10-p05.webp",
+          "alt": "ホームで紙の切符と荷物を手に列車を待つレン。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "ホームで紙の切符を開く。ノートは鞄にしまったが、持ち手から手を離せばまた取り出しそうだった。",
+          "captionEn": "On the platform, he unfolds his paper ticket. The notebook is in his bag. He knows he’ll pull it out again as soon as he sits down."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-10-p06.webp",
+          "alt": "揺れる列車で、レンが折り地図のそばの鉛筆に手を伸ばす。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "列車が揺れ、地図の横で鉛筆が転がった。レンは手を伸ばして、その先を押さえた。",
+          "captionEn": "The train rocks and his pencil starts to roll beside the map. Ren reaches out and catches it by the tip."
+        }
+      ],
+      "endCard": "線はフランクフルトまで引いた。その先をどんなふうに見るかは、まだノートに書けなかった。",
+      "endCardEn": "His line went as far as Frankfurt. What he’d see when he got there was still a blank page.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/",
+      "sources": [
+        {
+          "label": "ユーロ現金導入の記録（欧州中央銀行）",
+          "url": "https://www.ecb.europa.eu/euro/changeover/2002/html/index.en.html"
+        },
+        {
+          "label": "《地理学者》の所蔵記録（シュテーデル美術館）",
+          "url": "https://sammlung.staedelmuseum.de/en/work/the-geographer"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -1232,6 +1539,213 @@ const v={
       "speaker": "女性",
       "en": "What do you see without one?",
       "ja": "名前がなくても、何が見える？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L01",
+      "episodeId": "vermeer-08",
+      "panel": 1,
+      "speaker": "レン",
+      "en": "Is this where he was looking from?",
+      "ja": "ここから見ていたんですかね？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L02",
+      "episodeId": "vermeer-08",
+      "panel": 1,
+      "speaker": "鑑賞者",
+      "en": "About there. Find the gates first.",
+      "ja": "その辺り。まず門を探してみて。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L03",
+      "episodeId": "vermeer-08",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "I thought he’d just painted what was there.",
+      "ja": "そこにあるものを、そのまま描いたんだと思ってました。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L04",
+      "episodeId": "vermeer-08",
+      "panel": 3,
+      "speaker": "鑑賞者",
+      "en": "Where did your eye go first?",
+      "ja": "最初に目が行ったのは、どこ？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L05",
+      "episodeId": "vermeer-08",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "Past the dark water. To that bit of sun.",
+      "ja": "暗い水を越えて、あの日なたに。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L06",
+      "episodeId": "vermeer-08",
+      "panel": 4,
+      "speaker": "鑑賞者",
+      "en": "Now look at what he put in shadow.",
+      "ja": "じゃあ、影に入れたところも見て。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L07",
+      "episodeId": "vermeer-08",
+      "panel": 5,
+      "speaker": "レン",
+      "en": "It’s gone already.",
+      "ja": "もう消えた。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-08-L08",
+      "episodeId": "vermeer-08",
+      "panel": 5,
+      "speaker": "鑑賞者",
+      "en": "On the wall, yes. Not in there.",
+      "ja": "あの壁からはね。絵の中には残ってる。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L01",
+      "episodeId": "vermeer-09",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "That’s his name. I had to check.",
+      "ja": "やっぱりこの人だ。作者欄、確かめちゃいました。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L02",
+      "episodeId": "vermeer-09",
+      "panel": 4,
+      "speaker": "女性",
+      "en": "What were you expecting?",
+      "ja": "どんな絵だと思ってたの？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L03",
+      "episodeId": "vermeer-09",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "Another room, I guess. Not a goddess.",
+      "ja": "また室内の絵かなって。女神だとは思わなかった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L04",
+      "episodeId": "vermeer-09",
+      "panel": 4,
+      "speaker": "女性",
+      "en": "If you understand one painting, does that mean you understand the painter?",
+      "ja": "一枚わかったら、その画家をわかったことになる？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L05",
+      "episodeId": "vermeer-09",
+      "panel": 5,
+      "speaker": "レン",
+      "en": "I thought I did. Can I ask your name?",
+      "ja": "わかったつもりでした。名前を聞いても？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L06",
+      "episodeId": "vermeer-09",
+      "panel": 5,
+      "speaker": "女性",
+      "en": "Lumière.",
+      "ja": "ルミール。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-09-L07",
+      "episodeId": "vermeer-09",
+      "panel": 6,
+      "speaker": "レン",
+      "en": "I’d only seen a few.",
+      "ja": "まだ、ほんの何枚か見ただけだった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L01",
+      "episodeId": "vermeer-10",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "A coffee, please. How much is it?",
+      "ja": "コーヒーを一杯。いくらですか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L02",
+      "episodeId": "vermeer-10",
+      "panel": 3,
+      "speaker": "売店の人",
+      "en": "One euro fifty.",
+      "ja": "1ユーロ50セントです。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L03",
+      "episodeId": "vermeer-10",
+      "panel": 3,
+      "speaker": "レン",
+      "en": "Sorry. I’m still getting used to these.",
+      "ja": "すみません。まだこの硬貨に慣れなくて。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L04",
+      "episodeId": "vermeer-10",
+      "panel": 4,
+      "speaker": "売店の人",
+      "en": "Take your time. Where are you headed?",
+      "ja": "ゆっくりでいいですよ。どちらまで？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L05",
+      "episodeId": "vermeer-10",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "Frankfurt. There’s a painting I want to see.",
+      "ja": "フランクフルトです。見たい絵があって。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L06",
+      "episodeId": "vermeer-10",
+      "panel": 4,
+      "speaker": "売店の人",
+      "en": "What’s it called?",
+      "ja": "どんな題名？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L07",
+      "episodeId": "vermeer-10",
+      "panel": 4,
+      "speaker": "レン",
+      "en": "The Geographer. Same painter as that view of Delft.",
+      "ja": "《地理学者》。デルフトの街を描いたのと同じ画家です。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-10-L08",
+      "episodeId": "vermeer-10",
+      "panel": 4,
+      "speaker": "売店の人",
+      "en": "Well, don’t miss your train telling me about it.",
+      "ja": "話してるうちに、列車を乗り逃さないでね。",
       "audioAvailable": false
     }
   ]

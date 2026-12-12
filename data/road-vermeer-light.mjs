@@ -1187,6 +1187,109 @@ const v={
           "url": "https://sammlung.staedelmuseum.de/en/work/the-geographer"
         }
       ]
+    },
+    {
+      "id": "vermeer-12",
+      "number": 397,
+      "chapterNumber": 12,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "方角を決める手",
+      "titleEn": "A Hand That Measures Distance",
+      "place": "ドイツ・フランクフルト",
+      "placeEn": "Frankfurt am Main, Germany",
+      "dateEn": "Mid-January 2002",
+      "summary": "道に迷った紙の地図から、画家が描いた地図へ。絵の外の海を知ると、手が止まった一秒の意味も変わる。",
+      "summaryEn": "The map that got Ren lost leads him to a painted one. When he learns what lay beyond the room, the pause in a man's hand starts to look different.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-12-p01.webp",
+          "alt": "レンが美術館の受付の前で、折った地図を黒いコートのポケットにしまう。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "変な折り目のついた地図をしまう。この部屋まで、午前中の半分もかかってしまった。",
+          "captionEn": "I put my badly folded map away. It had taken me half the morning to find this room."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/geographer-stadel-1149-full.jpg",
+          "alt": "フェルメール《地理学者》全図。窓のそばで男が測量用のディバイダーを持つ。戸棚には地球儀があり、壁に海図が掛かっている。",
+          "width": 915,
+          "height": 1024,
+          "caption": "戸棚の上に地球儀、壁に海図。男は、どちらを見ているようにも見えなかった。",
+          "captionEn": "There was a globe on top of the cabinet and a chart on the wall. The man didn't seem to be looking at either.",
+          "artwork": {
+            "title": "The Geographer",
+            "titleJa": "地理学者",
+            "artist": "Johannes Vermeer",
+            "collection": "Städel Museum, Frankfurt am Main",
+            "credit": "Städel Museum, Frankfurt am Main · inv. 1149 · 1669",
+            "record": "https://sammlung.staedelmuseum.de/en/work/the-geographer",
+            "original": "https://cdn.staedelmuseum.de/images/49/7c/1149/thumb-xl.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain",
+            "kind": "full",
+            "note": "The complete painting as provided by the museum. No crop or color modification.",
+            "noteJa": "所蔵館提供の全図。切り抜き・色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-12-p03.webp",
+          "alt": "展示室でレンが身を少しのり出し、右手の指を開いて絵の中の手を思い浮かべる。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "男は目を上げている。それでも指はディバイダーを開いたままだ。次にその先が紙に下りるのを、ぼくは待っていた。",
+          "captionEn": "He'd lifted his eyes, but his fingers still held the dividers apart. I waited, as if the points might come back down."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-12-p04.webp",
+          "alt": "レンが展示室のベンチで図録をひざに開き、地図の図版を指さす。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "壁の海図はインド洋だと図録で知った。品物を積んだ船が海を渡るには、その航路を割り出す人がいる。",
+          "captionEn": "The catalogue identified the Indian Ocean on the wall. Ships crossed that water, carrying goods on routes somebody had to work out."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-12-p05.webp",
+          "alt": "図録を閉じたレンが、展示室でふたたび顔を上げ、画面の外にある絵を見つめる。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "さっきと同じ場所から、卓上に落ちる同じ光を見る。あの手の小さな動きで、誰かが家から遠く離れた海へ出ていくことを、今度は想像できた。",
+          "captionEn": "From the same spot, I could still see the same light on the table. Now I could imagine that small movement of his hand sending someone a long way from home."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-12-p06.webp",
+          "alt": "レンがベンチで小さなノートにペンを走らせる。背後に次の展示室の入口が見える。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "「外の世界と切れた部屋」に線を引いた。次の部屋の入口で足が止まる。向こうで人が叫んでいた。声は聞こえないのに。",
+          "captionEn": "I crossed out “a room cut off from the world.” Then I stopped at the next doorway. People on the other side of it were shouting, though no sound came out."
+        }
+      ],
+      "endCard": "地図の線が距離を測り、人を送り出す。窓のある部屋から、海までの距離が縮んだ。",
+      "endCardEn": "A line on a map can measure a distance or send someone across it. The sea didn’t feel quite so far from that room anymore.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-12",
+      "sources": [
+        {
+          "label": "シュテーデル美術館：《地理学者》の所蔵・作品解説（1669年、1885年収蔵）",
+          "url": "https://sammlung.staedelmuseum.de/en/work/the-geographer"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -1899,6 +2002,42 @@ const v={
       "speaker": "Ren",
       "en": "Excuse me. Where are the old masters?",
       "ja": "すみません、古い時代の絵はどちらですか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-12-L01",
+      "episodeId": "vermeer-12",
+      "panel": 1,
+      "speaker": "Ren",
+      "en": "Here it is.",
+      "ja": "あった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-12-L02",
+      "episodeId": "vermeer-12",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "What's he looking at?",
+      "ja": "何を見てるんだろう。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-12-L03",
+      "episodeId": "vermeer-12",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "He hasn't finished measuring.",
+      "ja": "まだ測り終わってないんだな。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-12-L04",
+      "episodeId": "vermeer-12",
+      "panel": 4,
+      "speaker": "Ren",
+      "en": "I thought it was just a quiet room.",
+      "ja": "静かな部屋だとしか思ってなかった。",
       "audioAvailable": false
     }
   ]

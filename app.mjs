@@ -1,7 +1,7 @@
-import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=vermeer11';
+import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=vermeer12';
 import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=vermeer10';
-import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1-vermeer-light1-de11-comic10-de11';
-import {roadImage} from './lib/image-origin.mjs?v=vermeer11';
+import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1-vermeer-light1-de11-comic12';
+import {roadImage} from './lib/image-origin.mjs?v=vermeer12';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
 import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1-mina-publication1-flags-unified1-vermeer-light1-de11';

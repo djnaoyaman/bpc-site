@@ -8,12 +8,14 @@ const v={
     "chapter": 38,
     "places": [
       "オランダ",
-      "アムステルダム"
+      "アムステルダム",
+      "ドイツ",
+      "フランクフルト"
     ],
-    "mood": "2002年のヨーロッパ。フェルメールを追いながら、レンは絵を見る目を育てていく。独立連載の第1章・オランダから。",
+    "mood": "2002年のヨーロッパ。フェルメールを追いながら、レンは絵を見る目を育てていく。第1章オランダから、第2章ドイツへ。",
     "color": "#8d6142",
     "plannedEpisodes": 58,
-    "releaseChapter": "第1章 オランダ",
+    "releaseChapter": "第2章 ドイツ",
     "mediaGallery": "https://djnaoyaman.github.io/bpc-images/arcs/vermeer-light.html"
   },
   "episodes": [
@@ -1088,6 +1090,103 @@ const v={
           "url": "https://sammlung.staedelmuseum.de/en/work/the-geographer"
         }
       ]
+    },
+    {
+      "id": "vermeer-11",
+      "number": 396,
+      "chapterNumber": 11,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "地図より早い女",
+      "titleEn": "She Beat the Map",
+      "place": "ドイツ・フランクフルト",
+      "placeEn": "Frankfurt am Main, Germany",
+      "dateEn": "Mid-January 2002",
+      "summary": "駅を出て道に迷ったレンは、ようやく着いた美術館の階段で、ハーグで別れたはずの女性を見かける。",
+      "summaryEn": "Ren loses his way leaving the station. When he finally reaches the museum, someone on the steps looks like the woman he last saw in The Hague.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-11-p01.webp",
+          "alt": "レンが開いた地図を持ち、川沿いの道で男性が指す方を見る。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "駅を出てから何度か角を曲がった。川まで来ても、美術館がどちらにあるのか、地図の上と目の前の道がまだつながらない。",
+          "captionEn": "I’d turned several corners since leaving the station. Even at the river, I couldn’t make the streets on the map line up with the streets in front of me."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-11-p02.webp",
+          "alt": "濡れた交差点の角で、レンが紙の地図を読み直す。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "教わった方へ歩き出してから、地図の上下を逆に持っていたことに気づいた。駅から最初の角で、ぼくはたぶん反対に曲がっている。",
+          "captionEn": "I set off the way he pointed and realized I’d been holding the map upside down. I’d probably taken the wrong turn right out of the station."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-11-p03.webp",
+          "alt": "レンが鉄の橋の欄干のそばに立つ。川の対岸には冬の街並みが広がる。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "マイン川を渡る途中、手袋の中で指を握った。《地理学者》を見るためにここまで来たのに、自分のいる場所をつかむだけで、もうこんなに時間がかかっている。",
+          "captionEn": "Halfway across the Main, I curled my fingers inside my gloves. I’d come all this way to see The Geographer, and just figuring out where I was had taken me this long."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-11-p04.webp",
+          "alt": "レンの肩越しに、美術館の入口の階段にいる暗いコートの人影が見える。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "シュテーデル美術館の階段に、暗いコートの人がいた。ハーグで別れたはずのルミールだと思った。顔をよく見ようとしたときには、もう扉の方へ体を向けていた。",
+          "captionEn": "Someone in a dark coat stood on the steps of the Städel. For a second I thought it was Lumière, whom I’d last seen in The Hague. By the time I tried to get a good look at her face, she’d turned toward the door."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-11-p05.webp",
+          "alt": "レンが地図の角をめくる。向こうには美術館の窓が並ぶ。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "地図を折ろうとして、折り目をひとつ間違えた。同じ絵を見に来ただけかもしれない。ぼくが道に迷わなければ、先に着いたのはぼくだったかもしれない。",
+          "captionEn": "I went to fold the map and caught the wrong crease. Maybe she’d come to see the same painting. If I hadn’t gotten lost, I might have been the one who got here first."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-11-p06.webp",
+          "alt": "レンが大きな扉を抜け、暖かい明かりの廊下へ入る。",
+          "width": 1536,
+          "height": 1024,
+          "caption": "扉を押すと、川の風が止んだ。ここへ来ると自分で決めたことを思い出した。人影を確かめるにしても、まずは絵のある方へ行こう。",
+          "captionEn": "I pushed the door open and the wind off the river fell away. I remembered that I’d chosen to come here. If I wanted to find out who I’d seen, I might as well start with the painting."
+        }
+      ],
+      "endCard": "地図には、ぼくが間違えた角も、彼女らしい人が立っていた階段も載っている。でも、何を見たのかまでは書いていない。",
+      "endCardEn": "The map had the corner where I’d gone wrong and the steps where I thought I saw her. It couldn’t tell me what I’d seen.",
+      "fictionNote": "2000年代前半の美術旅行を題材に、2002年を舞台として場面・会話を構成しました。所蔵先を確認していますが、物語中の訪問日の展示を断定するものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-11",
+      "sources": [
+        {
+          "label": "マイン川を渡る鉄の橋（フランクフルト市）",
+          "url": "https://frankfurt.de/english/discover-and-experience/sightseeing/online-city-tour/iron-bridge"
+        },
+        {
+          "label": "シュテーデル美術館の所在地（フランクフルト市）",
+          "url": "https://frankfurt.de/english/museums-and-theatres/museums-at-a-glance/staedel"
+        },
+        {
+          "label": "次話に登場する《地理学者》の所蔵記録",
+          "url": "https://sammlung.staedelmuseum.de/en/work/the-geographer"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -1746,6 +1845,60 @@ const v={
       "speaker": "売店の人",
       "en": "Well, don’t miss your train telling me about it.",
       "ja": "話してるうちに、列車を乗り逃さないでね。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-11-L01",
+      "episodeId": "vermeer-11",
+      "panel": 1,
+      "speaker": "Ren",
+      "en": "Excuse me, how do I get to the Städel Museum?",
+      "ja": "すみません、シュテーデル美術館にはどう行けばいいですか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-11-L02",
+      "episodeId": "vermeer-11",
+      "panel": 1,
+      "speaker": "Passerby",
+      "en": "See that iron bridge? Cross it, then turn right. Keep the river on your right.",
+      "ja": "あの鉄の橋が見える？ 渡ったら右。川を右手に見ながら歩けばいいよ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-11-L03",
+      "episodeId": "vermeer-11",
+      "panel": 1,
+      "speaker": "Ren",
+      "en": "Across the bridge, then right. Thanks.",
+      "ja": "橋を渡って、右ですね。ありがとうございます。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-11-L04",
+      "episodeId": "vermeer-11",
+      "panel": 4,
+      "speaker": "Ren",
+      "en": "Lumière?",
+      "ja": "ルミール？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-11-L05",
+      "episodeId": "vermeer-11",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "Then again, I did get lost.",
+      "ja": "まあ、ぼくは道に迷ったんだしな。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-11-L06",
+      "episodeId": "vermeer-11",
+      "panel": 6,
+      "speaker": "Ren",
+      "en": "Excuse me. Where are the old masters?",
+      "ja": "すみません、古い時代の絵はどちらですか？",
       "audioAvailable": false
     }
   ]

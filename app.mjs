@@ -1,15 +1,15 @@
-import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=10';
+import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=vermeer11';
 import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=vermeer10';
-import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1-vermeer-light1-comic10';
-import {roadImage} from './lib/image-origin.mjs?v=vermeer10';
+import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1-vermeer-light1-de11-comic10-de11';
+import {roadImage} from './lib/image-origin.mjs?v=vermeer11';
 import {renderVillainFile, villainIds} from './lib/villains.mjs?v=vil-file-v1-spool-twoneedles1-white-sail-file1-mujiya1-cover-maker1-mediahosts1';
 import {renKebin} from './data/ren-kebin.mjs?v=ren-kebin-all-969-v1-au291298-tw299306-uz307314-neva315322-uz-dialogue2-neva-dialogue2-oman323330-fr331short-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-okinawa-english-audio1';
-import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1-mina-publication1-flags-unified1-vermeer-light1';
-import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211-clarity2-20261211-budapest2003-v1-adachi-one-plate-v1-adachi-en-v2-adachi-english-dub-v1-vermeer-light1-comic7-release10';
+import {filmHome, bindFilmHome, homeSectionId} from './lib/film-home.mjs?v=film-gate-v1-au291298-flags-tw-uz-ru-fr331short-mediahosts1-home-three-series1-mina-publication1-flags-unified1-vermeer-light1-de11';
+import {site, countries, episodes, phrases, dialogue, characters, authorParagraphs, filters, goals} from './data/content.mjs?v=folio-pillar-v1-mina-message-us-handoff-mxpe-v2-africa-v2-lastread1-zf-proof1-ink-v3-au291298-tw299306-uz307314-neva315322-uz-bridge1-uz-dialogue2-neva-dialogue2-oman323330-fr331short-oman330art2-es332short-oman-language1-neva-language-r2-uz-language-r2-tw-language-r2-oman-practice1-okinawa-goldfish1-friends2-shirt3-okinawa-english-audio1-okinawa-kit1-yuki-intro1-walk2-siberia12-v1-yuki-cast-v1-winter2000-v1-okinawa-note1-corridor1-paris2013-01-peru2002-v1-pose2-clarity20261211-clarity2-20261211-budapest2003-v1-adachi-one-plate-v1-adachi-en-v2-adachi-english-dub-v1-vermeer-light1-de11-comic7-release10';
 import {createStore} from './lib/storage.mjs';
 import {searchEpisodes, searchPhrases} from './lib/search.mjs';
 import {worldRegions, worldAreaCount} from './data/world.mjs?v=three-ways-v1-geo1';
-import {chapterFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=shared-country-flags1-vermeer-light1';
+import {chapterFlags, episodeFlags, journeyMap, setJourneyRegion} from './lib/journey-map.mjs?v=shared-country-flags1-vermeer-light1-de11';
 
 const main = document.getElementById('main');
 const countryById = new Map(countries.map(item => [item.id, item]));
@@ -241,7 +241,7 @@ function renderReader(id) {
 function renderEpisodeCard(episode) {
   const country = countryFor(episode);
   const peopleLabels = episode.personIds.slice(0, 1).map(id => labelFor(filters.people, id));
-  return `<a class="episode-card" href="${routeFor(episode)}"><div class="episode-card-top"><span class="episode-position journey-flag-label">${chapterFlags(country?.id)}${escape(country?.name)} / ${episodeLabel(episode)}</span>${statusBadge(episode.status)}</div><h3>${escape(episode.title)}</h3><p>${escape(episode.travelerMoment || episode.summary)}</p><div class="episode-place">${icon('pin')}<span>${escape(episode.place)}</span></div><div class="episode-tags"><span class="pill">${escape(categoryLabels[episode.category])}</span>${peopleLabels.map(label => `<span class="pill">${escape(label)}</span>`).join('')}</div><span class="episode-cta">${episode.status === 'published' ? '漫画と会話を読む' : 'この話の計画を見る'}</span></a>`;
+  return `<a class="episode-card" href="${routeFor(episode)}"><div class="episode-card-top"><span class="episode-position journey-flag-label">${episodeFlags(episode,country?.id)}${escape(country?.name)} / ${episodeLabel(episode)}</span>${statusBadge(episode.status)}</div><h3>${escape(episode.title)}</h3><p>${escape(episode.travelerMoment || episode.summary)}</p><div class="episode-place">${icon('pin')}<span>${escape(episode.place)}</span></div><div class="episode-tags"><span class="pill">${escape(categoryLabels[episode.category])}</span>${peopleLabels.map(label => `<span class="pill">${escape(label)}</span>`).join('')}</div><span class="episode-cta">${episode.status === 'published' ? '漫画と会話を読む' : 'この話の計画を見る'}</span></a>`;
 }
 
 function updateArcFilm(country) {

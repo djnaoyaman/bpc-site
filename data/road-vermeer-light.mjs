@@ -16,7 +16,7 @@ const v={
     "mood": "2002年のヨーロッパ。旅先でフェルメールの絵を見比べながら、レンは、覚えた知識と自分の目で見たことをノートに書く。",
     "color": "#8d6142",
     "plannedEpisodes": 58,
-    "releaseChapter": "第5章 イギリス",
+    "releaseChapter": "第3章 オーストリア",
     "mediaGallery": "https://djnaoyaman.github.io/bpc-images/arcs/vermeer-light.html"
   },
   "episodes": [
@@ -2397,6 +2397,312 @@ const v={
       "fictionNote": "停留所の人影は、レンが車窓越しに見たものとしてだけ描く。舞台はウィーンのリング周辺。実際の特定の乗車記録を再現した回ではない。",
       "fictionNoteEn": "The figure at the stop is shown only through Ren’s view. Vienna’s Ringstraße is the setting; this is not a reconstruction of a particular recorded tram journey.",
       "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-23",
+      "sources": []
+    },
+    {
+      "id": "vermeer-24",
+      "number": 409,
+      "chapterNumber": 24,
+      "countryId": "vermeer-light",
+      "title": "こちらを向かない画家",
+      "titleEn": "The Painter Who Won’t Turn",
+      "summary": "はじめに見えたのはカーテン。見終えたとき、そこは別の意味を持つ部屋になっていた。",
+      "summaryEn": "The first thing Ren sees is a curtain. The last is a different kind of room.",
+      "readingFlag": "at",
+      "place": "オーストリア・ウィーン",
+      "placeEn": "Vienna, Austria",
+      "dateEn": "Late January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-24-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "美術史美術館の階段を上るレン。",
+          "captionEn": "Ren has spent days looking at faces. This time the one he wants won't turn around.",
+          "caption": "顔を見て歩く日が続いた。今度の画家は、こちらを向いてくれない。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-24-p02-full.webp",
+          "width": 2020,
+          "height": 2400,
+          "alt": "ヨハネス・フェルメール《絵画芸術》の全図。",
+          "captionEn": "Johannes Vermeer, The Art of Painting. Kunsthistorisches Museum, Vienna.",
+          "caption": "ヨハネス・フェルメール《絵画芸術》。ウィーン美術史美術館。",
+          "artwork": {
+            "title": "The Art of Painting",
+            "titleJa": "The Art of Painting",
+            "artist": "Johannes Vermeer",
+            "collection": "Kunsthistorisches Museum Wien",
+            "credit": "Johannes Vermeer · Kunsthistorisches Museum Wien",
+            "record": "https://artsandculture.google.com/story/the-art-of-painting/KQWhTLphPokuKg",
+            "original": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-24-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "絵のカーテンから奥へ目を移し、画家の後ろ姿を追うレン。",
+          "captionEn": "His eye goes past the curtain, up to the map, down to the woman, then back to the painter's striped sleeve. The room could almost be an ordinary studio.",
+          "caption": "カーテンを通り過ぎ、地図から女性へ、縞の袖へと戻る。アトリエの何げない一日にも見えた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-24-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "紙の案内を開き、クリオと地図の意味を知る。",
+          "captionEn": "The guide calls her Clio, the muse of history. Her trumpet and book are clues. The map is not a neutral scrap of wall decoration either.",
+          "caption": "解説には、歴史をつかさどるクリオとある。ラッパと本がその手がかり。壁の地図にも、ただの飾りではない意味がある。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-24-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "同じ部屋に戻るように、画家が絵を描く姿を見直すレン。",
+          "captionEn": "He looks again. Someone has chosen what to put behind the model, what to hide behind the curtain, what to let the painter do with his back to us.",
+          "caption": "見直す。モデルの背後に何を置くか。カーテンで何を隠すか。画家はなぜこちらに背を向けるのか。全部、誰かが選んだ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-24-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "館外で立ち止まり、同じ絵を見直したことをノートに書くレン。",
+          "captionEn": "“I thought I'd walked into a painter's room,” he writes. “Maybe I walked into an argument for painting.”",
+          "caption": "「画家の部屋に入ったと思った。絵を描くってどういうことか、その問いに入り込んだのかもしれない。」"
+        }
+      ],
+      "endCard": "「画家の部屋に入ったと思った。絵を描くってどういうことか、その問いに入り込んだのかもしれない。」",
+      "endCardEn": "“I thought I'd walked into a painter's room,” he writes. “Maybe I walked into an argument for painting.”",
+      "fictionNote": "クリオと地図の歴史的意味は所蔵館の解説に基づく。「見せるために作られた部屋」と受け取るのはレンの解釈。",
+      "fictionNoteEn": "The museum identifies the model as Clio and reads historical meaning in the map. Ren's sense of a staged room is an interpretation, not a portrait identification.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-24",
+      "sources": []
+    },
+    {
+      "id": "vermeer-25",
+      "number": 410,
+      "chapterNumber": 25,
+      "countryId": "vermeer-light",
+      "title": "雪の中で働く人",
+      "titleEn": "People at Work in Snow",
+      "summary": "斜面の下まで、人がいる。だれも主役の順番を待っていない。",
+      "summaryEn": "A hill full of people. No one waiting to be the hero.",
+      "readingFlag": "at",
+      "place": "オーストリア・ウィーン",
+      "placeEn": "Vienna, Austria",
+      "dateEn": "Late January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-25-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "雪に滑らないよう片手を広げ、道を下るレン。",
+          "captionEn": "He puts a foot on the slope. The sole slips a little before catching.",
+          "caption": "斜面に足を置く。靴底が少しだけ滑って、止まった。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-25-p02-full.webp",
+          "width": 2400,
+          "height": 1721,
+          "alt": "ピーテル・ブリューゲル《雪中の狩人》の全図。",
+          "captionEn": "Pieter Bruegel the Elder, Hunters in the Snow (Winter), 1565. Kunsthistorisches Museum, Vienna.",
+          "caption": "ピーテル・ブリューゲル《雪中の狩人》、1565年。ウィーン美術史美術館。",
+          "artwork": {
+            "title": "Hunters in the Snow (Winter)",
+            "titleJa": "Hunters in the Snow (Winter)",
+            "artist": "Pieter Bruegel the Elder",
+            "collection": "Kunsthistorisches Museum Wien, GG 1838",
+            "credit": "Pieter Bruegel the Elder · Kunsthistorisches Museum Wien, GG 1838",
+            "record": "https://zeitendernatur.khm.at/en/chapter-ii-the-seasons-a-la-bruegel/",
+            "original": "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_d._%C3%84.,_,_Kunsthistorisches_Museum_Wien,_Gem%C3%A4ldegalerie_-_J%C3%A4ger_im_Schnee_(Winter)_-_GG_1838_-_Kunsthistorisches_Museum.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-25-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "手前の狩人から犬へ視線を送るレン。",
+          "captionEn": "First he follows the hunters, then the dogs. The whole pack is going downhill, but each animal seems to get there a little differently.",
+          "caption": "まず狩人、次に犬を追う。みな坂を下りていく。けれど、一匹ずつ歩き方が違って見える。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-25-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "季節連作と注文した人物の解説を読み、ノートを開く。",
+          "captionEn": "The label places it in a series of seasons commissioned by Niclaes Jonghelinck. One winter is only part of what he asked to see.",
+          "caption": "解説によれば、ニクラース・ヨンゲリンクの注文で描いた季節の連作。冬は、注文された一年の一部だった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-25-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "絵の遠景にいる小さな人へ目を移すレン。",
+          "captionEn": "He follows a small figure at the bottom of the valley. Then another. Looking turns into waiting for their next step.",
+          "caption": "谷の底にいる小さな人を目で追う。次はその隣の人。見ているうちに、彼らが次の一歩を出すのを待っていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-25-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "帰りの道で誰かが雪をかく音に立ち止まるレン。",
+          "captionEn": "Out in the street, a shovel scrapes once. Ren slows down, hoping to hear it again.",
+          "caption": "外へ出ると、シャベルが道をこする音がした。もう一度聞こえないかと、歩く速さを落とした。"
+        }
+      ],
+      "endCard": "外へ出ると、シャベルが道をこする音がした。もう一度聞こえないかと、歩く速さを落とした。",
+      "endCardEn": "Out in the street, a shovel scrapes once. Ren slows down, hoping to hear it again.",
+      "fictionNote": "1565年の作品がニクラース・ヨンゲリンクの注文による連作に属することは所蔵館解説に基づく。現代の雪道の場面は創作で、名画への描き足しではない。",
+      "fictionNoteEn": "The Kunsthistorisches Museum places the 1565 panel in a commission for Niclaes Jonghelinck. The modern walker and street worker are original narrative scenes, not additions to the painting.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-25",
+      "sources": []
+    },
+    {
+      "id": "vermeer-26",
+      "number": 411,
+      "chapterNumber": 26,
+      "countryId": "vermeer-light",
+      "title": "金色の近さ",
+      "titleEn": "Close to the Gold",
+      "summary": "光は絵の中に描くものだと思っていた。この絵では、展示室の光にも出番がある。",
+      "summaryEn": "Ren expects paint to imitate light. Here the room has a part to play.",
+      "readingFlag": "at",
+      "place": "オーストリア・ウィーン",
+      "placeEn": "Vienna, Austria",
+      "dateEn": "Late January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-26-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "雪の残るベルヴェデーレへ向かうレン。",
+          "captionEn": "By the time Ren reaches the Belvedere, the snow outside has almost lost its shine.",
+          "caption": "レンがベルヴェデーレに着くころには、外の雪の光が鈍くなっていた。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-26-p02-full.webp",
+          "width": 2392,
+          "height": 2400,
+          "alt": "グスタフ・クリムト《接吻》の全図。",
+          "captionEn": "Gustav Klimt, The Kiss (Lovers). Belvedere, Vienna.",
+          "caption": "グスタフ・クリムト《接吻》。ウィーン、ベルヴェデーレ。",
+          "artwork": {
+            "title": "The Kiss (Lovers)",
+            "titleJa": "The Kiss (Lovers)",
+            "artist": "Gustav Klimt",
+            "collection": "Belvedere, Vienna, 912",
+            "credit": "Gustav Klimt · Belvedere, Vienna, 912",
+            "record": "https://www.belvedere.at/en/press/klimt-collection-belvedere",
+            "original": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-26-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "金色の衣と手や顔の立体感に見入るレン。",
+          "captionEn": "The black blocks on the robe sit flat. The hand doesn't. His eye keeps crossing that little boundary.",
+          "caption": "衣の黒い四角は平らに見える。手はそうじゃない。その小さな境目を、目が何度も行き来する。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-26-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "紙に並べた金箔と黄色い印刷。左の金箔だけが、斜めの光を返している。",
+          "captionEn": "He reads about Klimt's Vienna Secession years and the metal leaf in the painting. It isn't only a question of how he painted gold.",
+          "caption": "ウィーン分離派の時代と、この絵に使われた金属箔について読む。どう金色を描いたのか、というだけの話ではなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-26-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "距離を保ち、横に一歩ずれて見直すレン。",
+          "captionEn": "Ren takes a small step sideways. The robe is the same robe. The warmth slips somewhere else.",
+          "caption": "レンが横へ一歩ずれる。衣は同じなのに、あたたかく見える場所が移った。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-26-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "ノートにフェルメールの光とクリムトの金の違いを書き留めるレン。",
+          "captionEn": "“Vermeer paints the light. I think Klimt lets some of it in from the room.” He leaves a little room after ‘I think.’",
+          "caption": "「フェルメールは光を描く。クリムトは部屋の光まで借りている気がする。」『気がする』の後ろには、余白を残した。"
+        }
+      ],
+      "endCard": "「フェルメールは光を描く。クリムトは部屋の光まで借りている気がする。」『気がする』の後ろには、余白を残した。",
+      "endCardEn": "“Vermeer paints the light. I think Klimt lets some of it in from the room.” He leaves a little room after ‘I think.’",
+      "fictionNote": "クリムトは1897年のウィーン分離派創設に参加。《接吻》に金属箔が使われ、作品は1908年に購入された。作中の2002年1月の訪問当日における展示は確認できておらず、所蔵に基づく創作。",
+      "fictionNoteEn": "Klimt co-founded the Vienna Secession in 1897; The Kiss features metal leaf and was acquired by the collection in 1908. The precise display on Ren's fictional January 2002 visit has not been documented.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-26",
       "sources": []
     },
     {

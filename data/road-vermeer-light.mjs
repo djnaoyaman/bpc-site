@@ -2224,6 +2224,93 @@ const v={
           "url": "https://www.codart.nl/art-works/dresdens-vermeer-restored/"
         }
       ]
+    },
+    {
+      "id": "vermeer-22",
+      "number": 407,
+      "chapterNumber": 22,
+      "countryId": "vermeer-light",
+      "title": "余白を残して",
+      "titleEn": "Leave a Little Room",
+      "summary": "ドレスデンを発つ前、レンは美術館から持ち帰ったノートを開く。まだ、まっさらなページには移らない。",
+      "summaryEn": "Before leaving Dresden, Ren opens the notebook he carried out of the gallery. He doesn’t need a clean page yet.",
+      "readingFlag": "de",
+      "place": "ドイツ・ドレスデンからウィーンへ",
+      "placeEn": "Dresden, Germany / Train toward Vienna",
+      "dateEn": "January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-22-p01.jpg",
+          "width": 990,
+          "height": 660,
+          "alt": "Ren crosses wet tram rails on a snowy Dresden street before dawn.",
+          "captionEn": "Dresden was still dark. The café across the tracks had already put its lights on.\n\nI’d read about the brothel scene in the catalogue the day before. What stayed with me was a coin hanging over an open hand.",
+          "caption": "ドレスデンはまだ暗い。線路の向こうでは、カフェにもう明かりがついていた。\n\n昨日、図録で読んだのは娼家の場面だった。だけど目に残ったのは、開いた手の上に浮く一枚の硬貨だった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-22-p02.jpg",
+          "width": 990,
+          "height": 660,
+          "alt": "A hand in a black sleeve draws an eraser away from an open notebook and a closed catalogue.",
+          "captionEn": "The waitress set down my coffee. “Done with the eraser?”",
+          "caption": "店員がコーヒーを置いた。「消しゴム、もう使わないの？」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-22-p03.jpg",
+          "width": 990,
+          "height": 660,
+          "alt": "A pencil draws one fine strike through a notebook line without rubbing the writing out.",
+          "captionEn": "I did the same to “Bosch was an early Surrealist.” It embarrassed me a little that the line had once felt so neat.",
+          "caption": "「ボスは昔のシュルレアリスム」にも一本。書いたときは、ずいぶんうまく言えたつもりだった。ちょっと恥ずかしい。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-22-p04.jpg",
+          "width": 990,
+          "height": 660,
+          "alt": "Ren speaks to a clerk at a railway ticket window in Dresden.",
+          "captionEn": "At the ticket window, the clerk said, “Vienna?”",
+          "caption": "駅の窓口で係員が聞いた。「ウィーンですか？」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-22-p05.jpg",
+          "width": 990,
+          "height": 660,
+          "alt": "From behind, Ren walks along a snowy platform toward a passenger carriage.",
+          "captionEn": "I thought of the open hand in The Procuress again. A gesture I'd barely noticed could change what I saw in the faces around it.\n\nIn Vienna I wanted to see The Art of Painting. My question wasn’t what kind of painter Vermeer was anymore. It was how he showed somebody painting.",
+          "caption": "《取り持ち女》のあの開いた手を、また思い出した。見落としかけた手つきひとつで、周りの顔まで違って見える。\n\nウィーンでは《絵画芸術》を見たい。もう気になるのは、フェルメールが何の画家かじゃない。絵を描く人を、どう見せているかだ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-22-p06.jpg",
+          "width": 990,
+          "height": 660,
+          "alt": "Ren sits beside a broad train window as snowy fields pass. A blank notebook page lies beside him.",
+          "captionEn": "The first fields were beginning to show through the window.",
+          "caption": "窓の向こうに、白い畑が見えはじめた。"
+        }
+      ],
+      "endCard": "古い一行は、そのままにした。新しいページには、余白を残した。",
+      "endCardEn": "I left the old line where it was. On the new page, I left room.",
+      "fictionNote": "舞台は2002年1月。ドレスデンでの人物・会話は創作です。列車の便名・時刻・正確な経路は特定していません。《取り持ち女》は前話で図録により鑑賞。《絵画芸術》は次の観察対象として名を挙げるのみで、この話では図版を掲載しません。",
+      "fictionNoteEn": "A story set in January 2002. Dresden, the people and dialogue are fictionalized; the narrative gives no exact train, time or itinerary. The Procuress was seen in a printed catalogue in the preceding episode. The Art of Painting is named as the next object of inquiry and is not reproduced here.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-22",
+      "sources": []
     }
   ],
   "dialogue": [
@@ -3359,6 +3446,33 @@ const v={
       "speaker": "Ren",
       "en": "Early doesn't mean he couldn't do it yet. It means he was doing something else.",
       "ja": "初期だから、まだ描けなかったんじゃない。別のことを描いていたんだ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-22-L01",
+      "episodeId": "vermeer-22",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "“I thought I needed it,” I said. “I don’t think I do.”",
+      "ja": "「使うつもりだったんですけど。いらないみたいです」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-22-L02",
+      "episodeId": "vermeer-22",
+      "panel": 3,
+      "speaker": "Voices",
+      "en": "“Vermeer paints quiet women.” I drew one line through it. You could still read every word.",
+      "ja": "「フェルメールは静かな女性の画家」。一本だけ線を引いた。一字ずつ、まだ読める。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-22-L03",
+      "episodeId": "vermeer-22",
+      "panel": 4,
+      "speaker": "Voices",
+      "en": "“Yes, please.” The clerk slid the ticket under the glass. I caught it with my palm up, without thinking.",
+      "ja": "「はい、お願いします」。ガラスの下を切符がすべってきた。気づけば、手のひらを上にして受け取っていた。",
       "audioAvailable": false
     }
   ]

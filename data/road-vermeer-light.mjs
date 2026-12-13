@@ -1501,6 +1501,90 @@ const v={
           "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_A_Lady_and_Two_Gentlemen_-_WGA24639.jpg"
         }
       ]
+    },
+    {
+      "id": "vermeer-15",
+      "number": 400,
+      "chapterNumber": 15,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "スープの湯気",
+      "titleEn": "Steam over the Bowl",
+      "place": "ドイツ・ブラウンシュヴァイク",
+      "placeEn": "Braunschweig, Germany",
+      "dateEn": "January 2002",
+      "summary": "雪を払って、レンは小さな食堂へ。スープを頼んだはずが、店員がパンを二つ持ち上げた。",
+      "summaryEn": "Ren brushes off the snow and steps into a small eatery. He thought he'd ordered soup. Now the woman behind the counter is holding up two kinds of bread.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-15-p01.jpg",
+          "width": 1536,
+          "height": 1024,
+          "alt": "雪の道から小さな食堂に入ったレンが、入口のベルの下でコートの肩を払う。",
+          "caption": "曇った窓からは見えなかったが、扉にはベルがついていた。入ると一度だけ鳴った。コートの肩から溶けかけの雪を払った。",
+          "captionEn": "A bell rang as I stepped inside. You couldn't see it through the fogged-up window. I brushed the melting snow off my coat."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-15-p02.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが食堂のカウンターで、スープの載った黒板を指さす。",
+          "caption": "黒板に、湯気の立つ器が描いてあった。スープなら、どう注文するかはわかる。ぼくは黒板を指さした。",
+          "captionEn": "A steaming bowl was drawn on the slate. Soup. At least I knew how to order that. I pointed at the board."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-15-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "食堂のカウンター越しに店員がパンについて尋ね、手袋を手にしたレンが耳を傾ける。",
+          "caption": "パン、という言葉だけ拾えた。手袋を外し終わらないうちに、残りは通りすぎてしまった。",
+          "captionEn": "I caught the word for bread. The rest went by before I’d got my gloves off."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-15-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "店員が薄切りパンと丸パンを一つずつ持ち上げ、聞き違いに気づいたレンが笑う。",
+          "caption": "店員は片手に薄切りを一枚、もう片方に丸パンを持ち上げた。それでようやく質問がわかった。ぼくが先に笑い、向こうも笑った。",
+          "captionEn": "She held a slice in one hand and a roll in the other. Now I understood the question. I laughed first, and then she did too."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-15-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが丸パンをちぎって湯気の立つスープにひたす。木のテーブルにはナプキンがある。",
+          "caption": "丸パンを割ると、皮がぱりっと鳴った。柔らかいほうをスープにひたした。ひじのそばに、ナプキンが折って置いてあった。",
+          "captionEn": "The roll cracked when I broke it open. I dipped the soft half in the soup. There was a clean napkin waiting by my elbow."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-15-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "曇った窓のそばで、レンが旅行ノートと鉄道の紙の時刻表を開く。",
+          "caption": "折った時刻表を取り出して、ベルリンの行を探した。ノートの明日の日付の下に書き、時刻表をコートのポケットに入る大きさにたたみ直した。",
+          "captionEn": "I took out the folded timetable and ran my finger down to Berlin. I wrote it under tomorrow’s date in my notebook, then folded the timetable small enough to fit in my coat pocket."
+        }
+      ],
+      "endCard": "扉のところで、もう一度お礼を言おうと振り向いた。店員はもう次の客の前にいた。片手に薄切り、もう片方に丸パン。",
+      "endCardEn": "At the door, I looked back to thank her again. She’d already turned to the next customer. A slice in one hand, a roll in the other.",
+      "fictionNote": "2002年1月を舞台にした創作です。食堂と会話は特定の店・人物を再現したものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-15",
+      "sources": []
     }
   ],
   "dialogue": [
@@ -2375,6 +2459,69 @@ const v={
       "speaker": "Ren",
       "en": "Somewhere warm. That'll do.",
       "ja": "暖かいところ。いまはそれでいい。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L01",
+      "episodeId": "vermeer-15",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "Could I get the soup, please?",
+      "ja": "スープをもらえますか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L02",
+      "episodeId": "vermeer-15",
+      "panel": 3,
+      "speaker": "Server",
+      "en": "Sliced bread or a roll?",
+      "ja": "薄切りパンと丸パン、どっちにする？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L03",
+      "episodeId": "vermeer-15",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "Yes, please.",
+      "ja": "はい、お願いします。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L04",
+      "episodeId": "vermeer-15",
+      "panel": 4,
+      "speaker": "Server",
+      "en": "This one or this one?",
+      "ja": "こっち？　それともこっち？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L05",
+      "episodeId": "vermeer-15",
+      "panel": 4,
+      "speaker": "Ren",
+      "en": "The roll. Sorry, I thought you were asking if I wanted bread.",
+      "ja": "丸いほう。すみません、パンがいるかって聞かれたのかと。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L06",
+      "episodeId": "vermeer-15",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "Thanks. I needed that.",
+      "ja": "ありがとう。助かります。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-15-L07",
+      "episodeId": "vermeer-15",
+      "panel": 6,
+      "speaker": "Ren",
+      "en": "Berlin tomorrow.",
+      "ja": "明日はベルリンだ。",
       "audioAvailable": false
     }
   ]

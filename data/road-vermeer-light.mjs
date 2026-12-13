@@ -13,10 +13,10 @@ const v={
       "フランクフルト",
       "ブラウンシュヴァイク"
     ],
-    "mood": "2002年のヨーロッパ。フェルメールを追いながら、レンは絵を見る目を育てていく。第1章オランダから、第2章ドイツへ。",
+    "mood": "2002年のヨーロッパ。旅先でフェルメールの絵を見比べながら、レンは、覚えた知識と自分の目で見たことをノートに書く。",
     "color": "#8d6142",
     "plannedEpisodes": 58,
-    "releaseChapter": "第2章 ドイツ",
+    "releaseChapter": "第5章 イギリス",
     "mediaGallery": "https://djnaoyaman.github.io/bpc-images/arcs/vermeer-light.html"
   },
   "episodes": [
@@ -53,12 +53,12 @@ const v={
         },
         {
           "layout": "wide",
-          "caption": "中でコートの前をゆるめる。展示室には先に来ている女性がいた。レンが足を止めたのは、絵が思ったより小さかったからだ。",
-          "captionEn": "Inside, he loosens his coat. A woman is already in the room. What stops him is how small the painting is.",
-          "src": "./assets/noir-vermeer/vermeer-01-p02.webp",
-          "alt": "Ren pauses in a museum doorway. A woman in a dark coat stands farther down the room.",
-          "width": 1536,
-          "height": 1024
+          "caption": "入口でコートの前をゆるめた。床の光を、黒い線の入った白い布がよぎった。レンの足を止めたのは、その奥の絵が思ったより小さかったからだ。",
+          "captionEn": "He loosens his coat at the doorway. A fold of white fabric marked in black crosses the light on the floor. What stops him is how small the painting beyond it is.",
+          "src": "./assets/noir-vermeer/vermeer-01-p02-marge-v1.webp",
+          "alt": "扉のそば、床に落ちた光の端に白い衣装の裾だけが入る。",
+          "width": 1280,
+          "height": 853
         },
         {
           "layout": "artwork-whole",
@@ -143,12 +143,12 @@ const v={
         },
         {
           "layout": "wide",
-          "caption": "帰ろうと振り向くと、部屋の先に、さっきの暗い色のコートが見えた。",
-          "captionEn": "As he turns to leave, he catches sight of the same dark coat at the far end of the room.",
-          "src": "./assets/noir-vermeer/vermeer-01-p06.webp",
-          "alt": "Over Ren’s shoulder, a woman in a dark coat looks back from the far end of the gallery.",
-          "width": 1536,
-          "height": 1024
+          "caption": "帰ろうと振り向くと、部屋の先に、さっきの白い衣装が見えた。黒い帽子の下の顔は、よく見えなかった。",
+          "captionEn": "As he turns to leave, he catches sight of the same white outfit at the far end. He can’t make out the face under the black hat.",
+          "src": "./assets/noir-vermeer/vermeer-01-p06-marge-v1.webp",
+          "alt": "レンの肩越し。部屋の先に、黒い帽子と白い衣装の輪郭が見える。",
+          "width": 1280,
+          "height": 853
         }
       ],
       "endCard": "レンは彼女を一度見て、すぐに絵へ戻った。牛乳はまだ落ちつづけていた。",
@@ -197,21 +197,21 @@ const v={
         },
         {
           "layout": "wide",
-          "caption": "ノートは開いたままだ。向かいで椅子を引く音がして顔を上げると、展示室にいた女性だった。",
-          "captionEn": "The notebook is open beside him. When the chair across from him scrapes, he looks up. It’s the woman from the gallery.",
-          "src": "./assets/noir-vermeer/vermeer-02-p03.webp",
-          "alt": "Ren looks up from his notebook as the woman in the dark coat draws up a chair.",
-          "width": 1536,
-          "height": 1024
+          "caption": "ノートは開いたままだ。椅子を引く音がして顔を上げると、白い袖に黒い線が見えた。さっきの展示室にいた人だろうか。",
+          "captionEn": "The notebook is still open. A chair scrapes. He looks up and sees black marks across a white sleeve. Could it be the woman from the gallery?",
+          "src": "./assets/noir-vermeer/vermeer-02-p03-marge-v1.webp",
+          "alt": "テーブル越しに、白黒の袖で椅子を引く人の手が見える。",
+          "width": 1280,
+          "height": 853
         },
         {
           "layout": "wide",
-          "caption": "彼女の目が、題名の横に残した空欄へ落ちる。レンはまだそこに何を書くか決めていなかった。",
-          "captionEn": "She looks where he’s left space next to every title. He hasn’t decided what to put there.",
-          "src": "./assets/noir-vermeer/vermeer-02-p04.webp",
-          "alt": "From over Ren’s shoulder, the woman studies the empty space on his page.",
-          "width": 1536,
-          "height": 1024
+          "caption": "彼女の目が、題名の横に残した空欄へ落ちたように見えた。レンはまだ、そこに何を書くか決めていなかった。",
+          "captionEn": "She seems to look at the space beside the title. Ren hasn’t decided what to put there yet.",
+          "src": "./assets/noir-vermeer/vermeer-02-p04-marge-v1.webp",
+          "alt": "開いたノートの脇に、白い衣装と黒い帽子の縁が一部見える。",
+          "width": 1280,
+          "height": 853
         },
         {
           "layout": "wide",
@@ -680,8 +680,8 @@ const v={
       "place": "オランダ・ハーグ",
       "placeEn": "The Hague, the Netherlands",
       "dateEn": "Early January 2002",
-      "summary": "ハーグの美術館で、見覚えのある暗いコートが目に入る。《真珠の耳飾りの少女》の前でレンは、名前のわからない顔を見つめる。",
-      "summaryEn": "A familiar coat catches Ren’s eye in The Hague. In front of the girl with the pearl earring, he discovers how much a tiny spot of light can do.",
+      "summary": "ハーグの美術館で、見覚えのある黒い帽子と白い肩が目に入る。《真珠の耳飾りの少女》の前でレンは、名前のわからない顔を見つめる。",
+      "summaryEn": "A familiar black hat catches Ren’s eye in The Hague. In front of the girl with the pearl earring, he discovers how much a tiny spot of light can do.",
       "status": "published",
       "scriptedComic": true,
       "artJourney": true,
@@ -703,12 +703,12 @@ const v={
         },
         {
           "layout": "wide",
-          "caption": "暗いコートに見覚えがあった。レンの目には、アムステルダムのあの女性が、また先に来ていたように見えた。",
-          "captionEn": "Ren recognizes the dark coat from Amsterdam. To him, it looks like she got here first again.",
-          "src": "./assets/noir-vermeer/vermeer-07-p02.webp",
-          "alt": "From behind Ren, a woman in a dark coat is visible near the end of a gallery.",
-          "width": 1536,
-          "height": 1024
+          "caption": "窓ガラスに、見覚えのある黒い帽子と白い肩が浮かんだ。レンには、あの女性がまた先に来ていたように見えた。",
+          "captionEn": "A black hat and a white shoulder appear in the glass. It looks to Ren as though the woman has beaten him here again.",
+          "src": "./assets/noir-vermeer/vermeer-07-p02-marge-v1.webp",
+          "alt": "曇った窓に、黒い帽子と白い肩の形が映ったように見える。",
+          "width": 1280,
+          "height": 853
         },
         {
           "layout": "artwork-whole",
@@ -737,10 +737,10 @@ const v={
           "layout": "wide",
           "caption": "耳飾りの外側を目でなぞり、金具を探す。小さな光のほうがずっと見つけやすい。",
           "captionEn": "He looks for the outside edge of the earring, then for a hook. The little patch of light is much easier to find.",
-          "src": "./assets/noir-vermeer/vermeer-07-p04.webp",
-          "alt": "Ren looks off to his right, keeping his eye on the painted light.",
-          "width": 1536,
-          "height": 1024,
+          "src": "./assets/noir-vermeer/vermeer-07-p04-marge-v1.webp",
+          "alt": "画面をじっと見続けるレンの目を大きく寄って描く。",
+          "width": 1280,
+          "height": 853,
           "detail": {
             "src": "./assets/noir-vermeer/girl-mauritshuis-670-detail-earring.webp",
             "alt": "A small, bright patch beneath the ear in Girl with a Pearl Earring.",
@@ -766,10 +766,10 @@ const v={
           "layout": "wide",
           "caption": "図録では「トローニー」と呼んでいた。誰の顔かを伝える肖像画とは違い、顔立ちや人物の型を描く絵だ。",
           "captionEn": "The catalogue calls it a tronie: a study of a face or a type, not a portrait meant to tell you who the sitter was.",
-          "src": "./assets/noir-vermeer/vermeer-07-p05.webp",
-          "alt": "Ren holds open a paper catalogue, with the dark-coated woman at the edge of his view.",
-          "width": 1536,
-          "height": 1024
+          "src": "./assets/noir-vermeer/vermeer-07-p05-marge-v1.webp",
+          "alt": "開いた図録とレンの手。視界の端に白地に黒い線の折り目が入る。",
+          "width": 1280,
+          "height": 853
         },
         {
           "layout": "wide",
@@ -914,7 +914,7 @@ const v={
       "placeEn": "The Hague, the Netherlands",
       "dateEn": "Early January 2002",
       "summary": "真珠の耳飾りを描いたのと同じ画家が、神話の一場面を描いていた。レンが作者欄を確かめると、あの女性が初めて名乗る。",
-      "summaryEn": "The painter of the girl with the pearl also painted a scene from myth. As Ren checks the name in his catalogue, the woman in the dark coat tells him hers.",
+      "summaryEn": "The painter of the girl with the pearl also painted a scene from myth. As Ren checks the name in his catalogue, the woman in black and white tells him hers.",
       "status": "published",
       "scriptedComic": true,
       "artJourney": true,
@@ -968,19 +968,19 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-09-p04.webp",
-          "alt": "レンの肩越しに見えた暗いコートの女性。",
-          "width": 1536,
-          "height": 1024,
-          "caption": "暗いコートが肩越しに見えた。レンは図録を閉じかけて、まだ同じページを指で押さえている。",
-          "captionEn": "A dark coat appears over his shoulder. Ren almost closes the catalogue, but his finger is still holding the page."
+          "src": "./assets/noir-vermeer/vermeer-09-p04-marge-v1.webp",
+          "alt": "広げた図録を押さえるレンの手。白地に黒い線の衣装がすぐ横に入る。",
+          "width": 1280,
+          "height": 853,
+          "caption": "図録を閉じかけた指が止まった。白い布に黒い線。その折り目が、ノートの余白に入ってきた。",
+          "captionEn": "He’s about to close the catalogue when his fingers stop. White fabric, black marks. One fold edges into the blank space of his notebook."
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-09-p05.webp",
-          "alt": "同じ視点でルミールを見つめるレン。",
-          "width": 1536,
-          "height": 1024,
+          "src": "./assets/noir-vermeer/vermeer-09-p05-marge-v1.webp",
+          "alt": "扉の陰に黒い帽子と白い肩。マルジュが名乗るのをレンが聞く。",
+          "width": 1280,
+          "height": 853,
           "caption": "女性は絵から目を離して名前を言った。思わず聞き返しそうになるほど、小さな声だった。",
           "captionEn": "The woman looks away from the painting and says her name. She says it so softly he almost asks her to repeat it."
         },
@@ -1144,12 +1144,12 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-11-p04.webp",
-          "alt": "レンの肩越しに、美術館の入口の階段にいる暗いコートの人影が見える。",
-          "width": 1536,
-          "height": 1024,
-          "caption": "シュテーデル美術館の階段に、暗いコートの人がいた。ハーグで別れたはずのルミールだと思った。顔をよく見ようとしたときには、もう扉の方へ体を向けていた。",
-          "captionEn": "Someone in a dark coat stood on the steps of the Städel. For a second I thought it was Lumière, whom I’d last seen in The Hague. By the time I tried to get a good look at her face, she’d turned toward the door."
+          "src": "./assets/noir-vermeer/vermeer-11-p04-marge-v1.webp",
+          "alt": "シュテーデル美術館の階段の先に、黒い帽子と白い衣装の人影。",
+          "width": 1280,
+          "height": 853,
+          "caption": "シュテーデル美術館の階段で、黒い帽子と白い衣装が目に入った。ハーグで別れたはずのマルジュかと思った。顔を見ようとしたときには、もう扉の方を向いていた。",
+          "captionEn": "A black hat and a white outfit on the Städel steps. For a second I thought it was Marge, whom I’d last seen in The Hague. By the time I tried to see her face, she was turning toward the door."
         },
         {
           "layout": "wide",
@@ -1420,12 +1420,12 @@ const v={
       "panels": [
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-14-p01.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "灰色の冬の光の下、レンが美術館の扉の向こうに消える黒いコートを見る。",
-          "caption": "ブラウンシュヴァイクに着いた。美術館の入口で、見覚えのあるコートが扉の向こうへ入っていった。追いかけるにはまだ名前を呼べる距離だった。ぼくは呼ばなかった。",
-          "captionEn": "I made it to Braunschweig. At the museum entrance, a coat I thought I knew slipped through the door. She was still close enough to call to. I didn't."
+          "src": "./assets/noir-vermeer/vermeer-14-p01-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "閉まりかけの扉の向こうで、黒い線の入った白い布が揺れる。",
+          "caption": "ブラウンシュヴァイクに着いた。美術館の入口で、白い布に走る黒い線が扉の向こうへ消えた。まだ名前を呼べる距離だった。ぼくは呼ばなかった。",
+          "captionEn": "In Braunschweig a white fold patterned in black disappears through the museum door. She’s still close enough to call. I don’t."
         },
         {
           "layout": "artwork-whole",
@@ -1452,12 +1452,12 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-14-p03.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "レンが展示室で声の方へ振り向く。少し離れた壁際に、よく似た黒いコートの女性が立つ。",
-          "caption": "声がして振り向いた。入口で見たコートに似ている。顔は、あのときちゃんと見たんだっけ。",
-          "captionEn": "I turned at the sound of her voice. The coat looked like the one at the entrance. Had I actually seen her face out there?"
+          "src": "./assets/noir-vermeer/vermeer-14-p03-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "声の方へ振り向くと、柱の陰に黒い帽子と白い肩らしき形がある。",
+          "caption": "声がして振り向いた。黒い帽子と、入口で見たのに似た白い肩。でも、ぼくは顔まで見ていたんだっけ。",
+          "captionEn": "I turn at the sound of her voice. A black hat. A white shoulder like the one at the entrance. But did I ever see her face?"
         },
         {
           "layout": "wide",
@@ -1597,8 +1597,8 @@ const v={
       "place": "ドイツ・ベルリン",
       "placeEn": "Berlin, Germany",
       "dateEn": "January 2002",
-      "summary": "昨日の絵で覚えたことを、レンはベルリンでも口にする。ルミールに尋ねられ、グラスの向こうに何が見えるか、もう一度たしかめる。",
-      "summaryEn": "In Berlin, Ren repeats a lesson he learned from another picture. A question from Lumière sends him back to the glass, to see what it does and doesn’t reveal.",
+      "summary": "昨日の絵で覚えたことを、レンはベルリンでも口にする。マルジュに尋ねられ、グラスの向こうに何が見えるか、もう一度たしかめる。",
+      "summaryEn": "In Berlin, Ren repeats a lesson he learned from another picture. A question from Marge sends him back to the glass, to see what it does and doesn’t reveal.",
       "status": "published",
       "scriptedComic": true,
       "artJourney": true,
@@ -1643,10 +1643,10 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-16-p03.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "展示室でレンに問いかけるルミール",
+          "src": "./assets/noir-vermeer/vermeer-16-p03-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "つばが目元に影を落とす黒い帽子と、黒い線の走る白い肩。レンの位置からの見え方。",
           "caption": "案内役のつもりなんてなかった。言い終わるかどうかのところで、彼女が聞いた。",
           "captionEn": "I hadn’t meant to start talking like a guide. I’d only just got to the end of the sentence when she asked me."
         },
@@ -1807,8 +1807,8 @@ const v={
     {
       "title": "閉じても残る窓",
       "titleEn": "The Window That Stayed",
-      "summary": "ベルリンの宿で、ノートの文がすべてルミールの声になる夢を見た。目を覚ましたレンは、読んだことと自分の目で見たことを、別の行に書き直す。",
-      "summaryEn": "In a Berlin boarding room, every line in Ren’s notebook takes on Lumière’s voice in a dream. When he wakes, he gives the things he read and the things he saw a line of their own.",
+      "summary": "ベルリンの宿で、ノートの文がすべてマルジュの声になる夢を見た。目を覚ましたレンは、読んだことと自分の目で見たことを、別の行に書き直す。",
+      "summaryEn": "In a Berlin boarding room, every line in Ren’s notebook takes on Marge’s voice in a dream. When he wakes, he gives the things he read and the things he saw a line of their own.",
       "id": "vermeer-18",
       "number": 403,
       "chapterNumber": 18,
@@ -1851,8 +1851,8 @@ const v={
           "width": 1536,
           "height": 1024,
           "alt": "夢のノートを上から見たレンの視点。紙しか見えず、部屋に人影はない",
-          "caption": "ルミールの声だった。次の、自分で書いた行を読んでみた。それも彼女の声になった。机のそばには誰も見えなかった。",
-          "captionEn": "It was Lumière’s voice. I tried the next line, the one I’d written myself. That came out in her voice too. I couldn’t see anyone at the table."
+          "caption": "マルジュの声だった。次の、自分で書いた行を読んでみた。それも彼女の声になった。机のそばには誰も見えなかった。",
+          "captionEn": "It was Marge’s voice. I tried the next line, the one I’d written myself. That came out in her voice too. I couldn’t see anyone at the table."
         },
         {
           "layout": "wide",
@@ -1900,8 +1900,8 @@ const v={
     {
       "title": "エルベの向こう",
       "titleEn": "Across the Elbe",
-      "summary": "冬のドレスデン。エルベ川の向こうで見覚えのあるコートが止まり、古典絵画館の入口にも同じ色を見た。レンが覚えていたのは、顔ではなく、川の幅だった。",
-      "summaryEn": "In winter Dresden, a familiar-looking coat stops on the far bank of the Elbe. Ren sees the same colour again at the picture gallery. What he can remember clearly is how wide the river was, not the face.",
+      "summary": "冬のドレスデン。エルベ川の向こうで白っぽい影が止まり、古典絵画館の入口にも同じ色を見た。レンが覚えていたのは、顔ではなく、川の幅だった。",
+      "summaryEn": "In winter Dresden, a pale figure stops on the far bank of the Elbe. Ren sees the same colour again at the picture gallery. What he can remember clearly is how wide the river was, not the face.",
       "id": "vermeer-19",
       "number": 404,
       "chapterNumber": 19,
@@ -1931,12 +1931,12 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-19-p02.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "レンの肩越しに見る冬のエルベ川。向こう岸の人影はごく小さい",
-          "caption": "先に川へ出た。向こう岸で、葉を落とした木のそばに人影が止まった。暗いコートを見て、ルミールを思い出した。あの距離では、どちらを向いているかさえわからなかった。",
-          "captionEn": "I went down to the river first. A figure on the far bank stopped beside a bare tree. Something about the dark coat made me think of Lumière. At that distance I couldn’t even tell which way she was looking."
+          "src": "./assets/noir-vermeer/vermeer-19-p02-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "冬のエルベ川の向こう、木のそばに白っぽい小さな影が見える。",
+          "caption": "先に川へ出た。向こう岸の裸の木のそばに、白っぽい影が止まった。上の黒いところを帽子だと思って、マルジュのことが浮かんだ。あの距離では、顔も向きも分からない。",
+          "captionEn": "I go down to the river first. A pale shape stops beside a bare tree on the far bank. I take the dark bit above it for a hat, and think of Marge. From there I can’t see a face, or even which way the figure is turned."
         },
         {
           "layout": "wide",
@@ -1949,12 +1949,12 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-19-p04.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "ドレスデン古典絵画館の石造りの入口付近を歩くレン。窓とアーチが続く",
-          "caption": "絵画館の入口で地図をポケットへ入れかけたとき、石の戸口を暗い色の袖が横切った。ほんの一瞬、彼女だと思った。今度も顔は見ていなかった。",
-          "captionEn": "At the gallery entrance, I was sliding the map into my pocket when a dark sleeve moved past the stone doorframe. For a second I was sure it was hers. I hadn’t seen the face this time, either."
+          "src": "./assets/noir-vermeer/vermeer-19-p04-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "ポケットに地図を押し込むレンの手の先で、石の戸口を白い袖がよぎる。",
+          "caption": "絵画館の入口で地図をポケットへ入れかけた。石の戸口を黒い線の入った白い袖が横切り、ほんの一瞬、彼女だと思った。今度も顔は見ていなかった。",
+          "captionEn": "At the gallery I’m sliding the map into my pocket when a white sleeve with a black mark crosses the doorway. For a second I think it’s her. Again, I haven’t seen a face."
         },
         {
           "layout": "wide",
@@ -1971,8 +1971,8 @@ const v={
           "width": 1536,
           "height": 1024,
           "alt": "絵画館の石の入口を背に、手のひらでノートを支えて書きとめるレン",
-          "caption": "ノートに三行書いた。向こう岸のコート。絵画館の袖。どちらの顔も見ていない。その下を、少し空けておいた。",
-          "captionEn": "In the notebook I wrote three lines. A coat on the far bank. A sleeve at the gallery. I didn’t see either face. I left a little space underneath."
+          "caption": "ノートに三行書いた。向こう岸の白い影。絵画館の袖。どちらの顔も見ていない。その下を、少し空けておいた。",
+          "captionEn": "In the notebook I write three lines. A pale shape across the river. A sleeve at the gallery. Neither face seen. I leave a little space underneath."
         }
       ],
       "endCard": "最後の一行に指を置いた。それから中へ入って、絵を見に行った。",
@@ -2060,12 +2060,12 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-20-p04.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "レンの肩越しに見える展示室の端。隣の人の暗い衣服だけが端に入り、顔は見えない",
-          "caption": "すぐ横から声がした。ルミールのように聞こえた。振り向かず、そのまま絵を見た。",
-          "captionEn": "The question came from just beside me. It sounded like Lumière. I kept looking at the painting instead of turning my head."
+          "src": "./assets/noir-vermeer/vermeer-20-p04-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "レンが絵を見たまま、画面の端に白い衣装の折り目だけが入り込む。",
+          "caption": "すぐ横から声がした。マルジュのように聞こえた。振り向かず、そのまま絵を見た。",
+          "captionEn": "The question came from just beside me. It sounded like Marge. I kept looking at the painting instead of turning my head."
         },
         {
           "layout": "wide",
@@ -2078,10 +2078,10 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-20-p06.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "展示室の出入口近くで、見た順に短くノートへ書きとめるレン",
+          "src": "./assets/noir-vermeer/vermeer-20-p06-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "戸口の光を足元に感じながら、レンが開いたノートへ見たものを書きとめる。",
           "caption": "戸口でノートを開いた。手紙。顔。映った顔。壁。もう一度、手紙。何を読んでいるかはわからない。どこを見たかは、書けた。",
           "captionEn": "At the doorway, I opened my notebook. Letter. Face. Reflection. Wall. Letter again. I still didn’t know what she was reading. I could say where I’d looked."
         }
@@ -2179,10 +2179,10 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-21-p04.webp",
-          "width": 1536,
-          "height": 1024,
-          "alt": "レンの手が開いたページを押さえる。曇った窓に、暗いコートと口元らしきものだけが映る。",
+          "src": "./assets/noir-vermeer/vermeer-21-p04-marge-v1.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "雨に濡れた窓に黒い帽子と白い肩が映ったように見え、レンの手が図録の端を押さえる。",
           "caption": "親指はもうページの端に入っていた。そこを見られた気がした。窓ガラスの、彼女の口があるはずのところが動いた。ページを押さえ直した。",
           "captionEn": "My thumb had already slipped under the corner. The voice caught me doing it. In the window, something moved where her mouth should have been. I set the page flat."
         },
@@ -2310,6 +2310,1359 @@ const v={
       "fictionNote": "舞台は2002年1月。ドレスデンでの人物・会話は創作です。列車の便名・時刻・正確な経路は特定していません。《取り持ち女》は前話で図録により鑑賞。《絵画芸術》は次の観察対象として名を挙げるのみで、この話では図版を掲載しません。",
       "fictionNoteEn": "A story set in January 2002. Dresden, the people and dialogue are fictionalized; the narrative gives no exact train, time or itinerary. The Procuress was seen in a printed catalogue in the preceding episode. The Art of Painting is named as the next object of inquiry and is not reproduced here.",
       "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-22",
+      "sources": []
+    },
+    {
+      "id": "vermeer-23",
+      "number": 408,
+      "chapterNumber": 23,
+      "countryId": "vermeer-light",
+      "title": "環状線の窓",
+      "titleEn": "The Ring Through Glass",
+      "summary": "降りる停留所は決めていた。そこに、もう誰かが待っていた。",
+      "summaryEn": "Ren knows where to get off. Then he sees someone already waiting there.",
+      "readingFlag": "at",
+      "place": "オーストリア・ウィーン",
+      "placeEn": "Vienna, Austria",
+      "dateEn": "Late January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-23-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "冬の環状道路を赤とクリーム色の路面電車が曲がる。",
+          "captionEn": "The tram rounds a corner. For a moment all the buildings lean the same way.",
+          "caption": "電車が角を曲がる。一瞬、街の建物がみな同じ方へ傾く。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-23-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "手袋の親指で折り畳みの路線図を押さえる。",
+          "captionEn": "One stop more. He has marked it with the tip of a pencil.\n\nOn the way from Dresden, I’d crossed out a sentence in my notebook. By the time we reached Vienna I was looking for her reaction to it.",
+          "caption": "あと一駅。鉛筆の先で印をつけておいた。\n\nドレスデンを出る前に、ノートの一文に線を引いた。ウィーンに着くころには、彼女がそれをどう思うか、もう気になっていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-23-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "曇った路面電車の窓越しに、停留所の白い衣装と黒い帽子らしき形を見たレン。顔は見えない。",
+          "captionEn": "Through the fogged window, I saw something white and a tall black hat. Marge?\n\nI’d only just learned to leave that old sentence crossed out. Now I wanted her to say I’d got it right.",
+          "caption": "曇った窓の向こうに白い衣装と、背の高い黒い帽子が見えた。マルジュか？\n\nあの一文を消さずにおけたばかりなのに。今度は彼女から「それでいい」と言ってもらいたくなっていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-23-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "立ち上がらないレンの足元で、電車の扉が閉まる。",
+          "captionEn": "He could step out and ask. Before he chooses, the doors close.\n\nA voice by the door: “Getting off?”",
+          "caption": "降りて声をかけることもできた。決められずにいるうちに、扉が閉まる。\n\nドアの近くで誰かが聞いた。「降ります？」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-23-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "次の停留所で降り、雪の残る道を歩き出すレン。",
+          "captionEn": "He gets off one stop late. The route he drew has no room for the corner he takes.\n\nThe map said I’d gone too far. I tried the next street anyway.",
+          "caption": "ひと駅先で降りた。自分で引いた道順にはない角を曲がる。\n\n地図では一駅行きすぎている。それでも、次の角を曲がってみた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-23-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "レンが紙の地図をしまい、予定にない道の先を見る。",
+          "captionEn": "He folds the map where it has no crease. He'll have to look up now.",
+          "caption": "折り目のないところで地図をたたむ。これで、顔を上げて歩くしかない。"
+        }
+      ],
+      "endCard": "明日は《絵画芸術》を見る。最初にどこを見るかまで、あの人に決めてもらうことはない。",
+      "endCardEn": "Tomorrow I’d see The Art of Painting. I didn’t need her to tell me where to start looking.",
+      "fictionNote": "停留所の人影は、レンが車窓越しに見たものとしてだけ描く。舞台はウィーンのリング周辺。実際の特定の乗車記録を再現した回ではない。",
+      "fictionNoteEn": "The figure at the stop is shown only through Ren’s view. Vienna’s Ringstraße is the setting; this is not a reconstruction of a particular recorded tram journey.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-23",
+      "sources": []
+    },
+    {
+      "id": "vermeer-31",
+      "number": 416,
+      "chapterNumber": 31,
+      "countryId": "vermeer-light",
+      "title": "映り込むパリ",
+      "titleEn": "Paris in the Glass",
+      "summary": "パリの街を写真に撮るつもりだった。川に出ると、いつの間にか、ある人を探していた。",
+      "summaryEn": "I came to photograph Paris. By the river, I caught myself looking for someone instead.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-31-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンがセーヌ川沿いの石の階段を降りる。冷たい川面の向こうに冬の建物が並ぶ。",
+          "captionEn": "The Seine looked like a strip of beaten lead. I put a fresh roll into my little camera and went down to the water.",
+          "caption": "セーヌ川は、打ち延ばした鉛のようだった。小さなカメラに新しいフィルムを入れて、水辺へ降りた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-31-p02.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "雨ににじむ店の窓の端に、張り出した白い肩のような形と黒い筆跡めいた影。",
+          "captionEn": "In the wet shop window, something white jutted out like a shoulder, with a black mark trailing across it. I thought of her before I could tell what I was seeing.",
+          "caption": "濡れた店の窓で、白いものが肩のように張り出し、黒い筆跡めいた影がそこを横切った。何が見えているか分かるより先に、彼女を思い浮かべた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-31-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "手袋を片手だけ外したレンが、コンパクトなフィルムカメラを上げる。",
+          "captionEn": "“Hold still.” I said it under my breath, though there was no one I could ask.",
+          "caption": "『動かないで』。頼める相手がいるかも分からないのに、小さな声に出た。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-31-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "自転車の車輪が手前をよぎり、窓が一瞬隠れる。",
+          "captionEn": "A bicycle cut between me and the window. I pressed the shutter anyway. The film wound on with a soft mechanical whirr.",
+          "caption": "自転車が窓との間を横切った。それでもシャッターを切った。小さな機械音がして、フィルムが送られた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-31-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "石の欄干から落ちた雫が、川面に小さな輪をつくる。",
+          "captionEn": "Below the parapet, a drop hit the water. I'd come down for the river. I'd spent the first frame looking past it.",
+          "caption": "欄干の下で、雫が川に当たった。川を見に降りてきたのに、一枚目は川の向こうばかり見ていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-31-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが石のアーチの下でカメラを下ろし、川の方を向き直す。",
+          "captionEn": "I lowered the camera. Tomorrow at the Louvre, I wanted to find out what I was doing when I said I was looking.",
+          "caption": "カメラを下ろした。明日ルーヴルで、見ると言いながら、自分が何をしているのか確かめたかった。"
+        }
+      ],
+      "endCard": "カメラを下ろした。明日ルーヴルで、見ると言いながら、自分が何をしているのか確かめたかった。",
+      "endCardEn": "I lowered the camera. Tomorrow at the Louvre, I wanted to find out what I was doing when I said I was looking.",
+      "fictionNote": "小型35ミリフィルムカメラは時代設定に合わせたもの。窓はレンの視点だけで描き、誰がいたかも、マルジュが写真に写ったかも確定しない。",
+      "fictionNoteEn": "The camera is a period-appropriate compact 35 mm camera. The window is seen through Ren alone; the frame establishes neither an identity nor a photograph of Marge.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-31",
+      "sources": []
+    },
+    {
+      "id": "vermeer-32",
+      "number": 417,
+      "chapterNumber": 32,
+      "countryId": "vermeer-light",
+      "title": "星を動かす手",
+      "titleEn": "A Hand That Moves the Stars",
+      "summary": "フランクフルトのノートには「地図」と書いた。パリの絵では、別の手が天球儀に伸びていた。",
+      "summaryEn": "My notes from Frankfurt said “map.” In Paris, another hand had reached for a globe.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-32-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "ルーヴルの石の通路で、レンが以前のノートを開いている。",
+          "captionEn": "At the Louvre, I found a note from Frankfurt: a man, a window, a world he couldn't see all at once. I left the notebook open.",
+          "caption": "ルーヴルで、フランクフルトの書きつけを見つけた。男、窓、一度には見渡せない世界。ノートは開いたままにした。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-32-p02-full.jpg",
+          "width": 4401,
+          "height": 5000,
+          "alt": "天文学者の全図。室内の人物が窓の光の中、天球儀に手を伸ばす。",
+          "captionEn": "There was a window again. This man had a globe within reach.",
+          "caption": "また窓がある。今度の男は、手を伸ばせば天球儀に届く。",
+          "artwork": {
+            "title": "The Astronomer",
+            "titleJa": "天文学者",
+            "artist": "Johannes Vermeer",
+            "collection": "Musée du Louvre",
+            "credit": "Johannes Vermeer · Musée du Louvre · RF 1983 28 · 1668 · Wikimedia Commons",
+            "record": "https://collections.louvre.fr/ark:/53355/cl010064324",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Astronomer_-_1668.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-32-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが少し顔を上げ、同じ場所から視線を動かす。",
+          "captionEn": "I followed his hand, then the open book, then the light. They weren't a list of things in a room. They gave my eye somewhere to go.",
+          "caption": "手を追い、開いた本を見て、光へ戻った。部屋の物を数えているんじゃない。目に行き先ができた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-32-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "チケットの横に、地図の線と丸い球の形だけをレンが書き分ける。",
+          "captionEn": "One studied the earth; the other reached toward a model of the sky. In Frankfurt I'd started with the map. Here my eye started with the hand.",
+          "caption": "一人は地上を調べ、もう一人は空の模型に手を伸ばす。フランクフルトでは地図から見た。ここでは手から始まった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-32-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "通路でレンがマフラーの端を押さえ、考え込む。",
+          "captionEn": "“I like how he makes looking feel like work.” I surprised myself by being able to say why.",
+          "caption": "『見ることが、仕事になる感じがいい』。なぜそう思うかが言えたことに、自分で驚いた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-32-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "階段に窓枠の影が伸び、レンの鉛筆がノートの上で止まる。",
+          "captionEn": "I wrote down the path my eye had taken. The next painting would ask me to get closer.",
+          "caption": "目がたどった順をメモした。次の絵では、もっと近くから見ることになる。"
+        }
+      ],
+      "endCard": "目がたどった順をメモした。次の絵では、もっと近くから見ることになる。",
+      "endCardEn": "I wrote down the path my eye had taken. The next painting would ask me to get closer.",
+      "fictionNote": "天球儀、本、窓、伸ばした手は画面で確認できる。二枚の比較はレンの鑑賞で、モデルの人物同定ではない。",
+      "fictionNoteEn": "The globe, book, window and outstretched hand are visible. The side-by-side judgment is Ren’s, not a claim that the men are identified sitters.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-32",
+      "sources": []
+    },
+    {
+      "id": "vermeer-33",
+      "number": 418,
+      "chapterNumber": 33,
+      "countryId": "vermeer-light",
+      "title": "小さな画面の午後",
+      "titleEn": "An Afternoon in a Small Painting",
+      "summary": "絵のことをずっと書きつけてきた。小さな一枚の前で、ノートを下ろした。",
+      "summaryEn": "I'd been writing notes about pictures. A tiny painting made me put the notebook down.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-33-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "部屋の入口でレンが足を緩める。床の木目に午後の光が斜めに渡る。",
+          "captionEn": "There was room to stand back, but the painting itself was so small that I took a step closer.",
+          "caption": "後ろへ下がれる広さはあった。けれど絵があまりに小さくて、まず一歩近づいた。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-33-p02-full.jpg",
+          "width": 1000,
+          "height": 1209,
+          "alt": "レースを編む女の全図。伏せた目、手、糸の色が小さな画面に集まる。",
+          "captionEn": "At first I saw a woman bent over her work.",
+          "caption": "最初は、手元に体を傾けて働く人が見えた。",
+          "artwork": {
+            "title": "The Lacemaker",
+            "titleJa": "レースを編む女",
+            "artist": "Johannes Vermeer",
+            "collection": "Musée du Louvre",
+            "credit": "Johannes Vermeer · Musée du Louvre · MI 1448 · ca. 1669–1670 · Wikimedia Commons",
+            "record": "https://collections.louvre.fr/ark:/53355/cl010064918",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Lacemaker_-_WGA24689.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-33-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンの目元。視線が絵の細い糸を追っている。",
+          "captionEn": "A little closer, and her fingers and the strands came apart. The red at the front didn't look like something I could pick up.",
+          "caption": "少し近づくと、指と糸がほどけた。手前の赤は、指でつまめるものには見えなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-33-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "ベンチに座ったレンの袖と、ほどけかけたウールの糸が画面に入る。",
+          "captionEn": "I remembered moving in and out in front of the Milkmaid in Amsterdam. I'd known what it felt like before I'd learned how to talk about it.",
+          "caption": "アムステルダムで《牛乳を注ぐ女》の前を行ったり来たりしたことを思い出した。言葉を覚える前に、体のほうが知っていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-33-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが石の床でかかとを一歩引く。",
+          "captionEn": "I stepped back. The loose marks came together, and the woman was working again. I grinned before I could write anything.",
+          "caption": "一歩戻る。ばらばらだった跡が集まり、その人がまた仕事を始めた。何か書くより先に、笑っていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-33-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "マレ地区の石壁に薄い午後の光が残り、レンは奥のアーチへ向かう。",
+          "captionEn": "Outside, the afternoon hadn't got any brighter. I was looking a bit longer. I wanted to see what happened when there wasn't just one place to stand.",
+          "caption": "外の午後は明るくなっていなかった。僕は少しだけ長く見ていた。立つ場所が一つでない絵では、何が起きるだろう。"
+        }
+      ],
+      "endCard": "外の午後は明るくなっていなかった。僕は少しだけ長く見ていた。立つ場所が一つでない絵では、何が起きるだろう。",
+      "endCardEn": "Outside, the afternoon hadn't got any brighter. I was looking a bit longer. I wanted to see what happened when there wasn't just one place to stand.",
+      "fictionNote": "原画は小さい。距離で変わるのは絵具の見え方で、作品自体ではない。アムステルダムの記憶は以前の絵の流用をせず言葉でつなぐ。",
+      "fictionNoteEn": "The original is small. Moving closer and farther changes Ren’s perception of paint, not the painting. The memory of Amsterdam is expressed without recycling an earlier panel.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-33",
+      "sources": []
+    },
+    {
+      "id": "vermeer-35",
+      "number": 420,
+      "chapterNumber": 35,
+      "countryId": "vermeer-light",
+      "title": "現像を待つ",
+      "titleEn": "Waiting for the Prints",
+      "summary": "封筒に入っていたのは、同じ街なのに、覚えていた天気ではなかった。",
+      "summaryEn": "The envelope held the same city, but not the weather I remembered.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-35-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "冬の通りから写真店の奥が見える。入口近くでレンが待っている。",
+          "captionEn": "The lab clerk told me to come back after lunch. I spent it walking streets I thought I'd already photographed.",
+          "caption": "写真店の人に、昼のあとで来るように言われた。撮ったはずの通りを歩いて、昼を過ごした。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-35-p02.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンの指先の横に紙の封筒と35ミリのネガが並ぶ。",
+          "captionEn": "The prints slid out of a paper sleeve. I tilted the first one toward the counter light.",
+          "caption": "写真が紙の袋から滑り出た。一枚目を店の灯りへ傾けた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-35-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンの手が、記憶より青く暗く写ったセーヌ川の写真を持つ。",
+          "captionEn": "I'd remembered the river as pale. On paper it was almost blue-black. I looked from the print to the window and back.",
+          "caption": "白っぽい川を覚えていた。紙の上では青みのある黒に近かった。写真から窓へ、窓から写真へと目を戻した。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-35-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "紙焼き写真の端に、正体の分からないにじみがある。",
+          "captionEn": "At the edge of another print was a dark blur. A coat, a shadow, the dark side of a passing bicycle. The photograph couldn't tell me.",
+          "caption": "別の写真の端に、暗いにじみがあった。コートか、影か、通りすぎた自転車の暗い面か。写真は答えてくれなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-35-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "喫茶店でレンが鉛筆を持ち、以前のメモの隣に短い問いを書き足す。",
+          "captionEn": "I'd been using ‘looks like the real thing’ as a test. Beside it I wrote: Like which version? The afternoon, the print, or what I remember?",
+          "caption": "『現実に似ている』ことを物差しにしていた。その横へ書いた。どの現実に。あの午後か、紙の上か、自分の記憶か。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-35-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが石造りの入口で写真をしまう。奥の灯りだけが暖かい。",
+          "captionEn": "I left the prints in their sleeve. Tomorrow I'd look at a picture that didn't try to give me daylight at all.",
+          "caption": "写真は袋に戻した。明日は、昼の光を見せようとしない絵を見る。"
+        }
+      ],
+      "endCard": "写真は袋に戻した。明日は、昼の光を見せようとしない絵を見る。",
+      "endCardEn": "I left the prints in their sleeve. Tomorrow I'd look at a picture that didn't try to give me daylight at all.",
+      "fictionNote": "観察、記憶、フィルムの違いを描く。にじみに写った人物は特定できない。写真は物語上の小道具。",
+      "fictionNoteEn": "This episode distinguishes observation, memory and film. The last blur identifies no person, and the photographs themselves are historical-fiction props.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-35",
+      "sources": []
+    },
+    {
+      "id": "vermeer-36",
+      "number": 421,
+      "chapterNumber": 36,
+      "countryId": "vermeer-light",
+      "title": "炎に顔を寄せる",
+      "titleEn": "Close to the Flame",
+      "summary": "フェルメールの部屋の窓が教えてくれた見方がある。炎の絵は、もう一つを教えてくれた。",
+      "summaryEn": "The window in Vermeer's rooms had taught me one way to look. A flame offered another.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-36-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンがルーヴルで、昼の明るさから少し暗い展示室へ入っていく。",
+          "captionEn": "I came in from a hall full of daylight. It took a moment before the darkness in this room looked like anything but darkness.",
+          "caption": "昼の光が満ちた通路から入った。この部屋の暗さが、ただの暗さでなくなるまでに少し間があった。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-36-p02-full.jpg",
+          "width": 960,
+          "height": 1345,
+          "alt": "ラ・トゥール《灯火の前のマグダラのマリア》の全図。暗がりに小さな炎と横顔が浮かぶ。",
+          "captionEn": "The flame held one side of her face. The other side was almost lost in the room.",
+          "caption": "炎が顔の片側を受け止めていた。もう一方は、ほとんど部屋の闇の中だった。",
+          "artwork": {
+            "title": "Magdalene with the Night Light",
+            "titleJa": "灯火の前のマグダラのマリア",
+            "artist": "Georges de La Tour",
+            "collection": "Musée du Louvre",
+            "credit": "Georges de La Tour · Musée du Louvre · RF 1949 11 · ca. 1642–1644 · Wikimedia Commons",
+            "record": "https://collections.louvre.fr/ark:/53355/cl010066780",
+            "original": "https://commons.wikimedia.org/wiki/File:La_Tour_-_La_Madeleine_%C3%A0_la_veilleuse_dite_La_Madeleine_Terff,_vers_1642_-_1644,_RF_1949_11.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-36-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが暗い室内で見ている。木の縁に小さな琥珀色の光がにじむ。",
+          "captionEn": "I traced the boundary where the warm colour gave way to dark. I couldn't draw a clean line all the way around it.",
+          "caption": "温かい色が暗さに変わる境目を目でたどった。きれいな一本の線で、すべてを囲めるわけではなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-36-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが薄い解説冊子を開く。指がページの端を留めている。",
+          "captionEn": "The guide called her Mary Magdalene. It connected the scene to penitence and reflection. I no longer knew what I'd meant by ‘just a dark painting’.",
+          "caption": "案内は、この人をマグダラのマリアと呼んだ。悔い改めや黙想と結びつけている。ただ暗い絵、と言った自分の意味が、もう分からなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-36-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが窓のある通路へ戻る。石の壁に淡い昼の光が入る。",
+          "captionEn": "Vermeer's windows had made me notice what daylight picks out. Here I was noticing how much a painter could leave dark.",
+          "caption": "フェルメールの窓では、昼の光が何を拾うかに気づいた。ここでは、どれだけのものを暗いまま残せるかを見ていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-36-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "出口の石壁のそばで、レンが見えない声のする方を向く。",
+          "captionEn": "I liked both ways of lighting a room. As I reached the door, I heard a voice ask how much of that liking was mine.",
+          "caption": "部屋を照らす二つのやり方が、どちらも好きだった。扉に近づくと、その好みのどこまでが僕のものか、と問う声がした。"
+        }
+      ],
+      "endCard": "部屋を照らす二つのやり方が、どちらも好きだった。扉に近づくと、その好みのどこまでが僕のものか、と問う声がした。",
+      "endCardEn": "I liked both ways of lighting a room. As I reached the door, I heard a voice ask how much of that liking was mine.",
+      "fictionNote": "ルーヴル所蔵RF 1949 11の作品を全図で示す。炎と闇は宗教的な背景にも照らして見つめるが、一つの意味に固定しない。",
+      "fictionNoteEn": "The full plate is the Louvre's RF 1949 11 version. The flame and darkness are read alongside religious context, not reduced to a single symbolic key.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-36",
+      "sources": []
+    },
+    {
+      "id": "vermeer-37",
+      "number": 422,
+      "chapterNumber": 37,
+      "countryId": "vermeer-light",
+      "title": "探しているのは誰",
+      "titleEn": "Who Are You Looking For?",
+      "summary": "どこに見る価値があるか、言えるようになったつもりだった。雨の中から、それは誰の言葉かと聞かれた。",
+      "summaryEn": "I had learned to say what made a painting worth looking at. A voice in the rain asked whose words those were.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-37-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "マレ地区の雨のアーケード。レンが振り向くが、その先は画面外に切れている。",
+          "captionEn": "Rain rattled on the window. The voice was close enough to make me turn. “That thing you said about Picasso. Isn't it somebody else's sentence?”",
+          "caption": "雨が窓を打った。思わず振り向く近さから声がした。『さっきのピカソの話。誰かの言葉でしょう』"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-37-p02.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "雨粒の向こうに、白いひだと黒い筆跡めいた影がガラスの端にかすむ。顔は見えない。",
+          "captionEn": "“Would you have judged it differently without that story?” I knew the answer before I wanted to give it. “Probably.”",
+          "caption": "『その話を知らなかったら、違う評価をした？』。答えはもう出ていた。言いたくはなかった。『たぶん』"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-37-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "口を開きかけたレン。鉛筆を握る指が止まっている。",
+          "captionEn": "“Then someone else made up your mind for you.” A smart reply arrived. I opened my mouth and let it go.",
+          "caption": "『じゃあ、誰かに評価を決めてもらったのね』。気の利いた言い返しが浮かんだ。口を開き、それを言わずにおいた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-37-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "窓際の台に開いたノート。レンの指がページを上から順に押さえる。",
+          "captionEn": "“I read what she did. I looked at the hand against the cheek again. I still don't like every turn of the face. But I can tell you what made me look longer.”",
+          "caption": "『彼女が何をした人か読んだ。それから、頬に添えた手をまた見た。顔の線は、まだ全部好きにはなれない。でも、なぜ長く見たのかは話せる』"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-37-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "雨に濡れた窓が奥へ続き、道路の灯りが暗がりににじむ。",
+          "captionEn": "There was a pause, just long enough for me to start wanting her approval. I didn't give the pause a second answer.",
+          "caption": "間があった。認めてもらいたいと思い始めるには、十分な長さだった。二つ目の答えは足さなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-37-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "暮れた路地へレンが踏み出す。手には折った切符がある。",
+          "captionEn": "I walked out into the rain with the question still in my head. At the station the next morning, I would put it in the bag with the rest.",
+          "caption": "問いがまだ頭にあるまま、雨へ出た。翌朝、駅へ行く。これも残りの荷物と一緒に鞄に入れよう。"
+        }
+      ],
+      "endCard": "問いがまだ頭にあるまま、雨へ出た。翌朝、駅へ行く。これも残りの荷物と一緒に鞄に入れよう。",
+      "endCardEn": "I walked out into the rain with the question still in my head. At the station the next morning, I would put it in the bag with the rest.",
+      "fictionNote": "出会いはレンの知覚だけで描く。マルジュは安心させず、客観的な実在や診断も与えない。",
+      "fictionNoteEn": "The encounter is shown through Ren's perceptions. Marge does not reassure him, establish an objective presence or supply a diagnosis.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-37",
+      "sources": []
+    },
+    {
+      "id": "vermeer-38",
+      "number": 423,
+      "chapterNumber": 38,
+      "countryId": "vermeer-light",
+      "title": "海峡の下へ",
+      "titleEn": "Under the Channel",
+      "summary": "もう一枚には収まらないリストを、そのまま海峡の向こうへ持っていった。",
+      "summaryEn": "My list no longer fit on a single page. I took it across the Channel anyway.",
+      "readingFlag": "fr",
+      "place": "フランス・Paris → Channel Tunnel → London Waterloo International",
+      "placeEn": "Paris → Channel Tunnel → London Waterloo International",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-38-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "朝のパリ北駅。レンが大きなガラス屋根の下で列車を待つ。",
+          "captionEn": "At the Gare du Nord, the cold climbed through the soles of my shoes. The end of the platform was still dark.",
+          "caption": "パリ北駅では、靴底から冷たさが上がってきた。ホームの先はまだ暗かった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-38-p02.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "客車のテーブルに紙の切符とノート。順位表だった線に鉛筆の跡が重なる。",
+          "captionEn": "I had started a list of the paintings I liked best. Now I couldn't keep a list without leaving something out: scale, distance, a story, the first thing I saw.",
+          "caption": "好きな絵を上から並べていた。今は、並べるたびに何かが抜ける。大きさ、距離、読んだ話、最初に目に入った形。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-38-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが座席で、ノートを茶色の鞄へ差し込む。",
+          "captionEn": "I shut the notebook. I still wanted facts. I didn't need them to hand me a verdict before I'd sat with the picture.",
+          "caption": "ノートを閉じた。事実はまだ知りたい。でも、絵の前で時間を過ごすより先に、結論まで渡してもらわなくていい。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-38-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "トンネルで窓が黒くなり、レンの手と小さな車内灯だけが映る。",
+          "captionEn": "Under the Channel, the window became a mirror. I could see my hand on the bag. For once I didn't search the edges.",
+          "caption": "海峡の下で窓が鏡になった。鞄に置いた自分の手が見える。このときは、端のほうを探さなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-38-p05.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "濡れた線路の向こうにロンドンの屋根が見える。",
+          "captionEn": "The glass cleared into low roofs and wet track. I let London enter the frame at its own speed.",
+          "caption": "窓の向こうに低い屋根と濡れた線路が戻った。ロンドンが、ロンドンの速さで視界に入ってくるのを待った。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-38-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "ウォータールー・インターナショナルの湾曲した屋根の下で、レンがホームへ降りる。",
+          "captionEn": "Waterloo International. As the doors opened I reached for the bag, not the notebook. I wanted to see the station first.",
+          "caption": "ウォータールー・インターナショナル。扉が開いて手を伸ばしたのは、ノートでなく鞄だった。まず駅を見たかった。"
+        }
+      ],
+      "endCard": "ウォータールー・インターナショナル。扉が開いて手を伸ばしたのは、ノートでなく鞄だった。まず駅を見たかった。",
+      "endCardEn": "Waterloo International. As the doors opened I reached for the bag, not the notebook. I wanted to see the station first.",
+      "fictionNote": "2002年のユーロスターはセント・パンクラスでなくウォータールー・インターナショナルに到着。特定日ダイヤを主張しない冬の創作場面。",
+      "fictionNoteEn": "In 2002, Eurostar arrived at Waterloo International, not St Pancras. This is a fictional winter trip without a claimed date-specific timetable.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-38",
+      "sources": []
+    },
+    {
+      "id": "vermeer-39",
+      "number": 424,
+      "chapterNumber": 39,
+      "countryId": "vermeer-light",
+      "title": "先に着いた影",
+      "titleEn": "The Shadow That Got There First",
+      "summary": "ロンドンへ着いた。けれど、ある人には追いつけなかったような気がした。",
+      "summaryEn": "Ren has caught up with London. For a moment, he thinks he hasn't caught up with someone else.",
+      "readingFlag": "gb",
+      "place": "イギリス・Waterloo International",
+      "placeEn": "Waterloo International, London",
+      "dateEn": "February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-39-p01.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Ren steps off the Eurostar onto a rain-lit platform at Waterloo International.",
+          "captionEn": "Waterloo International. The platform smelled of wet wool and hot brakes.",
+          "caption": "ウォータールー・インターナショナル。ホームには、濡れたウールと熱いブレーキの匂いがした。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-39-p02.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Ren checks his train ticket and the coins in his bag.",
+          "captionEn": "Ren found a pound coin under two euros. He could buy a cup of tea here. That was one thing he was sure of.",
+          "caption": "レンはユーロ硬貨二枚の下から、一ポンド硬貨を見つけた。ここでお茶は買える。それだけは確かだった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-39-p03.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "From behind Ren at Waterloo, a tall black top hat and a sculptural fold of white cloth with black markings are glimpsed among the crowd.",
+          "captionEn": "Beyond the barrier, a tall black hat slipped between two shoulders. One white fold marked with black flashed below it. He hadn't seen a face. “Marge?”",
+          "caption": "改札の向こう。二人の肩の間を、背の高い黒い帽子がすり抜けた。その下に、黒い筆跡のある白いひだがひとつ見えた。顔は見ていない。「マルジュ？」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-39-p04.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Boots and a station trolley cross the wet floor as Ren slows down.",
+          "captionEn": "He took two steps. Had she been on his train, or had he joined a hat and a fold into the person he feared? Someone's suitcase clipped his shoe.",
+          "caption": "二歩だけ追った。同じ列車にいたのか。それとも、帽子と白いひだをつないで、恐れていた人の姿にしてしまったのか。誰かのスーツケースが靴に当たった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-39-p05.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "The station clerk helps Ren find the way on a paper map.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-39-p06.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "In the rain on a London side street, Ren consults the map he has just folded.",
+          "captionEn": "Outside, the rain settled which way to hold the map. Ren turned it to face the street. In the morning he could go and look at two paintings, neither of which would move when he looked away.",
+          "caption": "外へ出ると、雨が当たらない方へ地図を回した。通りと向きが揃った。明日は絵を二枚見に行ける。目を離した隙に、どこかへ行ってしまわないものを。"
+        }
+      ],
+      "endCard": "外へ出ると、雨が当たらない方へ地図を回した。通りと向きが揃った。明日は絵を二枚見に行ける。目を離した隙に、どこかへ行ってしまわないものを。",
+      "endCardEn": "Outside, the rain settled which way to hold the map. Ren turned it to face the street. In the morning he could go and look at two paintings, neither of which would move when he looked away.",
+      "fictionNote": "2002年のユーロスターのロンドン到着はウォータールー・インターナショナル。目撃と会話は創作。",
+      "fictionNoteEn": "The Eurostar still used Waterloo International in 2002. The sighting and station conversation are fictional.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-39",
+      "sources": []
+    },
+    {
+      "id": "vermeer-40",
+      "number": 425,
+      "chapterNumber": 40,
+      "countryId": "vermeer-light",
+      "title": "立つ人、座る人",
+      "titleEn": "Standing, Seated",
+      "summary": "同じ絵の別バージョンだと思った。二人の女性の向こうを見始めるまでは。",
+      "summaryEn": "Ren expects two versions of the same painting. Then he starts looking past the women.",
+      "readingFlag": "gb",
+      "place": "イギリス・National Gallery",
+      "placeEn": "National Gallery, London",
+      "dateEn": "February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-40-p01.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Street-level rainy Trafalgar Square wide, Ren shuts a wet umbrella by National Gallery side threshold, angled perspective.",
+          "captionEn": "Ren shook out the borrowed umbrella. “One standing, one sitting. That should take five minutes.”",
+          "caption": "借りた傘をひと振りした。「立つ人と座る人。五分もあれば見られるかな」"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-40-p02-full.webp",
+          "width": 1318,
+          "height": 1500,
+          "alt": "Full uncropped work, wall label separate.",
+          "captionEn": "In the first painting the window is pale. The woman rests one hand on the virginal and looks out at him.",
+          "caption": "一枚目。窓は白っぽい。女性はヴァージナルに片手を置き、こちらを見ている。",
+          "artwork": {
+            "title": "A Young Woman Standing at a Virginal",
+            "titleJa": "ヴァージナルの前に立つ女",
+            "artist": "Johannes Vermeer",
+            "collection": "",
+            "credit": "Johannes Vermeer, A Young Woman standing at a Virginal, c.1670–72 · National Gallery, London · NG1383",
+            "record": "https://www.nationalgallery.org.uk/paintings/johannes-vermeer-a-young-woman-standing-at-a-virginal/",
+            "original": "https://commons.wikimedia.org/wiki/File:Jan_Vermeer_van_Delft_-_Lady_Standing_at_a_Virginal_-_National_Gallery,_London.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-40-p03.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Side-on waist-up Ren forward then looking up from pencil scratch in hand, neutral gallery background without reproductions.",
+          "captionEn": "His eye was fixed on her until he noticed the square behind her head. The boy with the bow was Cupid. Once he knew whose picture hung on that wall, the room felt less like a quiet room with a person in it.",
+          "caption": "女性ばかり見ていた目が、その後ろの四角にとまった。弓を持った子はキューピッドだ。そう知ると、ただ人がいる静かな部屋にはもう見えなかった。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-40-p04-full.webp",
+          "width": 1338,
+          "height": 1500,
+          "alt": "Full uncropped work, wall label separate.",
+          "captionEn": "In the second, the windowpane was dark. A bass viol almost spills into the foreground. He let his eyes climb its curve to the picture on the back wall.",
+          "caption": "二枚目。窓ガラスは暗い。低音の弦楽器が手前へこぼれてきそうだ。その曲線をたどり、奥の壁の絵へ目を上げた。",
+          "artwork": {
+            "title": "A Young Woman Seated at a Virginal",
+            "titleJa": "ヴァージナルの前に座る女",
+            "artist": "Johannes Vermeer",
+            "collection": "",
+            "credit": "Johannes Vermeer, A Young Woman seated at a Virginal, c.1670–72 · National Gallery, London · NG2568",
+            "record": "https://www.nationalgallery.org.uk/paintings/johannes-vermeer-a-young-woman-seated-at-a-virginal",
+            "original": "https://commons.wikimedia.org/wiki/File:Lady_Seated_at_a_Virginal,_Vermeer,_The_National_Gallery,_London.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-40-p05.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "At the river, Ren sketches what he remembers seeing in the two paintings.",
+          "captionEn": "By the river he tried to sketch what he remembered. He'd read that the picture behind the seated woman was by Dirck van Baburen. One back wall gives him Cupid; the other brings money into a room with music. “That changes the invitation,” he whispered. “But it doesn't tell me who she is.”",
+          "caption": "川辺で、覚えているものを描いてみた。座る人の背後の絵はディルク・ファン・バビューレンだと読んだ。一方はキューピッド、もう一方は音楽の部屋にお金の話を持ち込む。「誘い方が違って見える。でも、彼女が何者かまでは言えないな」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-40-p06.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Wide interior from gallery bench height: Ren sitting now, body still turned to gallery off canvas, cold slate reflected in glazed door.",
+          "captionEn": "Earlier, when he'd finally sat down on the gallery bench, it was because his legs told him to. He had forgotten to check his watch. Now, with the cold coming off the river, he put the windows first in his notebook, where the titles had been.",
+          "caption": "さっき展示室の長椅子に座ったのは、脚が疲れたからだった。時計を見るのを忘れていた。いま、川から冷気が上がるなか、ノートの一行目に、題名の代わりに窓のことを書いた。"
+        }
+      ],
+      "endCard": "さっき展示室の長椅子に座ったのは、脚が疲れたからだった。時計を見るのを忘れていた。いま、川から冷気が上がるなか、ノートの一行目に、題名の代わりに窓のことを書いた。",
+      "endCardEn": "Earlier, when he'd finally sat down on the gallery bench, it was because his legs told him to. He had forgotten to check his watch. Now, with the cold coming off the river, he put the windows first in his notebook, where the titles had been.",
+      "fictionNote": "対になる作品だった可能性は議論されているが、確定はしていない。",
+      "fictionNoteEn": "The National Gallery discusses a possible pairing; it is not established that the paintings were conceived as a pair.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-40",
+      "sources": []
+    },
+    {
+      "id": "vermeer-41",
+      "number": 426,
+      "chapterNumber": 41,
+      "countryId": "vermeer-light",
+      "title": "水の上の花",
+      "titleEn": "Flowers on the Water",
+      "summary": "花は、一本ずつ描き分けられていた。水の上の女性には、見落としかけた名前があった。",
+      "summaryEn": "The flowers are drawn with care. The woman in the water has a name he almost missed.",
+      "readingFlag": "gb",
+      "place": "イギリス・Tate Britain",
+      "placeEn": "Tate Britain, Millbank, London",
+      "dateEn": "February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-41-p01.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Millbank Thames bank establishing scene, broad winter water and dark embankment, Ren small in lower-right, low boots and long dark coat walking away, bare plane trees.",
+          "captionEn": "The Thames had one cold colour until a bus went past. For a second, red shook in the water.",
+          "caption": "テムズ川は冷たい一色に見えた。バスが通ると、一瞬だけ赤い色が水に揺れた。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-41-p02-full.webp",
+          "width": 1500,
+          "height": 1020,
+          "alt": "Entire wide canvas without cropping.",
+          "captionEn": "Ren lost his place in the picture. His eye went from one white blossom to another, following the bank even before he saw the open hands.",
+          "caption": "白い花から次の花へ。岸辺を目でたどっているうちに、絵のどこを見ていたのか分からなくなった。開いた両手が見えたのは、そのあとだった。",
+          "artwork": {
+            "title": "Ophelia",
+            "titleJa": "オフィーリア",
+            "artist": "John Everett Millais",
+            "collection": "",
+            "credit": "John Everett Millais, Ophelia, 1851–52 · Tate · N01506",
+            "record": "https://www.tate.org.uk/art/artworks/millais-ophelia-n01506",
+            "original": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-41-p03.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Intimate first-person from Ren's hands as he flips through a small period paperback Shakespeare in the gallery alcove; do not show identifiable cover text.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-41-p04.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Tight eyeline portrait of Ren looking slightly down to unseen painting, side-cut lighting from an opal lamp; no visible painting.",
+          "captionEn": "He went back. The open mouth that had looked like a painter's way of showing a breath could be the last little bit of a song. The flowers hadn't got prettier. It hurt more to look at them.",
+          "caption": "絵の前へ戻った。息を表すために開けた口だと思っていた。いまは、途切れる直前の歌にも見える。花は前よりきれいになったわけじゃない。見るのが少しつらくなった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-41-p05.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Top-down open field notebook in cafe with pencil, younger Ren's finger draws an arrow back along a simple line with blank margins, no readable lettering.",
+          "captionEn": "He read about the Pre-Raphaelites and their turn toward art before Raphael. They went back for things they'd lost sight of. Ren drew an arrow leftward on his little timeline.",
+          "caption": "ラファエル前派が、ラファエロより前の美術を参照したことを読んだ。見失ったものを取りに、後ろへ戻ったのだ。年表の小さな線に、左向きの矢印を足した。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-41-p06.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "At dusk exterior curb, Ren crouches to see a few soaked winter weeds growing from stone gap; city moving softly behind him, static plants distinct.",
+          "captionEn": "On his way out he stood too long looking at a weed in a crack. This time he knew what he'd stopped for.",
+          "caption": "帰り道、石の隙間の草の前で、長いこと足を止めた。今度は、何を見に止まったのか分かっていた。"
+        }
+      ],
+      "endCard": "帰り道、石の隙間の草の前で、長いこと足を止めた。今度は、何を見に止まったのか分かっていた。",
+      "endCardEn": "On his way out he stood too long looking at a weed in a crack. This time he knew what he'd stopped for.",
+      "fictionNote": "作品の所蔵と主題はテートで確認。当該日に展示されていたかは未確認で、鑑賞場面は創作。",
+      "fictionNoteEn": "Collection and interpretation checked with Tate; the precise display on Ren’s fictional visit date is not independently verified.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-41",
+      "sources": []
+    },
+    {
+      "id": "vermeer-42",
+      "number": 427,
+      "chapterNumber": 42,
+      "countryId": "vermeer-light",
+      "title": "ギターの向こう",
+      "titleEn": "Beyond the Guitar",
+      "summary": "気に入ってよく口にした一言を、一枚の絵の前で言い直す。",
+      "summaryEn": "One painting forces Ren to take back a sentence he liked saying.",
+      "readingFlag": "gb",
+      "place": "イギリス・Kenwood House",
+      "placeEn": "Kenwood House, Hampstead, London",
+      "dateEn": "February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-42-p01.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Hampstead winter heath with bare trees and Kentwood ivory Georgian frontage distant, low following camera behind Ren in navy coat stepping around a puddle, heavy gust.",
+          "captionEn": "The wind got under Ren's coat on the heath. He crossed the last bit of grass sideways, laughing at the effort it took to walk normally.",
+          "caption": "原っぱで風がコートの中へ入り込んだ。普通に歩くだけでこんなに力がいるのかと笑い、最後の芝地は横向きに渡った。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-42-p02-full.webp",
+          "width": 1290,
+          "height": 1500,
+          "alt": "Full painting, uncropped.",
+          "captionEn": "He saw the ribs of the guitar, the loose curl of hair, the woman turning lightly to her right. Then something pulled his eye the other way.",
+          "caption": "ギターの胴、ゆるく巻いた髪、ひょいと横を向く女性。次に視線を引っ張ったのは、反対側だった。",
+          "artwork": {
+            "title": "The Guitar Player",
+            "titleJa": "ギターを弾く女",
+            "artist": "Johannes Vermeer",
+            "collection": "",
+            "credit": "Johannes Vermeer, The Guitar Player, c.1672 · Kenwood House, English Heritage",
+            "record": "https://www.english-heritage.org.uk/visit/places/kenwood/history-stories-kenwood/guitar_player_vermeer/",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Guitar_Player_(ca._1672).jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-42-p03.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Ren turns his eyes toward the right side of the unseen canvas as his usual rule about Vermeer’s light stops working.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-42-p04.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Medium standing panel from skirting-board angle, Ren smiling barely as he shifts away from unseen work, low check visible under open dark coat.",
+          "captionEn": "He stepped back. It wasn't only the right-hand light that held the room together. The guitar cuts across her body just as her head turns away, as if the next beat might take her somewhere he couldn't follow.",
+          "caption": "一歩下がった。部屋をひとつにしていたのは右からの光だけじゃない。ギターが体を斜めに横切るのと反対に、顔がふっと外を向く。次の拍では、もう目で追えないところへ行きそうだった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-42-p05.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Breezy rustic bench enclave outside Kenwood, Ren's gloved hand pinning down notebook page and inkwell-free simple pencil, pen scratches not lettering.",
+          "captionEn": "In the margin he put a small arrow on the right. He didn't cross out the left-hand light in the other pictures. “I can keep those, too.”",
+          "caption": "余白の右側に、小さな矢印を書いた。他の絵の左からの光は消さなかった。「そっちも残していいんだ」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-42-p06.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Hampstead descent under overcast late afternoon, rain on navy shoulder close, red London bus headlamp far, no paintings or art symbols.",
+          "captionEn": "On the way down, sunlight broke through on the wrong side of the lane. He nearly called it wrong again.",
+          "caption": "坂を下ると、さっきと逆側の道に光が差した。また「違う側」と呼びそうになった。"
+        }
+      ],
+      "endCard": "坂を下ると、さっきと逆側の道に光が差した。また「違う側」と呼びそうになった。",
+      "endCardEn": "On the way down, sunlight broke through on the wrong side of the lane. He nearly called it wrong again.",
+      "fictionNote": "右からの光をEnglish Heritageの作品解説で照合。当時以降の技術調査はレンに語らせていない。",
+      "fictionNoteEn": "English Heritage identifies the signed Kenwood painting and its right-side light; no later technical finding is put into Ren’s 2002 knowledge.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-42",
+      "sources": []
+    },
+    {
+      "id": "vermeer-43",
+      "number": 428,
+      "chapterNumber": 43,
+      "countryId": "vermeer-light",
+      "title": "開かない扉",
+      "titleEn": "The Door That Stayed Shut",
+      "summary": "二月。その部屋には入れない。開けるのは、一冊の本だけだった。",
+      "summaryEn": "The room he wants to see won't open for him in February. A book will.",
+      "readingFlag": "gb",
+      "place": "イギリス・Buckingham Palace and London",
+      "placeEn": "Buckingham Palace and London, United Kingdom",
+      "dateEn": "February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-43-p01.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Exterior from pavement beyond the palace iron gates, February grey, Ren tiny before the architecture in navy double coat, no queue, no flags added.",
+          "captionEn": "The gates were higher than his guidebook made them look. Ren watched someone reading a notice, then asked at the public entrance.",
+          "caption": "門は、ガイドブックで見たよりずっと高かった。案内を読む人の横で足を止め、一般の入口で聞いてみた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-43-p02.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Three-quarter Ren pauses at a generic public information position outdoors, peripheral worker's sleeve only, dry cold morning, architecture soft.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-43-p03-full.webp",
+          "width": 1303,
+          "height": 1500,
+          "alt": "Real painting full image typeset into clean catalogue spread, other leaf quiet and largely blank; no fake label, no fake period reproduction, keep whole work visible.",
+          "captionEn": "At a bookshop table he opened a catalogue to the full picture. The tiles led him across the room. As he followed them, the mirror brought back a face he couldn't see directly.",
+          "caption": "本屋の机で図録を開き、全図を見る。床のタイルが部屋の奥へ続く。たどった先の鏡には、こちらから直接見えない顔が映っていた。",
+          "artwork": {
+            "title": "The Music Lesson",
+            "titleJa": "音楽の稽古",
+            "artist": "Johannes Vermeer",
+            "collection": "",
+            "credit": "Johannes Vermeer, A Lady at the Virginals with a Gentleman ('The Music Lesson'), 1662–65 · Royal Collection · RCIN 405346 · catalogue reproduction, not an in-person viewing",
+            "record": "https://www.rct.uk/collection/405346/lady-at-the-virginals-with-a-gentleman",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman,_'The_Music_Lesson'_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "Full reproduction in the printed catalogue. The original is not shown in the room.",
+            "noteJa": "図録に載った全図。展示室で原画を実見した場面ではありません。",
+            "kind": "full"
+          },
+          "catalogue": true
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-43-p04.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Ren looks along a shelf in the London bookshop while recalling the dimensions of the unseen painting.",
+          "captionEn": "The caption gave him the size. At the table, he had made the distance with his hands. Now he ran a finger along the shelf. Even when he got the numbers right, he couldn't imagine what the paint would do under his eyes.",
+          "caption": "キャプションには寸法があった。机の上で、両手をその幅に広げてみた。いまは本棚を指でたどった。数字が合っても、目の前の絵具がどう見えるかは想像できなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-43-p05.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Overhead low-slung crop hands and notebooks divided by a ruled line, affordable tea beside, winter coat sleeve at left, no art reproduction.",
+          "captionEn": "In one sentence he put the mirror, the tiles and the things the room gathered into view. In another he put the scale, the painted surface and a verb in the future tense: see.",
+          "caption": "一文目には鏡、タイル、部屋のなかで目に入ったもの。別の文には大きさと絵肌、それから、まだ先の動詞を一つ。「見る」だ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-43-p06.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Bookshop exterior through rain-streaked window, Ren at rear, sightline into street glass, no woman's appearance needed.",
+          "captionEn": "He closed the catalogue without ticking the box. He had something he could take away from the day, but it wasn't a visit to the painting.",
+          "caption": "一覧に印をつけず、図録を閉じた。今日、持って帰れるものはあった。けれど、あの絵を見に行けたことではない。"
+        }
+      ],
+      "endCard": "一覧に印をつけず、図録を閉じた。今日、持って帰れるものはあった。けれど、あの絵を見に行けたことではない。",
+      "endCardEn": "He closed the catalogue without ticking the box. He had something he could take away from the day, but it wasn't a visit to the painting.",
+      "fictionNote": "英国議会資料の5月のギャラリー再開、夏季の宮殿一般公開を参照。冬の訪問は特別入場なしの創作で、図録は原画実見ではない。",
+      "fictionNoteEn": "A March 2002 parliamentary briefing records the gallery reopening in May and summer palace visits. This is a fictional winter visit with no special admission; the reproduction is not a view of the original.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-43",
+      "sources": []
+    },
+    {
+      "id": "vermeer-44",
+      "number": 429,
+      "chapterNumber": 44,
+      "countryId": "vermeer-light",
+      "title": "見たことにすれば",
+      "titleEn": "Say You Saw It",
+      "summary": "正反対のことを責められても、ノートの同じページが開いたままだった。",
+      "summaryEn": "Two opposite accusations still leave the same page open.",
+      "readingFlag": "gb",
+      "place": "イギリス・London",
+      "placeEn": "London, United Kingdom",
+      "dateEn": "February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-44-p01.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Tight downward first-person view from Ren's shoulder at tea shop table; paper notebook with open unchecked boxes as geometric marks; rain dots one corner.",
+          "captionEn": "A drop from his cuff soaked into the little square beside the title. Ren dabbed at it with a napkin.",
+          "caption": "袖口の雫が、題名の横の小さな四角に染みた。レンは紙ナプキンで押さえた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-44-p02.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Ren pauses by a rain-streaked window with a cup in his hand. Rain and the glass obscure whether the dark outline is a person or a reflection.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-43-p03-full.webp",
+          "width": 1303,
+          "height": 1500,
+          "alt": "Actual full painting as catalogue reproduction consistent with preceding episode, no crop, no new painted objects.",
+          "captionEn": "He reopened the catalogue. The floor tiles still made his eye travel before he got to the people. The mirror still shifted what he could see. Those things hadn't gone away because a door was shut.",
+          "caption": "図録をまた開く。人物へたどり着く前に、床のタイルが視線を運ぶ。鏡に目をやると、見えるものが変わる。扉が閉まっていても、それは消えない。",
+          "artwork": {
+            "title": "The Music Lesson",
+            "titleJa": "音楽の稽古",
+            "artist": "Johannes Vermeer",
+            "collection": "",
+            "credit": "Johannes Vermeer, A Lady at the Virginals with a Gentleman ('The Music Lesson'), 1662–65 · Royal Collection · RCIN 405346 · catalogue reproduction, not an in-person viewing",
+            "record": "https://www.rct.uk/collection/405346/lady-at-the-virginals-with-a-gentleman",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_at_the_Virginal_with_a_Gentleman,_'The_Music_Lesson'_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "Full reproduction in the printed catalogue. The original is not shown in the room.",
+            "noteJa": "図録に載った全図。展示室で原画を実見した場面ではありません。",
+            "kind": "full"
+          },
+          "catalogue": true
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-44-p04.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Ren sets down his cup and answers someone beyond the frame, beside the same tea-shop window.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-44-p05.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Low close table insert with Ren's full relaxed hand lifts napkin; unchecked square visible via abstract graphic lines, warm tea and slate window, no lettering.",
+          "captionEn": "He lifted the napkin. The water had made the box a little bigger. It was still blank.",
+          "caption": "ナプキンをよけた。水を吸って、その四角は少し大きくなっていた。まだ空白だった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-44-p06.webp",
+          "width": 1260,
+          "height": 840,
+          "alt": "Street-level from across wet London road, Ren walks away along curb as a bus passes; rain smears distant station lights, open notebook tucked under elbow, no other focal person.",
+          "captionEn": "He left it like that. Outside, the passing lights had edges only as long as he stood still.",
+          "caption": "空欄のまま、店を出た。道を走り抜ける光の縁は、立ち止まっている間しか見えなかった。"
+        }
+      ],
+      "endCard": "空欄のまま、店を出た。道を走り抜ける光の縁は、立ち止まっている間しか見えなかった。",
+      "endCardEn": "He left it like that. Outside, the passing lights had edges only as long as he stood still.",
+      "fictionNote": "ロイヤル・コレクション RCIN 405346。同作は図録として再掲。マルジュはレンに見えた範囲だけ。訪問と会話は創作。",
+      "fictionNoteEn": "Royal Collection, RCIN 405346. The reproduction is shown again as a catalogue view; Marge is only presented as Ren perceives her. The visit and dialogue are fictional.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-44",
       "sources": []
     }
   ],
@@ -2886,8 +4239,8 @@ const v={
       "episodeId": "vermeer-09",
       "panel": 5,
       "speaker": "女性",
-      "en": "Lumière.",
-      "ja": "ルミール。",
+      "en": "Marge.",
+      "ja": "マルジュ。",
       "audioAvailable": false
     },
     {
@@ -3003,8 +4356,8 @@ const v={
       "episodeId": "vermeer-11",
       "panel": 4,
       "speaker": "Ren",
-      "en": "Lumière?",
-      "ja": "ルミール？",
+      "en": "Marge?",
+      "ja": "マルジュ？",
       "audioAvailable": false
     },
     {
@@ -3146,7 +4499,7 @@ const v={
       "id": "vermeer-14-L03",
       "episodeId": "vermeer-14",
       "panel": 3,
-      "speaker": "Lumière",
+      "speaker": "Marge",
       "en": "What makes you say that?",
       "ja": "どこを見てそう思ったの？",
       "audioAvailable": false
@@ -3263,7 +4616,7 @@ const v={
       "id": "vermeer-16-L02",
       "episodeId": "vermeer-16",
       "panel": 3,
-      "speaker": "Lumière",
+      "speaker": "Marge",
       "en": "Where did you read that?",
       "ja": "それ、どこで読んだの？",
       "audioAvailable": false
@@ -3281,7 +4634,7 @@ const v={
       "id": "vermeer-16-L04",
       "episodeId": "vermeer-16",
       "panel": 4,
-      "speaker": "Lumière",
+      "speaker": "Marge",
       "en": "What’s in front of you now?",
       "ja": "じゃあ、いま目の前にあるのは？",
       "audioAvailable": false
@@ -3326,7 +4679,7 @@ const v={
       "id": "vermeer-18-L01",
       "episodeId": "vermeer-18",
       "panel": 3,
-      "speaker": "Lumière (in Ren’s dream)",
+      "speaker": "Marge (in Ren’s dream)",
       "en": "Where did you read that?",
       "ja": "それはどこで読んだの？",
       "audioAvailable": false
@@ -3389,7 +4742,7 @@ const v={
       "id": "vermeer-20-L01",
       "episodeId": "vermeer-20",
       "panel": 4,
-      "speaker": "Lumière (as Ren hears her)",
+      "speaker": "Marge (as Ren hears her)",
       "en": "Nothing there?",
       "ja": "何もないの？",
       "audioAvailable": false
@@ -3434,7 +4787,7 @@ const v={
       "id": "vermeer-21-L03",
       "episodeId": "vermeer-21",
       "panel": 4,
-      "speaker": "Lumière (as Ren hears her)",
+      "speaker": "Marge (as Ren hears her)",
       "en": "Turn the page. He'll be quiet again.",
       "ja": "めくってしまえば。また静かになるわよ",
       "audioAvailable": false
@@ -3473,6 +4826,69 @@ const v={
       "speaker": "Voices",
       "en": "“Yes, please.” The clerk slid the ticket under the glass. I caught it with my palm up, without thinking.",
       "ja": "「はい、お願いします」。ガラスの下を切符がすべってきた。気づけば、手のひらを上にして受け取っていた。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-23-L01",
+      "episodeId": "vermeer-23",
+      "panel": 4,
+      "speaker": "Voices",
+      "en": "“No. Sorry.” The answer surprised me a little.",
+      "ja": "「いえ、すみません」。自分の返事に、少し驚いた。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-39-L01",
+      "episodeId": "vermeer-39",
+      "panel": 5,
+      "speaker": "Voices",
+      "en": "“Sorry. Which exit for Lower Marsh?” The clerk tapped the fold in Ren's map. “This one. Then left.” Ren asked him to show him once more.",
+      "ja": "「すみません。ロウアー・マーシュへは、どの出口ですか？」駅員は地図の折り目を指で叩いた。「ここ。出たら左です」レンは、もう一度指してもらった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-41-L01",
+      "episodeId": "vermeer-41",
+      "panel": 3,
+      "speaker": "Voices",
+      "en": "“Ophelia. Of course.” He hadn't brought Hamlet to mind at all. He read the bit where the death is told by someone else. The account still had room for a song.",
+      "ja": "「オフィーリア。そうか」『ハムレット』は少しも頭になかった。別の人の口から、彼女の死が語られる箇所を読んだ。まだ歌が入り込める余地があった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-42-L01",
+      "episodeId": "vermeer-42",
+      "panel": 3,
+      "speaker": "Voices",
+      "en": "“The light comes from the left in Vermeer.” He'd liked saying that. It made a dozen rooms stay put in his head. He looked at the nearer cheek again. “Not this one.”",
+      "ja": "「フェルメールの光は左から」。そう言うのが好きだった。頭の中でいくつもの部屋がきれいに並ぶ。手前の頬をもう一度見る。「これは違う」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-43-L01",
+      "episodeId": "vermeer-43",
+      "panel": 2,
+      "speaker": "Voices",
+      "en": "“Is there any way to see the Vermeer today?” The answer was about summer visits and a gallery still being worked on, not about his list. “Right. Thanks for telling me.”",
+      "ja": "「今日、フェルメールを見る方法はありませんか？」返ってきたのは夏の一般公開と、改修中のギャラリーの話だった。自分の一覧には関係のない答えだ。「分かりました。ありがとうございます」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-44-L01",
+      "episodeId": "vermeer-44",
+      "panel": 2,
+      "speaker": "Voices",
+      "en": "“You could just say you saw it.” Ren looked up. It sounded like a practical suggestion, right until he saw what he was being asked to cross out.",
+      "ja": "「見たことにすれば」。顔を上げた。一瞬、手っ取り早い提案に聞こえた。何をなかったことにしろと言われたのか、分かるまでは。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-44-L02",
+      "episodeId": "vermeer-44",
+      "panel": 4,
+      "speaker": "Voices",
+      "en": "“And you think you can talk about it without seeing the original?” He set the cup down. “I can talk about how the floor takes me to the mirror. Not what it feels like to stand at the far end of the room and see it.”",
+      "ja": "「原画を見てないのに語れると思ってるの？」カップを置いた。「床がどうやって鏡まで目を運ぶかは話せる。部屋の端から実物を見た感じは、まだ話せない」",
       "audioAvailable": false
     }
   ]

@@ -103,6 +103,16 @@ function emit(url,name,summary,images,kind,body,objects) {
  allPages.push({url,images,path:directory+'index.html'});
 }
 
+const vermeerChapters = [
+  [1,10,'第1章 オランダ','nl'], [11,22,'第2章 ドイツ','de'], [23,30,'第3章 オーストリア','at'],
+  [31,38,'第4章 フランス','fr'], [39,50,'第5章 イギリス','gb'], [51,58,'第6章 アイルランド','ie']
+];
+const vermeerEntry=(e,c)=>`<li><a class="journey-flag-label" href="${esc(new URL(episodeURL(e)).pathname)}">${episodeFlags(e,c.id)}<span>${esc(epLabel(e)+'「'+e.title+'」')}</span></a><p>${esc(e.summary)}</p></li>`;
+const vermeerContents=(rows,c)=>vermeerChapters.map(([start,end,label,flag])=>{
+ const r=rows.filter(e=>e.chapterNumber>=start&&e.chapterNumber<=end);
+ if(!r.length) return '';
+ return `<section id="chapter-${flag}" aria-label="${esc(label)}"><h3 class="journey-flag-label">${chapterFlags(flag)} <span>${esc(label)}</span></h3><ol start="${r[0].chapterNumber}">${r.map(e=>vermeerEntry(e,c)).join('')}</ol></section>`;
+}).join('');
 const headBreadcrumb=[['Road Talk',base],['旅の目次',indexUrl]];
 const sorted=[...group.keys()].map(id=>lookup.get(id)).sort((a,b)=>a.chapter-b.chapter);
 emit(indexUrl,'公開中の旅の目次',`Road Talkの公開済み${sorted.length}編・${byEpisode.size}話。旅と各話の固有ページへ。`,[{url:homeImage,w:1280,h:750,alt:'旅の始まり、シンガポール編の表紙',type:'image/jpeg'}],
@@ -112,7 +122,7 @@ for(const c of sorted) {
  const rows=group.get(c.id), url=arcURL(c), name=nameFor(c), desc=textFor(c), images=cover(rows[0]);
  const bc=[...headBreadcrumb,[name,url]];
  const coverPanel=c.coverArt||rows[0].panels.find(x=>x.src);
- emit(url,name,desc,images,'website',`<h1 class="journey-flag-label">${chapterFlags(c.id)}<span>${esc(name)}</span></h1><p>${esc(desc)}</p><figure><img src="${esc(graphic(coverPanel))}" alt="${esc(coverPanel?.alt)}"${coverPanel?.width&&coverPanel?.height?` width="${coverPanel.width}" height="${coverPanel.height}"`:''}></figure>${navbar([[indexUrl,'旅の目次'],[episodeURL(rows[0]),'最初の話を読む'],c.id==='vermeer-light'?[arcURL(c)+'gallery/','挿絵と図版']:null])}${c.id==='vermeer-light'?'<section id="cast" aria-labelledby="vermeer-cast-heading"><h2 id="vermeer-cast-heading">登場人物</h2><h3>渡瀬レン</h3><p>絵を見るために2002年のヨーロッパを巡る。ノートには、覚えたことと、じかに見えたことを分けて書く。</p><h3>ルミール</h3><p>レンが答えを決めかけたとき、先回りしたように現れる。出会うたび、自分の目で見たものを疑いたくなる。</p><p><a href="/bpc-site/#/about">ROAD TALKの登場人物とヴィラン名鑑</a></p></section>':''}<h2>各話</h2><ol>${rows.map(e=>e.artJourney?`<li><a class="journey-flag-label" href="${esc(new URL(episodeURL(e)).pathname)}">${episodeFlags(e,c.id)}<span>${esc(epLabel(e)+'「'+e.title+'」')}</span></a><p>${esc(e.summary)}</p></li>`:card(episodeURL(e),epLabel(e)+'「'+e.title+'」',e.summary)).join('')}</ol>`,
+ emit(url,name,desc,images,'website',`<h1 class="journey-flag-label">${chapterFlags(c.id)}<span>${esc(name)}</span></h1><p>${esc(desc)}</p><figure><img src="${esc(graphic(coverPanel))}" alt="${esc(coverPanel?.alt)}"${coverPanel?.width&&coverPanel?.height?` width="${coverPanel.width}" height="${coverPanel.height}"`:''}></figure>${navbar([[indexUrl,'旅の目次'],[episodeURL(rows[0]),'最初の話を読む'],c.id==='vermeer-light'?[arcURL(c)+'gallery/','挿絵と図版']:null])}${c.id==='vermeer-light'?'<section id="cast" aria-labelledby="vermeer-cast-heading"><h2 id="vermeer-cast-heading">登場人物</h2><h3>渡瀬レン</h3><p>絵を見るために2002年のヨーロッパを巡る。ノートには、覚えたことと、じかに見えたことを分けて書く。</p><h3>マルジュ</h3><p>レンが答えを決めかけたとき、先回りしたように現れる。出会うたび、自分の目で見たものを疑いたくなる。</p><p><a href="/bpc-site/#/about">ROAD TALKの登場人物とヴィラン名鑑</a></p></section>':''}<h2>各話</h2>${c.id==='vermeer-light'?vermeerContents(rows,c):`<ol>${rows.map(e=>card(episodeURL(e),epLabel(e)+'「'+e.title+'」',e.summary)).join('')}</ol>`}`,
  [{'@type':'CollectionPage',name,url,description:short(desc),image:images.map(i=>i.url),author,mainEntity:{'@type':'ItemList',itemListElement:rows.map((e,i)=>({'@type':'ListItem',position:i+1,url:episodeURL(e),name:epName(e)}))}},breadcrumb(bc)]);
  for (let i=0;i<rows.length;i++) {
   const e=rows[i], name=epName(e), url=episodeURL(e), desc=summaryFor(e,c), images=cover(e), next=rows[i+1], prev=rows[i-1];

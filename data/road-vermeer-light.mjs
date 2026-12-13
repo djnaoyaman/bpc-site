@@ -1803,6 +1803,99 @@ const v={
           "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-04/#vermeer-panel-2"
         }
       ]
+    },
+    {
+      "title": "閉じても残る窓",
+      "titleEn": "The Window That Stayed",
+      "summary": "ベルリンの宿で、ノートの文がすべてルミールの声になる夢を見た。目を覚ましたレンは、読んだことと自分の目で見たことを、別の行に書き直す。",
+      "summaryEn": "In a Berlin boarding room, every line in Ren’s notebook takes on Lumière’s voice in a dream. When he wakes, he gives the things he read and the things he saw a line of their own.",
+      "id": "vermeer-18",
+      "number": 403,
+      "chapterNumber": 18,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "place": "ドイツ・ベルリン",
+      "placeEn": "Berlin, Germany",
+      "dateEn": "January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-18-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "夜のベルリンの宿で、小さな展示室の案内を開いたノートに挟むレン",
+          "caption": "宿へ戻り、美術館の案内から一文を書き写した。数行下には、女の手と鏡を示す小さな印が二つ。ノートの上では、どちらも同じところから来たように見えた。",
+          "captionEn": "Back at the boarding room, I copied a line from a museum guide. A few lines down I’d drawn two little marks: the woman’s hands and the mirror. On the page, both kinds of notes looked as if they’d come from the same place."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-18-p02.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "夢の中で、窓の青い四角だけが光る部屋の机に、開いたノートがある",
+          "caption": "机で眠ってしまったらしい。夢の中でも同じ机にいて、ノートは開いたままだった。一行目を声に出して読んだ。",
+          "captionEn": "I must have fallen asleep at the table. In the dream I was still there, with the notebook open. I began to read the first line aloud."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-18-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "夢のノートを上から見たレンの視点。紙しか見えず、部屋に人影はない",
+          "caption": "ルミールの声だった。次の、自分で書いた行を読んでみた。それも彼女の声になった。机のそばには誰も見えなかった。",
+          "captionEn": "It was Lumière’s voice. I tried the next line, the one I’d written myself. That came out in her voice too. I couldn’t see anyone at the table."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-18-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "夢の中で閉じたノートの向こうに、青い窓の四角が残る",
+          "caption": "ノートを閉じた。言葉は止まった。窓の四角い光は、まったく同じところに残った。それから目が覚めた。頬が袖にくっついていた。",
+          "captionEn": "I closed the notebook. The words stopped. The square of light at the window stayed exactly where it was. Then I woke with my cheek on my sleeve."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-18-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "朝の宿の机で、案内の紙とノートを離して置き、別々の行に書くレン",
+          "caption": "新しいページを開き、一行目に、どこで読んだかを書いた。次の行には、自分で見たこと。彼女の手から鏡まで目を移したとき、あの白い壁がどれだけ長く思えたか。",
+          "captionEn": "I opened to a fresh page. On the first line I wrote where I’d read the note. On the next I wrote what I’d actually seen: how long that stretch of white wall had felt when I looked from her hands to the mirror."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-18-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "現実の朝、閉じたノートの先に小さな窓が並ぶベルリンの向かいの建物",
+          "caption": "どちらの行も残した。読まなければ、もう一度は見なかったかもしれない。見直さなければ、ぼくはまだ案内の言葉を繰り返していた。",
+          "captionEn": "I left both lines in. Without what I’d read, I might not have looked again. Without looking again, I’d still have been repeating the guide."
+        }
+      ],
+      "endCard": "ノートを閉じた。通りの向こうで、さっきまで気づかなかった窓に明かりがともった。",
+      "endCardEn": "I shut the notebook. Across the street, a light came on in a window I hadn’t noticed before.",
+      "fictionNote": "2002年1月のベルリンを舞台にした創作です。コマ2〜4はレンの夢で、宿や窓は当時の記録写真ではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-18",
+      "sources": [
+        {
+          "label": "第17話：《真珠の首飾りの女》を見た場面と全図",
+          "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-17/"
+        },
+        {
+          "label": "第16話：どこで読んだの？",
+          "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-16/"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -2812,6 +2905,33 @@ const v={
       "speaker": "Ren",
       "en": "More things wouldn’t make this a richer picture.",
       "ja": "物を増やせば、この絵が豊かになるわけじゃない。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-18-L01",
+      "episodeId": "vermeer-18",
+      "panel": 3,
+      "speaker": "Lumière (in Ren’s dream)",
+      "en": "Where did you read that?",
+      "ja": "それはどこで読んだの？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-18-L02",
+      "episodeId": "vermeer-18",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "But I wrote this line myself.",
+      "ja": "でも、この行はぼくが書いた。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-18-L03",
+      "episodeId": "vermeer-18",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "This one stays, too.",
+      "ja": "こっちも残しておこう。",
       "audioAvailable": false
     }
   ]

@@ -1993,6 +1993,121 @@ const v={
           "url": "https://www.frauenkirche-dresden.de/rebuilding-chronicle"
         }
       ]
+    },
+    {
+      "title": "何も描かれていない壁",
+      "titleEn": "The Blank Wall",
+      "summary": "ドレスデンで、レンは《窓辺で手紙を読む女》の壁を見つめる。「何もないの？」と聞かれ、絵の中で自分の目がどこへ動いたかを、手紙からもう一度たどる。",
+      "summaryEn": "In Dresden, Ren looks at the bare wall in Girl Reading a Letter at an Open Window. When someone asks if there’s nothing there, he starts at the letter and follows where his eyes actually went.",
+      "id": "vermeer-20",
+      "number": 405,
+      "chapterNumber": 20,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "place": "ドイツ・ドレスデン",
+      "placeEn": "Dresden, Germany",
+      "dateEn": "January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-20-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "ドレスデンの絵画館の展示室で、ノートを閉じたまま絵の前に立つレン",
+          "caption": "絵画館に入ってもノートは閉じたままにした。ベルリンでは、何もないように見えた壁を前に、次の絵へ行きかけた。今度は足を止めて、自分の目が最初にどこへ向くか待った。",
+          "captionEn": "Inside the gallery, I kept the notebook shut. In Berlin I’d let the blank wall in a painting send me on to the next picture. This time I stopped long enough to see what my eyes did first."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-20-letter-at-window-1336-prerestoration.jpg",
+          "width": 1280,
+          "height": 1674,
+          "alt": "フェルメール《窓辺で手紙を読む女》の修復前の全図。左に開いた窓、中央に手紙を読む女、右に緑の幕。奥の壁にキューピッドは見えない",
+          "caption": "両手に持った、淡い色の手紙。その上に横顔。左の窓には、もう一つの顔。最初は、ガラスに映った方を見落としかけた。",
+          "captionEn": "A pale letter, held in both hands. Above it, her face in profile. Then, in the window to her left, a second face. I nearly missed the reflection the first time.",
+          "artwork": {
+            "title": "Girl Reading a Letter at an Open Window",
+            "titleJa": "窓辺で手紙を読む女",
+            "artist": "Johannes Vermeer",
+            "collection": "Gemäldegalerie Alte Meister, Staatliche Kunstsammlungen Dresden",
+            "credit": "SKD · Gal.-Nr. 1336 · ca. 1657–1659 · Google Art Project via Wikimedia Commons",
+            "record": "https://skd-online-collection.skd.museum/Details/Index/415429",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "Full painting in the pre-restoration state seen in 2002, with Cupid still covered. The 2012 digital image was resized without cropping or colour adjustments.",
+            "noteJa": "2002年当時見えていた修復前の全図。キューピッドは上塗りで覆われています。2012年公開の画像を全辺を保って縮小。切り抜き・色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-20-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "絵の前で首をわずかに傾けて見直すレン。絵の中身は写らない",
+          "caption": "映った顔を見直した。開いた窓のガラスはこちらを向いている。そこから絵の外へ抜けるのではなく、目はまた、女と手紙の方へ戻った。",
+          "captionEn": "I looked at the reflection again. The open casement was turned toward the room. Instead of sending my eyes out of the picture, the glass sent them back to the woman and the letter."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-20-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンの肩越しに見える展示室の端。隣の人の暗い衣服だけが端に入り、顔は見えない",
+          "caption": "すぐ横から声がした。ルミールのように聞こえた。振り向かず、そのまま絵を見た。",
+          "captionEn": "The question came from just beside me. It sounded like Lumière. I kept looking at the painting instead of turning my head."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-20-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "展示室で横顔のレンが、目の高さを変えずに絵と距離を置いて立つ",
+          "caption": "女の後ろには、壁が大きく広がっていた。そこに目を止める物はなかった。映った顔から壁を横切り、目はまた、彼女の手元の紙に戻った。",
+          "captionEn": "The wall took up much of the space behind her. There was nowhere on it for my eyes to stop. After the reflection I crossed that space and came back to the paper in her hands."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-20-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "展示室の出入口近くで、見た順に短くノートへ書きとめるレン",
+          "caption": "戸口でノートを開いた。手紙。顔。映った顔。壁。もう一度、手紙。何を読んでいるかはわからない。どこを見たかは、書けた。",
+          "captionEn": "At the doorway, I opened my notebook. Letter. Face. Reflection. Wall. Letter again. I still didn’t know what she was reading. I could say where I’d looked."
+        }
+      ],
+      "endCard": "見た順に書いた。壁も、その順番の中に残した。",
+      "endCardEn": "I wrote down the order I’d looked in. I left the wall in the list.",
+      "fictionNote": "2002年1月を舞台にした創作です。図版は当時の修復前の状態を示し、当日の展示や会話を再現したものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-20",
+      "sources": [
+        {
+          "label": "所蔵館の作品記録：Gal.-Nr. 1336",
+          "url": "https://skd-online-collection.skd.museum/Details/Index/415429"
+        },
+        {
+          "label": "SKD：1979年のX線調査と後年の修復の区別",
+          "url": "https://vermeer.skd.museum/en/"
+        },
+        {
+          "label": "図版の出典：2012年公開の修復前全図（PDM 1.0）",
+          "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Girl_Reading_a_Letter_by_an_Open_Window_-_Google_Art_Project.jpg"
+        },
+        {
+          "label": "第17話：手から鏡までの壁を観察",
+          "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-17/"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -3065,6 +3180,33 @@ const v={
       "speaker": "Ren",
       "en": "That’s what I saw.",
       "ja": "見えたのは、そこまで。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-20-L01",
+      "episodeId": "vermeer-20",
+      "panel": 4,
+      "speaker": "Lumière (as Ren hears her)",
+      "en": "Nothing there?",
+      "ja": "何もないの？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-20-L02",
+      "episodeId": "vermeer-20",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "The wall’s bare. I’m still looking.",
+      "ja": "何も描いてない。でも、まだ見てる。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-20-L03",
+      "episodeId": "vermeer-20",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "I went back to the letter.",
+      "ja": "手紙に目が戻った。",
       "audioAvailable": false
     }
   ]

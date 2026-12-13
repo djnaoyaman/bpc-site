@@ -1290,6 +1290,109 @@ const v={
           "url": "https://sammlung.staedelmuseum.de/en/work/the-geographer"
         }
       ]
+    },
+    {
+      "id": "vermeer-13",
+      "number": 398,
+      "chapterNumber": 13,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "群衆の側から",
+      "titleEn": "From the Crowd",
+      "place": "ドイツ・フランクフルト",
+      "placeEn": "Frankfurt am Main, Germany",
+      "dateEn": "Mid-January 2002",
+      "summary": "奇妙な顔ばかり見ていたレンは、ボスの絵を誰が頼んだのか知る。もう一度立つと、人々の顔のあいだに自分の場所ができる。",
+      "summaryEn": "Ren notices the strange faces first. Then he finds out who asked Bosch to paint them, and goes back to see where he himself would be standing.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-13-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが展示室の入口から、画面の外にある絵へ顔を向ける。",
+          "caption": "前の部屋から一歩出る。向こうから声がした気がしたのは、絵の中で何人もが口を開けていたからだ。",
+          "captionEn": "I took one step out of the last room. For a second I'd thought I heard voices. It was only the mouths in the painting, several of them open."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/bosch-ecce-homo-stadel-1577-full.jpg",
+          "width": 876,
+          "height": 1024,
+          "alt": "ヒエロニムス・ボス《この人を見よ》全図。左の段上にピラトとイエス、右に向かい合う群衆。画面の下隅に寄進者の痕跡がある。",
+          "caption": "段の上の二人より先に、下にいる人々の鼻や口に目がいった。顔が押し合っているように見える。",
+          "captionEn": "I looked past the two men on the raised platform. It was the noses and mouths below that caught me first. Even the faces seemed to be pushing for room.",
+          "artwork": {
+            "title": "Ecce Homo",
+            "titleJa": "この人を見よ",
+            "artist": "Hieronymus Bosch",
+            "collection": "Städel Museum, Frankfurt am Main",
+            "credit": "Städel Museum, Frankfurt am Main, Eigentum des Städelschen Museums-Vereins e.V. · inv. 1577 · ca. 1490",
+            "record": "https://sammlung.staedelmuseum.de/en/work/ecce-homo",
+            "original": "https://cdn.staedelmuseum.de/images/98/bc/1577/thumb-xl.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain",
+            "kind": "full",
+            "note": "Complete work, as photographed by the museum. No crop or change to the colors.",
+            "noteJa": "所蔵館提供の全図。切り抜き・色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-13-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが窓辺のベンチで、薄い美術館の案内をひざに開く。",
+          "caption": "案内を開く。ピラトが人々の前にイエスを引き出す、受難の一場面。描かせた一家は、絵の下のほうでひざまずき、救いを求めていたという。",
+          "captionEn": "I opened the guide. Pilate was bringing Jesus before the crowd, a scene from the Passion. The family who commissioned it had themselves painted kneeling down in the corners, asking to be saved."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-13-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが一歩横に寄り、同じ絵を見ている来館者の横顔に目を向ける。",
+          "caption": "元の場所へ戻った。前にいる男の口も、すぐ後ろの人の目も、さっきと同じだ。なのに今度は、一緒に叫んでいるのか、後ろからのぞいているだけなのか、ひとりずつ気になった。",
+          "captionEn": "I went back to where I'd been. The mouth of the man at the front hadn't changed, or the eyes behind him. This time I wanted to know who was shouting and who had only leaned over to see."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-13-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "ひざに開いた旅のノートで、レンが短い一行に線を引く手元。",
+          "caption": "ノートの最初の一行に、薄く線を引いた。消してしまうと、ぼくがどこから見始めたかまで忘れそうだった。",
+          "captionEn": "I drew a thin line through my first sentence. If I rubbed it out altogether, I might forget where I'd started looking from."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-13-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "冬のマイン川沿いで、レンと通りがかりの人たちがそれぞれの方へ歩く。",
+          "caption": "川まで歩いた。すれ違う人たちの顔はすぐ見えなくなるのに、誰かが立ち止まったときだけ、振り返る人の顔まで見えた。明日はブラウンシュヴァイクへ行く。",
+          "captionEn": "I walked down to the river. The faces I passed were gone in a second. Then someone stopped, and for a moment I could see the faces of everyone who turned to look. Tomorrow I'd head to Braunschweig."
+        }
+      ],
+      "endCard": "絵の前で、ひとり分だけ場所を譲ってもらった。その小さな隙間から、さっきは見えなかった人たちが見えた。",
+      "endCardEn": "Someone made room for me in front of the painting. Through that small gap, I saw people I'd missed the first time.",
+      "fictionNote": "2002年を舞台にした創作場面です。作品は1917年以来シュテーデル美術館に所蔵されていますが、この日の展示記録は確認できていません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-13",
+      "sources": [
+        {
+          "label": "シュテーデル美術館：ボス《この人を見よ》所蔵・作品解説（1490年ごろ、1917年収蔵）",
+          "url": "https://sammlung.staedelmuseum.de/en/work/ecce-homo"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -2038,6 +2141,69 @@ const v={
       "speaker": "Ren",
       "en": "I thought it was just a quiet room.",
       "ja": "静かな部屋だとしか思ってなかった。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L01",
+      "episodeId": "vermeer-13",
+      "panel": 1,
+      "speaker": "Ren",
+      "en": "What's going on in there?",
+      "ja": "向こうで何が起きてるんだ？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L02",
+      "episodeId": "vermeer-13",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "It looks like Surrealism, five hundred years early.",
+      "ja": "昔のシュルレアリスムみたいだ。五百年も早いけど。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L03",
+      "episodeId": "vermeer-13",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "A family asked him to paint this?",
+      "ja": "一家がこの絵を頼んだのか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L04",
+      "episodeId": "vermeer-13",
+      "panel": 4,
+      "speaker": "Visitor",
+      "en": "Would you like to stand here?",
+      "ja": "ここから見ますか？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L05",
+      "episodeId": "vermeer-13",
+      "panel": 4,
+      "speaker": "Ren",
+      "en": "Thanks. I hadn't noticed the man behind him.",
+      "ja": "ありがとう。あの人の後ろにも、ひとりいたんですね。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L06",
+      "episodeId": "vermeer-13",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "I still like those faces. Just not for the same reason.",
+      "ja": "あの顔、やっぱり好きだ。さっきとは違う理由で。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-13-L07",
+      "episodeId": "vermeer-13",
+      "panel": 6,
+      "speaker": "Ren",
+      "en": "Where would I have stood?",
+      "ja": "ぼくなら、どこに立っていたかな。",
       "audioAvailable": false
     }
   ]

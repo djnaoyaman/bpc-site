@@ -1896,6 +1896,103 @@ const v={
           "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-16/"
         }
       ]
+    },
+    {
+      "title": "エルベの向こう",
+      "titleEn": "Across the Elbe",
+      "summary": "冬のドレスデン。エルベ川の向こうで見覚えのあるコートが止まり、古典絵画館の入口にも同じ色を見た。レンが覚えていたのは、顔ではなく、川の幅だった。",
+      "summaryEn": "In winter Dresden, a familiar-looking coat stops on the far bank of the Elbe. Ren sees the same colour again at the picture gallery. What he can remember clearly is how wide the river was, not the face.",
+      "id": "vermeer-19",
+      "number": 404,
+      "chapterNumber": 19,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "place": "ドイツ・ドレスデン",
+      "placeEn": "Dresden, Germany",
+      "dateEn": "January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-19-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "冬のドレスデンに着く列車の窓辺で、紙の地図を開くレン",
+          "caption": "列車がドレスデンに近づいて速度を落とした。地図を広げると、川の幅は小指ほど。駅と同じ岸に絵画館を見つけて、地図をコートにしまった。",
+          "captionEn": "As the train slowed into Dresden, I unfolded the street map. The river was no wider than my little finger. I found the picture gallery on the same side as the station and tucked the map into my coat."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-19-p02.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンの肩越しに見る冬のエルベ川。向こう岸の人影はごく小さい",
+          "caption": "先に川へ出た。向こう岸で、葉を落とした木のそばに人影が止まった。暗いコートを見て、ルミールを思い出した。あの距離では、どちらを向いているかさえわからなかった。",
+          "captionEn": "I went down to the river first. A figure on the far bank stopped beside a bare tree. Something about the dark coat made me think of Lumière. At that distance I couldn’t even tell which way she was looking."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-19-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "石の橋の近くで、レンが風にあおられた地図を指で押さえる",
+          "caption": "橋へ数歩向かった。取り出した地図が風にめくれ、角を親指で押さえて住所を見直した。絵画館はこちら側だ。ぼくは引き返した。",
+          "captionEn": "I took a few steps toward the bridge. The wind caught the map as I pulled it out. I pinned the corner with my thumb and checked the address again. The gallery was on this side. I turned back."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-19-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "ドレスデン古典絵画館の石造りの入口付近を歩くレン。窓とアーチが続く",
+          "caption": "絵画館の入口で地図をポケットへ入れかけたとき、石の戸口を暗い色の袖が横切った。ほんの一瞬、彼女だと思った。今度も顔は見ていなかった。",
+          "captionEn": "At the gallery entrance, I was sliding the map into my pocket when a dark sleeve moved past the stone doorframe. For a second I was sure it was hers. I hadn’t seen the face this time, either."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-19-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンの位置から見える石の戸口。手前にコートの袖の一部、顔は見えない",
+          "caption": "もう一度顔を上げると、戸口には誰もいなかった。向こう岸の人を思い浮かべる。葉のない木と灰色の水は戻ってきた。そこに当てはめかけた顔は、ベルリンで見た顔だった。",
+          "captionEn": "When I looked up again, the doorway was clear. I tried to picture the woman across the river. I could bring back the bare tree and the grey water. The face I was about to fill in belonged to my memory of Berlin."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-19-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "絵画館の石の入口を背に、手のひらでノートを支えて書きとめるレン",
+          "caption": "ノートに三行書いた。向こう岸のコート。絵画館の袖。どちらの顔も見ていない。その下を、少し空けておいた。",
+          "captionEn": "In the notebook I wrote three lines. A coat on the far bank. A sleeve at the gallery. I didn’t see either face. I left a little space underneath."
+        }
+      ],
+      "endCard": "最後の一行に指を置いた。それから中へ入って、絵を見に行った。",
+      "endCardEn": "I put my finger on the last line. Then I went in to look at the painting.",
+      "fictionNote": "2002年1月のドレスデンを舞台にした創作です。河岸と絵画館の挿絵は史料を参考にした描写で、当時の写真・正確な移動経路の再現ではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-19",
+      "sources": [
+        {
+          "label": "ドレスデン市文書館：アウグストゥス橋の建築資料",
+          "url": "https://www.dresden.de/media/pdf/stadtarchiv/Tafeln_22-24_Baugesch_Denkmalpfl.pdf#page=2"
+        },
+        {
+          "label": "ドレスデン国立美術館：ツヴィンガーの古典絵画館",
+          "url": "https://shop.skd.museum/hausticket-zwinger.html"
+        },
+        {
+          "label": "聖母教会財団：再建の経過（復元後の姿は描かない）",
+          "url": "https://www.frauenkirche-dresden.de/rebuilding-chronicle"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -2932,6 +3029,42 @@ const v={
       "speaker": "Ren",
       "en": "This one stays, too.",
       "ja": "こっちも残しておこう。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-19-L01",
+      "episodeId": "vermeer-19",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "Is that her?",
+      "ja": "あれは、彼女か？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-19-L02",
+      "episodeId": "vermeer-19",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "No, it’s on this side.",
+      "ja": "いや、絵画館はこっち側だ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-19-L03",
+      "episodeId": "vermeer-19",
+      "panel": 4,
+      "speaker": "Ren",
+      "en": "Excuse me—",
+      "ja": "すみません……",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-19-L04",
+      "episodeId": "vermeer-19",
+      "panel": 6,
+      "speaker": "Ren",
+      "en": "That’s what I saw.",
+      "ja": "見えたのは、そこまで。",
       "audioAvailable": false
     }
   ]

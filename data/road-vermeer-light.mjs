@@ -2108,6 +2108,122 @@ const v={
           "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-17/"
         }
       ]
+    },
+    {
+      "id": "vermeer-21",
+      "number": 406,
+      "chapterNumber": 21,
+      "countryId": "vermeer-light",
+      "title": "差し出された硬貨",
+      "titleEn": "The Offered Coin",
+      "summary": "絵画館を出て、レンは図録を開く。そこにいたフェルメールは、レンが持ってきた一文には収まらなかった。",
+      "summaryEn": "Outside the gallery, Ren opens a catalogue. The Vermeer he finds there won't fit in the sentence he brought with him.",
+      "readingFlag": "de",
+      "place": "ドイツ・ドレスデン",
+      "placeEn": "Dresden, Germany",
+      "dateEn": "January 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren",
+        "lumiere"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-21-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "冬のドレスデンの石畳から、窓際で図録を開くレンを望む。",
+          "caption": "絵画館を出ると、石畳まで冷え切っていた。窓際の席に座り、コーヒーを頼んで、カップが来る前に図録を開いた。 フェルメール。静かな光の画家。もうノートにそう書いてある。次の絵も、そこに収まると思っていた。",
+          "captionEn": "Outside the gallery, cold had settled into the stone. I found a window seat, ordered a coffee, and opened the catalogue before the cup arrived. Vermeer. A painter of quiet light. I'd already written that in my notebook. I knew exactly where to put the next picture."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-21-procuress-1335-full.jpg",
+          "width": 1280,
+          "height": 1430,
+          "alt": "フェルメール《取り持ち女》の全図。密集する四人のあいだで、硬貨を渡す手と受け取る手が重なる。",
+          "caption": "《取り持ち女》。1656年。赤と黄色が、紙の白いところまで押しのけそうだった。",
+          "captionEn": "The Procuress. 1656. The reds and yellows nearly pushed the white of the page out of sight.",
+          "artwork": {
+            "title": "The Procuress",
+            "titleJa": "取り持ち女",
+            "artist": "Johannes Vermeer",
+            "collection": "Gemäldegalerie Alte Meister, Staatliche Kunstsammlungen Dresden",
+            "credit": "SKD · Gal.-Nr. 1335 · 1656 · Google Art Project via Wikimedia Commons",
+            "record": "https://skd-online-collection.skd.museum/Details/Index/415421",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "Printed catalogue in the story, not an original viewed on the wall. The full reproduction was resized without cropping or colour changes.",
+            "noteJa": "この場面では図録で鑑賞。原画を展示室で見た場面ではない。出典の全図を切り抜かず、色調も変更せずに縮小。"
+          },
+          "catalogue": true
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-21-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "机の上でレンが手のひらに硬貨を載せる。脇にコーヒーと図録の端。",
+          "caption": "ポケットから硬貨を一枚出した。手のひらでは、ほとんど重さもない。なのに絵の中では、その一枚が四人を引き寄せている。",
+          "captionEn": "I took a coin out of my pocket. In my hand its weight was nothing. On the page it seemed to pull four people together."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-21-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンの手が開いたページを押さえる。曇った窓に、暗いコートと口元らしきものだけが映る。",
+          "caption": "親指はもうページの端に入っていた。そこを見られた気がした。窓ガラスの、彼女の口があるはずのところが動いた。ページを押さえ直した。",
+          "captionEn": "My thumb had already slipped under the corner. The voice caught me doing it. In the window, something moved where her mouth should have been. I set the page flat."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-21-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "向かい側の席から見たレン。光の落ちる卓上で、身体をかがめて図録を見る。",
+          "caption": "図録では風俗画とあった。同じ時代の画家も描いた題材だ。四人の手が、ばらばらの身振りには見えなくなった。差し出す手、受け取る手。それを見ている人がいる。",
+          "captionEn": "The catalogue called it a genre scene, a subject other painters of his time took up too. The hands stopped looking like four unrelated gestures. I could see who offered, who took, and who watched."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-21-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "雪の残る夕暮れの石畳を、図録を脇に抱えたレンが歩いていく。",
+          "caption": "硬貨をポケットに戻し、図録を持って席を立った。通りに出るまで、ノートは開かなかった。",
+          "captionEn": "I put the coin back in my pocket and took the catalogue with me. The notebook stayed closed until I reached the street."
+        }
+      ],
+      "endCard": "明日、あの一文を直す。でも、消してしまう気にはなれなかった。",
+      "endCardEn": "Tomorrow there would be a sentence to fix. I wasn't ready to erase it.",
+      "fictionNote": "訪問時の出来事と台詞は創作です。この話では図録で鑑賞しており、2002年当時に展示されていたとは断定していません。掲載図版はフェルメールの作品の全図で、生成による再現ではありません。",
+      "fictionNoteEn": "The visit and dialogue are fictional. Ren encounters this work in a printed catalogue, not in a confirmed 2002 display. The full image is of Vermeer's work and is not a generated recreation.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-21",
+      "sources": [
+        {
+          "label": "所蔵館の作品記録：Gal.-Nr. 1335",
+          "url": "https://skd-online-collection.skd.museum/Details/Index/415421"
+        },
+        {
+          "label": "全図の原典（PDM 1.0）",
+          "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_Procuress_-_Google_Art_Project.jpg"
+        },
+        {
+          "label": "修復についての資料（当時の展示を断定しない）",
+          "url": "https://www.codart.nl/art-works/dresdens-vermeer-restored/"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -3207,6 +3323,42 @@ const v={
       "speaker": "Ren",
       "en": "I went back to the letter.",
       "ja": "手紙に目が戻った。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-21-L01",
+      "episodeId": "vermeer-21",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "Wait. This is Vermeer?",
+      "ja": "待てよ。これがフェルメール？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-21-L02",
+      "episodeId": "vermeer-21",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "A coin changes hands. Look how close everyone has to stand for that little thing to matter.",
+      "ja": "金が渡る。ただそれだけなのに、四人の距離がこんなに近い。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-21-L03",
+      "episodeId": "vermeer-21",
+      "panel": 4,
+      "speaker": "Lumière (as Ren hears her)",
+      "en": "Turn the page. He'll be quiet again.",
+      "ja": "めくってしまえば。また静かになるわよ",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-21-L04",
+      "episodeId": "vermeer-21",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "Early doesn't mean he couldn't do it yet. It means he was doing something else.",
+      "ja": "初期だから、まだ描けなかったんじゃない。別のことを描いていたんだ。",
       "audioAvailable": false
     }
   ]

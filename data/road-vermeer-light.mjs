@@ -10,7 +10,8 @@ const v={
       "オランダ",
       "アムステルダム",
       "ドイツ",
-      "フランクフルト"
+      "フランクフルト",
+      "ブラウンシュヴァイク"
     ],
     "mood": "2002年のヨーロッパ。フェルメールを追いながら、レンは絵を見る目を育てていく。第1章オランダから、第2章ドイツへ。",
     "color": "#8d6142",
@@ -1393,6 +1394,113 @@ const v={
           "url": "https://sammlung.staedelmuseum.de/en/work/ecce-homo"
         }
       ]
+    },
+    {
+      "id": "vermeer-14",
+      "number": 399,
+      "chapterNumber": 14,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "赤い服の視線",
+      "titleEn": "The Look in Red",
+      "place": "ドイツ・ブラウンシュヴァイク",
+      "placeEn": "Braunschweig, Germany",
+      "dateEn": "January 2002",
+      "summary": "絵の中の女の人が、楽しそうに見えた。グラスをつまむ指に目を移すと、レンはその笑顔をもう一度見る。",
+      "summaryEn": "The woman in the painting looks like she is having a good time. Then Ren notices how she holds her glass, and takes another look at her smile.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-14-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "灰色の冬の光の下、レンが美術館の扉の向こうに消える黒いコートを見る。",
+          "caption": "ブラウンシュヴァイクに着いた。美術館の入口で、見覚えのあるコートが扉の向こうへ入っていった。追いかけるにはまだ名前を呼べる距離だった。ぼくは呼ばなかった。",
+          "captionEn": "I made it to Braunschweig. At the museum entrance, a coat I thought I knew slipped through the door. She was still close enough to call to. I didn't."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-wineglass-braunschweig-gg316-full.jpg",
+          "width": 1200,
+          "height": 1421,
+          "alt": "フェルメール《ワイングラスを持つ娘》全図。赤い絹の服の女性がグラスを手にし、隣の男性が身をかがめ、奥にもう一人が座る。",
+          "caption": "赤い絹の服がまっ先に目に入った。女の人だけが、ぼくのほうを向いている。隣の男は身をかがめ、奥の男はテーブルに寄りかかっていた。",
+          "captionEn": "That red silk dress was the first thing I saw. She was the only one looking my way. The man beside her leaned in. The other one sat a little way back at the table.",
+          "artwork": {
+            "title": "The Girl with the Wine Glass",
+            "titleJa": "ワイングラスを持つ娘",
+            "artist": "Johannes Vermeer",
+            "collection": "Herzog Anton Ulrich-Museum, Braunschweig",
+            "credit": "Herzog Anton Ulrich-Museum, Braunschweig · GG 316 · ca. 1659–1660 · image: Web Gallery of Art, via Wikimedia Commons",
+            "record": "https://kulturerbe.niedersachsen.de/fullscreen/isil_DE-MUS-026819_opal_herzanulm_kunshe_GG316/",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_A_Lady_and_Two_Gentlemen_-_WGA24639.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "Complete painting reproduced from the Web Gallery of Art file. No crop or color adjustments.",
+            "noteJa": "実作品の全図。Web Gallery of Artの図版を使用。切り抜き・色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-14-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが展示室で声の方へ振り向く。少し離れた壁際に、よく似た黒いコートの女性が立つ。",
+          "caption": "声がして振り向いた。入口で見たコートに似ている。顔は、あのときちゃんと見たんだっけ。",
+          "captionEn": "I turned at the sound of her voice. The coat looked like the one at the entrance. Had I actually seen her face out there?"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-14-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "美術館の木のベンチに立ち寄ったレンが、紙の案内を開く。",
+          "caption": "手元の案内に、酒を勧める場面を戒めとして読む見方があった。グラスを持つ指は、当時の礼儀にかなっているとも。ぼくが笑顔を見ているあいだにも、その手はずっとそこにあった。",
+          "captionEn": "I opened the guide. One reading took the wine as a warning. Another pointed out that she was holding the glass just as good manners of the time prescribed. Her hand had been there the whole time I'd been looking at her smile."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-14-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "レンが紙の案内を下げ、展示室で同じ絵の方をもう一度見上げる。",
+          "caption": "絵の前に戻ると、笑い方は変わっていなかった。男との距離と、彼女の指の置き方まで見ると、さっきの『楽しそう』だけではもう足りない。",
+          "captionEn": "Back in front of the painting, her smile hadn't changed. But after I looked at how close he stood and how she held the glass, “she's having fun” no longer felt like enough."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-14-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "雪混じりの歩道でレンが足を止め、曇った窓の向こうに暖かな灯りのある食堂を見る。",
+          "caption": "外へ出ると、歩道に雪が混じり始めていた。向かいの店の窓が曇っている。そこへ入れば、少なくとも息があたたまりそうだった。",
+          "captionEn": "Outside, wet snow had begun to settle along the sidewalk. The window across the street was fogged up. Whatever was on the menu, it looked warm in there."
+        }
+      ],
+      "endCard": "ノートには「赤い服。こちらを見る」とだけ書いた。「楽しそう」は、その下にまだ残っていた。",
+      "endCardEn": "I wrote, “Red dress. Looking this way.” The words “having fun” were still there on the line below.",
+      "fictionNote": "2002年1月を舞台にした創作場面です。作品の所蔵と解説を確認していますが、その日の展示や館内案内の内容は再現ではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-14",
+      "sources": [
+        {
+          "label": "ヘルツォーク・アントン・ウルリヒ美術館：《ワイングラスを持つ娘》所蔵・作品解説（GG 316）",
+          "url": "https://kulturerbe.niedersachsen.de/fullscreen/isil_DE-MUS-026819_opal_herzanulm_kunshe_GG316/"
+        },
+        {
+          "label": "図版の出典と利用表示：Web Gallery of Art／Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_A_Lady_and_Two_Gentlemen_-_WGA24639.jpg"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -2204,6 +2312,69 @@ const v={
       "speaker": "Ren",
       "en": "Where would I have stood?",
       "ja": "ぼくなら、どこに立っていたかな。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L01",
+      "episodeId": "vermeer-14",
+      "panel": 1,
+      "speaker": "Ren",
+      "en": "Was that her?",
+      "ja": "いまの、彼女か？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L02",
+      "episodeId": "vermeer-14",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "She looks like she's having a good time.",
+      "ja": "楽しそうに見える。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L03",
+      "episodeId": "vermeer-14",
+      "panel": 3,
+      "speaker": "Lumière",
+      "en": "What makes you say that?",
+      "ja": "どこを見てそう思ったの？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L04",
+      "episodeId": "vermeer-14",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "Well, she's smiling.",
+      "ja": "だって、笑ってるから。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L05",
+      "episodeId": "vermeer-14",
+      "panel": 4,
+      "speaker": "Ren",
+      "en": "So that's how you were supposed to hold it.",
+      "ja": "そうやって持つのが礼儀だったのか。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L06",
+      "episodeId": "vermeer-14",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "Is she smiling at him? She's looking right at me.",
+      "ja": "あの男に笑ってる？ 目はこっちを向いてるのに。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-14-L07",
+      "episodeId": "vermeer-14",
+      "panel": 6,
+      "speaker": "Ren",
+      "en": "Somewhere warm. That'll do.",
+      "ja": "暖かいところ。いまはそれでいい。",
       "audioAvailable": false
     }
   ]

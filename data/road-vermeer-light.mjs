@@ -1692,6 +1692,117 @@ const v={
           "url": "https://commons.wikimedia.org/wiki/File:Das_Glas_Wein_The_Glass_of_Wine_-_Gem%C3%A4ldegalerie_Berlin_-_5210525.jpg"
         }
       ]
+    },
+    {
+      "id": "vermeer-17",
+      "number": 402,
+      "chapterNumber": 17,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "鏡には入らない",
+      "titleEn": "The Mirror Won’t Let Me In",
+      "place": "ドイツ・ベルリン",
+      "placeEn": "Berlin, Germany",
+      "dateEn": "January 2002",
+      "summary": "白い壁ばかりだと通り過ぎかけたレンが、手から鏡まで目で距離を測る。アムステルダムで見た《恋文》とは、目の動きがまるで違った。",
+      "summaryEn": "Ren nearly walks past a painting with a bare wall. Then his eyes travel from the woman’s hands to the mirror, a different kind of journey from the one he took in The Love Letter.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-17-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "白い壁の広い展示室で閉じたノートを手に立ち止まるレン",
+          "caption": "次の絵を通り過ぎるところだった。絵の中の白い壁をちらっと見て、見るものはあまりないと決めていた。",
+          "captionEn": "I was about to pass the next picture. I’d glanced at the white wall inside it and decided there wasn’t much to see."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-17-pearl-necklace-912b.jpg",
+          "width": 1280,
+          "height": 1487,
+          "alt": "フェルメール《真珠の首飾りの女》の全図。右の黄色い服の女性と左の小さな鏡、そのあいだの白壁",
+          "caption": "最初に目に入ったのは黄色い上着だった。次に、首飾りに添えた両手。そこから小さな鏡まで目を移すと、白い壁が思ったより長く続いた。",
+          "captionEn": "First I noticed the yellow jacket. Then I saw her hands at the necklace. My eye went from her hands to the small mirror. There was a long stretch of wall between them.",
+          "artwork": {
+            "title": "Young Lady with a Pearl Necklace",
+            "titleJa": "真珠の首飾りの女",
+            "artist": "Johannes Vermeer",
+            "collection": "Gemäldegalerie, Staatliche Museen zu Berlin",
+            "credit": "Gemäldegalerie, Staatliche Museen zu Berlin · 912B · ca. 1663–1665 · photograph: Christoph Schmidt",
+            "record": "https://search.smb.museum/en/object/obj-863178",
+            "original": "https://commons.wikimedia.org/wiki/File:Junge_Dame_mit_Perlenhalsband_-_Gem%C3%A4ldegalerie_Berlin_-_5255178.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The entire painting. Wikimedia Commons 1,280-pixel version of the museum’s image. No crop or color adjustments.",
+            "noteJa": "所蔵館の写真を、Wikimedia Commonsの幅1,280px版で全図掲載。切り抜き・色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-17-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "絵の中の鏡をのぞこうと、展示室で半歩横に動くレン",
+          "caption": "本物の鏡がのぞけないときみたいに、半歩だけ場所をずらした。もちろん、何も変わらない。鏡をのぞけるのは彼女だけ。ぼくに見えるのは、鏡を見る彼女だった。",
+          "captionEn": "I shifted half a step, the way you do when you can’t see into a real mirror. Of course, nothing changed. She could look into it. I could only watch her looking."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-17-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "アムステルダムで美術館の戸口を見た日の記憶。いくつもの戸口が奥へ続く",
+          "caption": "《恋文》では、戸口や床の物に目を導かれて、奥の部屋へ入っていくようだった。この絵では、次に目を止める物が出てこないまま、画面をほとんど横切った。",
+          "captionEn": "In The Love Letter, the doorway and the things on the floor had pulled me right into another room. Here my eyes had nearly crossed the painting before they found anything else to stop on."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-17-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "二つの印をあけて書いたノートを前に、鉛筆を止めるレンの手",
+          "caption": "ノートに、彼女の手と鏡の位置を一つずつ印した。あいだにも何か描きかけて、顔を上げ、その幅をそのまま残した。",
+          "captionEn": "In my notebook I made one mark for her hands and another for the mirror. I almost put something between them. Then I looked up and left the gap the way it was."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-17-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "展示室の出口で、白い壁の方を振り返るレン",
+          "caption": "出口で振り返った。今度は、あの壁に最初に目がいった。",
+          "captionEn": "At the doorway, I looked back. This time the wall was the part I noticed first."
+        }
+      ],
+      "endCard": "あとでノートを閉じても、あの手と鏡の距離は、まだ目に残っていた。",
+      "endCardEn": "Later, when I closed the notebook, I could still see how far her hands were from the mirror.",
+      "fictionNote": "2002年1月を舞台にした創作です。作品の所蔵を確認していますが、当日の展示や館内の会話を再現したものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-17",
+      "sources": [
+        {
+          "label": "ベルリン絵画館：《真珠の首飾りの女》作品記録（912B）",
+          "url": "https://search.smb.museum/en/object/obj-863178"
+        },
+        {
+          "label": "図版の出典・利用表示：ベルリン国立博物館／Christoph Schmidt",
+          "url": "https://commons.wikimedia.org/wiki/File:Junge_Dame_mit_Perlenhalsband_-_Gem%C3%A4ldegalerie_Berlin_-_5255178.jpg"
+        },
+        {
+          "label": "関連：第4話《恋文》の全図",
+          "url": "https://djnaoyaman.github.io/bpc-site/journeys/vermeer-light/vermeer-04/#vermeer-panel-2"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -2674,6 +2785,33 @@ const v={
       "speaker": "Ren",
       "en": "I’m not sure how she feels. He hasn’t moved his hand.",
       "ja": "彼女の気持ちはわからない。男の手は、そのままだ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-17-L01",
+      "episodeId": "vermeer-17",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "Where’s her reflection?",
+      "ja": "鏡の中の顔は、どこだろう。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-17-L02",
+      "episodeId": "vermeer-17",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "It’s there for her, not for me.",
+      "ja": "あの鏡は、ぼくじゃなくて、彼女のためにあるんだ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-17-L03",
+      "episodeId": "vermeer-17",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "More things wouldn’t make this a richer picture.",
+      "ja": "物を増やせば、この絵が豊かになるわけじゃない。",
       "audioAvailable": false
     }
   ]

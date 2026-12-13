@@ -1585,6 +1585,113 @@ const v={
       "fictionNote": "2002年1月を舞台にした創作です。食堂と会話は特定の店・人物を再現したものではありません。",
       "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-15",
       "sources": []
+    },
+    {
+      "id": "vermeer-16",
+      "number": 401,
+      "chapterNumber": 16,
+      "countryId": "vermeer-light",
+      "readingFlag": "de",
+      "title": "グラスを置くまで",
+      "titleEn": "Before She Sets It Down",
+      "place": "ドイツ・ベルリン",
+      "placeEn": "Berlin, Germany",
+      "dateEn": "January 2002",
+      "summary": "昨日の絵で覚えたことを、レンはベルリンでも口にする。ルミールに尋ねられ、グラスの向こうに何が見えるか、もう一度たしかめる。",
+      "summaryEn": "In Berlin, Ren repeats a lesson he learned from another picture. A question from Lumière sends him back to the glass, to see what it does and doesn’t reveal.",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-16-p01.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "冬のベルリンで、絵画館に入る前にノートを開くレン",
+          "caption": "ベルリンでは、コートを脱ぐ前にノートを開いた。今日は何を見るか、もう決めていた。手とグラス、それから二人のあいだ。",
+          "captionEn": "In Berlin I opened my notebook before I even got my coat off. I already knew what I was going to look for: the hand, the glass, the space between the two people."
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-16-glass-of-wine-912c.jpg",
+          "width": 1280,
+          "height": 1101,
+          "alt": "フェルメール《ワイングラス》の全図。女性はグラスを口に運び、男性は白い酒器に手を添える",
+          "caption": "女の人は、もうグラスに口をつけていた。男の手は水差しに添えられている。昨日覚えたことが、ぼくについてきたような気がした。",
+          "captionEn": "The woman already had the glass to her lips. I noticed the man’s hand on the jug. It felt like the lesson from the day before had followed me into the room.",
+          "artwork": {
+            "title": "The Glass of Wine",
+            "titleJa": "ワイングラス",
+            "artist": "Johannes Vermeer",
+            "collection": "Gemäldegalerie, Staatliche Museen zu Berlin",
+            "credit": "Gemäldegalerie, Staatliche Museen zu Berlin · 912C · ca. 1658–1660 · photograph: Christoph Schmidt",
+            "record": "https://search.smb.museum/object/obj-870774",
+            "original": "https://commons.wikimedia.org/wiki/File:Das_Glas_Wein_The_Glass_of_Wine_-_Gem%C3%A4ldegalerie_Berlin_-_5210525.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "kind": "full",
+            "note": "The entire painting. Wikimedia Commons 1,280-pixel version of the museum’s image. No crop or color adjustments.",
+            "noteJa": "所蔵館の写真を、Wikimedia Commonsの幅1,280px版で全図掲載。切り抜き・色調変更なし。"
+          }
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-16-p03.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "展示室でレンに問いかけるルミール",
+          "caption": "案内役のつもりなんてなかった。言い終わるかどうかのところで、彼女が聞いた。",
+          "captionEn": "I hadn’t meant to start talking like a guide. I’d only just got to the end of the sentence when she asked me."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-16-p04.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "展示室のベンチで、ノートと別の美術館の案内を持つレンの手",
+          "caption": "自分の返事を聞き直す。読んだのは、別の絵の案内だった。襟の内側がじわっと熱くなった。",
+          "captionEn": "Then I heard the answer I’d just given. I’d read it in a guide to a different painting. I could feel the heat coming up under my collar."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-16-p05.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "絵の前に戻り、さっきと違うものに目を凝らすレン",
+          "caption": "グラスを見直した。それが彼女の顔の一部を隠している。急いでいるのか、ゆっくり飲んでいるのかはわからない。ただ、男の手は酒器から離れていない。",
+          "captionEn": "I went back to the glass. It covered part of her face. I couldn’t tell whether she was in a hurry or taking her time. I could tell that he’d left his hand on the jug."
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-16-p06.webp",
+          "width": 1536,
+          "height": 1024,
+          "alt": "見たことを分けて書くため、ノートに縦の線を引くレンの手",
+          "caption": "教わったことと、絵の中で指させることのあいだに、一本線を引いた。二つ目の欄を、もう一度、最初から書いた。",
+          "captionEn": "I put a line between what I’d read and what I could point to in the painting. Then I began the second list again."
+        }
+      ],
+      "endCard": "グラスを置いたあと、彼女がどうするかを書く場所を空けておいた。そこは、絵に答えてもらうところじゃなかった。",
+      "endCardEn": "I left a space for what she might do when she set the glass down. The picture didn’t owe me that part.",
+      "fictionNote": "2002年1月を舞台にした創作です。作品の所蔵を確認していますが、当日の展示や館内の会話を再現したものではありません。",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-16",
+      "sources": [
+        {
+          "label": "ベルリン絵画館：《ワイングラス》作品記録（912C）",
+          "url": "https://search.smb.museum/object/obj-870774"
+        },
+        {
+          "label": "図版の出典・利用表示：ベルリン国立博物館／Christoph Schmidt",
+          "url": "https://commons.wikimedia.org/wiki/File:Das_Glas_Wein_The_Glass_of_Wine_-_Gem%C3%A4ldegalerie_Berlin_-_5210525.jpg"
+        }
+      ]
     }
   ],
   "dialogue": [
@@ -2522,6 +2629,51 @@ const v={
       "speaker": "Ren",
       "en": "Berlin tomorrow.",
       "ja": "明日はベルリンだ。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-16-L01",
+      "episodeId": "vermeer-16",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "See how she holds it? That’s the part that tells you what’s going on.",
+      "ja": "あの持ち方、見える？　あそこを見れば、何が起きてるかわかる。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-16-L02",
+      "episodeId": "vermeer-16",
+      "panel": 3,
+      "speaker": "Lumière",
+      "en": "Where did you read that?",
+      "ja": "それ、どこで読んだの？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-16-L03",
+      "episodeId": "vermeer-16",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "In Braunschweig. The guide there.",
+      "ja": "ブラウンシュヴァイクで。そこの案内に。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-16-L04",
+      "episodeId": "vermeer-16",
+      "panel": 4,
+      "speaker": "Lumière",
+      "en": "What’s in front of you now?",
+      "ja": "じゃあ、いま目の前にあるのは？",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-16-L05",
+      "episodeId": "vermeer-16",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "I’m not sure how she feels. He hasn’t moved his hand.",
+      "ja": "彼女の気持ちはわからない。男の手は、そのままだ。",
       "audioAvailable": false
     }
   ]

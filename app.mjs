@@ -1,4 +1,4 @@
-import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=vermeer44-marge1-rt-release58-links1-english2-e32';
+import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=vermeer44-marge1-rt-release58-links1-english2-e38';
 import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=vermeer44-marge1';
 import {publicPages} from './data/public-pages.mjs?v=adachi-one-plate-v1-vermeer-light1-de11-comic20-rt-release58-links1';
 import {roadImage} from './lib/image-origin.mjs?v=vermeer44-marge1-rt-release58-links1';

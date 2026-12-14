@@ -5504,7 +5504,7 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-58-p02.webp",
+          "src": "https://raw.githubusercontent.com/djnaoyaman/bpc-images/7fa9eeb1a9ea741aa3850692eebc27f42cfc0bd9/assets/noir-vermeer/vermeer-58-p02-ren-v2.webp",
           "width": 1280,
           "height": 853,
           "alt": "Medium-angle inside a warm simple breakfast cafe, server places bread beside Ren and old notebook, light across hands.",
@@ -5522,7 +5522,7 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-58-p04.webp",
+          "src": "https://raw.githubusercontent.com/djnaoyaman/bpc-images/7fa9eeb1a9ea741aa3850692eebc27f42cfc0bd9/assets/noir-vermeer/vermeer-58-p04-ren-v2.webp",
           "width": 1280,
           "height": 853,
           "alt": "At same shared table another traveler faces Ren across open place, winter morning natural light, genuine quiet curiosity.",
@@ -5531,7 +5531,7 @@ const v={
         },
         {
           "layout": "wide",
-          "src": "./assets/noir-vermeer/vermeer-58-p05.webp",
+          "src": "https://raw.githubusercontent.com/djnaoyaman/bpc-images/7fa9eeb1a9ea741aa3850692eebc27f42cfc0bd9/assets/noir-vermeer/vermeer-58-p05-ren-v2.webp",
           "width": 1280,
           "height": 853,
           "alt": "Medium close of Ren with expression between smile and catching breath, light emerges only over fingertips and sweater.",

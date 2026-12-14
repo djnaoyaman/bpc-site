@@ -64,3 +64,5 @@
 .v-museum-card .v-museum-meta,.v-museum-card .v-museum-hint{color:#f4decd;font-size:.92rem}
 .vermeer-light .v-museum-card .v-museum-link{width:fit-content;max-width:100%;box-sizing:border-box;display:grid;gap:.2rem;padding:.55rem .85rem;color:#39251a;background:#ffebd6;border:1px solid #f4c9a5;border-radius:3px;line-height:1.33;font-size:1rem;font-weight:680;text-decoration:underline;text-underline-offset:.13em}
 .vermeer-light .v-museum-card .v-museum-link:focus-visible{outline-color:#ffd6aa}
+
+.v-english-player{margin:1rem 0 1.5rem;max-width:34rem}.v-english-player audio{display:block;width:100%;max-width:100%;margin:0 0 .5rem}.v-english-player .transcript-note{margin:0 0 .4rem}.v-audio-status:empty{display:none}.v-audio-status{font-size:.875rem;margin:.4rem 0 0}.v-speech-cue{margin:.35rem 0 .65rem;max-width:100%;white-space:normal}.v-speech-cue[hidden],[data-v-audio-all][hidden]{display:none}.v-speech-cue[aria-pressed=true]{outline:2px solid currentColor;outline-offset:2px}

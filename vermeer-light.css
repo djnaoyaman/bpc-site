@@ -55,3 +55,12 @@
 .v-catalogue-leaf{display:flex;flex-direction:column;justify-content:space-between;min-height:100%;padding:14% 10%;color:#5b4733;background:linear-gradient(90deg,#e8dabc,#cbb593);font:600 clamp(.5rem,1.15vw,.75rem) Georgia,serif;letter-spacing:.045em;border-right:1px solid #ae966f}
 .v-catalogue-plate{background:#f1e3c7;padding:3%}
 .v-panel .v-catalogue-plate img{border-radius:0;width:100%;height:auto;max-height:unset;object-fit:contain}
+
+/* A collection link is an invitation to look, not a facsimile of the painting. */
+.v-museum-card{box-sizing:border-box;display:grid;gap:.6rem;min-width:0;padding:clamp(.9rem,4vw,2.1rem);margin:.6rem 0 1rem;background:#2f231e;color:#fff4e8;border:1px solid #775342;border-inline-start:4px solid #ca8e61;border-radius:4px}
+.v-museum-card p{margin:0;color:inherit}
+.v-museum-card .v-museum-kicker{color:#f4c9a5;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.v-museum-card .v-museum-title{font:600 clamp(1.3rem,4vw,2rem)/1.12 Georgia,serif}
+.v-museum-card .v-museum-meta,.v-museum-card .v-museum-hint{color:#f4decd;font-size:.92rem}
+.vermeer-light .v-museum-card .v-museum-link{width:fit-content;max-width:100%;box-sizing:border-box;display:grid;gap:.2rem;padding:.55rem .85rem;color:#39251a;background:#ffebd6;border:1px solid #f4c9a5;border-radius:3px;line-height:1.33;font-size:1rem;font-weight:680;text-decoration:underline;text-underline-offset:.13em}
+.vermeer-light .v-museum-card .v-museum-link:focus-visible{outline-color:#ffd6aa}

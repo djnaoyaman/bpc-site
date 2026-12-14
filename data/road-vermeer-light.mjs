@@ -3360,6 +3360,155 @@ const v={
       "sources": []
     },
     {
+      "id": "vermeer-34",
+      "number": 419,
+      "chapterNumber": 34,
+      "countryId": "vermeer-light",
+      "title": "二つの、一九三七年",
+      "titleEn": "Two Times, 1937",
+      "summary": "パリで見た顔から、ずっと大きな絵がよみがえった。どちらも見たことがあるのに、同じようには見えなかった。",
+      "summaryEn": "A face in Paris brought back a much larger painting. I'd already seen both of them once, in different ways.",
+      "readingFlag": "fr",
+      "place": "フランス・パリ（以前のマドリードを回想）",
+      "placeEn": "Paris, France",
+      "dateEn": "Winter 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p01.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "マレ地区の美術館で、レンの目が画面の外にある肖像で止まる。",
+          "captionEn": "At the Picasso museum, I'd expected a face I could put back together. I put the catalogue under my arm and looked.",
+          "caption": "ピカソ美術館で、元の形に戻せる顔を予想していた。図録を脇に挟んで、向き直った。"
+        },
+        {
+          "layout": "museum-link",
+          "museumLink": {
+            "title": "Portrait of Dora Maar",
+            "titleJa": "ドラ・マールの肖像",
+            "artist": "Pablo Picasso",
+            "museum": "Musée national Picasso–Paris",
+            "museumJa": "パリ国立ピカソ美術館",
+            "url": "https://cep.museepicassoparis.fr/explorer/portrait-de-dora-maar-mp158",
+            "catalogue": "1937 · MP158"
+          },
+          "captionEn": "My eye went from the face to the hand against the cheek, then down to the chair. I couldn't settle on which way her face pointed. She still looked as if she could sit there all afternoon.",
+          "caption": "顔から頬に添えた手へ、それから椅子へ目が動いた。顔がどちらを向いているかは決められない。それでも一日中そこに座っていられそうな姿だった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p03.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "レンが古い館蔵図録を開き、指でページを押さえる。図版の内容は画面に映さない。",
+          "captionEn": "The catalogue said she was a photographer. She'd documented Picasso as he worked on Guernica. “The woman he painted was also photographing him at work.”",
+          "caption": "図録には、彼女は写真家だったとある。《ゲルニカ》の制作を撮影した。『描かれた人が、描いているところを撮っていたのか』"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p04.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "過去のマドリード。フランスのマフラーをしていないレンが、ソフィア王妃芸術センターへ向かう。",
+          "captionEn": "An earlier trip. Madrid, the Reina Sofía. The first thing I saw was how much wall the painting took up.",
+          "caption": "以前の旅。マドリード、ソフィア王妃芸術センター。まず、絵が壁をどれだけ占めているかが目に入った。"
+        },
+        {
+          "layout": "museum-link",
+          "museumLink": {
+            "title": "Guernica",
+            "titleJa": "ゲルニカ",
+            "artist": "Pablo Picasso",
+            "museum": "Museo Reina Sofía",
+            "museumJa": "ソフィア王妃芸術センター",
+            "url": "https://guernica.museoreinasofia.es/gigapixel/en/",
+            "catalogue": "1937 · DE00050",
+            "noteEn": "Choose “Visible Light” to see the full painting.",
+            "noteJa": "「Visible Light（可視光）」で通常光の全図を見られます。"
+          },
+          "captionEn": "The mouths were open. I was trying to work out how Picasso had pulled their shapes apart.",
+          "caption": "口が開いていた。僕はピカソがどうやって形を引き離したかを考えていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p06.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "マドリードの回想。レンが展示の説明を読む。文字は引用として描かれない。",
+          "captionEn": "I read about the Civil War and the bombing of the Basque town on April 26, 1937. The Spanish Republic had already commissioned a painting for its Paris exposition pavilion. Now I had something else to look for.",
+          "caption": "内戦と、一九三七年四月二十六日のバスクの町への空爆を読んだ。パリ万博の共和国館に飾る絵の依頼は、それより前だった。見る理由が一つ増えた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p07.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "足を止めたレンの横顔。作品は画面外にある。",
+          "captionEn": "I went back to the open mouth. The same white, the same black. How the shapes had been made no longer felt like the only question.",
+          "caption": "開いた口へ目を戻した。同じ白。同じ黒。どう形をつくったかだけが問いではなくなっていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p08.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "回想のレンの革靴。展示室の床で、足が止まっている。",
+          "captionEn": "“It's the same painting I was looking at a moment ago.” I had nothing ready to say after that. I stood there.",
+          "caption": "『さっきと同じ絵を見ているのに』。その先に続ける言葉がなく、しばらく立っていた。"
+        },
+        {
+          "layout": "museum-link",
+          "museumLink": {
+            "title": "Portrait of Dora Maar",
+            "titleJa": "ドラ・マールの肖像",
+            "artist": "Pablo Picasso",
+            "museum": "Musée national Picasso–Paris",
+            "museumJa": "パリ国立ピカソ美術館",
+            "url": "https://cep.museepicassoparis.fr/explorer/portrait-de-dora-maar-mp158",
+            "catalogue": "1937 · MP158"
+          },
+          "captionEn": "Back in Paris, I looked from the face to the hand again. This time I was thinking of the person doing the looking behind a camera.",
+          "caption": "パリ。もう一度、顔から手を見た。今度は、カメラの後ろで見ていた人のことも考えていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-34-p10.webp",
+          "width": 1080,
+          "height": 720,
+          "alt": "パリの光がノートに当たる。前のメモを消さず、レンが下に一行添える。",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "『顔の向きが一つに決まらない』。最初のメモは残した。その下に『この人が何を見ていたかも知りたい』と書く。二行とも残した。",
+      "endCardEn": "My first note still stood: The face won't settle on a direction. I added: I want to know what she was looking at. I left both lines.",
+      "fictionNote": "パリは2002年の冬。マドリードは以前の旅の回想です。作品の全図は所蔵館のページでご覧いただけます（別タブで開きます）。",
+      "fictionNoteEn": "Paris, winter 2002. The earlier visit to Madrid is Ren’s memory, not a new chapter. The complete paintings are shown on the museums’ websites; the links open in a new tab.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-34",
+      "sources": [
+        {
+          "label": "Picasso–Paris · Portrait de Dora Maar (MP158)",
+          "url": "https://cep.museepicassoparis.fr/explorer/portrait-de-dora-maar-mp158"
+        },
+        {
+          "label": "Museo Reina Sofía · Rethinking Guernica",
+          "url": "https://guernica.museoreinasofia.es/gigapixel/en/"
+        }
+      ]
+    },
+    {
       "id": "vermeer-35",
       "number": 420,
       "chapterNumber": 35,
@@ -4721,6 +4870,107 @@ const v={
       "fictionNoteEn": "Fictional travel scene in February 2002; no dated gallery display or precise transport timetable is asserted.",
       "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-48",
       "sources": []
+    },
+    {
+      "id": "vermeer-49",
+      "number": 434,
+      "chapterNumber": 49,
+      "countryId": "vermeer-light",
+      "title": "空から見る海",
+      "titleEn": "The Sea Seen from Above",
+      "summary": "セント・マンゴーで、レンはダリについて話すつもりだった言葉を忘れる。",
+      "summaryEn": "In St Mungo, Ren forgets what he planned to say about Dalí.",
+      "readingFlag": "gb",
+      "place": "イギリス・グラスゴー",
+      "placeEn": "Glasgow, Scotland",
+      "dateEn": "Mid-February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-49-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren approaches St Mungo Museum through the Cathedral precinct",
+          "captionEn": "I got to St Mungo still thinking about what I might write. Inside, I put the notebook away.",
+          "caption": "セント・マンゴーに着くまで、何を書こうか考えていた。中に入って、ノートをしまった。"
+        },
+        {
+          "layout": "museum-link",
+          "museumLink": {
+            "title": "Christ of St John of the Cross",
+            "titleJa": "十字架の聖ヨハネのキリスト",
+            "artist": "Salvador Dalí",
+            "museum": "Glasgow Life Museums",
+            "museumJa": "グラスゴー・ライフ美術館",
+            "url": "https://www.glasgowlife.org.uk/museums/digital-welcome-pack/kelvingrove-art-gallery-and-museum/salvador-dalis-christ-of-st-john-of-the-cross",
+            "catalogue": "1951 · 2964"
+          },
+          "captionEn": "I saw the shoulders first. Then far below them, a strip of water. For a while I just stayed there.",
+          "caption": "最初に見えたのは肩だった。そのずっと下に、水の帯がある。しばらく、ただそこに立っていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-49-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren’s face holds still in low gallery light; the artwork stays outside the illustrated shot",
+          "captionEn": "From so high up, the lifted body could have looked weightless. It didn't. I felt how much it weighed.",
+          "caption": "あんな高いところからなら、浮いて見えてもおかしくない。そうは見えなかった。身体の重さが伝わってきた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-49-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren’s feet hold still on the gallery floor",
+          "captionEn": "Later I read about the drawing by St John of the Cross. Looking again, I could follow the change in angle from the cross down to the boat.",
+          "caption": "あとで十字架の聖ヨハネの素描を知った。もう一度見ると、十字架から小舟へ、目の角度が変わっていく。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-49-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren’s notebook lies open in a café; only abstract marks are visible",
+          "captionEn": "With Bosch I kept looking at the faces around Christ. Here there's nobody beside him. My eyes kept dropping to that tiny line of light on the water.",
+          "caption": "ボスの絵では、キリストのまわりの顔を見ていた。この絵では、すぐそばに誰もいない。水の上の細い光へ、何度も目が落ちていく。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-49-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "A slit of evening light reaches across dark Glasgow stone",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "外に出てからも、一行書けるようになるまで少し時間がかかった。",
+      "endCardEn": "Outside, I needed a minute before I could write even one line.",
+      "fictionNote": "ダリ財団は1993〜2006年にセント・マンゴーで展示されたと記録しています。レンの訪問日は創作です。作品の全図は所蔵館のページでご覧いただけます（別タブで開きます）。",
+      "fictionNoteEn": "The Dalí Foundation records the painting at St Mungo from 1993 to 2006; Ren’s visit date is fictional. The full painting is on the museum’s website, which opens in a new tab.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-49",
+      "sources": [
+        {
+          "label": "www.salvador-dali.org",
+          "url": "https://www.salvador-dali.org/en/dali-and-gala/stories/an-iconic-piece-returns-home-after-seventy-years/"
+        },
+        {
+          "label": "Glasgow Life Museums · Christ of St John of the Cross (2964)",
+          "url": "https://www.glasgowlife.org.uk/museums/digital-welcome-pack/kelvingrove-art-gallery-and-museum/salvador-dalis-christ-of-st-john-of-the-cross"
+        }
+      ]
     },
     {
       "id": "vermeer-50",

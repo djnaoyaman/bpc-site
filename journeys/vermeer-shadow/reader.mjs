@@ -19,3 +19,5 @@ for(const im of document.querySelectorAll('img.painting')) {
  im.addEventListener('error',fallback);
  if(im.complete&&!im.naturalWidth)fallback();
 }
+
+if(document.querySelector(".reader"))import("./playback.mjs?v=1");

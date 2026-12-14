@@ -66,3 +66,20 @@
 .vermeer-light .v-museum-card .v-museum-link:focus-visible{outline-color:#ffd6aa}
 
 .v-english-player{margin:1rem 0 1.5rem;max-width:34rem}.v-english-player audio{display:block;width:100%;max-width:100%;margin:0 0 .5rem}.v-english-player .transcript-note{margin:0 0 .4rem}.v-audio-status:empty{display:none}.v-audio-status{font-size:.875rem;margin:.4rem 0 0}.v-speech-cue{margin:.35rem 0 .65rem;max-width:100%;white-space:normal}.v-speech-cue[hidden],[data-v-audio-all][hidden]{display:none}.v-speech-cue[aria-pressed=true]{outline:2px solid currentColor;outline-offset:2px}
+/* The white playback surface needs explicit ink inside the dark dialogue card. */
+.vermeer-light :is(.v-speech-cue,[data-v-audio-all]){
+ color:#21180f;
+ background:#fffaf0;
+ border:1px solid #88735d;
+ font-size:.875rem;
+ min-height:44px;
+}
+.vermeer-light :is(.v-speech-cue,[data-v-audio-all])::before{background:#4f6659}
+.vermeer-light :is(.v-speech-cue,[data-v-audio-all]):hover{color:#21180f;background:#f3e6d3}
+.vermeer-light .v-speech-cue[aria-pressed=true],
+.vermeer-light :is(.v-speech-cue,[data-v-audio-all]):active{color:#fffaf0;background:#224236;border-color:#224236}
+.vermeer-light .v-speech-cue[aria-pressed=true]::before,
+.vermeer-light :is(.v-speech-cue,[data-v-audio-all]):active::before{background:#fffaf0}
+.vermeer-light :is(.v-speech-cue,[data-v-audio-all]):focus-visible{
+ outline:2px solid #10241a;outline-offset:2px;box-shadow:0 0 0 2px #fffaf0,0 0 0 5px #fffaf0;
+}

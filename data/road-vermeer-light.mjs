@@ -16,7 +16,7 @@ const v={
     "mood": "2002年のヨーロッパ。旅先でフェルメールの絵を見比べながら、レンは、覚えた知識と自分の目で見たことをノートに書く。",
     "color": "#8d6142",
     "plannedEpisodes": 58,
-    "releaseChapter": "第5章 イギリス",
+    "releaseChapter": "第6章 アイルランド",
     "mediaGallery": "https://djnaoyaman.github.io/bpc-images/arcs/vermeer-light.html"
   },
   "episodes": [
@@ -4634,6 +4634,926 @@ const v={
           "url": "https://www.nationalgalleries.org/art-and-artists/5539/christ-house-martha-and-mary-about-1654-1656"
         }
       ]
+    },
+    {
+      "id": "vermeer-48",
+      "number": 433,
+      "chapterNumber": 48,
+      "countryId": "vermeer-light",
+      "title": "もう一つの光へ",
+      "titleEn": "Towards Another Light",
+      "summary": "レンは寄り道を決める。よく知っているつもりの画家の、まだ見たことのない一枚へ。",
+      "summaryEn": "Ren makes a detour to see a work by a painter he thought he already understood.",
+      "readingFlag": "gb",
+      "place": "イギリス・グラスゴー",
+      "placeEn": "Edinburgh → Glasgow",
+      "dateEn": "Mid-February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-48-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren waits near an Edinburgh railway platform under ironwork",
+          "captionEn": "Glasgow wasn't on the Vermeer list. I folded the list and bought a ticket anyway.",
+          "caption": "グラスゴーはフェルメールの一覧にない。一覧を畳み、切符を買った。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-48-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren turns a page beside a paper map, only margins visible",
+          "captionEn": "If someone said Dalí, I thought of the soft watches. That was usually as far as I went.",
+          "caption": "ダリと聞くと、ぐにゃりと曲がる時計を思い出す。たいてい、そこでおしまいだった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-48-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "The train runs past bare central Scottish fields",
+          "captionEn": "A gallery guide called the Glasgow painting a crucifixion. I tried to picture it, then stopped. I'd already supplied half the painting from memory, and I'd never seen it.",
+          "caption": "案内に、グラスゴーの絵は磔刑図だとあった。想像しかけてやめた。見たこともないのに、半分は知っているダリで埋めていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-48-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren emerges onto a sandstone street near Glasgow Queen Street station",
+          "captionEn": "Glasgow: new station, new street map. I had to stop pretending I knew which way was east.",
+          "caption": "グラスゴー。知らない駅、知らない地図。東がわかるふりをやめた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-48-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren studies his paper map from beside a café window",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-48-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren approaches the Glasgow Cathedral precinct alone",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "高いところの石に、冷たい黄色の光が当たっていた。地図はまた取り出せるように、上着へしまった。",
+      "endCardEn": "A cold yellow light touched the upper stones. I put the map away where I could reach it again.",
+      "fictionNote": "2002年2月の創作場面です。特定日の展示や運行を確認した再現ではありません。",
+      "fictionNoteEn": "Fictional travel scene in February 2002; no dated gallery display or precise transport timetable is asserted.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-48",
+      "sources": []
+    },
+    {
+      "id": "vermeer-50",
+      "number": 435,
+      "chapterNumber": 50,
+      "countryId": "vermeer-light",
+      "title": "風を渡る",
+      "titleEn": "Across the Wind",
+      "summary": "アイルランドへ向かう途中で、レンはあの絵を見る前に書いた一文を直す。",
+      "summaryEn": "On the way to Ireland, Ren changes a sentence he wrote before seeing the painting.",
+      "readingFlag": "gb",
+      "place": "ストランラーからベルファストへ",
+      "placeEn": "Glasgow → Stranraer → Belfast",
+      "dateEn": "Mid-February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-50-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "A coach leaves Glasgow through low winter mist",
+          "captionEn": "From Glasgow I went down to Stranraer. The sea was a crossing, not the whole way to Dublin.",
+          "caption": "グラスゴーからストランラーへ。ダブリンまでは、海を渡るだけでは着かない。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-50-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Rain-dark bollards and the waters of Loch Ryan at Stranraer",
+          "captionEn": "The ticket was for Belfast. I checked it once more before I joined the line.",
+          "caption": "切符にはベルファストとある。列に加わる前に、もう一度確かめた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-50-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Stranraer ferry gangway over gray water",
+          "captionEn": "The wind came up between the quay and the ferry. It found the gap at the wrist of my coat.",
+          "caption": "岸壁と船の間から吹き上がる風が、コートの袖口に入り込んだ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-50-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren braces his forearms on a ferry rail and looks across a wintry sea",
+          "captionEn": "I opened the book once. Then I shut it and watched the water. It was too dark to separate the waves.",
+          "caption": "図録を一度開いたが、閉じて海を見た。暗くて、波と波の境がわからない。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-50-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Closed gallery guide and notebook on a cold-lit ferry table",
+          "captionEn": "I'd written, ‘Dalí: a painter I know and love.’ I crossed out ‘know’ and left ‘love.’ I had another reason for that word now.",
+          "caption": "「ダリは、よく知っている好きな画家」と書いてあった。「よく知っている」を消し、「好き」は残した。その言葉にはもう一つ、理由が増えていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-50-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Dusk seen through a southbound coach window after Belfast",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "ベルファストからは陸路で南へ。ノートはもう、押さえなくても閉じていた。",
+      "endCardEn": "In Belfast I changed for the road south. By then the notebook would stay shut on its own.",
+      "fictionNote": "ステナ・ラインの当時資料でストランラー〜ベルファスト航路を確認。接続便や時刻、天候は創作です。",
+      "fictionNoteEn": "Stena Line’s contemporary SEC filing evidences the Stranraer–Belfast route in 2002. The connecting coach, sailing, weather, and timing are narrative; no specific timetable or ticket is asserted.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-50",
+      "sources": [
+        {
+          "label": "www.sec.gov",
+          "url": "https://www.sec.gov/Archives/edgar/data/1003517/000095013603000087/file001.txt"
+        }
+      ]
+    },
+    {
+      "id": "vermeer-51",
+      "number": 436,
+      "chapterNumber": 51,
+      "countryId": "vermeer-light",
+      "title": "最後の街の雨",
+      "titleEn": "The Rain in the Last City",
+      "summary": "硬貨が変わった。先回りしている人は、変わらなかった。",
+      "summaryEn": "A different set of coins. The same person ahead of me.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-51-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Wide over Ren's shoulder at the Liffey in driving rain; bridge rail foreground.",
+          "captionEn": "From the bridge, the Liffey looked like it was flowing sideways. That was the rain.",
+          "caption": "橋の上から見ると、リフィー川は横に流れているようだった。そう見せていたのは雨だ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-51-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Extreme close-up of palm with clearly separate mixed coins, over bakery counter.",
+          "captionEn": "I put the British coins back and found euros in the other pocket.",
+          "caption": "イギリスの硬貨をしまい、反対のポケットからユーロを出した。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-51-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Full side-on street view; Ren under a Georgian fanlight pulls paper map open, packet tucked under arm.",
+          "captionEn": "The paper went soft at the folds. I tucked the warm bread under my arm and kept the gallery marked with my thumb.",
+          "caption": "地図は折り目からふやけた。温かいパンを脇に抱え、地図の美術館の位置に親指を置いたまま歩いた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-51-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "雨の通りの向こう、石造りの入口に黒い帽子と白い衣装がちらりと見える。",
+          "captionEn": "I'd managed to come all the way here without thinking about her. At least, that was what I'd been telling myself.",
+          "caption": "ここまで、一度も彼女のことを考えずに来られた。少なくとも、自分にはそう言い聞かせていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-51-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "雨のダブリン、黒い帽子の影と、黒い筆跡の入った白い襞。レンが見上げたマルジュの口元。",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-51-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Low view from inside doorway: Ren crosses into warmer hall holding notebook; entrance behind him outside frame.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "覚えたことをいくつも並べて答えそうになった。代わりに、中へ入った。最初の部屋で気になったのは、絵の中のもう一人の女性が何をしているかだった。",
+      "endCardEn": "I nearly gave her a list of all the things I'd learned. Instead I went in. In the first room I wanted to know what the other woman in the painting was doing.",
+      "fictionNote": "2002年2月下旬のダブリンではユーロ現金が流通していた。街での出会いと天候は創作。",
+      "fictionNoteEn": "Euro cash was already used in Dublin in late February 2002. The street encounter and its weather are fictional.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-51",
+      "sources": []
+    },
+    {
+      "id": "vermeer-52",
+      "number": 437,
+      "chapterNumber": 52,
+      "countryId": "vermeer-light",
+      "title": "書く人、待つ人",
+      "titleEn": "The Woman Writing, the Woman Waiting",
+      "summary": "光を見ることは覚えた。誰を見落としているかには、まだ気づいていなかった。",
+      "summaryEn": "I knew to look for the light. I didn't yet know whom I was overlooking.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-52-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "High angle from gallery corner showing Ren stepping off center and looking hard, painting kept out of frame.",
+          "captionEn": "“The pen,” I thought. “That's where the picture starts.”",
+          "caption": "ペンだ、と僕は思った。絵はそこから始まっている。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-52-p02-full.jpg",
+          "width": 1200,
+          "height": 1458,
+          "alt": "ART: full official figure Vermeer, Woman Writing a Letter, with her Maid.",
+          "captionEn": "A woman bends over her writing. A second woman stands behind her, looking toward the window. The pale floor reaches almost to my feet.",
+          "caption": "一人は身をかがめて手紙を書き、もう一人はその奥に立ち、窓へ目を向ける。白っぽい床が僕の足元まで続いてくるようだった。",
+          "artwork": {
+            "title": "Woman Writing a Letter, with her Maid",
+            "titleJa": "手紙を書く婦人と召使",
+            "artist": "Johannes Vermeer",
+            "collection": "https://onlinecollection.nationalgallery.ie/objects/8707/woman-writing-a-letter-with-her-maid",
+            "credit": "Johannes Vermeer, Woman Writing a Letter, with her Maid, c. 1670, National Gallery of Ireland, NGI.4535",
+            "record": "https://onlinecollection.nationalgallery.ie/objects/8707/woman-writing-a-letter-with-her-maid",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_Writing_a_Letter_with_Her_Maid_-_WGA24696.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-52-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Macro hands Ren holding paper gallery leaflet; gallery wall and roped barrier beyond.",
+          "captionEn": "The guide had me looking at the folded paper and the red sealing wax on the floor. A letter doesn't travel by itself.",
+          "caption": "解説を読んで、床の折りたたまれた紙と赤い封蝋を見た。手紙は、ひとりでに届くわけじゃない。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-52-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Past recollection separated by texture: railway platform on earlier journey, seen from Ren's seat, someone waits while he seals an envelope.",
+          "captionEn": "At a station on the way here, a woman at the counter had waited while I addressed an envelope, even though she was ready to close.",
+          "caption": "ここへ来る途中の駅で、窓口の人が、店じまいの時間なのに僕が封筒に宛名を書くのを待ってくれた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-52-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Low side profile Ren moves back from gallery, gaze just beyond frame; other visitors legs only.",
+          "captionEn": "I couldn't tell what the standing woman felt. But I could see that I had made most of her time disappear just by following the pen.",
+          "caption": "立っている女性の気持ちはわからない。でも、ペンばかり追って、僕はこの人の時間をほとんど見えなくしていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-52-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Street-level shot of Ren's index finger holding stationery store door while a person exits with envelope; grey daylight and cyan reflections.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "外へ出て、便箋を一枚買った。誰かについてではなく、たまには誰かに宛てて書きたくなった。",
+      "endCardEn": "Outside I bought a sheet of paper. For once, I wanted to try writing to someone instead of writing about them.",
+      "fictionNote": "ヨハネス・フェルメール《手紙を書く女と召使》、1670年頃、アイルランド国立美術館（NGI.4535）。召使の心情や手紙の文面は不明。",
+      "fictionNoteEn": "Johannes Vermeer, Woman Writing a Letter, with her Maid, c. 1670, National Gallery of Ireland, NGI.4535. The attendant's feelings and the text of the letter are unknown.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-52",
+      "sources": []
+    },
+    {
+      "id": "vermeer-53",
+      "number": 438,
+      "chapterNumber": 53,
+      "countryId": "vermeer-light",
+      "title": "光を持つ手",
+      "titleEn": "The Hand That Holds the Light",
+      "summary": "先に目を奪ったのは鎧の光だった。名前を知ったのは、そのあとだ。",
+      "summaryEn": "The glint on the armour caught me first. The name came later.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-53-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Tight angled face profile Ren reflected in glass display case, gallery deeply dark, no painting visible.",
+          "captionEn": "I had been heading for the door when a strip of light caught my eye. I stopped with one foot still turned out.",
+          "caption": "出口へ向かう途中、ひと筋の光が目に飛び込んできた。片足が出口を向いたまま、立ち止まった。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-53-p02-full.jpg",
+          "width": 1800,
+          "height": 1395,
+          "alt": "ART: full original Caravaggio, The Taking of Christ.",
+          "captionEn": "A lantern rises at the right. Hands close over the robes. The hard light on the armour is the thing I can't stop looking at.",
+          "caption": "右手に灯りが上がる。いくつもの手が衣をつかむ。鎧に当たった硬い光から、どうしても目が離れない。",
+          "artwork": {
+            "title": "The Taking of Christ",
+            "titleJa": "キリストの捕縛",
+            "artist": "Caravaggio",
+            "collection": "https://onlinecollection.nationalgallery.ie/objects/2882/the-taking-of-christ",
+            "credit": "Caravaggio, The Taking of Christ, 1602, Jesuit Community, Dublin, on indefinite loan to the National Gallery of Ireland",
+            "record": "https://onlinecollection.nationalgallery.ie/objects/2882/the-taking-of-christ",
+            "original": "https://commons.wikimedia.org/wiki/File:The_Taking_of_Christ-Caravaggio_(c.1602).jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-53-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Macro Ren turning a period-paper leaflet, softly blurred older visitor, no legible lettering.",
+          "captionEn": "I read the name, then the story of its rediscovery. A painting long attributed to someone else had been identified in a Jesuit house in this very city.",
+          "caption": "作者名を読み、それから再発見の経緯を読んだ。長く別の画家の作とされていた絵が、この街のイエズス会の建物で見いだされた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-53-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "A high view of Ren circling a simple crowded bench to get a second look; cool floors and warm walls, no visible picture.",
+          "captionEn": "When I went back, the glare looked harsher. None of the paint had changed. I was the one who knew the name now.",
+          "caption": "戻ってみると、光はさっきよりも容赦がなかった。絵の具は何も変わっていない。変わったのは、名前を知った僕のほうだ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-53-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Two visitors looking in the same direction from different positions, woman waiting on bench, Ren standing, no canvas visible.",
+          "captionEn": "“Was it the name, then?” I asked myself. I tried looking away. My eye went straight back to the hands.",
+          "caption": "「じゃあ、名前だけか」と自分に聞いた。目をそらしてみても、すぐにあの手へ引き戻された。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-53-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Night street close-up copper door fitting polished by many hands, Ren's hand stopped short of touching.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "帰り道、ドアノブに当たる光にまた足が止まった。目を引いたものと、見たもののすべては同じじゃない。今ならそう思えた。",
+      "endCardEn": "On the way back, the light on a door handle stopped me again. This time I knew not to mistake what caught my eye for everything I'd seen.",
+      "fictionNote": "ミケランジェロ・メリージ・ダ・カラヴァッジョ《キリストの捕縛》、1602年。イエズス会からアイルランド国立美術館へ無期限貸与。1993年11月16日に同館で一般公開。",
+      "fictionNoteEn": "Michelangelo Merisi da Caravaggio, The Taking of Christ, 1602, National Gallery of Ireland; on indefinite loan from the Jesuit Community. Publicly unveiled there on 16 November 1993.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-53",
+      "sources": []
+    },
+    {
+      "id": "vermeer-54",
+      "number": 439,
+      "chapterNumber": 54,
+      "countryId": "vermeer-light",
+      "title": "うまく書けない便り",
+      "titleEn": "The Letter I Can't Get Right",
+      "summary": "絵を見たその日には、書けない一文がある。",
+      "summaryEn": "There are sentences you can't write on the day you see the painting.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-54-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Wide corner in Dublin cafe after the rain, Ren writing at a long counter, gentle early twilight.",
+          "captionEn": "I meant to write that I'd seen some good paintings. It was a perfectly decent sentence. It could have come from anybody.",
+          "caption": "いい絵を見た、と書くつもりだった。悪くない一文だ。でも、誰から届いてもおかしくなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-54-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren's hand has scratched out his opening line and pauses above page.",
+          "captionEn": "“The light was beautiful.” That part was mine. The problem was that it was all I'd said.",
+          "caption": "「光がきれいだった」。それは僕の言葉だ。困るのは、それしか書いていなかったことだ。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-54-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "年配の店員が布で温かい皿を支え、空いた手で縁を持って回す。",
+          "captionEn": "The woman behind the counter turned a plate by the rim without putting down the cloth in her other hand. She didn't have to stop to think about it.",
+          "caption": "店の人は、片手の布を置かずに、もう片手で皿の縁を持って回した。立ち止まって考えることもなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-54-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Memory of a winter dining hall, anonymous worker bends to place round bread beside Ren’s cold hands, warmer outline.",
+          "captionEn": "I'd seen a hand like that carry bread to a table on a freezing day. I'd looked down at the bread. I hadn't looked up at the person.",
+          "caption": "凍えるような日に、あんな手が食堂のテーブルへパンを運んできた。そのとき僕はパンを見て、人の顔を見なかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-54-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Top down actual brown cut bread below vivid warm natural window light, page off to side, colored pencil form.",
+          "captionEn": "I wrote about the little grains of light in the bread. Then I wrote about the work it takes to keep a room like that going.",
+          "caption": "パンの上の小さな光の粒を書いた。それから、ああいう部屋で暮らしをまわしていくための仕事について書いた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-54-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Blue-hour street Ren slips letter into green post box; orange squares of pub windows beyond.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "気の利いた一文で締めるのはやめた。この目で見たことを折りたたんで、ポストへ入れた。",
+      "endCardEn": "I didn't try to make the last line clever. I folded up what I'd actually seen and posted it.",
+      "fictionNote": "便りは創作。振り返る作品はフェルメール《牛乳を注ぐ女》、1660年頃、アムステルダム国立美術館。冬の街の描写も創作上の再構成。",
+      "fictionNoteEn": "This fictional letter returns to Vermeer's The Milkmaid, c. 1660, Rijksmuseum, Amsterdam. The late-winter street details are creative reconstruction.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-54",
+      "sources": []
+    },
+    {
+      "id": "vermeer-55",
+      "number": 440,
+      "chapterNumber": 55,
+      "countryId": "vermeer-light",
+      "title": "写真の端",
+      "titleEn": "The Edge of the Photograph",
+      "summary": "証拠を並べても、結論が出るとは限らない。",
+      "summaryEn": "A pile of evidence isn't the same thing as a verdict.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-55-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Night guesthouse desk with badly folded tickets, paper prints and scuffed catalogues, Ren hunched away from camera in desklight.",
+          "captionEn": "I emptied my bag onto a table. The tickets still smelled faintly of the jacket they'd spent two months in.",
+          "caption": "鞄の中身を机に出した。切符には、二か月押し込んでいたコートの匂いがまだうっすら残っていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-55-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "雨の日の写真の端に正体の分からないにじみがある。",
+          "captionEn": "In a photograph from Paris there was the dark edge of a coat. I could look at it as long as I liked. It didn't make a face appear.",
+          "caption": "パリの写真の端に、黒いにじみが写っていた。いくら見つめても、顔までは浮かび上がらなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-55-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Visual memory of Ren seated heavily beside a steam-heated radiator and bag, deep blue room, gallery hidden.",
+          "captionEn": "On the day I'd written “cold,” I'd hardly slept. It was the piece I was judging, but it was my body that had come to see it.",
+          "caption": "「冷たい」と書いた日は、ほとんど眠っていなかった。評価していたのは絵だけれど、そこまで見に来たのは自分の身体だった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-55-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Near top-down diagonal of a tired Ren comparing notebook and catalog, paper across a strip of amber lamp.",
+          "captionEn": "Another time I read an explanation, came back, and could point to the exact shape that had changed for me. That wasn't the same as being tired.",
+          "caption": "別の日は、解説を読んで見に戻り、どの形が違って見えたかを指で示せた。疲れていた日とは、同じじゃない。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-55-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren slides photograph beneath ticket, puts both carefully into paper sleeve, distinct hands. Bleak yellow table lamp.",
+          "captionEn": "I kept the photograph, but I didn't file it as proof. The woman I'd seen and the bit of wool on paper could stay two separate things.",
+          "caption": "写真は取っておいた。ただし証拠にはしなかった。見かけた女性と、紙に写った布切れは、別々のままでいい。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-55-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Guesthouse window seen from chair, rain clears above street; Ren closes a bag and keeps only book in his hand.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "ノートだけ残して、すべてをしまった。最後の記録のとなりには、自分のための余白を少し残してあった。",
+      "endCardEn": "I put everything back except the notebook. I'd left myself a little space beside the last entry.",
+      "fictionNote": "写真の端に意味を読むのはレンだけ。図像や第三者の証言で、彼が見た人物の正体は確定しない。",
+      "fictionNoteEn": "Only Ren reads meaning into the edge of the print. No image or third-party testimony settles the identity of the person he sees.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-55",
+      "sources": []
+    },
+    {
+      "id": "vermeer-56",
+      "number": 441,
+      "chapterNumber": 56,
+      "countryId": "vermeer-light",
+      "title": "まだ見ていない",
+      "titleEn": "What I Haven't Seen Yet",
+      "summary": "それは誰の意見なのか。彼女は僕にそう聞きたがった。",
+      "summaryEn": "She wanted to know whose opinion I'd been writing down.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-56-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Wet stair outside National Gallery from Ren's seated view, open travel notebook foreground as Marge enters his view, partly cropped.",
+          "captionEn": "The pages wouldn't lie flat any more. She seemed to be looking at the places I'd written over.",
+          "caption": "もう平らには開かないノートだった。何度も書き直したところを、彼女が見ているようだった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-56-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Tight diagonal two-shot, Marge above Ren's eyeline, no independent objective view.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-56-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Bigger close-up of Ren's hand pinning a lifted page on limestone sill, her coat visible out of focus.",
+          "captionEn": "I nearly came back with something clever.",
+          "caption": "気の利いた答えを返しかけて、やめた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-56-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren's shoulder and wary expression in right edge, she notes his hesitation without reaching for book.",
+          "captionEn": "I remembered a conversation at a shared table, walking in snow, and the hand that had brought me bread.",
+          "caption": "相席で交わした話や、雪の日に歩いたこと、パンを運んできた手を思い出した。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-56-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Side-on detail from lower on steps: Ren looks up; her expression unimpressed and waiting, triangular shadow.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-56-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Ren's downward view of his own hands closing the notebook; no woman alone; stark and simple.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "彼女は僕が何か言い足すのを待った。僕はノートを閉じた。",
+      "endCardEn": "She waited for me to add something. I closed the notebook.",
+      "fictionNote": "最後の対峙もレンの知覚を通して描く。マルジュの正体は説明しない。",
+      "fictionNoteEn": "The last encounter is shown only through Ren's experience. No explanation of Marge's identity is intended.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-56",
+      "sources": []
+    },
+    {
+      "id": "vermeer-57",
+      "number": 442,
+      "chapterNumber": 57,
+      "countryId": "vermeer-light",
+      "title": "二十二行のノート",
+      "titleEn": "Twenty-Two Lines in a Notebook",
+      "summary": "数字は、いちばん簡単だった。",
+      "summaryEn": "The numbers were the simplest part.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-57-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "High wide gallery daylight, empty center and Ren on the near edge returns alone, no clear artwork display.",
+          "captionEn": "I went back to see the last painting again. I didn't give it a new line in the notebook.",
+          "caption": "最後の絵をもう一度見に戻った。ノートに、新しい行は足さなかった。"
+        },
+        {
+          "layout": "artwork-whole",
+          "src": "./assets/noir-vermeer/vermeer-52-p02-full.jpg",
+          "width": 1200,
+          "height": 1458,
+          "alt": "ART: same full real Vermeer image as 52-P2.",
+          "captionEn": "“The first time, I kept looking at the woman writing.”\n\n“Today, I keep looking at the woman waiting.”",
+          "caption": "「最初に見たときは、書いている人ばかり見ていた」\n\n「今日は、待っている人から目が離れない」",
+          "artwork": {
+            "title": "Woman Writing a Letter, with her Maid",
+            "titleJa": "手紙を書く婦人と召使",
+            "artist": "Johannes Vermeer",
+            "collection": "https://onlinecollection.nationalgallery.ie/objects/8707/woman-writing-a-letter-with-her-maid",
+            "credit": "Johannes Vermeer, Woman Writing a Letter, with her Maid, c. 1670, National Gallery of Ireland, NGI.4535",
+            "record": "https://onlinecollection.nationalgallery.ie/objects/8707/woman-writing-a-letter-with-her-maid",
+            "original": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Lady_Writing_a_Letter_with_Her_Maid_-_WGA24696.jpg",
+            "rights": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "rightsText": "Public Domain Mark 1.0",
+            "note": "",
+            "noteJa": "",
+            "kind": "full"
+          },
+          "catalogue": false
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-57-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Close over Ren's shoulder looking across museum floor diagonal, Ren's index finger moves over blank personal thumbnail as he traces his gaze.",
+          "captionEn": "I went from the window to the red sealing wax and back to the two women. I still couldn't read the letter. Nothing made me need to invent one.",
+          "caption": "窓から床の赤い封蝋へ目を移し、二人へ戻った。手紙の中身は、やっぱり読めない。作り話で埋める必要はなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-57-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Top-down close shot of notebook rows of anonymous intelligible strokes without readable words and two distinct colored pencil symbols.",
+          "captionEn": "There were twenty-two entries. I kept the catalogue plates marked as plates. Seeing a reproduction mattered. It just wasn't the same as standing there.",
+          "caption": "記録は二十二行。図録で見たものは図録の印を残した。図版を見たことには意味がある。でも、そこへ立ったことと同じではない。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-57-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Seated Ren with head turned, parallel light on cheek and gallery bench, low side shot; face clear.",
+          "captionEn": "Someone could ask me why this picture was better today than it had been before. No. Why I liked it more. I knew where I'd start.",
+          "caption": "どうして今日は、前よりいい絵になったのか。いや、僕がどうして前より好きになったのか。もし聞かれたら、もうどこから話せばいいかわかっていた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-57-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Outside Dublin, first palest dawn-blue starts on Georgian row, Ren under a street clock carrying closed book with worn cloth corner.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "ノートを閉じたまま帰った。明日は、反対側から開こう。",
+      "endCardEn": "I walked back with the notebook closed. Tomorrow I'd open it at the other end.",
+      "fictionNote": "ダブリンのフェルメールは再訪であり、23点目ではない。「待っている」はレンの見方。",
+      "fictionNoteEn": "The Dublin Vermeer is a return to the same painting, not a 23rd entry. Reading the maid as waiting is Ren's interpretation.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-57",
+      "sources": []
+    },
+    {
+      "id": "vermeer-58",
+      "number": 443,
+      "chapterNumber": 58,
+      "countryId": "vermeer-light",
+      "title": "今日の光",
+      "titleEn": "Today's Light",
+      "summary": "ノートを最初のページから開いた。",
+      "summaryEn": "I opened my notebook at the beginning.",
+      "readingFlag": "ie",
+      "place": "アイルランド・ダブリン",
+      "placeEn": "Dublin, Ireland",
+      "dateEn": "Late February 2002",
+      "status": "published",
+      "scriptedComic": true,
+      "artJourney": true,
+      "audioAvailable": false,
+      "narrationInPanels": true,
+      "category": "travel",
+      "personIds": [
+        "ren"
+      ],
+      "situationIds": [],
+      "phraseIds": [],
+      "panels": [
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-58-p01.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "朝の通りの遠くに白い形と黒い帽子らしき影。マルジュなのかは分からない。",
+          "captionEn": "Across the street, a coat I thought I knew went past. For a second I thought it was her. I didn't follow.",
+          "caption": "通りの向こうを、見覚えのあるコートが通った。一瞬、彼女だと思った。追わなかった。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-58-p02.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Medium-angle inside a warm simple breakfast cafe, server places bread beside Ren and old notebook, light across hands.",
+          "captionEn": "I went in for breakfast. The person who brought my bread set it right beside the notebook.",
+          "caption": "朝ごはんを食べに入った。店の人はパンをノートのすぐ横に置いた。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-58-p03.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Tight directly above open old notebook with pen in coarse ivory sleeve, four separate understated traces of lines only, bread to one side.",
+          "captionEn": "“The light is beautiful.” I left it where it was.\n\n“Up close, the bread was made of grains of light.”\n\n“There was a life in that room, and time spent working.”\n\n“Now the hands I've seen on this trip are part of how I look at that painting.”",
+          "caption": "「光がきれい」。その言葉を消さなかった。\n\n「パンを近くで見ると、光の粒だった」\n\n「あの部屋には、暮らしと働く時間があった」\n\n「いまは、自分が旅で見た手も、あの絵を見る目に混ざっている」"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-58-p04.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "At same shared table another traveler faces Ren across open place, winter morning natural light, genuine quiet curiosity.",
+          "captionEn": "“Where have you been?” the traveller across from me asked. There was so much I wanted to tell them that I didn't know quite where to start.",
+          "caption": "「どこへ行ってきたんですか？」相席の旅人が聞いた。話したいことが多すぎて、どこから始めようか少し迷った。"
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-58-p05.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Medium close of Ren with expression between smile and catching breath, light emerges only over fingertips and sweater.",
+          "captionEn": "",
+          "caption": ""
+        },
+        {
+          "layout": "wide",
+          "src": "./assets/noir-vermeer/vermeer-58-p06.webp",
+          "width": 1280,
+          "height": 853,
+          "alt": "Close two cups as companion puts down coffee, foreground daylight, a little of Ren's face and hands beyond as he goes on.",
+          "captionEn": "",
+          "caption": ""
+        }
+      ],
+      "endCard": "旅人がコーヒーを置いた。僕は、その先を話し始めた。",
+      "endCardEn": "The traveller set down their coffee. I began to tell them what happened next.",
+      "fictionNote": "最後に、ノートの最初の言葉を消さずに読み返す。マルジュの正体は最後まで定まらない。",
+      "fictionNoteEn": "The ending returns to the first notebook entry without crossing it out. Marge's identity remains unresolved.",
+      "assetGallery": "/bpc-site/journeys/vermeer-light/gallery/#vermeer-58",
+      "sources": []
     }
   ],
   "dialogue": [
@@ -5913,6 +6833,123 @@ const v={
       "speaker": "Voices",
       "en": "“The later one, please.” He has never been so glad to say something that small.",
       "ja": "「遅いほうをお願いします。」こんな短い言葉が、やけにうれしかったことはない。",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-48-L01",
+      "episodeId": "vermeer-48",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "How do I get to the cathedral?",
+      "ja": "レン「大聖堂へはどう行けば？」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-48-L02",
+      "episodeId": "vermeer-48",
+      "panel": 5,
+      "speaker": "Server",
+      "en": "Head up the hill. You'll see it.",
+      "ja": "店の人「坂を上がれば、見えてきますよ」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-51-L01",
+      "episodeId": "vermeer-51",
+      "panel": 2,
+      "speaker": "Shopkeeper",
+      "en": "“Sorry. Those are pounds.”",
+      "ja": "「すみません。それ、ポンドですね」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-51-L02",
+      "episodeId": "vermeer-51",
+      "panel": 5,
+      "speaker": "Marge",
+      "en": "“You used to just say a thing was beautiful.”",
+      "ja": "「前は、きれいだって言うだけだったのに」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-51-L03",
+      "episodeId": "vermeer-51",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "“Is that supposed to be a compliment?”",
+      "ja": "「それ、褒めてるの？」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-51-L04",
+      "episodeId": "vermeer-51",
+      "panel": 5,
+      "speaker": "Marge",
+      "en": "“Who do you think taught you to say more?”",
+      "ja": "「その先を言えるようにしたのは、誰だと思う？」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-56-L01",
+      "episodeId": "vermeer-56",
+      "panel": 2,
+      "speaker": "Marge",
+      "en": "“Is that your opinion, or something you read in a catalogue?”",
+      "ja": "「それは、あなたの意見？　図録に書いてあったこと？」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-56-L02",
+      "episodeId": "vermeer-56",
+      "panel": 2,
+      "speaker": "Ren",
+      "en": "“What I've read is part of it.”",
+      "ja": "「読んだことも入っているよ」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-56-L03",
+      "episodeId": "vermeer-56",
+      "panel": 2,
+      "speaker": "Marge",
+      "en": "“Borrowed, then.”",
+      "ja": "「借り物ね」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-56-L04",
+      "episodeId": "vermeer-56",
+      "panel": 3,
+      "speaker": "Ren",
+      "en": "“I read, I looked, and even paintings I'd seen before began to look different. I remember how that happened.”",
+      "ja": "「読んで、ここで見て、前に見た絵まで違って見えた。その順番は覚えてる」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-56-L05",
+      "episodeId": "vermeer-56",
+      "panel": 4,
+      "speaker": "Marge",
+      "en": "“You wouldn't have noticed without me.”",
+      "ja": "「私に言われなければ、気づかなかったでしょう」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-56-L06",
+      "episodeId": "vermeer-56",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "“I remember what you said, too. And I can still change what I think.”",
+      "ja": "「君の言葉も覚えてる。でも、この先どう考えるかは、まだ自分で変えられる」",
+      "audioAvailable": false
+    },
+    {
+      "id": "vermeer-58-L01",
+      "episodeId": "vermeer-58",
+      "panel": 5,
+      "speaker": "Ren",
+      "en": "“In Amsterdam, I saw a painting of a woman pouring milk.”",
+      "ja": "「アムステルダムで、牛乳を注いでいる人の絵を見たんだ」",
       "audioAvailable": false
     }
   ]

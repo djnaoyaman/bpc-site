@@ -1,0 +1,39 @@
+// Local, no-network dialogue timing test; never writes to release-manifest or public assets.
+// Usage: node scripts/render-backpackers-audio-proof.mjs /tmp/bpc-proof sg-01 sg-02
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import {spawnSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import data from '../rewrite/data.mjs';
+const [out,...ids]=process.argv.slice(2);
+if(!out||!ids.length||new Set(ids).size!==ids.length||!ids.every(x=>/^[a-z]+-\d+$/.test(x)))throw Error('Specify a new private temporary folder and valid episode IDs.');
+const root=path.resolve(out);
+if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
+fs.mkdirSync(root,{recursive:false,mode:0o700});
+const run=(cmd,args)=>{const r=spawnSync(cmd,args,{encoding:'utf8',maxBuffer:1024*1024});if(r.status!==0)throw Error(r.stderr||r.error||cmd);return r.stdout;};
+const voiceMap={'レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt'};
+const report={schema:1,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
+for(const id of ids){
+ const ep=data.episodes.find(x=>x.id===id);
+ if(!ep||ep.status!=='script')throw Error('Unknown script '+id);
+ const sha=createHash('sha256').update(JSON.stringify({id:ep.id,title:ep.title,scenes:ep.scenes})).digest('hex');
+ if(sha!==ep.scriptSha256)throw Error('Stale script '+id);
+ const dir=path.join(root,id);fs.mkdirSync(dir,{mode:0o700});
+ let n=0;
+ const rows=[];
+ for(const [sceneIndex,scene] of ep.scenes.entries())for(const l of scene.lines){
+  const lineId=id+'-l'+String(++n).padStart(2,'0'),speech=l.en.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[“”]/g,'"');
+  const txt=path.join(dir,lineId+'.txt'),audio=path.join(dir,lineId+'.wav');
+  fs.writeFileSync(txt,speech,{mode:0o600});
+  // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
+  const voice=voiceMap[l.speaker]||'kal16';
+  run('ffmpeg',['-nostdin','-v','error','-f','lavfi','-i','flite=textfile='+txt+':voice='+voice,'-ar','24000','-ac','1','-c:a','pcm_s16le',audio]);
+  const seconds=Number(run('ffprobe',['-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',audio]).trim());
+  if(!Number.isFinite(seconds)||seconds<0.2||!fs.statSync(audio).size)throw Error('Invalid timing '+lineId);
+  rows.push({lineId,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,en:l.en,ja:l.ja,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
+ }
+ report.episodes.push({id,scriptSha256:sha,lines:rows});
+}
+fs.writeFileSync(path.join(root,'report.json'),JSON.stringify(report,null,2)+'\n',{mode:0o600});
+console.log(JSON.stringify({verified:false,folder:root,episodes:report.episodes.map(e=>({id:e.id,lines:e.lines.length,seconds:e.lines.reduce((n,l)=>n+l.seconds,0)}))},null,2));

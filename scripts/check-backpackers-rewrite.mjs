@@ -15,7 +15,7 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const deepened=new Set(['th','kh','mx']);
+const deepened=new Set(['th','kh','mx','in','vn','np','tr']);
 let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
  assert.equal(e.status,'script',e.id);
@@ -52,6 +52,10 @@ for(const [key,source] of Object.entries(data.sources)){
 }
 const guide=fs.readFileSync(new URL('../editorial/rewrite/villain-design-guide.md',import.meta.url),'utf8');
 for(const [id,name,details] of [
+ ['in-07','スイッチ',['濃い藍','真鍮','白い縦線','赤いケース']],
+ ['vn-08','バオ',['細い縦縞','角張った眼鏡','茶色の書類ばさみ']],
+ ['np-08','写真売り',['炭色','錆赤','台紙']],
+ ['tr-08','引き札屋',['斜めの折り目','濃紺','封筒']],
  ['ma-03','型取り屋',['鉛色','正方形']],
  ['eg-07','幕屋',['灰紫','外布']],
  ['pe-03','カストディアン',['深い緑','鍵']],
@@ -83,19 +87,33 @@ for(const [id,name,details] of [
  assert.ok(e.scenes.some(s=>(s.text.includes(name)||s.lines.some(l=>l.speaker===name||l.ja.includes(name)))&&details.every(d=>s.text.includes(d))),id);
  assert.ok(guide.includes(id)&&guide.includes(name),id);
 }
+const hashFile=a=>assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+a.path,import.meta.url))).digest('hex'),a.sha256,a.path);
 const proofRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/media-proofs.json',import.meta.url),'utf8'));
+const releaseRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/release-manifest.json',import.meta.url),'utf8'));
 for(const [id,proof] of Object.entries(proofRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.ok(ep&&proof.verified===false,id);
- const asset=fs.readFileSync(new URL('../'+proof.path,import.meta.url));
- assert.equal(createHash('sha256').update(asset).digest('hex'),proof.sha256,id);
- for(const archived of proof.archive||[]){assert.equal(archived.verified,false,id);assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+archived.path,import.meta.url))).digest('hex'),archived.sha256,id);}
+ if(proof.format==='panels')proof.assets.forEach(hashFile);else hashFile(proof);
+ for(const a of proof.archive||[]){assert.equal(a.verified,false,id);hashFile(a);}
  if(proof.scriptSha256===ep.scriptSha256){
-  assert.equal(ep.artProof.path,proof.path.slice('rewrite/'.length),id);
   assert.equal(ep.artProof.scenes.length,ep.scenes.length,id);
-  assert.deepEqual(ep.artProof.scenes.flat().map(p=>p.panel),Array.from({length:8},(_,i)=>i+1),id);
+  assert.deepEqual(ep.artProof.scenes.flat().map(p=>p.panel),Array.from({length:proof.scenes.flat().length},(_,i)=>i+1),id);
+  if(proof.format==='panels')assert.deepEqual(ep.artProof.scenes.flat().map(p=>p.path),proof.assets.map(a=>a.path.slice('rewrite/'.length)),id);
+  else assert.equal(ep.artProof.path,proof.path.slice('rewrite/'.length),id);
  }else assert.equal(ep.artProof,undefined,id);
 }
+for(const [id,release] of Object.entries(releaseRecord.episodes)){
+ const ep=data.episodes.find(e=>e.id===id);
+ assert.equal(ep.scriptSha256,release.scriptSha256,id);
+ if(release.manga){
+  assert.ok(ep.media.manga&&ep.art&&release.manga.verified===true,id);
+  release.manga.assets.forEach(hashFile);
+  assert.equal(ep.art.scenes.length,ep.scenes.length,id);
+  assert.deepEqual(ep.art.scenes.flat().map(x=>x.path),release.manga.assets.map(x=>x.path.slice('rewrite/'.length)),id);
+ }
+ if(release.audio)release.audio.assets.forEach(hashFile);
+}
+assert.equal(stats.artProofs,data.episodes.filter(e=>e.artProof).length);
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
 assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);

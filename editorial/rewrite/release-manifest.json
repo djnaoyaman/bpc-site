@@ -1,4 +1,119 @@
 {
   "schema": 1,
-  "episodes": {}
+  "episodes": {
+    "sg-01": {
+      "scriptSha256": "530081146f7d130434edd03cb3687b20a9a23a6582b7abcaf8515df671271cc7",
+      "manga": {
+        "version": "sg-01-manga-v4",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T06:53:00+09:00",
+        "source": "本チャットの画像生成による新規オリジナル作画。人物・画風の参照はユーザー所有の既刊BPCのみ。",
+        "review": "5場面8コマを既刊のハル、レン、マヤ、スプールの参照と照合。顔・髪・服・赤茶のザック・青い欠け輪・琥珀色の駒・灰色の客と銀のケース、朝食を注文する前後の食器を比較し、2、3、4コマを再生成して修正した。各絵は1536×1024。カフェは架空の内装・構図で現実のチャンギ店舗や鉄道位置の証明ではない。台詞は吹き出しではなく場面直後の読書欄で表示する。音声・実際の同期、完成版検品は未実施。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-01.webp",
+            "sha256": "aae5a15ee74fd06a037e3f66270f0245d1fc63f4d706e5d1e3233d56013ea707",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-02.webp",
+            "sha256": "db1b356a1297762b89e79b2a4e257f13e5dabc4a600efee4c51e66082090ff5a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-03.webp",
+            "sha256": "65a4d420a8f25bd42859a9c4eeca29e5cbbd966f023da5f970fc480de107f43b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-04.webp",
+            "sha256": "454048fcceb1d9f78724161a5f1ef5019849b60fef2ade4b8ceacd00b0d7a751",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-05.webp",
+            "sha256": "b92b5fd9717a633b5a0f6db4d9b40e699a0064a576c33ec236cfc2b4e44b5aa9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-06.webp",
+            "sha256": "8179dd01e260bb825b844b1c8405b7e8d7f6bf4f2af4dc764f8e34655e0c5cb5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-07.webp",
+            "sha256": "1ea5c4743c514f43ded637e4ea891442251c7f9c5c1249a8cc1229d5c7bf5b6c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-01-manga-v4/panel-08.webp",
+            "sha256": "6c200ff7ee2c4852f9025f01571aa26a9810828fb898a6fa83926fd22b300e89",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜の東京の修理工房でレンから鍵を受け取る古賀ハル。"
+            },
+            {
+              "panel": 2,
+              "alt": "チャンギのカフェでマヤがメニューを示す。レンは旅券を持つ。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "隣の客がレンへカヤトーストを半熟卵につける食べ方を見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンがカヤトーストを卵につけ、マヤがコーヒーを運ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "葡萄色の上着に青い欠け輪の襟を立てたスプール。琥珀色の駒を止め、別の客は銀色のケースを持ち立ち去る。"
+            },
+            {
+              "panel": 6,
+              "alt": "スプールの方ではなく朝食に目を戻すレン。マヤが声を掛ける。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "レンは皿を重ね、マヤは街の方角を示す。"
+            },
+            {
+              "panel": 8,
+              "alt": "荷物を背負ったレンがマヤと別れの挨拶をする。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    }
+  }
 }

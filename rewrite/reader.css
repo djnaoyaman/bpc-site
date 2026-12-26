@@ -14,9 +14,15 @@ main{max-width:1020px;margin:0 auto;padding:clamp(24px,5vw,64px) 22px 64px;min-h
 /* Provisional panels: reuse one versioned file, show each at reading size, never stretch the image. */
 .proof-panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 20px}
 .proof-panels:has(figure:only-child){grid-template-columns:minmax(0,1fr)}
-.proof-panel{position:relative;overflow:hidden;aspect-ratio:4/3;margin:0;background:#231f1a}
-.proof-panel img{position:absolute;top:var(--panel-y);left:var(--panel-x);width:200%;height:400%;max-width:none;object-fit:fill}
+.proof-panel{position:relative;overflow:hidden;aspect-ratio:var(--panel-ratio,4/3);margin:0;background:#231f1a}
+.proof-panel img{position:absolute;top:var(--panel-y);left:var(--panel-x);width:var(--panel-w,200%);height:var(--panel-h,400%);max-width:none;object-fit:fill}
 #proof-toggle{min-height:44px}
 #proof-toggle[aria-pressed=true]{background:#282a29;border-color:#282a29;color:#fff}
 @media(max-width:640px){.proof-panels{grid-template-columns:minmax(0,1fr);gap:6px}}
 .proof-panels:has(figure:only-child){max-width:520px;margin-left:auto;margin-right:auto}
+
+/* Reviewed full-size panels use their native proportion. No cropping or upscaling. */
+.art-panels:not(.proof-panels){display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:0 0 20px}
+.art-panel{margin:0;background:#231f1a}
+.art-panel img{display:block;width:100%;height:auto}
+@media(max-width:560px){.art-panels:not(.proof-panels){gap:6px}.view-controls button{min-height:44px}.view-controls a{min-height:44px;display:flex;align-items:center}}

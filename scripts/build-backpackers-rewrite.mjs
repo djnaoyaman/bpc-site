@@ -42,25 +42,47 @@ const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
  if(row.status==='script'){
-  const deepened=new Set(['th','kh','mx']).has(e.countryId);
+  const deepened=new Set(['th','kh','mx','in','vn','np','tr']).has(e.countryId);
   if(row.scenes.length<(deepened?5:4)||row.scenes.reduce((n,s)=>n+s.lines.length,0)<(deepened?8:6))throw Error('Script insufficient '+e.id);
  }
  if(row.scenes.some(s=>s.text.length<10))throw Error('Short scene '+e.id);
  const scriptSha256=createHash('sha256').update(JSON.stringify({id:row.id,title:row.title,scenes:row.scenes})).digest('hex');
- // Provisional illustration proof is intentionally independent of completed media.
+ // Art evidence is tied to a script digest, with real versioned file checks.
+ const validateAsset=(a,pattern)=>{
+  if(!a||typeof a.path!=='string'||!pattern.test(a.path)||!/^[a-f0-9]{64}$/.test(a.sha256||''))throw Error('Invalid asset path/hash '+e.id);
+  if(createHash('sha256').update(fs.readFileSync(path.join(base,a.path))).digest('hex')!==a.sha256)throw Error('Asset checksum '+e.id+' '+a.path);
+ };
+ const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
+ const panelMapping=(scenes,assets,strict)=>{
+  const flat=Array.isArray(scenes)?scenes.flat():[];
+  if(!flat.length||!scenes.every(s=>Array.isArray(s)&&s.length)||flat.some((p,i)=>p.panel!==i+1||typeof p.alt!=='string'||!p.alt.trim()))throw Error('Scene panels '+e.id);
+  if(strict&&scenes.length!==row.scenes.length)throw Error('Scene count '+e.id);
+  if(assets){
+   if(!Array.isArray(assets)||assets.length!==flat.length||new Set(assets.map(a=>a.path)).size!==assets.length)throw Error('Panel assets '+e.id);
+   assets.forEach((a,i)=>{
+    validateAsset(a,assetPath);
+    if(a.panel!==i+1||!Number.isInteger(a.width)||!Number.isInteger(a.height)||a.width<900||a.height<600)throw Error('Panel dimensions '+e.id);
+   });
+   return scenes.map(s=>s.map(p=>{const a=assets[p.panel-1];return {...p,path:a.path.slice('rewrite/'.length),width:a.width,height:a.height};}));
+  }
+  return scenes;
+ };
  const proof=proofManifest.episodes[e.id];
- let artProof;
+ let artProof,art;
  if(proof){
-  if(proof.verified!==false||!/^rewrite\/versions\/[a-z0-9-]+\/page\.webp$/.test(proof.path)||
-   !/^[a-f0-9]{64}$/.test(proof.sha256)||!Array.isArray(proof.scenes)||proof.columns!==2||proof.rows!==4)
-   throw Error('Invalid art proof '+e.id);
-  if(createHash('sha256').update(fs.readFileSync(path.join(base,proof.path))).digest('hex')!==proof.sha256)
-   throw Error('Proof asset checksum '+e.id);
-  if(proof.scriptSha256===scriptSha256){
-   if(proof.scenes.length!==row.scenes.length||proof.scenes.flat().length!==proof.columns*proof.rows||
-    proof.scenes.flat().some((p,i)=>p.panel!==i+1||typeof p.alt!=='string'||!p.alt.trim()))
-    throw Error('Proof scene mapping '+e.id);
-   artProof={path:proof.path.slice('rewrite/'.length),columns:proof.columns,rows:proof.rows,scenes:proof.scenes};
+  if(proof.verified!==false||!proof.notes)throw Error('Invalid art proof '+e.id);
+  for(const a of proof.archive||[]){if(a.verified!==false)throw Error('Invalid proof archive '+e.id);validateAsset(a,assetPath);}
+  const current=proof.scriptSha256===scriptSha256;
+  if(proof.format==='panels'){
+   const scenes=panelMapping(proof.scenes,proof.assets,current);
+   if(current)artProof={format:'panels',scenes};
+  }else{
+   validateAsset(proof,assetPath);
+   const scenes=panelMapping(proof.scenes,null,current);
+   if(proof.columns!==2||![3,4].includes(proof.rows)||scenes.flat().length!==proof.columns*proof.rows)throw Error('Proof grid '+e.id);
+   const width=proof.width||1024,height=proof.height||1536;
+   if(!Number.isInteger(width)||!Number.isInteger(height)||width<900||height<1000)throw Error('Proof grid size '+e.id);
+   if(current)artProof={format:'grid',path:proof.path.slice('rewrite/'.length),columns:proof.columns,rows:proof.rows,width,height,scenes};
   }
  }
  const release=releaseManifest.episodes[e.id];
@@ -73,13 +95,20 @@ const clean=targets.map(e=>{
    if(a.verified!==true||!/^[a-z0-9][a-z0-9._-]*$/i.test(a.version||'')||!a.checkedAt||!Array.isArray(a.assets)||!a.assets.length||
     a.assets.some(x=>typeof x.path!=='string'||!x.path.startsWith('rewrite/versions/'+a.version+'/')||x.path.split('/').includes('..')||!/^[a-f0-9]{64}$/.test(x.sha256||'')))
     throw Error('Unverified '+kind+' '+e.id);
+   for(const x of a.assets){
+    if(!fs.existsSync(path.join(base,x.path))||createHash('sha256').update(fs.readFileSync(path.join(base,x.path))).digest('hex')!==x.sha256)throw Error('Missing or corrupt '+kind+' '+e.id);
+   }
+   if(kind==='manga'){
+    if(!a.review||a.format!=='panels')throw Error('Missing reviewed panel mapping '+e.id);
+    art={format:'panels',scenes:panelMapping(a.scenes,a.assets,true)};
+   }
    return true;
   };
   const manga=approved(release.manga,'manga'), audio=approved(release.audio,'audio');
   const published=release.published===true;
   if(published&&(!manga||!audio||!release.publicCheckedAt||!/^[a-f0-9]{40}$/.test(release.publicCommit||'')||!release.publicUrl||
    release.publicUrl!=='https://djnaoyaman.github.io/bpc-site/rewrite/#'+e.id))throw Error('Incomplete public review '+e.id);
-  return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,...(artProof?{artProof}:{}),media:{manga,audio,published}};
+  return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,...(artProof?{artProof}:{}),...(art?{art}:{}),media:{manga,audio,published}};
  }
  return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,...(artProof?{artProof}:{}),media:{manga:false,audio:false,published:false}};
 });
@@ -89,7 +118,7 @@ const arcs=countries.filter(c=>clean.some(e=>e.countryId===c.id)).map(c=>({id:c.
 const result={arcs,episodes:clean,sources:sourceNotes};
 const output=path.join(base,'rewrite/data.mjs');
 fs.writeFileSync(output,'// Generated from editorial/rewrite/; do not hand-edit.\nexport default '+JSON.stringify(result,null,0)+';\n');
-const stats={episodes:clean.length,arcs:arcs.length,script:clean.filter(x=>x.status==='script').length,outline:clean.filter(x=>x.status==='outline').length,scenes:clean.reduce((n,e)=>n+e.scenes.length,0),lines:clean.reduce((n,e)=>n+e.scenes.reduce((n,s)=>n+s.lines.length,0),0),sources:Object.keys(sourceNotes).length,sourceLinkedScripts:clean.filter(e=>e.status==='script'&&e.source).length,newManga:clean.filter(e=>e.media.manga).length,newAudio:clean.filter(e=>e.media.audio).length,completePublished:clean.filter(e=>e.media.published).length};
+const stats={episodes:clean.length,arcs:arcs.length,script:clean.filter(x=>x.status==='script').length,outline:clean.filter(x=>x.status==='outline').length,scenes:clean.reduce((n,e)=>n+e.scenes.length,0),lines:clean.reduce((n,e)=>n+e.scenes.reduce((n,s)=>n+s.lines.length,0),0),sources:Object.keys(sourceNotes).length,sourceLinkedScripts:clean.filter(e=>e.status==='script'&&e.source).length,artProofs:clean.filter(e=>e.artProof).length,newManga:clean.filter(e=>e.media.manga).length,newAudio:clean.filter(e=>e.media.audio).length,completePublished:clean.filter(e=>e.media.published).length};
 console.log(JSON.stringify(stats,null,2));
 fs.writeFileSync(path.join(base,'rewrite/status.json'),JSON.stringify(stats,null,2)+'\n');
 const completed=clean.filter(e=>e.status==='script').map(e=>e.id);

@@ -76,25 +76,34 @@
     "title": "Dana Overcash, At Home in Hoi An",
     "url": "https://danawanders.com/at-home-in-hoi-an",
     "reported": "ホイアンの宿で家族や宿泊客と食べ、英語を教え、街を案内された本人の記録。",
-    "adapted": "宿での食事と家族・旅行者との交流を着想にした。架空の宿、リンの家族、旅行者、会話、仕事場の事件は創作。"
+    "adapted": "宿での食事と家族・旅行者との交流を着想にした。架空の宿、リンの家族、旅行者、会話、仕事場の事件は創作。",
+    "related": [
+      "vn05"
+    ]
   },
   "in01": {
     "title": "咳をしてもヒトシ「物語が向こうからやって来るインド旅行記」",
     "url": "https://note.com/little_escape/n/n017de4d2c3e5",
     "reported": "コルカタのハウラー駅で列車が遅れ、宿で会った旅人と再会。英語の会話に苦労する一方、現地の青年と話し、列車の情報を教わった本人の記録。",
-    "adapted": "舞台をラージャスターンの列車に移し、ナイナ、デーヴィ、同席者、食事、会話を創作。"
+    "adapted": "舞台をラージャスターンの列車に移し、ナイナ、デーヴィ、同席者、食事、会話を創作。",
+    "related": [
+      "in06"
+    ]
   },
   "in02": {
     "title": "シバモア・ゲン「インド旅行記 バラナシ（後編）」",
     "url": "https://note.com/shibamoah_gen3/n/nf7468c523386",
     "reported": "過去に教わったチャイの味が懐かしく、同じ店に戻った本人の記録。",
-    "adapted": "バラナシの実際の店とは異なる。ジャイプールで再訪した茶屋、会話と人間関係は創作。"
+    "adapted": "バラナシの実際の店とは異なる。ジャイプールで再訪した茶屋、会話と人間関係は創作。",
+    "related": [
+      "in05"
+    ]
   },
   "tr01": {
     "title": "Caroline, The Kindness of Strangers: An Overnight Bus in Turkey",
     "url": "https://www.carolineinthecityblog.com/2017/08/25/kindness-strangers-overnight-bus-turkey/",
     "reported": "トルコ語ができない旅人がフェティエからカッパドキアへの夜行移動で人の助けを得た記録。",
-    "adapted": "構成稿段階。異なる出発地からの旅へ再構成。"
+    "adapted": "フェティエからの記録は異なる出発地の夜行旅の着想。イスタンブールからの脚本はtr02を主資料としている。実在の便・時刻の案内ではない。"
   },
   "ma01": {
     "title": "iluv2xplore, It’s ALL About the Food AND Family",
@@ -124,7 +133,10 @@
     "title": "Masa@kamejikan「ラジャスタン周遊（3）ジャイサルメール」",
     "url": "https://note.com/masa_kamejikan/n/nb711003405bf",
     "reported": "2001年の記録。ジョードプルから夜行列車でジャイサルメールへ到着し、夕方の金色の城塞と砂地で音楽を奏でる人に出会った本人の旅。",
-    "adapted": "演奏会、ナイナ、マルワーン、スイッチ、楽器や人物の関係は創作。実在の音楽家本人をキャラクター化したものではない。"
+    "adapted": "演奏会、ナイナ、マルワーン、スイッチ、楽器や人物の関係は創作。実在の音楽家本人をキャラクター化したものではない。",
+    "related": [
+      "in06"
+    ]
   },
   "in04": {
     "kind": "context",
@@ -143,14 +155,20 @@
     "title": "Walking In Circles, Everest Base Camp (Part 2): A Day-to-Day Trekking Guide",
     "url": "https://walkingincirclesuk.com/blog/everest-base-camp-part-2-my-diary",
     "reported": "ナムチェでの高度順応中に雲でエベレストが見えず、町へ戻りカフェを楽しんだ本人の記録。",
-    "adapted": "休養日、カード遊び、レン・パサン・テンジンと会話は創作。既存ネパール編の十四日間という物語構成を維持。登山行程を推奨するものではない。"
+    "adapted": "休養日、カード遊び、レン・パサン・テンジンと会話は創作。既存ネパール編の十四日間という物語構成を維持。登山行程を推奨するものではない。",
+    "related": [
+      "np03"
+    ]
   },
   "np02": {
     "kind": "context",
     "title": "Going the Whole Hogg, Everest Base Camp Trek: The Essential Guide",
     "url": "https://www.goingthewholehogg.com/everest-base-camp-trek-guide/",
     "reported": "テンボチェの僧院周辺とアマ・ダブラムの眺望、ナムチェからディンボチェへの一般的な地理関係を確認。",
-    "adapted": "登場人物と会話は創作。この作品は高所登山の手順・所要日数・健康管理の案内ではない。"
+    "adapted": "登場人物と会話は創作。この作品は高所登山の手順・所要日数・健康管理の案内ではない。",
+    "related": [
+      "np03"
+    ]
   },
   "tr02": {
     "title": "Ali's Adventures, Westbound From Cappadocia – Thinking On Our Feet",
@@ -162,7 +180,10 @@
     "title": "Gail’s Tales, Six Weeks Backpacking Türkiye: The Full Gail’s Tales Itinerary",
     "url": "https://ggailstales.substack.com/p/six-weeks-backpacking-turkiye-the",
     "reported": "ギョレメの宿で朝の茶を飲む間にハイキング仲間ができ、複数の谷を訪ねた本人の記録。",
-    "adapted": "架空の宿・旅仲間、律との別行動・再合流、ケマルの事件と会話は創作。"
+    "adapted": "架空の宿・旅仲間、律との別行動・再合流、ケマルの事件と会話は創作。",
+    "related": [
+      "tr05"
+    ]
   },
   "ma02": {
     "kind": "context",
@@ -694,5 +715,54 @@
     "reported": "大きなトウモロコシのトルティーヤに具をのせる料理、ベニート・フアレス市場の紹介。",
     "adapted": "ルペの屋台、注文と会話、恋愛・配送事件は創作。",
     "kind": "context"
+  },
+  "in05": {
+    "kind": "context",
+    "title": "Rajasthan Tourism / Hawa Mahal",
+    "url": "https://www.tourism.rajasthan.gov.in/hawa-mahal.html",
+    "reported": "ジャイプールの多数の小窓を持つ風の宮殿と旧市街の背景。",
+    "adapted": "レンとナイナの機材、茶屋、店員は架空。特定の店や録音の事実を示すものではない。"
+  },
+  "in06": {
+    "kind": "context",
+    "title": "Rajasthan Tourism / Palace on Wheels: Jaipur, Jaisalmer, Jodhpur",
+    "url": "https://www.tourism.rajasthan.gov.in/luxury-train-travel/palace-on-wheels.html",
+    "reported": "青い家並みのジョードプルと黄砂岩の町ジャイサルメールの地理・建築。",
+    "adapted": "物語の列車は資料の豪華列車ではない。姉妹・修理屋・演奏会は創作。"
+  },
+  "vn04": {
+    "kind": "context",
+    "title": "Vietnam Tourism / The perfect weekend in Ha Noi",
+    "url": "https://vietnam.travel/things-to-do/perfect-weekend-ha-noi/",
+    "reported": "ホアンキエム湖とハノイのフォーを含む街歩きの背景。",
+    "adapted": "フォーの店・修理屋・ミシンの受け渡しは創作。資料の実名店とは異なる。"
+  },
+  "vn05": {
+    "kind": "context",
+    "title": "Vietnam Tourism / Explore the food of Hoi An",
+    "url": "https://vietnam.travel/things-to-do/explore-food-hoi-an/",
+    "reported": "ホイアンの料理カオラウの麺、香草などの食文化。",
+    "adapted": "店・料理を食べる二人・雨の日の仕事は創作。"
+  },
+  "np03": {
+    "kind": "context",
+    "title": "Nepal Tourism Board / Everest Base Camp",
+    "url": "https://ntb.gov.np/everest-base-camp",
+    "reported": "ルクラ、ドゥード・コシ河谷、ナムチェ、テンボチェ、ディンボチェ、ロブチェ、ゴラクシェプから氷河周辺までの地理的関係と茶屋・宿の存在。",
+    "adapted": "十四日間は既刊の架空の旅程。日程・所要時間・登山安全策の提案ではなく、具体的な登山には別途最新情報と専門の案内が必要。"
+  },
+  "tr04": {
+    "kind": "context",
+    "title": "UNESCO / Turkish coffee culture and tradition",
+    "url": "https://ich.unesco.org/en/rl/turkish-coffee-culture-and-tradition-00645",
+    "reported": "小さなカップに供されるトルココーヒーと、人が交流し読書する喫茶店文化（2013年無形文化遺産記載）。",
+    "adapted": "セリンの行きつけの店、店主、ケマルの招待、台詞は創作。"
+  },
+  "tr05": {
+    "kind": "context",
+    "title": "GoTürkiye / Cappadocia",
+    "url": "https://goturkiye.com/cappadocia",
+    "reported": "カッパドキアの奇岩群と一般に妖精の煙突と呼ばれる地形。",
+    "adapted": "レン、律、宿の客、案内人の旅程・会話は創作。訪問時の最新状況の保証ではない。"
   }
 }

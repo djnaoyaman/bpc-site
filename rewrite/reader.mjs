@@ -1,4 +1,4 @@
-import data from './data.mjs?v=20261227-r8';
+import data from './data.mjs?v=20261227-r9';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -46,12 +46,26 @@ function renderResults(){
   return '<details class="arc" '+(q||stage!=='all'||openArc===a.id||(!openArc&&a.id==='sg')?'open':'')+'><summary><div><span class="chapter">CHAPTER '+String(a.chapter).padStart(2,'0')+'</span><strong>'+e(a.name)+'</strong></div><span class="arc-count">'+rs.length+'話'+(n===rs.length?'':' · 脚本 '+n+'話')+'</span></summary><ol class="episodes">'+rs.map(r=>'<li><a href="#'+r.id+'"><span class="ep-number">'+r.number+'</span><span class="ep-title">'+e(r.title)+'</span>'+(readIds.has(r.id)?'<span class="read-mark">読了</span>':'')+flag(r)+'</a></li>').join('')+'</ol></details>';
  }).join('')||'<p>条件に合う話がありません。検索語を変えてください。</p>';
 }
+// Art proofs stay hidden until requested; the same sprite is reused and clipped per scene.
+function proofPanels(proof,scene){
+ if(!proof)return '';
+ return '<div class="proof-panels" hidden>'+proof.scenes[scene].map(panel=>{
+  const i=panel.panel-1, column=i%proof.columns, row=Math.floor(i/proof.columns);
+  return '<figure class="proof-panel"><img src="./'+e(proof.path)+'" alt="'+e(panel.alt)+'" loading="lazy" decoding="async" width="1024" height="1536" style="--panel-x:'+(-100*column)+'%;--panel-y:'+(-100*row)+'%"></figure>';
+ }).join('')+'</div>';
+}
 function renderEpisode(r){
  const c=arcs.find(a=>a.id===r.countryId),i=eps.indexOf(r);
  openArc=c.id; lastId=r.id; saveProgress();
  document.title=r.title+' | 改稿版 Road Talk';
  const lines=r.scenes.reduce((n,s)=>n+s.lines.length,0);
- main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+'</div><p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene"><p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p></div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">'+(readIds.has(r.id)?'読了済み · 取り消す':'この話を読了にする')+'</button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+(r.artProof?'<button type="button" id="proof-toggle" aria-pressed="false">作画試作を表示</button>':'')+'</div>'+(r.artProof?'<p class="notice">作画試作は新脚本に対応した未検品の画像です。完成漫画・録音には含みません。</p>':'')+'<p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+proofPanels(r.artProof,j)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p></div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">'+(readIds.has(r.id)?'読了済み · 取り消す':'この話を読了にする')+'</button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ document.querySelector('#proof-toggle')?.addEventListener('click',ev=>{
+  const visible=ev.currentTarget.getAttribute('aria-pressed')==='true';
+  ev.currentTarget.setAttribute('aria-pressed',String(!visible));
+  ev.currentTarget.textContent=visible?'作画試作を表示':'作画試作を隠す';
+  document.querySelectorAll('.proof-panels').forEach(el=>el.hidden=visible);
+ });
  document.querySelector('#read-toggle')?.addEventListener('click',ev=>{
   if(readIds.has(r.id))readIds.delete(r.id);else readIds.add(r.id);
   const saved=saveProgress();

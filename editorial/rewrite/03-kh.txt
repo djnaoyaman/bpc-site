@@ -1,102 +1,168 @@
-@kh-01|遺跡のあと、映画館へ
-シェムリアップで朝の遺跡を眺めたレンは、夕暮れの町で短編映画の小さな試写に誘われる。編集者のスレイ・レイが客席を整えている。
->スレイ・レイ|Have you got plans for tonight?|今夜の予定はある？
->レン|Nothing yet. What are you showing?|まだ何も。何を上映するんですか？
-幕に地元の作り手たちの名が流れるが、途中の一人だけ消えている。レイは会社の意向で名前を外されたと告げる。
->レン|Why isn't your friend's name there?|どうして友達の名前がないの？
->スレイ・レイ|Ask him first. He deserves to tell you himself.|まず本人に聞いて。彼自身が話すことだから。
-上映後に映画仲間は食事に向かう。レンも誘われ、遺跡より遅くまで語り合った。翌朝、バッタンバン行きの時間を聞く。
+@kh-01|遺跡のあと、映画館へ|kh03
+シェムリアップの宿を暗いうちに出た。朝のアンコール・ワット、長い石の回廊に斜めの光が入る。レンは写真を撮る手を下ろし、壁のレリーフを案内する人の声を聞いた。ここは今でも祈りの場だと知り、静かに見学した。
+>レン|How old are these carvings?|この彫刻はどれくらい古いんですか？
+>案内人|The temple dates back to the twelfth century.|寺院は十二世紀にさかのぼりますよ。
+町に戻ると、宿の受付で小さな映画の試写を知らせる紙を見つけた。遺跡の写真を撮って帰るつもりだったレンは、その紙に書かれた会場を尋ねる。夕食をまだ決めていない。
+>レン|Is this open to visitors?|旅行者も参加できますか？
+>受付係|Yes. Why don't you drop by before dinner?|ええ。夕食の前に寄ってみては？
+映写室ではスレイ・レイという編集者が椅子の向きを直していた。画面に出る市場の生活は、さっき見た石の彫刻とは別の時間をたたえている。茶を飲みながら観客がよく知る店の話で笑った後、作り手の名前が流れ始めた。
+>スレイ・レイ|Did you catch the names at the end?|最後の名前、見えた？
+>レン|Most of them. Was there supposed to be another one?|ほとんど。もう一人いたはずなの？
+一人分の空欄を指して、レイは撮影した友人がバッタンバンにいると説明する。本当に友人が名前を載せたがっているか、レンが決めることではない。彼女は明日帰る友人にまず聞こうと言った。
+>レン|I'd like to meet him, if that's all right.|よければ彼に会ってみたいです。
+>スレイ・レイ|I'll ask him. He should be the one to tell you his story.|本人に聞いてみるね。彼自身の口から話すべきことだから。
+上映後、レイの仲間が夕食に出かけた。レンは招かれてついて行く。寺院の話をしていたはずなのに、食卓では近所の自転車屋の話に変わる。宿へ戻る頃には、映画の終わりの空欄が次の町への入口になっていた。
 @kh-02|次の町へ、同じ映画を
-レイはバッタンバンの友人ヴァンナックを訪ねる予定だ。レンは行きたい場所が同じだと告げるが、彼女は先に出発するという。
->レン|Are you going to Battambang tomorrow?|明日バッタンバンに行くの？
->スレイ・レイ|Yes, but I need to leave early. Let's meet there.|うん。でも早く出なきゃ。向こうで会おう。
->レン|Where should we meet?|どこで会おうか？
-窓の外の景色を眺め、レンは車中で旅人チェンダと話す。彼女は映画を見るのが好きだが、撮るのは苦手という。二人で宿の情報を交換する。
->チェンダ|Do you know a cheap place to stay?|安い宿を知ってる？
->レン|Not yet. Shall we look for one when we get there?|まだ。着いたら一緒に探す？
-旅の途中で知り合った人と同じ町に着く。レンの地図にはまた一つ、予定とは違う名前が書き加わる。
+レイが先にバッタンバンへ帰ると聞き、レンは同じ町へ行こうと決めた。町で会う場所を確認するとき、レイは映画の仲間ヴァンナックの修理作業場の目印を描いてくれる。市場の近くだという。
+>レン|What if I get there late?|着くのが遅くなったらどうしよう？
+>スレイ・レイ|Just let me know. I'll be working tomorrow anyway.|知らせてくれればいいよ。明日も仕事してるから。
+道中、窓際に座ったチェンダと目が合う。彼女はスーツケースではなく小さな鞄一つで旅をしていて、プノンペンの友人に会う前にバッタンバンに寄るらしい。レンが落とした切符を拾ってくれた。
+>チェンダ|Is this yours?|これ、あなたの？
+>レン|Oh, thanks. I keep losing things when I'm on the road.|ああ、ありがとう。旅に出るとしょっちゅう物をなくすんだ。
+町に着く頃、二人は泊まる場所を相談した。チェンダが見つけた宿は手頃だが別々のベッドが取れるか分からない。レンは一緒に受付へ行って、それぞれの希望を伝える。
+>レン|Do you have two beds in separate rooms?|別々の部屋にベッドは二つ空いていますか？
+>受付係|Let me check. One room may be ready this evening.|確認しますね。一室は夕方に用意できるかもしれません。
+荷物を置いて町の通りへ出る。白っぽい古い建物の間にシャッターを上げた店が並ぶ。チェンダは映像で見るより本当の店の匂いが好きだという。自分たちが通った道を忘れないよう、彼女は角の店名を書き取った。
+>チェンダ|Shall we try that noodle place on the way back?|帰りにあの麺のお店、行ってみない？
+>レン|Yes. It'll give us a reason to remember this street.|いいね。この道を覚える理由にもなる。
+レンはレイから届いた工房の案内に返事をする。旅先で新しい友達ができるとは、誰かの予定に自分の予定を書き加えることなのかもしれない。
 @kh-03|脚を休める食堂|kh01
-バッタンバンの街を歩きすぎ、レンは足を痛める。すぐ次の町へ向かう予定を緩め、裏通りの小さな食堂に寄る。
+バッタンバンの坂の少ない道を、レンは油断して長く歩きすぎた。靴の中で足が痛くなり、サンカー川近くの裏通りの小さな食堂で腰を下ろす。窓際の椅子まで歩くのも少しつらかった。
 >レン|Is there somewhere I can sit for a while?|しばらく座っていられる場所はありますか？
->店主|Of course. Take that seat by the window.|もちろん。窓のそばの席へどうぞ。
-店主の家族と身振りを交えて話すうちに、レイとチェンダが現れる。ヴァンナックの修理工房も近くにあると教わった。
->チェンダ|How's your foot feeling now?|足は今どう？
->レン|Better. I think I'll stay here a few more days.|少しよくなった。あと数日ここにいようかな。
->店主|Then come back for dinner tomorrow.|なら明日も夕食においで。
-窓から通りを眺めてレンは笑った。予定変更は旅の敗北だと思っていた自分が、少し前にいる。
-@kh-04|名前を取り返す夜
-ヴァンナックが撮った映像は彼自身の名前では上映できないという。リライトがスポンサーの権限を使って作品を独占しようとしていた。
->ヴァンナック|We made this film together. Now it belongs to one company.|みんなで作った映画なのに、今は一社の物になってる。
->レン|Can you show me the version you made?|君たちが作った版を見せてくれる？
-レイが古い撮影素材を見せる。映像には市場で遊ぶ子供や働く人々の声が写っていた。自分たちの映画を見せたいという望みは同じだ。
->スレイ・レイ|We want to show our film in our own way.|私たちの映画を自分たちのやり方で見せたい。
->レン|Then let's find a screen that belongs to you.|なら君たちが使えるスクリーンを探そう。
-外へ出ると、チェンダが食堂で待っていた。レンはまだ脚が痛む。彼女がゆっくり歩く速さに合わせてくれた。
+>店主|Take your time. Would you like some water?|ゆっくりしていって。お水はいりますか？
+小鉢を並べる店主の家族と簡単な英語や身振りで話す。子どもが宿の地図を逆さまに持ち、レンは地図ではなく自分の歩き方がおかしかったと笑う。足を休め、予定を変えるため宿へ連絡を入れた。
+>レン|Could I extend my stay by a couple of days?|あと二日ほど延泊できますか？
+>受付係|Let me check the bookings. I'll get back to you.|予約を確認して折り返しますね。
+レイとチェンダが食堂に現れた。修理工房は近いが、レンの足なら今日は無理しなくていいという。レンは自分から、ヴァンナックが時間のある時に来てもらえないかレイに頼んだ。
+>チェンダ|Does it hurt when you put your weight on it?|足に体重をかけると痛む？
+>レン|A little. I'd better take it easy today.|少しね。今日は無理しない方がよさそうだ。
+店主が夕食にも来るよう誘ってくれた。レンは明日の予定をすっかり空け、店の窓から見える果物売りの屋台をスケッチした。店主の家族はその絵を見て、次は自分たちも描いてくれと冗談を言う。
+>店主|You're welcome to come back tomorrow, too.|明日も来ていいんだよ。
+>レン|I think I've found my favorite spot in town.|この町でお気に入りの場所を見つけたみたいです。
+夜、足を休めたレンはハルに「予定を変えた」とだけ伝える。いつもなら旅に失敗したと考えていたはずだが、今日の夕食の時間を逃す方がもったいないと思っている。
+@kh-04|名前を取り返す夜|kh04
+ヴァンナックの作業場には撮影機材と修理中の小さな電器が並んでいる。彼は自分が撮った市場の映画を見せた。音が入っていない部分にも、誰が撮ったか、誰の声を後から加えるか細かなメモがある。
+>ヴァンナック|We made this together. Now only the company's name is on it.|みんなで作った作品なのに、今は会社の名前しか載ってない。
+>レン|Do you want your name back on the film?|自分の名前も映画に戻したい？
+彼は自分だけの名前ではなく、レイや録音を手伝った仲間の希望も聞く必要があると言った。レンはその場で元の名義表を書き直すことをやめた。レイは映像を学んだ仲間の仕事について説明する。
+>スレイ・レイ|The credits should tell people who actually did the work.|名義は、実際に仕事をした人が誰か伝えるものだと思う。
+>レン|Let's ask each person how they'd like to be credited.|みんなにどういう名前で載りたいか聞こう。
+夕方、スポンサーの仲介役リライトが来た。墨色の短い上着の縁に細い反射線が走る。銀髪の一房が額を斜めに横切り、真鍮の頭がついた黒い四角鉛筆が名義欄に横たわった。
+>リライト|One name is easier to promote. People remember it.|名前が一つなら宣伝しやすい。覚えてもらえる。
+>ヴァンナック|But we don't all work for your company.|でも僕らは全員、あなたの会社で働いてるわけじゃない。
+リライトは会場を押さえるには支援元の名を優先するよう求めた。レイは契約に何と書いてあるか確認することにし、今すぐ承諾しない。外に出たチェンダが、レンに足の状態を聞く。
+>チェンダ|Can you manage the walk back?|帰り道、歩いて大丈夫？
+>レン|If we go slowly. Thanks for waiting.|ゆっくりなら。待っててくれてありがとう。
+二人が食堂へ戻ると、店主は空いた椅子を指す。映画のことを全部説明する前に、レンは彼女に今日の料理の名を尋ねた。何かを作る仕事の話は、ここでも始められる。
 @kh-05|修理の待ち時間|kh02
-町を巡る途中、乗っていたトゥクトゥクが不調になった。運転手は修理を頼み、レンとチェンダは日陰で待つ。言葉が足りず、紙に絵を描き始めた。
->レン|How do you say this in Khmer?|これはクメール語で何と言うの？
->チェンダ|I'll teach you, if you teach me some Japanese.|日本語も教えてくれるなら教えるよ。
-運転手が覚えた日本語を試して皆が笑う。修理が済んでも、レンはもう少し話していたい。二人は町に戻って夜の映画の予定を相談する。
->レン|How long will it take to get there?|そこまでどれくらいかかる？
->運転手|About fifteen minutes from here.|ここから十五分くらいだよ。
->チェンダ|We still have time for coffee.|コーヒーを飲む時間はまだあるね。
-食堂に着いたら、レイの電話が鳴る。リライトがその晩の上映会場を閉めたという。
+足の具合を見ながらトゥクトゥクで町を巡る。途中でタイヤの調子が悪く、運転手は安全な場所に車を停めて修理を頼んだ。チェンダが日陰の座れる場所を見つける。レンは貴重な一日が減ってしまうと思いかけた。
+>運転手|I'm sorry about the delay.|遅くなってすみません。
+>レン|No problem. Take whatever time you need.|大丈夫です。必要なだけ時間をかけてください。
+運転手は首に綿の格子柄のクロマーを巻いて汗を拭く。レンが布の名を聞くと、チェンダは日除けにも使えると説明する。彼女は自分の布を日陰の椅子へ広げ、レンに座るよう勧めた。
+>レン|What's this cloth called?|この布は何ていうの？
+>チェンダ|A krama. Lots of people here use them every day.|クロマーよ。ここの人たちが毎日いろんなふうに使ってる布。
+紙の端にクメール語と日本語を書き、運転手は覚えた日本語を楽しそうに試す。レンの発音の失敗も笑い話になった。修理の作業を邪魔しないよう離れた場所で話し、終わる頃には互いの故郷の景色を説明していた。
+>レン|How do you say thank you in Khmer?|クメール語で「ありがとう」はどう言うの？
+>チェンダ|Or-kun. Now teach him how to say it in Japanese.|オークン。じゃあ彼に日本語を教えてあげて。
+修理が終わり、市場までの道が動き始める。レンは帰ったらレイの作品を見せてもらいたいと話す。チェンダも映画を作る側の話を聞くのは初めてだという。
+>チェンダ|We can still make it in time for coffee.|まだコーヒーを飲む時間はありそうね。
+>レン|Good. I owe you one for the language lesson.|よかった。語学の授業のお礼に一杯おごるよ。
+その食堂に着いた直後、レイから会場が閉まったと知らせが届く。レンはコーヒーを一息で飲みそうになったが、チェンダがまず場所を確かめようと止めた。
 @kh-06|映画館が閉まった日
-レイが会場へ急ぐと、扉は閉まり、上映案内が外されている。リライトは条件を飲めば開けると言う。彼女は首を振った。
+会場へ着くと、貼ってあった映画の案内がなくなっていた。リライトは脇の扉の前に立ち、真鍮の頭を持つ鉛筆を名義欄の上に置く。会社だけの名を出せば会場を用意するという。
 >リライト|Use our version and the hall is yours.|うちの版を使うなら会場は貸す。
->スレイ・レイ|No. We'll find somewhere else.|いいえ。別の場所を探します。
-途方に暮れた三人は昨日の食堂へ。店主が親戚の中庭を紹介し、客が椅子を貸せると言い出す。
->レン|Would it be possible to show a film in the courtyard?|中庭で映画を上映できないでしょうか？
->店主|Come and look. We can make some space.|見においで。場所を空けられるよ。
->チェンダ|I'll ask the neighbors if they want to come.|近所の人にも来たいか聞いてみるね。
-中庭には大きな白い壁がある。レンたちは雨が降らないことを願いながら、夜のための準備を始める。
+>スレイ・レイ|No. The other people worked on it too.|いいえ。ほかの人たちも作品に関わったんです。
+レイはこれまで友人のため上映場所をいくつも探してきた。小さな会社の支援を失えば、仕事を続ける費用も難しくなる。それでも今ある作品の了承を勝手に変えないと言う。レンはどんな助けがほしいか聞いた。
+>レン|What would make things easier for you right now?|今、どうすれば少し楽になる？
+>スレイ・レイ|I need a place to show the film, not someone to fight her.|上映場所がほしいの。彼女と戦ってくれる人じゃない。
+食堂に戻ると、椅子で休んでいた常連が親戚の中庭を紹介してくれた。大きな白い壁と、椅子を並べられる空間がある。ただし人の家なので、日程も音量も持ち主が決める。
+>レン|Would it be possible to show a short film in your courtyard?|お宅の中庭で短編を上映できないでしょうか？
+>家主|Come and see it first. I need to ask the people next door.|まず見においで。お隣にも聞かないとね。
+レイは上映を見たい人に加え、そこに暮らしている人の意見も聞いた。チェンダは日が落ちたら子どもが寝る家もあると覚えておく。レンは調べた必要な費用を紙に書き、仲間が負担できる額を確認する。
+>チェンダ|What if we keep the show short enough to finish before bedtime?|子どもが寝る前に終わる長さにしたらどう？
+>家主|That sounds reasonable. Let's try it tomorrow.|それならいいね。明日やってみよう。
+レイは扉が開かなかった映画館を撮影しなかった。代わりに、許可を得た白い壁をテスト映像で照らす。何も映っていない壁の前で、レンは明日の客席を想像した。
 @kh-07|雨は予定表を読まない
-突然の雨で中庭の椅子が濡れ、投影機の移動が必要となる。夜渡りは先に機材へ飛びつくが、レイは電源を切って安全を確認しようと言う。
->スレイ・レイ|Turn the power off first. Don't touch that cable.|まず電源を切って。その線には触らないで。
->夜渡り|Right. Where can we keep the projector dry?|了解。映写機を濡らさず置けるのはどこ？
-機材を軒下へ避難させ、客がタオルを持って来る。外へ向かう車を追いかけようとするレンに、チェンダは明日の上映に間に合えばいいと話す。
->チェンダ|We can change the date. People will understand.|日にちを変えよう。みんな分かってくれる。
->レン|You're right. Let's tell everyone now.|そうだね。今のうちにみんなに伝えよう。
-雨宿りする人たちが食堂に集まり、予定になかった夜の食事会が始まる。
+設営の日、急な雨が中庭を打ち始める。椅子はまだ畳んであったが、軒下の機材の近くまで水がはねる。夜渡りは映写機を抱えたくなったものの、レイが電源を扱う担当者に声をかけて彼を止めた。
+>スレイ・レイ|Don't touch anything electrical. Let the technician deal with it.|電気機器には触らないで。担当の技術者に任せよう。
+>夜渡り|Right. Where do you need me?|了解。僕はどこを手伝えばいい？
+すべての電源の安全を担当者が確認する間、レンはみんなに雨の当たらない場所を案内した。家主の家に上がってよいか聞き、余っているタオルを借りる。濡れた布をどう干すか、常連客が教えてくれた。
+>家主|You can leave the chairs under the roof.|椅子は屋根の下に置いていいよ。
+>レン|Thank you. We'll dry them and put everything back.|ありがとうございます。乾かして元に戻しますね。
+レイは客への連絡に追われる。外へ出るとリライトが少し離れた場所で電話していたが、会場の問題を追うより、来るはずだった観客が無事に帰れるようにする方が先だ。チェンダは翌日以降の天気と家主の都合を相談しようと言った。
+>チェンダ|We can postpone it. No one's going to blame you.|延期できるよ。あなたを責める人なんていない。
+>スレイ・レイ|I know. I just wish I'd planned for this.|分かってる。こうなることも考えておけばよかったな。
+雨が小降りになるまでみんなで食堂を片づけた。マットが足りず、一人の客が自分の椅子を譲った。レンは大きな冒険をした日ではないのに、本当にここにいてよかったと思う。
+>レン|Should we share something hot while we wait?|待つ間、みんなで温かいものでも食べようか？
+>チェンダ|Absolutely. I'll go and see what they've got.|大賛成。何があるか見てくるね。
+テーブルの水滴を拭いていると、来られなかった友人のために誰かが電話をかけ始めた。映画は画面に映る前に、こんなふうに人から人へ届いていた。
 @kh-08|映画を見る前の人たち
-翌朝、旅人チェンダの次の便が迫る。彼女は上映を見たいが、先の町で友達を待たせている。レンは一緒に朝ごはんを食べる。
+朝食の日、チェンダはプノンペンへの便を予約していた。上映が延びたため見られなくなったが、次の町には待っている友人がいる。レンが口を開くより先に、彼女は食堂の家族へのお礼を伝えた。
 >チェンダ|I wish I could stay for the screening.|上映までいられたらよかったな。
->レン|I'll tell you all about it. Where are you going next?|あとで全部話すよ。次はどこへ？
->チェンダ|Phnom Penh. You'll find me if you go there.|プノンペン。そこに来たら会おう。
-彼女が宿を出る。レンは見送りの後、椅子を運ぶ人たちに加わった。レイはチェンダにも後で見られる版を考える。
->スレイ・レイ|Can you help me carry these chairs?|この椅子を運ぶのを手伝ってくれる？
->レン|Absolutely. Let's make room for everyone.|もちろん。みんなが座れるようにしよう。
-夜に間に合わせるだけではなく、見られなかった友人にも届けたい映画がある。
+>レン|I'd love to have you there, but your friend is waiting.|一緒に見たかったけど、友達が待ってるんだもんね。
+レンは朝食の椅子を空けておくと言いかける。チェンダは自分が来られない分、近所の人が座ればいいと笑った。彼女は旅の途中で出会った人と会えなくなる寂しさを、隣の席で分かち合ってくれた。
+>チェンダ|Will you let me know how it goes?|上映がどうだったか教えてくれる？
+>レン|Of course. And let me know when you get there.|もちろん。君も着いたら連絡してね。
+宿の前で別れるとき、チェンダは一緒に歩いた地図をレンに渡した。彼女は写真を持っているから紙は彼が使っていいと言う。レンは彼女の次の町での予定を思い浮かべ、不思議と自分までその町へ行きたくなった。
+>レン|Maybe I'll see you in Phnom Penh someday.|いつかプノンペンで会えるかもね。
+>チェンダ|You know where to find me. Just ask first!|連絡先は知ってるでしょ。先に聞いてね！
+レイと一緒に中庭の椅子を並べた際、レンは欠席する人も見られるようにしたいと話す。ただ映像で公開できるかは、撮影された人や作り手との約束次第だ。レイはまず上映の案内と許された短い部分を送ると決める。
+>スレイ・レイ|We can make a small preview if everyone's happy with it.|みんなが納得すれば短い予告を作れるよ。
+>レン|That would mean a lot to her.|彼女、きっとすごく喜ぶよ。
+レンは自分のベッドへ戻り、チェンダが残した地図を手帳にはさんだ。新しい行き先を書き込んだ地図。だが今日はまだ、中庭の壁のあるこの町で過ごす。
 @kh-09|川の向こうの撮影者
-ヴァンナックは古い桟橋の写真を見せる。撮影者が遠くへ移ったと聞き、レイたちは会いに行く。レンは途中の市場で果物の名前を覚える。
->レン|What do you call this fruit?|この果物は何ていうんですか？
->店員|Here, try a piece.|ほら、一切れ食べてみて。
-撮影者は川辺の家で写真を大切にしまっていた。上映に使う一枚を自分で選び、みんなに自分の町の昔を語りたいと言う。
->撮影者|I'd like people to remember how it used to look.|昔はどんな場所だったか、覚えていてほしいんだ。
->スレイ・レイ|Then we'll give your picture a place of its own.|じゃあ、あなたの写真のための場面を作ります。
-帰り際、レンは写真の裏に書かれた次の旅の古い地名を読む。レイは上映が終わってから考えようと言った。
+ヴァンナックは古い桟橋の写真を示した。映っている建物について昔撮った人に話を聞く必要があるという。レイ、レン、彼の三人は川を渡り、プサー・ナット市場の近くで果物を買ってから訪ねる。
+>レン|Which of these fruits would you take as a small gift?|手土産にするなら、この中ではどれがいいですか？
+>店員|These are nice and ripe today.|今日はこれがよく熟れてるよ。
+撮影者は写真の束を居間の卓へ広げた。昔、店を移す前の桟橋の写真だが、人がどこに立っていたかは撮った本人も思い出せない。レイは無理に答えを求めず、写真を撮った場所で一番覚えていることを聞く。
+>スレイ・レイ|What do you remember most about that place?|あの場所で一番よく覚えていることは何ですか？
+>撮影者|The people who waited there every morning.|毎朝あそこで待っていた人たちだね。
+彼は上映に使ってもいい一枚を自分で選び、もう一枚は家族に残したいから映さないでほしいと伝えた。レンは裏書きを見たいと言いかけ、先に許可を聞く。
+>レン|May I look at what's written on the back?|裏に書いてあるものを見てもいいですか？
+>撮影者|Yes, but please don't photograph it.|見ていいよ。でも写真には撮らないでね。
+裏の地名はレンが行こうとしていたインドのある町の名前だった。若い頃の旅の話を聞くうちに、レンは写真より声を覚えておきたいと思った。
+>撮影者|Are you going there too?|君もそこへ行くのかい？
+>レン|Maybe. You've given me another reason to go.|たぶん。行きたい理由がまた一つできました。
+写真と使える範囲の控えをレイに渡す。帰りの川面には今の町が映っている。レンは地名だけを手帳に書いたのではなく、どんな人から聞いたかを忘れないように書き添えた。
 @kh-10|音のある中庭
-リライトは自社の上映以外に客を集めるのは難しいと告げる。夜渡りは反論する代わりに、町の人々が持ち寄った布や椅子を並べる。
+明日の公演に向けて、食堂と家主の仲間が色々な椅子を持ち寄った。小さな壁でもレイはスクリーンの位置を整え、作り手と一緒に音量を確かめた。レンは機材を見るだけでは役に立たず、椅子の脚を直す仕事を手伝った。
+>レン|Does this chair wobble a bit?|この椅子、少しぐらつく？
+>ヴァンナック|Yes. Can you fix it before anyone sits on it?|うん。誰かが座る前に直せる？
+門の外にリライトが来た。銀髪の一房と上着の反射線が一瞬光る。真鍮の頭の黒い鉛筆で案内に人数を書き込む彼女の声は、不思議と落ち着いている。
 >リライト|How many people do you think will actually come?|実際に何人来ると思う？
->スレイ・レイ|Enough to make it worth doing.|やる価値があるくらいには来ます。
-隣の家から音楽が聞こえる。食堂の店主が料理を用意し、旅人が上映案内を書き始める。会場は初めより小さいが、顔見知りが増えていく。
->レン|What time should we tell people to come?|みんなには何時に来てもらおう？
->ヴァンナック|After dinner. Bring a chair if you have one.|夕食のあと。椅子がある人は持ってきてもらおう。
-空が暗くなってきた。レンは自分の席を選ばず、入口でみんなを迎える。
+>スレイ・レイ|As many as we can welcome without disturbing our neighbors.|近所に迷惑をかけずに迎えられるだけ、来てくれたら。
+リライトは小さな上映では次の仕事の費用を集めきれないと指摘する。その心配には根拠があるので、レイは協賛を表示する場所も確保した。作った人の名前まで消す必要はない、と彼女はあらためて伝える。
+>スレイ・レイ|We can thank the sponsors without removing the credits.|作り手の名義を消さなくても、支援者には感謝できるはずです。
+>リライト|I'll be interested to see whether that works.|それでやっていけるか、見せてもらおうかな。
+レンは椅子を直し終え、店主と席の数を相談した。早めに食事を済ませた人が子どもを連れて寄ってくる。通路を塞がないよう、家主が立つ位置を決めてくれた。
+>レン|Where would you like the extra chairs?|余った椅子はどこに置けばいい？
+>家主|By the wall, please. We need to keep the doorway clear.|壁のそばにお願い。入口は空けておきたいんだ。
+灯りを落とすと中庭の色が消え、皆の顔だけが明るく見えた。レンは客が出入りできる場所に立ち、レイは映写機のそばでヴァンナックと頷き合った。
 @kh-11|スクリーンの明かり
-中庭に人が集まる。幕には、作った人たちが自分で選んだ名前が映る。リライトが姿を現すが、黙って客席の外に立った。
->スレイ・レイ|Thank you for coming. This film is ours to share.|来てくれてありがとう。この映画は私たちみんなで分かち合うものです。
->客|We know that street! That's our old shop!|あの通り知ってる！うちの昔の店だ！
-笑い声で映画の音が一瞬聞こえなくなる。レンは画面ばかり見ず、周囲の顔を見る。ヴァンナックが隣で涙を拭く。
->ヴァンナック|I never thought so many people would come.|こんなに大勢来るなんて思わなかった。
->レン|Look at them. They came for your story.|みんなを見て。君たちの物語を見に来たんだよ。
-上映後、客から次の映画が見たいと言われる。レイは約束をした。レンが旅立っても、彼女たちの仕事は続く。
+客席に家族や仕事帰りの人が座り、食堂の店主も後ろから覗く。レイは撮影された人にも確認して作った版を上映する。画面に町の市場が映り、客が自分の古い店を指さした。
+>スレイ・レイ|Thank you for making room for our film tonight.|今夜、私たちの映画のために場所を作ってくれてありがとう。
+>客|Look! That's where we used to sell fruit.|見て！ 昔あそこで果物を売ってたんだよ。
+映画が進むと古い桟橋の写真が現れ、撮影者が客席からその場所を説明する。レイは写真の前後を止めない。本人の話を聞く時間も含めて上映会なのだ。ヴァンナックは幼い子が写真を不思議そうに見るのを見守った。
+>子ども|Was the river really that wide back then?|昔、本当に川はあんなに広かったの？
+>撮影者|That's how it looked from where I was standing.|私の立っていた場所からはそう見えたんだよ。
+エンドクレジットには作り手が自分で選んだ名前が流れる。支援者への謝意も別の画面にある。リライトは門の外にいたが、鉛筆を胸元へしまい、小さな拍手を送った。
+>ヴァンナック|I never thought a little courtyard could feel this big.|こんな小さな中庭がこんなに広く感じるとは思わなかった。
+>レン|Every seat is full of someone you know now.|今はどの席にも君の知ってる人がいるね。
+終映後、レイは次回の仕事の連絡先を渡し、短い予告を受け取る人の希望を聞く。家主と一緒に椅子を戻してから、店主の用意した料理を囲んだ。
+>スレイ・レイ|Would you come again if we made another film?|また映画を作ったら見に来てくれる？
+>客|Tell us when it's ready. We'll be waiting.|できたら教えて。楽しみにしてるよ。
+レンはレイの許可を得た短い案内をチェンダに送った。返信は「みんなにおめでとうって伝えて」。その言葉を食卓の仲間に読み上げると、レイは彼を促して皆の写真を撮ることにした。
 @kh-12|また食べに来るから|kh01
-出発前の夜、食堂の家族がいつもとは違う一品を用意してくれる。重い石の道具を贈り物として勧められたレンは、荷物に入らないことを説明する。
->店主|We wanted you to take this with you.|これを持って行ってほしかったの。
->レン|That means a lot to me. I'm afraid it's too heavy for my bag.|本当にうれしい。でも僕のかばんには重すぎるみたい。
->店主|Then leave it here until you come back.|なら次に来るまで、ここに置いておこう。
-レイから完成した上映の短い案内が届く。チェンダにも送ったという。レンは家族と写真を撮り、明日の道を教わる。
->レン|I hope I can come back and see you all again.|また帰ってきて、みんなに会えたらいいな。
->スレイ・レイ|Don't just hope. Tell us when you're coming.|願うだけじゃなくて。来るときは連絡して。
-翌朝、川を離れる。バッグの重さは変わらない。だけど持って帰るものの数え方は、少し変わった。
+出発前の夜、家族が食堂でいつもとは少し違う料理を用意してくれた。店主が愛用していた石のすり鉢を贈り物に差し出す。レンはザックの底がずいぶん重くなっていることを説明した。
+>店主|We wanted you to have something from our kitchen.|うちの台所から何か持って行ってほしかったの。
+>レン|That means a lot to me. I'm afraid my bag couldn't carry it.|本当にうれしい。でも僕のかばんじゃ運べなさそうです。
+家族は笑って、鉢ならまた来た時に使えばいいと提案する。レンは代わりに料理を習いたいと言った。すり鉢を離れた場所から持ち帰るより、使っている人の手元が見たいのだ。
+>レン|Could you teach me how you use it instead?|代わりに使い方を教えてもらえますか？
+>店主|Certainly. I'll show you after we've eaten.|もちろん。食べ終わったら見せてあげる。
+レイがヴァンナックと次の仕事の話をしに来る。上映で知り合った人から、別の小さな映像を作りたいと頼まれたという。レンはチェンダにも彼女の知らせを伝えるよう頼んだ。
+>スレイ・レイ|You don't have to stay for every film, you know.|全部の映画にあなたが付き合わなくてもいいんだよ。
+>レン|I know. I just want to hear how the next one turns out.|分かってる。次の作品がどうなるか聞きたいだけ。
+家族と写真を撮った後、レンは川辺に出て自分の録音機を手に取る。町の人が写らない場所で、許可を得て水音を短く録った。手帳のインドの地名の隣に、録音した場所も書く。
+>レン|I'll let you know when I've found my way there.|向こうへ着いたら、連絡するね。
+>スレイ・レイ|And don't forget to tell us what it sounds like.|どんな音がしたかも忘れずに教えてね。
+翌朝、食堂の窓から家族が手を振る。重い石の鉢は持っていない。けれど今日になっても食べたものの香りを覚えている。旅は、自分の持ち物を増やすことだけではなかった。

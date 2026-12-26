@@ -36,7 +36,10 @@
     "title": "hgrobinson, Going East to meet the West: 3-9 November 2016, Chiang Mai to Bangkok",
     "url": "https://henryrobinsonblog.wordpress.com/2022/03/26/going-east-to-meet-the-west-3-10-november-2016-chiang-mai-to-bangkok/",
     "reported": "チェンマイの予約に行き違いがあり、宿主が別の宿へ案内。翌朝、元の宿に戻り迎え入れられたとの本人の記録。",
-    "adapted": "レンの移動経路、架空の宿、人物、台詞を再構成。"
+    "adapted": "レンの移動経路、架空の宿、人物、台詞を再構成。",
+    "related": [
+      "th03"
+    ]
   },
   "kh01": {
     "title": "Andrew Rantell, The Kingdom of Cambodia - Phnom Penh - Battambang",
@@ -48,13 +51,20 @@
     "title": "Suzanne Harvey, One dusty backpack: Two days in Battambang",
     "url": "https://www.sudbury.com/local-news/one-dusty-backpack-two-days-in-battambang-and-a-lesson-on-the-khmer-rouge-1468320",
     "reported": "トゥクトゥクのタイヤを交換する間、本人と運転手が互いの言語の語彙を教え合った記録。",
-    "adapted": "レン・チェンダ・運転手と出来事の細部は創作。"
+    "adapted": "レン・チェンダ・運転手と出来事の細部は創作。",
+    "related": [
+      "kh05"
+    ]
   },
   "mx01": {
     "title": "Nomadic Matt, Oaxaca: An Even Bigger Love Story",
     "url": "https://www.nomadicmatt.com/travel-blogs/oaxaca/",
     "reported": "食べ物と、人々の親切、繰り返し通う店から町に親しみ、戻りたいと感じた本人の記録。",
-    "adapted": "架空の市場の店、料理の注文、レンとリナの恋愛・台詞は創作。原話に恋愛を帰属させない。"
+    "adapted": "架空の市場の店、料理の注文、レンとリナの恋愛・台詞は創作。原話に恋愛を帰属させない。",
+    "related": [
+      "mx03",
+      "mx05"
+    ]
   },
   "mx02": {
     "title": "Lesley Tellez, Making mole and touring the Etla market",
@@ -625,5 +635,64 @@
     "url": "https://www.literallytheworld.com/spain-blog/2019/7/4/barcelona-el-born",
     "reported": "職人の店や食堂があるエル・ボルンを歩き、道に迷っては発見した本人の旅の記録。",
     "adapted": "レンとマルタの実際の行動や工房、帰国後の出来事は創作。"
+  },
+  "th02": {
+    "title": "Tourism Authority of Thailand, Pak Khlong Talat Night Market",
+    "url": "https://www.tourismthailand.org/attraction/pak-khlong-talat-night-market",
+    "reported": "チャオプラヤー川沿いからチャクラペット通りに広がる花市場の由来・立地を紹介。",
+    "adapted": "朝夕の花売り、食卓、ノックと荷の問題は創作。",
+    "kind": "context"
+  },
+  "th03": {
+    "title": "Tourism Authority of Thailand, Warorot Market",
+    "url": "https://www.tourismthailand.org/attraction/warorot-market",
+    "reported": "チェンマイの市場で地元のソーセージ、緑の唐辛子ペースト、加工果物などを扱うことを紹介。",
+    "adapted": "市場でレンが旅人と食べる場面は創作。",
+    "kind": "context"
+  },
+  "kh03": {
+    "title": "APSARA National Authority, Angkor Wat",
+    "url": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/",
+    "reported": "12世紀前半の寺院の歴史・見学案内、宗教的な場であることを確認。",
+    "adapted": "レンが見学して上映へ向かう一連の場面は創作。",
+    "kind": "context"
+  },
+  "kh04": {
+    "title": "Phare Ponleu Selpak, Visual and Applied Arts School",
+    "url": "https://phareps.org/visual-applied-arts-school/",
+    "reported": "バッタンバンでの絵画・デザイン・アニメーション制作の教育活動を紹介。",
+    "adapted": "スレイ・レイ、ヴァンナック、上映会とスポンサーは架空。実在団体・教育機関との関係を示さない。",
+    "kind": "context"
+  },
+  "kh05": {
+    "title": "UNESCO, Cultural practices and expressions linked to Krama",
+    "url": "https://ich.unesco.org/en/RL/krama-traditional-weaving-in-cambodia-02115",
+    "reported": "クメールの生活に根ざす綿・絹の格子状の伝統織物と用途。2024年登録。",
+    "adapted": "運転手の布、チェンダの会話は創作。劇中で登録年や現行制度に言及しない。",
+    "kind": "context"
+  },
+  "mx03": {
+    "title": "UNESCO World Heritage Centre, Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+    "url": "https://whc.unesco.org/en/list/415",
+    "reported": "オアハカ中心街の格子状の都市計画、谷と山に囲まれた地理、歴史的建造物。",
+    "adapted": "二人の待ち合わせ、宿、恋愛、交通・飲食店は創作。",
+    "kind": "context",
+    "related": [
+      "mx04"
+    ]
+  },
+  "mx04": {
+    "title": "Museo Textil de Oaxaca, Museo",
+    "url": "https://museotextildeoaxaca.org/museo/",
+    "reported": "歴史的な建物と織物の研究、手仕事と現代デザインの交流、展示・教育活動。",
+    "adapted": "レンの訪問、係員の撮影可否とスケッチは創作。実際の展示・撮影規則は断定しない。",
+    "kind": "context"
+  },
+  "mx05": {
+    "title": "Secretaría de Agricultura y Desarrollo Rural, Los sabores de México presentes en una Tlayuda",
+    "url": "https://www.gob.mx/agricultura/articulos/los-sabores-de-mexico-presentes-en-una-tlayuda",
+    "reported": "大きなトウモロコシのトルティーヤに具をのせる料理、ベニート・フアレス市場の紹介。",
+    "adapted": "ルペの屋台、注文と会話、恋愛・配送事件は創作。",
+    "kind": "context"
   }
 }

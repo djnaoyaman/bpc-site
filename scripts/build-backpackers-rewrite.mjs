@@ -7,6 +7,8 @@ const base=path.resolve(new URL('../',import.meta.url).pathname);
 const dir=path.join(base,'editorial/rewrite');
 const sourceNotes=JSON.parse(fs.readFileSync(path.join(dir,'sources.json'),'utf8'));
 const releaseManifest=JSON.parse(fs.readFileSync(path.join(dir,'release-manifest.json'),'utf8'));
+const proofManifest=JSON.parse(fs.readFileSync(path.join(dir,'media-proofs.json'),'utf8'));
+if(proofManifest.schema!==1||!proofManifest.episodes||Array.isArray(proofManifest.episodes))throw Error('Invalid proof manifest');
 if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseManifest.episodes))throw Error('Invalid release manifest');
 const rows=new Map();
 for(const [id,s] of Object.entries(sourceNotes)){if(!s.title||!/^https:\/\//.test(s.url)||!s.reported||!s.adapted||(s.kind&&s.kind!=='context'))throw Error('Invalid source '+id);if(s.related&&(!Array.isArray(s.related)||s.related.some(k=>k===id||!sourceNotes[k])))throw Error('Invalid related source '+id);}
@@ -40,11 +42,27 @@ const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
  if(row.status==='script'){
-  const early=new Set(['th','kh','mx']).has(e.countryId);
-  if(row.scenes.length<(early?3:4)||row.scenes.reduce((n,s)=>n+s.lines.length,0)<(early?4:6))throw Error('Script insufficient '+e.id);
+  const deepened=new Set(['th','kh','mx']).has(e.countryId);
+  if(row.scenes.length<(deepened?5:4)||row.scenes.reduce((n,s)=>n+s.lines.length,0)<(deepened?8:6))throw Error('Script insufficient '+e.id);
  }
  if(row.scenes.some(s=>s.text.length<10))throw Error('Short scene '+e.id);
  const scriptSha256=createHash('sha256').update(JSON.stringify({id:row.id,title:row.title,scenes:row.scenes})).digest('hex');
+ // Provisional illustration proof is intentionally independent of completed media.
+ const proof=proofManifest.episodes[e.id];
+ let artProof;
+ if(proof){
+  if(proof.verified!==false||!/^rewrite\/versions\/[a-z0-9-]+\/page\.webp$/.test(proof.path)||
+   !/^[a-f0-9]{64}$/.test(proof.sha256)||!Array.isArray(proof.scenes)||proof.columns!==2||proof.rows!==4)
+   throw Error('Invalid art proof '+e.id);
+  if(createHash('sha256').update(fs.readFileSync(path.join(base,proof.path))).digest('hex')!==proof.sha256)
+   throw Error('Proof asset checksum '+e.id);
+  if(proof.scriptSha256===scriptSha256){
+   if(proof.scenes.length!==row.scenes.length||proof.scenes.flat().length!==proof.columns*proof.rows||
+    proof.scenes.flat().some((p,i)=>p.panel!==i+1||typeof p.alt!=='string'||!p.alt.trim()))
+    throw Error('Proof scene mapping '+e.id);
+   artProof={path:proof.path.slice('rewrite/'.length),columns:proof.columns,rows:proof.rows,scenes:proof.scenes};
+  }
+ }
  const release=releaseManifest.episodes[e.id];
  // A manifest entry refers to a specific new script revision, not the legacy comic.
  // Only explicitly verified, versioned assets earn a count; stale approvals fail the build.
@@ -61,10 +79,11 @@ const clean=targets.map(e=>{
   const published=release.published===true;
   if(published&&(!manga||!audio||!release.publicCheckedAt||!/^[a-f0-9]{40}$/.test(release.publicCommit||'')||!release.publicUrl||
    release.publicUrl!=='https://djnaoyaman.github.io/bpc-site/rewrite/#'+e.id))throw Error('Incomplete public review '+e.id);
-  return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,media:{manga,audio,published}};
+  return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,...(artProof?{artProof}:{}),media:{manga,audio,published}};
  }
- return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,media:{manga:false,audio:false,published:false}};
+ return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title,scriptSha256,...(artProof?{artProof}:{}),media:{manga:false,audio:false,published:false}};
 });
+for(const id of Object.keys(proofManifest.episodes))if(!clean.some(e=>e.id===id))throw Error('Unknown proof ID '+id);
 for(const id of Object.keys(releaseManifest.episodes))if(!clean.some(e=>e.id===id))throw Error('Unknown release ID '+id);
 const arcs=countries.filter(c=>clean.some(e=>e.countryId===c.id)).map(c=>({id:c.id,name:c.name,chapter:c.chapter}));
 const result={arcs,episodes:clean,sources:sourceNotes};

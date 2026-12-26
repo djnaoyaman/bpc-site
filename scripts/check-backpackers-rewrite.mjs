@@ -15,7 +15,7 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const firstRelease=new Set(['th','kh','mx']);
+const deepened=new Set(['th','kh','mx']);
 let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
  assert.equal(e.status,'script',e.id);
@@ -33,7 +33,7 @@ for(const e of data.episodes){
   for(const l of s.lines){assert.ok(l.speaker.trim() && /[A-Za-z]/.test(l.en) && /[ぁ-んァ-ヶ一-龯]/.test(l.ja),e.id);n++}
  }
  if(e.status==='outline')assert.equal(n,0,e.id);
- else {assert.ok(n>=4,e.id);if(!firstRelease.has(e.countryId))assert.ok(n>=6 && e.scenes.length>=4,e.id);}
+ else assert.ok(n>=(deepened.has(e.countryId)?8:6)&&e.scenes.length>=(deepened.has(e.countryId)?5:4),e.id);
  lines+=n;
  if(process.argv[2]){
   const html=fs.readFileSync(path.join(process.argv[2],'journeys',e.countryId,e.id,'index.html'),'utf8');
@@ -71,6 +71,9 @@ for(const [id,name,details] of [
  ['au-02','二針',['赤茶','白い両袖口','針の印']],
  ['tw-03','表紙屋',['真珠色','濃い藍','光沢紙']],
  ['sg-01','スプール',['葡萄色','青い欠け輪','琥珀色','灰色の客']],
+ ['th-02','ウェイク',['左身頃','暗朱','白い右袖口']],
+ ['kh-04','リライト',['墨色','反射線','銀髪の一房','真鍮','黒い四角鉛筆']],
+ ['mx-05','ドリフト',['青灰色','フラップ','黄褐色','鍵の輪']],
  ['uz-03','無地屋',['象牙色','黒い手袋','空の木枠']],
  ['neva-02','空席卿',['黒い長上着','葡萄色','木の椅子']],
  ['oman-03','白帆侯',['生成り','袖','真鍮色']]
@@ -79,6 +82,19 @@ for(const [id,name,details] of [
  assert.equal(e.status,'script',id);
  assert.ok(e.scenes.some(s=>(s.text.includes(name)||s.lines.some(l=>l.speaker===name||l.ja.includes(name)))&&details.every(d=>s.text.includes(d))),id);
  assert.ok(guide.includes(id)&&guide.includes(name),id);
+}
+const proofRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/media-proofs.json',import.meta.url),'utf8'));
+for(const [id,proof] of Object.entries(proofRecord.episodes)){
+ const ep=data.episodes.find(e=>e.id===id);
+ assert.ok(ep&&proof.verified===false,id);
+ const asset=fs.readFileSync(new URL('../'+proof.path,import.meta.url));
+ assert.equal(createHash('sha256').update(asset).digest('hex'),proof.sha256,id);
+ for(const archived of proof.archive||[]){assert.equal(archived.verified,false,id);assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+archived.path,import.meta.url))).digest('hex'),archived.sha256,id);}
+ if(proof.scriptSha256===ep.scriptSha256){
+  assert.equal(ep.artProof.path,proof.path.slice('rewrite/'.length),id);
+  assert.equal(ep.artProof.scenes.length,ep.scenes.length,id);
+  assert.deepEqual(ep.artProof.scenes.flat().map(p=>p.panel),Array.from({length:8},(_,i)=>i+1),id);
+ }else assert.equal(ep.artProof,undefined,id);
 }
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);

@@ -1,0 +1,145 @@
+@pe-01|高い街に着いた日
+クスコに到着して荷物を背負うと、いつもより少し歩くだけで息が切れた。宿まで急がず、イネスに着いたと知らせる。メキシコで別れて以来の彼女は、予定表を見て笑った。
+>イネス|You don't have to see the whole city on your first day.|初日に街全部を見なくていいんだよ。
+>レン|I know. My legs seem to agree with you.|分かってる。僕の脚もそう思ってるみたいだ。
+宿で荷物をほどき、二人は近くの店で温かい飲み物を取る。石の壁の上に白い壁が続き、道は緩い坂に見えても思ったより長い。レンは体の調子を見ながら街を歩く時間を少しだけ取った。
+>レン|How long have you been here?|ここに来てからどれくらい？
+>イネス|A few days. Long enough to have a favorite bakery.|数日。お気に入りのパン屋ができるくらいにはね。
+リナの仕事が一区切りつき、ペルーに来られそうだという連絡があった。会いたい気持ちで一日の予定を埋めかけたが、イネスは自分の旅もあるから焦らなくていいと言う。
+>レン|She might be able to join us soon.|もうすぐ彼女も合流できるかもしれない。
+>イネス|Great. In the meantime, there's bread to eat.|いいね。その間は食べるパンがあるよ。
+レンは宿の台所に戻って洗濯物を取り込んだ。ネパールでパサンが言っていた、山の前で自分の速さを忘れないという言葉を思い出す。明日はイネスが町の道を案内してくれる。
+@pe-02|坂の案内人|pe05
+翌朝、イネスが石畳の角でレンを待っていた。高い壁の間を通り、サン・ブラスの方へ歩く。曲がった道の先で、広場の屋根と周囲の山々が見えた。
+>レン|Which way did we come up?|僕たち、どっちから上って来たっけ？
+>イネス|The way that made you complain the most.|君が一番文句を言ってた道。
+二人は笑って低い塀の近くで休む。カメラの三脚を持ったエレナが近寄り、イネスに共同上映の相談をする。町の暮らしを撮った短い映画を自分たちの小さな会場で上映したいという。
+>エレナ|We're looking for someone who can check a projector.|映写機を見てくれる人を探してるの。
+>レン|I can take a look at it. What seems to be wrong?|見てみるよ。どんな調子なの？
+エレナは機材がまだ仕事先の倉庫にあると説明した。映像の中に人が選んだ声をそのまま残して上映したい。レンはバッタンバンの劇場の話をすると、彼女は目を輝かせた。
+>エレナ|Could you come by tomorrow after lunch?|明日の昼食のあと来てくれる？
+>レン|Sure. Let's sort out a time that works for you.|もちろん。都合のいい時間を決めよう。
+エレナは仕事へ戻った。イネスは坂の先にまだ見えていない場所があるとレンをからかう。レンはさっきまでの予定を変え、町を下りる前に二人でパン屋へ行くことにした。
+@pe-03|知らない味と顔|pe03
+サン・ペドロ市場の通路。イネスは今日は食材を買うと決めていた。レンが芋の大きさの違いを尋ねると、店主が料理ごとの好みを身振りで教えてくれた。
+>レン|Which of these would you use in a soup?|スープに使うならこのうちどれですか？
+>店主|That bag. Those are good for cooking together with vegetables.|その袋よ。野菜と一緒に煮るのにいい。
+背中からレンの名を呼ぶ声がする。振り返るとリナが手を振っていた。市場で会う約束だったのに、彼は今買った芋の袋を落としかけた。二人が抱き合う間、イネスは袋を受け取ってくれる。
+>リナ|You look different from the last time I saw you.|前に会ったときと、なんだか違う顔してるね。
+>レン|That's because I've been eating my way across the world.|世界中で食べてばかりいるからだよ。
+リナがレンのリュックについた新しい布の繕いを見つける。彼がナムチェの宿で慌てて直したところだ。リナは彼が旅先で人の話を聞いた証拠が荷物のそこらじゅうにあると言った。レンは二人で持った市場の袋を眺め、今日は自分の分も彼女に持ってもらっていると初めて気づいた。
+>リナ|You always bring something back from the people you meet.|君って、会った人たちからいつも何か持ち帰るね。
+>レン|And sometimes I make you carry it.|それを時々、君に持たせてるしね。
+三人で果物のジュースを分け、夕飯を作る約束をした。イネスが場所を知らせてくれたエレナの職場へ向かう。そこでは深い緑の上着を着たカストディアンが先に待っていた。首元から胸までの縫い目に沿って、小さな銀色の鍵が横一列に留まっている。
+>カストディアン|She's not available at the moment.|今、彼女は会えません。
+>イネス|We made an appointment with her. Could you let her know we're here?|本人と約束してるの。来たことを伝えてもらえますか？
+彼は受け入れたはずの客の名を確かめようともしない。リナはエレナへ直接メッセージを送る。レンは芋が入った袋をリナへ渡して、夕食を遅らせないように先に宿へ戻ってもらった。
+@pe-04|扉の前で助けを呼ぶ
+エレナからの短い返事には、自分は敷地の事務所にいるが、映画の機材を運ぶ車が使えなくなったとあった。カストディアンは会社の責任で管理すると言い、本人の希望を聞こうとしない。
+>レン|Is she free to come out and talk to us?|彼女はここへ出てきて僕たちと話せるんですか？
+>カストディアン|She has everything she needs here.|必要なものはここに全部あります。
+イネスは先にエレナ本人へ電話をかけ、外へ出て話したい気持ちを確かめる。レンが車庫の方に目をやると、管理人が門を閉め始めた。夜渡りは通路に残った人に車から距離を取ってもらう。
+>夜渡り|Let's move away from the gate. Can you call the person in charge?|門のところから離れよう。責任者に連絡できる？
+>イネス|I'm talking to Elena now. She's coming to the main office.|今エレナと話してる。表の事務所へ向かってるよ。
+車庫に残っていた助手が書類を探そうと慌てて入口へ向かう。別の車が動き出しそうになったのでイネスが声を掛け、夜渡りが助手の行く先を確認して安全な事務所へ案内する。助手はエレナの私物の小箱の所在を知っていた。
+>夜渡り|Are you looking for something in the office?|事務所で何か探してるの？
+>助手|Elena's own equipment. I can tell her where it is.|エレナの私物の機材です。彼女に場所を伝えられます。
+カストディアンは鍵を握ったまま、上映をやめれば安全だと主張する。別の担当者が到着し、エレナが自分で話せる場所を提供する。レンは彼女の選んだ場所へ同行するだけにした。
+>エレナ|I want to leave for my friend's house, not the company flat.|社宅じゃなくて友達の家へ行きたい。
+>イネス|Okay. We'll meet you there if that's what you want.|分かった。あなたがそうしたければ、そこで会おう。
+エレナは機材の持ち出しの条件を別途確認する必要があるが、宿泊先は自分で選ぶ。レンとイネスは別会場の候補を探し始めた。リナが電話で夕食は取ってあると教えてくれた。
+@pe-05|守る人、閉じる人
+翌日、広場の端のカフェでエレナが上映の予定を見直している。レンが昨日の言葉を思い出す。カストディアンは本当に彼女の無事を願っているかもしれない。だが彼女の仕事をやめさせる権利にはならない。
+>エレナ|He keeps saying it's for my own good.|私のためだって、ずっと言うの。
+>イネス|What would actually help you right now?|今、本当に助けになることは何？
+エレナは上映の手伝いを頼んでいた別の友達と話し、必要な映像の予備を確保する。機材については契約を確認し、借りられないものは別の人から借りたいという。レンは映写機の接続を調べることにした。
+>レン|If we can't use that projector, I'll check another one.|あの映写機が使えなければ、別のものを調べるよ。
+>エレナ|I'd rather miss a screening than lose the right to make my own films.|自分で映画を作る自由を失うくらいなら、上映を一回逃す方がいいわ。
+会社の担当者に上映用の私物と会社の機材を区分した書面を求める。カストディアンの深緑の上着の胸元には鍵が光る。彼は小さく息を吐いて席に戻る。エレナは先に必要な連絡を終えた。
+>カストディアン|I can't promise you'll have the equipment by then.|その時までに機材が用意できるとは約束できない。
+>エレナ|Then I'll make another plan.|だったら、私は別の計画を立てるわ。
+イネスがその場を出ると、レンの腕を軽く叩く。エレナは二人の手を借りたいが、それ以上のことは今は求めていなかった。三人は残りの時間に市場へ戻った。
+@pe-06|芋を切る二人
+宿の共用台所。リナは市場で買った芋を洗い、レンは冷蔵庫の奥で先客の調味料を間違えて使いかけた。リナが笑って自分たちの袋を渡す。
+>リナ|That's not ours. Ours is the small jar by the sink.|それ、うちのじゃない。うちのは流しのそばの小瓶よ。
+>レン|Good thing you're here. I'd have made someone a very expensive soup.|君がいてよかった。誰かの高いスープを作るところだった。
+二人で野菜を切る。リナは帰ったら映像の仕事でしばらく一つの場所にいるという。レンは東京の工房で朝七時にシャッターを開ける日の話をした。彼女はそんな早起きが得意なのかと尋ねる。
+>レン|Only when I've got a train to catch.|乗る列車があるときだけだね。
+>リナ|Then take a train to work every morning.|じゃあ毎朝、電車で仕事へ行けばいい。
+まだ具の浮いている鍋を混ぜながら、レンは帰国後にも会ってみたいと考える。リナは仕事が忙しくなると、旅先ほど頻繁に話せないと伝えた。
+>レン|Would you mind if I called you sometimes when we're both back home?|お互い帰国したあとも、時々電話していい？
+>リナ|I'd like that. Just don't expect me to answer every time.|うれしいわ。ただ毎回出られるとは思わないでね。
+鍋の火を止め、二人は窓を開けて湯気を逃がす。リナはレンの手に残った修理の傷を見て、仕事で無理をしすぎていないかと訊く。レンも彼女が撮影の重い荷を自分で抱えていたことを覚えている。明日は二人とも荷物を軽くして歩こう、と話が決まった。
+>リナ|Let's go somewhere without carrying all our gear tomorrow.|明日は機材を全部抱えずに、どこかへ行こうよ。
+>レン|Just our coats and enough money for lunch?|上着と昼食代くらいで？
+>リナ|Exactly. We deserve one afternoon off.|その通り。午後くらい休んだっていいでしょう。
+イネスがパンを持って入ってきた。二人で煮たスープを三人分の皿へ注ぐ。レンは味を見て塩を足した。この旅が終わったあとの彼女を、初めてはっきり想像した夜だった。
+@pe-07|同じ道、違う目的|pe04
+聖なる谷へ向かう朝、レンとリナはイネスに誘われて車に乗る。クスコの街並みを離れると谷を流れる川が見える。イネスは仕事で途中から別行動にすることを先に話していた。
+>イネス|I'll get out at the next stop. You two enjoy the rest of the day.|次の停車場所で降りるね。二人は残りの一日楽しんで。
+>レン|Thanks for showing us this much.|ここまで案内してくれてありがとう。
+レンとリナは集落の歩ける道を散歩し、小さな食堂に入る。リナは次に撮りたい風景を話す。レンはずっと一緒にいられるような旅がしたいと思っていたが、彼女には自分が仕事に戻る時間がある。
+>レン|When do you need to be back in town?|いつ町へ戻る必要がある？
+>リナ|Before dinner. I have some editing to do.|夕食前にはね。編集するものがあるの。
+エレナが別会場の予約をできる見通しだと連絡してくる。必要なことが少しずつ揃っている。レンは手伝う時間と彼女の予定を聞いて、二人の時間を別に確保する。
+>リナ|Let's stop at that bakery before we leave.|帰る前にあのパン屋に寄ろうよ。
+>レン|Absolutely. The film can wait until tomorrow.|もちろん。映画の方は明日まで待てるね。
+夕方、宿の前でリナは自分の作業部屋へ戻る。レンも夜になってからイネスの友人の上映会場を訪ねるつもりだ。同じ車で一日過ごしたというだけで、別々の仕事へ戻るのが少し寂しくなった。
+@pe-08|旅のあとも
+夕方のクスコ。雲が切れて壁の一部に光が落ちる。小さな店でリナと向かい合ったレンは、彼女に一度言いかけたことを覚えていた。湯気が消える前に口にする。
+>レン|I'd like to see you when we're not on a trip, too.|旅をしていないときにも、君と会いたいんだ。
+>リナ|I think I'd like that, too.|私もそうしたいと思う。
+レンはうれしくて次の休みをすべて彼女の町へ向けそうになる。リナは笑って日程をまだ決めすぎないでほしいと言う。二人で忙しい時期を話し合って、会えなかった日は別の時間を考えることにする。
+>リナ|Let's not plan every weekend before we know what our lives will be like.|お互いの生活がどうなるか分からないうちに、週末を全部決めるのはやめようね。
+>レン|Fair enough. I can be a little ahead of myself.|そうだね。僕はちょっと先走るところがある。
+店員が飲み物を運ぶ。イネスが勧めたパンを一つ買い、二人で分けた。リナはレンと初めて会った旅先の宿のことをよく覚えていたが、レンが最初に飲んだものは間違えて覚えていた。
+>リナ|Wasn't it coffee?|コーヒーじゃなかったっけ？
+>レン|Tea. But I'll forgive you.|お茶だよ。でも許してあげる。
+二人は帰り道を少し遠回りした。レンは約束が一つ増えたことより、次はどんな約束でも二人で決められると感じたことがうれしかった。
+@pe-09|足止めの一泊|pe02
+上映の後にラパスへ向かう予定だったレンは、予約していた移動便が変更になったという知らせを受ける。イネスに聞くと、エレナの機材を確認する時間がまだ残っている。レンはまず窓口で振替の条件を尋ねた。
+>レン|Can you tell me what my options are?|どんな選択肢があるか教えてもらえますか？
+>係員|We'll let you know as soon as we have another confirmed departure.|次の出発便が確定したらお知らせします。
+同じ知らせを受けた旅人が窓口の前で途方に暮れている。レンもよく知っている表情だ。二人で宿へ戻り、別の旅人のために連絡先を交換することになった。
+>旅人|Are you staying another night as well?|あなたももう一泊するんですか？
+>レン|Looks like it. Want to join us for dinner?|そうみたいです。一緒に夕食でもどう？
+宿でスープを分けるあいだに、その旅人は次の街への行き方を調べていた。レンは彼の確認した情報と自分の予約の条件が違うことを知り、それぞれ翌朝もう一度問い合わせることにする。
+>旅人|At least we didn't have to wait alone.|少なくとも一人で待たずに済んだね。
+>レン|That's a good enough reason to enjoy tonight.|今夜を楽しむには十分な理由だね。
+空いた時間にエレナから上映機材の相談が来た。レンは翌日の出発が決まるまでは会場に顔を出せると伝えた。旅先での予定変更は、誰かのための時間が生まれることでもある。
+@pe-10|文字の温度
+エレナの上映に間に合うよう荷物をまとめるうち、リナからの返信が遅れている。レンは前夜から待っていた約束について短い文を打ちかけた。画面を見直すと自分の不安を相手の責任のように書いていた。
+>レン|Can we talk for a few minutes later?|あとで少し話せる？
+>リナ|Yes. Sorry, I've been editing all morning.|うん。ごめんね、朝からずっと編集してた。
+少しあとで電話をする。レンは今まで友達に助けられた日と同じように、今日は自分が寂しくなっていただけだと伝える。リナは仕事の集中が途切れてしまうので、すぐに返信できない日があると説明する。
+>レン|I missed you and then I nearly took it out on you. I'm sorry.|君に会いたくて、それを君にぶつけそうになった。ごめん。
+>リナ|Thanks for telling me. Let's make a time to talk instead.|言ってくれてありがとう。代わりに話す時間を決めよう。
+彼女は今日は別の仕事があるから上映に行けないかもしれない。レンは自分も機材の件で時間が分からないと話した。二人は翌日の予定が分かってから、短い電話の時間を確保することに決める。
+>リナ|Have fun at the screening if you can make it.|上映に間に合ったら、楽しんできてね。
+>レン|I will. I'll tell you about it.|うん。どんなだったか話すよ。
+電話を終えるとイネスから新しい会場の地図が届く。レンはスマートフォンをポケットに入れて鍵をかける。今度は一言だけの文章ではなく、相手の声を聞いて出掛けられた。
+@pe-11|自分の扉を開く
+エレナは自分が借りた小さな会場に立つ。別の仲間から借りた映写機はレンの点検を終え、後ろにはイネスと近所の友人が椅子を並べた。入口からカストディアンが現れ、関係者以外の入場を止めたいと言い出す。
+>カストディアン|I can't be responsible for what happens in here.|ここで何が起きても私は責任を取れない。
+>エレナ|You're not in charge of this screening. I am.|この上映の責任者はあなたじゃない。私よ。
+男が入口の案内板を動かそうとして、並んでいた客が立ち止まる。夜渡りが倒れそうな板を受け止め、イネスは会場の管理者を呼ぶ。相手に客のない場所で話してほしいと伝えた。
+>夜渡り|Could we keep this entrance clear, please?|この出入口は空けてもらえますか？
+>会場管理者|If you have a concern, come and speak with me outside.|何か問題があれば、外で私と話してください。
+試写の途中で一度だけ映像が黒くなった。レンが思わず立ち上がると、エレナが手で合図し、黒い画面のまま客にある店の音を聞いてほしいと話す。映像の故障ではなく彼女自身の演出だった。レンはあわてて座り直した。
+>エレナ|Listen first. You'll see the shop in a moment.|先に音を聞いてください。もうすぐ店が映ります。
+>イネス|Not everything needs fixing, Ren.|何でも修理が必要なわけじゃないよ、レン。
+エレナが客席の前に立つ。自分が撮影した映画で、映像に登場する人たちと話し合って見せる版を決めたと説明した。スクリーンが灯る。街の手仕事と声が映るあいだ、レンは椅子に腰を下ろした。
+>エレナ|Thank you for coming. I hope you see something you haven't noticed before.|来てくれてありがとう。今まで気づかなかった何かを見つけてもらえたらうれしいです。
+>イネス|She finally gets to introduce her own work.|やっと自分の作品を自分で紹介できたね。
+拍手のあと、エレナは自分の手で機材を片づけ始める。彼女は客からもらった感想の紙をバッグにしまう。レンはリナに終わったことを知らせ、今夜の夕食はみんなと取ると伝えた。
+@pe-12|次の約束は遠く
+翌朝、振替便の出発時間が決まる。レンはイネスのパン屋に寄ってから空港へ向かう。エレナも見送りに来てくれた。二人は彼女の映画を上映した部屋の前で記念の写真を撮ってもらう。
+>エレナ|I'll send you the link when the film is ready to share.|公開できるようになったら映画のリンクを送るね。
+>レン|I'd love to see it again, from a seat in the middle this time.|また見たいな。今度は真ん中の席で。
+イネスは自分はしばらくこの町に残ると話した。レンが二度目の別れで、次は会える日が分からないと口にすると、彼女は会いたい時に連絡すればいいと答える。
+>イネス|We found each other in Mexico and Peru. We'll manage again.|メキシコでもペルーでも会えたんだから。また何とかなるわ。
+>レン|Just don't make me climb another hill to meet you.|次は会うために坂を登らせないでね。
+空港へ向かう前にリナの声を聞く。彼女は仕事を終えてから帰国する予定だ。二人は日本に帰る日が違うことも意識しながら、都合の合うときにまた話すことを約束する。
+>リナ|Let me know when you get to La Paz.|ラパスに着いたら連絡して。
+>レン|I will. Take care until we talk again.|うん。次に話せるまで元気でね。
+機内へ入る前、レンはイネスに扉の開いた上映会場の写真を送る。次の国でまた一人になるが、孤独に戻るというより、友人のいる町が増えたのだと思った。

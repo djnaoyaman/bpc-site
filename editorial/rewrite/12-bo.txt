@@ -1,0 +1,141 @@
+@bo-01|予定にないバス|bo03
+ラパスへ着いた。レンは到着口でリナに短い連絡を送る。外へ出るとクスコで覚えた高地の息遣いが戻ってきた。街へ向かう車から谷を埋める建物の斜面が見える。
+>レン|Could you tell me where the bus for the lake leaves from?|湖へ向かうバスはどこから出るか教えてもらえますか？
+>係員|Ask at the terminal in town. I don't have today's departures here.|市内のターミナルで聞いてください。今日の出発便はこちらでは分かりません。
+窓口では当初考えていた便にもう乗れないと分かる。横にいたトマスも同じ知らせを聞いて、地図を何度も開き直している。レンが行き先を尋ねると、彼もコパカバーナに行きたいという。
+>トマス|Do you know somewhere to stay until tomorrow?|明日まで泊まれる場所、知ってる？
+>レン|I've got a hostel in mind. We could ask if they have another bed.|心当たりの宿がある。もう一つ空いてるか聞こうか。
+受付に空きがあった。レンは先に着いたことをリナに連絡し、旅の途中で知り合った人と一緒に夜を過ごすことを伝える。トマスは机に地図を広げている。
+>トマス|Shall we check tomorrow's tickets before we unpack?|荷物を広げる前に明日の切符を確認しようか？
+>レン|Good idea. I've been caught out by enough delays already.|いいね。もう十分、予定変更に振り回されてるから。
+二人は予約を確認してから戻った。宿が閉まる時間までまだ余裕がある。レンは少しずつこの町の坂道を覚えるため、トマスと近くの店まで歩くことにした。
+@bo-02|地図を広げる仲間
+宿の共用室。トマスが湖のほとりの町の写真を見せてくれる。彼は風の強い場所が好きだという。向かいで手帳を閉じたルシアが、町へは以前にも行ったと声をかけた。
+>ルシア|Are you both going to Copacabana tomorrow?|二人とも明日コパカバーナへ行くの？
+>レン|That's our plan. Have you been there before?|その予定だよ。行ったことある？
+ルシアは自分の家族が湖の方に暮らしていること、しばらく働いてから自分の工房を開くつもりであることを話す。トマスは彼女のおすすめの場所を尋ねた。
+>トマス|What would you do if you had just one day there?|一日しかなかったら、君ならどこへ行く？
+>ルシア|I'd spend half of it sitting by the lake.|半日は湖のそばに座ってるかな。
+レンは湖を見たら次へ移動するつもりだったが、三人の予定を合わせるなら少し余裕がある。ルシアは家族との時間は一人で過ごしたいので、町で別れる時間を決める。
+>レン|We don't have to stick together all day, do we?|一日じゅう一緒にいる必要はないよね？
+>ルシア|Exactly. We'll meet for dinner if we're all around.|その通り。みんないたら夕飯で会いましょう。
+二人と地図を閉じたあと、レンはリナにも次の町の写真を送ると約束する。明日から三人旅になるとは、昨日の予約表には書いてなかった。
+@bo-03|三人分の食事|bo04
+コパカバーナの湖畔で車を降りた。風に小さな波が立っている。向こうの岸の位置を目で追おうとしても、水面はどこまでも広い。ルシアが湖沿いの小さな食堂を指す。
+>レン|Do you have a table for three?|三人座れる席はありますか？
+>店員|Yes. Would you like to sit by the window?|はい。窓際がいいですか？
+三人は焼いたマスと芋の皿を分ける。トマスは世界の空を写真に撮って歩いている。ルシアはいつか町に帰って自分の作ったものを並べて売りたいという。
+>トマス|And what are you looking for, Ren?|それでレン、君は何を探してるんだ？
+>レン|I'm not quite sure. The people I meet keep changing the answer.|よく分からない。出会う人たちが答えを変えるんだ。
+食後、ルシアは家族へ会いに行き、レンとトマスは風を受けながら湖のそばで休んだ。リナと連絡を続けている話をすると、トマスは写真を見せ合うだけでも距離は近くなると笑う。
+>トマス|Are you meeting her again when you're back in Japan?|日本へ帰ったらまた彼女と会うの？
+>レン|I hope so. We're still working out when.|そうできたらいいね。いつになるかまだ相談中なんだ。
+夕方ルシアが戻り、三人で次の町を相談した。ウユニまでの移動は長い。いったんラパスへ戻ってから、それぞれの予約を確認して向かうことになった。
+@bo-04|動かないバス
+数日後、ウユニのバス窓口で運休の知らせを聞く。レンとトマスはここからの移動を予定していたが、いつ再開するか分からない。ルシアは一枚ずつ情報を聞いていた。レンは日本へ戻る便までの余裕が少ないと気づく。
+>レン|Is there any other departure today?|今日、ほかに出発する便はありますか？
+>窓口係|Nothing confirmed yet. Please check with us again later.|まだ確定したものはありません。あとでまた確認してください。
+外にはマーチャントと呼ばれる仲介人が立っていた。赤茶の短い上着、白い直線で仕切られた二重の前身頃。歩くと小さな金属の留め具が鳴る。彼はレンにだけ早い迎車を売ろうとする。
+>マーチャント|For a little extra, I can get you out of here tonight.|少し上乗せしてくれれば、今夜ここから出られますよ。
+>レン|Can I see the company name and booking confirmation first?|先に会社名と予約の確認書を見せてもらえますか？
+男は番号の書かれた紙片を渡した。トマスはそれが窓口の用紙と違うらしいことに気づく。レンは急いで払いたい気持ちを抑え、窓口へ戻って確認することにした。
+>ルシア|Wait until we know the service really exists.|その便が本当にあるって分かるまで待とう。
+>レン|You're right. I nearly forgot I wasn't traveling alone.|そうだね。一人で旅してるわけじゃないって、忘れかけてた。
+マーチャントは、もし三人では乗れなくてもレンの帰国便には間に合わせられるかもしれないと耳打ちする。レンは一瞬、自分だけ帰ったあとの二人を想像する。誰かが旅の途中で自分を待ってくれた時とは違う選択をしそうになっていた。
+>マーチャント|You don't have to wait for your friends.|友達を待つ必要はないでしょう。
+>レン|I'm going to find out what options we all have first.|先に全員にどんな選択肢があるか確かめます。
+町の中で安全に時間を過ごせる宿を探す。レンは三人分の予約がまだ生きていること、移動できないなら帰国便も相談する必要があることを手帳に書いた。
+@bo-05|待ち時間の地図
+宿の机に町の地図と三人のメモを広げる。トマスは人づてに聞いた話と窓口で聞いた話を分け、ルシアは責任者に相談する予定を決めていた。レンはエレナからクスコの上映会の感想が届いたことを知らせる。
+>トマス|Let's write down where each piece of information came from.|それぞれの情報がどこから来たか書いておこう。
+>レン|And cross out anything we couldn't confirm.|確かめられなかったものは消そう。
+翌々日の普通便の受付が始まる予定だと窓口から聞いた。まだ確定ではないため、三人は前金を払わずに待つ。レンは帰国便の変更が必要になった場合の連絡先も確認する。
+>ルシア|We can still have a good day tomorrow.|明日だっていい一日にできるわ。
+>レン|True. What's there to see nearby, without going too far?|そうだね。遠くへ行かずに見られる場所は何かある？
+午後、宿の紹介で翌日に塩原へ向かう別の安全確認済みの観光車があると分かる。トマスは既にそのツアーを検討していた。契約や帰りの条件を窓口で確認し、三人で予約する。長距離の移動とは別物だ。
+>トマス|We came to see the salt flats, after all.|そもそも塩原を見に来たんだしね。
+>レン|And I'd rather see them than spend another day staring at a timetable.|また一日時刻表を眺めてるより、そっちを見たいね。
+夕方には別の待ち客も宿に来た。マーチャントの紙は正規の窓口では認められないと確認できたので、正式な相談先に事情を伝えた。三人は観光車を利用する予定と帰国のための日程を切り分けて考えた。
+@bo-06|この旅が終わっても
+リナと通話できる時間になり、レンは宿の共用室から静かな隅へ移る。彼女が今朝撮った空の写真を見せてくれた。レンの窓の外にはまだ昼の光がある。
+>レン|Is this still a good time to talk?|今、まだ話して大丈夫？
+>リナ|Yes, I've got half an hour before my next meeting.|うん。次の打ち合わせまで三十分あるよ。
+レンは帰国便が変わるかもしれないことを伝え、旅行者たちと別の場所で友達になっていると話す。リナはそれがうらやましいと言いつつ、帰る日は決まり次第教えてほしいと言う。
+>リナ|You don't have to rearrange your trip for me.|私のために旅程を組み直さなくていいのよ。
+>レン|I know. But I'd really like to make some time for you when I'm back.|分かってる。でも帰ったら君のためにも時間を作りたいんだ。
+二人は連絡のしやすい時間について相談する。リナは返事がない日は仕事中だと思ってほしいと話す。レンは忙しいときは自分も翌日に返してよいか聞く。
+>リナ|Of course. We're not keeping score.|もちろん。どっちが何回返したか競ってるわけじゃないし。
+>レン|Good. I'd lose that game anyway.|よかった。どのみち僕が負けそうだから。
+トマスが夕食を呼ぶ声がする。リナとは短い別れの挨拶を交わした。レンは携帯を置き、三人で夕食を作るために台所へ向かった。一人の人を恋しく思いながら、目の前の友人と笑える夜だった。
+@bo-07|ゲームの夜|bo02
+塩原へ行く予定の旅人たちが宿へ集まる。翌朝の集合場所を全員で確認し、夕食を食べて、それぞれの国のカードゲームを教え合う。レンはルールを一度聞いただけで理解したつもりになった。
+>旅人|You have to draw again if you can't play a card.|出せるカードがないなら、もう一枚引くんだよ。
+>レン|Wait, so that means I've been playing wrong the whole time?|待って。じゃあ僕、最初からずっと間違えてたってこと？
+全員が吹き出す。トマスは自分が昨日知り合った旅行者にも声を掛け、写真を見せ合う。ルシアが遠くに住む家族の写真を見せると、町の人がどんなふうに集まるかを話してくれた。
+>トマス|Will you be taking photos of us tomorrow?|明日、僕らの写真も撮ってくれる？
+>旅人|Only if you promise to take some of me.|私のも撮ってくれるって約束したらね。
+車の運転手が宿を訪ね、朝の集合時刻と天候により行き先が変わり得ることを話す。三人はそれに従う。旅人の一人は明日必ず見たいものは決めないと笑った。
+>ルシア|Let's just see what the day gives us.|明日がどんな一日になるか、そのまま楽しもうよ。
+>レン|That's the best plan I've heard all week.|今週聞いた計画の中で、一番いいね。
+夜更けにゲームを片づける。レンは勝った回数より、初対面の人につられて声を上げて笑ったことを覚えていた。明朝に備え早めに休む。
+@bo-08|空が足元にある|bo02
+朝、地元の案内人と車に乗って塩原へ向かう。地面に白い模様が細かく広がっている。足を止めた場所から水平線まで、視線を遮るものがほとんどない。案内人はこの日の状況に合う場所だけへ皆を連れて行く。
+>レン|Is the ground always this white?|地面はいつもこんなに白いんですか？
+>案内人|The surface changes with the seasons and the weather.|季節や天候で表面の様子は変わりますよ。
+薄く水がある場所では空が反射して見える。トマスが遠近の錯覚を使った写真を撮りたいと提案した。ルシアは腕を上げたまま指示を聞き、何度も笑ってしまう。
+>トマス|Move a little to your left. Now stay there.|ちょっと左へ。そこで止まって。
+>ルシア|If you make me laugh, I can't stay still!|笑わせるから、じっとしてられないじゃない！
+写真を撮り終えるとレンはカメラを下ろし、何も持たずに空を見る。ナムチェで見えなかった山のことを思い出す。写真を送る相手がいるのはうれしいが、自分が今見ているものをまず自分で味わいたかった。
+>レン|Can we just stand here for a moment?|少しだけ、ここに立っていてもいい？
+>トマス|Of course. We don't have to photograph everything.|もちろん。何でも写真に撮らなきゃいけないわけじゃない。
+レンは足元の白い模様を見て、モロッコの工房で陶片を裏返した日を思い出す。ルシアは塩原で出会った風景を絵にできるかも、と手帳の端に線を引く。トマスは自分の写真とはまったく違う表現だと感心した。
+>ルシア|How would you describe it without a picture?|写真なしなら、どう表現する？
+>レン|As if the sky had come down to meet us.|空のほうが僕たちに会いに下りてきたみたいだ。
+帰りの車で三人は昼に撮った失敗写真を見せ合う。レンはリナのいる場所の時差を確かめ、帰ってから声を聞ける時間を相談するためのメモを残した。
+@bo-09|偽の切符
+翌日、長距離便の出発情報が更新されたと窓口で聞く。マーチャントはまだ車を待つ人たちへ近寄り、独自の番号が入った札を示して、今しか席を取れないと言う。赤茶の上着の胸に新しい札が差し込まれている。
+>マーチャント|Last few seats. You need to decide now.|残り数席ですよ。今決めないと。
+>トマス|Which service is this actually for?|これは実際、どこの便の切符なんですか？
+別の旅人が払おうとしたところへ、夜渡りが通路の端へ来る。彼は客に急ぐ必要があるか正規の係員へ確認するよう促し、トマスは昨日の相談先を呼ぶ。ルシアが小さな荷物を抱えた客を窓口へ案内する。
+>夜渡り|There may be other options. Let's check at the counter first.|ほかにも手段があるかもしれない。まず窓口で確認しよう。
+>窓口係|Those tickets aren't issued by us. Please don't board on that basis.|その切符はこちらの発行ではありません。それだけで車に乗らないでください。
+マーチャントは別の会社の車だと主張するが、責任者が取引の説明を確認するために呼び止め、客の支払いを止める。以前に支払った人は書面などを取って相談することになった。その場で全員の返金まで決まるわけではなかった。
+>ルシア|Have you got your booking and your luggage?|予約の控えも荷物も持ってる？
+>旅人|Yes. Thanks for waiting with me.|持ってる。待ってくれてありがとう。
+紙の束を確認していた旅人の一人が座り込んでしまう。夜渡りは運転手たちの動く車道ではなく、町の案内所の椅子まで彼女に付き添った。ルシアが現地の言葉で本人の質問を伝え、トマスは持っている予約の控えを一緒に確認する。
+>旅人|I was afraid I'd be left here on my own.|ここに一人で取り残されるかと思った。
+>ルシア|We're here with you. Let's take this one step at a time.|私たちがいるよ。一つずつ確かめましょう。
+トマスは荷物の中に旅券が見当たらないことに気づいた。レンが宿の連絡先と相談窓口を一緒に確かめる。宿側も預かり物を探してくれた。三人はトマスに必要な時間を取らずに出発を急ぐことはしなかった。
+@bo-10|次は君の町で
+トマスの旅券は宿の受付で他の書類と一緒に預けたままだと分かり、自分で受け取りに行った。レンとルシアはその間に朝食を取る。昨日の観光車の写真がうまく撮れていなかったことを、二人で笑い合う。
+>ルシア|Can you send me the one where we all look ridiculous?|みんながひどい顔してる写真、送ってくれる？
+>レン|That's a lot of pictures. Which one?|そんなのいっぱいあるよ。どれ？
+トマスが小走りに戻る。必要な荷物を確認して、三人は町を出る前に集合写真を頼む。今度は錯覚を使わず、同じ場所で並んだだけだ。トマスは次は別の都市へ向かうことにしている。
+>トマス|If you ever come to my town, I'll show you around.|僕の町に来ることがあったら案内するよ。
+>ルシア|And I'll have a workshop for you to visit one day.|私もいつか君たちが来られる工房を開くわ。
+レンは二人が東京に来たらハルの店へ案内したいと話す。ルシアは日本の工房を見てみたいという。今とは違う旅を、三人で想像した。
+>レン|Let me know before you come to Japan. I'll save you a seat at my workbench.|日本に来る前に教えて。作業台に席を空けておくよ。
+>トマス|Only if there's a good place to eat nearby.|近くにおいしい店があるならね。
+夕方、ルシアは別の家族の元へ向かい、トマスも先に移動する。レンは一人で宿の部屋に戻った。次の街を決める代わりに、日本へ戻るための準備を始める。
+@bo-11|ひとり旅の先に
+ようやく次の普通便に乗れる。レンは自分の荷物が増えていたことに気づいた。フェズで受け取った陶片を服に挟み、カメラと手帳を別の袋に入れ直す。以前より出発の時間に余白を持たせるようになった。
+>宿主|Have you checked out, or do you need a little longer?|もうチェックアウトした？ もう少し時間が必要？
+>レン|I'm ready now. Thanks for making the extra days so enjoyable.|もう大丈夫です。余分な数日を楽しくしてくれてありがとう。
+窓口へ行く途中、昨日相談した責任者と会う。彼は調査中の件について説明できる範囲を伝え、旅人に正式な連絡窓口を教えている。レンは自分で最後まで追うのではなく、連絡先を保存した。
+>責任者|If you hear from anyone else, ask them to contact this office.|ほかにも話を聞いたら、こちらの窓口に連絡してもらってください。
+>レン|I will. Thank you for your help.|そうします。ありがとうございます。
+移動の途中、トマスから空の写真、ルシアから家族との食事の写真が届く。リナは今夜電話できると連絡してきた。レンは帰国する便を確認し、友人それぞれに日本へ戻ることを知らせる。
+>リナ|Are you feeling ready to go home?|もう帰る気持ちになれた？
+>レン|I think so. And I'm already looking forward to the next trip.|そう思う。もう次の旅も楽しみだけどね。
+飛行場に着くころ、レンは出発するたびに旅を終える寂しさを覚える理由が分かるようになっていた。世界を見たからというより、誰かのいる場所が増えたからだった。
+@bo-12|帰る、そして旅立つ
+東京の修理工房。ハルはドライバーを手に作業台に立っている。レンが扉を開けると、荷物の山を見て笑った。ハルは二人分の夕飯を先に買ってきていた。
+>ハル|You look like you've brought half the world back with you.|世界の半分くらい持ち帰ったみたいな荷物だな。
+>レン|Mostly dirty clothes, actually.|実際はほとんど洗濯物だけどね。
+レンはフェズで失敗した陶片を作業台の隅へ置く。小さなねじを三つ載せるのにちょうどよかった。青い布の補修と塩原の写真をハルに説明すると、昔の旅の宿で聞いた声まで思い出す。
+>ハル|What's the one thing you missed most while you were away?|旅の間、こっちで一番恋しかったものは何？
+>レン|Dinner at this table. Don't tell anyone I said that.|この机で食べる夕飯。僕がそう言ったって誰にも言うなよ。
+リナから帰国後の予定の話が届く。二人は忙しい日を外して、次に会えそうな日を相談する。レンは工房の奥に立って、前よりも身近な道具の色や音が気になることに気づいた。
+>レン|Whenever you have a free afternoon, let's go for a walk.|午後に時間が空いたら、散歩に行こう。
+>リナ|I'd like that. Even if it isn't in another country.|そうしたいな。外国じゃなくてもね。
+閉店後、ハルに今度はヨーロッパの美術館を訪ねたいと話す。理由は新しい事件ではない。ひとりで絵を見て、知らない人と同じ絵について話をしてみたいのだ。ハルは休みの日数を一緒に考えようと答える。レンの旅は帰宅で終わらなかった。

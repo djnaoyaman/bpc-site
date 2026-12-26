@@ -5,9 +5,6 @@ import {countries,episodes} from '../data/content.mjs';
 const base=path.resolve(new URL('../',import.meta.url).pathname);
 const dir=path.join(base,'editorial/rewrite');
 const sourceNotes=JSON.parse(fs.readFileSync(path.join(dir,'sources.json'),'utf8'));
-const outlinesBySource={
-  'ma-04':'ma01','eg-08':'eg02','pe-09':'pe02','bo-07':'bo02','bo-08':'bo02'
-};
 const rows=new Map(), titles=new Set();
 function add(row){if(rows.has(row.id))throw Error('Duplicate '+row.id); if(!row.title.trim())throw Error('No title '+row.id);rows.set(row.id,row);}
 for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.txt')).sort()){
@@ -31,7 +28,7 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
  if(l.startsWith('#')||!l.trim())continue;
  const [id,title,opening,middle,ending,...rest]=l.split('|');
  if(rest.length||![id,title,opening,middle,ending].every(Boolean))throw Error('Bad plot '+l);
- add({id,title,status:'outline',source:outlinesBySource[id]||null,scenes:[opening,middle,ending].map(text=>({text,lines:[]}))});
+ add({id,title,status:'outline',source:null,scenes:[opening,middle,ending].map(text=>({text,lines:[]}))});
 }
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');

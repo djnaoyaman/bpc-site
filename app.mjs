@@ -1,4 +1,4 @@
-import {rewriteLink} from "./lib/rewrite-link.mjs?v=20261227-r3";
+import {rewriteLink} from "./lib/rewrite-link.mjs?v=20261227-r4";
 import {renderBackpackersInterlude} from "./lib/backpackers-interlude.mjs?v=travel-revision-20261226";
 import {vermeerReader,bindVermeerReader} from './lib/vermeer-reader.mjs?v=vermeer44-marge1-rt-release58-links1-english2-e58';
 import {roadRoot, journeyIndexPath, arcPath, episodePath, oldPath, legacyRoute} from './lib/public-paths.mjs?v=vermeer44-marge1';

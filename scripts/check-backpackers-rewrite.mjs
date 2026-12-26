@@ -35,5 +35,25 @@ for(const e of data.episodes){
   assert.ok(html.includes(e.status==='script'?'改稿脚本を読む（日英対訳）':'新しい物語の構成稿を見る'),e.id);
  }
 }
+assert.equal(stats.episodes,data.episodes.length);
+assert.equal(stats.arcs,data.arcs.length);
+assert.equal(stats.sources,Object.keys(data.sources).length);
+assert.equal(stats.sourceLinkedScripts,scripts.filter(e=>e.source).length);
+for(const [key,source] of Object.entries(data.sources)){
+ assert.ok(source.title && /^https:\/\//.test(source.url) && source.reported && source.adapted,key);
+ assert.ok(!source.kind || source.kind==='context',key);
+}
+const guide=fs.readFileSync(new URL('../editorial/rewrite/villain-design-guide.md',import.meta.url),'utf8');
+for(const [id,name,details] of [
+ ['ma-03','型取り屋',['鉛色','正方形']],
+ ['eg-07','幕屋',['灰紫','外布']],
+ ['pe-03','カストディアン',['深い緑','鍵']],
+ ['bo-04','マーチャント',['赤茶','二重']]
+]){
+ const e=data.episodes.find(e=>e.id===id);
+ assert.equal(e.status,'script',id);
+ assert.ok(e.scenes.some(s=>s.text.includes(name)&&details.every(d=>s.text.includes(d))),id);
+ assert.ok(guide.includes(id)&&guide.includes(name),id);
+}
 assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

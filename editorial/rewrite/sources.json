@@ -87,25 +87,25 @@
     "title": "iluv2xplore, It’s ALL About the Food AND Family",
     "url": "https://iluv2xplore.com/2015/04/07/its-all-about-the-food-and-family/",
     "reported": "エッサウィラで言語の違う参加者と料理を作った本人の記録。",
-    "adapted": "構成稿段階。フェズの家庭での場面は創作。"
+    "adapted": "エッサウィラでの料理教室を着想として、フェズの架空の家庭での夕食、台所での言葉のやりとり、登場人物・事件・会話を創作。"
   },
   "eg02": {
     "title": "chiara dorsi, my time in: Dahab, Egypt",
     "url": "https://chiaradorsi.substack.com/p/my-time-in-dahab-egypt",
-    "reported": "ダハブで料理名を訳してもらう交流についての本人の記録。",
-    "adapted": "構成稿段階。ダハブでの記録をルクソールの実話として扱わず、別の土地・人物・出来事として創作する。"
+    "reported": "ダハブの宿の厨房で皿洗いを手伝い、翻訳サービスで料理人と互いの文化について話した本人の記録。",
+    "adapted": "ルクソールの架空の宿で皿洗いと料理名の交流に再構成。幕の修理・劇団・人物・台詞は創作。"
   },
   "pe02": {
     "title": "Ride With Dreams, What I did in Cusco",
     "url": "https://ridewithdreams.com/peru-cusco/travel/",
-    "reported": "ラパス行きの便が欠航し、その際に知り合った旅人と飲み物を共にした本人の記録。",
-    "adapted": "構成稿段階。旅程、場所、人物、会話、出来事を物語に合わせて創作する。"
+    "reported": "クスコからラパスへ向かう便が欠航し、同じように影響を受けた旅行者と空港で知り合い、その夜に飲み物を共にした本人の記録。",
+    "adapted": "架空の便変更と宿の共同食卓、レン・エレナ・新しい旅仲間とのやりとり。実話の旅行者本人を登場させない。"
   },
   "bo02": {
     "title": "David, My Portable Life, Salar de Uyuni Tour",
     "url": "https://myportablelife.com/2018/06/21/salar-de-uyuni-tour/",
-    "reported": "ウユニへの相乗り旅行の本人の記録。既存調査台帳の仲間とのゲーム・写真の候補。",
-    "adapted": "構成稿段階。個々の交流の詳細を再確認してから脚色する。"
+    "reported": "サンペドロからウユニを経た旅。宿で仲間とPerudoを遊び、塩原の薄い水面に反射する景色を見て、仲間が構図を考えた遠近法の写真を楽しんだ本人の記録。",
+    "adapted": "ウユニを起点にした架空の旅、カードゲーム、写真の構図、トマス・ルシア・レン、移動便の事件と会話は創作。実在のツアーの行程・安全性を推奨しない。"
   },
   "in03": {
     "title": "Masa@kamejikan「ラジャスタン周遊（3）ジャイサルメール」",
@@ -150,5 +150,67 @@
     "url": "https://ggailstales.substack.com/p/six-weeks-backpacking-turkiye-the",
     "reported": "ギョレメの宿で朝の茶を飲む間にハイキング仲間ができ、複数の谷を訪ねた本人の記録。",
     "adapted": "架空の宿・旅仲間、律との別行動・再合流、ケマルの事件と会話は創作。"
+  },
+  "ma02": {
+    "kind": "context",
+    "title": "Moroccan National Tourist Office, Medina in Fez",
+    "url": "https://www.visitmorocco.com/en/travel/fez/medina",
+    "reported": "バブ・ブージュルード門の青・緑色のゼリージュ、旧市街と職人の集まる通りについて確認。",
+    "adapted": "ヤスミン、イドリス、ラシードら、工房、盗難未遂、会話と個々の作品は創作。"
+  },
+  "eg03": {
+    "kind": "context",
+    "title": "Egypt Ministry of Tourism and Antiquities, Giza Plateau",
+    "url": "https://egymonuments.gov.eg/archaeological-sites/giza-plateau/",
+    "reported": "ギザの台地のピラミッドの地理・遺跡の背景。",
+    "adapted": "レンの眺望、食堂の出会い、劇団と会話は創作。"
+  },
+  "eg04": {
+    "kind": "context",
+    "title": "Textile Research Centre, Street of the Tentmakers, Cairo (Egypt)",
+    "url": "https://www.trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt",
+    "reported": "カイロの天幕職人の通りと布装飾の歴史。職人の公開資料 khayamiya.com も参照。",
+    "adapted": "劇団の幕は別の用途で、倉庫・人物・職人との会話は創作。"
+  },
+  "eg05": {
+    "kind": "context",
+    "title": "Experience Egypt, Luxor visitor brochure",
+    "url": "https://www.experienceegypt.eg/files/Luxor-Eng.pdf",
+    "reported": "ナイルの東西岸に町と遺跡があり、船などで渡る地理的状況を確認。",
+    "adapted": "船、宿、食卓、劇団と会話は架空。現行の船の運航を案内しない。"
+  },
+  "pe03": {
+    "kind": "context",
+    "title": "PROMPERÚ, San Pedro Market",
+    "url": "https://www.peru.travel/attractions/san-pedro-market",
+    "reported": "クスコ中心部の市場で野菜・パン・果物・飲み物などが売られる日常を確認。",
+    "adapted": "市場の売り手と料理の相談、再会、映画の事件は創作。"
+  },
+  "pe04": {
+    "kind": "context",
+    "title": "PROMPERÚ, The Sacred Valley",
+    "url": "https://www.peru.travel/attractions/sacred-valley",
+    "reported": "川が流れる谷、山と農地、ピサックなどの集落の位置関係。",
+    "adapted": "レン・リナ・イネスの車旅、食堂・仕事・上映の準備は創作。"
+  },
+  "bo03": {
+    "title": "Ride With Dreams, (Bolivia) What I did in La Paz",
+    "url": "https://ridewithdreams.com/bolivia-lapaz/travel/",
+    "reported": "クスコからの欠航・遅延のあと、新しく知り合った旅人とラパスに到着した本人の記録。",
+    "adapted": "トマスとの到着後の出会い、湖方面の移動・宿・会話は創作。"
+  },
+  "bo04": {
+    "kind": "context",
+    "title": "Bolivia Travel Experience, Copacabana: A relaxing gateway to Lake Titicaca",
+    "url": "https://boliviatravelexperience.com/copacabana-relaxing-gateway-to-lake-titicaca/",
+    "reported": "チチカカ湖畔の町の風景と湖畔での魚料理の紹介。",
+    "adapted": "三人で入る食堂、食事会とルシアの家族は創作。"
+  },
+  "pe05": {
+    "kind": "context",
+    "title": "PROMPERÚ, San Blas neighborhood",
+    "url": "https://www.peru.travel/attractions/san-blas-neighborhood",
+    "reported": "クスコの工芸の地区、石畳の細い道、広場の生活景。",
+    "adapted": "イネスとの散歩とエレナの出会い、映像の仕事、会話は創作。"
   }
 }

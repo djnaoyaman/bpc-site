@@ -1,0 +1,136 @@
+@ke-01|鍋を囲む朝|ke01
+モンバサのマジェンゴ。朝の道に出た途端、レンの空腹は旅行者の予算表よりずっと正直になった。油から上がったマハムリを売る小さな屋台の奥で、ムワナイディが湯気を逃がすように赤い布を持ち上げた。
+>レン|Could I have what she's having?|あの人と同じものをもらえますか？
+>ムワナイディ|Tea and mahamri? Take a seat while I get it ready.|紅茶とマハムリね。用意するから座ってて。
+隣のファリダは整備場で働くという。甘い紅茶に揚げパンを浸そうとして、レンは指まで濡らした。ファリダが笑いながら紙を手渡す。電話が鳴ると彼女は食べかけを包んでもらって立ち上がった。
+>レン|Aren't you going to finish that?|残りは食べないの？
+>ファリダ|I'll finish it on my break. I've got a customer's bike waiting.|休憩のときに食べるわ。お客さんのバイクが待ってるの。
+ムワナイディは残った席を拭いた。ファリダが夕方戻る前にはいつもの屋台を閉めるとのことだった。実は仕事帰りの人向けに米料理を出す場所を探している。
+>ムワナイディ|People have time to eat when I'm done for the day.|私が店じまいするころ、ようやく食事の時間になる人がいるの。
+>レン|Do you ever get to eat with them?|一緒に食事することはある？
+>ムワナイディ|That's what I'd like to change.|そこを変えたいのよ。
+レンは午前の仕事もないのに、マハムリをもう一つ買った。フォート・ジーザスの方へ旧市街を歩いてみるつもりだったが、夕方に店へ寄る約束までしている。到着したばかりの街に、すでに戻りたい場所ができた。
+@ke-02|昼と夜の同じ店|ke01
+日が傾くころ屋台の前には別の商いが並んでいた。レンが慌てて通りを行き来すると、店の布を畳んでいた家族の人がムワナイディは裏で仕込みをしていると教えてくれた。彼女は鍋の蓋を抱え、母親に店の売上を渡すところだった。
+>レン|I thought you'd still be open.|まだ開いてると思ったんだけど。
+>ムワナイディ|This stall belongs to my family. I want to try something of my own in the evenings.|ここは家族の屋台なの。夕方は自分で新しいことを試してみたい。
+今夜は知り合いの厨房を少し使える。彼女の作るピラウには香辛料の香りが立ち、レンは鼻で食事を先取りした。小さな椅子の数しか料理は用意していなかった。
+>ムワナイディ|Would you mind sharing the table?|相席でもいい？
+>レン|Not at all. Is this seat taken?|もちろん。ここ、空いてる？
+食卓で会った旅人のエリックは、海だけ見てケニアを去るつもりだという。彼は仕事のメールを閉じられず、出された水にも気づかない。レンは旅に出る前の自分を見るようだった。
+>レン|I'm coming back tomorrow. Want to join me?|僕は明日も来るよ。一緒にどう？
+>エリック|If I can get this finished tonight.|今夜これが片付いたらね。
+帰り道、レンは靴の中の砂を落とした。ムワナイディの作った食事の味をリナに伝える写真はなかった。今夜は写真より、食べ終わるまで相手の話を聞いていたからだ。明日はエリックと市場で会う。
+@ke-03|一鍋のゆくえ|ke01
+マッキノン市場の香辛料を扱う棚の前で、ムワナイディは小袋を幾つか手に取った。レンには値札の数字が小さく見えたが、空の容器代や火を使う場所の代金、洗い物に要る時間まで足すと話は変わる。
+>レン|Can't you just charge a little more per plate?|一皿の値段を少し上げるだけじゃだめ？
+>ムワナイディ|I could, but then some of my regulars wouldn't be able to eat here every day.|上げてもいいけど、常連の中には毎日食べに来られなくなる人もいるの。
+そこへ配達のハミシが大きな袋を受け取りに現れた。よく見ると袋の口は彼の手より大きい。レンが持とうとしたが、ハミシは行き先が違うからと笑った。
+>ハミシ|I'll manage. Are you looking for a place to cook?|大丈夫、自分で運べるよ。料理する場所を探してるの？
+>ムワナイディ|Somewhere I can afford and where people can actually get to me.|借りられる値段で、実際にみんなが来られる場所ね。
+市場を出るとエリックが合流した。彼はレンの支払いを立て替えようとしたが、ムワナイディは自分の仕入れは自分で払うと言った。貸す、買う、食べる。それぞれの行動が違う意味を持つ。
+>ムワナイディ|The best thing you can do today is buy lunch from me.|今日あなたにしてもらえる一番いいことは、私の昼ごはんを買うことよ。
+>レン|Then I'll have two portions, one for each of us.|じゃあ二人分、僕たちに一皿ずつね。
+ハミシの帰り道と夕方の店候補を合わせて見ることになった。味がおいしいだけでは続かないという話を、レンは旅が終わらない理由と重ねた。今日の財布に足りる計画と、明日の財布にも足りる計画は違う。
+@ke-04|海辺まで歩こう|ke02
+旧市街の路地。細い道には彫りのある木の扉、壁から伸びる窓やバルコニーが見えた。トゥクトゥクが通るとハミシはレンの肩を軽く引いて店の前を空けた。レンは先に進みたいが、彼には配達物を届ける相手がいる。
+>レン|The fort looks quite close on my map.|地図だと砦はすぐそこに見えるね。
+>ハミシ|For you, maybe. I've got three deliveries before we get there.|君にはね。僕は着く前に三件届けなきゃいけない。
+フォート・ジーザスは港を守るために造られた砦だと案内で知った。交易と支配が交錯した歴史を持つ港の海を、二人は許された見学位置から眺めた。ハミシは歴史好きだが忙しく、今度休みが取れたら中をゆっくり見たいと言う。
+>ハミシ|Everyone thinks I've seen it all because I work nearby.|近くで働いてると、みんな全部見てると思うんだよ。
+>レン|I grew up near Tokyo and there's plenty I haven't seen, either.|僕も東京の近くで育ったけど、見てない場所はたくさんあるよ。
+エリックが土産屋で買った木の小物を見せに来た。自分で選んだ話をうれしそうにする彼は、仕事のメールを閉じられなかった昨日とは別人のようだった。
+>エリック|I finally switched off my work notifications.|やっと仕事の通知を切ったよ。
+>レン|How does that feel?|どんな気分？
+>エリック|Like my holiday's just started.|今やっと休暇が始まった感じ。
+ハミシは仕事帰りに立ち寄る人の流れを教えてくれた。海辺から戻る観光客とは違う道を選ぶ人たちがいる。レンは自分の近道にない場所へ、明日また連れていってもらう。
+@ke-05|席を借りる
+ムワナイディが見つけた中庭には空の椅子が四脚あった。壁の影が昼と夕方で反対側に伸びる。持ち主はその日の短い時間だけ厨房を使わせてくれるが、夜の利用には別の取り決めが必要だった。
+>ムワナイディ|Can we try one evening before we commit to anything?|本契約の前に一晩だけ試せませんか？
+>持ち主|Let's start with lunch. We'll talk about evenings afterwards.|まず昼の営業から。そのあと夕方のことを話そう。
+ファリダが来て椅子を一脚動かした。仕事着でも落ち着けそうな席を考えてくれる。レンは旅の初め、工房の戸口で道具を広げてしまい他人が出入りしづらくなったことを思い出した。
+>ファリダ|Leave room for people to walk through. We don't want anyone tripping over a chair.|人が通れる場所を空けてね。椅子につまずいたら困るから。
+>レン|You're right. I'll move it over here.|そうだね。こっちへ動かすよ。
+レンは食材を運ぶ手を貸したが、料理の順番はムワナイディに従った。厨房の貸し手と彼女が試す時間、片付け、費用を確認している間、エリックは看板案を描いた。
+>エリック|How many dishes are you serving?|何種類出すの？
+>ムワナイディ|Two, if the fish looks good tomorrow. Otherwise, just one.|明日いい魚があれば二種類。なければ一種類よ。
+何か始める人の隣にいると、知らない町でも朝起きる理由ができる。レンは明日の見物を減らした。昼の試食会に客として顔を出したい。
+@ke-06|料理には時間がある
+ムワナイディから頼まれ、レンは買ってきた野菜を渡した。ファリダは仕事が始まる前に味見に来た。レンは早く準備を終えようと焦るが、鍋を任されたわけではない。
+>レン|Should I turn up the heat?|火を強くした方がいい？
+>ムワナイディ|Leave the cooking to me. Could you bring those clean plates instead?|料理は私に任せて。代わりにそこのきれいな皿を持ってきてくれる？
+ハミシが昼休みに顔を出した。ムワナイディの料理を一口食べると頬を緩めたが、夕方ならもう少し遅い時間に寄れるという。ファリダもそのころようやく仕事を切り上げることが多い。
+>ファリダ|The food is lovely. It's the opening hours that worry me.|料理はとてもおいしい。気になるのは営業時間ね。
+>ハミシ|If I can't stop after my last delivery, I'll miss it.|最後の配達のあとに寄れないと、食べ損ねるよ。
+エリックは空の皿を積んだ。全部売り切れる時間を自分の予定に合わせようとしていたレンは、夕方の客がまだ仕事中だと改めて分かった。
+>レン|So being busy at lunchtime doesn't mean the evening plan will work.|昼に繁盛しても、夕方の営業がうまくいくとは限らないんだ。
+>ムワナイディ|Exactly. We'll have to try it with the people who need it.|その通り。必要としている人たちと試してみなきゃ。
+>エリック|I'll come back at whatever time you decide.|何時に決めても、また来るよ。
+昼食会の最後、ムワナイディは売上と残りの量を別々に書いた。ファリダが持ち帰りの一皿を買い、次の営業は夕方に試そうと決まった。レンは店の時間と客の時間、二つの時計を手帳に描く。
+@ke-07|鍵を預ける日
+夕方の中庭を借りようとしたとき、貸し場所の仲介をする男が現れた。黄土色の軽い上着に、短い肩から腰へ走る苔色の幅広い斜め布。腰には木の円盤を二枚重ねた鍵札を下げていた。鍵括りと呼ばれるその男は、契約を全部自分に任せてほしいという。
+>鍵括り|Pay me in advance and you won't have to speak to anyone else.|前払いしていただければ、ほかの人とのやり取りは要りませんよ。
+>ムワナイディ|I'd rather speak to the owner myself.|私は持ち主と直接話したいです。
+彼は広告も食材の注文も引き受けられると話し、同じ時刻に毎晩開ける保証をほのめかした。レンは便利だと思ったが、持ち主はまだ夕方の条件を承諾していなかった。
+>レン|Does the owner know about this arrangement?|持ち主もこの取り決めを知っていますか？
+>鍵括り|I'll explain it to him once we've settled things.|こちらで話がまとまってから説明しますよ。
+ムワナイディは署名せず、持ち主のところに戻った。彼女の希望は一か月の契約ではない。客が来る時間を確認するための短い試行だった。
+>ムワナイディ|I need to know what I'm paying for and when I can use the space.|何にお金を払って、いつ場所を使えるのか確かめたいです。
+>持ち主|Let's put that in writing together.|一緒に書面にしておこう。
+翌日の試行だけ決まった。レンは最初に得をする人より、最後まで責任を持つ人の名前を覚えておく。エリックに連絡し、夕方の小さな店の準備を始める。
+@ke-08|夜渡りは客を守る
+中庭へ仕事を終えた人が入り始めた。鍵括りが来て、自分を通さず営業するなら無効だと騒いだ。持ち主が説明しようとしたとき、隣の仕込み場から焦げたにおいと煙が流れた。誰も料理を確かめに奥へ入ってはならない。
+>ムワナイディ|Everyone, please leave your things and go outside.|みなさん、荷物はそのままで外に出てください。
+>夜渡り|The way out is clear. Follow Hamisi.|出口は通れます。ハミシについていってください。
+レンは目立つ夜渡りの姿で出口の外を確保し、ハミシとともに人を安全な場所へ案内した。持ち主は厨房の責任者と非常時の対応を取り、状況を確認する。鍵括りは通りへ出ても握った鍵札を放さない。
+>鍵括り|Who is going to take responsibility for this?|これは誰が責任を取るんだ？
+>ファリダ|First, let's check that everyone is out.|まず全員外に出たか確かめましょう。
+焦げは厨房内の管理で処理され、安全が改めて確認された。ムワナイディはその場で一部の注文を取り消し、返金の手配をし、店を急いで開け直さなかった。持ち主は鍵括りの契約がないことを客に説明した。
+>夜渡り|The cook will tell us when it's safe to return.|戻っていいかは料理人が知らせてくれます。
+>ムワナイディ|Thank you for waiting. I'm sorry some of you will miss dinner tonight.|待ってくれてありがとう。今夜食事ができなかった方には本当に申し訳ないです。
+レンは夜渡りの装いを解き、遅れて残った一皿の代金を払った。鍵括りは最後に帰った。強い英雄が勝って店が開く話ではなく、店を守る人が安全と客の信頼を優先した夜になった。
+@ke-09|夕日が落ちる席
+モンバサの海辺に二人で座った。夕日が雲の縁を染め、ムワナイディは疲れた手を膝に置いた。昨日の店には空席も多く、噂を聞いて心配する家族もいるが、失敗を打ち消すため急に規模を大きくするつもりはない。
+>レン|Do you still want to open an evening place?|それでも夕方の店を開きたい？
+>ムワナイディ|More than ever. I just need to find the right place and time.|ますますね。場所と時間をちゃんと探さないと。
+レンが旅の写真を見せると、彼女は船の写真に目を止めた。別の沿岸の町で料理を学びたいのだという。店を持つことも旅に出ることも、同じ貯金箱から少しずつ始めたいらしい。
+>ムワナイディ|Have you ever been homesick while travelling?|旅先で家が恋しくなったことある？
+>レン|Often. Sometimes I miss people more than places.|よくあるよ。場所より人の方が恋しくなることもね。
+リナからの短いメッセージが来て、レンは顔が緩んだ。ムワナイディがその表情を見て笑う。写真の相手を聞かれ、レンは恋人だと答えた。
+>ムワナイディ|Does she know how much you miss her?|そんなに会いたがってるって、彼女は知ってる？
+>レン|Not unless I tell her. I think I will tonight.|言わなきゃ分からないよね。今夜伝えるよ。
+帰り道、レンは旅の話ばかり送りたい気持ちを止め、会いたいという一文を書いた。明日はファリダが帰る道で待ち合わせる。空いていた席の理由を本人から聞きたい。
+@ke-10|迎えに来た人
+夕方、整備場の近くでファリダが手を洗って出てきた。バイクの修理に時間がかかり、昨夜の食卓には間に合わなかった。ハミシも配達を終えたばかりだ。レンが時計を見ると、彼は笑った。
+>ハミシ|It's not that we don't want to come. Some days we just finish late.|行きたくないわけじゃない。仕事が遅く終わる日もあるんだ。
+>レン|Then we should ask what time works for you, not just whether you like the food.|じゃあ料理が好きかだけじゃなくて、何時なら寄れるかを聞くべきだね。
+三人はいつもの帰り道で買い物をし、小さな屋根の下で食事ができそうな場所に寄った。そこの持ち主は時間帯を区切った利用を相談できるという。ファリダは古い中庭を好きだが、仕事の日にはここなら来やすいと話した。
+>ファリダ|I could stop here without going out of my way.|ここなら遠回りしなくても寄れるわ。
+>ハミシ|And I wouldn't have to rush through dinner.|僕も急いでごはんをかき込まなくて済む。
+ムワナイディに知らせる前に、それぞれが気に入った点と都合の悪い点をメモにする。レンはまた旅人の財布や時間だけを基準に考えるところだった。帰りに三人でエリックを誘い、夜食にした。
+>エリック|I might stay another night. There's a lot I haven't done here.|もう一泊しようかな。まだここでやってないことがたくさんある。
+>レン|What are you going to see?|何を見に行くの？
+>エリック|Nothing in particular. I'd like to spend a day without a list.|特に決めてない。一日くらいリストなしで過ごしたいんだ。
+彼らは次の日の営業の準備ではなく、今夜休むために別れた。ムワナイディには朝の仕事がある。
+@ke-11|料理人の店
+ムワナイディは中庭の持ち主に鍵を返し、長い契約は見送ると自分で伝えた。小さな屋根の下を短時間借りる方が、今の料理と客には合っていた。費用と条件を店の持ち主と詰め、家族の屋台とは別会計にする。
+>持ち主|Are you sure you don't want to keep the courtyard?|本当に中庭を借り続けなくていいの？
+>ムワナイディ|I like it, but it isn't where most of my customers pass after work.|気に入ってるけど、常連の多くが仕事帰りに通る場所じゃないの。
+新しい場所は大きくない。一番長い椅子をどこに置くか、料理人たちは相談して決めた。レンは頼まれた皿を運んだ。鍵括りも現れ、前の契約のことを尋ねられると、今日は何も売り込まずに帰った。
+>レン|Where do you want these plates?|このお皿はどこに置く？
+>ムワナイディ|On the dry shelf, please. And then sit down. You're a customer tonight.|乾いた棚にお願い。それが済んだら座って。今夜はお客さんよ。
+ファリダが帰り道に間に合った。一皿を注文して、少し離れた席でハミシの話を聞く。レンの手には明日の旅程があるが、今日は立たずに食べ終える。
+>ファリダ|You've made it to the last dinner, then?|最後の食事に間に合ったのね？
+>レン|I wouldn't miss it for the world.|何があってもこれだけは逃せないよ。
+エリックは明日も来ることにした。むしろ新しい客を一人ずつ連れてくるのが楽しいという。ムワナイディは二人に礼を言う代わり、次に会うときも空腹で来て、と笑った。
+@ke-12|湯気のある帰り先|ke01
+最後の朝、レンは到着した日に頼んだマハムリと紅茶を注文した。ムワナイディの家族が、頼む前から湯気の立つカップを出す。食事を覚えていたのはレンだけではなかった。
+>店の人|The usual, right?|いつものね？
+>レン|You remembered! I'm leaving today, though.|覚えてくれてたんだ！でも今日出発なんです。
+ファリダは仕事へ向かう途中で立ち寄った。昨夜の食事のことを話し、今日の夕方はどの席が空いているだろうと考える。レンは自分のいない翌日を想像してほっとした。
+>ファリダ|Next time, don't wait for me with your dinner. Just start eating.|次は私を待ってごはんを冷まさないで。先に食べてて。
+>レン|Deal. But you owe me a tour of the places you've never had time to visit.|約束。その代わり君がまだ行けてない場所を一緒に回ろうよ。
+ハミシが旅の荷物を見て、レンにはもう皿を入れる余裕もないと言う。ムワナイディからは料理名を書いた紙をもらった。写真のない料理にも帰り先ができた。
+>ムワナイディ|Don't forget to eat properly on the road.|旅の途中でも、ちゃんと食べるのを忘れないでね。
+>レン|I'll think of you every time I smell those spices.|あの香辛料の香りがするたび君を思い出すよ。
+数日分の移動を見込んで次の目的地リビングストンへ向かう。旅を続ける理由をまた一つ増やした。世界の果ての景色だけでなく、名前を呼ばれる朝の食卓。その湯気の向こうに、帰ることとは違う再会がある。

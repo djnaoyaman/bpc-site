@@ -292,5 +292,85 @@
     "url": "https://www.teamhazardridesagain.com/saint-louis-santhiaba-fishing-village-senegal-travel-diary/",
     "reported": "島の外側の地区に宿を取り、川沿いの仕事や日常の往来を見た本人の記録。",
     "adapted": "架空の劇団と人々、別の岸の会場、食事と影絵は創作。特定の住民・仕事と架空事件を結びつけない。"
+  },
+  "ke01": {
+    "title": "Kenya Tourism Board / 48 Hours in Mombasa, Culinary Exploration",
+    "url": "https://magicalkenya.com/wp-content/uploads/2024/10/48-hours-in-Mombasa-brochure.pdf#page=35",
+    "reported": "モンバサのスワヒリ料理、カルダモン風味のマハムリ、ミルク入りの甘い紅茶、ピラウ等を紹介している。",
+    "adapted": "マジェンゴの架空の屋台、ファリダ・ムワナイディの営業、価格や材料の相談は創作。料理の紹介で実在店舗の事件を意味しない。",
+    "kind": "context"
+  },
+  "ke02": {
+    "title": "Wendy Watta / Lasting charm of Mombasa Old Town（Business Daily, 2018）",
+    "url": "https://www.businessdailyafrica.com/bd/lifestyle/travel/lasting-charm-of-mombasa-old-town--2185134",
+    "reported": "旧市街でトゥクトゥクの通行をよけながら店を見て歩いた本人の記録。古い扉、街並み、港の交易の背景に言及。",
+    "adapted": "配達人ハミシと歩く場面、旅仲間と食事、会話や経路は創作。砦の歴史は別途ke03参照。"
+  },
+  "ke03": {
+    "title": "UNESCO / Fort Jesus, Mombasa",
+    "url": "https://whc.unesco.org/en/list/1295/",
+    "reported": "ポルトガルが16世紀末に港を防御する砦を築き、インド洋交易の歴史を示す場所である。",
+    "adapted": "歴史の説明のみ。ハミシの仕事と散策時の具体的会話は創作。",
+    "kind": "context"
+  },
+  "zf01": {
+    "title": "UNESCO / Mosi-oa-Tunya / Victoria Falls",
+    "url": "https://whc.unesco.org/en/list/509/",
+    "reported": "ザンビア・ジンバブエにまたがる世界遺産。川、峡谷、滝の位置・保護区の概要。",
+    "adapted": "滝の地理の根拠。半券屋、二つの散策企画、宿、説明会は創作。入国・入園手続きの具体値は時代により異なるため断定しない。",
+    "kind": "context"
+  },
+  "zf02": {
+    "title": "Katie Barber / A Tale of Two Cities: Livingstone, Zambia and Victoria Falls, Zimbabwe（2014）",
+    "url": "https://www.nonbillablehours.com/2014/07/11/victoria-falls/",
+    "reported": "ザンビアとジンバブエの双方から滝を訪れた本人の旅行記。両岸の観察と町の滞在を記録。",
+    "adapted": "レンは別々の日に案内人と見学する。水しぶき、靴、感想、会話は創作の具体化で、筆者の旅程や出来事を再現していない。"
+  },
+  "zf03": {
+    "title": "American Society of Civil Engineers / Victoria Falls Bridge",
+    "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/victoria-falls-bridge/",
+    "reported": "ザンベジ川のヴィクトリアの滝の下流に架かる鋼のアーチ橋と、その建造史。",
+    "adapted": "橋を介する移動は原作の地理を保持。入国手順・費用・時刻・ビザ種類は特定せず、散策の延期、ガイドと宿の人は創作。",
+    "kind": "context"
+  },
+  "za01": {
+    "title": "Table Mountain Fund / Our famous life giving tablecloth（2015）",
+    "url": "https://www.thetablemountainfund.org.za/our-famous-life-giving-tablecloth/",
+    "reported": "テーブルマウンテンを覆う雲が風や地形によって生じる仕組みと生態との関係を紹介。",
+    "adapted": "到着日や見上げる場所、封筒を拾う場面とナディアは創作。",
+    "kind": "context"
+  },
+  "za02": {
+    "title": "District Six Museum / Commemorations, 11 February; Streets: Retracing District Six",
+    "url": "https://www.districtsix.co.za/commemorations-11-february/",
+    "reported": "1966年に第六地区が白人居住地区と指定されたことを記録。博物館の地図展示はza04参照。",
+    "adapted": "ナディア・ユスフの家族、個々の記憶・住まい・封筒・会話は創作。歴史的な被害や現在の住民の実際の証言をこれら人物に帰属させない。",
+    "kind": "context"
+  },
+  "za03": {
+    "title": "Rocking-cuxi-on-tour / Enchanting Cape Town（2017, Vakantio）",
+    "url": "https://vakantio.de/en/blog/rocking-cuxi-on-tour/traumhaftes-kapstadt",
+    "reported": "訪問者が山の輪郭がくっきり見える日に町を眺めたと記す。日によって雲に覆われる景色にも触れた。",
+    "adapted": "晴れ間の山の描写に着想。ナディアとの散歩・風による引き返し・会話は創作。旅行記の標高等未照合の数値は使用しない。"
+  },
+  "za04": {
+    "title": "District Six Museum / Streets: Retracing District Six",
+    "url": "https://www.districtsix.co.za/project/streets-retracing-district-six/",
+    "reported": "1994年の開館展示で旧通りの地図・街路標識と住民の記憶を扱った。",
+    "adapted": "展示の背景。架空人物の家族の具体的な家の位置や記憶を展示に実在するものとは扱わない。",
+    "kind": "context"
+  },
+  "mg01": {
+    "title": "FAPBM / Protection des forêts de baobabs de l’Ouest de Madagascar（2023）",
+    "url": "https://www.fapbm.org/projets_programmes/protection-des-forets-de-baobabs-de-louest-de-madagascar/",
+    "reported": "西部バオバブ林と並木を含む保護活動の背景を示す。",
+    "adapted": "保全の背景。ヴォラ・トヴォの共同苗床の名称、場所、管理方法、事業との関係は創作で、実在団体の活動とは別。",
+    "kind": "context"
+  },
+  "mg03": {
+    "title": "nasutabi / #3.5 モロンダバのバオバブ旅行記（2025年4月2日）",
+    "url": "https://note.com/liberty_living/n/n557ac595f117",
+    "reported": "早朝のタクシーを手配し、緑が想像より多く、朝日に照らされたバオバブを見た本人の記録。学生時代から見たいと思っていたことにも言及。",
+    "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・兄妹・撮影企画は創作または別設定。"
   }
 }

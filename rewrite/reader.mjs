@@ -1,4 +1,4 @@
-import data from './data.mjs?v=20261226-r2';
+import data from './data.mjs?v=20261227-r3';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -12,8 +12,8 @@ let openArc='';
 function nav(r,label){return r?'<a class="ep-nav" href="#'+r.id+'"><small>'+e(label)+' · 第'+r.number+'話</small><strong>'+e(r.title)+'</strong><span aria-hidden="true">'+(label==='前の話'?'←':'→')+'</span></a>':'';}
 function source(r){
  if(!r.source)return '<p class="provenance">人物・事件・会話は創作です。地名・文化の個別確認と新規素材制作は別工程です。</p>';
- const s=data.sources[r.source];
- return '<details class="provenance"><summary>参考にした旅行者の記録と脚色の範囲</summary><p><a href="'+e(s.url)+'" rel="noopener">'+e(s.title)+'</a></p><p><strong>本人の報告</strong>　'+e(s.reported)+'</p><p><strong>作品上の再構成</strong>　'+e(s.adapted)+'</p><p>記録された経験そのものの独立調査ではありません。英語台詞は新たに書いた教材用の創作です。</p></details>';
+ const s=data.sources[r.source], context=s.kind==='context';
+ return '<details class="provenance"><summary>'+(context?'地理・文化の参考資料と創作の範囲':'参考にした旅行者の記録と脚色の範囲')+'</summary><p><a href="'+e(s.url)+'" rel="noopener">'+e(s.title)+'</a></p><p><strong>'+(context?'資料で確認した背景':'本人の報告')+'</strong>　'+e(s.reported)+'</p><p><strong>作品上の再構成</strong>　'+e(s.adapted)+'</p><p>'+(context?'地理・文化を確認した資料です。人物・事件・英語台詞は創作です。':'記録された経験そのものの独立調査ではありません。英語台詞は新たに書いた教材用の創作です。')+'</p></details>';
 }
 function renderIndex(){
  document.title='バックパッカーズシンドローム 改稿版 | Road Talk';
@@ -37,7 +37,7 @@ function renderEpisode(r){
  openArc=c.id;
  document.title=r.title+' | 改稿版 Road Talk';
  const lines=r.scenes.reduce((n,s)=>n+s.lines.length,0);
- main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声を読む ↗</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+'</div><p class="notice">'+(r.status==='script'?'改稿脚本（作画・録音前）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene"><p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p></div>').join('')+'</section>').join('')+'</div>'+source(r)+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+'</div><p class="notice">'+(r.status==='script'?'改稿脚本（作画・録音前）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene"><p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p></div>').join('')+'</section>').join('')+'</div>'+source(r)+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
  document.querySelector('#translation')?.addEventListener('click',ev=>{translate=!translate;ev.target.setAttribute('aria-pressed',translate);ev.target.textContent='和訳 '+(translate?'ON':'OFF');document.querySelectorAll('.translation').forEach(el=>el.hidden=!translate)});
 }
 function route(focus=false){
@@ -45,5 +45,6 @@ function route(focus=false){
  if(r)renderEpisode(r);else renderIndex();
  if(focus){main.focus({preventScroll:true});window.scrollTo(0,0);}
 }
+document.querySelector('.skip')?.addEventListener('click',ev=>{ev.preventDefault();main.focus();main.scrollIntoView({block:'start'});});
 window.addEventListener('hashchange',()=>route(true));
 route();

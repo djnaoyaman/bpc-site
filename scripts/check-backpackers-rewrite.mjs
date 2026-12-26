@@ -1,0 +1,39 @@
+// Verify complete corpus, language fields and original-publication invariants.
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import data from '../rewrite/data.mjs';
+import {episodes,dialogue,phrases} from '../data/content.mjs';
+const stats=JSON.parse(fs.readFileSync(new URL('../rewrite/status.json',import.meta.url),'utf8'));
+const original=episodes.filter(e=>e.number>=1&&e.number<=332).sort((a,b)=>a.number-b.number);
+assert.equal(original.length,332);
+assert.deepEqual(data.episodes.map(e=>e.id),original.map(e=>e.id));
+assert.equal(data.arcs.length,31);
+assert.equal(episodes.length,443);
+assert.equal(dialogue.length,3188);
+assert.equal(phrases.length,2062);
+const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
+let lines=0, scenes=0;
+const firstRelease=new Set(['sg','th','kh','mx','fr','es']);
+for(const e of data.episodes){
+ assert.ok(e.status==='outline'||e.status==='script',e.id);
+ assert.ok(e.title.trim() && e.scenes.length>=3,e.id);
+ if(e.source)assert.ok(data.sources[e.source]?.url.startsWith('https://'),e.id);
+ let n=0;
+ for(const s of e.scenes){
+  assert.ok(s.text.length>=10,e.id);
+  assert.ok(!seen.has(s.text),'duplicate scene: '+e.id);
+  seen.add(s.text);scenes++;
+  for(const l of s.lines){assert.ok(l.speaker.trim() && /[A-Za-z]/.test(l.en) && /[ぁ-んァ-ヶ一-龯]/.test(l.ja),e.id);n++}
+ }
+ if(e.status==='outline')assert.equal(n,0,e.id);
+ else {assert.ok(n>=4,e.id);if(!firstRelease.has(e.countryId))assert.ok(n>=6 && e.scenes.length>=4,e.id);}
+ lines+=n;
+ if(process.argv[2]){
+  const html=fs.readFileSync(path.join(process.argv[2],'journeys',e.countryId,e.id,'index.html'),'utf8');
+  assert.ok(html.includes('/bpc-site/rewrite/#'+e.id),e.id);
+  assert.ok(html.includes(e.status==='script'?'改稿脚本を読む（日英対訳）':'新しい物語の構成稿を見る'),e.id);
+ }
+}
+assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
+console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

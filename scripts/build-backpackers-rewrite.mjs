@@ -6,7 +6,7 @@ const base=path.resolve(new URL('../',import.meta.url).pathname);
 const dir=path.join(base,'editorial/rewrite');
 const sourceNotes=JSON.parse(fs.readFileSync(path.join(dir,'sources.json'),'utf8'));
 const outlinesBySource={
-  'vn-06':'vn02','vn-07':'vn02','vn-11':'vn02','in-02':'in01','in-05':'in02','tr-09':'tr01','ma-04':'ma01','eg-08':'eg02','pe-09':'pe02','bo-07':'bo02','bo-08':'bo02'
+  'ma-04':'ma01','eg-08':'eg02','pe-09':'pe02','bo-07':'bo02','bo-08':'bo02'
 };
 const rows=new Map(), titles=new Set();
 function add(row){if(rows.has(row.id))throw Error('Duplicate '+row.id); if(!row.title.trim())throw Error('No title '+row.id);rows.set(row.id,row);}

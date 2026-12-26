@@ -63,19 +63,19 @@
     "title": "Dana Overcash, At Home in Hoi An",
     "url": "https://danawanders.com/at-home-in-hoi-an",
     "reported": "ホイアンの宿で家族や宿泊客と食べ、英語を教え、街を案内された本人の記録。",
-    "adapted": "構成稿段階。宿・家族・会話は創作し、翻訳画面は創作として区別する。"
+    "adapted": "宿での食事と家族・旅行者との交流を着想にした。架空の宿、リンの家族、旅行者、会話、仕事場の事件は創作。"
   },
   "in01": {
     "title": "咳をしてもヒトシ「物語が向こうからやって来るインド旅行記」",
     "url": "https://note.com/little_escape/n/n017de4d2c3e5",
-    "reported": "インドを一人で横断した本人の旅の記録。既存調査台帳では駅での会話の候補。",
-    "adapted": "構成稿段階。ジャイプールでの出来事とはしない。詳細な該当場面の再確認が必要。"
+    "reported": "コルカタのハウラー駅で列車が遅れ、宿で会った旅人と再会。英語の会話に苦労する一方、現地の青年と話し、列車の情報を教わった本人の記録。",
+    "adapted": "舞台をラージャスターンの列車に移し、ナイナ、デーヴィ、同席者、食事、会話を創作。"
   },
   "in02": {
     "title": "シバモア・ゲン「インド旅行記 バラナシ（後編）」",
     "url": "https://note.com/shibamoah_gen3/n/nf7468c523386",
     "reported": "過去に教わったチャイの味が懐かしく、同じ店に戻った本人の記録。",
-    "adapted": "構成稿段階。舞台は異なる。レンが体験したことは創作。"
+    "adapted": "バラナシの実際の店とは異なる。ジャイプールで再訪した茶屋、会話と人間関係は創作。"
   },
   "tr01": {
     "title": "Caroline, The Kindness of Strangers: An Overnight Bus in Turkey",
@@ -106,5 +106,49 @@
     "url": "https://myportablelife.com/2018/06/21/salar-de-uyuni-tour/",
     "reported": "ウユニへの相乗り旅行の本人の記録。既存調査台帳の仲間とのゲーム・写真の候補。",
     "adapted": "構成稿段階。個々の交流の詳細を再確認してから脚色する。"
+  },
+  "in03": {
+    "title": "Masa@kamejikan「ラジャスタン周遊（3）ジャイサルメール」",
+    "url": "https://note.com/masa_kamejikan/n/nb711003405bf",
+    "reported": "2001年の記録。ジョードプルから夜行列車でジャイサルメールへ到着し、夕方の金色の城塞と砂地で音楽を奏でる人に出会った本人の旅。",
+    "adapted": "演奏会、ナイナ、マルワーン、スイッチ、楽器や人物の関係は創作。実在の音楽家本人をキャラクター化したものではない。"
+  },
+  "in04": {
+    "kind": "context",
+    "title": "UNESCO World Heritage Centre, Mahabodhi Temple Complex at Bodh Gaya",
+    "url": "https://whc.unesco.org/en/list/1056",
+    "reported": "ブッダの悟りに関連する聖地であること、寺院と菩提樹などの背景を確認。",
+    "adapted": "訪問時の会話、サヴィタとの再会・手紙は創作。現地の最新見学規則を案内するものではない。"
+  },
+  "vn03": {
+    "title": "Kanako｜旅好きフリーランス「ベトナム鉄道16時間の旅」",
+    "url": "https://note.com/kanako_kurihara/n/n3fb86d80595f",
+    "reported": "2025年のハノイからダナンへの鉄道旅。途中から乗車した同室の旅行者と挨拶・交流をし、朝に飲み物の車内販売があり、ハイヴァン峠を経た本人の記録。",
+    "adapted": "レンとズエン、会話、ミシンを運ぶ旅は創作。実在列車の時刻・便・規則を案内するものではない。"
+  },
+  "np01": {
+    "title": "Walking In Circles, Everest Base Camp (Part 2): A Day-to-Day Trekking Guide",
+    "url": "https://walkingincirclesuk.com/blog/everest-base-camp-part-2-my-diary",
+    "reported": "ナムチェでの高度順応中に雲でエベレストが見えず、町へ戻りカフェを楽しんだ本人の記録。",
+    "adapted": "休養日、カード遊び、レン・パサン・テンジンと会話は創作。既存ネパール編の十四日間という物語構成を維持。登山行程を推奨するものではない。"
+  },
+  "np02": {
+    "kind": "context",
+    "title": "Going the Whole Hogg, Everest Base Camp Trek: The Essential Guide",
+    "url": "https://www.goingthewholehogg.com/everest-base-camp-trek-guide/",
+    "reported": "テンボチェの僧院周辺とアマ・ダブラムの眺望、ナムチェからディンボチェへの一般的な地理関係を確認。",
+    "adapted": "登場人物と会話は創作。この作品は高所登山の手順・所要日数・健康管理の案内ではない。"
+  },
+  "tr02": {
+    "title": "Ali's Adventures, Westbound From Cappadocia – Thinking On Our Feet",
+    "url": "https://aliadventures.com/westbound-from-cappadocia-thinking-on-our-feet/",
+    "reported": "コニャのバスターミナルで迷っていた旅行者が、係員に英語の通じる窓口へ案内され、目的地方面への便を手配した本人の記録。",
+    "adapted": "舞台をイスタンブールから内陸へ向かう架空の移動に変更。律・レン・旅人との会話、切符と出来事は創作。"
+  },
+  "tr03": {
+    "title": "Gail’s Tales, Six Weeks Backpacking Türkiye: The Full Gail’s Tales Itinerary",
+    "url": "https://ggailstales.substack.com/p/six-weeks-backpacking-turkiye-the",
+    "reported": "ギョレメの宿で朝の茶を飲む間にハイキング仲間ができ、複数の谷を訪ねた本人の記録。",
+    "adapted": "架空の宿・旅仲間、律との別行動・再合流、ケマルの事件と会話は創作。"
   }
 }

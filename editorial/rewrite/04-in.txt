@@ -1,0 +1,192 @@
+@in-01|砂漠の音を探しに
+ジャイプール。桃色のハワー・マハルの小窓を見上げながら、レンは街の音を左右二本のマイクで録ろうとした。右の表示だけが跳ねる。故障したのが旅の二日目でなくてよかった、と考えたところで、屋台のチャイを見つける。
+>レン|One of my microphones isn't working. Do you know a repair shop nearby?|マイクが片方動かないんです。この近くに修理屋があるかご存じですか？
+>ナイナ|May I have a look? I work with sound.|ちょっと見てもいいですか？ 音響の仕事をしているんです。
+藍色の布を巻いたケースを持つナイナは、自分の予備のケーブルを試してくれる。二人はカップを交互に持ちながら、レンの機械を調べる。機材は直せそうだが、部品は彼女の姉の家にある。
+>ナイナ|The recorder is fine. I think it's the cable.|録音機は大丈夫。ケーブルが怪しいわ。
+>レン|That's a relief. I was afraid I'd have to buy a new one.|よかった。新しいのを買わなくちゃいけないかと思った。
+ナイナはタール砂漠の縁で開く小さな演奏会の準備中だった。商業スタジオではなく、自分が育った土地の音を残したいという。レンが映画の町バッタンバンで聞いた川の音を話すと、彼女は自分の記録を一つだけ聴かせる。風と楽器の低い音。
+>レン|Is that where you're going next?|次はそこへ行くんですか？
+>ナイナ|Eventually. First I'm visiting my sister in Jodhpur. Want to come along?|最終的にはね。まずジョードプルの姉の家へ行くの。よかったら一緒に行く？
+デリー行きの予約を確認する。予定を変えることにすっかり慣れたつもりだったが、こんなにすぐ次の町を変えたのは久しぶりだ。ナイナは返事を待たず、チャイの代金を払う。
+>レン|Would you mind if we left tomorrow instead?|じゃあ明日出発でもいい？
+>ナイナ|Good. There's a lot of Jaipur you haven't seen yet.|いいわね。まだ見てないジャイプールがたくさんあるもの。
+夕方、レンは宿の屋上で地図を開き、デリーから西へ鉛筆の線を引き直した。ハルに頼まれた工房の道具の話を忘れないよう、手帳に小さく書く。次の朝は、観光でも録音でもなく、ナイナが毎朝飲む茶を一緒に飲みに行く。
+@in-02|チャイの席に座る|in02
+昨日と同じ店へ行くと、店主がナイナに目配せする。レンも小さな椅子を借りて座る。通学途中の子どもと、開店準備をする人たち。甘い茶の湯気の奥に、風の宮殿の一部が見える。
+>店主|The same as yesterday?|昨日と同じでいいかい？
+>レン|Yes, please. A little less sugar if possible.|はい。できれば砂糖は少なめでお願いします。
+隣の客が大きな声で話しかける。早口の英語にレンが愛想笑いをすると、ナイナはまず質問を一つずつに分けてもらうよう勧める。レン自身が相手を向き直る。
+>レン|Sorry, could you say that a little more slowly?|すみません、もう少しゆっくり言ってもらえますか？
+>客|Of course. Where in Japan are you from?|もちろん。日本のどこから来たの？
+東京の工房の写真を見せると、相手は自分の自転車屋の写真を見せてくれた。身振りだけでパンク修理の話が通じる。レンも笑って自転車の空気を入れるまねをする。
+>客|You fix things too? Then we're in the same business!|君も物を直すのかい？ じゃあ同業者だ！
+>レン|Looks like it. What do you enjoy fixing most?|そうみたいですね。何を直すのが一番好きですか？
+人が増えてきた頃、ナイナは録音機をしまう。家族連れの会話まで採ってしまうのは、今日ここに来た目的とは違う。レンも店の人と写真を撮ったあと、出口へ向かった。
+>店主|Hey, your recorder! You left it on the chair.|おい、録音機！ 椅子に置きっぱなしだよ。
+>レン|Oh, thank you! I owe you one.|あっ、ありがとう！ 助かりました。
+二度目の朝なのに、少しだけ常連になれた気がする。店主が手を振る。レンはチャイの味を覚えておくことにした。次は駅でナイナと落ち合う。
+@in-03|貸した上着|in01
+駅の案内を見ても、自分たちの列車がどこから出るのか分からない。荷物を足元に置いて待つあいだ、隣の二人の旅人が席を譲ってくれる。ナイナはその人たちと盛り上がり、レンは話に追いつけずにいた。
+>レン|Is this the right platform for Jodhpur?|ジョードプル行きはこのホームで合ってますか？
+>デーヴィ|Yes. It's running late. I'm on the same train.|ええ。遅れているみたい。私も同じ列車よ。
+乗客デーヴィと車内でも近くになる。冷気の強い車内でナイナは腕をさすり、レンは上着を一枚差し出す。デーヴィが持ってきた軽食には、甘いものと香辛料の効いたものがあった。
+>レン|Are you cold? Here, you can borrow my jacket.|寒い？ ほら、上着を貸すよ。
+>ナイナ|Thanks. I'll give it back before we get off.|ありがとう。降りる前に返すね。
+>デーヴィ|Would you like some? My mother packed too much for me.|少し食べる？ 母が持たせすぎたのよ。
+レンは持っていたビスケットを出す。母の好物をたずねると、デーヴィは休みのたびに実家へ帰る理由を話す。窓の外に低い建物と乾いた畑が流れていく。
+>レン|How often do you get to see your family?|家族にはどのくらいの頻度で会えるんですか？
+>デーヴィ|Not often enough. Work keeps me away.|もっと会いたいんだけどね。仕事で離れているから。
+下車が近づき、デーヴィに日本の家庭料理を聞かれたレンは説明に詰まる。ナイナは口を出さず、レンが自分で言い直すのを待つ。
+>レン|It's rice with vegetables and a little piece of grilled fish. My friend makes it better than I do.|ご飯に野菜と焼き魚を少し添えたものです。友達のほうがずっと上手に作るんですよ。
+>ナイナ|Next time, just show us a picture.|今度は写真も見せてね。
+駅でデーヴィと手を振って別れる。ナイナは本当に上着をきれいに畳んで返した。青い家の並ぶ町へ、二人は荷を引いて歩き出した。
+@in-04|青い街の姉妹
+ジョードプルの砦を遠くに見ながら坂を下り、家々の青い壁に沿って歩く。ミーラの家の扉をノックする前、ナイナは急に口数が減った。いつも旅に出ている妹に、姉は呆れているかもしれないという。
+>ナイナ|I haven't told her I'm bringing someone.|誰か連れていくって、姉には言ってないの。
+>レン|I can wait outside if you'd rather go in first.|先に入るほうがよければ、外で待ってるよ。
+扉が開く。ミーラはナイナを一目見るなり抱きしめ、レンにはかばんを下ろす場所を示す。棚には古い写真と小さな金属の器。鍋から豆の煮える匂いがする。
+>ミーラ|Come in. Have you two eaten?|入って。二人とも何か食べた？
+>レン|Not since we got off the train. Thank you for having me.|列車を降りてからは何も。お邪魔します。
+ナイナが写真の子どもを指さす。姉妹は子どもの頃、雨が降ると屋上で鍋に水滴を受けて遊んだ。レンは自分とハルが初めて工房で直した道具の話をする。姉妹の笑い声が重なる。
+>ミーラ|She used to take our father's radio apart.|この子、よく父のラジオを分解していたのよ。
+>ナイナ|I put it back together! Most of the time.|ちゃんと元に戻したでしょ！ たいていは。
+>レン|That sounds exactly like my workshop.|うちの工房とまったく同じだ。
+ミーラは棚からケーブルを取り出すが、端子の形が少し違う。町のユスフに見せればいい、と紙に店の場所を描く。
+>レン|Could I stay somewhere nearby for a couple of nights?|この近くに二晩くらい泊まれるところはありますか？
+>ミーラ|I'll ask my neighbor. Stay for dinner first.|お隣に聞いてあげる。まず夕ごはんを食べていって。
+窓の外で青い壁が薄暗くなる。レンは夕陽を撮りに行くのをやめた。写真になる町の中に、もう実際に帰る家ができた。
+@in-05|市場で見つけた耳
+時計塔の近くの市場を抜け、ユスフの店を探す。並んだ金属部品の中にも欲しいケーブルはない。ユスフは古いラジオの修理にかかっていて、閉店の札を手にしていた。
+>レン|Could you take a look at this cable tomorrow?|明日、このケーブルを見てもらえますか？
+>ユスフ|Bring it before the market gets busy. I'll see what I can do.|市場が混む前に持ってきて。できることをやってみるよ。
+仕方なく二人は屋台でサモサを買う。ナイナは音の仕事を始めたばかりの頃に緊張して歌手の名前を忘れた話をする。レンは思わず大笑いして、サモサを落としかける。
+>ナイナ|I was so nervous that I forgot my own introduction.|緊張しすぎて、自分の自己紹介まで忘れたの。
+>レン|And now you're teaching me how to talk to strangers.|今じゃ僕に知らない人との話し方を教えてくれてる。
+翌朝、店のシャッターが半分開いたころ、荷物の搬入を待つユスフを二人は手伝う。店主は同じ端子を持つ別のケーブルを探し出す。レンは自分の機材をもう一度接続し、表示の二本がそろうのを見届ける。
+>ユスフ|Try it now. Does the left channel work?|今、試してみな。左は入るか？
+>レン|It does! How much do I owe you?|入ります！ おいくらですか？
+店の外でナイナの電話が鳴る。演奏会に貸し出す機材の話が変わり、出演者にも早く返事をしなければならない。彼女は楽しみにしていた夜明けの公演を中止したくない。
+>ナイナ|I'm afraid the equipment isn't the only problem anymore.|機材だけの問題じゃなくなってきたみたい。
+>レン|Let's hear what the others have to say first.|まずは他の人たちの話を聞こう。
+レンは二本の音が戻った録音機をケースへしまう。修理代を払ったのに、これからが本当の旅のような気がしてきた。
+@in-06|姉の席を残す
+ミーラの家で夕食を囲む。熱いロティをちぎり、豆の料理を食べる。ナイナが演奏会に誘うとミーラは首を振る。しばらく家を離れられない自分の事情がある。
+>ナイナ|Are you sure you can't come? It would mean a lot to me.|本当に来られない？ 来てくれたらすごくうれしいんだけど。
+>ミーラ|I'd love to, but not this time.|行きたいけどね、今回は無理なの。
+ナイナは一瞬だけ黙る。姉がいつも家族の予定を優先してきたことを知っている。レンは「なら自分が代わりに」と言いかけて、やめた。家族の事情など、初めて会った自分が簡単に解けるものではない。
+>ナイナ|I'll tell you about it when I get back.|戻ったらどんなだったか話すよ。
+>ミーラ|I want to hear the funny parts, not just how well it went.|うまくいった話だけじゃなく、面白かった話も聞きたいわ。
+出発の支度中、ミーラは二人に干した布と弁当を渡す。レンはナイナの姉ではなく、ミーラという人に、また会いたくなった。
+>レン|Could we have dinner together again when I'm back here?|またここへ来たら、一緒に夕飯を食べてもいいですか？
+>ミーラ|Of course. Bring your appetite.|もちろん。お腹を空かせて来てね。
+姉妹は台所で一度だけぎゅっと抱き合った。レンは旅程に空白の日を一日残す。翌朝、二人はジャイサルメールへ向かう列車に乗った。
+>ナイナ|Thanks for not trying to change her mind.|姉を説得しようとしなかったこと、ありがとう。
+>レン|I hope she's there the next time we visit.|次に来たときも会えたらいいね。
+@in-07|金の壁の向こう|in03
+乾いた町の向こうで、砦の黄砂岩が夕日を受けて金色になる。宿に荷を置き、ナイナの仲間の演奏家マルワーンに会う。彼の楽器の音が路地まで届いていた。
+>マルワーン|You're the one who came all the way from Japan?|君がはるばる日本から来た人？
+>レン|Yes. I came for the music, but I stayed for the people.|ええ。音楽を聴きに来たんですが、人が好きで長居してるんです。
+中庭に、白い縦線の入った赤いケースが置かれる。ケースに手を添えたスイッチは、貸し出しの条件を出す。機材を確保するには、彼女の選んだ演奏者が最初に出演し、それ以外は時間が余ったときだけだという。
+>スイッチ|I can give you everything you need. But I choose the opening act.|必要な機材は全部用意できる。でも最初の出演者は私が決める。
+>ナイナ|We planned this together. I can't promise that on my own.|みんなで企画してきたの。私一人では約束できない。
+マルワーンは同席していない仲間の名前を挙げる。レンは赤いケースを見て、確かにこれがあれば演奏会は楽になると思う。しかし最初に音を鳴らすのは、機械ではない。
+>レン|What happens to the musicians who aren't on your list?|そのリストにない演奏者はどうなるんです？
+>スイッチ|They can wait. A show needs a schedule.|待っていてもらうわ。公演には進行表が必要なのよ。
+スイッチは紙を置いて帰る。夕方の茶屋でナイナは悔しそうに目を伏せた。レンは旅行者としてできることを尋ねる。
+>レン|Can I help you find somewhere else to play?|ほかに演奏できる場所を探すのを手伝ってもいい？
+>ナイナ|Let's start by talking to the musicians. It's their festival too.|まず演奏する人たちに聞こう。みんなの演奏会だから。
+レンの手帳には、砦の絵よりも、人の名前のほうが増えていった。
+@in-08|星の下のリハーサル
+夕方、砂漠の縁の空き地に演奏家が集まる。マルワーンが木の打楽器を鳴らすと、別の人が弦を弾く。借りるはずの拡声機は届いていない。スイッチが決めるという出演順を、誰も承諾していなかった。
+>演奏家|If we turn down her offer, will anyone hear us?|彼女の申し出を断ったら、誰かに聴いてもらえるのかな？
+>ナイナ|Let's try a smaller audience and see how it sounds.|客席を小さくして、どんなふうに聞こえるか試そう。
+レンも椅子を運んで輪を作る。最初の試演はばらばらで、拍がずれたところで笑いが起きる。彼は手拍子をしながら、隣の演奏家に名前を尋ねる。
+>レン|I'm Ren. Could you teach me that rhythm?|レンといいます。そのリズムを教えてもらえますか？
+>演奏家|Like this. Don't worry if you miss a beat.|こんな感じ。拍を外しても気にしないで。
+楽器だけで思ったより遠くまで届く。ナイナは客席の端まで歩き、自分の耳で確かめる。誰が先に出るかを紙に書き、全員で変更していく。
+>ナイナ|No one has to sit out. We'll take turns.|誰も外さなくていい。順番にやろう。
+>マルワーン|Then we don't need her stage. We need a place of our own.|なら彼女の舞台は要らないな。自分たちの場所が要る。
+夜更け、皆で温かい茶を飲む。ナイナはレンに、明日から先の予定をどうするか聞く。彼は決めかけていた次の列車を思い出す。
+>レン|I'd like to stay until the concert is over.|演奏会が終わるまで、ここにいたいな。
+>ナイナ|I'm glad. We need someone who enjoys the music.|うれしい。音楽を楽しんでくれる人が必要なの。
+星の下で笑ったあと、レンは宿の延泊を申し込む。風が少しずつ強くなっていた。
+@in-09|風が変わる
+翌日の夕方、屋外の準備を進めるはずが、風が強まり布が暴れ出す。地元の案内役ラヴィは、仮設の設備を動かさずに作業を止めるよう声をかける。客を呼ぶ前に場所を変えた方がいいと判断した。
+>ラヴィ|Let's call it off here. The wind isn't getting any better.|ここでの準備は中止しよう。風は収まりそうにない。
+>レン|Is there somewhere sheltered we could use instead?|代わりに風を避けられる場所はありますか？
+ラヴィが住民へ相談しているあいだ、赤いケースを載せた車が現れる。スイッチは設備と屋根のある会場をもう一度提供しようと言う。演奏者を選ぶ条件は変わらない。
+>スイッチ|You can still save the show. All I need is your signature.|まだ公演を救えるわ。署名してくれればいいの。
+>ナイナ|We're moving the show, not handing it over.|公演は引っ越すだけよ。あなたに渡すわけじゃない。
+ラヴィが借りられる中庭を見つけてくる。レンは夜渡りの名で危険に向かいそうになる自分を抑え、町の人と荷物を一つずつ運ぶ。置き去りになった小さな楽器ケースを見つけ、持ち主へ返す。
+>レン|Is this yours? I found it next to the empty chairs.|これ、あなたのですか？ 空いた椅子のそばにありました。
+>演奏家|Yes! My father's instrument is inside. Thank you.|そうだ！ 中には父の楽器が入ってるんです。ありがとう。
+風を避けた中庭で新しい客席の配置を試す。ナイナは全員が来られるよう場所の変更を知らせる。レンとラヴィは、来場者を迎える役を引き受けた。
+>ラヴィ|We'll meet people at the corner. No one needs to wander around in the dark.|角で皆を迎えよう。暗い中、迷わせないようにね。
+>レン|I'll be there. Let's make sure everyone knows where to go.|僕も行く。みんなに行き先が伝わるようにしよう。
+灯りがともる。元の会場より小さい。だが観客が楽器の音を聴くには、むしろその方がいいかもしれない。
+@in-10|灯りを持って迎えに
+夜明け前の町はまだ暗い。中庭へ伸びる路地の角で、レンはラヴィと待つ。地元の常連客が道を教えてくれて、二人は旅人に集合場所を案内する。
+>旅行者|Excuse me, are we in the right place for the concert?|すみません、演奏会はここで合ってますか？
+>レン|Yes, it's just around the corner. I'll show you.|ええ、すぐ角を曲がったところです。案内しますね。
+疲れた客が小さな椅子を探している。ラヴィは無理に立ったまま聴かなくてもいいよう、座れる席へ連れていく。レンはその動きに合わせて後から来た客を別の席へ誘導する。
+>レン|Would you prefer a seat near the entrance?|入口近くの席の方がいいですか？
+>客|That would be wonderful. I don't want to block anyone's view.|それは助かります。誰かの視界を遮りたくないので。
+角の仕事を地元の仲間に交代してもらう。中庭に戻るとナイナは機材の調整を終え、レンのために小さな椅子を置いていた。
+>ナイナ|You've been running around all night. Sit down for a while.|一晩中走り回ってたでしょ。少し座って。
+>レン|Are you sure you don't need me behind the stage?|舞台裏で手伝わなくて大丈夫？
+>ナイナ|I need you here. Listen with me when we're ready.|ここにいてほしいの。準備ができたら一緒に聴いて。
+その言葉が、砂漠の乾いた空気にじわっと広がる。レンは客席の一人になる。誰かのために旅を中断したはずが、こんなに待ち遠しい朝になった。
+@in-11|砂漠の夜明け
+中庭の外で稜線が明るくなる。マルワーンは木の打楽器を膝に置き、最後の客が落ち着くまで待つ。ナイナは録音機の電源を入れる前に、演奏家に確認する。
+>ナイナ|Are you happy for me to record this performance?|この演奏を録音しても大丈夫ですか？
+>マルワーン|Yes. Just let me hear it before you share it.|ああ。ただ誰かに聴かせる前に、俺にも聴かせてね。
+乾いた一音が鳴る。そこへ弦の澄んだ音が加わり、歌い手が息を吸った。観客の一人が小さく拍をとる。レンの知っているどのレコードの音でもない。耳だけではなく、目の前の人たちの表情までがひとつの演奏だった。
+>レン|I've never heard anything like this.|こんな音、今まで聴いたことがない。
+>ナイナ|It's different every time they play.|演奏するたびに違うのよ。
+休憩のあいだ、スイッチが中庭の外まで来る。自分の選んだ演奏者だけで作る公演とは違い、どの人にも演奏の時間がある。彼女は客席の人数を数えていたが、マルワーンが勧めた席には座らなかった。
+>スイッチ|You could have filled a much bigger venue.|もっと大きな会場を満員にできたのに。
+>マルワーン|Maybe. But today everyone who wanted to play got to play.|そうかもな。でも今日は演奏したい仲間が全員演奏できた。
+最後の音のあと、客席から大きな拍手が起きた。スイッチは何も言わずに去る。ナイナは録音機を止め、レンの隣へ座る。
+>ナイナ|Was it worth missing your train to Delhi?|デリー行きの列車を逃した甲斐、あった？
+>レン|I'd miss it all over again.|もう一度でも逃したいくらいだよ。
+二人で朝の空を見上げる。その日が終わってしまう前に、一度は何も録らずに歩きたいと思う。
+@in-12|別れの音は録らない
+砂丘の近くの道、手押し車が軋む。レンは録音機に手を伸ばす。ナイナは何も禁止せず、ただ隣を歩きながら、いま記録しておきたいのは本当に音なのかと尋ねる。
+>ナイナ|Do you ever just listen, without recording?|録音せずに聴くだけってこと、ある？
+>レン|I keep thinking I'll want to hear it again later.|後でもう一度聴きたくなると思ってしまうんだ。
+ナイナは次の仕事へ行くことを告げる。彼女の予定はレンの旅と違う方向だ。二人は屋台で茶を頼み、演奏会で笑ったところを互いに話す。帰ったらミーラにも話してもらおう。
+>レン|I'm going to miss having you around.|君がそばにいなくなるのは寂しいな。
+>ナイナ|I'll miss you too. And you'll make more friends, you know.|私も。きっとまた友達ができるよ。
+駅で別れの時間がくる。レンは録音すべき音を探すかわりに、ナイナが眼鏡を直す仕草を見ていた。抱き合い、次に会うならどこか決めずに別れる。
+>レン|Thank you for taking me with you.|一緒に連れていってくれてありがとう。
+>ナイナ|Let me know when you get there. Wherever 'there' turns out to be.|着いたら知らせてね。そこがどこであっても。
+列車が動き出す。ナイナから送られてきたのは、演奏会の音ではなく、茶を持って二人で笑っている写真だった。レンはその写真を見ながら、ハルにも、遠くにいるリナにも、今日を伝えたくなった。
+@in-13|ひとりになった列車
+数日後、乗り継ぎながら東へ向かう夜の列車。レンは相席したサヴィタに、荷物を置ける場所を尋ねる。彼女は家に帰る途中で、膝に小さな弁当を載せている。
+>レン|Would you mind if I put my bag up here?|この上にかばんを置いてもいいですか？
+>サヴィタ|Go ahead. Are you traveling by yourself?|どうぞ。一人旅ですか？
+レンは旅の写真をひとつずつ見せる。サヴィタは砂漠の写真より、写真の中で人々と笑っているレンに興味を持つ。誰の家にも帰っていないように見えるが、帰ったら何をしたいのか聞く。
+>サヴィタ|Who would you like to see first when you get home?|家に帰ったら最初に誰に会いたい？
+>レン|My friend Haru. And there’s someone I keep hoping to meet again.|友達のハル。それから、また会いたいと思ってる人がいるんです。
+レンはリナの名前を言う。サヴィタはふっと笑い、自分も長く家を空けてから帰るたび、昔の知り合いの顔が変わっていないか気になると話す。
+>サヴィタ|People don't stand still while we're away.|私たちが留守にしている間も、人は変わっていくものよ。
+>レン|That's true. I should call them more often.|そうですね。もっとこまめに電話しないと。
+夜の車窓に何も映らない。ブッダガヤで迎える静かな朝を想像する。自分はなぜ旅を続けるのか、初めてうまく答えられない。
+>サヴィタ|Why Bodh Gaya? Is there something you want to see?|どうしてブッダガヤへ？ 何か見たいものがあるの？
+>レン|I'd like to spend a morning there. Just to be there.|そこで朝を過ごしたいんです。ただ、その場所にいたくて。
+サヴィタも近くへ向かうという。明日は互いに自由に歩く。列車が停まると、レンは久しぶりに携帯の画面を閉じた。
+@in-14|靴を脱いで歩く|in04
+ブッダが悟りを開いたと伝わるブッダガヤ。マハーボーディ寺院の塔を見上げ、入口で靴を脱ぐ。足裏から冷たい石の感触が伝わる。砂漠で会った朝とはまるで違う。
+>レン|Is this where I leave my shoes?|靴はここに置くんですか？
+>係の人|Yes, over there. Please keep your voice down inside.|はい、あちらです。中ではお静かにお願いします。
+境内で名前を呼ばれる。列車で会ったサヴィタだ。彼女は巡礼者の邪魔にならない場所で一緒に歩こうと誘う。レンは録音も写真も気にせず、木陰でしばらく座る。
+>サヴィタ|I'm glad we ran into each other again.|またばったり会えてうれしいわ。
+>レン|Me too. It's nice to have a familiar face in a new place.|僕も。初めての場所で知ってる人に会えるのはいいですね。
+外へ出ると、ふたりは小さな茶を買う。サヴィタがペンを貸してくれる。ハルへ、工房に戻ったらまずお茶をいれることと、今度は自分が彼の話を聞きたいことを書く。リナには演奏会の写真を送る。
+>レン|Could I borrow your pen for a minute?|少しだけペンを借りてもいいですか？
+>サヴィタ|Keep it until you've finished. There's no rush.|書き終わるまで使って。急がなくていいわ。
+別れ際、サヴィタが次の行き先を聞く。レンはハノイで部品のない道具を直す職人の話を以前から聞いていた。自分の工房へ持ち帰りたい知恵がきっとある。
+>レン|I'm heading to Vietnam next. I want to meet someone who repairs old things.|次はベトナムへ。古い道具を修理する人に会いたいんです。
+>サヴィタ|Then take good care of yourself, Ren.|それじゃ、体に気をつけてね、レン。
+帰りの道でレンはナイナにも近況を送る。旅には初めて会う人がいる。思い出して連絡を取りたくなる人も、少しずつ増えていた。

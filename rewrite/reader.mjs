@@ -1,11 +1,11 @@
-import data from './data.mjs?v=20261227-r10';
+import data from './data.mjs?v=20261227-r11';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
 const full=eps.filter(r=>r.status==='script').length, outline=eps.length-full;
 const manga=eps.filter(r=>r.media?.manga).length, audio=eps.filter(r=>r.media?.audio).length, complete=eps.filter(r=>r.media?.published).length;
 const original=r=>'../journeys/'+r.countryId+'/'+r.id+'/';
-const status=r=>r.media?.published?'完成版':r.media?.manga?'新漫画・脚本':r.status==='script'?'日英脚本':'構成稿';
+const status=r=>r.media?.published?'完成版':r.media?.manga?'新漫画・脚本':r.media?.audio?'新音声・脚本':r.status==='script'?'日英脚本':'構成稿';
 const flag=r=>'<span class="status '+r.status+'">'+status(r)+'</span>';
 // This draft reader keeps its own on-device progress. Never overwrite original comic bookmarks.
 const progressKey='bpc.rewrite.reader.v1';
@@ -21,6 +21,8 @@ function resume(){
  return '<div class="progress-summary"><p>読了 <strong>'+readIds.size+' / '+full+'</strong> 脚本</p><progress aria-label="脚本の読了進捗" max="'+full+'" value="'+readIds.size+'"></progress>'+(last?'<a class="resume-link" href="#'+last.id+'">続きから · 第'+last.number+'話 '+e(last.title)+'</a>':'')+'</div>';
 }
 let stage='all', search='';
+const stageOptions=[['all','すべて'],...(manga?[['manga','新漫画あり']]:[]),...(audio?[['audio','新音声あり']]:[]),...(complete?[['complete','完成版']]:[]),['script','脚本のみ'],...(outline?[['outline','構成稿']]:[])];
+const stageMatch=r=>stage==='all'||(stage==='manga'&&r.media?.manga)||(stage==='audio'&&r.media?.audio)||(stage==='complete'&&r.media?.published)||(stage==='script'&&r.status==='script'&&!r.media?.manga&&!r.media?.audio)||(stage==='outline'&&r.status==='outline');
 let openArc='';
 function nav(r,label){return r?'<a class="ep-nav" href="#'+r.id+'"><small>'+e(label)+' · 第'+r.number+'話</small><strong>'+e(r.title)+'</strong><span aria-hidden="true">'+(label==='前の話'?'←':'→')+'</span></a>':'';}
 function source(r){
@@ -31,14 +33,14 @@ function source(r){
 }
 function renderIndex(){
  document.title='バックパッカーズシンドローム 改稿版 | Road Talk';
- main.innerHTML='<section class="intro"><p class="kicker">BACKPACKERS SYNDROME</p><h1>もう一度、<br>あの街へ。</h1><p class="lead">物語を旅そのものへ戻す。'+(outline?'全'+eps.length+'話の新構成を公開しています。':'全'+eps.length+'話の日英読書脚本を読めます。')+'</p><div class="metrics"><div><strong>'+full+'</strong><span>話の脚本初稿</span></div><div><strong>'+manga+'</strong><span>話の新漫画</span></div><div><strong>'+audio+'</strong><span>話の新音声</span></div></div>'+resume()+'<div class="intro-links"><a class="primary" href="#sg-01">第1話から改稿脚本を読む</a><a href="../journeys/">既存のカラー漫画を読む</a></div><p class="notice">改稿版は'+(outline?'構成稿と日英脚本の制作途中です。':'全話の脚本初稿を収載しています。読み直し・深化を継続中です。')+'新脚本と漫画・音声が揃い、本番検証済みの完成話は '+complete+' / '+eps.length+' 話。既存の漫画・音声とは別の版です。</p></section><section class="contents" aria-labelledby="contents-heading"><h2 id="contents-heading">全31地域編</h2><div class="filter"><label for="search">地域・題名・通算話数・台詞で探す</label><input type="search" id="search" autocomplete="off" placeholder="オアハカ、再会、116、coffee など" value="'+e(search)+'">'+(outline?'<fieldset><legend>制作状態</legend>'+[['all','すべて'],['script','日英脚本のみ'],['outline','構成稿のみ']].map(([id,label])=>'<label><input type="radio" name="stage" value="'+id+'"'+(stage===id?' checked':'')+'>'+label+'</label>').join('')+'</fieldset>':'')+'</div><p id="matches" role="status"></p><div id="arc-list"></div></section>';
+ main.innerHTML='<section class="intro"><p class="kicker">BACKPACKERS SYNDROME</p><h1>もう一度、<br>あの街へ。</h1><p class="lead">物語を旅そのものへ戻す。'+(outline?'全'+eps.length+'話の新構成を公開しています。':'全'+eps.length+'話の日英読書脚本を読めます。')+'</p><div class="metrics"><div><strong>'+full+'</strong><span>話の脚本初稿</span></div><div><strong>'+manga+'</strong><span>話の新漫画</span></div><div><strong>'+audio+'</strong><span>話の新音声</span></div></div>'+resume()+'<div class="intro-links"><a class="primary" href="#sg-01">第1話から改稿脚本を読む</a><a href="../journeys/">既存のカラー漫画を読む</a></div><p class="notice">改稿版は'+(outline?'構成稿と日英脚本の制作途中です。':'全話の脚本初稿を収載しています。読み直し・深化を継続中です。')+'新脚本と漫画・音声が揃い、本番検証済みの完成話は '+complete+' / '+eps.length+' 話。既存の漫画・音声とは別の版です。</p></section><section class="contents" aria-labelledby="contents-heading"><h2 id="contents-heading">全31地域編</h2><div class="filter"><label for="search">地域・題名・通算話数・台詞で探す</label><input type="search" id="search" autocomplete="off" placeholder="オアハカ、再会、116、coffee など" value="'+e(search)+'">'+((manga||audio||outline)?'<fieldset><legend>読める版で絞る</legend>'+stageOptions.map(([id,label])=>'<label><input type="radio" name="stage" value="'+id+'"'+(stage===id?' checked':'')+'>'+label+'</label>').join('')+'</fieldset>':'')+'</div><p id="matches" role="status"></p><div id="arc-list"></div></section>';
  document.querySelector('#search').addEventListener('input',ev=>{search=ev.target.value;renderResults()});
  document.querySelectorAll('[name=stage]').forEach(el=>el.addEventListener('change',ev=>{stage=ev.target.value;renderResults()}));
  renderResults();
 }
 function renderResults(){
  const q=search.trim().toLowerCase();
- const list=eps.filter(r=>(stage==='all'||r.status===stage)&&(!q||[r.title,r.originalTitle,r.id,r.number,arcs.find(a=>a.id===r.countryId).name,...r.scenes.flatMap(s=>[s.text,...s.lines.flatMap(l=>[l.en,l.ja,l.speaker])])].some(v=>String(v).toLowerCase().includes(q))));
+ const list=eps.filter(r=>stageMatch(r)&&(!q||[r.title,r.originalTitle,r.id,r.number,arcs.find(a=>a.id===r.countryId).name,...r.scenes.flatMap(s=>[s.text,...s.lines.flatMap(l=>[l.en,l.ja,l.speaker])])].some(v=>String(v).toLowerCase().includes(q))));
  document.querySelector('#matches').textContent=list.length+'話';
  document.querySelector('#arc-list').innerHTML=arcs.map(a=>{
   const rs=list.filter(r=>r.countryId===a.id);if(!rs.length)return '';
@@ -62,7 +64,14 @@ function renderEpisode(r){
  document.title=r.title+' | 改稿版 Road Talk';
  const lines=r.scenes.reduce((n,s)=>n+s.lines.length,0),approved=!!r.art,art=r.art||r.artProof;
  const mediaLabel=approved?'新漫画':'作画試作';
- main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+(approved?'を隠す':'を表示')+'</button>':'')+'</div>'+(approved?'<p class="notice">新脚本に対応した検品済み漫画です。新音声の制作と完成版の確認は継続中です。</p>':art?'<p class="notice">作画試作です。完成漫画・録音には含みません。</p>':'')+'<p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p></div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">'+(readIds.has(r.id)?'読了済み · 取り消す':'この話を読了にする')+'</button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ let lineNumber=0;
+ const audioControl=l=>{
+  const clip=r.recording?.lines[lineNumber++];
+  return clip?'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
+ };
+ main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+(approved?'を隠す':'を表示')+'</button>':'')+'</div>'+(approved?'<p class="notice">新脚本に対応した検品済み漫画です。'+(r.media.audio?'台詞ごとの新音声も再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">'+(readIds.has(r.id)?'読了済み · 取り消す':'この話を読了にする')+'</button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ const players=[...main.querySelectorAll('audio')];
+ players.forEach(a=>a.addEventListener('play',()=>players.forEach(p=>{if(p!==a)p.pause()})));
  document.querySelector('#proof-toggle')?.addEventListener('click',ev=>{
   const visible=ev.currentTarget.getAttribute('aria-pressed')==='true';
   ev.currentTarget.setAttribute('aria-pressed',String(!visible));

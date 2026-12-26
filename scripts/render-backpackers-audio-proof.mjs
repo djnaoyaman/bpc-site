@@ -12,7 +12,7 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const run=(cmd,args)=>{const r=spawnSync(cmd,args,{encoding:'utf8',maxBuffer:1024*1024});if(r.status!==0)throw Error(r.stderr||r.error||cmd);return r.stdout;};
-const voiceMap={'レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt'};
+const voiceMap={'レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16'};
 const report={schema:1,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);

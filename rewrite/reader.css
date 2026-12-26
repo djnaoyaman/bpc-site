@@ -26,3 +26,6 @@ main{max-width:1020px;margin:0 auto;padding:clamp(24px,5vw,64px) 22px 64px;min-h
 .art-panel{margin:0;background:#231f1a}
 .art-panel img{display:block;width:100%;height:auto}
 @media(max-width:560px){.art-panels:not(.proof-panels){gap:6px}.view-controls button{min-height:44px}.view-controls a{min-height:44px;display:flex;align-items:center}}
+
+.dialogue audio{display:block;width:100%;max-width:100%;margin-top:10px;height:42px}.filter fieldset label{display:inline-flex;align-items:center;gap:5px;min-height:44px;cursor:pointer}.filter fieldset input{accent-color:#4c5b48}
+@media print{.dialogue audio{display:none}}

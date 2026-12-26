@@ -15,7 +15,7 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const deepened=new Set(['th','kh','mx','in','vn','np','tr']);
+const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo']);
 let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
  assert.equal(e.status,'script',e.id);
@@ -111,7 +111,20 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   assert.equal(ep.art.scenes.length,ep.scenes.length,id);
   assert.deepEqual(ep.art.scenes.flat().map(x=>x.path),release.manga.assets.map(x=>x.path.slice('rewrite/'.length)),id);
  }
- if(release.audio)release.audio.assets.forEach(hashFile);
+ if(release.audio){
+  release.audio.assets.forEach(hashFile);
+  assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
+  assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);
+  assert.deepEqual(ep.recording.lines.map(l=>l.path),release.audio.assets.map(a=>a.path.slice('rewrite/'.length)),id);
+ }else assert.equal(ep.recording,undefined,id);
+}
+const costume=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/costume-studies.json',import.meta.url),'utf8'));
+assert.equal(costume.schema,1);
+for(const [id,a] of Object.entries(costume.studies)){
+ assert.ok(data.episodes.some(e=>e.id===id)&&a.status==='draft'&&a.review&&a.source,id);
+ assert.ok(a.path.startsWith('rewrite/versions/'+id+'-costume-study-v')&&a.path.endsWith('/model.webp')&&a.width>=900&&a.height>=600,id);
+ assert.ok(a.references.every(k=>guide.includes('|'+k+'|')),id);
+ hashFile(a);
 }
 assert.equal(stats.artProofs,data.episodes.filter(e=>e.artProof).length);
 assert.equal(stats.script,332);

@@ -11,7 +11,8 @@
     "reported": "予定より早く到着し、受付の戻り時刻を確認して荷物を預け、後で戻ったという本人の報告。",
     "adapted": "個室ホテルを架空の相部屋の宿に置き換え、登場人物と出会いを創作。",
     "related": [
-      "sg08"
+      "sg08",
+      "sg11"
     ]
   },
   "sg04": {
@@ -190,7 +191,10 @@
     "title": "Moroccan National Tourist Office, Medina in Fez",
     "url": "https://www.visitmorocco.com/en/travel/fez/medina",
     "reported": "バブ・ブージュルード門の青・緑色のゼリージュ、旧市街と職人の集まる通りについて確認。",
-    "adapted": "ヤスミン、イドリス、ラシードら、工房、盗難未遂、会話と個々の作品は創作。"
+    "adapted": "ヤスミン、イドリス、ラシードら、工房、盗難未遂、会話と個々の作品は創作。",
+    "related": [
+      "ma03"
+    ]
   },
   "eg03": {
     "kind": "context",
@@ -231,7 +235,10 @@
     "title": "Ride With Dreams, (Bolivia) What I did in La Paz",
     "url": "https://ridewithdreams.com/bolivia-lapaz/travel/",
     "reported": "クスコからの欠航・遅延のあと、新しく知り合った旅人とラパスに到着した本人の記録。",
-    "adapted": "トマスとの到着後の出会い、湖方面の移動・宿・会話は創作。"
+    "adapted": "トマスとの到着後の出会い、湖方面の移動・宿・会話は創作。",
+    "related": [
+      "bo05"
+    ]
   },
   "bo04": {
     "kind": "context",
@@ -245,7 +252,10 @@
     "title": "PROMPERÚ, San Blas neighborhood",
     "url": "https://www.peru.travel/attractions/san-blas-neighborhood",
     "reported": "クスコの工芸の地区、石畳の細い道、広場の生活景。",
-    "adapted": "イネスとの散歩とエレナの出会い、映像の仕事、会話は創作。"
+    "adapted": "イネスとの散歩とエレナの出会い、映像の仕事、会話は創作。",
+    "related": [
+      "pe07"
+    ]
   },
   "we01": {
     "title": "National Gallery, Carlo Crivelli: The Annunciation, with Saint Emidius (1486)",
@@ -764,5 +774,77 @@
     "url": "https://goturkiye.com/cappadocia",
     "reported": "カッパドキアの奇岩群と一般に妖精の煙突と呼ばれる地形。",
     "adapted": "レン、律、宿の客、案内人の旅程・会話は創作。訪問時の最新状況の保証ではない。"
+  },
+  "ma03": {
+    "title": "モロッコ政府観光局・モロッコ案内（フェズの工芸、p.27）",
+    "url": "https://www.visitmorocco.com/sites/default/files/atoms/files/maroc-ang.pdf#page=27",
+    "reported": "セッファリーン広場の金物職人、ネジャーリンの木工などを紹介。",
+    "adapted": "金属を打つ音を道案内に使う場面と工房の事件・人物は創作。",
+    "kind": "context"
+  },
+  "eg06": {
+    "title": "ANU Press, カイロの天幕製作の研究（2014年）",
+    "url": "https://press-files.anu.edu.au/downloads/press/p288791/html/ch03.xhtml?page=5&referer=",
+    "reported": "バーブ・ズワイラ付近の天幕職人による綿布のアップリケ、下絵と縫製の工程。",
+    "adapted": "劇中の幕は創作。特定の実在工房、演劇、衣服を再現しない。",
+    "kind": "context",
+    "related": [
+      "eg04"
+    ]
+  },
+  "eg07": {
+    "title": "エジプト観光考古省・ルクソール神殿",
+    "url": "https://egymonuments.gov.eg/monuments/luxor-temple",
+    "reported": "ルクソールの神殿の来歴と建築を紹介。",
+    "adapted": "街歩きの位置づけの確認。劇団とレンの出来事は創作。",
+    "kind": "context"
+  },
+  "pe06": {
+    "title": "UNESCO World Heritage Centre, City of Cuzco",
+    "url": "https://whc.unesco.org/en/list/273/",
+    "reported": "インカ時代の都市構造にスペイン植民地期の建造物が重なる歴史地区。",
+    "adapted": "道を歩く人物、上映会、地域の対立は創作。",
+    "kind": "context",
+    "related": [
+      "pe05"
+    ]
+  },
+  "pe07": {
+    "title": "UNESCO World Heritage Canopy, Cuzco",
+    "url": "https://whc.unesco.org/en/canopy/cuzco/",
+    "reported": "サン・ブラスの工芸と住民の文化的な活動、歴史地区の保全に関する事例。",
+    "adapted": "劇中の作家、映画・上映会と許諾の対立は創作。",
+    "kind": "context"
+  },
+  "bo05": {
+    "title": "ラパス市観光情報・Mi Teleférico 緑線",
+    "url": "https://lapaz.bo/turismo/sur-teleferico-verde/",
+    "reported": "ラパスの索道は市民の公共交通としても利用される。",
+    "adapted": "到着時の車窓、トマスと宿主のやり取りは創作。",
+    "kind": "context"
+  },
+  "sg09": {
+    "title": "Singapore Land Transport Authority, The Downtown Line, p.10",
+    "url": "https://www.lta.gov.sg/content/dam/ltagov/who_we_are/statistics_and_publications/books/pdf/The_Downtown_Line_book.pdf#page=10",
+    "reported": "ダウンタウン線は全線地下の自動運転鉄道。",
+    "adapted": "レンとノアの出会い、駅での会話と列車内の構図は創作。",
+    "kind": "context",
+    "related": [
+      "sg10"
+    ]
+  },
+  "sg10": {
+    "title": "Singapore LTA, Downtown Line system map (2025年1月)",
+    "url": "https://www.lta.gov.sg/content/dam/ltagov/news/press/2025/250124_DTL_system_map_AnnexA.pdf#page=1",
+    "reported": "青で示されたダウンタウン線にJalan Besar（DT22）がある。",
+    "adapted": "漫画の地図は正確な交通案内ではなくイメージ。",
+    "kind": "context"
+  },
+  "sg11": {
+    "title": "Urban Redevelopment Authority, Jalan Besar Conservation Area",
+    "url": "https://www.ura.gov.sg/conservation/find-a-building/conservation-portal/jlnbsr/",
+    "reported": "低層のショップハウスが並ぶ保全地区。",
+    "adapted": "宿、内装、人物と会話は架空。",
+    "kind": "context"
   }
 }

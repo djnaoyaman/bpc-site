@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "studies": {
+    "ma-03": {
+      "name": "型取り屋",
+      "status": "draft",
+      "references": [
+        "F01",
+        "F07",
+        "F41"
+      ],
+      "path": "rewrite/versions/ma-03-costume-study-v1/model.webp",
+      "sha256": "8d0b7ad677c3839034bf4facb9d3c3cccde76bda8a480623d93d32a6cfe2cacd",
+      "width": 1536,
+      "height": 1024,
+      "review": "右腰の張り出し、橙の裏、正面と左右と背面の位置を目視。ポケットの形が正面でやや台形に見えるため四角の型を再調整。既刊顔の個別照合は未了。",
+      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+    },
+    "eg-07": {
+      "name": "幕屋",
+      "status": "draft",
+      "references": [
+        "F05",
+        "F12",
+        "F42"
+      ],
+      "path": "rewrite/versions/eg-07-costume-study-v1/model.webp",
+      "sha256": "66f435a9ae1ff33bc6547d465a6a6c797367259d8413970d0fd614ad37793dbe",
+      "width": 1536,
+      "height": 1024,
+      "review": "左肩の外布、反対側の平坦さ、斜めの背面を四方向で照合。外布の接合、薄さ、既刊顔の個別照合は未了。",
+      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+    },
+    "pe-03": {
+      "name": "カストディアン",
+      "status": "draft",
+      "references": [
+        "F06",
+        "F10",
+        "F43"
+      ],
+      "path": "rewrite/versions/pe-03-costume-study-v1/model.webp",
+      "sha256": "32126a24fb448ab3916bb8ae0876a43f0153800a0be43f8ea604d48792010bd5",
+      "width": 1536,
+      "height": 1024,
+      "review": "深緑の左右対称の輪郭と銀の鍵の列、背面の無装飾を照合。鍵の数と手持ちの小物は当該場面ごとに確定する。既刊顔の個別照合は未了。",
+      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+    },
+    "bo-04": {
+      "name": "マーチャント",
+      "status": "draft",
+      "references": [
+        "F06",
+        "F11"
+      ],
+      "path": "rewrite/versions/bo-04-costume-study-v1/model.webp",
+      "sha256": "7dc887a2dcf3b1394b0879f149c2fbcf771c5f90db16da7e15582f5f43c7c3d1",
+      "width": 1536,
+      "height": 1024,
+      "review": "既刊bo-04-panel-04の灰髪・幅広の茶帽・黄土の長上着と整合。内側のみ赤茶の新規ベストと白線。右胸の札の位置を保持。横顔と背面は新規案、既刊全カットとの照合は未了。",
+      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+    },
+    "sg-01": {
+      "name": "スプール",
+      "status": "draft",
+      "references": [
+        "F01",
+        "F02"
+      ],
+      "path": "rewrite/versions/sg-01-costume-study-v1/model.webp",
+      "sha256": "56c2cc22f9bdac9e9c06a23b89282368ade8f0f88d5bd87c73b0878cc2379a7a",
+      "width": 1536,
+      "height": 1024,
+      "review": "既刊の葡萄色上着、青い欠け輪、琥珀色の駒と照合。二番目と三番目の側面が同じ向きで片側が欠落しており、全方向設定画として未合格。再生成が必要。",
+      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+    }
+  }
+}

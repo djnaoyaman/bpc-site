@@ -1,10 +1,13 @@
 {
   "episodes": 332,
   "arcs": 31,
-  "script": 308,
-  "outline": 24,
-  "scenes": 1300,
-  "lines": 1932,
-  "sources": 77,
-  "sourceLinkedScripts": 100
+  "script": 332,
+  "outline": 0,
+  "scenes": 1367,
+  "lines": 2157,
+  "sources": 95,
+  "sourceLinkedScripts": 116,
+  "newManga": 0,
+  "newAudio": 0,
+  "completePublished": 0
 }

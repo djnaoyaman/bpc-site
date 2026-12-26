@@ -1,30 +1,43 @@
-@fr-01|戸口で、あと少し
-雨の石橋を渡り、レンは小さな映画会へ入る。言葉の分からないところが多かったのに、隣の女性と同じ場面で笑った。
->レン|Did you enjoy the film?|映画、面白かったですか？
->女性|I did. Especially the scene at the station.|ええ。特に駅の場面が好き。
-終演後、二人は外で傘を開く。彼女は旅行中だという。レンは自分も明日には発つと話し、彼女の好きな町を聞いた。
->女性|What made you come here?|どうしてここに来たの？
->レン|I wanted to see where the stories came from.|物語が生まれた場所を見てみたかったんです。
->女性|And did you find what you were looking for?|探していたものは見つかった？
->レン|A few things I wasn't looking for, actually.|むしろ、探していなかったものをいくつかね。
-カフェの灯りが見える。二人はそこで話を続ける。彼女の次の旅と、レンが歩いた山や市場。レンは日本で待ってくれる人がいることも語る。
->レン|Would you like to stay for one more coffee?|もう一杯だけ一緒にコーヒーを飲みませんか？
->女性|I'd love to, but I have an early train.|そうしたいけど、明日は早い列車なの。
->レン|Then shall we walk to the station together?|じゃあ駅まで一緒に歩きませんか？
->女性|That would be lovely.|いいですね。
-駅の入口で、彼女が手を振る。景色を忘れても、この会話は覚えていそうだ。レンは何も始まらない出会いにも、旅に出る理由があると思った。
-@es-01|旅の終わり、また旅へ
-バルセロナの工房でマルタが古い布を見せる。レンはこれまで世界で会った職人を思い出し、どうやってこの色を残すのか教わる。
->レン|How do you keep the old fabric in such good condition?|この古い布をどうやってこんなによい状態で保つんですか？
->マルタ|With care, and by not trying to make it look new.|大切に扱って、新品のように見せようとしないことね。
-工房を閉める時間にマルタと昼食へ。彼女が日本へ帰るのか聞き、レンは帰国するけれど旅を終える気はないと答える。
->マルタ|So, is this the end of your trip?|じゃあこれで旅も終わり？
->レン|This trip, yes. Traveling, no.|今回の旅はね。でも旅をすることは終わらない。
-リナから東京へ行く日程を相談したいと連絡が届く。レンは日本で会いたい店や散歩道を考える。マルタがその様子を見て笑う。
->マルタ|Someone you're looking forward to seeing?|会うのを楽しみにしている人？
->レン|Yes. She's never seen my part of Tokyo.|うん。彼女は僕の住む東京の辺りをまだ見たことがないんだ。
-数日後、東京の修理工房。ハルがレンの帰りを迎える。仕事の合間に彼は、リナへの返事を送る。
->レン|I'll show you my favorite places. When can you come?|僕の好きな場所を案内するよ。いつ来られる？
->リナ|Soon, I hope. And you're coming back to Singapore, right?|もうすぐだといいな。それであなたもシンガポールに戻ってくるんでしょ？
->レン|You bet. I know exactly where I'm having breakfast.|もちろん。朝ごはんを食べる場所も決まってるよ。
-レンは壁の地図を眺める。旅はいつも、誰かの名前から始まる。今度の出発はまだ先だが、行きたい場所はもうある。
+@fr-01|戸口で、あと少し|fr01
+フランス東部のジュラ地方、ドール。レンは運河沿いの石の街並みを歩いた。古い家々の間にたちのぼる食事の匂い、雨に濡れた石橋の手すり、水に落ちる屋根の影。旅の終盤に買った切符は、次の目的地へ向かう短い時間を残してくれている。今日はまっすぐ宿へ行くつもりだった。
+>レン|Is the old town this way?|旧市街はこちらですか？
+>通りすがり|Yes. Follow the water for a little while.|ええ。少し水辺に沿って歩いてごらん。
+橋を渡ると茶色のコートの女性が小さな荷車を引いていた。映写の道具を運んでいるという。レンが手伝おうとすると、彼女は荷物より入口の戸を押さえてほしいと頼んだ。レンは濡れた石段の端を空け、女性を先に通す。
+>上映係|Could you hold the door for me?|ドアを押さえていてもらえますか？
+>レン|Of course. Is there a film showing here tonight?|もちろん。今夜ここで映画の上映があるんですか？
+女性は地域の小さな映画会を開くクレールと名乗った。彼女が戸の外の石台にランタンを置く。夕方、レンはその灯りに誘われて入った。スクリーンには石橋を小さな荷車で渡る人。台詞の少ない短い創作映画だった。席の後ろから観て、ネヴァ川の小劇場やスールで見た舟を思い出した。見せる人と見る人には、それぞれの仕事がある。
+>レン|I didn't understand every word, but I loved the scene on the bridge.|全部の言葉は分からなかったけど、橋の場面が好きでした。
+>クレール|That's one reason I like showing short films. There's room for what people bring with them.|短編映画を上映するのが好きな理由の一つよ。見る人それぞれが自分の経験を持ち込める余地があるから。
+客が帰り始めて、クレールは映写機を片づけようとする。レンは自分の話をしすぎないよう気をつけたが、戸口でまだ名残惜しくなった。ここに来た理由は、通り過ぎるだけのつもりだった場所がいつの間にか新しい出会いになったからだ。
+>レン|Would you mind if I stayed a little longer?|もう少しここにいてもいいですか？
+>クレール|Not at all. There's a little time before I have to lock up.|もちろん。鍵を閉めるまで、もう少し時間があるわ。
+二人は戸口のそばでしばらく話す。レンは帰国する日が近いこと、東京で修理工房の仕事が待っていることを伝えた。クレールも今の町が好きだが、時々遠くの人と映画を観たくなるという。レンは一人旅をしても、人との約束が増える方が面白いと話した。
+>クレール|So, did you find what you were looking for on this trip?|じゃあ、今回の旅で探していたものは見つかった？
+>レン|A few things I wasn't looking for, actually.|むしろ、探してなかったものをいくつかね。
+近くのカフェで少し話すことになった。翌朝の移動があるレンに、クレールは無理をしないよう言った。もう少し一緒にいたい気持ちもあるが、レンはこの旅で予定を守ることの意味を知った。
+>レン|Would you like to have one more coffee before we go?|帰る前に、もう一杯だけコーヒー飲みませんか？
+>クレール|I'd love to. But only if we both make our plans tomorrow.|ぜひ。でも二人とも明日の予定に間に合うようにね。
+雨は弱まっていた。木の椅子やランタンを片づけた後、レンはクレールと戸口で別れた。急いで旅を続けることも、ずっとその場に残ることも、どちらもできた。今のレンには、今日の楽しかった時間をそのまま持って去ることができる。バルセロナでマルタを訪ねたら、約束どおり帰る。
+@es-01|旅の終わり、また旅へ|es01
+バルセロナのエル・ボルン。石の建物の狭い路地に、古い職人街の記憶と今のデザインの店が隣り合っていた。レンは布を直す仕事をしているマルタの小さな工房を訪ねた。戸口から色の異なる布が見える。古い布と同じように見えても、手に入った経緯や役目は違う。
+>レン|How do you keep old fabric in such good condition?|古い布をどうやってよい状態で保っているんですか？
+>マルタ|With care, and by not trying to make every piece look new.|大切に扱って、何でも新品のように見せようとしないことね。
+マルタは古い布の横に、練習用の別の布を置いた。レンは古い布に手を伸ばしかけ、途中で止める。最初に使うものを決めてから試す。サマルカンドの新しい試し紙やスールの試し台のことを彼女に話し、渡された別の布をそっと持った。
+>レン|Could we try it with that piece instead?|そちらの布で試してもいいですか？
+>マルタ|Yes. Hold this end, please.|ええ。こっちの端を持ってください。
+マルタが布を確かめる間、レンはこれまで出会った作り手の名前を手帳でたどった。サムの修理、イドリスの陶片、ルシアの稽古、エヴァと光を眺めた夜。新しいものを一つ持ち帰るよりも、何を直し何を残すかを伝える仕事がしたい。マルタはレンのザックに増えた修理の痕を見つけた。
+>マルタ|You've certainly put that bag to good use.|そのかばん、ずいぶん使い込んだわね。
+>レン|A good part of my trip is stitched into it now.|今回の旅のかなりの部分が、そこに縫い込まれてますね。
+工房を閉める時間に二人は近くで昼食を取った。窓の外を見て、レンはこのまま歩いてもう一つ知らない街へ行きたいと正直に話した。マルタは今度誰と一緒に旅をするつもりか聞く。
+>マルタ|Is this the end of your trip, then?|じゃあこれで旅は終わり？
+>レン|This trip, yes. Travelling, no. There are people waiting to show me their towns again.|今回の旅はね。でも旅は終わらない。また自分の町を案内してくれる人が待ってるから。
+帰路の途中、レンはナヴォの写真を返す手配とヴェーラ、ミハイル、サルマへの覚え書きを準備した。新しい紙と木札は自分の物である。借りた写真とは別に保管している。自分がどの土地で実際に何をしたか、何を聞いただけかを一つずつ確認する。リナから東京へ行く日程の連絡が届いた。
+>リナ|I've booked the trip. Are you still going to be in Tokyo then?|予約したよ。その時は東京にいるんだよね？
+>レン|I'll be there. I want to show you what ordinary life is like here.|いるよ。こっちの普段の暮らしを君にも見せたいんだ。
+数日後、東京。修理工房でハルの前にザックを置くと、彼は手を伸ばしてファスナーを見る。レンはサムが直してくれた跡を説明し、旅で出会った人へ写真や連絡を返す時間を取った。ハルは一枚の伝票を渡した。
+>ハル|Welcome back. Ready to get your hands dirty again?|おかえり。また手を汚して働く準備はできたか？
+>レン|I am. But let's have breakfast first.|もちろん。でも先に朝ごはんにしよう。
+約束の日、レンはリナを自分の街の駅で迎えた。まず修理工房の仲間を紹介し、二人で昔から通う食堂へ行く。マヤが初めての朝にしたように、レンもリナに食事の注文を教えた。今度は自分が案内する側だ。
+>リナ|And you're coming back to Singapore, aren't you?|それで、シンガポールにもまた来るんでしょう？
+>レン|You bet. I know exactly where we'll have breakfast.|もちろん。どこで一緒に朝ごはん食べるかも決めてあるよ。
+食後、レンは新しい紙に次の旅で会いたい人たちの名前を書いた。ノア、ナヴォ、ヴェーラ、スールのラシド、そしてマヤ。旅に出る前、レンは行き先を選ぶのが自由だと思っていた。今は、帰る場所も迎える相手もいるからこそ自由なのだと思う。夜、誰かを助けに出る時にも、その人が次の朝を自分で選べることを先に考える。壁の地図にはまだ白い場所がある。出発は明日ではない。それでいい。

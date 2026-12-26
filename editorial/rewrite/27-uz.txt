@@ -1,0 +1,112 @@
+@uz-01|青い屋根の町|uz01
+サマルカンドに着いた翌朝。レンはレギスタン広場の前で足を止めた。青いタイルの装飾は光の向きで違う色に見える。マドラサの外壁の幾何学模様を眺めてから、知らない町でいつもするように、一枚目の切符ではなく朝ごはんの場所を探した。茶を飲んでいた男が、彼の紙の地図に指を置く。
+>レン|Excuse me, is there a market nearby?|すみません、近くに市場はありますか？
+>男|Siyob Bazaar. It's not far, but you're going the wrong way.|シヨブ市場だね。遠くはないけど、反対だよ。
+焼いたナンを少し買い、市場で朝を過ごす。パンをちぎった指に粉がついている。リンから預かった案内の表を見て工房を訪れると、紙を扱うナヴォが茶を入れてくれた。レンは鞄から紹介状を出すが、裏は伏せたまま、その記載を本人に見せてよいか尋ねた。
+>ナヴォ|You're the friend Lin told me about, aren't you?|リンが話してた友達って、君だね？
+>レン|That's right. There's a note on the back. Shall I show it to you?|そうです。裏にメモがあります。お見せしても？
+裏にあったのは、ナヴォが調べている古い紙の来歴についての記号だった。ナヴォは自分の木箱を示す。家族から預かった紙に六つの穴があり、それを傷と決めてよいか迷っていた。レンが蓋に手を伸ばしかけるのを見て、首を横に振る。
+>ナヴォ|I'd like a second pair of eyes, but let's leave it closed until tomorrow.|一緒に見てほしいんだ。でも明日までは閉じておこう。
+>レン|Of course. Is there anything I should bring?|もちろんです。何か持ってきた方がいいですか？
+工房には別に売るための手すき紙もあった。生成りの紙に光を透かすと、細い繊維が見えた。レンは一枚買いたいと思ったが、先に製紙の話を聞きたいと言った。ナヴォは明日、紙の作り手を訪ねるつもりだと告げる。
+>ナヴォ|If you like, we can have tea first and go together.|よければ、先にお茶を飲んで一緒に行こう。
+>レン|I'd love to. I didn't expect to be staying here this long.|ぜひ。こんなに長居するとは思ってなかったな。
+夜、宿で洗濯する。レンは次の移動を一日延ばせることを確かめてからリナに連絡を入れた。青い建物の写真を送るつもりだったのに、彼女に見せたいのは、まだ一度も明けていない木箱だった。
+@uz-02|触れない紙|uz02
+ナヴォは木箱を開けた。中の古い紙を照明の下で眺める。四つの角張った穴と、もう少し離れて並んだ二つの丸い穴。レンには破れに見えたが、ナヴォは決めつけない。棚から別の新しい紙を出してきた。
+>レン|May I take a closer look without touching it?|触らずに、もう少し近くで見てもいいですか？
+>ナヴォ|Yes. Leave it in the box, though.|いいよ。ただ、箱からは出さないでね。
+工房を出た二人は、市街地の外にあるコニギルを訪れた。水の流れに沿う緑。紙の工房では桑の樹皮から繊維を取り、水でほぐし、すき、乾かし、表面を磨いていた。すでに販売用にできている紙の色は一枚ずつ微妙に違う。ナヴォは作業を邪魔しない場所を聞いてから見学する。
+>レン|How long does it take to make a sheet like this?|こういう紙を一枚作るのに、どれくらいかかるんですか？
+>案内の人|It depends on the stage of the work. Drying alone takes time.|工程によるよ。乾かすだけでも時間がかかるからね。
+ナヴォの仕事は手すき紙の制作そのものではなく、依頼を受けて古い紙を扱い展示に備えることだ。新しい試し紙を手にして、かつての紙の使い方と、これからの保存方法は別の問題だと説明する。帰り道、レンは手を動かして覚えるのが好きだと話した。
+>ナヴォ|We can make a test sheet. Would you like to help?|試し紙を作ってみようか。手伝いたい？
+>レン|Yes, as long as it won't put the original at risk.|はい。元の紙を傷めないなら。
+工房に戻り、ナヴォは木箱の中の紙を動かさずに、必要な位置だけを記録した。レンは別紙に線を引く練習をする。線の間隔を一つ間違えたが、試し紙なので新しい紙でやり直せる。
+>レン|I got the spacing wrong. Can I start again?|間隔を間違えた。やり直してもいい？
+>ナヴォ|That's exactly why we're using a separate sheet.|そのために別の紙を使ってるんだよ。
+レンは東京の修理工房を思い出した。ハルがいつも一枚余分に材料を残す理由を、ずっと無駄な用心だと思っていた。知らない場所で同じことを教わるたびに、自分の仕事が少し違って見える。
+@uz-03|空の額と市場|uz03
+翌日、工房に無地屋が現れた。繭のように丸く張り出した象牙色の肩と、袖の奥まで伸びる黒い手袋。椅子の布の端をそろえ、空の木枠を立てる。展示に使う紙を選びたいという。レンには彼の衣装が、何も描かれていない額と同じくらい印象に残った。
+>無地屋|I'd like one piece that looks finished. Something we can put straight on the wall.|そのまま壁に掛けられる、完成した感じの一枚が欲しいんです。
+>ナヴォ|I haven't decided what I'm going to show.|まだ何を展示するか決めていません。
+無地屋は新しい紙の方を指す。展示費を負担するので、傷の目立つ紙は人に見せないという案だった。レンは、新しい紙なら古い紙は安全だと早合点しかける。しかしナヴォが「これはまだ仕事に必要」と試し紙を引き寄せた。
+>レン|Would you rather display the new sheet?|新しい紙の方を展示したいんですか？
+>ナヴォ|Not if people are going to mistake it for the old one.|それを古い紙だと思われるなら、出したくないね。
+見本の額だけを預けて無地屋は帰った。ナヴォは材料の追加を買いに出る。市内の市場では乾いた果物や丸いナンが並び、店ごとの声が飛び交う。彼は普段の仕事の仲間に会い、使った端切れを見せた。仲間は穴を見て、いつ付いたか分からないものを断定しない方がいいと話す。
+>仲間|Do you know who used the old sheet?|その古い紙を誰が使ったか分かる？
+>ナヴォ|Only part of its story. I'm still looking into the rest.|一部分だけね。残りは今も調べてる。
+レンは量り売りの果物を買うとき、まず自分で値段と量を聞いた。言い間違えて売り手と笑う。ナヴォは額の中で見せるものと、そばに置くものを分ければどうかと言い出す。
+>レン|Could we show the work and its history side by side?|作品と、その来歴を並べて見せられませんか？
+>ナヴォ|If we can explain which is which, I'd like that.|どっちが何か伝えられるなら、それがいいな。
+宿へ戻る途中、レンは両手に持った果物と紙袋の重さで財布の残りを思い出した。展覧会の費用を受け取れば次の旅が楽になるかもしれない。ナヴォの仕事の価値を、自分の旅費と取り違えそうになった。
+@uz-04|紙を囲む夕飯
+宿の共用台所で、旅人のミナとアレックスが夕飯をどうするか相談していた。レンの買ってきたナンを分け、三人でプロフを出す店へ行く。米に肉やにんじんの味が染み、皿の湯気が低い照明に上る。旅人たちの行き先は三方向だ。
+>ミナ|Are you going to Bukhara next?|次はブハラへ行くんですか？
+>レン|Not this time. I'm helping someone with an exhibition here.|今回は行かないんだ。ここで展示を手伝ってるから。
+アレックスは旅行の残りを数えて、ホテルに戻る前にもう一か所回ろうと言う。レンも以前なら同行しただろう。今は翌朝の約束がある。店の外に出て、覚えたばかりの方角をミナに教えた。
+>アレックス|Want to come with us for a walk?|一緒にもう少し歩かない？
+>レン|I'll pass tonight. I've promised to be somewhere early tomorrow.|今夜はやめとく。明日の朝早く、約束があるんだ。
+翌朝、ナヴォが準備した試し紙に四つの角張った穴と二つの丸い穴の位置を記す。古い紙は木箱に残したまま。ナヴォが以前の仕事で用意していた試験用の部材を置くと、四つは合うが、残る二つに同じ部材は合わない。
+>レン|Those four line up. What about the other two?|四つは合ったね。残りの二つは？
+>ナヴォ|Let's not assume they're all there for the same reason.|全部同じ理由で開いたとは限らないよ。
+レンは自分の旅先のメモを思い返す。オーストラリアでも二つの時刻を別々のものとして見て初めて意味が分かった。二つの穴をふさぐ前に、何を確かめるべきかを書き出す。
+>レン|Should I leave these two blank for now?|ここ二つは、とりあえず空けておく？
+>ナヴォ|Yes. We might learn something from them tomorrow.|うん。明日、何か分かるかもしれないから。
+その夕方、ミナから展示の場所を聞かれた。レンは許可を取ってから案内すると返事をした。食卓で会っただけの旅人が自分たちの仕事に関心を持ってくれる。それを面白いと思うのは、観光地の名を覚えた時とはまた違う喜びだった。
+@uz-05|残した穴の理由
+風のある朝、工房の戸を閉めて紙を扱う。ナヴォは古い紙を保管したまま、試し紙専用の小さな治具で試す。レンが二本脚の部材を差し、外しても同じ位置に戻せると気づく。形が似ていることは意味の証明にならないが、調べる余地は残る。
+>ナヴォ|Try the piece with two pegs on the test sheet.|試し紙で二本脚の方を試してみて。
+>レン|It fits. And I can take it out again.|合った。しかもまた外せるね。
+ナヴォは「右の二つも傷だろう」と言われた時には埋める案まで考えたと話した。家族に頼まれた仕事を早く終えたかったのだ。レンはいつも次の切符を探している自分に置き換え、何も言えなくなる。
+>レン|Were you under pressure to finish the work?|早く終わらせるように言われてたの？
+>ナヴォ|A little. I wanted to impress the people who'd trusted me with it.|少しね。任せてくれた人を喜ばせたかったんだ。
+無地屋から催促の連絡が来る。ナヴォは穴の来歴を決めつける説明を避け、元の紙の保存方法を専門家とも相談すると返事をした。展示では試し紙と位置の記録を中心にし、元の紙は必要な条件でのみ見せる。無地屋は渋い顔をする。
+>無地屋|You mean you'll leave part of the work unfinished?|つまり、一部は未完成のままにするんですか？
+>ナヴォ|I'm leaving the question open, not abandoning the work.|分からないことを保留するんです。仕事を放り出すのではなく。
+レンは無地屋に、自分もかつて写真の表だけを持ち歩いて結果を急いだことを話す。今は誰が作ったか、どんな判断があったかを知りたい。額の中が空白であることも展示の出発点になるのではないか。
+>レン|Would you consider showing the question as well as the answer?|答えと一緒に、問いも見せることは考えていただけますか？
+>無地屋|I'll think about it. But people still have to want to come.|考えましょう。ただ、見に来たいと思ってもらわないとね。
+夕暮れ、工房を出て二人はパンを買う。解決の手ごたえはまだ小さい。ナヴォは明日会場で試すと言い、レンに水を持たせてくれた。古い紙の穴は塞がっていないのに、レンには仕事が前へ進んだ気がした。
+@uz-06|二枚を並べる
+無地屋が工房の小さい会場に来た。黒い手袋で用紙の端をそろえ、完成品一枚だけを壁に出すという条件を再び示す。ナヴォは様子を確かめてから、試し紙を別の場所に置く。古い紙の状態は写真と説明で示し、元の紙は不用意に動かさない。
+>無地屋|Why not show a single finished piece? Wouldn't that be easier to understand?|完成品一枚だけにしませんか？その方が分かりやすいでしょう。
+>ナヴォ|I'd rather show them how we got here, too.|ここに至るまでのことも見てもらいたいんです。
+ナヴォは制作した試し紙に自分の名前を書き、手すきの紙の供給元、元の紙の所有者や来歴の確認状況も区別して札に書いた。無地屋は作者欄を一つにした方が見やすいと言う。
+>ナヴォ|If we leave the makers' names out, I won't agree to the display.|作り手の名前を外すなら、展示には同意しません。
+>レン|We could make each label shorter without removing anyone's name.|誰の名前も外さず、説明を短くすることはできそうです。
+無地屋は腕を組んだ。彼は以前、複雑な説明で観客が作品を通り過ぎたのを見たことがあると言う。そこでレンは、宿の旅人や市場の仲間に短い試し見学を頼むことを提案した。無地屋の懸念も、ナヴォの条件も実際の読者に聞ける。
+>無地屋|You want to see whether they understand the display before it opens?|展示を始める前に、伝わるか確かめるんですか？
+>レン|Exactly. We needn't guess what people will notice.|そうです。何に気づくか、想像だけで決めなくていい。
+ミナとアレックスにはナヴォの許可を受けて案内を出した。市場の仲間にも連絡する。小さい会場の入口に、試し紙の横へ置いた空の額。人の動線を確認して、邪魔になっていた椅子を片づける。
+>ミナ|I thought the frame held the original at first. Can you make that clearer?|最初、額の中が原本だと思った。そこ、もっと分かるようにできる？
+>ナヴォ|That's helpful. I'll change the opening label.|助かるよ。最初の説明を変えよう。
+明日に向けてナヴォは札を書き直し、無地屋は照明を調整した。レンは会場の外で旅人たちと茶を飲む。工房に来ない予定だった人が「明日また」と言って別れた。
+@uz-07|名前を書く朝|uz04
+朝の工房には市場の仲間が先にやって来た。ナヴォは紙の来歴を約束できる部分と調査中の部分に分け、自分が試した穴の位置を見せた。見学者が治具を手にしたいと申し出ると、ナヴォは体験用の別紙へ案内する。
+>見学者|Is this the actual old paper?|これが実物の古い紙なんですか？
+>ナヴォ|No, this is a test sheet I made. The photograph shows the old one.|いいえ、これは私の試し紙です。写真に古い方が写っています。
+無地屋は入口で、説明を最後まで読む人と紙の手触りに惹かれる人の両方を見ていた。最初に額を持ち込んだ時のように、観客を一つの動線に並べることはしない。彼は試し紙の余白を見て、今のままでよいと伝える。
+>無地屋|People seem to understand the difference now.|今度は違いが伝わっているようですね。
+>ナヴォ|They can ask questions. That's the point of leaving room here.|質問してもらえます。ここに余地を残した意味があるんです。
+レンは旅人たちと別れる。ミナは市場で別の人に声をかけられて予定を変えたと話す。アレックスは次の町の宿を決めたら写真を送るという。レンは買ったナンの残りを分け、連絡先を交換した。
+>アレックス|If you're ever in my city, let me know.|いつか僕の街に来たら、連絡してね。
+>レン|I will. Don't be surprised if I actually turn up.|連絡するよ。本当に現れても驚かないでね。
+レンは売り場で一枚の新しい紙を選んだ。表面の細い繊維が気に入ったのだ。ナヴォに何を書くか決まっているか聞かれて、まだ何も、と答える。
+>ナヴォ|Are you going to write something on it?|それ、何か書くつもりなの？
+>レン|Eventually. I like having a little room left for later.|いずれね。あとで使える余白があるのが好きなんだ。
+夕方、ナヴォは名前を書いた試し紙を自分の机に戻した。右の二つの穴は調べる余地として残す。レンは自分で買った紙だけを宿の鞄にしまった。土産が増える一方で、旅費は減っている。それなのに、帰ることばかり考えていた到着の日より心が軽い。
+@uz-08|劇場へ行く写真
+ナヴォは一枚の古い舞台写真を見せた。暗い舟のような輪郭、白い縁、空いた椅子。劇場の知人にもらった複製で、サンクトペテルブルクから来たものだという。紙の穴との直接の関係はまだ分からない。
+>ナヴォ|Take a look at this. What does the dark shape remind you of?|これを見て。暗い形、何に見える？
+>レン|A boat, maybe. Do you know what it was made of?|舟かな。何でできていたか知ってる？
+ナヴォはヴェーラという劇場技師の名前を知らせた。実物の写真や図の所有者とは別の人物で、舞台の仕事を知っている。彼女に連絡してよいか聞き、本人の了承を得てから訪ねることにした。
+>レン|Would she mind if I got in touch?|僕が連絡しても大丈夫かな？
+>ナヴォ|I'll ask her first. She'll be better able to tell you than I am.|先に聞くよ。私より彼女の方がよく教えられるはずだから。
+レンはナヴォの許可と返却の方法を確かめ、写真を借りた。試し紙は工房に残す。写真の持ち主への敬意を何より先に示すよう、裏に紙片を挟んでおく。鹿港から持ったメモと一緒にしない。
+>レン|When I've found out more, I'll send you a note and return the photograph.|もう少し分かったら連絡して、写真も返すよ。
+>ナヴォ|Good. Keep it with its sleeve so the edges don't get damaged.|頼むね。縁を傷めないよう袋に入れたままにして。
+ナヴォの工房を出ると、広場へ向かう通りに夕方の人が増えていた。レンはリナへ電話をかけた。旅を続けたいことと、その分彼女に会う日が遠のくことを両方話した。旅がただの逃げ道になっていないか、自分でも確かめたかった。
+>レン|I've got one more lead I'd like to follow. I don't want to keep putting our plans off, though.|もう一つ追ってみたい手がかりがあるんだ。でも、二人の予定を延ばし続けたくない。
+>リナ|Then let's set a date for us, and leave the other days for your trip.|じゃあ私たちの日を決めよう。それ以外の日は君の旅にして。
+帰国後に会う目安を決めて、レンは別の乗り継ぎを確かめた。ナヴォとの茶の時間、旅人と食べた米、作業の手ごたえ。写真には写らないものも持って、北の白い夜へ向かう。

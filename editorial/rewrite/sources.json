@@ -9,7 +9,10 @@
     "title": "James Clark, Hotel Review: Haising Hotel – Singapore",
     "url": "https://www.nomadicnotes.com/haising-hotel-singapore/",
     "reported": "予定より早く到着し、受付の戻り時刻を確認して荷物を預け、後で戻ったという本人の報告。",
-    "adapted": "個室ホテルを架空の相部屋の宿に置き換え、登場人物と出会いを創作。"
+    "adapted": "個室ホテルを架空の相部屋の宿に置き換え、登場人物と出会いを創作。",
+    "related": [
+      "sg08"
+    ]
   },
   "sg04": {
     "title": "Ruth & Jo’s Travel Blog, Our First Night: A Curry in Little India（2009年4月）",
@@ -498,5 +501,129 @@
     "reported": "鹿港の歴史ある街並みと地域の生活文化。",
     "adapted": "架空の工房、展示、次の旅の紹介状は創作。",
     "kind": "context"
+  },
+  "uz01": {
+    "title": "UNESCO, Samarkand – Crossroad of Cultures",
+    "url": "https://whc.unesco.org/en/list/603/",
+    "reported": "歴史地区、レギスタン等の建造物、文化交流の背景。",
+    "adapted": "市内散策、ナヴォと工房、紹介状、六つの穴の紙は創作。",
+    "kind": "context"
+  },
+  "uz02": {
+    "title": "Uzbekistan Travel, Konigil village and Meros paper Mill",
+    "url": "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
+    "reported": "コニギルの手すき紙工房と伝統的な製紙技術の復興、紙の色や製造工程。",
+    "adapted": "実在するコニギルの工房と架空のナヴォの工房は別。古い紙・保管・試し紙の治具と説明は創作。",
+    "kind": "context"
+  },
+  "uz03": {
+    "title": "David’s Been Here, Uzbekistan’s Ultimate Street Food – Rice Plov + Paper & Silk Workshop Tour（2019年）",
+    "url": "https://www.youtube.com/watch?v=UWBSyBEEsYU",
+    "reported": "サマルカンドで現地の製紙工房と絹の工場を訪ね、食事をした旅行者本人の映像説明。",
+    "adapted": "市場の店の会話、無地屋の額、材料・展示の条件は創作であり、動画内容を再現したものではない。"
+  },
+  "uz04": {
+    "title": "Meros, Meros Paper Mill, Konigil",
+    "url": "https://www.meros.uz/en/object/fabrika-meros-i-samarkandskaya-bumaga",
+    "reported": "コニギルの川と水車、伝統的製紙の復興、見学の場。",
+    "adapted": "ナヴォの展示は実在する工房・団体の展示ではなく、個々の試験と来訪者・会話も創作。",
+    "kind": "context"
+  },
+  "neva01": {
+    "title": "Chris Travel Blog, Russia – White nights and open bridges in St. Petersburg（2015年）",
+    "url": "https://www.christravelblog.com/russia-white-nights-and-open-bridges-in-st-petersburg-tbt/",
+    "reported": "白夜に体内時計が狂い、散策中に食事の時刻を忘れた旅行者本人の記録。",
+    "adapted": "スープの店、レンの到着日・移動経路、ヴェーラとの出会いと芝居は創作。"
+  },
+  "neva02": {
+    "title": "UNESCO, Historic Centre of Saint Petersburg and Related Groups of Monuments",
+    "url": "https://whc.unesco.org/en/list/540/",
+    "reported": "ネヴァ川と水路、歴史ある街並みの背景。",
+    "adapted": "架空の小劇場、空席卿、演目・観客、日程・会話は創作。訪問・入国の現行条件を述べる資料ではない。",
+    "kind": "context"
+  },
+  "neva03": {
+    "title": "Mariinsky Theatre, History",
+    "url": "https://www.mariinsky.ru/en/about/history/mariinsky_theatre/",
+    "reported": "サンクトペテルブルクの実在する劇場の歴史、舞台芸術の蓄積。",
+    "adapted": "マリインスキー劇場とは別の架空の小劇場や装置、技師・作り手との会話を描く。",
+    "kind": "context"
+  },
+  "neva04": {
+    "title": "Prince of Travel, Around the Clock in St. Petersburg（2018年）",
+    "url": "https://princeoftravel.com/guides/around-the-clock-in-st-petersburg/",
+    "reported": "初夏の白夜の滞在、深夜も地平線の光が残った本人の記録。",
+    "adapted": "河岸での別れ、図面の来歴と具体的な移動は創作。渡航・橋の運行情報は断定しない。"
+  },
+  "om01": {
+    "title": "Visit Oman, Sur",
+    "url": "https://booking.visitoman.om/en/destination/sr3-1",
+    "reported": "オマーン東南部の港町、ダウ船建造の仕事、海運の文化。",
+    "adapted": "実在の景観と架空のサルマの工房・人物、模型と持ち出し条件を区別。現行の営業時間や渡航条件は保証しない。",
+    "kind": "context"
+  },
+  "om02": {
+    "title": "The Eternal Traveller, Sinbad the Sailor（2012年5月）",
+    "url": "https://theeternaltraveller.wordpress.com/2012/05/20/sinbad-the-sailor/",
+    "reported": "スールの造船所を訪れ、船体の曲面、木の匂い、仕事の音を感じた本人の記録。",
+    "adapted": "レンの見学・別の架空の工房での仕事と食卓の会話は創作。"
+  },
+  "om03": {
+    "title": "Oman Observer, The last of Sur’s dhow builders（2023年）",
+    "url": "https://www.omanobserver.om/article/1145329/features/arts/the-last-of-surs-dhow-builders",
+    "reported": "スールの木造船建造を続ける人物への取材、木材や作業の音・におい。",
+    "adapted": "サルマと見習いラシドの撮影・展示は別の架空の場面。実在職人の肖像や技法の詳細は再製作しない。",
+    "kind": "context"
+  },
+  "om04": {
+    "title": "Experience Oman, Fath Al Khair Center",
+    "url": "https://experienceoman.om/en/destinations/al-sharqiyah-south/fath-al-khair-center",
+    "reported": "スールの海事博物館に残る航海・造船の歴史、舟の展示。",
+    "adapted": "舟の試し台、長い板と木札、レンの別れは創作であり、センターの実際の活動と無関係。",
+    "kind": "context"
+  },
+  "sg07": {
+    "title": "National Heritage Board, Traditional Breakfast of Kaya and Kopi",
+    "url": "https://www.roots.gov.sg/ich-landing/ich/traditional-breakfast-of-kaya-and-kopi",
+    "reported": "カヤトースト、半熟卵、コピを組み合わせる朝食文化とその来歴。",
+    "adapted": "空港のカフェ、マヤ、スプールと灰色の客、ファリド、帰国と再会の約束は創作。",
+    "kind": "context"
+  },
+  "sg08": {
+    "title": "UNESCO, Hawker culture in Singapore",
+    "url": "https://ich.unesco.org/en/RL/hawker-culture-in-singapore-community-dining-and-culinary-practices-in-a-multicultural-urban-context-01568",
+    "reported": "さまざまな生活者が食事を共にするホーカーセンターの文化。",
+    "adapted": "宿の仲間とホーカーセンターで食卓を共にする場面の背景。リナ・アミル・旅行者と架空の店、会話は創作。",
+    "kind": "context"
+  },
+  "fr01": {
+    "title": "Mark Richards, Jura: Dole and Kembs – Lots of Canals（2024年12月）",
+    "url": "https://beatingthebounds.wordpress.com/2024/12/23/jura-dole-and-kembs-lots-of-canals/",
+    "reported": "旅の途中でジュラのドールに立ち寄り、水辺の旧市街と昼の休憩を楽しんだ本人の記録。",
+    "adapted": "レンの雨の日・小さな映画会と上映係クレール・劇中短編映画・全会話は創作。"
+  },
+  "es01": {
+    "title": "Spain.info, El Born Quarter",
+    "url": "https://www.spain.info/en/places-of-interest/el-born-quarter/",
+    "reported": "バルセロナの旧職人街の路地、現在の作り手や店の存在。",
+    "adapted": "マルタの布の工房、レンの帰途、借りた写真の返却・東京での再会は創作。",
+    "kind": "context",
+    "related": [
+      "es02",
+      "es03"
+    ]
+  },
+  "es02": {
+    "title": "Disseny Hub Barcelona, Textile Arts and Historic Clothing",
+    "url": "https://www.dissenyhub.barcelona/en/collection/textile-arts-and-historic-clothing",
+    "reported": "織物・歴史的衣服の収蔵を通じた繊維資料の背景。",
+    "adapted": "博物館とマルタの架空工房は別。古い布や練習用の布、会話は創作。",
+    "kind": "context"
+  },
+  "es03": {
+    "title": "Literally the World, Barcelona: El Born（2019年7月）",
+    "url": "https://www.literallytheworld.com/spain-blog/2019/7/4/barcelona-el-born",
+    "reported": "職人の店や食堂があるエル・ボルンを歩き、道に迷っては発見した本人の旅の記録。",
+    "adapted": "レンとマルタの実際の行動や工房、帰国後の出来事は創作。"
   }
 }

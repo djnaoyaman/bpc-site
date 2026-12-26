@@ -2,6 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import data from '../rewrite/data.mjs';
 import {episodes,dialogue,phrases} from '../data/content.mjs';
 const stats=JSON.parse(fs.readFileSync(new URL('../rewrite/status.json',import.meta.url),'utf8'));
@@ -14,9 +15,14 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const firstRelease=new Set(['sg','th','kh','mx','fr','es']);
+const firstRelease=new Set(['th','kh','mx']);
+let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
- assert.ok(e.status==='outline'||e.status==='script',e.id);
+ assert.equal(e.status,'script',e.id);
+ assert.equal(e.scriptSha256,createHash('sha256').update(JSON.stringify({id:e.id,title:e.title,scenes:e.scenes})).digest('hex'),e.id);
+ assert.ok(e.media&&[e.media.manga,e.media.audio,e.media.published].every(v=>typeof v==='boolean'),e.id);
+ assert.ok(!e.media.published||(e.media.manga&&e.media.audio),e.id);
+ newManga+=Number(e.media.manga);newAudio+=Number(e.media.audio);completePublished+=Number(e.media.published);
  assert.ok(e.title.trim() && e.scenes.length>=3,e.id);
  if(e.source)assert.ok(data.sources[e.source]?.url.startsWith('https://'),e.id);
  let n=0;
@@ -42,6 +48,7 @@ assert.equal(stats.sourceLinkedScripts,scripts.filter(e=>e.source).length);
 for(const [key,source] of Object.entries(data.sources)){
  assert.ok(source.title && /^https:\/\//.test(source.url) && source.reported && source.adapted,key);
  assert.ok(!source.kind || source.kind==='context',key);
+ if(source.related)assert.ok(Array.isArray(source.related)&&source.related.every(k=>k!==key&&data.sources[k]),key);
 }
 const guide=fs.readFileSync(new URL('../editorial/rewrite/villain-design-guide.md',import.meta.url),'utf8');
 for(const [id,name,details] of [
@@ -62,12 +69,24 @@ for(const [id,name,details] of [
  ['cl-02','斜度屋',['柿色','片腕','三角定規']],
  ['nz-04','予報師',['青灰色','円弧','星図円盤']],
  ['au-02','二針',['赤茶','白い両袖口','針の印']],
- ['tw-03','表紙屋',['真珠色','濃い藍','光沢紙']]
+ ['tw-03','表紙屋',['真珠色','濃い藍','光沢紙']],
+ ['sg-01','スプール',['葡萄色','青い欠け輪','琥珀色','灰色の客']],
+ ['uz-03','無地屋',['象牙色','黒い手袋','空の木枠']],
+ ['neva-02','空席卿',['黒い長上着','葡萄色','木の椅子']],
+ ['oman-03','白帆侯',['生成り','袖','真鍮色']]
 ]){
  const e=data.episodes.find(e=>e.id===id);
  assert.equal(e.status,'script',id);
- assert.ok(e.scenes.some(s=>s.text.includes(name)&&details.every(d=>s.text.includes(d))),id);
+ assert.ok(e.scenes.some(s=>(s.text.includes(name)||s.lines.some(l=>l.speaker===name||l.ja.includes(name)))&&details.every(d=>s.text.includes(d))),id);
  assert.ok(guide.includes(id)&&guide.includes(name),id);
 }
+assert.equal(stats.script,332);
+assert.equal(stats.outline,0);
+assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);
+for(const e of data.episodes.filter(e=>['sg','uz','neva','oman','fr','es'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=4&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8,'Deepened script '+e.id);
+}
+const get=id=>data.episodes.find(e=>e.id===id).scenes.map(s=>s.text+' '+s.lines.map(l=>l.ja).join(' ')).join(' ');
+for(const [id,markers] of [['tw-08',['サマルカンド','裏']],['uz-01',['六つの穴','リン']],['uz-08',['写真','ヴェーラ']],['neva-04',['二枚の板','白線']],['neva-08',['オマーン','写真']],['oman-07',['旅費','板','リナ']],['es-01',['東京','ハル','リナ','マヤ','写真','朝ごはん']]])assert.ok(markers.every(k=>get(id).includes(k)),id);
 assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

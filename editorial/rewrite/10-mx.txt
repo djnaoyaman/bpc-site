@@ -1,0 +1,115 @@
+@mx-01|会いたくて海を越えた
+リナから、オアハカの市場が開く音を録った短いメッセージが届いた。次はここにいるという。レンはメキシコ行きの切符を買った。
+>レン|Would you mind if I came to Oaxaca?|僕もオアハカへ行っていいかな？
+>リナ|Of course not. When can you get here?|もちろん。いつ来られそう？
+メキシコシティの空港で荷物を預ける。宮殿の金色の屋根を見上げ、その下でリナに着いたことを知らせる。
+>レン|I'm in Mexico City. I'll be in Oaxaca tomorrow.|メキシコシティに着いた。明日オアハカに行くよ。
+>リナ|I'll be near the market in the afternoon.|午後は市場の近くにいるよ。
+>レン|Shall we meet there at three?|三時にそこで会おうか？
+>リナ|Sounds good. I can't wait to see you.|いいね。会えるのが楽しみ。
+レンは久しぶりに会う相手のための時間を作った。市場の音を聞こうとするたび、リナの声ばかり聞き返していた。
+@mx-02|扉の向こうにいる
+オアハカの宿。鍵の回し方が分からず、受付係に教えてもらう。まだ少し時間があるので、中庭の旅人とコーヒーを飲む。
+>レン|I can't seem to get the door open.|どうしても扉が開かないみたいです。
+>受付係|Try pulling it toward you as you turn the key.|鍵を回しながら手前に引いてみて。
+携帯が震える。リナは早く市場の広場に着いたという。レンは宿の仲間に別れを言って飛び出す。
+>リナ|I'm by the fountain. Can you see me?|噴水のそば。見える？
+>レン|Not yet. Wait there—I'm coming.|まだ。そこにいて。今行く。
+二人は広場で目が合い、笑いながら近づく。挨拶の言葉より先に自然に抱き合った。
+>レン|It's so good to see you again.|また会えて本当にうれしい。
+>リナ|You look exactly the same. Except for the bag.|全然変わってないね。かばん以外は。
+レンのかばんには修理屋サムの縫い目が残っている。リナは、それも旅の一部なのだと笑う。
+@mx-03|いつもの店を作る|mx01
+リナと市場の屋台を訪ね、ルペにトラユーダを教えてもらう。レンは大きさを知らずに二人分より多く注文し、リナに笑われる。
+>レン|Is one of these big enough for two people?|これ一つで二人分くらいありますか？
+>ルペ|More than enough! You can share it.|十分すぎるくらいよ！分けて食べなさい。
+二人は食べながら、離れている間の写真を見せ合う。リナが自分で作った小さな動画を見せ、レンはネパールのスケッチ帳を出す。
+>リナ|Which place do you miss the most?|いちばん恋しい場所はどこ？
+>レン|Actually, I think I missed you more than any place.|実は、どの場所よりも君が恋しかったと思う。
+彼女は少し黙ってから、残りの料理を半分に分ける。
+>リナ|Then let's make some new memories here.|じゃあここで新しい思い出を作ろう。
+>レン|Will you be here tomorrow, Lupe?|ルペ、明日もここにいる？
+>ルペ|I'll save a spot for you two.|二人の席を空けておくよ。
+@mx-04|料理を教わる日|mx02
+イネスが町に来ていると分かり、三人はエトラ方面の市場へ足を延ばす。案内人からハーブや食材を教わり、架空の料理教室に参加する。
+>レン|What do you use this herb for?|このハーブは何に使うんですか？
+>案内人|Smell it first. Then you'll understand.|まず香りをかいで。そしたら分かるよ。
+モーレを作る台所でレンが料理の手順を取り違え、イネスが笑う。リナは自分も得意でないと言い、二人で手を動かす。
+>イネス|Who's in charge of dinner back in Japan?|日本では誰が夕食を作るの？
+>レン|Usually whoever gets home first.|だいたい先に帰った人だね。
+>リナ|Then you'll have to practice before I visit.|じゃあ私が行く前に練習しといて。
+雨が降り始め、三人は出来上がった食事を囲む。イネスはルペの店の配達の仕事で、架空の人物ドリフトが仲間を脅していることを打ち明ける。
+@mx-05|頼れる人がいる
+市場へ戻ると、イネスが知る配達員が荷物を奪われたと相談に来る。レンは自分なら追いつけると思うが、イネスが通りにいる客を指さす。
+>イネス|There are too many people here. Don't rush in.|人が多すぎる。急に飛び込まないで。
+>レン|You're right. Tell me where you need me.|そうだね。僕がどこにいればいいか教えて。
+ルペが荷を置く場所を知っている。リナは配達員の話を聞き、イネスは安全に荷を返せる方法を探る。
+>リナ|Can we meet the other riders somewhere quiet?|ほかの配達員にも静かな場所で会えないかな？
+>配達員|They're usually at Lupe's after work.|みんな仕事のあとルペのところにいるよ。
+夜、仲間が食事に集まる。イネスはレンに、明日は自分たちだけでも動けるから休むよう言った。レンはリナとの時間を考え始める。
+@mx-06|今度は、二人で会いたい
+レンは丘の向こうへ行く二枚の切符を買った。リナは明日の午後には仕事の約束がある。彼女が切符を見て驚いた。
+>リナ|Did you already book a seat for me?|もう私の席も予約したの？
+>レン|Yes. I thought it would be a nice surprise.|うん。喜んでくれるかなと思って。
+>リナ|I appreciate it, but you should have asked me first.|気持ちはうれしいけど、先に聞いてほしかった。
+レンは予約を変えて、自分が何を本当にしたかったのか話す。
+>レン|I'm sorry. I just wanted some time alone with you.|ごめん。ただ、君と二人だけで過ごしたかったんだ。
+>リナ|You could have said that. I'm free tomorrow evening.|そう言えばよかったのに。明日の夕方なら空いてるよ。
+>レン|Then how about dinner, just the two of us?|じゃあ二人だけで夕食はどう？
+彼女は笑ってうなずいた。切符を買うことより先に、言葉を使えばいいだけだった。
+@mx-07|会いたかった
+夕方、広場でリナが待っている。二人は市場から色壁の路地へ歩いた。レンはずっとしてみたかった話を始める。
+>レン|I kept thinking about you on the way here.|ここへ来る途中、ずっと君のことを考えてた。
+>リナ|I thought about you too. Especially when I had good coffee.|私も。特においしいコーヒーを飲んだときね。
+>レン|I don't think it's only because we're traveling.|旅の途中だから、ってだけじゃないと思うんだ。
+リナは立ち止まり、自分も同じ気持ちだと答える。すぐに未来の約束まで決めようとはしない。
+>リナ|I like being with you. Let's not rush the rest.|あなたと一緒にいるのが好き。先のことは急がないでおこう。
+>レン|I'd like that.|それがいいね。
+二人は彼女の好きな店へ。特別な恋の舞台など必要なかった。店の明かりの下で手をつないだ。
+@mx-08|明日は別々に歩こう
+リナには取材したい人がいる。レンはそれに付いていくか迷ったが、自分もまだ見たい場所がある。
+>リナ|Would you mind if I spent tomorrow on my own?|明日は一人で過ごしてもいい？
+>レン|Of course. I have a few places I'd like to see too.|もちろん。僕も見たいところがいくつかある。
+一人で街を歩き、旧い建物と小さな食堂を楽しむレン。リナも別々の仕事を終え、夕方の待ち合わせで互いに写真を見せる。
+>レン|How was your day?|今日はどうだった？
+>リナ|Really good. And yours?|すごくよかった。あなたは？
+>レン|I found a place I want to take you next time.|次に君を連れていきたい場所を見つけたよ。
+好きな相手と離れている時間まで、旅の楽しみになる。リナが夕飯の場所を提案したところにイネスから電話が入る。
+@mx-09|充電が終わるまで
+ルペの店に寄った二人は、携帯の充電を頼む。ルペはコンセントを指して、店の近況を話す。
+>レン|Is there somewhere I can charge my phone?|携帯を充電できる場所はありますか？
+>ルペ|Right there. Stay for another coffee while it charges.|そこよ。充電中にもう一杯飲んでいきなさい。
+イネスが来て、ドリフトが再び荷を奪おうとしていると知らせる。リナは配達員仲間へ連絡を取り、ルペが被害に遭わない場所を考える。
+>イネス|We need to be careful tonight.|今夜は慎重に行かないと。
+>レン|Let's get everybody somewhere safe first.|まず全員を安全な場所へ移そう。
+>リナ|And agree on where we'll meet afterwards.|それから、終わった後に会う場所も決めておこう。
+レンはリナの手を握る。今度は自分だけで決めず、仲間の返事を待つ。
+@mx-10|一人で行かない
+イネスの協力者、律も町に来る。三人は配達員の代表と相談する。夜渡りがドリフトを止めるのを急ぐあまり、客を危険にさらしてはいけない。
+>律|We need to know everyone's safe before we move.|動く前に、全員が無事だと確認する必要がある。
+>夜渡り|Agreed. Ines, what's the safest place for them?|賛成だ。イネス、みんなにとって最も安全な場所は？
+ルペが行方の分からなかった荷の届け先を示す。配達員自身が説明し、リナはその話をもとに連絡を取る。
+>ルペ|These belong to the people who work here.|これはここで働く人たちの荷物よ。
+>イネス|Let's make sure they get them back.|確実にみんなの手に返そう。
+夜の市場へ向かう前、レンはリナに一言伝える。
+>レン|I'll see you when this is over.|終わったら会おう。
+@mx-11|止まるための強さ
+ドリフトが荷を手放そうとせず、通りが騒がしくなる。イネスは客を店の内側へ誘導する。夜渡りは逃げる相手に目を向けかける。
+>イネス|Ren! We need you here.|レン！こっちが必要なの！
+>夜渡り|I'm coming. Get the others away from the crowd.|今行く。ほかの人を人混みから離して。
+律が連絡した責任者と配達員が協力してドリフトを止める。夜渡りはルペの荷を持ち主に返し、その場で無事を確認する。
+>配達員|We got everything back.|全部取り戻したよ。
+>レン|And everyone's all right. That's what matters.|みんなも無事だ。それが何より大事だ。
+リナが戻り、レンの手の擦り傷を見て尋ねる。
+>リナ|Are you hurt?|けがしてない？
+>レン|Just a scratch. Can we go get dinner now?|ただの擦り傷。今度こそ夕食に行こうか？
+@mx-12|また同じ市場へ|mx01
+出発の朝、レンとリナはルペの店に戻る。店主は二人を覚えていて、いつもの料理を分けて盛ってくれる。
+>ルペ|You're leaving already?|もう行っちゃうの？
+>レン|I'm afraid so. But we'll be back if we can.|残念ながら。でも戻ってこられたらまた来るよ。
+イネスがクスコへ向かう予定を話す。リナは別の仕事があり、先に移動できない。レンは一緒に行けない寂しさを口にする。
+>レン|I'm going to miss you.|君が恋しくなるな。
+>リナ|I'll miss you too. Let's work out when we can meet next.|私もよ。次に会えるときを相談しよう。
+>レン|What about Peru, when you're done with work?|仕事が終わったらペルーではどう？
+>リナ|I'll see what I can do. Don't stop traveling while you wait.|調整してみる。待ってる間も旅をやめないでね。
+別れたあとレンは二人で歩いた色壁の道を振り返る。またこの市場で、同じ人たちに会いたい。それだけでオアハカに戻る理由ができた。

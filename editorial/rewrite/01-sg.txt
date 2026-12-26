@@ -1,0 +1,130 @@
+@sg-01|世界を救う前に、朝ごはん。
+夜の東京で悪党を追いかけていた渡瀬レンが、チャンギのカフェではメニューを前に固まっている。朝食にかけていい額は決めたのに、いちばん肝心な注文ができない。
+>レン|What would you recommend for breakfast?|朝ごはんなら何がおすすめですか？
+>マヤ|Have you ever tried kaya toast?|カヤトーストは食べたことある？
+マヤが指さしたトーストに半熟卵が付いてきた。レンは卵をどう食べるのか分からず、隣の客の皿をちらりと見る。客は笑って自分の食べ方を教えてくれた。
+>レン|Do I dip the toast in the eggs?|トーストを卵につけるんですか？
+>隣の客|That's how I like it. Give it a try.|僕はそうするよ。試してみて。
+店を出る男が銀色のケースを持ち上げる。角には大きな傷。残ったコーヒーには口をつけた跡もない。しかしレンは、残りの卵をすくう方を先に選ぶ。
+>マヤ|Where are you heading today?|今日はどこへ行くの？
+>レン|I haven't decided yet. That's the best part.|まだ決めてない。それが楽しみなんです。
+マヤは街の方角を示してくれる。レンは次の切符を買う前に、彼女の名前を聞く。
+@sg-02|知らない駅にも、名前がある
+路線図には乗り換えが何本も描かれている。レンは駅員に聞き、青い路線を探す。ホームで同じザックを背負ったノアが首をかしげている。
+>レン|Are you heading into town too?|君も街の方へ行くの？
+>ノア|Yeah, but I think I'm on the wrong platform.|うん。でもホームを間違えたかも。
+二人で表示を見直す。ノアはニュージーランドからの旅人だという。レンは今日の宿を見せ、ノアは次に行く島の名前を教える。
+>ノア|How long are you staying in Singapore?|シンガポールには何日いるの？
+>レン|Three nights, unless I find a reason to stay longer.|三泊。長居したくなる理由が見つからなければね。
+ノアが先に降りる。レンは連絡先を聞こうとするが、言い出す前にドアは閉まった。旅には、おそらく二度会わない人がたくさんいる。
+>ノア|Maybe I'll see you around!|またどこかで会えるかもね！
+>レン|Enjoy the rest of your trip!|残りの旅も楽しんで！
+ジャラン・ベサールの地上へ。雨の匂い。レンはノアに教わった朝食の店を地図に書き込む。
+@sg-03|宿のソファで、初めまして|sg03
+予約はあるのに受付に人がいない。案内紙の戻り時刻まで、レンは荷物を置いて近所を歩く。帰るとアミルが鍵を渡してくれた。
+>レン|Can I leave my backpack here until check-in?|チェックインまで荷物を置いてもいいですか？
+>アミル|Sure. Come back in an hour.|もちろん。一時間後に戻ってきて。
+共用室のソファに、写真を整理しているリナ。レンが同じショーケースの写真を見て立ち止まる。彼女は自分の撮った街の写真だと話す。
+>レン|Did you take these pictures yourself?|この写真、君が撮ったの？
+>リナ|I did. I grew up here, but I'm still finding new things.|そう。ここで育ったけど、まだ新しい発見があるの。
+彼女は出かける支度をしながら、夜には宿の人たちと食べに行くと言う。レンは一度だけ遠慮して、やっぱり聞き直した。
+>レン|Would it be all right if I came along?|僕も一緒に行っていい？
+>リナ|Of course. We're leaving at seven.|もちろん。七時に出るよ。
+上段のベッドでシャツを広げる。初日には予定がなかったはずなのに、七時の約束だけがやけに大切だ。
+@sg-04|地図にない朝食の先生|sg04
+リトル・インディアの裏通りの食堂で、列の動きが分からずレンは立ち往生する。店員のプリヤが空いた場所へ呼んでくれた。
+>レン|Do I order here or at the table?|ここで注文するんですか、それとも席で？
+>プリヤ|Here. Then find yourself a seat.|ここよ。それから席を探してね。
+相席のバラが自分のロティ・プラタをちぎって見せる。レンはカレーの辛さを聞く。バラは日本のカレーも食べてみたいと言う。
+>レン|Is it very spicy?|すごく辛いですか？
+>バラ|Try a little first. You can always add more.|少し試してからにしなよ。あとで足せるから。
+食べ終えると、隣の席から旅行者が荷物を立てて去る。レンは店員に明日も来ると告げる。
+>レン|Will you be here tomorrow morning?|明日の朝もここにいますか？
+>プリヤ|I will. Now you know how to order!|いるよ。これで注文の仕方も分かったね！
+宿にリナのポーチが落ちていた。追いかけるより、まず彼女に電話をしよう。
+@sg-05|待ち合わせは、二人で決める|sg05
+レンはポーチの特徴を電話で伝える。リナはてっきり別のカフェに置いたと思っていた。アミルが二人の場所を確認してくれる。
+>レン|I think I found your pouch. Is it dark blue?|君のポーチを見つけたと思う。紺色の？
+>リナ|Yes! I thought I'd left it at the café.|そう！カフェに置いてきたと思ってた。
+返却後、リナは礼に冷たい飲み物をおごると言い、レンはもう少し歩きたいと答える。二人は夜のカンポン・グラムへ。
+>リナ|Do you have any plans this evening?|今晩は何か予定ある？
+>レン|Not really. Shall we go for a walk?|特にないよ。散歩しない？
+彼女は写真を撮るときの癖を話す。レンが東京で何をする人か聞く。修理工房と答え、夜渡りのことはまだ言わない。
+>リナ|What do you miss most when you're away from home?|家を離れると、何がいちばん恋しくなる？
+>レン|My friends. And knowing exactly how to order breakfast.|友達かな。それと、朝ごはんの頼み方に迷わないこと。
+二人が笑って歩く路地の外れで、あの銀色のケースを見た配達員ファリドがしゃがみこんでいた。
+@sg-06|道具は、次の旅まで|sg06
+レンのザックのファスナーが壊れる。買い替える金は惜しい。ファリドに教えてもらった修理屋サムに持って行く。
+>レン|Could you repair the zipper on this bag?|このかばんのファスナーを直してもらえますか？
+>サム|Let me have a look. The bag itself is fine.|見せてごらん。かばんそのものはまだ大丈夫だ。
+サムは新しく買うより修理したい理由を聞く。レンは仕事柄だと言い、旅の途中で道具を捨てたくない話をする。
+>サム|How many countries has this bag been to?|このかばんは何カ国を旅してきたの？
+>レン|Not enough. I'm only getting started.|まだまだ。これからです。
+出来上がりを待つ間、サムがファリドの配達経路を指さす。最近、銀のケースを運ぶ仕事の代金で揉めたという。レンは一人で決めつけず、本人に尋ねることにした。
+>レン|Can I pick it up this afternoon?|今日の午後に取りに来てもいいですか？
+>サム|Come after lunch. I'll be here.|昼食のあとにおいで。ここにいるから。
+レンは直ったザックを背負ってみる。旅を終えるまで持ちそうだ。もう一つ、人を助ける道具が必要になりそうだった。
+@sg-07|洗濯物が乾くまで|sg01
+宿の洗濯機の前で、旅人たちが空きを待ってカードを配っている。レンが洗濯かごをどけてと言うと、リナは自分が邪魔なのかと聞き返した。
+>レン|Could you move that basket a little?|そのかごを少しずらしてくれる？
+>リナ|Oh, the basket. I thought you meant me!|ああ、かごね。私のことかと思った！
+笑って席を詰め、アミルの勧めでカードゲームに加わる。外国語のルール説明で何度も負けたレンに、リナは手札を一枚見せる。
+>レン|Wait, can you explain the rules one more time?|待って、もう一度ルールを説明してくれる？
+>アミル|You'll learn faster if you play another round.|もう一回やればすぐ覚えるよ。
+一段落した夜、レンは予約を延ばせるか受付で聞く。他の街にも行きたいが、ここで過ごす時間も増やしたい。
+>レン|Do you have a bed for two more nights?|あと二泊、ベッドは空いてますか？
+>アミル|Yes, but you'll need to switch bunks.|空いてるよ。ただベッドを移ってもらうけどね。
+リナが窓辺で麦茶を飲んでいる。二泊増えたと告げると、彼女は明日の取材が終わったら朝食に行こうと言った。
+@sg-08|二人で歩くと、街が広くなる
+取材を終えたリナはレンに好きな路地を案内する。観光名所から外れ、日陰の壁画の前で二人は互いの写真を撮る。
+>リナ|Would you like me to take a picture of you here?|ここで写真撮ってあげようか？
+>レン|Only if we can take one together as well.|一緒に写るのも撮れるならね。
+そこへファリドがやって来る。仕事がなくなるのが怖くて、ケースの代金を請求できずにいる。スプールという架空の配送屋が記録を握っているのだという。
+>ファリド|I'm not the only one who hasn't been paid.|代金をもらってないのは僕だけじゃないんだ。
+>リナ|Do the others know what happened to you?|ほかの人は君の事情を知っているの？
+レンは夜渡りの出番だと考えかけたが、リナが先に「三人で相談しよう」と提案した。
+>レン|What if we meet the other riders tomorrow?|明日、ほかの配達員にも会わないか？
+>ファリド|I'll ask them. They know me.|僕から聞いてみるよ。知り合いだから。
+帰り道、レンはリナの手に触れかけて引っ込める。彼女は歩幅を緩め、夕飯の店を尋ねた。
+@sg-09|なくしたのは、携帯だけ
+ファリドが待ち合わせに来ない。レンは携帯をなくしたことにも気づく。昨日の飲み物の店まで戻るが、端末は見つからない。
+>レン|Has anyone handed in a phone today?|今日、携帯の落とし物は届いてませんか？
+>店員|What does it look like?|どんな携帯ですか？
+リナが自分の携帯からレンの番号にかける。鳴ったのは宿の共用室。昨日のカード仲間が受付に届けてくれていた。
+>レン|I can't believe I left it there.|あそこに置いてきたなんて信じられない。
+>リナ|At least you know where to come back to.|戻る場所が分かっていてよかったじゃない。
+安心した直後、ファリドから連絡が入る。配達員仲間がケースの件で困っている。レンは翌朝の移動を遅らせる。
+>リナ|Are you sure you want to miss your bus?|本当にバスを一本逃してもいいの？
+>レン|There'll be another bus. Let's find him first.|次のバスはあるよ。まず彼を探そう。
+リナはレンの背中を叩く。昨日まで知らなかった街に、頼れる顔がいくつもある。
+@sg-10|もう一杯の約束
+ファリドたちは宿の近くに集まる。配送報酬を持ち逃げする計画を知った仲間が、スプールとの取引を取り消そうとしている。レンとリナは本人たちの話を聞く。
+>ファリド|He's expecting us at the loading bay tonight.|今夜、積み込み場で僕たちを待っている。
+>レン|Then don't go in alone. We'll come with you.|なら一人で行くな。僕らも一緒に行く。
+現場の相談が終わった後、リナがコーヒーを手に席へ戻る。レンは事件が終わったら二人で会いたいと伝える。
+>レン|When this is over, I'd like to take you out for dinner.|これが終わったら、君を夕食に誘いたい。
+>リナ|Just the two of us?|二人だけで？
+>レン|If you'd like that.|君もよければ。
+>リナ|I'd like that very much.|ぜひ行きたいな。
+夜、宿の鏡の前でレンは夜渡りの装いを取り出す。旅に来てまでこんなことをすると思わなかった。だが今夜は守りたい人の顔がある。
+@sg-11|夜渡り、港の灯を守る
+配送所の灯が落ちる。スプールの仲間が銀色のケースを持って逃げ、ファリドが積み荷の陰に取り残される。レンはケースを追うか、目の前の人を助けるか一瞬迷う。
+>ファリド|Leave the case! My friend is still inside.|ケースはいい！仲間がまだ中にいる！
+>夜渡り|We'll get him out. Stay with me.|助け出す。一緒に来い。
+サムと配達員の仲間が扉を開く。リナは通報して安全な場所へ案内する。夜渡りが仲間を連れ出すと、スプールは逃げ道を失い、配送所の職員に止められる。
+>リナ|Is everyone accounted for?|全員、無事にそろった？
+>ファリド|Everyone's here. We made it.|みんないる。やったんだ。
+朝になってファリドは仲間に礼を言い、マヤが勤めるカフェへ行こうと誘う。レンの袖口は泥だらけだ。
+>レン|You buy the first coffee. I'll buy the second.|一杯目は君がおごってよ。二杯目は僕が持つ。
+>ファリド|Deal. But you need a shower first.|決まり。でも先にシャワーだな。
+レンとリナは顔を見合わせて笑う。今夜の夕食は、もう誰の事件にも奪わせない。
+@sg-12|あの席に、また座りたい
+最後の朝。マヤの前で、レンはすっかり慣れた注文をする。ファリドも一緒だ。マヤは日本の冬について訊き、レンは自分の町の写真を見せる。
+>マヤ|What should I do if I ever visit Japan?|いつか日本に行ったら、何をしたらいいかな？
+>レン|Come to my place. I'll show you around.|僕のところに来て。案内しますよ。
+昨晩、リナと二人で遅くまで食べた。次の国では別行動になる。空港へ向かう前、彼女は一緒に撮った写真を送ってくれる。
+>レン|I wish I could stay a little longer.|もう少しここにいられたらな。
+>リナ|Me too. But I have somewhere I need to go.|私も。でも、私にも行かなきゃいけない場所がある。
+>レン|Can we keep in touch?|連絡、取り合ってもいい？
+>リナ|We'd better. I still owe you dinner.|もちろん。まだ夕食のお返しがあるんだから。
+レンはザックを背負う。リナのことを好きになったのは、旅先だからだろうか。答えは分からない。ただ次の町にも、こんな朝がある気がした。ノックから届いたバンコクの絵葉書を開く。

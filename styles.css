@@ -117,3 +117,6 @@ body{font-size:16px}
 .backpackers-interlude .backpackers-expression-label{font-size:.78rem;color:var(--muted);margin:0 0 .35rem}
 .backpackers-interlude .backpackers-expression p[lang="en"]{font-size:1.02rem;font-weight:600;line-height:1.6;margin:0 0 .35rem}
 .backpackers-interlude .backpackers-expression p[lang="ja"]{font-size:.91rem;line-height:1.8;margin:0}
+
+/* Alternate manuscript, not a replacement for existing artwork or audio. */
+.rewrite-home-link{padding:9px 16px;background:#f6f3ec;text-align:center;font-size:13px;color:#30271c;border-bottom:1px solid #d8d3c8}.rewrite-home-link a{color:inherit;text-decoration:underline;text-underline-offset:4px}.reader-rewrite{margin:10px 0 16px;font-size:14px}.reader-rewrite a{font-weight:650;color:inherit;text-underline-offset:4px}

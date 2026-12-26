@@ -1,0 +1,30 @@
+@fr-01|戸口で、あと少し
+雨の石橋を渡り、レンは小さな映画会へ入る。言葉の分からないところが多かったのに、隣の女性と同じ場面で笑った。
+>レン|Did you enjoy the film?|映画、面白かったですか？
+>女性|I did. Especially the scene at the station.|ええ。特に駅の場面が好き。
+終演後、二人は外で傘を開く。彼女は旅行中だという。レンは自分も明日には発つと話し、彼女の好きな町を聞いた。
+>女性|What made you come here?|どうしてここに来たの？
+>レン|I wanted to see where the stories came from.|物語が生まれた場所を見てみたかったんです。
+>女性|And did you find what you were looking for?|探していたものは見つかった？
+>レン|A few things I wasn't looking for, actually.|むしろ、探していなかったものをいくつかね。
+カフェの灯りが見える。二人はそこで話を続ける。彼女の次の旅と、レンが歩いた山や市場。レンは日本で待ってくれる人がいることも語る。
+>レン|Would you like to stay for one more coffee?|もう一杯だけ一緒にコーヒーを飲みませんか？
+>女性|I'd love to, but I have an early train.|そうしたいけど、明日は早い列車なの。
+>レン|Then shall we walk to the station together?|じゃあ駅まで一緒に歩きませんか？
+>女性|That would be lovely.|いいですね。
+駅の入口で、彼女が手を振る。景色を忘れても、この会話は覚えていそうだ。レンは何も始まらない出会いにも、旅に出る理由があると思った。
+@es-01|旅の終わり、また旅へ
+バルセロナの工房でマルタが古い布を見せる。レンはこれまで世界で会った職人を思い出し、どうやってこの色を残すのか教わる。
+>レン|How do you keep the old fabric in such good condition?|この古い布をどうやってこんなによい状態で保つんですか？
+>マルタ|With care, and by not trying to make it look new.|大切に扱って、新品のように見せようとしないことね。
+工房を閉める時間にマルタと昼食へ。彼女が日本へ帰るのか聞き、レンは帰国するけれど旅を終える気はないと答える。
+>マルタ|So, is this the end of your trip?|じゃあこれで旅も終わり？
+>レン|This trip, yes. Traveling, no.|今回の旅はね。でも旅をすることは終わらない。
+リナから東京へ行く日程を相談したいと連絡が届く。レンは日本で会いたい店や散歩道を考える。マルタがその様子を見て笑う。
+>マルタ|Someone you're looking forward to seeing?|会うのを楽しみにしている人？
+>レン|Yes. She's never seen my part of Tokyo.|うん。彼女は僕の住む東京の辺りをまだ見たことがないんだ。
+数日後、東京の修理工房。ハルがレンの帰りを迎える。仕事の合間に彼は、リナへの返事を送る。
+>レン|I'll show you my favorite places. When can you come?|僕の好きな場所を案内するよ。いつ来られる？
+>リナ|Soon, I hope. And you're coming back to Singapore, right?|もうすぐだといいな。それであなたもシンガポールに戻ってくるんでしょ？
+>レン|You bet. I know exactly where I'm having breakfast.|もちろん。朝ごはんを食べる場所も決まってるよ。
+レンは壁の地図を眺める。旅はいつも、誰かの名前から始まる。今度の出発はまだ先だが、行きたい場所はもうある。

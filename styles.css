@@ -107,3 +107,13 @@ body{font-size:16px}
 .road-arc-share{margin:0 0 1.1rem}.road-arc-share[hidden]{display:none}
 :is(.reader-jumps,.road-arc-share) [data-road-share]{min-height:44px;font-family:inherit}
 :is(.reader-jumps,.road-arc-share) .share-link-fallback{max-width:100%}
+
+
+/* Backpackers Syndrome: original literary interludes, separate from recorded dialogue. */
+.backpackers-interlude{margin:2.5rem 0;padding:1.6rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.backpackers-interlude h3{font:600 .78rem/1.6 var(--sans);letter-spacing:.12em;color:var(--muted);margin:0 0 1rem}
+.backpackers-interlude .backpackers-scene{font-size:1rem;line-height:2.1;margin:0 0 1.35rem;overflow-wrap:anywhere}
+.backpackers-interlude .backpackers-expression{padding-left:1rem;border-left:2px solid var(--gold)}
+.backpackers-interlude .backpackers-expression-label{font-size:.78rem;color:var(--muted);margin:0 0 .35rem}
+.backpackers-interlude .backpackers-expression p[lang="en"]{font-size:1.02rem;font-weight:600;line-height:1.6;margin:0 0 .35rem}
+.backpackers-interlude .backpackers-expression p[lang="ja"]{font-size:.91rem;line-height:1.8;margin:0}

@@ -1,3 +1,4 @@
+import {backpackersArcMoods} from "./backpackers-interludes.mjs?v=travel-revision-20261226";
 import {vermeerCountry,vermeerEpisodes,vermeerDialogue} from './road-vermeer-light.mjs?v=vermeer44-marge1-rt-release58-links1';
 import {adachiEpisodes,adachiDialogue} from './road-adachi-one-plate.mjs?v=adachi-english-dub-v1';
 import {budapestEpisodes,budapestDialogue,budapestPhrases} from './road-budapest-kiraly-2003.mjs?v=budapest2003-panels-v2';
@@ -102,7 +103,7 @@ export const countries = [
   {"id":"budapest-kiraly-2003","name":"ハンガリー・ブダペスト","title":"白布一枚","chapter":36,"places":["フェー通り","キラーイ温泉"],"mood":"2003年の冬。受付で渡されたのは、木札の鍵と白い布。レンの目が湯気に慣れるにつれ、初めて来た浴場の輪郭が見えてくる。","palette":"noir","coverArt":{"src":"./assets/noir-budapest-kiraly-2003/budapest-kiraly-2003-cover.webp","alt":"丸天井から光が差す八角の湯船。手前の石に畳んだ白布と木札の鍵。","width":1536,"height":1024}},
   {"id": "adachi-one-plate", "name": "東京・足立区", "chapter": 37, "title": "10年越しの「一人一皿」", "oneShot": true, "places": ["足立区"], "mood": "夕暮れの定食屋で、幼い兄妹が500円玉を一枚置いた。十年後、同じカウンターにもう一枚の硬貨が置かれる。", "color": "#795339", "coverArt": {"src": "https://djnaoyaman.github.io/bpc-images/assets/noir-adachi-one-plate/adachi-one-plate-panel-01.webp", "alt": "足立区の住宅街。灯りのついた定食屋の前で、ひなが兄の顔を見る。レンが先に暖簾をくぐる。", "width": 1280, "height": 854, "layout": "wide", "actTitle": "第一幕　500円の定食"}}
   ,vermeerCountry
-];
+].map(country => Object.hasOwn(backpackersArcMoods, country.id) ? {...country, mood:backpackersArcMoods[country.id]} : country);
 
 export const filters = {
   people: [

@@ -372,5 +372,131 @@
     "url": "https://note.com/liberty_living/n/n557ac595f117",
     "reported": "早朝のタクシーを手配し、緑が想像より多く、朝日に照らされたバオバブを見た本人の記録。学生時代から見たいと思っていたことにも言及。",
     "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・兄妹・撮影企画は創作または別設定。"
+  },
+  "br01": {
+    "title": "UNESCO, Historic Centre of Salvador de Bahia",
+    "url": "https://whc.unesco.org/en/list/309/",
+    "reported": "上町と下町、市街と湾、歴史地区の形成。",
+    "adapted": "架空の中庭・稽古・出会いと会話は創作。",
+    "kind": "context"
+  },
+  "br02": {
+    "title": "UNESCO, Capoeira circle",
+    "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892",
+    "reported": "音楽と動きを伴うカポエイラの輪、共同体での伝承。",
+    "adapted": "ルシアの指導や拍取りの興行、稽古の出来事は創作。",
+    "kind": "context"
+  },
+  "br03": {
+    "title": "Traveling Thy, My First Week in Brazil（2013年2月）",
+    "url": "https://www.travelingthy.com/blog/2013/02/my-first-week-in-brazil/",
+    "reported": "サルヴァドールの上町と下町、移動、カポエイラや食の本人の旅行記。",
+    "adapted": "レンの市場での食事・稽古仲間との会話と催しは創作。"
+  },
+  "ar01": {
+    "title": "Buenos Aires Turismo, La Boca cultural",
+    "url": "https://turismo.buenosaires.gob.ar/es/circuitos-buenos-aires-sur/la-boca-cultural",
+    "reported": "カミニートやブエルタ・デ・ロチャの周辺。",
+    "adapted": "看板店、画家、店主、架空の展覧会と会話は創作。",
+    "kind": "context"
+  },
+  "ar02": {
+    "title": "UNESCO, Filete porteño in Buenos Aires",
+    "url": "https://ich.unesco.org/en/RL/filete-porteno-in-buenos-aires-a-traditional-painting-technique-01069",
+    "reported": "ブエノスアイレスに伝わる装飾文字・絵画の技法。",
+    "adapted": "作り手が描く特定の看板、店の仕事と取引は創作。",
+    "kind": "context"
+  },
+  "ar03": {
+    "title": "SandeepaChetan, Buenos Aires neighbourhoods",
+    "url": "https://sandeepachetan.com/buenos-aires-neighbourhoods/",
+    "reported": "旅先の街区を巡り色彩・美術・音楽に出会った旅行者の記録。",
+    "adapted": "架空のカフェ、絵と文字、人物、看板の依頼と会話は創作。"
+  },
+  "cl01": {
+    "title": "UNESCO, Historic Quarter of the Seaport City of Valparaíso",
+    "url": "https://whc.unesco.org/en/list/959/",
+    "reported": "港町の丘陵と特徴的な都市構造。",
+    "adapted": "町の人々、地図競技、架空の案内所・店・会話は創作。",
+    "kind": "context"
+  },
+  "cl02": {
+    "title": "Wanderfullivin, Chile: Part 1（2019年8月）",
+    "url": "https://www.wanderfullivin.com/2019/08/17/chile-part-1/",
+    "reported": "丘の階段や街路、坂を上る経路、街の絵に触れた本人の旅行記。",
+    "adapted": "斜度屋、道順選び、地図づくりと競技は創作。現在の交通・運行情報には用いない。"
+  },
+  "cl03": {
+    "title": "Chile Travel, Cerro Alegre y Concepción",
+    "url": "https://chile.travel/atractivos/cerro-alegre-y-concepcion/",
+    "reported": "二つの丘の街並みや散策路。",
+    "adapted": "登場人物、坂道の催しや道順の描き方は創作。",
+    "kind": "context"
+  },
+  "nz01": {
+    "title": "Thurids Kea Adventure, Stargazing in Tekapo（2019年）",
+    "url": "https://vakantio.de/en/blog/thurids_keadventure/stargazing-in-tekapo",
+    "reported": "テカポ湖の色、マウント・ジョン、写真と実際の夜空に触れた本人の旅行記。",
+    "adapted": "観察会の準備、登場人物、具体の観測日時や会話は創作。"
+  },
+  "nz02": {
+    "title": "DarkSky, Aoraki Mackenzie International Dark Sky Reserve",
+    "url": "https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/0/",
+    "reported": "星空保護区と光環境の背景。",
+    "adapted": "エヴァと予報師の観察会・当日の天候は創作で、実在の保護区の事業ではない。",
+    "kind": "context"
+  },
+  "nz03": {
+    "title": "Te Ara, Southern Cross",
+    "url": "https://teara.govt.nz/en/southern-cross/print",
+    "reported": "南十字星と指標の星、文化による異なる理解。",
+    "adapted": "架空の観察会での星の識別、登場人物の体験と台詞は創作。実際の方位・時刻は別途確認する。",
+    "kind": "context"
+  },
+  "nz04": {
+    "title": "Sho, テカポ湖 – 星空とハイキングの絶妙なバランス",
+    "url": "https://note.com/cyu2kun/n/nc03e472868b0",
+    "reported": "車窓から見た湖の鮮やかな色と、天候に左右される旅の本人の記録。",
+    "adapted": "朝食・パン屋・観察の記録を比べる場面と会話は創作。"
+  },
+  "au01": {
+    "title": "J and B van Aaloge, Outback Spirit Corner Country Tour（2026年8月）",
+    "url": "https://jandbvanaloge.blogspot.com/2026/08/outback-spirit-corner-country-tour-9th.html",
+    "reported": "ブロークンヒルの訪問と鉄道博物館の旅の記録。",
+    "adapted": "架空のホールの二つの入口、ネルと父の再会、催しは創作。"
+  },
+  "au02": {
+    "title": "Broken Hill City Council, Sulphide Street Railway and Historical Museum",
+    "url": "https://www.brokenhill.nsw.gov.au/Community/About-the-city/Outback-Museum-Stories/Sulphide-Street-Railway-and-Historical-Museum",
+    "reported": "鉄道博物館の歴史と展示。",
+    "adapted": "博物館の実物資料と架空のホール・二つの時刻の記録を区別する。",
+    "kind": "context"
+  },
+  "au03": {
+    "title": "Broken Hill City Council, Executive Manager Place Activation（2023年）",
+    "url": "https://www.brokenhill.nsw.gov.au/files/assets/public/v/1/ip-broken-hill-executive-manager-place-activation-25092023.pdf#page=4",
+    "reported": "ブロークンヒルが州東部と異なる時刻帯を用いる背景。",
+    "adapted": "17:30と18:00、個人の待ち合わせと入口の相違は創作。現在の旅行時刻表ではない。",
+    "kind": "context"
+  },
+  "tw01": {
+    "title": "Sprinkle Happiness, Lukang",
+    "url": "https://www.sprinklehappiness.com/lukang/",
+    "reported": "鹿港の街歩き、バスから歩いた道や店、寺の周辺を訪ねた本人の旅行記。",
+    "adapted": "レンとリンの出会い、地図工房・朝食・会話は創作。"
+  },
+  "tw02": {
+    "title": "彰化県政府観光資訊網, Lukang Old Street",
+    "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=51978EF7-EC4B-4823-A161-0FDD0B9BDBEE&id=371&l=EN",
+    "reported": "歴史的な港と旧市街、古い通りと荷物を出し入れする側の構造。",
+    "adapted": "二枚の地図、具体的な荷の入口の来歴、家族の仕事、公開許諾は創作。",
+    "kind": "context"
+  },
+  "tw03": {
+    "title": "Taiwan Tourism Administration, Lukang",
+    "url": "https://eng.taiwan.net.tw/m1.aspx?id=5964&sNo=0002016",
+    "reported": "鹿港の歴史ある街並みと地域の生活文化。",
+    "adapted": "架空の工房、展示、次の旅の紹介状は創作。",
+    "kind": "context"
   }
 }

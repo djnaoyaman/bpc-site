@@ -1,0 +1,90 @@
+@au-01|旅先に二つの入口|au01
+オーストラリア、ニューサウスウェールズ州西部のブロークンヒル。レンは赤みを帯びた乾いた土地の光に目を細めた。古い駅舎に残る鉄道の記憶を見たい。宿に荷を預け、町の通りを歩く。
+>レン|Is this the entrance to the hall?|ホールの入口はこちらですか？
+>通りすがり|That depends on which street you're coming from.|どの通りから来るかによるね。
+レンが立ったのは布の庇がある扉の前。建物を回るとガラス戸もあった。ネルが案内板の板を抱えて現れ、展示の手伝いをしていることを話した。昔の催しで使われた二つの時刻の控えを見せてくれる。
+>ネル|Dad wrote to say he'd waited by the main entrance. So did I.|父は正面入口で待ってたって書いてきたの。私も正面入口で待ってたわ。
+>レン|Were you waiting for each other?|お互いを待ってたの？
+彼女の手書きの紙には五時半、叔母が残した控えには六時。レンは三十分ずれていたのだと思った。ネルは父の話をもう一度聞き、その頃のことを確かめたいらしい。
+>ネル|I haven't been able to work out why we missed each other.|どうしてすれ違ったのか、まだ分からないの。
+>レン|Would you show me both entrances tomorrow?|明日、二つの入口を見せてもらえる？
+古い駅舎を見に来たレンは、知らない町で二つの時刻を持つことになった。夕暮れの通りへ戻り、宿へ歩きながら時計を見た。時刻の数字は何を示すのか、まだ分からない。
+@au-02|昔の駅へ|au02
+サルファイド・ストリートの鉄道・歴史博物館を訪れた。1905年の駅舎とシルバートン・トラムウェイの機関車等が残る場所だ。レンは旅立つとき駅の時計をいつも見上げていたことを思い出した。
+>ネル|Have you travelled much by train?|列車でよく旅をしてきたの？
+>レン|A fair bit. I usually remember the station better than the time on my ticket.|かなりね。切符の時刻より駅の方を覚えてることが多いかな。
+ホールへ戻ると展示担当の二針がいた。肩の角が立った赤茶の上着、白い両袖口には違う向きの針の印が一つずつ。彼は配置図を折り、庇の側を隠した。
+>二針|One door is easier to explain.|入口が一つなら案内が簡単でしょう。
+>ネル|Not if that's the door they can't find from their street.|その人の通りから見つけられない入口なら、簡単じゃないわ。
+二針はレンに撮影の札を渡した。旅の経験と町の謎を語る撮影を予定している。レンは自分の旅を誰かに聞いてもらえる機会に心が動いた。
+>二針|You could tell us how a thirty-minute delay can change a journey.|三十分の遅れが旅をどう変えるか、話してもらえませんか？
+>レン|I thought the same thing. But we don't know yet what happened.|僕もそう思ったんです。でもまだ何があったか分かっていません。
+ネルは明日、昔外灯が点いていた場所を見せると言った。レンは撮影の札をしまったものの、二つの数字を見て自分の早合点が入っていたことを忘れかけていた。
+@au-03|夜を照らした灯り
+ホールの布の庇の下へ出た。ネルは父がこの入口を使ったと言った。ガラス戸側にも灯りがあり、当時の紙の小さい四角は外灯が見えた窓を示していた。
+>ネル|When that light came on, I wrote down the time.|あの外灯がついたとき、時刻を書いたの。
+>レン|And your aunt wrote down six o'clock?|それで叔母さんは六時と書いたの？
+ネルが昔の控えの細い注記を示した。叔母が電話を受けたのは州の東部にいたときだった。「州東部」という文字が時刻の横に残る。ネルの父は庇の下にいたと電話で話したらしい。
+>レン|Was your aunt looking at her own clock when he called?|お父さんが電話したとき、叔母さんは自分の時計を見てたの？
+>ネル|Yes. That's what she used to do when she took messages.|ええ。伝言を受けるといつもそうしてたの。
+ネルの父へ直接尋ねると、あの時は外灯がついたころに着いたと答えた。レンは二つの時刻が違っていても同じ瞬間を指している可能性に気づく。
+>ネル|But I was already there. Why didn't I see him?|でも私はもうそこにいたのよ。どうして父が見えなかったんだろう？
+>レン|Perhaps the difference wasn't the time at all.|ひょっとして違ってたのは時刻じゃなかったのかも。
+彼女はもう一度控えを見た。二人が何を待っていたか、二つの場所がどう違ったかを明日確かめる。レンは予想を撮影で語るのを急がない。
+@au-04|同じ一分|au03
+ネルが確認した時刻の記録。ブロークンヒルは州東部より三十分遅い時刻を用いる。現地の17時30分と州東部の18時は同じ瞬間だった。紙を並べたら、レンが線で結んだ遅れは存在しなかった。
+>ネル|So we were both waiting at exactly the same time.|じゃあ私たちはまったく同じ時刻に待ってたのね。
+>レン|And each of you thought you were at the main entrance.|それで二人とも正面入口にいると思ってたんだ。
+ネルはガラス戸の前、父は庇の下にいた。壁を挟み、相手の姿を見られなかった。今なら電話で確認できるが、その日はそれぞれが帰るまで相手が遅れたと思っていた。
+>ネル|I was so angry with him at the time.|あのときは父にすごく腹が立ってたの。
+>レン|It must have been hard to wait without knowing.|何も分からずに待つのはつらかったでしょうね。
+ネルは昔の事実を確かめたことと、父と今会いたい気持ちを分けた。ホールで夕食を兼ねて来場者と話す日が近い。父にも今度こそ会いたいと思う。
+>ネル|I'll invite him to the hall. No guessing which entrance this time.|父をホールに招待するわ。今度はどっちの入口か迷わないように。
+>レン|Write both the place and the local time on the invitation.|招待状には場所も現地時刻も書こう。
+父へ連絡し、返事を待つ。レンはリナへ会う日も時差に気をつけなければと、自分の手帳に二つの時計を書いた。
+@au-05|今夜は閉めない
+夕方のホールの催しに向け、ネルは両方の入口へ案内札を置く。今日の17時30分、ブロークンヒルの現地時刻。庇側、ガラス側、どちらからでも入れる。レンはネルに頼まれた札を運んだ。
+>ネル|Could you put the same sign by the glass door?|ガラス戸のそばにも同じ札を置いてくれる？
+>レン|Same time, same wording, both doors?|時刻も文言も同じで、両方の扉にね？
+>ネル|Exactly. Nobody should have to guess.|その通り。誰にも推測してもらう必要がないように。
+二針が撮影の準備をしながら、客の出入りを一つの画面にまとめたいと言う。ネルはその場で説明した。客の安全や利便性のための入口が二つある。映像に合わせて利用者を迷わせるつもりはない。
+>二針|It'll be much easier to film if everyone comes in this way.|こちらから全員入ってくれば、ずっと撮影しやすいんですが。
+>ネル|The hall is for the visitors, not for the shot.|ホールはお客さんのためにあるの。画面のためじゃないわ。
+レンは入口の案内に協力した。父に送った招待状にも二つの入口が書かれている。ネルはまだ返事がないことを心配していたが、来るかどうかは父が決めることだ。
+>レン|Have you heard from him yet?|お父さんから返事は来た？
+>ネル|Not yet. But at least he knows where to come.|まだ。でも少なくともどこへ来ればいいかは伝わってるわ。
+ガラス戸へ夕方の光が届き、古い控えが展示台に置かれた。入口を開ける前に、注記がどちらの時刻にも添えられているか確認する。
+@au-06|裏返った展示
+展示の前でレンは違和感に気づいた。叔母の控えの細い「州東部」という注記が、見やすさを理由に外されていた。数字だけを並べれば父が三十分遅れたように読めてしまう。
+>レン|Where's the note about the eastern time zone?|州東部の時刻だっていう注記はどこに行ったんです？
+>二針|We've taken it off for the filming. Too much detail distracts people.|撮影用に外しました。細かすぎて目移りしてしまうんですよ。
+レンは自分が最初に二つの数字を見て早合点したことを思い出した。今度は分かっているのに、カメラに向かって遅刻の話をするのか。手にした撮影の札を二針へ返した。
+>レン|I was wrong about the delay. I won't tell that story as if it were true.|遅れのことは僕の思い違いでした。それを本当の話のようには語れません。
+>二針|You'd be giving up a chance to reach quite a few people.|大勢の人に話を届ける機会を手放すことになりますよ。
+ネルは控えの注記を元の位置へ戻した。父と娘が同じ時間に違う入口で待ったことが、今回の展示の大切な理由なのだ。
+>ネル|People need both times to understand what happened.|何があったか分かってもらうには、両方の時刻が必要よ。
+>レン|Then show them both. I'll stay and help with the visitors instead.|じゃあ両方見せよう。僕は客の案内を手伝う方に残るよ。
+二針は一枚の配置図を広げ直す。撮影の車が出る時間が迫るが、ネルは入口を二つとも使える状態にした。父へは今の正確な案内の写真を送った。
+@au-07|父が来た夜
+受付で客を迎えていると、庇の側に年配の男が立った。ネルはその姿を見て声をかける。レンはすぐ二人の間へ入らず、ほかの客の案内へ戻った。
+>ネル|Dad! You found the right door.|お父さん！　ちゃんと入口が分かったのね。
+>父|Both of them, actually. I came around the corner first.|実は両方分かったよ。最初に角を回ってきたからね。
+二人が展示の前に座った。レンには会話の全部は聞こえないが、違う時刻を指している指がやがて同じ記録を指す。二針は撮影のためにそこへ近づこうとしたが、ネルから許可を得ていないことを思い出し離れた。
+>父|I thought you'd gone home before I got there.|私が着く前に、お前は帰ったんだと思ってた。
+>ネル|I thought the same thing about you.|私もお父さんがそうしたと思ってたの。
+>父|Shall we walk around the town tomorrow, just the two of us?|明日は二人だけで町を歩いてみないか？
+レンは他の来場者と食事を取った。鉄道でこの町に来た人、近くで働く人、昔の写真を持って来た人。二つの入口はそれぞれの来た道を受け止めている。
+>二針|We could take a picture of the two signs instead.|代わりに二枚の案内札を撮れますね。
+>レン|That would show why both doors matter.|両方の扉が大切な理由を伝えられそうですね。
+夜が終わるころ、ネルと父が並んで客を見送った。レンは誰かの再会を撮らなくても、その一晩は十分に思い出せる。
+@au-08|次に行く町の札|au02
+翌朝、ネルと父は町の散歩へ出かけた。レンが博物館のある通りを歩くと、古い鉄道の看板と町の暮らしが重なる。夕方の長い影を思い出し、昨日より町が広く見える気がした。
+>父|Next time you're here, come and have a cup of tea with us.|次にこの町へ来たら、お茶でも飲みに来いよ。
+>レン|I'd like that. I'll let you know in local time, of course.|ぜひ。もちろん現地時刻で知らせますね。
+ネルが使わなかった白紙の札をレンに渡した。そこに何を書いてもいい、今は空欄のままでもいいという。テカポの星図の余白と同じだった。
+>ネル|Put the next place you're looking for on it.|次に探してる場所を書いてみて。
+>レン|Lukang, in Taiwan. A harbour town where the streets have changed over time.|台湾の鹿港。時間とともに通りが変わってきた港町だよ。
+レンには鹿港の瑤林廣場に関心があった。昔の水辺が今は町の道になっているらしい。ネルは古い地図と現在の入口の話を思い出して笑った。
+>ネル|Have a look at both sides of the buildings when you get there.|着いたら建物の表と裏、両方見てみてね。
+>レン|I will. And I'll remember to ask the people who live there.|うん。そこに暮らしてる人に聞くのも忘れないよ。
+移動の支度をして、父娘に別れを告げた。レンはリナへ今夜連絡できる時刻を確認する。旅の次の一枚には、場所も時間も一人で決めないという約束が残った。

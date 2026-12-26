@@ -1,0 +1,132 @@
+@ee-01|写真を持つ旅人
+グダニスクの駅で、レンは買ったばかりのパンの袋を開けようとして紙の地図を落とした。拾ってくれたアダは、祖母のミラと待ち合わせをしているという。彼女の小さなスーツケースには、古い写真を入れた封筒が載っていた。
+>アダ|Are you staying near the station?|駅の近くに泊まってるの？
+>レン|A little further away. I haven't figured out the trams yet.|もう少し先。まだ路面電車の乗り方を把握してないんだ。
+ミラがやって来た。二人は家族の写真に写っている建物を調べながら旅をするつもりだった。写真に写るのは人の列と半分の柱、頭の上に伸びる幅のある影だ。
+>ミラ|I remember my aunt telling me it was a station.|叔母が駅だと言っていたのを覚えてるの。
+>レン|Was she one of the people in the picture?|叔母さんも写真に写ってるんですか？
+それはミラにも分からない。アダは名前を調べたいが、祖母は昔聞いた話を孫に残したいという。レンは造船所の方へ行く予定だった。
+>アダ|Would you like to walk with us for a while?|少し一緒に歩かない？
+>レン|I'd love to. I've got all afternoon.|喜んで。午後はずっと空いてるよ。
+水辺のクレーンまで歩く途中で、ミラは封筒を何度か開いた。レンは写真そのものより、二人がどんなふうに話して歩くのかが気になった。
+@ee-02|地図の外にある家|ee01
+欧州連帯センターで造船所の記憶に触れた。レンは建物の外へ出ると、古い写真を見ながら今のグダニスクの話をするミラを見た。写真の裏に押された印についてアダは記録に詳しい人に尋ねる約束をしていた。
+>記録担当|This stamp may tell you where the film was developed.|この印から、フィルムを現像した場所が分かるかもしれません。
+>アダ|Not where the picture itself was taken, then?|撮影された場所とは限らないんですね？
+写真に場所が書かれている気がしていたレンは、自分の手帳の推測に線を引いた。ミラには別の親戚が教えてくれた南の町の記憶がある。アダはそれを聞きながら日数を数える。
+>アダ|I can't take the whole month off, Grandma.|おばあちゃん、ひと月まるごと休むのは無理だよ。
+>ミラ|I know. We don't have to find everything.|分かってるよ。何もかも見つけなくていいの。
+夕飯に温かいピエロギを分けた。アダは祖母に旅券や写真をいつも自分で持つよう頼み、レンは三人分の予定表を勝手に作らず、それぞれ行きたい場所を聞いた。
+>レン|How far are you two going together?|二人でどこまで一緒に行く予定？
+>ミラ|As far as we still enjoy each other's company.|一緒にいるのが楽しい間はね。
+三人は翌日の移動のうち、都合が合う区間だけ一緒にすることにした。レンも自分の旅のために南東の街へ向かう。
+@ee-03|一緒なのは途中まで
+幾つかの街を経由する長い移動。レンは列車のテーブルに持参した食事を広げ、アダの職場の休みの話を聞いた。アダはスコピエで外せない友達との約束があるという。
+>アダ|I can join you for a few more days, but not the whole trip.|あと数日は一緒に行けるけど、ずっとは無理よ。
+>レン|That's fine. We've all got different plans.|大丈夫。みんな予定は違うものね。
+ミラは昔の映画館の話をし始める。叔母は出かけるたびにちいさな映写技師のエピソードを語ったという。レンは旅の途中で自分が映画館に入った回数を思い出した。
+>ミラ|I'd rather watch a good film than spend another afternoon with maps.|地図をもう半日眺めるより、いい映画を見たいわ。
+>レン|Let's do that when we get to Sarajevo.|サラエヴォに着いたらそうしましょう。
+乗り継ぎの宿で三人はいったん別行動にした。レンは近所の朝食を食べて、旅の仲間に別の道を教えてもらうのが好きだ。アダは資料の照合、ミラは知人への連絡を続ける。
+>アダ|Shall we meet in Sarajevo rather than travel the whole way together?|ずっと一緒に移動するより、サラエヴォで会わない？
+>レン|Good idea. I'll send you my arrival details.|いいね。着く予定を送るよ。
+レンは一人で歩いて夕飯を買った。仲間を増やすことは、仲間と離れられなくなることではない。次に会う時までに、話の種が増えている方が面白い。
+@ee-04|映画館の窓
+サラエヴォのバシュチャルシヤで銅器の並ぶ通りを歩いた。宿で知り合ったエディンは映画の字幕を作る仕事をしているという。彼が案内してくれた店で、アダとミラに再会した。
+>エディン|How do you take your coffee?|コーヒーはどんな飲み方が好き？
+>レン|Show me how you drink it.|君の飲み方を教えて。
+コーヒーが落ち着くのを待ちながら、エディンは祖母の写真を見た。列をなして待つ人と、窓に見える四角い紙に関心を持つ。近くの架空の小さな映画館で今夜上映があるという。
+>ミラ|I'd love to see a film here. What time does it start?|ここで映画を見たいわ。何時から？
+>エディン|There's an evening screening. I'll check if there's room.|夜の上映があるよ。席が空いてるか確認するね。
+四人は映画を見た。台詞は全て分からなかったが、主人公が食卓に戻る場面でミラが笑い、レンもつられて笑う。上映後に何が面白かったか話し合った。
+>アダ|Did you get the joke near the end?|最後の方の冗談、分かった？
+>レン|Only after I heard you laughing.|君が笑ってからね。
+出口のガラスに人の列が映った。アダは写真の奥にある影を指した。古い写真も映画館の窓の反射かもしれない。だがミラが聞いた駅の話もまだ残っている。
+@ee-05|半券を記念に
+ミラは宿の小さなテーブルで封筒から昔の半券を取り出した。エディンが知っている元映写技師に会いに行く途中、町の資料を集める架空の商人、額縁師が二人に声を掛けた。鼠色の細いスーツの裾だけが左右に開き、藤色の裏地が際立つ。
+>額縁師|I collect photographs with a clear story behind them.|物語がはっきりしている写真を集めてるんだ。
+>アダ|We're still trying to work out this one's story.|これはまだ、どんな写真か調べてるところです。
+額縁師は拡大した見本を飾るだけなら許可が欲しいと言う。古い写真の隣に駅と印刷された札を立て、ミラに署名を求めた。
+>ミラ|I can tell you what my aunt said, not what was in front of the camera.|叔母が言ったことなら話せるけど、カメラの前がどうだったかは分からないわ。
+>レン|Could we keep the original with her for now?|原本は今のところ、彼女の手元に置いておけませんか？
+映写技師は半券に似た紙の使い方をいくつか思い出すが、その写真の場所も人物も知らなかった。撮影したのはサラエヴォとは限らないという。
+>エディン|There's someone in Prizren who might have seen a building like that.|プリズレンに、似た建物を見たことがあるかもしれない人がいるよ。
+>アダ|Could you put us in touch with them?|その人を紹介してもらえる？
+ミラは新しい手掛かりを喜んだ。額縁師の強い勧めは断って、アダと次の旅程を相談する。スコピエの古い駅舎の写真も候補として持っていく。
+@ee-06|よく似た駅|ee04
+プリズレンへ何度か移動を重ねる途中、アダの資料にスコピエの旧駅舎の正面があった。レンはよく似ていると興奮したが、階段の位置が違うことにミラが気づいた。
+>アダ|Look at the column on the left. It doesn't line up.|左の柱を見て。位置が合わないよ。
+>レン|You're right. I wanted it to be a match.|本当だ。合っていてほしいって気持ちが先に出たな。
+プリズレンでは石造りの建物へ続く路地を歩いた。夕方の川沿いには店から戻る人もいる。宿の場所を尋ねると、道案内をしてくれた客が近くの食堂の名前を教えてくれた。
+>レン|Is there somewhere good to eat around here?|この辺でおいしいごはんを食べられる所ありますか？
+>通行人|Try the little place around the corner. I go there myself.|角を曲がった小さい店に行ってみて。僕も通ってるんだ。
+アダは紹介された人へ連絡し、翌日会う時間を取った。それまでは町の生活を知りたいと、三人で夕食の店を探した。
+>ミラ|I didn't come all this way just to look at one photograph.|一枚の写真だけ見るために、こんな遠くまで来たんじゃないよ。
+>レン|Then let's order something we haven't tried before.|じゃあまだ食べたことのないものを頼みましょう。
+焼きたてのパンを三人で分けた。レンは自分が祖母と孫の旅に途中から加わったことを思い出し、今度は二人が話す時間を邪魔しないよう先に宿へ戻った。
+@ee-07|列に並ぶ旅人
+夜の架空の映画会。列に並んでいる間、アダはエディンの知人だった元映写技師を紹介された。彼は昔、列が通りまで延びた映画館を覚えているという。
+>アダ|Were people queueing outside the main entrance?|正面入口の外に並んでいたんですか？
+>映写技師|Sometimes by the side entrance. It depended on the weather.|脇の入口もあったね。天気次第だった。
+写真を見てもらうと、反射している部分がひさしではなく室内の明かりかもしれないと話した。別の小映画館跡に、似た位置の側面入口があるという。
+>レン|Would it be possible to see the building tomorrow?|明日、その建物を見ることはできますか？
+>映写技師|I'll ask the caretaker. Don't go inside on your own.|管理人に聞いておくよ。勝手に中に入らないでね。
+三人は上映の席に着いた。レンはミラに次はどんな映画が見たいか聞き、アダが普段は喜劇が好きだと教えてくれた。
+>レン|We've spent days talking about the past. What do you watch these days?|昔の話ばかりしてきたね。最近は何を見るの？
+>アダ|Anything that gives me a good laugh at the end of the week.|一週間の終わりに思いきり笑えるやつなら何でも。
+会が終わったころ額縁師から、写真の説明付きの試し刷りが送られてきた。例の駅名の脇にはまだ確認できていない年が記されている。アダは、公開してよいとは伝えていないと返した。
+@ee-08|別の映画館|ee02
+ルンバルディの建物の外観を見てから、三人は紹介された別の架空の映画館跡へ向かった。管理人が許したのは外の通路まで。薄紫の壁ぎわで、額縁師が案内札を持って待っていた。
+>額縁師|I've already had a larger print made. Shall we show it here?|大きなプリントはもう作ったよ。ここで展示しないか？
+>アダ|You don't even know whether this is the right place.|ここが本当にその場所かも分かっていないでしょう。
+突然の雨で通路に水が流れた。額縁師の広げた見本が風に押され、足元に落ちる。ミラは原本をバッグに入れていた。レンは展示物のために柵の奥へ入ろうとする男に声を掛ける。
+>レン|Leave it for now. The ground's slippery.|今はそのままに。足元が滑りやすいです。
+>管理人|I'll lock this section until the rain stops.|雨がやむまでここは閉めます。
+アダは雨が弱まるまで、原本の角を傷めないように宿で保管することにした。明日もう一度外から見る。そのための一泊を追加する。
+>アダ|Would it be all right if we stayed one more night?|もう一泊しても大丈夫かな？
+>ミラ|That's up to you. Don't miss your appointment in Skopje.|あなた次第だよ。スコピエの約束には遅れないでね。
+夜渡りの出番はなかった。レンは宿の玄関でみんなの靴を並べながら、困ったときに誰かを止めることも旅の冒険の一部なのだと感じた。
+@ee-09|写真と今の道
+翌朝、管理人の案内で入口をもう一度見ることができた。アダは半分の柱の高さを確かめ、階段の低いところにしゃがむ。写真の窓と柱が重なった。
+>アダ|Come down to this level. Can you see it now?|この高さまで下りてみて。見える？
+>レン|That's the same angle. Or very close to it.|同じ角度だ。少なくともかなり近いね。
+ミラはこの建物をはっきりとは覚えていない。アダは写真に大きな丸をつけたい気持ちを抑え、似ている特徴を一つずつ書き留めた。
+>ミラ|Your aunt might still have been talking about a station.|叔母はやっぱり駅のことを話していたのかもしれないね。
+>アダ|She might have. We don't have to erase that.|そうかもね。その話を消さなくてもいいんだ。
+額縁師に原本の写真を展示しないよう再度伝える。彼は自分の持つ案内札を見て、今から説明を直したら展示に間に合わないと言った。
+>レン|Then wait until the story is ready.|だったら話がまとまるまで待ってください。
+>額縁師|Not everyone has the luxury of waiting.|誰もが待つ余裕を持っているわけじゃない。
+アダは祖母と駅を覚えている知人へ手紙を書いた。額縁師が残した試し刷りの裏には、一部欠けた星形がある。レンは形だけでは関係を証明できないと、手帳に写すにとどめた。
+@ee-10|消さない記憶
+ミラが知人に電話をすると、駅で人を待っていた話と映画を見に行った話が別々の出来事として出てきた。どちらが写真と関係するかはまだ分からない。アダは電話の内容を祖母の言葉のまま簡単に残した。
+>アダ|Would you like me to read back what I've written?|書いたこと読み返してみようか？
+>ミラ|Yes, especially the part I'm not sure about.|そうね。特に自信がないところを。
+元映写技師が会場の管理人と相談し、写真は持ち出されないことを確認した。額縁師は小さなプリントだけを預かっていたが、家族の求めに応じて回収に同意した。
+>額縁師|I'll send you the proof before I do anything else with it.|これ以上何かする前に、校正を送るよ。
+>アダ|Thank you, but we may decide not to publish it at all.|ありがとう。でも結局公開しないことにするかもしれません。
+レンは昔の日本の駅の名前を思い出せず、ハルに聞いてみた。何年も通ったはずの場所なのに、階段を上る方向が違っている。ミラと一緒に笑った。
+>レン|I guess I need someone to check my memories, too.|僕の記憶にも確認役が必要みたいです。
+>ミラ|We all do, from time to time.|たまにはみんな、そうよ。
+夜の映画会の席を取る。三人の中の誰も、これ以上写真のために旅を延ばす必要はないと思っていた。
+@ee-11|今日はここにいる|ee03
+その後スコピエに着いた。旧駅舎を利用した市立博物館は、写真の建物とは別の場所だと改めて確認した。アダは友達の到着時刻を気にして、昼から別行動をすることにした。
+>アダ|I'll come back if I finish early. Don't wait for me.|早く終わったら戻るね。待たなくていいよ。
+>ミラ|Enjoy yourself. We'll find something to do.|楽しんでおいで。私たちも何かするよ。
+レンとミラは宿で知り合ったエルヴァに、今夜の小映画会を案内してもらった。ヴァルダル川を見ながらおやつを買った。エルヴァは仕事の休日に映画仲間が集まるのが好きだという。
+>エルヴァ|Do you prefer a seat near the front or the back?|前の方と後ろの方、どっちが好き？
+>ミラ|Near the aisle, please. That's my favorite spot.|通路側がいいわ。お気に入りの場所なの。
+小さな会場で、レンは同じ宿の旅人に空いた席を教えた。映画の終わりにアダから、友人との話が楽しいので遅くなると連絡が入る。
+>レン|She's having a good evening.|アダも楽しい夜を過ごしてるみたいです。
+>ミラ|Good. So are we.|それはよかった。私たちもよ。
+帰り道、エルヴァが好きなパン屋の方向を教えてくれた。レンの写真はまた一枚増えた。今夜の席を撮ったものだ。
+@ee-12|同じ日、別の席
+朝の宿でアダと再会した。彼女は祖母と一緒に家へ帰るつもりだったが、別の友人を訪ねてから戻ることになった。ミラの予定はミラ自身が決める。
+>アダ|I'm sorry we didn't get a definite answer about the photograph.|写真のはっきりした答えが出なくてごめんね。
+>ミラ|Don't be. We got to see a great deal more than that.|謝らないで。ほかにたくさんのものが見られたじゃない。
+レンはエディンとエルヴァにも便りを送った。アダは自分で撮った旅の写真を持っていて、次の帰省で祖母と一緒に眺めたいと言う。
+>レン|Will you send me a few of the pictures we took together?|一緒に撮った写真、何枚か送ってくれる？
+>アダ|Of course. Send me the names of those films, too.|もちろん。あの映画の名前も送ってね。
+それぞれ異なる時刻に荷物を持って宿を出た。レンは寂しさを隠さず、ミラが手を振るまで見送った。
+>レン|I'm going to miss the three of us arguing over breakfast.|三人で朝ごはんのときに言い合ってたのが恋しくなるな。
+>ミラ|Then come and argue with us again.|だったらまた言い合いに来ればいい。
+レンは次のアメリカ行きの旅程へ。手帳に書いた二人の名前の横に、写真の来歴は未確定、出会った友人は確かだと付け加えた。

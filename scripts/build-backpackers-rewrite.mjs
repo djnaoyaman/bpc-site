@@ -5,7 +5,8 @@ import {countries,episodes} from '../data/content.mjs';
 const base=path.resolve(new URL('../',import.meta.url).pathname);
 const dir=path.join(base,'editorial/rewrite');
 const sourceNotes=JSON.parse(fs.readFileSync(path.join(dir,'sources.json'),'utf8'));
-const rows=new Map(), titles=new Set();
+const rows=new Map();
+for(const [id,s] of Object.entries(sourceNotes)){if(!s.title||!/^https:\/\//.test(s.url)||!s.reported||!s.adapted||(s.kind&&s.kind!=='context'))throw Error('Invalid source '+id);}
 function add(row){if(rows.has(row.id))throw Error('Duplicate '+row.id); if(!row.title.trim())throw Error('No title '+row.id);rows.set(row.id,row);}
 for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.txt')).sort()){
  let row, scene;
@@ -35,7 +36,10 @@ if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
- if(row.status==='script'&&(row.scenes.length<3||row.scenes.reduce((n,s)=>n+s.lines.length,0)<4))throw Error('Script insufficient '+e.id);
+ if(row.status==='script'){
+  const early=new Set(['sg','th','kh','mx','fr','es']).has(e.countryId);
+  if(row.scenes.length<(early?3:4)||row.scenes.reduce((n,s)=>n+s.lines.length,0)<(early?4:6))throw Error('Script insufficient '+e.id);
+ }
  if(row.scenes.some(s=>s.text.length<10))throw Error('Short scene '+e.id);
  return {...row,number:e.number,countryId:e.countryId,chapterNumber:e.chapterNumber,originalTitle:e.title};
 });

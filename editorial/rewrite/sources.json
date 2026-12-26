@@ -212,5 +212,85 @@
     "url": "https://www.peru.travel/attractions/san-blas-neighborhood",
     "reported": "クスコの工芸の地区、石畳の細い道、広場の生活景。",
     "adapted": "イネスとの散歩とエレナの出会い、映像の仕事、会話は創作。"
+  },
+  "we01": {
+    "title": "National Gallery, Carlo Crivelli: The Annunciation, with Saint Emidius (1486)",
+    "url": "https://www.nationalgallery.org.uk/paintings/carlo-crivelli-the-annunciation-with-saint-emidius/",
+    "reported": "受胎告知に都市の通りと小さな街の模型を持つ聖エミディウスが描かれる作品解説。",
+    "adapted": "絵の前でのレンたちの反応・会話は創作。実作品の詳細は公式解説を参照。",
+    "kind": "context"
+  },
+  "we02": {
+    "title": "Cathédrale de Chartres, The cathedral",
+    "url": "https://www.cathedrale-chartres.org/en/visite/decouvrir/la-cathedrale/",
+    "reported": "ステンドグラスの年代、青い聖母、西側ファサードの三つの窓とシャルトルの青について解説。",
+    "adapted": "書店・マルゴとレンの鑑賞体験・会話は創作。",
+    "kind": "context"
+  },
+  "we03": {
+    "title": "Sheryl / Rolling Bear Travels, A travel diary: Alfama, Lisbon (2023-04-16)",
+    "url": "https://www.rollingbeartravels.com/post/a-travel-diary-alfama-lisbon",
+    "reported": "アルファマの宿を出ると近くを路面電車が通り、階段や店・食事を楽しんだ本人の記録。",
+    "adapted": "旅程・レンとマルゴの待ち合わせ、食事、会話は創作。特定の店の案内ではない。"
+  },
+  "we04": {
+    "title": "Visit Lisboa, Praça do Comércio (Terreiro do Paço)",
+    "url": "https://www.visitlisboa.com/en/places/praca-do-comercio-terreiro-do-paco",
+    "reported": "広場・凱旋門と川の眺望を観光公式資料で確認。",
+    "adapted": "ジョアンの工房・冊子・旅仲間との出来事は創作。",
+    "kind": "context"
+  },
+  "ee01": {
+    "title": "European Solidarity Centre, A Story of Freedom",
+    "url": "https://ecs.gda.pl/en/ecs/",
+    "reported": "造船所地区にある欧州連帯センターが市民運動と連帯の歴史を伝え、文化活動を行っていること。",
+    "adapted": "架空の写真・記録担当との会話は創作。写真の真贋や来歴を同センターが鑑定した話ではない。",
+    "kind": "context"
+  },
+  "ee02": {
+    "title": "Lumbardhi Foundation, About",
+    "url": "https://lumbardhi.org/about/lumbardhi-foundation/",
+    "reported": "プリズレンの旧映画館の保存・地域文化の活動を引き継ぐ財団について。",
+    "adapted": "写真の手掛かりの別の映画館跡、原本、調査、額縁師はすべて創作。実在の財団・映画館を事件と結びつけない。",
+    "kind": "context"
+  },
+  "ee03": {
+    "title": "Check In Out, Solo Backpacking in the Balkans: Bulgaria, North Macedonia and Albania",
+    "url": "https://check-in-out.com/en/solo-backpacking-balkans/",
+    "reported": "スコピエの相部屋の宿で多国籍の旅人と知り合い、交流しつつ観光は一人で楽しむことを選んだ本人の記録。",
+    "adapted": "アダ・ミラ・レンの別行動や映画会、宿・会話は創作。"
+  },
+  "ee04": {
+    "title": "City of Skopje, Cultural institutions / Museum of the City of Skopje",
+    "url": "https://skopje.gov.mk/en_us/skopje/kulturni-ustanovi/",
+    "reported": "市立博物館は1970年から旧鉄道駅舎の一部を利用。",
+    "adapted": "家族写真の撮影場所とは別の建物。架空の写真との比較は創作。",
+    "kind": "context"
+  },
+  "us01": {
+    "title": "VWMusic, Digging In Paradise: Moodies Records (2021-01-03)",
+    "url": "https://vinylwritermusic.wordpress.com/2021/01/03/digging-in-paradise-moodies-records/",
+    "reported": "友人とレコード店を訪ね、入店前の期待と店の佇まいを記した本人の体験。",
+    "adapted": "ブロンクスの架空の店・イマニ・盤・混合音源の内容・会話は創作。実在店の営業状況や事件を描くものではない。"
+  },
+  "us02": {
+    "title": "Discover Los Angeles, Discover Leimert Park in Los Angeles",
+    "url": "https://www.discoverlosangeles.com/things-to-do/discover-leimert-park-in-los-angeles",
+    "reported": "ライマートパークの黒人文化、ジャズ、ヒップホップ、詩の集いなどの文化的背景を紹介。",
+    "adapted": "ソル、ダニ、レイラ、カウント、小会場・架空の盤と演奏は創作。実在の曲やメロディーの再製作を意図しない。",
+    "kind": "context"
+  },
+  "sn01": {
+    "title": "UNESCO World Heritage Centre, Island of Saint-Louis",
+    "url": "https://whc.unesco.org/en/list/956",
+    "reported": "セネガル川河口の島、規則的な街路と河岸、植民地期建築の特徴。",
+    "adapted": "アワ、ビンタ、イドリサ、舞台、小会場・公演は創作。",
+    "kind": "context"
+  },
+  "sn02": {
+    "title": "Team Hazard Rides Again, First Look at Saint Louis from Santhiaba – Senegal Travel Diary #12",
+    "url": "https://www.teamhazardridesagain.com/saint-louis-santhiaba-fishing-village-senegal-travel-diary/",
+    "reported": "島の外側の地区に宿を取り、川沿いの仕事や日常の往来を見た本人の記録。",
+    "adapted": "架空の劇団と人々、別の岸の会場、食事と影絵は創作。特定の住民・仕事と架空事件を結びつけない。"
   }
 }

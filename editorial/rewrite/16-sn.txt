@@ -1,0 +1,132 @@
+@sn-01|海へ下る道
+ダカールでレンは潮のにおいのする通りを歩いた。国立大劇場の前で水を買い、広い階段を眺めていると、アワが紙を切り抜いた人形を膝の上に広げていた。小さな人形は手を伸ばしている。
+>レン|Are you making a puppet?|人形を作ってるんですか？
+>アワ|For a shadow play. I'm trying to get the hands right.|影絵の芝居よ。手の形がなかなか決まらなくて。
+紙の上に落ちたアワの指の影が、人形よりずっと長くなる。アワはサン＝ルイで仲間と公演を企画していて、そこで舞台を見せたいという。
+>アワ|Do you have time to come up to Saint-Louis?|サン＝ルイまで来られる時間はある？
+>レン|I've got a few days. I'd love to see the play.|数日はあるよ。ぜひ見たいな。
+宿に戻ると、レンは旅仲間のチャーリーに移動の話をした。彼は絵を見るより食べる方が好きだが、サン＝ルイなら行ってみたいという。
+>チャーリー|Can I tag along with you?|僕も一緒に行っていい？
+>レン|Sure, but let's arrange our own places to stay.|もちろん。ただ宿はそれぞれ手配しよう。
+出発時刻を確認し、アワと現地で会う場所を決める。レンはそれまでに見た影絵を思い出したくなったが、今回は何も調べず最初に目の前の芝居を見たいと思う。
+@sn-02|川の向こうに友達|sn01
+サン＝ルイの島へ着く。川に沿って建物が並び、窓やバルコニーの影が舗道に落ちる。アワが紹介してくれたイドリサは、影絵で音を担当する仲間だ。彼は島の外にも芝居を見るのを楽しみにしている友人がいると教えてくれた。
+>イドリサ|Have you been across to the other side yet?|まだ向こう岸へは行ってない？
+>レン|Not yet. Shall we walk over together?|まだだよ。一緒に歩いて渡ろうか？
+橋の先では道具を運ぶ人、仕事の帰りに店先で話す人、買い物をする人がいる。レンは宿から見えた水辺が、他の人には一日の生活を支える場所なのだと知った。
+>レン|Do your friends live around here?|君の友達はこの辺に住んでるの？
+>イドリサ|Some do. A few will be helping after work.|何人かはね。仕事が終わってから手伝う人もいるよ。
+夕方はアワと装置担当のビンタも合流して食事をした。チャーリーが料理を頼み過ぎて、残さないよう皆で分けた。芝居の準備が天気に左右される話が出る。
+>ビンタ|If the wind picks up, we may have to move indoors.|風が強くなったら、屋内に移らないといけないかもしれない。
+>レン|What can I do to help?|僕にできることある？
+ビンタは明日荷物を持たずに下見へ来てほしいと言う。レンは食事を終えて宿まで歩き、窓の外から聞こえる水辺の音をしばらく聴いた。
+@sn-03|音を聴く席|sn02
+ビンタは翌朝、市場へ行く道で食事を買ってくれた。レンは包みを開くと米と魚のにおいに空腹を思い出した。ビンタは人が集まる場所に装置を置くには、道の混み具合も見るのだと話した。
+>レン|Do we need a big open space for the play?|芝居には広い空き地が必要なの？
+>ビンタ|Not necessarily. Somewhere people can come and go safely.|必ずしもね。人が安全に出入りできる場所よ。
+イドリサが小さな打楽器を持ってきた。三人は音を出していい場所で試す。レンには遠くまで聞こえるように思えても、横の路地では違う。ビンタは大きな音を無理に出さないよう言った。
+>イドリサ|Can you hear that from over there?|そっちから聞こえる？
+>レン|Just barely. The other sounds are louder here.|かすかにね。こっちはほかの音の方が大きいよ。
+会場を一か所に集めようと言うスポンサー側の調整役、正面屋がやって来た。藍を帯びた黒い筒形の軽い上着は、腰下に細い銅色の帯が二周している。襟は低く、胸の広い透明札に会場図が挟まる。
+>正面屋|Everyone should face the same thing at the same time.|全員が同じ時に、同じものを見るべきだ。
+>アワ|Not everyone will be able to come to one place.|一か所に来られる人ばかりじゃないわ。
+正面屋は舞台を大きくすれば人も来ると考えていた。ビンタは風が強くなる可能性があると知らせ、図面だけで決めず橋の先を一緒に見てほしいと頼んだ。
+@sn-04|橋がつなぐもの|sn01
+フェデルブ橋の近くから川面を眺めた。島と大陸側の間を人の仕事や買い物の時間が通っていく。レンは橋を単なる風景として撮っていたが、足を止める場所にも注意した。
+>イドリサ|See that group coming back from work?|仕事帰りのあの人たち、見える？
+>レン|Yeah. It must be hard to get to a show before dinner.|うん。夕食前にわざわざ芝居を見に行くのは難しそうだね。
+アワは大陸側の知人に、近くで芝居を見るならどういう時間がいいのか尋ねた。子どもを迎えに行く人、夕飯を作る人、仕事を終える時刻が異なる人。返事は一つではなかった。
+>アワ|What time would work for you?|何時なら都合がいい？
+>近所の人|Later, if it's somewhere I can bring the children.|子どもを連れて行ける場所なら、もう少し遅い時間にね。
+レンは地図の上の二つの印を見て、一度ずつ小さく上演できないかと尋ねる。アワは作品の長さと道具の都合を考え始めた。
+>レン|Could we do a smaller version on each side?|どちらの岸でも小さい版を上演できないかな？
+>ビンタ|Maybe. First we have to see what space we've actually got.|できるかも。まず本当に使える場所を確認しましょう。
+帰りにチャーリーは川沿いで知り合った船の仕事をする友人を連れてきた。レンは芝居の客にするためではなく、二人の話を聞きながら夕食を食べたいと思った。
+@sn-05|紙人形を作る夜
+宿の共有スペースで人形を切った。アワは影の手が光に対してどんな形に見えるかを試している。チャーリーの切った人形は腕が片方だけ異様に長い。レンは自分の分も同じくらい下手だと安心した。
+>チャーリー|Mine looks like it's reaching for somebody's dinner.|僕の、誰かの夕飯を取りにいってるみたい。
+>アワ|Then give it something to reach for.|じゃあ、何か手を伸ばす先を作ってあげましょう。
+アワは大きな幕に描いていた二つの手の絵を見せた。片方はこちらから、片方は向こうから伸びている。両方を同時に見せることにこだわって作ったという。
+>レン|What if the two hands never appear in the same picture?|もし二つの手が同じ絵に出てこなかったら？
+>アワ|It'd be a different ending. Maybe that's worth trying.|違う結末になるね。試す価値はあるかも。
+子どもも参加する小さな場面を作る相談をした。ビンタは人形を持ち帰ってよい分と公演用を分け、屋外で無理をしない代案を考えている。
+>ビンタ|Let's pack these separately in case we change venues.|会場を変える場合に備えて、これは別に包んでおこう。
+>レン|Which box would you like me to carry tomorrow?|明日、どの箱を運べばいい？
+作業が終わると、紙の切れ端を集めて床を掃いた。自分が作った不格好な人形にも出番があるかもしれない。レンは笑いながら、眠る前に旅の仲間へ写真を送った。
+@sn-06|空いていない岸
+次の日、正面屋が選んだ空きスペースに舞台図を広げていた。アワたちが着くと、そこを通るために荷車を押してきた人が待っていた。ビンタはすぐに図を畳み、通路を空けた。
+>ビンタ|Sorry, we didn't mean to get in your way.|ごめんなさい。通り道をふさぐつもりじゃなかったんです。
+>近所の人|We use this path at this time every day.|毎日この時間に、ここを通るんですよ。
+正面屋は少しずらせば問題ないと言ったが、今度は店の前を塞ぐことになる。レンは昨日の自分も空いていると思い込んだことに気づく。
+>正面屋|If we wait for a perfect space, we'll never put on a show.|完璧な場所が空くのを待ってたら、いつまでも上演できないぞ。
+>ビンタ|We need a place that's ours to use, not just a place with no one in it.|ただ人がいない場所じゃなくて、私たちが使っていい場所が必要なの。
+アワは地元の人と相談し、許可の取れる二つの室内を見つけて下見させてもらった。レンとチャーリーは客が移る場合に、どこで説明すれば邪魔にならないかを尋ねた。
+>チャーリー|Could we put a small notice by the door instead?|代わりにドアの横に小さなお知らせを置ける？
+>会場の人|Yes, I'll show you where it can go.|いいですよ。置ける場所を案内しますね。
+正面屋は大きい舞台に人が集まる写真を期待していた。だがアワは、誰かの帰り道を犠牲にした芝居を演じたいわけではなかった。
+@sn-07|二つの劇に
+アワは紙の人形と幕をテーブルに並べ直した。ビンタが借りられる部屋の大きさを測ってきた。レンは大きな幕を少し短くすれば使えるかと思ったが、イドリサはそれより小さな会場に合う音を考えたいという。
+>アワ|What if we told the first half here and the second half across the river?|こちらで前半、向こうで後半を演じたらどうかな？
+>イドリサ|Then someone who only sees one half might feel left out.|片方しか見られない人は、置いていかれた気分になるかも。
+それぞれで完結する別々の短い芝居にして、同じ手の形を見せることにする。二つの話を見た人にはもう一つの意味が生まれるが、一つだけ見た人も楽しめる。
+>レン|So each version has its own ending?|それぞれに結末があるってこと？
+>アワ|Yes. The missing hand becomes part of the story.|そう。いない方の手も物語の一部になるの。
+正面屋は会場を二つにすると観客の数を合計しても、写真に満員の様子が写らないと不満を言う。アワは一人の客を二人分として数えることはしないと答えた。
+>正面屋|How am I supposed to show everyone what a success it was?|それじゃ成功したことをどうやってみんなに見せるんだ？
+>ビンタ|Ask the people who came. Not just the camera.|来た人たちに聞いてみて。カメラだけじゃなく。
+風が出てきたため、二人は無理に幕を張らず、室内の試しでも問題があれば延期すると決めた。レンは公演を見せる約束より先に、その判断に従うと答えた。
+@sn-08|雨の予感
+正面屋は小道具のうち大きな幕をまだ外で試せるかもしれないと言った。ビンタが試しを中止した直後、突風が日よけをあおった。レンは近くにいた子どもに離れるよう声を掛け、皆が建物の中へ戻るのを待った。
+>ビンタ|Everybody inside, please. Leave the equipment for now.|みんな中へ入って。道具は今はそのままで。
+>レン|Have you got everyone with you?|そっちは全員いる？
+風が弱まってから、ビンタの指示で夜渡りは外に残っていた軽い箱の回収を手伝った。正面屋は落ちた案内札を拾いに行こうとする。銅色の帯の裾が濡れて足にまとわりついていた。
+>夜渡り|Wait until Binta says it's safe to go out.|ビンタが外へ出ていいって言うまで待って。
+>正面屋|The notices will be ruined.|案内札が台無しになってしまう。
+雨の間は誰も屋外に戻らず、アワが今日の公演を延期すると決めた。正面屋は遅い時間ならできるのではないかと思っていたが、会場の人は明日なら使えると確認してくれた。
+>アワ|We can put on the show tomorrow. Nobody needs to take a risk for it.|明日上演できるわ。芝居のために誰も無理をする必要はない。
+>正面屋|Then I'll help change the notices.|それなら案内の書き換えを手伝うよ。
+宿へ戻った仲間たちは温かい食事を分けた。チャーリーは濡れた靴下を大声で嘆き、アワも久しぶりに大笑いした。明日の準備は全員の顔色が戻ってから始める。
+@sn-09|両岸の夜
+翌日、二つの会場の準備が整った。アワは島側で短い芝居を始めた。片手の影が伸びるところで、子どもが自分の手を持ち上げる。レンは客席の後ろでそれを見ていた。
+>子ども|Is that hand looking for somebody?|あの手、誰かを探してるの？
+>アワ|Maybe. Who do you think it's looking for?|そうかもね。誰を探してると思う？
+イドリサの音がふっと止まった。人形は暗い方へ動く。小さい部屋なので、表情の変化が舞台側からも見える。レンは次の客が通れるよう席を詰めた。
+>レン|There's room here if you'd like to sit down.|座るならここが空いてますよ。
+>観客|Thanks. My son wants to see the whole thing.|ありがとう。息子が最後まで見たいって。
+アワの公演が終わり、レンはチャーリーと一緒に移動した。対岸のビンタが応援に来た友人たちと客を迎えている。こちらでは紙の手が灯りのそばで丸くなる。
+>ビンタ|Did everything go all right on the island?|島の方はうまくいった？
+>レン|Yes. I'm glad I get to see this one, too.|うん。こっちも見られてよかった。
+芝居の最中、川の反対側から音が届くわけではなかった。二つの場所で起きたことは独立していた。レンは片方だけ見た人に、もう一方も見るべきだとは言わなかった。
+@sn-10|別々の拍手
+イドリサとビンタはそれぞれの場所で拍手を受けた。小さい人形が一つ破れてしまったが、使わなかった紙の手で代わりを作ったと話す。島側で観客が一人増えた時のことをレンが教えた。
+>アワ|What did the children think of the last scene?|最後の場面、子どもたちはどう思ってた？
+>ビンタ|One of them said the hand meant someone was coming home.|一人は、あの手は誰かが帰ってくるって意味だって。
+正面屋は撮影担当の持ってきた写真を眺めていた。二つの部屋の別々の客が、同じ紙の形を見ている。彼はどちらがよかったか比べる数字を出すつもりだった。
+>正面屋|How do I put these pictures together?|この写真、どうやって一緒に見せようか。
+>アワ|Let them sit next to each other. Tell people where each was taken.|隣に並べて、それぞれどこで撮ったか伝えて。
+彼は透明札から大きな会場図を抜き、二つの小さな会場の案内を入れた。観客の写真は許可を得たものだけ使うことをビンタと確認する。
+>正面屋|We can make two small reports instead of one big one.|一つの大きな報告書じゃなくて、小さな報告を二つにできるな。
+>イドリサ|Now you're talking.|いいね、その調子だ。
+アワは紙の人形をそろえながら、自分も最初は一枚の大きな絵を見てもらうことばかり考えていたと言った。皆で店まで歩いた。どちらの成功ももう一方のための犠牲にはならなかった。
+@sn-11|夜食と感想
+店のテーブルに皿が並んだ。チャーリーは紙人形を切る仕事の割に食事量が多いと笑われた。アワがレンにどこが気に入ったか聞く。
+>アワ|What will you remember most about the play?|芝居で何が一番心に残りそう？
+>レン|The moment somebody in the audience held up their hand.|客席で誰かが手を上げた瞬間だよ。
+レンはエジプトでマリアムたちが破れた幕を直し、芝居を続けた時のことを話した。アワは自分の作品をその話に結び付けられるとは思っていなかった。
+>アワ|You brought your own story to our play.|自分の物語を持って、私たちの芝居を見に来たんだね。
+>レン|I hadn't thought of it like that.|そんなふうに考えたことなかったな。
+ビンタは帰って家族と明日の食事を楽しむつもりで、イドリサは仕事へ戻る。チャーリーとの旅もここまでになる。レンはもう一晩残るか迷った。
+>チャーリー|I'd stay if I could, but I've got a flight to catch.|できるなら残りたいけど、飛行機に乗らなきゃ。
+>レン|Then let's make tonight count, without rushing it.|じゃあ今夜を大切にしよう。急ぐのはなしで。
+店の外で明日の約束をした。アワはレンに、切った人形のうち彼自身が作った一枚を渡した。レンは折れないよう手帳の間へ挟んだ。
+@sn-12|また同じ橋を渡る
+朝、アワとイドリサが橋の近くまで見送りに来た。ビンタは話し合いで使った二つの会場図の控えをレンに見せる。正面屋は写真の利用範囲と報告の書き方を改めて調整しているという。
+>レン|Will you do another show together?|またみんなで芝居をする？
+>アワ|I hope so. We'll start by asking who's available.|そうしたいね。まず誰の都合がつくか聞くところから。
+レンはチャーリーと宿の別の旅人の連絡先を確かめた。皆に同じ住所を書かず、それぞれの予定を聞いてから別れた。イドリサはいつかレンの町で音を聴きたいと言う。
+>イドリサ|What would you show me if I came to Japan?|日本に行ったら何を見せてくれる？
+>レン|A few friends, a few records, and a really good place to eat.|友達何人か、レコード何枚か、それとすごくおいしい店かな。
+橋の先で足を止め、二人に写真を撮っていいか聞いた。二人は肩を並べて、レンの方からカメラを持ってきてほしいと笑った。
+>レン|Shall we take one together instead?|代わりに一緒に撮ろうか？
+>アワ|Yes, all three of us.|うん。三人でね。
+次の旅はケニアの海辺へ向かう。レンは紙の手を指でなぞった。渡った橋の数を数えるより、向こう岸に待つ人を何人覚えているかの方が、今は旅の長さに思えた。

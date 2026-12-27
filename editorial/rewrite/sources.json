@@ -266,8 +266,8 @@
   },
   "we02": {
     "title": "Cathédrale de Chartres, The cathedral",
-    "url": "https://www.cathedrale-chartres.org/en/visite/decouvrir/la-cathedrale/",
-    "reported": "ステンドグラスの年代、青い聖母、西側ファサードの三つの窓とシャルトルの青について解説。",
+    "url": "https://www.cathedrale-chartres.org/au-cours-des-siecles/",
+    "reported": "西正面の十二世紀の三つの窓、青い聖母の三パネルは南周歩廊の窓に組み込まれたと公式解説に記載。",
     "adapted": "書店・マルゴとレンの鑑賞体験・会話は創作。",
     "kind": "context"
   },
@@ -275,7 +275,10 @@
     "title": "Sheryl / Rolling Bear Travels, A travel diary: Alfama, Lisbon (2023-04-16)",
     "url": "https://www.rollingbeartravels.com/post/a-travel-diary-alfama-lisbon",
     "reported": "アルファマの宿を出ると近くを路面電車が通り、階段や店・食事を楽しんだ本人の記録。",
-    "adapted": "旅程・レンとマルゴの待ち合わせ、食事、会話は創作。特定の店の案内ではない。"
+    "adapted": "旅程・レンとマルゴの待ち合わせ、食事、会話は創作。特定の店の案内ではない。",
+    "related": [
+      "we05"
+    ]
   },
   "we04": {
     "title": "Visit Lisboa, Praça do Comércio (Terreiro do Paço)",
@@ -1010,5 +1013,43 @@
     "url": "https://goturkiye.com/branding/press-releases/iconic-street-food-from-istanbul",
     "reported": "イスタンブールでシミットが朝食や軽食として、街頭の屋台や渡船でも売られていることを確認（2026-12-27閲覧）。",
     "adapted": "レンの朝食・セリンとの出会い、分け合ったチーズと会話は創作。"
+  },
+  "eg08": {
+    "kind": "context",
+    "title": "Experience Egypt, Luxor",
+    "url": "https://www.experienceegypt.eg/en/City/22/luxor-",
+    "reported": "ナイル東西岸の地理・西岸への船・ルクソールの炒った落花生の紹介。",
+    "adapted": "レンの船利用・買い物・会話、劇団は架空。運航時刻は示さない。",
+    "related": [
+      "eg05",
+      "eg07"
+    ]
+  },
+  "pe08": {
+    "kind": "context",
+    "title": "PROMPERÚ, Visits to communities in the Sacred Valley",
+    "url": "https://www.peru.travel/experiences/visit-the-communities-of-the-sacred-valley",
+    "reported": "聖なる谷の集落における織物制作などの生活文化。",
+    "adapted": "織物を見る場面、店・売り手・会話は創作。",
+    "related": [
+      "pe04"
+    ]
+  },
+  "bo06": {
+    "kind": "context",
+    "title": "Bolivia Travel, Salar de Uyuni y Laguna de Colores",
+    "url": "https://boliviatravel.gob.bo/salar-de-uyuni-y-lagunade-colores/",
+    "reported": "ウユニ塩原の白い景観・自然地域。",
+    "adapted": "観光車の行程・天候・人物・旅先の会話は架空。実在便の運行や安全を保証しない。",
+    "related": [
+      "bo02"
+    ]
+  },
+  "we05": {
+    "title": "Visit Lisboa, No. 28 Tram",
+    "url": "https://www.visitlisboa.com/en/places/no-28-tram",
+    "reported": "観光公式案内の黄色い路面電車、坂、アズレージョをまとった建物と旧市街。",
+    "adapted": "登場人物の移動・待ち合わせは創作。運行時刻や現行の経路案内は提供しない。",
+    "kind": "context"
   }
 }

@@ -318,66 +318,66 @@
     "sg-02": {
       "scriptSha256": "7b166b3ac52f0dd29a458d3462b5e173a3d923ffe03d1e8e9d05184dc194554a",
       "manga": {
-        "version": "sg-02-manga-v3",
+        "version": "sg-02-manga-v4",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T07:56:00+09:00",
-        "source": "本チャットの画像生成による独立新規作画。人物と画風はユーザー所有の既刊BPC資料のみを参照。",
-        "review": "5場面8コマを独立制作。既刊レン・ノアの顔、髪、ザック、衣服と別れの前後を照合。ダウンタウン線は全線地下とLTAの公式資料で確認、ホーム・車内・別れの4コマを地下空間に再生成した。駅・地図の描写は架空の概略で、実際の路線案内ではない。場面別の日英台詞は絵の直後に表示。音声・最終同期は未実施。",
+        "checkedAt": "2026-12-27T14:54:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全8コマをR16基準で再作画し既刊のノアの短い巻き毛・赤茶色シャツとレンの濃藍パーカーを照合。前版より駅の案内、車内、別れ、雨上がりの庇、地図の順序が明瞭。昼の光と黒いインク、雨の反射、全身と手元の構図を検品。駅の具体的な路線図は架空で実用案内ではない。地図メモの文字は読ませない。全巻校了・新音声は未了。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-01.webp",
-            "sha256": "994e1ebf8704386b1a813b3749dcb5b5c7bcd1e17dfafa6fefa440d85320fb02",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-01.webp",
+            "sha256": "479f05d22196bdeba54e3d989bbd7ad8a56f92e1d04864de6fc193ccdc9ea55b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-02.webp",
-            "sha256": "016e09433edd40b25510fa5ed0b28911a341e41794aceedcecbe0293e8b4afb3",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-02.webp",
+            "sha256": "7aed81ca8799411d81dcdf7d9cabf46cb0d82cfe8f314660539f8f5a9b97126d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-03.webp",
-            "sha256": "31d0c5b180173fad2ab38f19aba5396a6cd0f03a63d97b5c41f524bef04d2223",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-03.webp",
+            "sha256": "c839b26033db0953d47b55edacd98fc95f8df348035542cb2891f8ecaf1fb6f9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-04.webp",
-            "sha256": "a2fd711876a6a76eabab443b13f9e9d8b25c8aff785109ee09345e6b010f3ae7",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-04.webp",
+            "sha256": "136dd7a7188a3a19876b0f62ccd4e708cdbae5815b1ef37a7f395a95822fbc7d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-05.webp",
-            "sha256": "d16df06daac7ea49774277148420e546049949533ef49e428a479c71d961f211",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-05.webp",
+            "sha256": "84d417be347331d33cfe36ac8e6c22446e307924f9959b7904bd137b3d7cb626",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-06.webp",
-            "sha256": "f41fbb27b28457ebc7007eb310c00f129ab4e0f16a462742f7ccf0e0a0f45486",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-06.webp",
+            "sha256": "8d87f95071e73a477c5fe8b48ea1bd194188dade5b6be16ae89ac80b73e2b6fb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-07.webp",
-            "sha256": "39b386e6af46d7a00fbf508d96c4cfbdde349ede94aaf67df3beeace485836ff",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-07.webp",
+            "sha256": "418be37109c7dbec8165e96dfb18e206fd6a4e3ce6733b0cccf7dafb7b7e0052",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-02-manga-v3/panel-08.webp",
-            "sha256": "85ab4d10321ed2d6abd8e8dd89034e3bb5a70198c977bb62c5e119ebf7ecdb01",
+            "path": "rewrite/versions/sg-02-manga-v4/panel-08.webp",
+            "sha256": "acd2ed0b0efd9ae86f1fb5eb79e15842621f106f7c200d3a55aebdc328a05bf7",
             "width": 1536,
             "height": 1024
           }
@@ -386,51 +386,51 @@
           [
             {
               "panel": 1,
-              "alt": "レンが駅員と路線図を確認する。"
+              "alt": "駅員が路線図を指してレンに乗り換えを案内する。"
             },
             {
               "panel": 2,
-              "alt": "ホームで同じザックのノアに声をかける。"
+              "alt": "ノアとレンがホームの案内表示を見上げる。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "二人で地図を読み、行き先を話す。"
+              "alt": "二人が路線図と宿までの道を見直す。"
             },
             {
               "panel": 4,
-              "alt": "車内で滞在日数や旅程を話すレンとノア。"
+              "alt": "車内で旅程について話すノアとレン。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "先に列車を降りたノアとレンが手を振る。"
+              "alt": "先に降りたノアが車内のレンに手を振る。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "雨上がりの駅の庇を一人で歩くレン。排水口に水が流れる。"
+              "alt": "雨上がりの駅の庇と排水口を歩くレン。"
             },
             {
               "panel": 7,
-              "alt": "駅の案内図の前で通りすがりの人に出口を教わる。"
+              "alt": "通りすがりの男性が出口の方向を示す。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "ジャラン・ベサールに出て地図へ書き込むレン。"
+              "alt": "カフェでレンが地図に朝食の店を書き込む。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-02-manga-v3",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-02-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-27T14:54:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -441,79 +441,255 @@
             7,
             8
           ],
-          "notes": "地下鉄の場面で髪の金色輪郭が目立ち、駅構内の明暗が均質。列車・雨・街への変化を黒ベタで差別化。",
+          "notes": "全8コマをR16基準で再作画し既刊のノアの短い巻き毛・赤茶色シャツとレンの濃藍パーカーを照合。前版より駅の案内、車内、別れ、雨上がりの庇、地図の順序が明瞭。昼の光と黒いインク、雨の反射、全身と手元の構図を検品。駅の具体的な路線図は架空で実用案内ではない。地図メモの文字は読ませない。全巻校了・新音声は未了。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "comic-art-direction.md R16/R18",
+            "bpc-images固定 dd6f654: sg-02既刊人物",
+            "sg-01-manga-v5 R16代表画; sg-02-manga-v3（前版）"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "女性駅員とレンの案内のやりとり、茶のザック、駅の遠近。"
+            },
+            {
+              "panel": 2,
+              "notes": "巻き毛と赤茶の上着のノア、ホームの案内と同じザック。"
+            },
+            {
+              "panel": 3,
+              "notes": "今後の宿と経路を紙上で確かめる手、二人の顔と色。"
+            },
+            {
+              "panel": 4,
+              "notes": "座席で自然に話す二人。ノアとレンの顔、車内の奥行き。"
+            },
+            {
+              "panel": 5,
+              "notes": "ノアが降車して見送るレン。ザックを維持、扉が閉じる直前。"
+            },
+            {
+              "panel": 6,
+              "notes": "駅の庇、濡れた床・排水溝、レンの全身、旅先の光。"
+            },
+            {
+              "panel": 7,
+              "notes": "方向を示す通りすがりの男性。案内は架空の背景。"
+            },
+            {
+              "panel": 8,
+              "notes": "雨上がりの街路と地図メモ、レンの顔と手、カフェの暖色。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-02-manga-v3",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T07:56:00+09:00",
+          "source": "本チャットの画像生成による独立新規作画。人物と画風はユーザー所有の既刊BPC資料のみを参照。",
+          "review": "5場面8コマを独立制作。既刊レン・ノアの顔、髪、ザック、衣服と別れの前後を照合。ダウンタウン線は全線地下とLTAの公式資料で確認、ホーム・車内・別れの4コマを地下空間に再生成した。駅・地図の描写は架空の概略で、実際の路線案内ではない。場面別の日英台詞は絵の直後に表示。音声・最終同期は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-01.webp",
+              "sha256": "994e1ebf8704386b1a813b3749dcb5b5c7bcd1e17dfafa6fefa440d85320fb02",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-02.webp",
+              "sha256": "016e09433edd40b25510fa5ed0b28911a341e41794aceedcecbe0293e8b4afb3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-03.webp",
+              "sha256": "31d0c5b180173fad2ab38f19aba5396a6cd0f03a63d97b5c41f524bef04d2223",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-04.webp",
+              "sha256": "a2fd711876a6a76eabab443b13f9e9d8b25c8aff785109ee09345e6b010f3ae7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-05.webp",
+              "sha256": "d16df06daac7ea49774277148420e546049949533ef49e428a479c71d961f211",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-06.webp",
+              "sha256": "f41fbb27b28457ebc7007eb310c00f129ab4e0f16a462742f7ccf0e0a0f45486",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-07.webp",
+              "sha256": "39b386e6af46d7a00fbf508d96c4cfbdde349ede94aaf67df3beeace485836ff",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-02-manga-v3/panel-08.webp",
+              "sha256": "85ab4d10321ed2d6abd8e8dd89034e3bb5a70198c977bb62c5e119ebf7ecdb01",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "レンが駅員と路線図を確認する。"
+              },
+              {
+                "panel": 2,
+                "alt": "ホームで同じザックのノアに声をかける。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "二人で地図を読み、行き先を話す。"
+              },
+              {
+                "panel": 4,
+                "alt": "車内で滞在日数や旅程を話すレンとノア。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "先に列車を降りたノアとレンが手を振る。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "雨上がりの駅の庇を一人で歩くレン。排水口に水が流れる。"
+              },
+              {
+                "panel": 7,
+                "alt": "駅の案内図の前で通りすがりの人に出口を教わる。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "ジャラン・ベサールに出て地図へ書き込むレン。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-02-manga-v3",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "地下鉄の場面で髪の金色輪郭が目立ち、駅構内の明暗が均質。列車・雨・街への変化を黒ベタで差別化。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-03": {
       "scriptSha256": "8074759a99e1f7ea3b67807b0ac17c3dc60ffadeb88f5afa4bf6bfd6a342b10e",
       "manga": {
-        "version": "sg-03-manga-v3",
+        "version": "sg-03-manga-v4",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T07:56:00+09:00",
-        "source": "本チャットの画像生成による独立新規作画。人物と画風はユーザー所有の既刊BPC資料のみを参照。",
-        "review": "5場面8コマを独立制作。既刊レン、アミール、リナの顔・髪・服、荷物預けから街歩き・共同室・食事・寝台へ移る順序を照合。預けたザックは街歩きに持ち出さず、最後の寝台に戻る。宿内と街の構図は架空。場面別の日英台詞は絵の直後に表示。音声・最終同期は未実施。",
+        "checkedAt": "2026-12-27T14:54:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "既刊のリナ・アミルとR16のレンを参照し8コマを再作画。鍵受領前の携帯、荷物の保管、チェックイン後のザックなし、夕食の同行者と食卓、上段ベッドを照合。初候補の鍵・ザック・食卓人数・寝床を修正。背景の店は架空。全巻校了・新音声未了。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-01.webp",
-            "sha256": "4bd78086777fdde9fe8e72969940f2cd2bcaa0bd9f088855736b41ef399ffb21",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-01.webp",
+            "sha256": "76edc954e0b2a814d9b2125d100e4577aab8edefd5c3d73acf1ac909827fa015",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-02.webp",
-            "sha256": "27a7084f4a1386e614bd4108cbafc91911355bf328e4b0882327bcb2f7d00eb7",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-02.webp",
+            "sha256": "5764aa3d04fd508551917bc461cd46e7fefc34229cdb38d7554d3d2dae986c8f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-03.webp",
-            "sha256": "caa246d90454ded234d6f22bf3051526bc1fbc2e07439bdb3c1a6ec83523c7a6",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-03.webp",
+            "sha256": "58cdcd41751a592b0c41ac252da8608c245756a89a9218dd70a1290ebb911bcf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-04.webp",
-            "sha256": "52c848dc09700ab458ec738d34add08a0e0ed4faf518992016b87dcdc870750e",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-04.webp",
+            "sha256": "cd68af467fa8adb72741b749eaf7d3365a1d395052eec0f454e52a74d4a5ddb4",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-05.webp",
-            "sha256": "78f86d271a4e2a7ae5f26a50312e1812fdf7862d9176d2795d6982003d7da2b8",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-05.webp",
+            "sha256": "fc0afe33bcde2be81e3ac8f3be81be5748c1d83dd86b552f4687921f90065569",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-06.webp",
-            "sha256": "3f452434ee8f7df4e41ce25ec6866f7d6e20ed6b8a4b2f2160ded4f6ace8f782",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-06.webp",
+            "sha256": "d1e5968dcc391ef64267377015d03a3334f8594eb2e7ca40ce50f72f4fdee0c1",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-07.webp",
-            "sha256": "5a6c5ba169306df37803c8d7af69938020a9802899301e611c99725ceebfd144",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-07.webp",
+            "sha256": "7d8f5fe01a807cf7b2b9886396a571642df68818d9c2ed1e49da85f917abddba",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-03-manga-v3/panel-08.webp",
-            "sha256": "60ddce9efd03cb85a3474dbd823222cdd2978f61368b865dee079c7274e5e9ac",
+            "path": "rewrite/versions/sg-03-manga-v4/panel-08.webp",
+            "sha256": "807c976030b9397b3fe26b72f39370842c0c8e59e813e671eeb6afc26fe43b1b",
             "width": 1536,
             "height": 1024
           }
@@ -522,51 +698,51 @@
           [
             {
               "panel": 1,
-              "alt": "宿の受付でアミルと会うレン。"
+              "alt": "宿の受付でレンが携帯を示してアミルに預け荷を相談する。"
             },
             {
               "panel": 2,
-              "alt": "アミルが荷物を置ける場所を教える。"
+              "alt": "アミルが保管場所を開けレンがザックを置く。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "荷物を預けたレンが近所の店を歩く。"
+              "alt": "荷を預けたレンが街路の店を眺める。"
             },
             {
               "panel": 4,
-              "alt": "午後、共用室のソファでリナが写真を整理する。"
+              "alt": "共用室でリナが写真を整理するのをレンが見る。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "カメラをかばんに入れ、リナがレンを夕飯に誘う。"
+              "alt": "リナがレンを夕食に誘う。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "暮れた街をアミル、リナ、レンと宿の旅行者が歩く。"
+              "alt": "リナとアミル、旅行者たちとレンが夜の食事へ歩く。"
             },
             {
               "panel": 7,
-              "alt": "屋台の食卓に食事が並び、仲間が話す。"
+              "alt": "五人の食卓で食事を囲んで話すレンとリナ。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "宿の上段ベッドでシャツを広げ、翌日の地図を見るレン。"
+              "alt": "上段ベッドでレンがシャツを広げる。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-03-manga-v3",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-03-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-27T14:54:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -577,15 +753,191 @@
             7,
             8
           ],
-          "notes": "食卓・宿の会話と街角の画角が近く、すべて同じ暖色の光になっている。宿の時間帯と人物の顔の形状を再照合。",
+          "notes": "既刊のリナ・アミルとR16のレンを参照し8コマを再作画。鍵受領前の携帯、荷物の保管、チェックイン後のザックなし、夕食の同行者と食卓、上段ベッドを照合。初候補の鍵・ザック・食卓人数・寝床を修正。背景の店は架空。全巻校了・新音声未了。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "comic-art-direction.md R16/R18",
+            "bpc-images固定 dd6f654: sg-03既刊人物",
+            "sg-01-manga-v5 / sg-02-manga-v4 R16代表画; sg-03-manga-v3（前版）"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "携帯を示すレン、まだ鍵は受け取らず。受付にアミル。"
+            },
+            {
+              "panel": 2,
+              "notes": "保管ロッカーに茶のザックを置く。アミルのオリーブ色の服。"
+            },
+            {
+              "panel": 3,
+              "notes": "荷物なしで街路を歩くレン。晴れ間と街並み。"
+            },
+            {
+              "panel": 4,
+              "notes": "黒い髪、橙のシャツとカメラ・写真のリナ。レンはザックを外している。"
+            },
+            {
+              "panel": 5,
+              "notes": "リナが写真を手に誘う。レンはザックなし。"
+            },
+            {
+              "panel": 6,
+              "notes": "夜の五人の歩行。リナ、レン、アミル、ほかの旅行者。"
+            },
+            {
+              "panel": 7,
+              "notes": "五人同じ食卓、料理と器、自然な視線と体の向き。"
+            },
+            {
+              "panel": 8,
+              "notes": "上段の寝床のシャツと荷物を確認。夜の宿の静けさ。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-03-manga-v3",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T07:56:00+09:00",
+          "source": "本チャットの画像生成による独立新規作画。人物と画風はユーザー所有の既刊BPC資料のみを参照。",
+          "review": "5場面8コマを独立制作。既刊レン、アミール、リナの顔・髪・服、荷物預けから街歩き・共同室・食事・寝台へ移る順序を照合。預けたザックは街歩きに持ち出さず、最後の寝台に戻る。宿内と街の構図は架空。場面別の日英台詞は絵の直後に表示。音声・最終同期は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-01.webp",
+              "sha256": "4bd78086777fdde9fe8e72969940f2cd2bcaa0bd9f088855736b41ef399ffb21",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-02.webp",
+              "sha256": "27a7084f4a1386e614bd4108cbafc91911355bf328e4b0882327bcb2f7d00eb7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-03.webp",
+              "sha256": "caa246d90454ded234d6f22bf3051526bc1fbc2e07439bdb3c1a6ec83523c7a6",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-04.webp",
+              "sha256": "52c848dc09700ab458ec738d34add08a0e0ed4faf518992016b87dcdc870750e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-05.webp",
+              "sha256": "78f86d271a4e2a7ae5f26a50312e1812fdf7862d9176d2795d6982003d7da2b8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-06.webp",
+              "sha256": "3f452434ee8f7df4e41ce25ec6866f7d6e20ed6b8a4b2f2160ded4f6ace8f782",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-07.webp",
+              "sha256": "5a6c5ba169306df37803c8d7af69938020a9802899301e611c99725ceebfd144",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-03-manga-v3/panel-08.webp",
+              "sha256": "60ddce9efd03cb85a3474dbd823222cdd2978f61368b865dee079c7274e5e9ac",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "宿の受付でアミルと会うレン。"
+              },
+              {
+                "panel": 2,
+                "alt": "アミルが荷物を置ける場所を教える。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "荷物を預けたレンが近所の店を歩く。"
+              },
+              {
+                "panel": 4,
+                "alt": "午後、共用室のソファでリナが写真を整理する。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "カメラをかばんに入れ、リナがレンを夕飯に誘う。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "暮れた街をアミル、リナ、レンと宿の旅行者が歩く。"
+              },
+              {
+                "panel": 7,
+                "alt": "屋台の食卓に食事が並び、仲間が話す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "宿の上段ベッドでシャツを広げ、翌日の地図を見るレン。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-03-manga-v3",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "食卓・宿の会話と街角の画角が近く、すべて同じ暖色の光になっている。宿の時間帯と人物の顔の形状を再照合。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-04": {
       "scriptSha256": "792225c0d4dd6b41491cb8124514ce0786cae5ac1c0a505e31ab926a28ac1f7b",

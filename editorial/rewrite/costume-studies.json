@@ -65,14 +65,119 @@
       "status": "draft",
       "references": [
         "F01",
-        "F02"
+        "F02",
+        "F44"
       ],
-      "path": "rewrite/versions/sg-01-costume-study-v1/model.webp",
-      "sha256": "56c2cc22f9bdac9e9c06a23b89282368ade8f0f88d5bd87c73b0878cc2379a7a",
+      "path": "rewrite/versions/sg-01-costume-study-v2/model.webp",
+      "sha256": "2a3d464423e78c59c8b39b3b5625ace3f1b07fefa4c3e9476b284b48e12f2e86",
       "width": 1536,
       "height": 1024,
-      "review": "既刊の葡萄色上着、青い欠け輪、琥珀色の駒と照合。二番目と三番目の側面が同じ向きで片側が欠落しており、全方向設定画として未合格。再生成が必要。",
-      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+      "review": "既刊顔・青い欠け輪・葡萄色と琥珀の駒を維持、片肩の折りが大幅に張り出す研究案。正面と背面で右肩の造形が同じ位置、右側面の形を確認。左側面未作成、既刊全カット照合と新漫画への適用は未了。既存sg-01漫画には未適用。",
+      "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
+      "previousVersions": [
+        {
+          "name": "スプール",
+          "status": "draft",
+          "references": [
+            "F01",
+            "F02"
+          ],
+          "path": "rewrite/versions/sg-01-costume-study-v1/model.webp",
+          "sha256": "56c2cc22f9bdac9e9c06a23b89282368ade8f0f88d5bd87c73b0878cc2379a7a",
+          "width": 1536,
+          "height": 1024,
+          "review": "既刊の葡萄色上着、青い欠け輪、琥珀色の駒と照合。二番目と三番目の側面が同じ向きで片側が欠落しており、全方向設定画として未合格。再生成が必要。",
+          "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+        }
+      ],
+      "designRevision": "runway-20261227",
+      "designSummary": "葡萄黒の折り布と青い欠け輪。右肩の大きな量感、細い腰、ゆったりした脚。"
+    },
+    "we-08": {
+      "name": "見出し屋",
+      "status": "draft",
+      "references": [
+        "F02",
+        "F15",
+        "F44"
+      ],
+      "path": "rewrite/versions/we-08-costume-study-v1/model.webp",
+      "sha256": "912d39fe9bf4dd898b26fbda5557b93fbbd95e4ea4d231dad39e593e99564a4c",
+      "width": 1199,
+      "height": 1312,
+      "review": "上半身の大きな二段折り襟、腰の絞りと長い裾を確認。正面・側面・背面の段差を目視した。欠ける側面と定規の位置、既刊顔の照合は未了。",
+      "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
+      "designRevision": "runway-20261227",
+      "designSummary": "砂色の大きな二段折り衿、濃紺の精密な仕立て、長い裾。"
+    },
+    "np-08": {
+      "name": "写真売り",
+      "status": "draft",
+      "references": [
+        "F39",
+        "F03",
+        "F44"
+      ],
+      "path": "rewrite/versions/np-08-costume-study-v1/model.webp",
+      "sha256": "e8e272313b591bfda8d7ac6f5cb0af506a0b76ea0a5e8e1da1118d3aa5799b84",
+      "width": 1199,
+      "height": 1312,
+      "review": "高地の防寒着の厚いフェルト・錆赤編地の量感と絞った腰、細い脚の対比を目視。背面の輪郭は整合、反対側側面と既刊顔は未照合。",
+      "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
+      "designRevision": "runway-20261227",
+      "designSummary": "チャコールのフェルトと錆赤の編地。山の稜線を思わせる曲面と高地の防寒。"
+    },
+    "ee-05": {
+      "name": "額縁師",
+      "status": "draft",
+      "references": [
+        "F03",
+        "F10",
+        "F44"
+      ],
+      "path": "rewrite/versions/ee-05-costume-study-v1/model.webp",
+      "sha256": "653165e681d3a42e305fa4c422b767028a333c76a7c0e0935596a4f76ba362e5",
+      "width": 1536,
+      "height": 1024,
+      "review": "鼠色の大きなロングジレ、藤色の大きな袖、左右の裾の紫の裏と背面シルエットを目視。反対側面・衣服の座位・既刊顔は未照合。",
+      "source": "本チャットの独自デザイン研究、ユーザー提示写真から造形原理のみ参照。既刊確認・最終設定とは区別。",
+      "designRevision": "runway-20261227",
+      "designSummary": "灰色の長いジレと裾の開き。藤色の立体袖を包む端正なフレーム。"
+    },
+    "us-06": {
+      "name": "カウント",
+      "status": "draft",
+      "references": [
+        "F09",
+        "F16",
+        "F44",
+        "F45"
+      ],
+      "path": "rewrite/versions/us-06-costume-study-v1/model.webp",
+      "sha256": "2fad777667624898f1cc42dbceaac66c6505596caea4c2789be4f4b1ccf2bf7b",
+      "width": 1217,
+      "height": 1292,
+      "review": "藍の光沢、短い丈、裾の黄色、立体袖とプリーツパンツの対比を目視。左胸タイマーは正面と側面で整合。既刊人物の性別と顔・背面の衣服の厚さは未照合、女性像は暫定研究で確定しない。",
+      "source": "本チャットの独自デザイン研究、ユーザー提示写真から造形原理のみ参照。既刊確認・最終設定とは区別。",
+      "designRevision": "runway-20261227",
+      "designSummary": "藍色の艶、淡黄色の腰帯、短い上衣と大きなプリーツパンツ。"
+    },
+    "sn-03": {
+      "name": "正面屋",
+      "status": "draft",
+      "references": [
+        "F17",
+        "F12",
+        "F44"
+      ],
+      "path": "rewrite/versions/sn-03-costume-study-v1/model.webp",
+      "sha256": "ae3d6d6a3c7fc722581e8c5dac76e0c4191989360ea019320c830432d11c5a14",
+      "width": 1199,
+      "height": 1312,
+      "review": "軽い透過布と銅色二段の前後位置、透明札、白袖と黒の下衣を目視。前後左右の布の落ち方・既刊顔は照合を継続。",
+      "source": "本チャットの独自デザイン研究、ユーザー提示写真から造形原理のみ参照。既刊確認・最終設定とは区別。",
+      "designRevision": "runway-20261227",
+      "designSummary": "透ける藍黒の長衣、銅色の二段の帯、風をまとう軽い構造。"
     }
   }
 }

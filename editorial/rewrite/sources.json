@@ -329,7 +329,10 @@
     "url": "https://whc.unesco.org/en/list/956",
     "reported": "セネガル川河口の島、規則的な街路と河岸、植民地期建築の特徴。",
     "adapted": "アワ、ビンタ、イドリサ、舞台、小会場・公演は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "sn03"
+    ]
   },
   "sn02": {
     "title": "Team Hazard Rides Again, First Look at Saint Louis from Santhiaba – Senegal Travel Diary #12",
@@ -846,5 +849,23 @@
     "reported": "低層のショップハウスが並ぶ保全地区。",
     "adapted": "宿、内装、人物と会話は架空。",
     "kind": "context"
+  },
+  "ee05": {
+    "title": "Visit Sarajevo, How to spend a weekend in Sarajevo",
+    "url": "https://www.visitsarajevo.ba/how-to-spend-a-weekend-in-sarajevo/?lang=en",
+    "reported": "旧市街バシュチャルシヤで味わえるボスニア式コーヒーと市民生活の関係を観光局が説明。",
+    "adapted": "コーヒーを飲む登場人物、架空の店・映画館・写真の調査と会話は創作。",
+    "kind": "context"
+  },
+  "sn03": {
+    "title": "UNESCO Intangible Cultural Heritage, Ceebu Jën, a culinary art of Senegal",
+    "url": "https://ich.unesco.org/en/RL/ceebu-jn-the-culinary-art-of-senegal-01748",
+    "reported": "サン＝ルイ島の漁民の間に起源を持つ料理として魚、砕いた米、野菜などの組み合わせ、家や店による食べ方の違いを説明。",
+    "adapted": "ビンタたちとの食卓・公演・台詞は創作。各家庭の作り方や食べ方を一律には扱わない。",
+    "kind": "context",
+    "related": [
+      "sn01",
+      "sn02"
+    ]
   }
 }

@@ -342,6 +342,348 @@
         ]
       },
       "published": false
+    },
+    "sg-04": {
+      "scriptSha256": "792225c0d4dd6b41491cb8124514ce0786cae5ac1c0a505e31ab926a28ac1f7b",
+      "manga": {
+        "version": "sg-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T09:05:00+09:00",
+        "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
+        "review": "5場面8コマ、プリヤ・バラ・アミルの既刊衣装と顔を参照。注文・相席・食後・宿のポーチ・受付・電話の前後を目視。ポーチは既刊の濃灰、赤い輪に原稿を訂正。アミルにポーチを預け、街へ探しに走らない場面。食事・店内の具体的構図は創作。 音声照合と完成版確認は未実施。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-01.webp",
+            "sha256": "d72c5fd253db424d43df5e24eb6c56ce92697cf2bf74d25e602359be43148276",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-02.webp",
+            "sha256": "9c7f797689b52d650bb9d8c1828c2050ca70e4584b2fc351ec9a50f6187e6dc4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-03.webp",
+            "sha256": "8f769f3d399ee7238cb563e4b7f9f7708ef9e035254a65403af6aa446710cc04",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-04.webp",
+            "sha256": "d865b522929eed1c8e6511b986bcbaca064faa8ba695c461de8b19f302392211",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-05.webp",
+            "sha256": "4b4badca1584349e1f9edda0e2bde54b76a0a366e3f8c62e06a7ee5f35305851",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-06.webp",
+            "sha256": "a9285f8185e82c633f12104f5fe3e2c88e531173bf3b15c9fdce67b10b06f5ed",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-07.webp",
+            "sha256": "8da400061fd92c8aac4f72ef4169d0e70f031e8290d29aa2e5378654325a501c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-04-manga-v1/panel-08.webp",
+            "sha256": "acab331aebf214f703b6235b218c67747403bf9334f84efc6690e1c2c8553c01",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "リトル・インディアの食堂に並ぶレンと客。"
+            },
+            {
+              "panel": 2,
+              "alt": "プリヤが注文してから席を探すよう教える。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "相席のバラがロティ・プラタをちぎって見せる。"
+            },
+            {
+              "panel": 4,
+              "alt": "カレーに少しパンを浸すレン。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "バラとレンが食事の話をしながら手帳を広げる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "共用室の椅子の下、赤い輪のついた濃灰のポーチを見つける。"
+            },
+            {
+              "panel": 7,
+              "alt": "レンがアミルにポーチを預ける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "アミルの受付近くでリナに電話する。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    },
+    "sg-05": {
+      "scriptSha256": "92eb5dce46857421fc68a2ee93d4873316f19561847ed94d9e8d69a44141d0b6",
+      "manga": {
+        "version": "sg-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T09:05:00+09:00",
+        "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
+        "review": "5場面8コマ。既刊リナの橙ブラウスとポニーテール、アミル、ファリドの顔・服とポーチの色・持ち手を照合。昼の返却、夕方から夜の歩行、店主の意思、ファリドの配達の話を順に描いた。ケースは過去の出来事であり、この場に存在しない。 音声照合と完成版確認は未実施。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-01.webp",
+            "sha256": "87f9dc22097dc04970b5fc050a4e4549bbcdf124b1b51232873fefb4eed56a57",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-02.webp",
+            "sha256": "c0c1a7cb2dc50f37b7ad30a69655fe6ac8bb56b4701fc9333e19184b7cd96e26",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-03.webp",
+            "sha256": "a0ae00b7423b1c44e74b32f4f276905fc5b5c9fba398136fd75e0a21007c402d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-04.webp",
+            "sha256": "2c72ae47b622a864292f23b1739885967044474454bf148f76125a46f9fe8ea4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-05.webp",
+            "sha256": "f5e174acb4e530dd9d61d646c5ea12a5dd1c5f63e26ee41d05e59d1ff2de7e4e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-06.webp",
+            "sha256": "9fd25ff80c191acb3c826fc4c019b4fc5c37fbb13317fca981073f471753902b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-07.webp",
+            "sha256": "8675853b4a63e3d906baab7efbd7e5d91eaa25a7590082c56a6a5170739d6039",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-05-manga-v1/panel-08.webp",
+            "sha256": "7ecc6702cac26583530621390b5c2f44175f2292493398964c3abeb84b657e9a",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "受付でポーチの特徴をレンがリナに電話で伝える。"
+            },
+            {
+              "panel": 2,
+              "alt": "外でリナが電話を受ける。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "アミルの受付でポーチをリナに返す。"
+            },
+            {
+              "panel": 4,
+              "alt": "冷たい飲み物を手にカンポン・グラムを歩く二人。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "リナとレンが互いの生活を話す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "写真を撮らないでほしいという店主にリナがカメラを下ろす。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "自転車の荷を整えるファリドと二人が会う。"
+            },
+            {
+              "panel": 8,
+              "alt": "銀色のケースを運んだ過去の仕事を話すファリド。現在の手元にケースは描かない。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    },
+    "sg-06": {
+      "scriptSha256": "f1e9cc5e80cb5b844ea761c55d35715f72be31ffe68567f627cbe5040c47483e",
+      "manga": {
+        "version": "sg-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T09:05:00+09:00",
+        "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
+        "review": "5場面8コマ。既刊サムの眼鏡・青緑のシャツ・黄土のエプロン、ファリドのシャツと髭・自転車、レンのザックの色と形。故障した同じザックを持参し、地図の話、スライダーのみの交換、修理後のザックとファリドの紙を照合。工具・店・布の細部は架空。 音声照合と完成版確認は未実施。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-01.webp",
+            "sha256": "dc357cd85ac3d5f937935ecda6e7e63f3c1aa85e535bcddd4c5d6b9c15fd1e30",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-02.webp",
+            "sha256": "6045bee478630a6efaa445445f3251d224307eeeec4c6f2f17c807bc0d54975b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-03.webp",
+            "sha256": "88d0092b7cdbb0fa82ec582647ffc5142b02dd56936c22e3a09d27ce281afe14",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-04.webp",
+            "sha256": "3fcd4846b14035d1cfb5db1623f2779d92842c310f2b47da69d1d0847a8ecc1f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-05.webp",
+            "sha256": "6b5608f7371b7cdf13e159f38db85ca75b4895d7f6bd40be3abd63c6ad9f0ab5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-06.webp",
+            "sha256": "24cbb7c4b3e658749a8fedbaac55a8936a4911018f03fd04bacab180e82ad072",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-07.webp",
+            "sha256": "cf009639c9045f99621863e8bf4b02ad41e1c755c165a465a34f85f22361492e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-06-manga-v1/panel-08.webp",
+            "sha256": "1adcb15138b94e0cfe5f4b30e29447cd56c21611aa54fba8165192e7e9bd549b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ザックを背負い修理屋サムを訪ねる。"
+            },
+            {
+              "panel": 2,
+              "alt": "カウンターにザックを置き、サムが状態を確認する。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "サムが修理の理由を尋ね、レンが説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "サムが地図を広げ配達経路を説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ザックのファスナーを修理するサム。"
+            },
+            {
+              "panel": 6,
+              "alt": "交換したスライダーと縫い目を確認する。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "店先でファリドが契約の紙を持ち、レンが声を掛ける。"
+            },
+            {
+              "panel": 8,
+              "alt": "レンは直ったザックを背負い、自転車を押すファリドと歩く。"
+            }
+          ]
+        ]
+      },
+      "published": false
     }
   }
 }

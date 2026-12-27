@@ -15,7 +15,7 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo']);
+const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo','we','ee','us','sn']);
 let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
  assert.equal(e.status,'script',e.id);
@@ -62,7 +62,7 @@ for(const [id,name,details] of [
  ['bo-04','マーチャント',['赤茶','二重']],
  ['we-08','見出し屋',['砂色','二段']],
  ['ee-05','額縁師',['鼠色','藤色']],
- ['us-06','カウント',['スポーツコート','淡黄']],
+ ['us-06','カウント',['ボンバー','淡黄','左胸','タイマー']],
  ['sn-03','正面屋',['筒形','銅色']],
  ['ke-07','鍵括り',['黄土色','鍵札']],
  ['zf-01','半券屋',['黒い雨具','白い手袋','四角い窓']],
@@ -125,6 +125,8 @@ for(const [id,a] of Object.entries(costume.studies)){
  assert.ok(a.path.startsWith('rewrite/versions/'+id+'-costume-study-v')&&a.path.endsWith('/model.webp')&&a.width>=900&&a.height>=600,id);
  assert.ok(a.references.every(k=>guide.includes('|'+k+'|')),id);
  hashFile(a);
+ for(const prev of a.previousVersions||[]){assert.equal(prev.status,'draft');hashFile(prev);}
+ assert.ok(fs.readFileSync(new URL('../rewrite/costumes.html',import.meta.url),'utf8').includes(a.path.slice(8)),id);
 }
 assert.equal(stats.artProofs,data.episodes.filter(e=>e.artProof).length);
 assert.equal(stats.script,332);

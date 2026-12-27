@@ -3438,65 +3438,65 @@
     "sg-12": {
       "scriptSha256": "2d73f9a8647dc369f5e4b73ebc0c1e5a7e6c5dc50d55a8639eae09c62b37eda7",
       "manga": {
-        "version": "sg-12-manga-v1",
+        "version": "sg-12-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T11:56:00+09:00",
-        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-        "review": "独立8コマ。マヤの髪・前掛け、ファリドとリナの既刊顔・衣服、縫い直した茶のザックと、翌章へつながる絵葉書を照合。前夜と出発日の回想を分け、リナが出発ロビーへ付き添う描写を原稿に明示。搭乗口の不適切な市街ランドマークを再生成で除去し、実在空港の特定設備を再現したものではない。発音・録音と全話の最終完成確認は未了。",
+        "checkedAt": "2026-12-28T00:03:14+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "旧8コマの個別目視と前後章SG11・TH01との比較。旧4・5は空港と街・時間の背景の混同を解消するため朝の街に再制作。橙のリナの衣服と左時計、濃藍のレンの旅装・茶ザック、朝のショップハウスを照合。旧1–3、6–8は再検品し同一バイトで別パスへ保存。前夜の二人の食卓、朝の街、空港、出発口、搭乗待ちの時系列を区別。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-01.webp",
             "sha256": "781c3e7b3e20a79f5cca47d9fe901f0005253adb10a16100ff3fc97137f1bf12",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-02.webp",
             "sha256": "8399bf2d6da12c93e7a586cc51dd9d9c7abe853529a643946acda2d21ff472f8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-03.webp",
             "sha256": "2b970f7d23a88407d4c96917fa70f720856bb9fc65e626a73fff9421dd21deeb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-04.webp",
-            "sha256": "cac26ab46aaede92d201110c07c3f694053aa7f9b188a2c74c6962779b273c5e",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-04.webp",
+            "sha256": "02d38e170c336dccb37f2766e98f1bb5edeb9d31604bbb868d38cf1b1f12f490",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-05.webp",
-            "sha256": "751c41e2c19392f5a1f3b612901e4a9b2cea2d66eb05111a1853a2690e67d572",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-05.webp",
+            "sha256": "d830f55b4852dbd37f76f373761cc05db58bc892ec3406e539db1bde9c68ac73",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-06.webp",
             "sha256": "8ed0860ef2dd16e24682af5fc62a8b350e2fded6d5bb47294f9d901b15b75685",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-07.webp",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-07.webp",
             "sha256": "50f4bb813254a5f7cc32fe6705337b5c6c502e6c756b0cbe0d5c48e0b087d255",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-12-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/sg-12-manga-v2/panel-08.webp",
             "sha256": "e2fb86d6f07eb8b20e12f9977dc63f4999f39b711cf5d0617d324c4f3d00bd08",
             "width": 1536,
             "height": 1024
@@ -3520,11 +3520,11 @@
             },
             {
               "panel": 4,
-              "alt": "出発前、リナが街角で携帯の写真を見せる。"
+              "alt": "出発前、朝の街のショップハウス前でリナがレンに携帯の写真を見せる。"
             },
             {
               "panel": 5,
-              "alt": "レンとリナが宿の前で話す。"
+              "alt": "同じ朝の宿のある街角でレンとリナが別れの言葉を交わす。"
             }
           ],
           [
@@ -3546,9 +3546,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-12-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-12-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-28T00:03:14+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -3559,15 +3559,189 @@
             7,
             8
           ],
-          "notes": "出発日の空港と前夜の食卓の光が似ている。空港と街の背景・衣服・別れの視線が同じ画風で区別できるよう再検品。",
+          "notes": "旧8コマの個別目視と前後章SG11・TH01との比較。旧4・5は空港と街・時間の背景の混同を解消するため朝の街に再制作。橙のリナの衣服と左時計、濃藍のレンの旅装・茶ザック、朝のショップハウスを照合。旧1–3、6–8は再検品し同一バイトで別パスへ保存。前夜の二人の食卓、朝の街、空港、出発口、搭乗待ちの時系列を区別。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "原稿sg-12",
+            "R16・SG11-v2・既刊TH01",
+            "旧sg-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "空港の四人と卓。"
+            },
+            {
+              "panel": 2,
+              "notes": "マヤに写真を見せる。"
+            },
+            {
+              "panel": 3,
+              "notes": "前夜の二人の食卓。"
+            },
+            {
+              "panel": 4,
+              "notes": "朝の街・携帯と左の時計。"
+            },
+            {
+              "panel": 5,
+              "notes": "同じ街の朝の別れ、服の連続性。"
+            },
+            {
+              "panel": 6,
+              "notes": "空港でファリドと握手。"
+            },
+            {
+              "panel": 7,
+              "notes": "出発口に向かうレン。"
+            },
+            {
+              "panel": 8,
+              "notes": "搭乗口とノックの絵葉書。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-12-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T11:56:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "独立8コマ。マヤの髪・前掛け、ファリドとリナの既刊顔・衣服、縫い直した茶のザックと、翌章へつながる絵葉書を照合。前夜と出発日の回想を分け、リナが出発ロビーへ付き添う描写を原稿に明示。搭乗口の不適切な市街ランドマークを再生成で除去し、実在空港の特定設備を再現したものではない。発音・録音と全話の最終完成確認は未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-01.webp",
+              "sha256": "781c3e7b3e20a79f5cca47d9fe901f0005253adb10a16100ff3fc97137f1bf12",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-02.webp",
+              "sha256": "8399bf2d6da12c93e7a586cc51dd9d9c7abe853529a643946acda2d21ff472f8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-03.webp",
+              "sha256": "2b970f7d23a88407d4c96917fa70f720856bb9fc65e626a73fff9421dd21deeb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-04.webp",
+              "sha256": "cac26ab46aaede92d201110c07c3f694053aa7f9b188a2c74c6962779b273c5e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-05.webp",
+              "sha256": "751c41e2c19392f5a1f3b612901e4a9b2cea2d66eb05111a1853a2690e67d572",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-06.webp",
+              "sha256": "8ed0860ef2dd16e24682af5fc62a8b350e2fded6d5bb47294f9d901b15b75685",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-07.webp",
+              "sha256": "50f4bb813254a5f7cc32fe6705337b5c6c502e6c756b0cbe0d5c48e0b087d255",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-12-manga-v1/panel-08.webp",
+              "sha256": "e2fb86d6f07eb8b20e12f9977dc63f4999f39b711cf5d0617d324c4f3d00bd08",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "空港の喫茶店でレン、リナ、ファリドがマヤの話を聞く。"
+              },
+              {
+                "panel": 2,
+                "alt": "レンが日本の町の写真をマヤに見せる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "前夜、レンとリナが二人で夕食を取る。"
+              },
+              {
+                "panel": 4,
+                "alt": "出発前、リナが街角で携帯の写真を見せる。"
+              },
+              {
+                "panel": 5,
+                "alt": "レンとリナが宿の前で話す。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "空港の喫茶店でレンとファリドが握手し、リナとマヤが見守る。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "出発口へ向かうレンをリナとファリドが見送る。"
+              },
+              {
+                "panel": 8,
+                "alt": "搭乗口でレンが一人、ノックから届いたバンコクの絵葉書を見る。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-12-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "出発日の空港と前夜の食卓の光が似ている。空港と街の背景・衣服・別れの視線が同じ画風で区別できるよう再検品。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "th-01": {
       "scriptSha256": "bb039028f3abc17054d8d667035c15b58160b908dd66849595dce3db4e80f237",
@@ -6571,6 +6745,172 @@
             {
               "panel": 8,
               "notes": "食堂内の知らせ、卓上のレンの青布。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-06": {
+      "scriptSha256": "3fe863e89907b75a321b895e2fb56c95f9b886ef22fa6481dd4297f39af72665",
+      "manga": {
+        "version": "kh-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T00:04:49+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "原稿7場面を独立7コマで描画。リライトの黒の張り出す肩と銀の斜めの重ね、灰色の短い髪、真鍮頭の鉛筆、レイの短い黒髪と芥子色スカーフ、レンの濃藍と茶ザック、チェンダの灰髪と赤茶・生成り、女性家主の淡色ブラウスと濃色前掛け。映画館の対立と、内ポケットの迷い、別会場を探す決断、許可と費用、共同で椅子を運ぶ、白壁を照らす流れを比較。第6候補に原稿にいないリライトが混入したため不採用、同場面の別候補のみ採用。無理に8コマにせず原稿の7場面をすべてカバー。特定施設の再現ではない。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-01.webp",
+            "sha256": "0a663c8b0ae59f43cc62e4f41552dc69a8df6f956ace73266eba2807935b73a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-02.webp",
+            "sha256": "5474deeb5449c1119bdada70800c2d89b15495e2b5b790cc9756bacd982aad6f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-03.webp",
+            "sha256": "db98f4ddedf1e1d70b4a2dc92034f3bfe65f0811e3fec84dfd00a09d528b2dca",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-04.webp",
+            "sha256": "925ed5dc789dd75f7cd0c03063a17032455318b2227669a3a75c4d7a6c71aff0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-05.webp",
+            "sha256": "7595cce05a7bc587776ae74ed7b0bad873832537b1c17d494eefa36309ef823f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-06.webp",
+            "sha256": "3125919aeff1c864b172e2aecd174b2fd91b2bc0c460357f946ff9e83a436776",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-06-manga-v1/panel-07.webp",
+            "sha256": "b12e3304ae126335cea4568d3ffa33db167521804409530163591cc67911c2f9",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "閉まった映画館前。リライトが名義欄に鉛筆を置き、レイとレンが応じる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "閉じた扉のガラスにレンの顔が反射し、内ポケットに手をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "映画館前の卓でレイとレンが上映場所と費用を相談する。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンとチェンダ、レイが家主に中庭の使用について相談する。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "中庭の卓で家主と三人が上映時間や費用について話し合う。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夕暮れ、レンとチェンダ、近所の人たちが椅子を中庭に運び入れる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "白い壁をテストの光が照らし、レイとレンが並んで眺める。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T00:04:49+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "notes": "原稿7場面を独立7コマで描画。リライトの黒の張り出す肩と銀の斜めの重ね、灰色の短い髪、真鍮頭の鉛筆、レイの短い黒髪と芥子色スカーフ、レンの濃藍と茶ザック、チェンダの灰髪と赤茶・生成り、女性家主の淡色ブラウスと濃色前掛け。映画館の対立と、内ポケットの迷い、別会場を探す決断、許可と費用、共同で椅子を運ぶ、白壁を照らす流れを比較。第6候補に原稿にいないリライトが混入したため不採用、同場面の別候補のみ採用。無理に8コマにせず原稿の7場面をすべてカバー。特定施設の再現ではない。",
+          "references": [
+            "原稿kh-06",
+            "R16・KH04–05・既刊の人物",
+            "リライトの確定登場コマKH04と衣装研究"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "閉鎖映画館、名義欄の鉛筆とリライト。"
+            },
+            {
+              "panel": 2,
+              "notes": "ガラスの反射と内ポケット、変身しない。"
+            },
+            {
+              "panel": 3,
+              "notes": "二人の相談、レイの服・レンのザック。"
+            },
+            {
+              "panel": 4,
+              "notes": "家主の服と門、共同利用の許可。"
+            },
+            {
+              "panel": 5,
+              "notes": "家主とチェンダを含む相談、会計の紙。"
+            },
+            {
+              "panel": 6,
+              "notes": "椅子運び・夕暮れと、協力する近所の人。"
+            },
+            {
+              "panel": 7,
+              "notes": "白壁は空の試写光のみ、家主は同じ人物。"
             }
           ]
         }

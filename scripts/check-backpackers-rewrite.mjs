@@ -242,5 +242,12 @@ for(const e of data.episodes.filter(e=>['sn','ke','zf'].includes(e.countryId))){
  for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R26 probable narrative inside dialogue '+e.id+' '+l.speaker);
 }
 for(const [id,markers] of [['sn-02',['奴隷貿易','祖父','空白']],['sn-03',['胸札','切り欠き','整理番号','立て替え']],['sn-06',['窓','補修材','管理人']],['sn-08',['濡れた紙','返す代金']],['sn-09',['胸札','待っていた人数']],['ke-01',['屋台','asante']],['ke-07',['木の円盤','見積書','利用範囲']],['ke-08',['帳面','代金','夜渡り']],['zf-03',['峡谷','ザンベジ川']],['zf-07',['白手袋','手帳','開かなかった']],['zf-10',['水煙','森','資料']],['zf-11',['ドーラ','宣伝用','写真']]])assert.ok(markers.every(k=>get(id).includes(k)),'R26 scene/continuity '+id);
+// R27: South Africa, Madagascar, Brazil: full-episode reading and continuity.
+for(const e of data.episodes.filter(e=>['za','mg','br'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=7&&e.scenes.flatMap(s=>s.lines).length>=12&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R27 read-through regression '+e.id);
+ assert.ok(continuity.includes('|'+e.id+'|'),'Missing R27 continuity ledger '+e.id);
+ for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R27 probable narrative inside dialogue '+e.id+' '+l.speaker);
+}
+for(const [id,markers] of [['za-02',['博物館','祖母','地図']],['za-06',['銀','封筒','空白']],['za-07',['予定表','自分','集合場所']],['za-09',['翌日','港','昼前']],['za-11',['皿','週末','写真']],['mg-03',['広告','秒針師','伝言']],['mg-04',['シャッター','トヴォ','電源']],['mg-05',['運転手','出入口','待機']],['mg-07',['配達','仕事先','返事']],['mg-10',['グランディディエ','固有種','苗']],['br-03',['アカラジェ','信仰','オブリガード']],['br-04',['珊瑚','拍子札','見栄え']],['br-08',['休憩','決まった']],['br-10',['椅子','通路','水']],['br-12',['ハル','アテ・ロゴ','リナ']]])assert.ok(markers.every(k=>get(id).includes(k)),'R27 scene/continuity '+id);
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

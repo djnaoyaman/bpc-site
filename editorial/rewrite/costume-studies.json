@@ -412,16 +412,45 @@
         "F03",
         "F16",
         "F44",
-        "F48"
+        "F48",
+        "F60",
+        "F61",
+        "F62"
       ],
-      "path": "rewrite/versions/za-06-costume-study-v1/model.webp",
-      "sha256": "cfdd3b16005ce320f580b097d26c7f4659ccbc10767b89f0af7bda55fffa000e",
+      "path": "rewrite/versions/za-06-costume-study-v2/model.webp",
+      "sha256": "07fa6831784ae10ef9ca7a9128093b728dc45cab9d33be6c7d637d55e6161487",
       "width": 1536,
       "height": 1024,
-      "review": "左右・背面を描き、左胸の銀の封筒、袖と腰の比を確認。既刊za-06の該当候補コマに宛名師と確認できる顔はなく新規顔は仮。実在の歴史人物の衣装ではない。",
-      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "review": "四方向の灰の折り返し、二重肩、白い球状袖、左胸の銀の封筒、細い腰、裾の交差と黒い角靴を目視。封筒は正面で確認、側面では角度により不可視。既刊の顔は未同定、着座・歩行・小物の出し入れと実コマ照合前の研究稿。",
+      "source": "本チャット独自衣装研究。確認済みの資料から造形原理のみ、実物・図柄・モデルを再現しない。",
       "designRevision": "runway-20261227",
-      "designSummary": "封筒のように折れた薄灰の長いシェイプ、白い膨らむ袖と濃灰の細い脚。"
+      "designSummary": "肩が二重に浮く灰色の封筒状構築衣、細い腰を斜めに横切る長い裁断、白い球状の艶袖、細い炭色のパンツと黒い角靴。左胸の銀の封筒。",
+      "previousVersions": [
+        {
+          "name": "宛名師",
+          "status": "draft",
+          "references": [
+            "F03",
+            "F16",
+            "F44",
+            "F48"
+          ],
+          "path": "rewrite/versions/za-06-costume-study-v1/model.webp",
+          "sha256": "cfdd3b16005ce320f580b097d26c7f4659ccbc10767b89f0af7bda55fffa000e",
+          "width": 1536,
+          "height": 1024,
+          "review": "左右・背面を描き、左胸の銀の封筒、袖と腰の比を確認。既刊za-06の該当候補コマに宛名師と確認できる顔はなく新規顔は仮。実在の歴史人物の衣装ではない。",
+          "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+          "designRevision": "runway-20261227",
+          "designSummary": "封筒のように折れた薄灰の長いシェイプ、白い膨らむ袖と濃灰の細い脚。"
+        }
+      ],
+      "viewOrder": [
+        "front",
+        "right",
+        "back",
+        "left"
+      ]
     },
     "mg-03": {
       "name": "秒針師",

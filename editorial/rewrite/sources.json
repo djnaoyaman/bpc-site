@@ -1499,5 +1499,40 @@
     "related": [
       "zf02"
     ]
+  },
+  "za07": {
+    "title": "District Six Museum Foundation / Affiliations",
+    "url": "https://www.districtsix.co.za/affiliations/",
+    "reported": "1989年設立の財団と1994年開館の博物館が、強制移住を経験した人々の記憶と社会正義、対話・教育の場を支える。",
+    "adapted": "レンとナディアが展示を見て語る内容は創作。特定の来館者の体験や家族の証言を示すものではない。",
+    "kind": "context",
+    "related": [
+      "za02",
+      "za04",
+      "za06"
+    ]
+  },
+  "mg07": {
+    "title": "Royal Botanic Gardens, Kew / Giant baobab (Adansonia grandidieri)",
+    "url": "https://www.kew.org/plants/giant-baobab",
+    "reported": "グランディディエバオバブはマダガスカル南西部に分布する固有種で、絶滅のおそれがあり、生活に利用されてきた。",
+    "adapted": "ヴォラの共同苗床は創作。保全団体の事業・栽培手法をそのまま再現したものではない。",
+    "kind": "context",
+    "related": [
+      "mg01",
+      "mg05",
+      "mg06"
+    ]
+  },
+  "br05": {
+    "title": "IPHAN / Ofício das baianas de acarajé (Dossiê Iphan 6, 2007)",
+    "url": "https://bibliotecadigital.iphan.gov.br/items/313f670e-2258-4a43-9104-71c52f6c00d7",
+    "reported": "2005年に無形文化遺産として登録されたバイーアの料理を作り販売する知恵・技術と、信仰とのつながりを扱う資料。",
+    "adapted": "レンの注文、アンドレの会話、架空の売り手は創作。個々の売り手の信仰や経歴を断定しない。",
+    "kind": "context",
+    "related": [
+      "br03",
+      "br04"
+    ]
   }
 }

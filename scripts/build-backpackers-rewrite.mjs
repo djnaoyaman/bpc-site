@@ -145,6 +145,20 @@ const arcs=countries.filter(c=>clean.some(e=>e.countryId===c.id)).map(c=>({id:c.
 const result={arcs,episodes:clean,sources:sourceNotes};
 const output=path.join(base,'rewrite/data.mjs');
 fs.writeFileSync(output,'// Generated from editorial/rewrite/; do not hand-edit.\nexport default '+JSON.stringify(result,null,0)+';\n');
+// GitHub Pages and browsers cache ES modules independently of the HTML.
+// Content-derived query versions keep prose, art and progress counts on the same release.
+const rewriteDir=path.join(base,'rewrite');
+const versionOf=file=>createHash('sha256').update(fs.readFileSync(path.join(rewriteDir,file))).digest('hex').slice(0,16);
+function versionReference(file,pattern,replacement){
+ const target=path.join(rewriteDir,file), old=fs.readFileSync(target,'utf8');
+ if(!pattern.test(old))throw Error('Missing cache reference '+file);
+ const next=old.replace(pattern,replacement);
+ if(next!==old)fs.writeFileSync(target,next);
+}
+versionReference('reader.mjs',/\.\/data\.mjs\?v=[a-zA-Z0-9_-]+/, './data.mjs?v='+versionOf('data.mjs'));
+versionReference('index.html',/\.\/reader\.mjs\?v=[a-zA-Z0-9_-]+/, './reader.mjs?v='+versionOf('reader.mjs'));
+versionReference('index.html',/\.\/reader\.css\?v=[a-zA-Z0-9_-]+/, './reader.css?v='+versionOf('reader.css'));
+
 const stats={episodes:clean.length,arcs:arcs.length,script:clean.filter(x=>x.status==='script').length,outline:clean.filter(x=>x.status==='outline').length,scenes:clean.reduce((n,e)=>n+e.scenes.length,0),lines:clean.reduce((n,e)=>n+e.scenes.reduce((n,s)=>n+s.lines.length,0),0),sources:Object.keys(sourceNotes).length,sourceLinkedScripts:clean.filter(e=>e.status==='script'&&e.source).length,artProofs:clean.filter(e=>e.artProof).length,newManga:clean.filter(e=>e.media.manga).length,drawnManga:clean.filter(e=>e.art).length,mangaRecheck:clean.filter(e=>e.artReview?.status==='recheck').length,newAudio:clean.filter(e=>e.media.audio).length,completePublished:clean.filter(e=>e.media.published).length};
 console.log(JSON.stringify(stats,null,2));
 fs.writeFileSync(path.join(base,'rewrite/status.json'),JSON.stringify(stats,null,2)+'\n');
@@ -166,6 +180,6 @@ const cards=(latest)=>studyEntries.flatMap(([id,s])=>latest?(s.designRevision===
  return `<article class="study-card"><a class="study-image" href="${src}" aria-label="${escHTML(s.name)}の研究画像を拡大"><img src="${src}" width="${Number(s.width)}" height="${Number(s.height)}" loading="lazy" decoding="async" alt="${escHTML(s.name)}の衣装研究。${views?escHTML(views):'全身の輪郭と前後・側面の比較。'}"></a><div class="study-caption"><p class="study-region">${escHTML(arc.name)}</p><h2>${escHTML(s.name)}</h2>${s.designSummary?'<p>'+escHTML(s.designSummary)+'</p>':''}<p><a href="./#${id}">登場する脚本を読む</a></p><details><summary>検品記録・参照ID</summary>${views?'<p>左から ' + escHTML(views)+'</p>':''}<p>${escHTML(s.review)}</p><p>${escHTML(s.references.join(' / '))}</p></details></div></article>`;
 }).join('\n');
 fs.writeFileSync(path.join(base,'rewrite/costumes.html'),`<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>ヴィランの衣装研究 | バックパッカーズシンドローム</title><link rel="stylesheet" href="./reader.css?v=20261227-r13"></head><body>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>ヴィランの衣装研究 | バックパッカーズシンドローム</title><link rel="stylesheet" href="./reader.css?v=${versionOf('reader.css')}"></head><body>
 <a href="#main" class="skip">本文へ</a><header class="site-head"><a href="../" aria-label="Road Talk ホーム"><img src="https://djnaoyaman.github.io/bpc-images/assets/road-talk.svg" width="181" height="42" alt="ROAD TALK"></a><nav aria-label="読書"><a href="./">改稿版の目次</a><a href="../journeys/">公開済み漫画</a></nav></header>
 <main id="main" class="study-gallery"><header class="study-heading"><h1>ヴィランの衣装研究</h1><p class="lead">ランウェイのように、服そのものが人物を語る。</p><p>2026年12月27日の再設計研究稿。画像を選ぶと全体を拡大できます。既刊漫画とは別の制作研究であり、最終衣装とは異なる場合があります。</p></header><div class="study-grid">${cards(true)}</div><details class="study-archive"><summary>先行研究稿・旧版（比較用）</summary><div class="study-grid">${cards(false)}</div></details></main><footer><a href="./">改稿版の目次</a><p>MINA / Conversations on the Road</p></footer></body></html>\n`);

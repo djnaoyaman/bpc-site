@@ -8,6 +8,12 @@ import {fileURLToPath} from 'node:url';
 import data from '../rewrite/data.mjs';
 import {episodes,dialogue,phrases} from '../data/content.mjs';
 const stats=JSON.parse(fs.readFileSync(new URL('../rewrite/status.json',import.meta.url),'utf8'));
+// Browser modules must be cache-keyed by their bytes, not the last manual release label.
+const rewriteFile=file=>fs.readFileSync(new URL('../rewrite/'+file,import.meta.url));
+const versionOf=file=>createHash('sha256').update(rewriteFile(file)).digest('hex').slice(0,16);
+assert.ok(rewriteFile('reader.mjs').toString().includes("./data.mjs?v="+versionOf('data.mjs')+"'"),'Reader data cache version');
+assert.ok(rewriteFile('index.html').toString().includes('./reader.mjs?v='+versionOf('reader.mjs')+'"'),'HTML module cache version');
+for(const f of ['index.html','costumes.html']) assert.ok(rewriteFile(f).toString().includes('./reader.css?v='+versionOf('reader.css')+'"'),'CSS cache version '+f);
 const original=episodes.filter(e=>e.number>=1&&e.number<=332).sort((a,b)=>a.number-b.number);
 assert.equal(original.length,332);
 assert.deepEqual(data.episodes.map(e=>e.id),original.map(e=>e.id));

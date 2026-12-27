@@ -14,8 +14,10 @@ fs.mkdirSync(root,{recursive:false,mode:0o700});
 const run=(cmd,args)=>{const r=spawnSync(cmd,args,{encoding:'utf8',maxBuffer:1024*1024});if(r.status!==0)throw Error(r.stderr||r.error||cmd);return r.stdout;};
 const voiceMap={'レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
  '夜渡り':'rms','ノック':'awb','ラット':'slt','スレイ・レイ':'slt','チェンダ':'awb',
+ 'イネス':'slt','エレナ':'slt','ルシア':'slt','ルペ':'slt','ドリフト':'awb','マーチャント':'kal16','撮影者':'awb','ヴァンナック':'kal16',
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
  'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb'};
+// Local timing proxy only. Keep canonical spellings in the manuscript and report.
 const report={schema:1,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
@@ -29,7 +31,8 @@ for(const id of ids){
  for(const [sceneIndex,scene] of ep.scenes.entries())for(const l of scene.lines){
   const lineId=id+'-l'+String(++n).padStart(2,'0'),speech=l.en.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[“”]/g,'"');
   const txt=path.join(dir,lineId+'.txt'),audio=path.join(dir,lineId+'.wav');
-  fs.writeFileSync(txt,speech,{mode:0o600});
+  const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka');
+  fs.writeFileSync(txt,spokenText,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
   const voice=voiceMap[l.speaker.replace(/（メッセージ）$/u,'')]||'kal16';
   run('ffmpeg',['-nostdin','-v','error','-f','lavfi','-i','flite=textfile='+txt+':voice='+voice,'-ar','24000','-ac','1','-c:a','pcm_s16le',audio]);
@@ -43,7 +46,7 @@ for(const id of ids){
   const startSample=endSample;
   endSample+=pcm.stdout.length/2;
   if(peak===0||Math.abs(seconds*24000-(endSample-startSample))>1)throw Error('Silent or mistimed '+lineId);
-  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,en:l.en,ja:l.ja,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
+  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,en:l.en,ja:l.ja,spokenText,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
  }
  report.episodes.push({id,scriptSha256:sha,sampleRate:24000,totalSamples:endSample,lines:rows});
 }

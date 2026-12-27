@@ -22,13 +22,14 @@ studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 root = "http://127.0.0.1:8803/rewrite/"
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
-expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz") for number in range(1, 13)]
+expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
 final_arc_ids = [e["id"] for e in episodes if e["countryId"] in {"au","tw","uz","neva","oman","fr","es"}]
 assert len(final_arc_ids) == 42
 expanded_ids += final_arc_ids
-assert len(expanded_ids) == len(set(expanded_ids)) == 83
+assert len(expanded_ids) == len(set(expanded_ids)) == 119
+chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (7, 12)}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
 assert len(latest_studies) == 29
@@ -172,7 +173,7 @@ def check_reading_progress(page):
     page.locator("#translation").click()
     page.reload(wait_until="domcontentloaded")
     expect(toggle).to_have_attribute("aria-pressed", "true")
-    expect(page.locator("#read-message")).to_have_text(f"読了 1 / {stats['script']} 話")
+    expect(page.get_by_role("status")).to_have_text(f"読了 1 / {stats['script']} 話")
     expect(page.locator("#translation")).to_have_attribute("aria-pressed", "false")
     expect(page.locator(".translation:visible")).to_have_count(0)
     page.locator("#translation").click()
@@ -186,11 +187,65 @@ def check_reading_progress(page):
     follow_episode_link(page, page.locator(".resume-link"), episode_id)
     toggle.click()
     expect(toggle).to_have_attribute("aria-pressed", "false")
-    expect(page.locator("#read-message")).to_have_text(f"読了 0 / {stats['script']} 話")
+    expect(page.get_by_role("status")).to_have_text(f"読了 0 / {stats['script']} 話")
+
+
+def check_keyboard_navigation(page):
+    page.goto(root, wait_until="domcontentloaded")
+    page.keyboard.press("Tab")
+    skip = page.get_by_role("link", name="本文へ")
+    expect(skip).to_be_focused()
+    skip.press("Enter")
+    expect(page.locator("#main")).to_be_focused()
+    assert page.url == root
+
+    search = page.get_by_role("searchbox")
+    search.fill("mx-05")
+    expect(page.get_by_role("status")).to_have_text("1話")
+    page.keyboard.press("Tab")
+    # Move past the filter group and region summary to the single result.
+    page.keyboard.press("Tab")
+    page.keyboard.press("Tab")
+    result = page.locator('.episodes a[href="#mx-05"]')
+    expect(result).to_be_focused()
+    page.keyboard.press("Enter")
+    expect(page.get_by_role("heading", level=1)).to_be_focused()
+
+    toggle = page.get_by_role("button", name="和訳", exact=True)
+    toggle.focus()
+    page.keyboard.press("Space")
+    expect(toggle).to_be_focused()
+    expect(toggle).to_have_attribute("aria-pressed", "false")
+    expect(page.locator(".translation:visible")).to_have_count(0)
+    page.keyboard.press("Space")
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+
+    page.go_back()
+    expect(result).to_be_focused()
+    expect(search).to_have_value("mx-05")
+    assert page.url == root
+    page.go_forward()
+    expect(page.get_by_role("heading", level=1)).to_be_focused()
+    assert page.url == root + "#mx-05"
+
+    page.locator(".prev-next a").last.press("Enter")
+    expect(page.get_by_role("heading", level=1)).to_be_focused()
+    assert page.url == root + "#mx-06"
+    page.locator(".return-link a").press("Enter")
+    expect(page.get_by_role("heading", level=1)).to_be_focused()
+    expect(search).to_have_value("mx-05")
+    assert page.url == root
+    page.go_back()
+    expect(page.get_by_role("heading", level=1)).to_be_focused()
+    assert page.url == root + "#mx-06"
 
 
 def check_costumes(page):
     page.goto(root + "costumes.html", wait_until="domcontentloaded")
+    page.keyboard.press("Tab")
+    expect(page.get_by_role("link", name="本文へ")).to_be_focused()
+    page.keyboard.press("Enter")
+    expect(page.locator("#main")).to_be_focused()
     latest = page.locator(".study-gallery > .study-grid img")
     archive = page.locator(".study-archive img")
     expect(latest).to_have_count(29)
@@ -222,17 +277,19 @@ with sync_playwright() as playwright:
         panels = sum(check_manga(page, episode_id) for episode_id in manga_ids)
         for episode_id in expanded_ids:
             open_episode(page, episode_id)
-            assert page.locator(".scene").count() >= 7, episode_id
-            assert page.locator(".dialogue").count() >= 12, episode_id
+            min_scenes, min_dialogue = chapter_minimums.get(episodes_by_id[episode_id]["countryId"], (7, 12))
+            assert page.locator(".scene").count() >= min_scenes, episode_id
+            assert page.locator(".dialogue").count() >= min_dialogue, episode_id
             check_dialogue_and_navigation(page, episode_id)
             check_layout(page, episode_id)
         check_reading_progress(page)
+        check_keyboard_navigation(page)
         check_costumes(page)
         assert not errors, errors
         print(
             f"{width}px: {len(manga_ids)} manga / {panels} decoded panels, "
             f"{len(expanded_ids)} bilingual scripts, 29 costume studies / {len(archived_studies)} archived, "
-            "filters, translations, reading progress, navigation and layout"
+            "filters, translations, reading progress, keyboard and history navigation, and layout"
         )
         page.close()
     browser.close()

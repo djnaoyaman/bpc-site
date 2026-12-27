@@ -1,4 +1,4 @@
-import data from './data.mjs?v=e45eb2955aca951d';
+import data from './data.mjs?v=1400af6f134ffbb9';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -34,7 +34,7 @@ function source(r){
 }
 function renderIndex(){
  document.title='バックパッカーズシンドローム 改稿版 | Road Talk';
- main.innerHTML='<section class="intro"><p class="kicker">BACKPACKERS SYNDROME</p><h1>もう一度、<br>あの街へ。</h1><p class="lead">物語を旅そのものへ戻す。'+(outline?'全'+eps.length+'話の新構成を公開しています。':'全'+eps.length+'話の日英読書脚本を読めます。')+'</p><div class="metrics"><div><strong>'+full+'</strong><span>話の脚本初稿</span></div><div><strong>'+manga+'</strong><span>話の美術合格</span></div><div><strong>'+audio+'</strong><span>話の新音声</span></div></div>'+resume()+'<div class="intro-links"><a class="primary" href="#sg-01">第1話から改稿脚本を読む</a><a href="../journeys/">既存のカラー漫画を読む</a></div><p class="notice">改稿版は'+(outline?'構成稿と日英脚本の制作途中です。':'全話の脚本初稿を収載しています。読み直し・深化を継続中です。')+(recheck?'新漫画のうち '+recheck+' 話は美術再検品中です。':'')+'新脚本と漫画・音声が揃い、本番検証済みの完成話は '+complete+' / '+eps.length+' 話。既存の漫画・音声とは別の版です。</p></section><section class="contents" aria-labelledby="contents-heading"><h2 id="contents-heading">全31地域編</h2><div class="filter"><label for="search">地域・題名・通算話数・台詞で探す</label><input type="search" id="search" autocomplete="off" placeholder="オアハカ、再会、116、coffee など" value="'+e(search)+'">'+((manga||recheck||audio||outline)?'<fieldset><legend>読める版で絞る</legend>'+stageOptions.map(([id,label])=>'<label><input type="radio" name="stage" value="'+id+'"'+(stage===id?' checked':'')+'>'+label+'</label>').join('')+'</fieldset>':'')+'</div><p id="matches" role="status"></p><div id="arc-list"></div></section>';
+ main.innerHTML='<section class="intro"><p class="kicker">BACKPACKERS SYNDROME</p><h1 tabindex="-1">もう一度、<br>あの街へ。</h1><p class="lead">物語を旅そのものへ戻す。'+(outline?'全'+eps.length+'話の新構成を公開しています。':'全'+eps.length+'話の日英読書脚本を読めます。')+'</p><div class="metrics"><div><strong>'+full+'</strong><span>話の脚本初稿</span></div><div><strong>'+manga+'</strong><span>話の美術合格</span></div><div><strong>'+audio+'</strong><span>話の新音声</span></div></div>'+resume()+'<div class="intro-links"><a class="primary" href="#sg-01">第1話から改稿脚本を読む</a><a href="../journeys/">既存のカラー漫画を読む</a></div><p class="notice">改稿版は'+(outline?'構成稿と日英脚本の制作途中です。':'全話の脚本初稿を収載しています。読み直し・深化を継続中です。')+(recheck?'新漫画のうち '+recheck+' 話は美術再検品中です。':'')+'新脚本と漫画・音声が揃い、本番検証済みの完成話は '+complete+' / '+eps.length+' 話。既存の漫画・音声とは別の版です。</p></section><section class="contents" aria-labelledby="contents-heading"><h2 id="contents-heading">全31地域編</h2><div class="filter"><label for="search">地域・題名・通算話数・台詞で探す</label><input type="search" id="search" autocomplete="off" placeholder="オアハカ、再会、116、coffee など" value="'+e(search)+'">'+((manga||recheck||audio||outline)?'<fieldset><legend>読める版で絞る</legend>'+stageOptions.map(([id,label])=>'<label><input type="radio" name="stage" value="'+id+'"'+(stage===id?' checked':'')+'>'+label+'</label>').join('')+'</fieldset>':'')+'</div><p id="matches" role="status"></p><div id="arc-list"></div></section>';
  document.querySelector('#search').addEventListener('input',ev=>{search=ev.target.value;renderResults()});
  document.querySelectorAll('[name=stage]').forEach(el=>el.addEventListener('change',ev=>{stage=ev.target.value;renderResults()}));
  renderResults();
@@ -70,29 +70,66 @@ function renderEpisode(r){
   const clip=r.recording?.lines[lineNumber++];
   return clip?'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
  };
- main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1>'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳 '+(translate?'ON':'OFF')+'</button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+(approved?'を隠す':'を表示')+'</button>':'')+'</div>'+(artPass?'<p class="notice">新脚本と美術基準に対応した検品済み漫画です。'+(r.media.audio?'台詞ごとの新音声も再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':approved?'<p class="notice">新しい美術基準で再検品中の漫画です。旧版の画像は保持しています。完成数には含みません。</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">'+(readIds.has(r.id)?'読了済み · 取り消す':'この話を読了にする')+'</button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1 tabindex="-1">'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳<span aria-hidden="true"> '+(translate?'ON':'OFF')+'</span></button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+'<span aria-hidden="true">'+(approved?'を隠す':'を表示')+'</span></button>':'')+'</div>'+(artPass?'<p class="notice">新脚本と美術基準に対応した検品済み漫画です。'+(r.media.audio?'台詞ごとの新音声も再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':approved?'<p class="notice">新しい美術基準で再検品中の漫画です。旧版の画像は保持しています。完成数には含みません。</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">読了<span aria-hidden="true">'+(readIds.has(r.id)?'済み · 取り消す':'にする')+'</span></button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
  const players=[...main.querySelectorAll('audio')];
  players.forEach(a=>a.addEventListener('play',()=>players.forEach(p=>{if(p!==a)p.pause()})));
  document.querySelector('#proof-toggle')?.addEventListener('click',ev=>{
   const visible=ev.currentTarget.getAttribute('aria-pressed')==='true';
   ev.currentTarget.setAttribute('aria-pressed',String(!visible));
-  ev.currentTarget.textContent=mediaLabel+(visible?'を表示':'を隠す');
+  ev.currentTarget.querySelector('span').textContent=visible?'を表示':'を隠す';
   document.querySelectorAll('.art-panels').forEach(el=>el.hidden=visible);
  });
  document.querySelector('#read-toggle')?.addEventListener('click',ev=>{
   if(readIds.has(r.id))readIds.delete(r.id);else readIds.add(r.id);
   const saved=saveProgress();
   ev.currentTarget.setAttribute('aria-pressed',readIds.has(r.id));
-  ev.currentTarget.textContent=readIds.has(r.id)?'読了済み · 取り消す':'この話を読了にする';
+  ev.currentTarget.querySelector('span').textContent=readIds.has(r.id)?'済み · 取り消す':'にする';
   document.querySelector('#read-message').textContent='読了 '+readIds.size+' / '+full+' 話'+(saved?'':'（このブラウザでは保存できません）');
  });
- document.querySelector('#translation')?.addEventListener('click',ev=>{translate=!translate;saveProgress();ev.target.setAttribute('aria-pressed',translate);ev.target.textContent='和訳 '+(translate?'ON':'OFF');document.querySelectorAll('.translation').forEach(el=>el.hidden=!translate)});
+ document.querySelector('#translation')?.addEventListener('click',ev=>{translate=!translate;saveProgress();ev.currentTarget.setAttribute('aria-pressed',translate);ev.currentTarget.querySelector('span').textContent=translate?' ON':' OFF';document.querySelectorAll('.translation').forEach(el=>el.hidden=!translate)});
 }
+let renderedUrl;
 function route(focus=false){
- const id=location.hash.slice(1),r=map.get(id);
- if(r)renderEpisode(r);else renderIndex();
- if(focus){main.focus({preventScroll:true});window.scrollTo(0,0);}
+ // Fragment traversal can emit both popstate and hashchange.
+ if(renderedUrl===location.href)return;
+ renderedUrl=location.href;
+ const r=map.get(location.hash.slice(1));
+ const previousLink=focus&&!r?history.state?.readerLink:null;
+ if(r)renderEpisode(r);
+ else {
+  if(previousLink?.kind==='episode')openArc=map.get(previousLink.id)?.countryId||openArc;
+  renderIndex();
+ }
+ if(!focus)return;
+
+ const linkSelectors={resume:'.resume-link',intro:'.intro-links .primary'};
+ const returnLink=previousLink?.kind==='episode'
+  ?main.querySelector('.episodes a[href="#'+CSS.escape(previousLink.id)+'"]')
+  :previousLink&&main.querySelector(linkSelectors[previousLink.kind]);
+ const heading=main.querySelector('h1');
+ if(returnLink) returnLink.focus();
+ else {
+  heading.focus({preventScroll:true});
+  window.scrollTo(0,0);
+ }
 }
 document.querySelector('.skip')?.addEventListener('click',ev=>{ev.preventDefault();main.focus();main.scrollIntoView({block:'start'});});
+document.addEventListener('click',ev=>{
+ const link=ev.target.closest('a[href]');
+ if(!link||ev.defaultPrevented||ev.button!==0||ev.metaKey||ev.ctrlKey||ev.shiftKey||ev.altKey)return;
+ const currentEpisode=map.has(location.hash.slice(1));
+ const href=link.getAttribute('href');
+ if(currentEpisode&&href==='./'){
+  ev.preventDefault();
+  history.pushState(null,'',link.href);
+  route(true);
+ }else if(!currentEpisode&&href.startsWith('#')&&map.has(href.slice(1))){
+  // Store the link on its own history entry so Back can restore keyboard focus.
+  const kind=link.closest('.episodes')?'episode':link.matches('.resume-link')?'resume':'intro';
+  history.replaceState({...history.state,readerLink:{kind,id:href.slice(1)}},'');
+ }
+});
+history.scrollRestoration='manual';
+window.addEventListener('popstate',()=>route(true));
 window.addEventListener('hashchange',()=>route(true));
 route();

@@ -10,6 +10,8 @@ from io import BytesIO
 import json
 import math
 from pathlib import Path
+import re
+import unicodedata
 import sys
 import wave
 
@@ -101,6 +103,15 @@ def check_episode(folder, proof, script, voices):
         require(
             all(row[field] == line[field] for field in ("speaker", "en", "ja")),
             f"{line_id}: speaker or dialogue text mismatch",
+        )
+        # The WAV script may differ from the English shown to readers only by
+        # documented punctuation normalization and local pronunciation cues.
+        raw = unicodedata.normalize("NFKC", line["en"]).translate(str.maketrans({"‘": chr(39), "’": chr(39), "“": chr(34), "”": chr(34)}))
+        expected = re.sub(r"\bOaxaca\b", "Wahaka", raw) if "spokenText" in row else raw
+        require(
+            row.get("spokenText", raw) == expected
+            and (folder / f"{line_id}.txt").read_text(encoding="utf-8") == expected,
+            f"{line_id}: synthesis input mismatch",
         )
         speaker = line["speaker"].removesuffix("（メッセージ）")
         voice = row["voice"]

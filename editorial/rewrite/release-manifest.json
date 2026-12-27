@@ -7449,6 +7449,190 @@
         }
       },
       "published": false
+    },
+    "kh-09": {
+      "scriptSha256": "167c5f997113ba93f1362d1e38f08ac6a929395fe9440e30e3c0c163a5274fb9",
+      "manga": {
+        "version": "kh-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T02:58:11+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "橋の往復で光源を高い西日から水面の反射へ移す。レイの短い髪とスカーフ、レンのフードとザック、撮影者の髭と襟を連続照合した。裏書きは判読用にせず、本文で地名を明かす。逆光でも手元の動きが分かる。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-01.webp",
+            "sha256": "d91d82eee2bbf87cc86cb50efcac3bdc0d64bafb54d0760170430c93c5b99e60",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-02.webp",
+            "sha256": "8299a1c53a145a989d0388f5c8b836a8b16c64d2260dc2f7558f472384d299b0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-03.webp",
+            "sha256": "1d04b22bcf6817a0189e517d70dbcf14052352bc911acc9f472d0102eb55edba",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-04.webp",
+            "sha256": "6af79fd43a2fd720aa30cffd1836eb3a02610be1bf92dd105dcfae87d6659891",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-05.webp",
+            "sha256": "0028845f308f8cd2a68119862edcbca54e545253c19434e2b3749309e1b6b2a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-06.webp",
+            "sha256": "d4aed3b3f6e86a919c9145b6161fc49ec2ce46c43f11e31147cfa7e9d49496c6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-07.webp",
+            "sha256": "c32712dacefd2ce9607023c894dde43d9becab900792e3ad642cc1a4f8b3458c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-09-manga-v1/panel-08.webp",
+            "sha256": "4f71e2ba65d50d218c0966029ac44d8f61334e472eb2f9cd155a1e9254a58694",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "市場の日よけの下で店の人がレンにマンゴーを差し出す。レイの隣でヴァンナックが古い桟橋の写真を掲げる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "果物の紙袋を抱えたレンと黄色いスカーフのレイが、橋の上からヴァンナックの指す方を見る。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "鎧戸から日が射す居間で、白い口髭の撮影者が卓いっぱいに広げた写真を見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "一枚を胸に抱く撮影者。卓に残った桟橋の写真の手前でレンの指が止まる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "木箱の蓋の白い紙片を見つめるヴァンナックとレン。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "撮影者が微笑み、写真の裏の書き込みを指で示す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "マンゴーと写真を挟んで向き合う二人。レンは鞄のポケットの機器に手を伸ばさず身を乗り出す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "川に対岸の灯が揺れる。先を行く二人の後ろで、レンは欄干に寄り手帳に書き込む。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T02:58:11+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "橋の往復で光源を高い西日から水面の反射へ移す。レイの短い髪とスカーフ、レンのフードとザック、撮影者の髭と襟を連続照合した。裏書きは判読用にせず、本文で地名を明かす。逆光でも手元の動きが分かる。",
+          "references": [
+            "kh-04-manga-v1/panel-02",
+            "kh-08-manga-v1/panel-07",
+            "kh-08-manga-v1/panel-06"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "日除けの奥の写真と果物の受け渡しが別の高さにあり、二つの動作が読める。"
+            },
+            {
+              "panel": 2,
+              "notes": "紙袋がレンへ移り、レイの首元の結び目とヴァンナックの眼鏡を継承。欄干の奥行きを確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "卓の対角線上に撮影者。窓の横縞の光が床、シャツ、手首でそれぞれ折れる。"
+            },
+            {
+              "panel": 4,
+              "notes": "胸元の私物と卓上の一枚を分離。レンが触れる直前の指に視線が止まる。"
+            },
+            {
+              "panel": 5,
+              "notes": "蓋の紙片と二人の目を三角に置く。手前の手と箱の遠近、レンズ越しの視線を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "髭の縁と口角を照らし緊張をほどく。紙面の筆跡はぼかしたまま、指先で行を示す。"
+            },
+            {
+              "panel": 7,
+              "notes": "窓と卓の反射を保つ。手土産を皿に移し、機器はポケットのまま。二人の姿勢が呼応する。"
+            },
+            {
+              "panel": 8,
+              "notes": "橋の長い影と水面の細い光へ引く。肩紐の下のフードと手帳の重なり、同行二人の距離を確認。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

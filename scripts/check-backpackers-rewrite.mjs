@@ -225,11 +225,16 @@ for(const e of data.episodes.filter(e=>['tr','ma','eg'].includes(e.countryId))){
 for(const [id,markers] of [['tr-08',['封筒','右袖口','折り跡','V字']],['tr-12',['星','荷札','切り欠き']],['ma-03',['右腰','札','星']],['ma-05',['木枠','若者','右腰']],['ma-09',['共同','確認できない']],['ma-12',['荷札','星']],['eg-03',['V字','星','署名']],['eg-07',['右裾','左肩','白い袖','作業員']],['eg-11',['右裾','補修']],['eg-12',['荷札','オアハカ']]]){
  assert.ok(markers.every(k=>get(id).includes(k)),'R23 clue/continuity '+id);
 }
-// R24: deepen Mexico, Peru and Bolivia while retaining chronology and translation pairs.
-for(const e of data.episodes.filter(e=>['mx','pe','bo'].includes(e.countryId))){
- assert.ok(e.scenes.length>=7&&e.scenes.flatMap(s=>s.lines).length>=12&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R24 read-through regression '+e.id);
- assert.ok(continuity.includes('|'+e.id+'|'),'Missing R24 continuity ledger '+e.id);
- for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R24 probable narrative inside dialogue '+e.id+' '+l.speaker);
+// Verify all Mexico, Peru and Bolivia episodes and their bilingual dialogue.
+for(const [countryId,minScenes,minDialogue,minNarration] of [['mx',8,14,650],['pe',8,14,700],['bo',7,12,650]]){
+ const chapter=data.episodes.filter(e=>e.countryId===countryId);
+ assert.deepEqual(chapter.map(e=>e.id),Array.from({length:12},(_,i)=>countryId+'-'+String(i+1).padStart(2,'0')));
+ for(const e of chapter){
+  const dialogue=e.scenes.flatMap(s=>s.lines);
+  assert.ok(e.scenes.length>=minScenes&&dialogue.length>=minDialogue&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=minNarration,'R30 read-through regression '+e.id);
+  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R30 continuity ledger '+e.id);
+  for(const l of dialogue)assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R30 probable narrative inside dialogue '+e.id+' '+l.speaker);
+ }
 }
 for(const [id,markers] of [['mx-05',['青灰色','黄褐色','鍵の輪','パンツ']],['mx-08',['保存','補修']],['mx-11',['荷','ドリフト','イネス']],['pe-03',['市場','リナ','カストディアン']],['pe-11',['黒い画面','エレナ','音']],['bo-04',['黄土色','赤茶','ベスト']],['bo-09',['席番号','旅券']],['bo-12',['ハル','陶片','時計','リナ']]])assert.ok(markers.every(k=>get(id).includes(k)),'R24 clue/continuity '+id);
 // R25: West Europe, East Europe and USA: living travel, provenance and explicit consent.

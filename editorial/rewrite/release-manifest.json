@@ -684,6 +684,348 @@
         ]
       },
       "published": false
+    },
+    "sg-07": {
+      "scriptSha256": "1ee71c06ff3f73d548fceefa426323eb1da5affa0f1e58d6549464025e37d52c",
+      "manga": {
+        "version": "sg-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T10:03:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "8コマ独立作画。レン、リナ、アミルと既刊の髪・服、宿の色調、修理済みザックの色と補修布、日中から夜への推移を目視確認。1、4、5、6、8を再生成し修正。場面と台詞を対応、実店舗の再現ではない。音声・同期と最終完成検品は未実施。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-01.webp",
+            "sha256": "15f43717e19dbc82d19be238fcc9c5e851122a4eedfa48fc6c962a4f9456a0c7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-02.webp",
+            "sha256": "1b17a23009a8480238353bd2c1f534e474eed62243f89bcb54ebbb0bb9f3acf2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-03.webp",
+            "sha256": "28a4c1cf8d65e8c108048f1974b89c18877efebbb9f2208c0f9a1d38ee3ff419",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-04.webp",
+            "sha256": "8c08ff7f3e65c9a117d41ba6712f2d299a395104a8a5f35316936438e310932e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-05.webp",
+            "sha256": "7d6ffbc60288279a096eb50a1541f40c1ce2c4f661bbe19e64731021eaf266ec",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-06.webp",
+            "sha256": "96e4660d6e52108eb5d312565ebfd001bed80b7ec46f9c7acf7112b99b26726f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-07.webp",
+            "sha256": "8455931ad7adedbef762f4b558c61d43ff8780b05b6169332ca21c151fd807f5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-07-manga-v1/panel-08.webp",
+            "sha256": "bd379ce7b9e847bb6bfe9430dfcbc5d76d2e3973b0f230fb357e1c544a653296",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "宿の洗濯室でレンとリナがかごを移す。"
+            },
+            {
+              "panel": 2,
+              "alt": "旅人たちがカードを扱う。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "アミルと旅人たちがカードゲームを教える。"
+            },
+            {
+              "panel": 4,
+              "alt": "レンとリナが卓を囲み笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンが受付で延泊を相談する。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夜の相部屋でレンがザックを下段に移す。"
+            },
+            {
+              "panel": 7,
+              "alt": "リナとレンが夜の窓辺で話す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが乾いた白い服を畳む。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    },
+    "sg-09": {
+      "scriptSha256": "0ddd6ee81dde36f43264d979c80a16b35a77f3a296cffd739bff50e750f9053d",
+      "manga": {
+        "version": "sg-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T10:03:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "8コマを独立作画。リナ・レンの服と髪、カード仲間と受付の人物、携帯の受け取り、再連絡、店から宿への流れを場面と目視照合。最後のコマは未合流の人物が描かれていたため二人の修正版に変更。実際の店やバスを特定しない。ザックの持ち運びの細部と全方向設定、録音および同期は最終検品で再確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-01.webp",
+            "sha256": "086256d5d835f3f36a408672f7e9071144408d7856f9534108d62fd0a73e5ca7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-02.webp",
+            "sha256": "72891080109df22f03fef8218ea65e8e6fcb9e99e09d93330c7843618becaede",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-03.webp",
+            "sha256": "d3e6e588462b5b36eff7cf2985ad6bf47ac368a45368ca58a174717ac6236355",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-04.webp",
+            "sha256": "8b95d9d30e6e1cfe0487678a89998b9e96529e71eebd598ded53ab78155f082b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-05.webp",
+            "sha256": "8653db9d39878f7d34bb529d7548c44ea47fc89aefb9046492f6ba95d243f5c1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-06.webp",
+            "sha256": "89efe511afd273b261e1bee4dcb6351ac4503d6507fc6fc3f40d05df56b2c0fe",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-07.webp",
+            "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-09-manga-v1/panel-08.webp",
+            "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "飲み物の店の近くでポケットを確かめるレンとリナ。"
+            },
+            {
+              "panel": 2,
+              "alt": "店員に携帯の落とし物について聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "リナが自分の携帯から電話をかける。"
+            },
+            {
+              "panel": 4,
+              "alt": "宿の受付でカード仲間がレンへ携帯を返す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンが携帯を見てバスの予約と予定を検討する。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンが宿で携帯を届けてくれた仲間に礼を言う。"
+            },
+            {
+              "panel": 7,
+              "alt": "宿の近くでレンがファリドと電話で話す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "リナがレンの背中に手を添えて歩く。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    },
+    "sg-08": {
+      "scriptSha256": "aeb992ef1b49d41033c84a1af56b7e5d399de93750207421c69f12ee910af5e3",
+      "manga": {
+        "version": "sg-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T10:03:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "8コマ独立作画。壁画、写真を撮る順序、リナとレンの髪・服、ファリドと自転車、相談と別れ、触れずに並んで歩く姿を目視。5コマ目は余分な人物と不要なザックを2回の再生成で除いた。壁画・路地は架空の構成で実在店の記録ではない。音声・同期・全方向設定の最終確認は未実施。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-01.webp",
+            "sha256": "8fb751976ed57bca7a39b84d0fa171ce6a9a3cedc3d968a8f5d4a049a16b7768",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-02.webp",
+            "sha256": "5a8ff92f0d2840409f7f82cc62f0a9d06ceac1da58cdfe714b1ac5dfb387d397",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-03.webp",
+            "sha256": "15ee396b94c94bdf546a536d983efee0f55e01ac3ba455679d21de6b62cbc9ff",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-04.webp",
+            "sha256": "82fd54d7ffdf50faed7c494309fffca4b6a6d657fa7bb9f1ea0ee364543e5c15",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-05.webp",
+            "sha256": "40750e3f35c422b87570f73d99dd916e67c6e7afa97487b42a22c16f45cac12d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-06.webp",
+            "sha256": "e8d6950d4b19058a6836c820f42c57ab66ed715e71ffdf4174681b8f8cbf46b8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-07.webp",
+            "sha256": "968fa9dfc5bbc514a305a286f09741e4f212e726a1c3d0e6c2c9bb264ced2088",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-08-manga-v1/panel-08.webp",
+            "sha256": "08d8077d0f661b1e3d0629103f928d037d3c3c40dfb4990b32794e6db64cb278",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "リナが路地の壁画の前でレンの写真を撮る。"
+            },
+            {
+              "panel": 2,
+              "alt": "二人が一緒に写真に収まる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "自転車を押すファリドが二人に声をかける。"
+            },
+            {
+              "panel": 4,
+              "alt": "ファリドが仕事の記録について二人に話す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レン、リナ、ファリドの三人が相談する。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ファリドが自転車を押して路地を去る。"
+            },
+            {
+              "panel": 7,
+              "alt": "リナがレンに話し、レンは真剣に耳を傾ける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "二人が並んで夕食を探しに歩く。"
+            }
+          ]
+        ]
+      },
+      "published": false
     }
   }
 }

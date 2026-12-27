@@ -345,13 +345,20 @@
     "url": "https://magicalkenya.com/wp-content/uploads/2024/10/48-hours-in-Mombasa-brochure.pdf#page=35",
     "reported": "モンバサのスワヒリ料理、カルダモン風味のマハムリ、ミルク入りの甘い紅茶、ピラウ等を紹介している。",
     "adapted": "マジェンゴの架空の屋台、ファリダ・ムワナイディの営業、価格や材料の相談は創作。料理の紹介で実在店舗の事件を意味しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "ke04"
+    ]
   },
   "ke02": {
     "title": "Wendy Watta / Lasting charm of Mombasa Old Town（Business Daily, 2018）",
     "url": "https://www.businessdailyafrica.com/bd/lifestyle/travel/lasting-charm-of-mombasa-old-town--2185134",
     "reported": "旧市街でトゥクトゥクの通行をよけながら店を見て歩いた本人の記録。古い扉、街並み、港の交易の背景に言及。",
-    "adapted": "配達人ハミシと歩く場面、旅仲間と食事、会話や経路は創作。砦の歴史は別途ke03参照。"
+    "adapted": "配達人ハミシと歩く場面、旅仲間と食事、会話や経路は創作。砦の歴史は別途ke03参照。",
+    "related": [
+      "ke05",
+      "ke03"
+    ]
   },
   "ke03": {
     "title": "UNESCO / Fort Jesus, Mombasa",
@@ -378,7 +385,10 @@
     "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/victoria-falls-bridge/",
     "reported": "ザンベジ川のヴィクトリアの滝の下流に架かる鋼のアーチ橋と、その建造史。",
     "adapted": "橋を介する移動は原作の地理を保持。入国手順・費用・時刻・ビザ種類は特定せず、散策の延期、ガイドと宿の人は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "zf04"
+    ]
   },
   "za01": {
     "title": "Table Mountain Fund / Our famous life giving tablecloth（2015）",
@@ -392,7 +402,10 @@
     "url": "https://www.districtsix.co.za/commemorations-11-february/",
     "reported": "1966年に第六地区が白人居住地区と指定されたことを記録。博物館の地図展示はza04参照。",
     "adapted": "ナディア・ユスフの家族、個々の記憶・住まい・封筒・会話は創作。歴史的な被害や現在の住民の実際の証言をこれら人物に帰属させない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "za04"
+    ]
   },
   "za03": {
     "title": "Rocking-cuxi-on-tour / Enchanting Cape Town（2017, Vakantio）",
@@ -412,13 +425,19 @@
     "url": "https://www.fapbm.org/projets_programmes/protection-des-forets-de-baobabs-de-louest-de-madagascar/",
     "reported": "西部バオバブ林と並木を含む保護活動の背景を示す。",
     "adapted": "保全の背景。ヴォラ・トヴォの共同苗床の名称、場所、管理方法、事業との関係は創作で、実在団体の活動とは別。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "mg04"
+    ]
   },
   "mg03": {
     "title": "nasutabi / #3.5 モロンダバのバオバブ旅行記（2025年4月2日）",
     "url": "https://note.com/liberty_living/n/n557ac595f117",
     "reported": "早朝のタクシーを手配し、緑が想像より多く、朝日に照らされたバオバブを見た本人の記録。学生時代から見たいと思っていたことにも言及。",
-    "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・兄妹・撮影企画は創作または別設定。"
+    "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・兄妹・撮影企画は創作または別設定。",
+    "related": [
+      "mg04"
+    ]
   },
   "br01": {
     "title": "UNESCO, Historic Centre of Salvador de Bahia",
@@ -438,18 +457,24 @@
     "title": "Traveling Thy, My First Week in Brazil（2013年2月）",
     "url": "https://www.travelingthy.com/blog/2013/02/my-first-week-in-brazil/",
     "reported": "サルヴァドールの上町と下町、移動、カポエイラや食の本人の旅行記。",
-    "adapted": "レンの市場での食事・稽古仲間との会話と催しは創作。"
+    "adapted": "レンの市場での食事・稽古仲間との会話と催しは創作。",
+    "related": [
+      "br04"
+    ]
   },
   "ar01": {
     "title": "Buenos Aires Turismo, La Boca cultural",
     "url": "https://turismo.buenosaires.gob.ar/es/circuitos-buenos-aires-sur/la-boca-cultural",
     "reported": "カミニートやブエルタ・デ・ロチャの周辺。",
     "adapted": "看板店、画家、店主、架空の展覧会と会話は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "ar02"
+    ]
   },
   "ar02": {
     "title": "UNESCO, Filete porteño in Buenos Aires",
-    "url": "https://ich.unesco.org/en/RL/filete-porteno-in-buenos-aires-a-traditional-painting-technique-01069",
+    "url": "https://ich.unesco.org/en/RL/filete-porteo-in-buenos-aires-a-traditional-painting-technique-01069",
     "reported": "ブエノスアイレスに伝わる装飾文字・絵画の技法。",
     "adapted": "作り手が描く特定の看板、店の仕事と取引は創作。",
     "kind": "context"
@@ -867,5 +892,47 @@
       "sn01",
       "sn02"
     ]
+  },
+  "ke04": {
+    "title": "Kenya Tourism Board / Mombasa Street Food Tour",
+    "url": "https://magicalkenya.com/signature-experience/mombasa-street-food-tour/",
+    "reported": "マジェンゴの朝食にマハムリ・豆料理等を紹介し、マッキノン市場の香辛料と旧市街の街並み、ピラウなどを紹介。",
+    "adapted": "実在のツアーを再現したものではない。架空屋台、登場人物の仕事・交流・経路は創作。",
+    "kind": "context"
+  },
+  "ke05": {
+    "title": "Kenya Tourism Board / Old Town",
+    "url": "https://magicalkenya.com/experience/old-town/",
+    "reported": "旧市街の狭い通り、木彫りの扉、市場、工芸・交易の背景。",
+    "adapted": "配達の経路・仕事・出会いと小物は創作。特定の店舗の描写ではない。",
+    "kind": "context"
+  },
+  "zf04": {
+    "title": "Zimbabwe / A Taste of Zimbabwe’s Gastronomy, UN Tourism掲載資料",
+    "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-11/a-tour-of-african-gastronomy-zimbabwe.pdf#page=3",
+    "reported": "トウモロコシ等を使ったサザ（sadza）と、たんぱく源や野菜を添える食文化を紹介。",
+    "adapted": "テンダイとレンの食卓・具体的な食堂、好み、会話は創作。",
+    "kind": "context"
+  },
+  "za05": {
+    "title": "Cape Town Tourism / V&A Waterfront",
+    "url": "https://www.capetown.travel/listing/e_va-waterfront/",
+    "reported": "テーブルマウンテンを背景にするケープタウンの現役の港、その周辺の飲食店・歩行者空間を紹介。",
+    "adapted": "港での食事・旅行者との会話は創作で、特定の店や実際の見学経路を再現しない。",
+    "kind": "context"
+  },
+  "mg04": {
+    "title": "Office National du Tourisme de Madagascar / Catalogue des circuits, juin 2024 p.14",
+    "url": "https://madagascar-tourisme.com/wp-content/uploads/2024/05/CATALOGUE-DES-CIRCUITS-Juin-2024.pdf#page=14",
+    "reported": "西部のモロンダバとバオバブ並木を訪れる観光資料。",
+    "adapted": "苗床、撮影企画、雨や車の出来事、個人の訪問時刻は創作。実際のツアーや運行条件ではない。",
+    "kind": "context"
+  },
+  "br04": {
+    "title": "IPHAN / Ofício das Baianas de Acarajé",
+    "url": "https://sicg.iphan.gov.br/sicg/bemImaterial/rel/106/",
+    "reported": "サルヴァドールの伝統的なアカラジェ作りと販売、豆を用いた生地、デンデ油で揚げる製法、宗教・文化との関係を記録。",
+    "adapted": "アンドレとレンの注文・食卓・売り手の具体的な人物は創作。信仰や儀礼を悪役・興行の記号にしない。",
+    "kind": "context"
   }
 }

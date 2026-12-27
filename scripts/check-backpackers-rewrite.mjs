@@ -15,7 +15,7 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo','we','ee','us','sn']);
+const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo','we','ee','us','sn','ke','zf','za','mg','br','ar']);
 let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
  assert.equal(e.status,'script',e.id);

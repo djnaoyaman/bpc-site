@@ -7,14 +7,34 @@
       "references": [
         "F01",
         "F07",
-        "F41"
+        "F41",
+        "F44"
       ],
-      "path": "rewrite/versions/ma-03-costume-study-v1/model.webp",
-      "sha256": "8d0b7ad677c3839034bf4facb9d3c3cccde76bda8a480623d93d32a6cfe2cacd",
+      "path": "rewrite/versions/ma-03-costume-study-v2/model.webp",
+      "sha256": "3393015d8e97d13a07df0e59e8861559f1a4d760dd1765ddf0e6242aa2b1dfd8",
       "width": 1536,
       "height": 1024,
-      "review": "右腰の張り出し、橙の裏、正面と左右と背面の位置を目視。ポケットの形が正面でやや台形に見えるため四角の型を再調整。既刊顔の個別照合は未了。",
-      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+      "review": "v1の顔・右腰と色を継承。初回出力で同じ横顔が重複したため再生成し、正面・左右・背面と片腰を確認。立体箱の深さ・歩行や着席、既刊顔の確定は未了。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "細い上体、瓦片を思わせる橙の断面と右腰だけの箱形、斜めに切り上がる裾。",
+      "previousVersions": [
+        {
+          "name": "型取り屋",
+          "status": "draft",
+          "references": [
+            "F01",
+            "F07",
+            "F41"
+          ],
+          "path": "rewrite/versions/ma-03-costume-study-v1/model.webp",
+          "sha256": "8d0b7ad677c3839034bf4facb9d3c3cccde76bda8a480623d93d32a6cfe2cacd",
+          "width": 1536,
+          "height": 1024,
+          "review": "右腰の張り出し、橙の裏、正面と左右と背面の位置を目視。ポケットの形が正面でやや台形に見えるため四角の型を再調整。既刊顔の個別照合は未了。",
+          "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+        }
+      ]
     },
     "eg-07": {
       "name": "幕屋",
@@ -22,43 +42,102 @@
       "references": [
         "F05",
         "F12",
-        "F42"
+        "F42",
+        "F44"
       ],
-      "path": "rewrite/versions/eg-07-costume-study-v1/model.webp",
-      "sha256": "66f435a9ae1ff33bc6547d465a6a6c797367259d8413970d0fd614ad37793dbe",
+      "path": "rewrite/versions/eg-07-costume-study-v2/model.webp",
+      "sha256": "6a0395f1a989b09f2c2f8c952a755c3fb3b77100b01dd77a3bff72b181ffbff0",
       "width": 1536,
       "height": 1024,
-      "review": "左肩の外布、反対側の平坦さ、斜めの背面を四方向で照合。外布の接合、薄さ、既刊顔の個別照合は未了。",
-      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+      "review": "v1の顔・左肩の灰紫を継承。両側と背面で左肩を支点にする形を確認。布の落ち方と舞台動作・既刊顔は未確定。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "左肩の弧を描く透過外布を立体化し、狭い胴、白い袖、細い脚と対比。",
+      "previousVersions": [
+        {
+          "name": "幕屋",
+          "status": "draft",
+          "references": [
+            "F05",
+            "F12",
+            "F42"
+          ],
+          "path": "rewrite/versions/eg-07-costume-study-v1/model.webp",
+          "sha256": "66f435a9ae1ff33bc6547d465a6a6c797367259d8413970d0fd614ad37793dbe",
+          "width": 1536,
+          "height": 1024,
+          "review": "左肩の外布、反対側の平坦さ、斜めの背面を四方向で照合。外布の接合、薄さ、既刊顔の個別照合は未了。",
+          "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+        }
+      ]
     },
     "pe-03": {
       "name": "カストディアン",
       "status": "draft",
       "references": [
+        "F02",
         "F06",
-        "F10",
-        "F43"
+        "F43",
+        "F44"
       ],
-      "path": "rewrite/versions/pe-03-costume-study-v1/model.webp",
-      "sha256": "32126a24fb448ab3916bb8ae0876a43f0153800a0be43f8ea604d48792010bd5",
+      "path": "rewrite/versions/pe-03-costume-study-v2/model.webp",
+      "sha256": "9b26eff884846191a3a7c00ff849f0300ceea7b492448201fa05a01fc057d032",
       "width": 1536,
       "height": 1024,
-      "review": "深緑の左右対称の輪郭と銀の鍵の列、背面の無装飾を照合。鍵の数と手持ちの小物は当該場面ごとに確定する。既刊顔の個別照合は未了。",
-      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+      "review": "v1の顔と深緑・銀を継承。左右・背面あり、鍵は胸のみ。肩の造形が鎧のようにならないよう柔らかい布の厚みと可動域を漫画で検証。既刊顔未照合。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "深緑の大きな立ち襟、角度をつけた肩、腰で開く長い裾、銀の鍵と細い脚。",
+      "previousVersions": [
+        {
+          "name": "カストディアン",
+          "status": "draft",
+          "references": [
+            "F06",
+            "F10",
+            "F43"
+          ],
+          "path": "rewrite/versions/pe-03-costume-study-v1/model.webp",
+          "sha256": "32126a24fb448ab3916bb8ae0876a43f0153800a0be43f8ea604d48792010bd5",
+          "width": 1536,
+          "height": 1024,
+          "review": "深緑の左右対称の輪郭と銀の鍵の列、背面の無装飾を照合。鍵の数と手持ちの小物は当該場面ごとに確定する。既刊顔の個別照合は未了。",
+          "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+        }
+      ]
     },
     "bo-04": {
       "name": "マーチャント",
       "status": "draft",
       "references": [
         "F06",
-        "F11"
+        "F11",
+        "F44"
       ],
-      "path": "rewrite/versions/bo-04-costume-study-v1/model.webp",
-      "sha256": "7dc887a2dcf3b1394b0879f149c2fbcf771c5f90db16da7e15582f5f43c7c3d1",
+      "path": "rewrite/versions/bo-04-costume-study-v2/model.webp",
+      "sha256": "bff740ca9845816e2bdf7e13755b58378db1e24d1c83a9cb65474064ad6b7331",
       "width": 1536,
       "height": 1024,
-      "review": "既刊bo-04-panel-04の灰髪・幅広の茶帽・黄土の長上着と整合。内側のみ赤茶の新規ベストと白線。右胸の札の位置を保持。横顔と背面は新規案、既刊全カットとの照合は未了。",
-      "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+      "review": "旧研究v1の顔と既刊の灰髪・帽子・黄土のコートを保持。左右と背面を目視、裾の襞と下衣の量感を強化。裏の札差し、座る姿、既刊全カットは引き続き照合。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "既刊の黄土色長衣と茶帽を保ち、巨大な折り襟・動く襞・広いパンツ、赤茶と白のベストへ。",
+      "previousVersions": [
+        {
+          "name": "マーチャント",
+          "status": "draft",
+          "references": [
+            "F06",
+            "F11"
+          ],
+          "path": "rewrite/versions/bo-04-costume-study-v1/model.webp",
+          "sha256": "7dc887a2dcf3b1394b0879f149c2fbcf771c5f90db16da7e15582f5f43c7c3d1",
+          "width": 1536,
+          "height": 1024,
+          "review": "既刊bo-04-panel-04の灰髪・幅広の茶帽・黄土の長上着と整合。内側のみ赤茶の新規ベストと白線。右胸の札の位置を保持。横顔と背面は新規案、既刊全カットとの照合は未了。",
+          "source": "本チャットで制作したオリジナル設定研究。既刊を確認できた人物は既刊の顔と造形を優先した。完成漫画に含めない。"
+        }
+      ]
     },
     "sg-01": {
       "name": "スプール",
@@ -178,6 +257,77 @@
       "source": "本チャットの独自デザイン研究、ユーザー提示写真から造形原理のみ参照。既刊確認・最終設定とは区別。",
       "designRevision": "runway-20261227",
       "designSummary": "透ける藍黒の長衣、銅色の二段の帯、風をまとう軽い構造。"
+    },
+    "ke-07": {
+      "name": "鍵括り",
+      "status": "draft",
+      "references": [
+        "F18",
+        "F01",
+        "F44",
+        "F47"
+      ],
+      "path": "rewrite/versions/ke-07-costume-study-v1/model.webp",
+      "sha256": "866fbafcc80bf94700eb12b0d356f406cb7909729a39e06b3a7cf34f05636474",
+      "width": 1536,
+      "height": 1024,
+      "review": "右肩から左腰へ折布、前後左右と鍵札2枚を目視。鍵括りは脚本の創作上の人物、既刊ke-07の参照コマでは人物の顔が確認できないため今回の顔は仮。素材と歩行・着席を再検品。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "黄土の短丈コットンと苔色の巨大な斜めの折布、丸い幅広パンツ、左腰の木の鍵札。"
+    },
+    "za-06": {
+      "name": "宛名師",
+      "status": "draft",
+      "references": [
+        "F03",
+        "F16",
+        "F44",
+        "F48"
+      ],
+      "path": "rewrite/versions/za-06-costume-study-v1/model.webp",
+      "sha256": "cfdd3b16005ce320f580b097d26c7f4659ccbc10767b89f0af7bda55fffa000e",
+      "width": 1536,
+      "height": 1024,
+      "review": "左右・背面を描き、左胸の銀の封筒、袖と腰の比を確認。既刊za-06の該当候補コマに宛名師と確認できる顔はなく新規顔は仮。実在の歴史人物の衣装ではない。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "封筒のように折れた薄灰の長いシェイプ、白い膨らむ袖と濃灰の細い脚。"
+    },
+    "mg-03": {
+      "name": "秒針師",
+      "status": "draft",
+      "references": [
+        "F01",
+        "F12",
+        "F44"
+      ],
+      "path": "rewrite/versions/mg-03-costume-study-v1/model.webp",
+      "sha256": "ccd4a0685bc786f0ccc2d63207f220dfc22b68fd33a18f07f1cfe8f6874c620d",
+      "width": 1536,
+      "height": 1024,
+      "review": "初出力の髪と表情が参照写真に近すぎたため、資料の人物を使わず独自の成熟した顔・短髪へ再生成。右腰の布・遮光板、両側と背面を確認。既刊mg-03の候補コマは時計の接写のみ、顔・既刊衣装の確定は未了。",
+      "source": "本チャットの独自衣装研究。実在の写真は造形の強度のみ参照し、掲載していない。旧作の顔や場面と未照合の部分は暫定。",
+      "designRevision": "runway-20261227",
+      "designSummary": "砂白の丸い二重肩、青緑の右腰プリーツ、細い足首に向かう薄手の広いパンツ。"
+    },
+    "zf-01": {
+      "name": "半券屋",
+      "status": "draft",
+      "references": [
+        "F04",
+        "F09",
+        "F23",
+        "F44"
+      ],
+      "path": "rewrite/versions/zf-01-costume-study-v1/model.webp",
+      "sha256": "33d7ba493116932ebb9d23acb63476930b8af72ea86b751bf710fd1728864893",
+      "width": 1536,
+      "height": 1024,
+      "review": "既刊の成熟した人物・白手袋・紙を参照。両側と背面、非対称に重なる黒銀コートを目視。紙の実際の半券形状・側面の折布、着用時の動きは未確定。",
+      "source": "本チャットの独自衣装研究。ユーザー提示写真は造形原理のみ参照し、既刊素材を上書きしない。",
+      "designRevision": "runway-20261227",
+      "designSummary": "黒銀の角度のある折布を長い上衣に重ね、白手袋と紙を際立たせる。"
     }
   }
 }

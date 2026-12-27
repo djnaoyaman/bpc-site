@@ -206,5 +206,14 @@ for(const id of ['kh-04','kh-10','kh-12','in-07','in-08','vn-04','vn-10','np-04'
  const e=data.episodes.find(e=>e.id===id);
  assert.ok(e.scenes.some(s=>/切り欠|[VＶ]字/.test(s.text)),'Missing V-notch clue '+id);
 }
+// R23: substantial continuity read-through in Turkey, Morocco and Egypt.
+for(const e of data.episodes.filter(e=>['tr','ma','eg'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=8&&e.scenes.flatMap(s=>s.lines).length>=14&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=700,'R23 read-through regression '+e.id);
+ assert.ok(continuity.includes('|'+e.id+'|'),'Missing R23 continuity ledger '+e.id);
+ for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R23 probable narrative inside dialogue '+e.id+' '+l.speaker);
+}
+for(const [id,markers] of [['tr-08',['封筒','右袖口','折り跡','V字']],['tr-12',['星','荷札','切り欠き']],['ma-03',['右腰','札','星']],['ma-05',['木枠','若者','右腰']],['ma-09',['共同','確認できない']],['ma-12',['荷札','星']],['eg-03',['V字','星','署名']],['eg-07',['右裾','左肩','白い袖','作業員']],['eg-11',['右裾','補修']],['eg-12',['荷札','オアハカ']]]){
+ assert.ok(markers.every(k=>get(id).includes(k)),'R23 clue/continuity '+id);
+}
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

@@ -1313,5 +1313,62 @@
     "related": [
       "np03"
     ]
+  },
+  "tr08": {
+    "kind": "context",
+    "title": "GoTürkiye / Istanbul is the new cool: Shopping at its best",
+    "url": "https://goturkiye.com/gastronomy/blog/istanbul-is-the-new-cool-shopping-at-its-best",
+    "reported": "カドゥキョイの市場、魚店、菓子店、書店を紹介（2026-12-27閲覧）。",
+    "adapted": "店の人々の仕事、セリン、レン、台車の修理、食べ物の分け合い、会話は創作。現在の営業や交通を保証しない。",
+    "related": [
+      "tr06",
+      "tr07"
+    ]
+  },
+  "tr09": {
+    "kind": "context",
+    "title": "UNESCO / Göreme National Park and the Rock Sites of Cappadocia",
+    "url": "https://whc.unesco.org/en/list/357",
+    "reported": "浸食による奇岩の地形と岩を掘った住居・宗教建造物の文化的背景（2026-12-27閲覧）。",
+    "adapted": "レン、律、ガイド、宿での出来事、移動時刻、工房のエピソードは創作。一般の住居へ立ち入れるとする案内ではない。",
+    "related": [
+      "tr02",
+      "tr03",
+      "tr05"
+    ]
+  },
+  "ma04": {
+    "kind": "context",
+    "title": "UNESCO / Medina of Fez",
+    "url": "https://whc.unesco.org/en/list/170/",
+    "reported": "フェズの旧市街の歴史的な都市構造と住居・学院・噴水・商業施設等、現在に続く文化的な位置づけ（2026-12-27閲覧）。",
+    "adapted": "門から市場・工房への具体的な歩き方、店や工房、レンとヤスミン、イドリス、ラシードらの出来事・台詞・作品・架空ヴィランはすべて創作。",
+    "related": [
+      "ma02",
+      "ma03"
+    ]
+  },
+  "eg09": {
+    "kind": "context",
+    "title": "UNESCO / Ancient Thebes with its Necropolis",
+    "url": "https://whc.unesco.org/en/list/87",
+    "reported": "現ルクソールのナイル東岸にルクソール神殿とカルナック、西岸に古代テーベの遺跡群があること（2026-12-27閲覧）。",
+    "adapted": "二人の散歩の道、演劇と劇場、渡船での出会い、台詞・時刻は創作。遺跡の利用案内ではない。",
+    "related": [
+      "eg05",
+      "eg07",
+      "eg08"
+    ]
+  },
+  "eg10": {
+    "kind": "context",
+    "title": "CultureShock! Egypt (4th edition), p.217 (PDF, Egypt architecture archive)",
+    "url": "https://www.egyptarch.gov.eg/sites/default/files/pdf/Books/Culture%20Shock_Egypt.pdf#page=217",
+    "reported": "エジプトで朝の食事に豆料理フールとパンを用いる例（資料の記載時点）。",
+    "adapted": "大学生の弁当、母のレモンの味付け、列車内の会話・旅程と劇団の出来事は創作。料理名の記載以外に現代の食生活を一般化しない。",
+    "related": [
+      "eg03",
+      "eg04"
+    ]
   }
 }

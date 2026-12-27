@@ -25,7 +25,10 @@ manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"]
 expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
-assert len(expanded_ids) == len(set(expanded_ids)) == 41
+final_arc_ids = [e["id"] for e in episodes if e["countryId"] in {"au","tw","uz","neva","oman","fr","es"}]
+assert len(final_arc_ids) == 42
+expanded_ids += final_arc_ids
+assert len(expanded_ids) == len(set(expanded_ids)) == 83
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
 assert len(latest_studies) == 29

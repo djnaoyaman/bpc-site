@@ -25,6 +25,7 @@ for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.txt')).sort()){
   if(!l.trim())continue;
   if(l.startsWith('@')){
    const [id,title,source]=l.slice(1).split('|');
+   if(l.split('|').length>3||!id||!title||id.trim()!==id||title.trim()!==title)throw Error(f+': malformed heading '+l);
    row={id,title,status:'script',source:source||null,scenes:[]};add(row);scene=null;
   }else if(l.startsWith('>')){
    const fields=l.slice(1).split('|');
@@ -44,6 +45,7 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
 }
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
+const reviewedPanels=new Map();
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
@@ -107,6 +109,12 @@ const clean=targets.map(e=>{
    if(kind==='manga'){
     if(!a.review||a.format!=='panels')throw Error('Missing reviewed panel mapping '+e.id);
     art={format:'panels',scenes:panelMapping(a.scenes,a.assets,true)};
+    // Do not allow a copied panel with a new path to slip past the visual review.
+    for(const panel of a.assets){
+     const prior=reviewedPanels.get(panel.sha256);
+     if(prior)throw Error('Repeated panel '+prior+' / '+panel.path);
+     reviewedPanels.set(panel.sha256,panel.path);
+    }
     const qa=a.artDirection;
     if(!qa||qa.revision!==ART_DIRECTION||qa.version!==a.version||!['pass','recheck'].includes(qa.status)||!qa.checkedAt||!qa.notes?.trim()||!Array.isArray(qa.references)||!qa.references.length||
       !Array.isArray(qa.panelsReviewed)||JSON.stringify(qa.panelsReviewed)!==JSON.stringify(a.assets.map(x=>x.panel)))throw Error('Missing art direction review '+e.id);
@@ -121,7 +129,7 @@ const clean=targets.map(e=>{
     if(a.assets.length!==expected.length||new Set(a.assets.map(x=>x.path)).size!==expected.length)throw Error('Recording coverage '+e.id);
     const lines=a.assets.map((x,i)=>{
      const l=expected[i];
-     if(!/\.(mp3|wav|ogg|m4a)$/.test(x.path)||x.lineId!==l.lineId||x.sceneId!==l.sceneId||x.speaker!==l.speaker||x.en!==l.en||!Number.isFinite(x.seconds)||x.seconds<0.2)throw Error('Recording line mismatch '+e.id+' '+l.lineId);
+     if(!/\.(mp3|wav|ogg|m4a)$/.test(x.path)||x.lineId!==l.lineId||x.sceneId!==l.sceneId||x.speaker!==l.speaker||x.en!==l.en||x.ja!==l.ja||!Number.isFinite(x.seconds)||x.seconds<0.2)throw Error('Recording line mismatch '+e.id+' '+l.lineId);
      return {lineId:l.lineId,sceneId:l.sceneId,path:x.path.slice('rewrite/'.length),seconds:x.seconds};
     });
     recording={format:'lines',lines};

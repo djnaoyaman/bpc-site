@@ -1,0 +1,155 @@
+"""Check local timing proofs without FFmpeg or network access.
+
+Usage: python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof [...]
+"""
+
+import argparse
+from array import array
+from hashlib import sha256
+from io import BytesIO
+import json
+import math
+from pathlib import Path
+import sys
+import wave
+
+
+SAMPLE_RATE = 24_000
+VOICES = {"rms", "slt", "awb", "kal16"}
+DATA = Path(__file__).resolve().parents[1] / "rewrite" / "data.mjs"
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def load_scripts():
+    _, marker, payload = DATA.read_text(encoding="utf-8").partition("export default ")
+    require(marker, f"Missing export in {DATA}")
+    episodes = json.loads(payload.strip().removesuffix(";"))["episodes"]
+    scripts = {episode["id"]: episode for episode in episodes}
+    require(len(scripts) == len(episodes), f"Duplicate episode ID in {DATA}")
+    return scripts
+
+
+def check_pcm(path, row, start):
+    wav = path.read_bytes()
+    require(sha256(wav).hexdigest() == row["sha256"], f"{path}: WAV hash mismatch")
+    with wave.open(BytesIO(wav), "rb") as source:
+        require(
+            (source.getnchannels(), source.getsampwidth(), source.getframerate())
+            == (1, 2, SAMPLE_RATE),
+            f"{path}: expected mono PCM16 at {SAMPLE_RATE} Hz",
+        )
+        frames = source.getnframes()
+        pcm = source.readframes(frames)
+    require(len(pcm) == frames * 2, f"{path}: truncated PCM data")
+
+    samples = array("h")
+    samples.frombytes(pcm)
+    if sys.byteorder == "big":
+        samples.byteswap()
+    peak = max(map(abs, samples), default=0)
+    require(
+        type(row["peak"]) is int and row["peak"] == peak and peak > 0,
+        f"{path}: silent or inconsistent PCM peak",
+    )
+    require(row["checkLevel"] is (peak >= 32767), f"{path}: incorrect level flag")
+    end = start + frames
+    require(
+        all(type(row[key]) is int for key in ("startSample", "endSample"))
+        and row["startSample"] == start and row["endSample"] == end,
+        f"{path}: inconsistent sample timeline",
+    )
+    seconds = row["seconds"]
+    require(
+        type(seconds) in (float, int) and math.isfinite(seconds)
+        and seconds >= 0.2 and abs(seconds * SAMPLE_RATE - frames) <= 1,
+        f"{path}: duration does not match PCM",
+    )
+    return end
+
+
+def check_episode(folder, proof, script, voices):
+    episode_id = script["id"]
+    manuscript = {field: script[field] for field in ("id", "title", "scenes")}
+    encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    digest = sha256(encoded).hexdigest()
+    require(
+        script["status"] == "script" and proof["scriptSha256"] == script["scriptSha256"] == digest,
+        f"{episode_id}: script or manuscript hash mismatch",
+    )
+    require(proof["sampleRate"] == SAMPLE_RATE, f"{episode_id}: incorrect report sample rate")
+    lines = [
+        (scene_number, line)
+        for scene_number, scene in enumerate(script["scenes"], 1)
+        for line in scene["lines"]
+    ]
+    rows = proof["lines"]
+    require(len(rows) == len(lines) > 0, f"{episode_id}: dialogue count mismatch")
+    end = 0
+    level_flags = []
+    for index, ((scene_number, line), row) in enumerate(zip(lines, rows), 1):
+        line_id = f"{episode_id}-l{index:02d}"
+        file_name = f"{line_id}.wav"
+        require(
+            (row["lineId"], row["sceneId"], row["file"])
+            == (line_id, f"{episode_id}-s{scene_number:02d}", file_name),
+            f"{line_id}: dialogue ID, scene ID or WAV filename mismatch",
+        )
+        require(
+            all(row[field] == line[field] for field in ("speaker", "en", "ja")),
+            f"{line_id}: speaker or dialogue text mismatch",
+        )
+        speaker = line["speaker"].removesuffix("（メッセージ）")
+        voice = row["voice"]
+        require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")
+        require(
+            voices.setdefault(speaker, voice) == voice,
+            f"{line_id}: inconsistent placeholder voice for {speaker}",
+        )
+        end = check_pcm(folder / file_name, row, end)
+        if row["checkLevel"]:
+            level_flags.append(line_id)
+    require(
+        type(proof["totalSamples"]) is int and proof["totalSamples"] == end,
+        f"{episode_id}: total sample count mismatch",
+    )
+    return {"id": episode_id, "lines": len(rows), "totalSamples": end, "checkLevel": level_flags}
+
+
+def check_folders(folders):
+    scripts = load_scripts()
+    seen = set()
+    voices = {}
+    results = []
+    for folder in folders:
+        report = json.loads((folder / "report.json").read_text(encoding="utf-8"))
+        require(
+            report["schema"] == 1 and report["verified"] is False,
+            f"{folder}: expected an unverified timing proof with schema 1",
+        )
+        require(report["episodes"], f"{folder}: report has no episodes")
+        for proof in report["episodes"]:
+            episode_id = proof["id"]
+            require(episode_id in scripts, f"{folder}: unknown episode {episode_id!r}")
+            require(episode_id not in seen, f"{folder}: duplicate episode {episode_id}")
+            seen.add(episode_id)
+            results.append(check_episode(folder / episode_id, proof, scripts[episode_id], voices))
+    return {"verified": False, "sampleRate": SAMPLE_RATE, "episodes": results}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("folders", type=Path, nargs="+")
+    args = parser.parse_args()
+    try:
+        result = check_folders(args.folders)
+    except (EOFError, KeyError, OSError, TypeError, ValueError, wave.Error) as error:
+        parser.exit(1, f"Audio proof check failed: {error}\n")
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

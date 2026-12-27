@@ -7265,6 +7265,190 @@
         }
       },
       "published": false
+    },
+    "kh-08": {
+      "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d",
+      "manga": {
+        "version": "kh-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T02:05:41+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "KH07の雨を路面の反射に、白壁の中庭を朝の木漏れ日に移した。チェンダの生成りの房と右手、レンの肩紐、地図の向きと手帳にしまう動作を順に照合。笑いの寄りから無人の道の引きへ転じ、席を作る二人の距離で返す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-01.webp",
+            "sha256": "6b41056694f8df1e2ef6ecbd5b63c081d31052237887636ca9de2677806c955d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-02.webp",
+            "sha256": "defe8b23fa763fd084b19c8e65bd2de2cd7c38d36366651b0841360dcfb50633",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-03.webp",
+            "sha256": "cfd6f1710e5f53b3a64e4157da4344dcc86de5f9832778f902ea24c579f4aa91",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-04.webp",
+            "sha256": "8cfe6b8fed383105a029d7dc3a8b3fedac9ef0c3d984be6cf4a91450e3e8c036",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-05.webp",
+            "sha256": "41181fce0e32cf8cb99c860293f7a4601e59f861935705719bf5a47d1613413f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-06.webp",
+            "sha256": "9244f8b1cad69655f352b23093c052403aff567433d388dc2bed04cacb9f4118",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-07.webp",
+            "sha256": "89f88d00c3301b90bb03cf78975594ecb5444519f420cfe48f507c329dcfe8a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-08-manga-v1/panel-08.webp",
+            "sha256": "46a1ddd83cc43ed2c0c38c2e393658211b180759e232b08becff7d9dd19271f6",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "雨上がりの朝。食堂の丸卓でチェンダがパンを割る。向かいのレンの足元には茶色のザック。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "出発の支度をしたチェンダが小さな鞄を開け直す。中に折り畳んだ紙が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "宿の前でチェンダが湯気の立つカップをレンに手渡す。もう一つは自分の胸元にある。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "銀色の車の横で二人の手が一枚の地図の両端を持つ。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "開いた車窓から地図を指さし、チェンダが目をつぶって大笑いする。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "車が消えた通り。縁石に座って手帳に書き込むレンから長い影が伸びる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "雨に濡れた中庭の白壁の前で、黄色のスカーフを巻いたレイとレンが木の椅子を並べる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "鎧戸のすきまから光が差す宿のベッド。レンが折った地図を茶色の手帳にはさむ。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T02:05:41+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "KH07の雨を路面の反射に、白壁の中庭を朝の木漏れ日に移した。チェンダの生成りの房と右手、レンの肩紐、地図の向きと手帳にしまう動作を順に照合。笑いの寄りから無人の道の引きへ転じ、席を作る二人の距離で返す。",
+          "references": [
+            "kh-07-manga-v1/panel-04",
+            "kh-06-manga-v1/panel-06",
+            "kh-07-manga-v1/panel-06"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "朝の明部を窓外に置き、袖の濃紺と割れたパンの明暗で視線を卓へ導く。ザックはまだ床。"
+            },
+            {
+              "panel": 2,
+              "notes": "肩越しに見る鞄。紙が少しのぞく。食卓の器の柄とチェンダの左肩の房を追う。"
+            },
+            {
+              "panel": 3,
+              "notes": "二つのカップと手の接点、肩に掛けたザックの縁を確認。湯気を戸口の影で見せた。"
+            },
+            {
+              "panel": 4,
+              "notes": "乗る前の受け渡し。紙を間に手が離れる直前。後ろの窓枠と灰色の車体を次につなぐ。"
+            },
+            {
+              "panel": 5,
+              "notes": "窓から指を出して笑う瞬間。カメラには地図の道の側が見える。裏の丼と麺の数は本文で伝える。"
+            },
+            {
+              "panel": 6,
+              "notes": "人物を画面左下まで引き、道の奥行きと伸びた影で車の消えた時間を取る。手帳を膝に置く。"
+            },
+            {
+              "panel": 7,
+              "notes": "二人が別々の椅子を動かす。レイの短い髪と首元の黄、椅子の列が白壁へ向かう遠近を確認。"
+            },
+            {
+              "panel": 8,
+              "notes": "ザックを下ろして紙を手帳へ。鎧戸の影を寝具と壁に落とし、路面の光を室内までつなぐ。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

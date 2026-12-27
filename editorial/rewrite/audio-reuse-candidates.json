@@ -2,7 +2,7 @@
   "schema": 1,
   "reviewedAt": "2026-12-27",
   "baseCommit": "18c8d6e170785945f6536f4667b16d735e319ef1",
-  "note": "既刊と新脚本で話者・英語原文が完全一致する候補だけ。7素材の固定版を読み取り、Git blob SHA及びMP3デコード情報を確認。音声の発音・声質・演技・文脈は聴取検品前で、既刊素材の上書きや改稿完成判定には使用しない。 R19でke-02の改稿後、同じ話者・英語原文の一箇所に照合し直した。素材の採用・聴取合格とはしない。 R21では改稿したau-02・tw-03・tw-05も話者・原文・和訳の唯一一致を再照合。収録合格にしない。 ネヴァ・オマーン・最終章の再改稿についても同じ照合を実施。 R26でセネガル、ケニア、南部アフリカの再改稿に伴い、該当候補を話者・日英同文の唯一一致で再照合。聴取未検品、採用未確定。",
+  "note": "既刊と新脚本で話者・英語原文が完全一致する候補だけ。7素材の固定版を読み取り、Git blob SHA及びMP3デコード情報を確認。音声の発音・声質・演技・文脈は聴取検品前で、既刊素材の上書きや改稿完成判定には使用しない。 R19でke-02の改稿後、同じ話者・英語原文の一箇所に照合し直した。素材の採用・聴取合格とはしない。 R21では改稿したau-02・tw-03・tw-05も話者・原文・和訳の唯一一致を再照合。収録合格にしない。 ネヴァ・オマーン・最終章の再改稿についても同じ照合を実施。 R26でセネガル、ケニア、南部アフリカの再改稿に伴い、該当候補を話者・日英同文の唯一一致で再照合。聴取未検品、採用未確定。 R29で8候補の話者・英語・和訳を各話で一意に照合し位置を更新。既刊音声の採用は保留。",
   "candidates": [
     {
       "episode": "ke-02",
@@ -21,7 +21,7 @@
     },
     {
       "episode": "au-02",
-      "scriptSha256": "9aed066dca323812782a76bd1601d036080a2d78bf6f71f4eecd0febd7c982d0",
+      "scriptSha256": "bc4096bebd85deafb5e8917c469b8b6f306596bee3f9634b6ed8a876ae9e7ee7",
       "scene": 2,
       "line": 1,
       "speaker": "二針",
@@ -36,7 +36,7 @@
     },
     {
       "episode": "tw-03",
-      "scriptSha256": "07e658c4a306d30902a09fede5d4a6c04e8dc9d2393267a1187ea6f4372bac78",
+      "scriptSha256": "98370f0789e4ed425fb03ca7222ba47268ab2cfd849777c370ddb4a8d2b927dc",
       "scene": 1,
       "line": 1,
       "speaker": "表紙屋",
@@ -51,8 +51,8 @@
     },
     {
       "episode": "tw-05",
-      "scriptSha256": "f586cd258dc2ebdaeaf3f8b536ecc735ef599796dadb673823b63c5198e5c64c",
-      "scene": 2,
+      "scriptSha256": "8247d3d3db4e8202da2cd3c173fa320d8810951a5e3dc02e79077ada0d5da111",
+      "scene": 4,
       "line": 1,
       "speaker": "レン",
       "en": "Is that where they unloaded the goods?",
@@ -66,7 +66,7 @@
     },
     {
       "episode": "neva-01",
-      "scriptSha256": "336be27dc8b8746d4bcc4e97557cccf2c9d7fa9a7f24e2e6e6b9d70e94756f06",
+      "scriptSha256": "3ffd26f65465e72d7fc985dab2374e37602a397ba53c72d0fc7fef55ab5aaa14",
       "scene": 3,
       "line": 1,
       "speaker": "レン",
@@ -81,7 +81,7 @@
     },
     {
       "episode": "neva-06",
-      "scriptSha256": "006a104f7c19c0b17a095cfe1f925c326711683904042c36a9626c17c3038629",
+      "scriptSha256": "dbd19f09ceaada4fa8ba77535814d433ad576fe50c213b67caf8a49e24e79fa8",
       "scene": 1,
       "line": 1,
       "speaker": "レン",
@@ -93,7 +93,7 @@
     },
     {
       "episode": "fr-01",
-      "scriptSha256": "756bce6c46ac6de3346a92dde9b8262bad8eae34e7fafcc8a06cad2cd652320e",
+      "scriptSha256": "2375ca35c22ae276d1823fb878c4245a31204060e2e3fce3e21b0bc72f660848",
       "scene": 4,
       "line": 1,
       "speaker": "レン",
@@ -108,7 +108,7 @@
     },
     {
       "episode": "es-01",
-      "scriptSha256": "cb7515840971308122019b27581c5e6ce725a92dcba375b8a096e4f3409a00ee",
+      "scriptSha256": "7f379600e7bd272d839b0820d5516290c6dd798714979839b4654710c6a62eca",
       "scene": 2,
       "line": 1,
       "speaker": "レン",

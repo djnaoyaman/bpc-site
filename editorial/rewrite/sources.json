@@ -647,7 +647,10 @@
     "url": "https://whc.unesco.org/en/list/603/",
     "reported": "歴史地区、レギスタン等の建造物、文化交流の背景。",
     "adapted": "市内散策、ナヴォと工房、紹介状、六つの穴の紙は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "uz06"
+    ]
   },
   "uz02": {
     "title": "Uzbekistan Travel, Konigil village and Meros paper Mill",
@@ -660,7 +663,10 @@
     "title": "David’s Been Here, Uzbekistan’s Ultimate Street Food – Rice Plov + Paper & Silk Workshop Tour（2019年）",
     "url": "https://www.youtube.com/watch?v=UWBSyBEEsYU",
     "reported": "サマルカンドで現地の製紙工房と絹の工場を訪ね、食事をした旅行者本人の映像説明。",
-    "adapted": "市場の店の会話、無地屋の額、材料・展示の条件は創作であり、動画内容を再現したものではない。"
+    "adapted": "市場の店の会話、無地屋の額、材料・展示の条件は創作であり、動画内容を再現したものではない。",
+    "related": [
+      "uz06"
+    ]
   },
   "uz04": {
     "title": "Meros, Meros Paper Mill, Konigil",
@@ -1231,7 +1237,7 @@
   },
   "uz05": {
     "title": "UNESCO / Palov culture and tradition (2016)",
-    "url": "https://ich.unesco.org/en/RL/palov-culture-and-tradition-01166",
+    "url": "https://ich.unesco.org/en/RL/palovculture-and-tradition-01166",
     "reported": "米・肉・香辛料・野菜などで作られるパロフを普段の食事やもてなし・行事で分け合う文化を記録。2016年代表一覧表記載。",
     "adapted": "宿の三人の食事、店、旅程と会話は創作。",
     "related": [
@@ -1568,5 +1574,12 @@
       "nz03",
       "nz02"
     ]
+  },
+  "uz06": {
+    "title": "Uzbekistan Travel, Samarkand region tour programme",
+    "url": "https://uzbekistan.travel/en/o/samarkand-region-3-day-tour-program-domestic-pilgrimage-tourism/",
+    "reported": "サマルカンドのシヨブ市場の名称と所在を確認。",
+    "adapted": "市場での道案内、ナンの買い物と果物の量り売りのやり取りは創作。実際のツアー行程や時間は使用しない。",
+    "kind": "context"
   }
 }

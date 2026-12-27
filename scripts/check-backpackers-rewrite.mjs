@@ -289,3 +289,28 @@ for(const [id,markers] of [
 ])assert.ok(markers.every(k=>get(id).includes(k)),'R28 scene/continuity '+id);
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));
+
+// R29. Trace the last seven arcs to the first breakfast and the key left behind.
+const homecoming = data.episodes.filter(e=>['au','tw','uz','neva','oman','fr','es'].includes(e.countryId));
+assert.equal(homecoming.length,42);
+assert.deepEqual(homecoming.map(e=>e.number),Array.from({length:42},(_,i)=>291+i));
+const normalizedLine=s=>s.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim();
+const counts=new Map();
+for(const e of scripts)for(const {en} of e.scenes.flatMap(s=>s.lines)){
+ const key=normalizedLine(en);counts.set(key,(counts.get(key)||0)+1);
+}
+for(const e of homecoming){
+ const dialogue=e.scenes.flatMap(s=>s.lines);
+ assert.ok(e.scenes.length>=7&&dialogue.length>=13&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R29 coverage '+e.id);
+ assert.ok(continuity.includes('|'+e.id+'|'),'Missing R29 note '+e.id);
+ for(const l of dialogue)assert.equal(counts.get(normalizedLine(l.en)),1,'Repeated English dialogue '+e.id+' '+l.en);
+}
+for(const [id,words] of [
+ ['sg-01',['ハル','仕事の鍵','マヤ']],['sg-12',['夕食','旅先だから']],
+ ['au-04',['17時30分','18時','歯ブラシ']],['au-08',['洗濯ばさみ','白紙の札']],
+ ['tw-05',['ネル','川側']],['tw-08',['丸印','リナ','遠回り']],
+ ['uz-04',['プロフ','翌朝']],['uz-05',['二本','耳','謝礼']],['uz-08',['ヴェーラ','封筒','遠回り']],
+ ['neva-06',['三十秒','寝袋','ミハイル']],['neva-08',['宮殿橋','サルマ']],
+ ['oman-07',['旅費','リナ']],['oman-08',['下書き','木札','ドール']],
+ ['fr-01',['椅子','チェンダ','橋']],['es-01',['サルマ','仕事の鍵','木札','ナヴォへ返送','夕飯','旅先だから']]
+])assert.ok(words.every(word=>get(id).includes(word)),'R29 handoff '+id);

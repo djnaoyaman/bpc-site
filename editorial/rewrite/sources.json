@@ -273,7 +273,10 @@
     "url": "https://www.cathedrale-chartres.org/au-cours-des-siecles/",
     "reported": "西正面の十二世紀の三つの窓、青い聖母の三パネルは南周歩廊の窓に組み込まれたと公式解説に記載。",
     "adapted": "書店・マルゴとレンの鑑賞体験・会話は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "we06"
+    ]
   },
   "we03": {
     "title": "Sheryl / Rolling Bear Travels, A travel diary: Alfama, Lisbon (2023-04-16)",
@@ -281,7 +284,8 @@
     "reported": "アルファマの宿を出ると近くを路面電車が通り、階段や店・食事を楽しんだ本人の記録。",
     "adapted": "旅程・レンとマルゴの待ち合わせ、食事、会話は創作。特定の店の案内ではない。",
     "related": [
-      "we05"
+      "we05",
+      "we08"
     ]
   },
   "we04": {
@@ -309,7 +313,8 @@
     "adapted": "写真の手掛かりの別の映画館跡、原本、調査、額縁師はすべて創作。実在の財団・映画館を事件と結びつけない。",
     "kind": "context",
     "related": [
-      "ee07"
+      "ee07",
+      "ee09"
     ]
   },
   "ee03": {
@@ -326,7 +331,10 @@
     "url": "https://skopje.gov.mk/en_us/skopje/kulturni-ustanovi/",
     "reported": "市立博物館は1970年から旧鉄道駅舎の一部を利用。",
     "adapted": "家族写真の撮影場所とは別の建物。架空の写真との比較は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "ee09"
+    ]
   },
   "us01": {
     "title": "VWMusic, Digging In Paradise: Moodies Records (2021-01-03)",
@@ -344,7 +352,8 @@
     "adapted": "ソル、ダニ、レイラ、カウント、小会場・架空の盤と演奏は創作。実在の曲やメロディーの再製作を意図しない。",
     "kind": "context",
     "related": [
-      "us04"
+      "us04",
+      "us05"
     ]
   },
   "sn01": {
@@ -1101,7 +1110,10 @@
     "url": "https://www.visitlisboa.com/en/places/no-28-tram",
     "reported": "観光公式案内の黄色い路面電車、坂、アズレージョをまとった建物と旧市街。",
     "adapted": "登場人物の移動・待ち合わせは創作。運行時刻や現行の経路案内は提供しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "we08"
+    ]
   },
   "ee06": {
     "title": "European Solidarity Centre, Permanent Exhibition",
@@ -1136,7 +1148,10 @@
     "url": "https://sla.culture.lacity.gov/portfolio_page/leimert-park",
     "reported": "ライマートパークの黒人文化、芸術、住民の広場・音楽・店の営み。",
     "adapted": "夜会、カウント、ダニ、演奏・撮影問題は架空。実在の施設や出演者と結びつけない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "us05"
+    ]
   },
   "sn04": {
     "title": "Sénégal, Secrétariat d’État à la Culture, Grand Théâtre national Doudou Ndiaye Coumba Rose",
@@ -1409,5 +1424,40 @@
       "bo03",
       "bo05"
     ]
+  },
+  "we06": {
+    "title": "Chartres en lumières, Gloriette quay and wash house",
+    "url": "https://www.chartresenlumieres.com/en/illuminated-locations/gloriette-quay-and-wash-house",
+    "reported": "ウール川沿いの下町に洗濯場が残り、皮革職人など川辺の仕事の歴史が説明される。",
+    "adapted": "二人が歩く経路・住民・パン屋・家族の話は創作。照明イベントの日時は物語に使わない。",
+    "kind": "context"
+  },
+  "we07": {
+    "title": "esmadrid, ナイトライフ：ラス・レトラス地区",
+    "url": "https://www.esmadrid.com/ja/bungei-chiku-de-tanoshimu-madrid-no-naitoraifu",
+    "reported": "ウエルタス通りの石畳の文字、サンタ・アナ広場周辺の地区の解説。",
+    "adapted": "見出し屋の事務所・契約・記事は創作。実店舗と関係はない。",
+    "kind": "context"
+  },
+  "we08": {
+    "title": "Visit Lisboa, Alfama",
+    "url": "https://www.visitlisboa.com/en/places/alfama",
+    "reported": "アルファマの坂、石畳の細い道、電車のレールと植木鉢のある路地。",
+    "adapted": "レン・マルゴの休憩・買い物・住民の動作は創作。",
+    "kind": "context"
+  },
+  "ee09": {
+    "title": "Kosovo Cultural Heritage Database, Ura e Gurit (Stone Bridge)",
+    "url": "https://dtk.rks-gov.net/Objekti?culture=en-US&heritageId=1550",
+    "reported": "プリズレン旧市街のルンバルド川に架かる石橋、広場と川の反対側をつなぐ歩行者橋。",
+    "adapted": "写真の調査・家族の訪問・食堂・額縁師は創作。実在の橋と事件を関連づけない。",
+    "kind": "context"
+  },
+  "us05": {
+    "title": "LA Metro Art, K Line! Fest at Leimert Park Plaza",
+    "url": "https://art.metro.net/event/k-line-grand-opening/",
+    "reported": "ライマートパーク広場は43rd PlaceとDegnan Boulevardの近く。2022年K Line開業イベントの開催地。",
+    "adapted": "広場を歩く人物・架空の夜会と会場、音源・撮影ルールは創作。イベント日時や出演者は用いない。",
+    "kind": "context"
   }
 }

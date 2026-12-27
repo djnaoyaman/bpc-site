@@ -222,5 +222,12 @@ for(const e of data.episodes.filter(e=>['mx','pe','bo'].includes(e.countryId))){
  for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R24 probable narrative inside dialogue '+e.id+' '+l.speaker);
 }
 for(const [id,markers] of [['mx-05',['青灰色','黄褐色','鍵の輪','パンツ']],['mx-08',['保存','補修']],['mx-11',['荷','ドリフト','イネス']],['pe-03',['市場','リナ','カストディアン']],['pe-11',['黒い画面','エレナ','音']],['bo-04',['黄土色','赤茶','ベスト']],['bo-09',['席番号','旅券']],['bo-12',['ハル','陶片','時計','リナ']]])assert.ok(markers.every(k=>get(id).includes(k)),'R24 clue/continuity '+id);
+// R25: West Europe, East Europe and USA: living travel, provenance and explicit consent.
+for(const e of data.episodes.filter(e=>['we','ee','us'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=7&&e.scenes.flatMap(s=>s.lines).length>=12&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R25 read-through regression '+e.id);
+ assert.ok(continuity.includes('|'+e.id+'|'),'Missing R25 continuity ledger '+e.id);
+ for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R25 probable narrative inside dialogue '+e.id+' '+l.speaker);
+}
+for(const [id,markers] of [['we-06',['星','写真','確認','原稿料']],['we-08',['砂色','藍','定規','写真']],['we-10',['印刷','見積もり','部数']],['ee-05',['鼠色','藤色','半券']],['ee-09',['星','注文','改修']],['ee-11',['プリント','展示','旧駅舎']],['us-05',['本人','返事','アップロード']],['us-06',['藍','淡黄','タイマー','録音','許可']],['us-10',['三十秒','ダニ','交代']],['us-12',['セネガル','音を外へ配らない','予定']]])assert.ok(markers.every(k=>get(id).includes(k)),'R25 consent/clue/continuity '+id);
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

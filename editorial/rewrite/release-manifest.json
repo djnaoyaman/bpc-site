@@ -2814,66 +2814,66 @@
     "sg-10": {
       "scriptSha256": "bfc0f24ed2206fe20698ed6b4d93f8d4c1f3daaf8970f98fc3e6ae0cbeaf9511",
       "manga": {
-        "version": "sg-10-manga-v1",
+        "version": "sg-10-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T11:02:00+09:00",
-        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-        "review": "独立した新規8コマ。レン・リナ・ファリドの既刊および改稿第7–9話の顔・髪・服とザックの茶色、暗色の補修布を比較。配送仲間、書類、電話、コーヒー、夕食の約束、宿の鏡と夜渡りの支度を脚本順に見比べた。第8コマでは夜の宿に余計な人物がいる候補は採らず、ひとりで鏡の前にいる候補を選択。音声と最終完成検品は未了。",
+        "checkedAt": "2026-12-27T22:04:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "旧8コマを通読比較。1–4は同じバイト列を新パスに保全しR16の顔・服・光・小物を再検品。5–7はファリドを除き、同じ外の席・柄のあるカップ・左腕時計と二人の距離を維持。7の初候補は室内とカップの違いから不採用。同話の終幕は私室と鏡、夜渡りの装束を再制作。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-01.webp",
             "sha256": "d62ec20bfd2bba572fb7c1a729d25037af06e3af21d2ec9c747ed960b00b18b8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-02.webp",
             "sha256": "3ada1b924a0d19487044610dd22b92be95d240bf95e4920541af20d9eb19fba4",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-03.webp",
             "sha256": "9a05b6593a1303784025fa7ec91a11d5328cd40e48dcf7ad48aef1d882daa849",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-04.webp",
             "sha256": "297ae3aa24a6b60eb4db534c7f174203a6c641fa41ad6b2f3508ee6bed30a08f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-05.webp",
-            "sha256": "7f044226b2305ffc547a32bb43d8a1a2f1c8976076ea8a541a841678c03d367e",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-05.webp",
+            "sha256": "b03399c7ba898f9851860941e27c37e6b2c164672dfcc0f8dac19d3aea29d152",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-06.webp",
-            "sha256": "9efda73816658009b5b0565861b6240e7acabbb812ddcf4aca56a17ad7a974c4",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-06.webp",
+            "sha256": "3285e4ba7ccfd98f31e75fd46eb56bae33db4df59401eef322b5de8d5df0741a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-07.webp",
-            "sha256": "b5bcb34b33a0a3351cad67518e1cc79cb1dcaf83fd2b1c84498d932d5953bd32",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-07.webp",
+            "sha256": "9bdaabcffca5d54124a6211746cf7efcff8b81ea8337ed3fa6fb82aceee34fe5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-10-manga-v1/panel-08.webp",
-            "sha256": "310df966b4ae2d739e4b97c75b869e23d69d079f3d073d8c2a10ba824edda526",
+            "path": "rewrite/versions/sg-10-manga-v2/panel-08.webp",
+            "sha256": "76d3d19ecbda06d7f73ff2bc143b7408ff56476f07ddba6d7a1cb37236d0d270",
             "width": 1536,
             "height": 1024
           }
@@ -2882,49 +2882,49 @@
           [
             {
               "panel": 1,
-              "alt": "レン、リナ、ファリドと配送の仲間が、宿近くのカフェのテーブルを囲む。"
+              "alt": "ファリドと配送仲間が報酬記録を見せ合う。"
             },
             {
               "panel": 2,
-              "alt": "ファリドが仕事の記録をテーブル上に広げる。"
+              "alt": "三人で名義と記録を確認する。"
             },
             {
               "panel": 3,
-              "alt": "リナが日付についてファリドに確認する。"
+              "alt": "ファリドが紙の記録を説明する。"
             }
           ],
           [
             {
               "panel": 4,
-              "alt": "ファリドは店の外で配送所の職員に電話をする。"
+              "alt": "ファリドが配送所に電話する。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "相談を終え、リナがコーヒーを運ぶ。"
+              "alt": "コーヒーを持ってリナがレンの席に戻る。"
             },
             {
               "panel": 6,
-              "alt": "レンがリナに二人で夕食を食べたいと伝える。"
+              "alt": "レンがリナを夕食へ誘う。"
             },
             {
               "panel": 7,
-              "alt": "コーヒーを前に、レンとリナは笑顔で見つめ合う。"
+              "alt": "二人が向き合い、リナが誘いを受ける。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "夜の宿、一人で鏡の前に座ったレンが夜渡りの装いを寝台に広げる。"
+              "alt": "鏡の前で夜渡りの衣装と手袋を取り出すレン。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-10-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-10-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T22:04:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -2935,15 +2935,189 @@
             7,
             8
           ],
-          "notes": "昼の同じ喫茶店の光、正面の会話が多い。夜渡りへ切り替わる場面は黒の面と服の固有性をより強くする。",
+          "notes": "旧8コマを通読比較。1–4は同じバイト列を新パスに保全しR16の顔・服・光・小物を再検品。5–7はファリドを除き、同じ外の席・柄のあるカップ・左腕時計と二人の距離を維持。7の初候補は室内とカップの違いから不採用。同話の終幕は私室と鏡、夜渡りの装束を再制作。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "原稿sg-10",
+            "R16・SG07–09の人物と輪郭",
+            "旧sg-10-manga-v1の全8コマ"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "配送仲間の記録と五人。"
+            },
+            {
+              "panel": 2,
+              "notes": "ファリドの砂色と口髭、レンとリナ。"
+            },
+            {
+              "panel": 3,
+              "notes": "実際の記録、同じテーブル。"
+            },
+            {
+              "panel": 4,
+              "notes": "配送所へ連絡するファリド。"
+            },
+            {
+              "panel": 5,
+              "notes": "リナがコーヒーを運ぶ、二人のみ。"
+            },
+            {
+              "panel": 6,
+              "notes": "誘う手の仕草、リナの左時計、同じ二つのカップ。"
+            },
+            {
+              "panel": 7,
+              "notes": "リナの笑顔とレンの視線、同場所。"
+            },
+            {
+              "panel": 8,
+              "notes": "暗い私室、鏡の中の顔、手袋と装い。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-10-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T11:02:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "独立した新規8コマ。レン・リナ・ファリドの既刊および改稿第7–9話の顔・髪・服とザックの茶色、暗色の補修布を比較。配送仲間、書類、電話、コーヒー、夕食の約束、宿の鏡と夜渡りの支度を脚本順に見比べた。第8コマでは夜の宿に余計な人物がいる候補は採らず、ひとりで鏡の前にいる候補を選択。音声と最終完成検品は未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-01.webp",
+              "sha256": "d62ec20bfd2bba572fb7c1a729d25037af06e3af21d2ec9c747ed960b00b18b8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-02.webp",
+              "sha256": "3ada1b924a0d19487044610dd22b92be95d240bf95e4920541af20d9eb19fba4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-03.webp",
+              "sha256": "9a05b6593a1303784025fa7ec91a11d5328cd40e48dcf7ad48aef1d882daa849",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-04.webp",
+              "sha256": "297ae3aa24a6b60eb4db534c7f174203a6c641fa41ad6b2f3508ee6bed30a08f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-05.webp",
+              "sha256": "7f044226b2305ffc547a32bb43d8a1a2f1c8976076ea8a541a841678c03d367e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-06.webp",
+              "sha256": "9efda73816658009b5b0565861b6240e7acabbb812ddcf4aca56a17ad7a974c4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-07.webp",
+              "sha256": "b5bcb34b33a0a3351cad67518e1cc79cb1dcaf83fd2b1c84498d932d5953bd32",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-10-manga-v1/panel-08.webp",
+              "sha256": "310df966b4ae2d739e4b97c75b869e23d69d079f3d073d8c2a10ba824edda526",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "レン、リナ、ファリドと配送の仲間が、宿近くのカフェのテーブルを囲む。"
+              },
+              {
+                "panel": 2,
+                "alt": "ファリドが仕事の記録をテーブル上に広げる。"
+              },
+              {
+                "panel": 3,
+                "alt": "リナが日付についてファリドに確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "ファリドは店の外で配送所の職員に電話をする。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "相談を終え、リナがコーヒーを運ぶ。"
+              },
+              {
+                "panel": 6,
+                "alt": "レンがリナに二人で夕食を食べたいと伝える。"
+              },
+              {
+                "panel": 7,
+                "alt": "コーヒーを前に、レンとリナは笑顔で見つめ合う。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "夜の宿、一人で鏡の前に座ったレンが夜渡りの装いを寝台に広げる。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-10-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "昼の同じ喫茶店の光、正面の会話が多い。夜渡りへ切り替わる場面は黒の面と服の固有性をより強くする。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-11": {
       "scriptSha256": "f26ea64814e2b0298d896051cdb3066265b193e6dcdf048c88689d20e719d19e",
@@ -5854,6 +6028,189 @@
             {
               "panel": 8,
               "notes": "私室の夜、足を休めるレン、茶ザック。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-04": {
+      "scriptSha256": "9fa303b94e17c48692359378a73f12a9e0f5bb6d75cbf50a5e2c25e4872fbc70",
+      "manga": {
+        "version": "kh-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T22:04:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R16基準の独立8コマ。KH01–03・既刊の作業場と人物、リライトの研究v2を併読。4–6の短丈墨色と張り出す肩、銀灰ひだ、額の一房、真鍮の黒鉛筆、右端のV字切り欠き、手書き原本との別紙を確認。立ち上がった後の全身を5に配置し、衣装の挙動と劇的なシルエットを見せる。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-01.webp",
+            "sha256": "4f89f556cbed52c9fa2b5c2aefddeaa701887ed2e7743d6049524c5b9b4443ea",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-02.webp",
+            "sha256": "0b349177af8bbd8dc01cdff3c13a5ff179a370d8f004e4c97c79f3906f215e88",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-03.webp",
+            "sha256": "734627190a8ce414dc5e7ff1f13f200ac066ef43ceeb952692ae8edef16b943b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-04.webp",
+            "sha256": "e9b38569c49c72bc0e5bb4d743a761826fed1a45b4b3c9159c97c868ed11bc22",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-05.webp",
+            "sha256": "94d4ec23f503243b57b4df048262b36738cd97cc6a9762cc61441915790135f1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-06.webp",
+            "sha256": "d782ac0dcfda246cff54abd4e1a69071126eea34acbb7275b42101a9dd3680cf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-07.webp",
+            "sha256": "fce6565f00ab18cecf09a05d8dc1fed76c45918532b49cb5c8d4caac2dc53698",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-04-manga-v1/panel-08.webp",
+            "sha256": "de147d425540fbc5b44044380a91b7961d6197b0a5dd4395519d1d541f92d266",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "作業場でヴァンナックの市場映画を見るレン。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レイとレン、ヴァンナックが映画の名義について相談する。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "古い撮影メモ帳を三人で見る。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "リライトが名義表と真鍮の頭の黒鉛筆を前に座る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "銀灰のひだと構築的な肩の衣装で立つリライト、作業場の四人。"
+            },
+            {
+              "panel": 6,
+              "alt": "V字の切り欠きのある別の書類と鉛筆、手書きのメモ帳。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "夕暮れの通りをチェンダとゆっくり歩くレン。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "食堂へ戻った二人を店主が迎える。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T22:04:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R16基準の独立8コマ。KH01–03・既刊の作業場と人物、リライトの研究v2を併読。4–6の短丈墨色と張り出す肩、銀灰ひだ、額の一房、真鍮の黒鉛筆、右端のV字切り欠き、手書き原本との別紙を確認。立ち上がった後の全身を5に配置し、衣装の挙動と劇的なシルエットを見せる。",
+          "references": [
+            "原稿kh-04",
+            "R16・KH01–03・SG01-v5",
+            "kh-04-costume-study-v2（研究稿）",
+            "既刊の人物・作業場の系譜。場面は創作"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "撮影機材、映画画面、ヴァンナックとレン。"
+            },
+            {
+              "panel": 2,
+              "notes": "レイのボブと琥珀の布、共同名義。"
+            },
+            {
+              "panel": 3,
+              "notes": "手書きの撮影記録、同じ机と三人。"
+            },
+            {
+              "panel": 4,
+              "notes": "夕方の来訪、リライトとヴァンナック。"
+            },
+            {
+              "panel": 5,
+              "notes": "全身の肩と銀灰のドレープ、立ち位置と四人の視線。"
+            },
+            {
+              "panel": 6,
+              "notes": "新しい紙、右端の切り欠き、旧手帳を別に描く。"
+            },
+            {
+              "panel": 7,
+              "notes": "チェンダの生成り肩掛け、レンの歩調、夕刻。"
+            },
+            {
+              "panel": 8,
+              "notes": "同じ店主と食堂、空いた椅子と夕食。"
             }
           ]
         }

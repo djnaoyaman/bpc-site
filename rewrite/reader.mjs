@@ -1,4 +1,4 @@
-import data from './data.mjs?v=86f02ebc31273a95';
+import data from './data.mjs?v=985889cd69d79a4c';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -131,7 +131,14 @@ function bindPanelViewer(){
  retry.addEventListener('click',()=>showPanel(index));
  zoom.addEventListener('click',()=>setZoom(zoom.getAttribute('aria-pressed')==='false'));
  close.addEventListener('click',()=>dialog.close());
- dialog.addEventListener('close',()=>{if(opener?.isConnected&&!dialog.open)opener.focus({preventScroll:true});});
+ // Native focus restoration runs before the queued close event. Never steal
+ // focus from a reader who has already navigated to another panel.
+ dialog.addEventListener('close',()=>{
+  if(opener?.isConnected&&!dialog.open&&
+     (document.activeElement===document.body||dialog.contains(document.activeElement))){
+   opener.focus({preventScroll:true});
+  }
+ });
  dialog.addEventListener('keydown',ev=>{
   if(ev.key==='Tab'&&!ev.altKey&&!ev.ctrlKey&&!ev.metaKey){
    const last=ev.shiftKey?close:next;

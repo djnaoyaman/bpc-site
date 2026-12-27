@@ -8,12 +8,42 @@ const dir=path.join(base,'editorial/rewrite');
 const sourceNotes=JSON.parse(fs.readFileSync(path.join(dir,'sources.json'),'utf8'));
 const releaseManifest=JSON.parse(fs.readFileSync(path.join(dir,'release-manifest.json'),'utf8'));
 const proofManifest=JSON.parse(fs.readFileSync(path.join(dir,'media-proofs.json'),'utf8'));
+if(proofManifest.schema!==1||!proofManifest.episodes||Array.isArray(proofManifest.episodes))throw Error('Invalid proof manifest');
+if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseManifest.episodes))throw Error('Invalid release manifest');
+const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
+const artByHash=new Map();
+function registerStoryArt(id,asset,panel,version){
+ const file=asset?.path;
+ if(typeof file!=='string'||!assetPath.test(file)||!file.startsWith('rewrite/versions/'+id+'-')||
+    (version!==undefined&&file.split('/')[2]!==version))throw Error('Wrong episode or version for story art '+id+' '+file);
+ if(!/^[a-f0-9]{64}$/.test(asset.sha256||''))throw Error('Invalid story art hash '+file);
+ const prior=artByHash.get(asset.sha256);
+ // Versions can carry forward the same panel, including across an updated script digest.
+ if(prior&&(prior.id!==id||prior.panel!==panel))throw Error('Repeated story art '+prior.file+' / '+file);
+ artByHash.set(asset.sha256,{id,panel,file});
+}
+function registerPanels(id,art){
+ if(!Array.isArray(art.assets)||!art.assets.length)throw Error('Missing panel assets '+id);
+ for(const [index,asset] of art.assets.entries()){
+  if(asset?.panel!==index+1)throw Error('Invalid story panel number '+id);
+  registerStoryArt(id,asset,asset.panel,art.version);
+ }
+}
+for(const [id,release] of Object.entries(releaseManifest.episodes)){
+ for(const art of release.previousManga||[])registerPanels(id,art);
+ if(release.manga)registerPanels(id,release.manga);
+}
+for(const [id,proof] of Object.entries(proofManifest.episodes)){
+ if(proof.format==='panels')registerPanels(id,proof);
+ else registerStoryArt(id,proof,'grid');
+ for(const asset of proof.archive||[])registerStoryArt(id,asset,'grid');
+}
+// The standalone checker verifies file bytes and generated output separately.
+if(process.argv[2]==='--check-panel-manifest')process.exit(0);
 const readmePath=path.join(dir,'README.md');
 const readme=fs.readFileSync(readmePath,'utf8');
 const progressLine=/^- 構成稿のみの話は[^\r\n]+/gm;
 if(readme.match(progressLine)?.length!==1)throw Error('Expected one rewrite README progress line');
-if(proofManifest.schema!==1||!proofManifest.episodes||Array.isArray(proofManifest.episodes))throw Error('Invalid proof manifest');
-if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseManifest.episodes))throw Error('Invalid release manifest');
 const ART_DIRECTION='noir-r16';
 const ART_AXES=['linework','palette','anatomy','identity','composition','continuity'];
 const rows=new Map();
@@ -45,7 +75,6 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
 }
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
-const reviewedPanels=new Map();
 const reviewedDescriptions=new Map();
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
@@ -61,7 +90,6 @@ const clean=targets.map(e=>{
   if(!a||typeof a.path!=='string'||!pattern.test(a.path)||!/^[a-f0-9]{64}$/.test(a.sha256||''))throw Error('Invalid asset path/hash '+e.id);
   if(createHash('sha256').update(fs.readFileSync(path.join(base,a.path))).digest('hex')!==a.sha256)throw Error('Asset checksum '+e.id+' '+a.path);
  };
- const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
  const panelMapping=(scenes,assets,strict)=>{
   const flat=Array.isArray(scenes)?scenes.flat():[];
   if(!flat.length||!scenes.every(s=>Array.isArray(s)&&s.length)||flat.some((p,i)=>p.panel!==i+1||typeof p.alt!=='string'||!p.alt.trim()))throw Error('Scene panels '+e.id);
@@ -110,12 +138,6 @@ const clean=targets.map(e=>{
    if(kind==='manga'){
     if(!a.review||a.format!=='panels')throw Error('Missing reviewed panel mapping '+e.id);
     art={format:'panels',scenes:panelMapping(a.scenes,a.assets,true)};
-    // Do not allow a copied panel with a new path to slip past the visual review.
-    for(const panel of a.assets){
-     const prior=reviewedPanels.get(panel.sha256);
-     if(prior)throw Error('Repeated panel '+prior+' / '+panel.path);
-     reviewedPanels.set(panel.sha256,panel.path);
-    }
     const qa=a.artDirection;
     if(!qa||qa.revision!==ART_DIRECTION||qa.version!==a.version||!['pass','recheck'].includes(qa.status)||!qa.checkedAt||!qa.notes?.trim()||!Array.isArray(qa.references)||!qa.references.length||
       !Array.isArray(qa.panelsReviewed)||JSON.stringify(qa.panelsReviewed)!==JSON.stringify(a.assets.map(x=>x.panel)))throw Error('Missing art direction review '+e.id);

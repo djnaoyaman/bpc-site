@@ -462,7 +462,7 @@
   "za04": {
     "title": "District Six Museum / Streets: Retracing District Six",
     "url": "https://www.districtsix.co.za/project/streets-retracing-district-six/",
-    "reported": "1994年の開館展示で旧通りの地図・街路標識と住民の記憶を扱った。",
+    "reported": "1994年の開館展示で旧通りの地図・街路標識75枚と住民の記憶を扱った。",
     "adapted": "展示の背景。架空人物の家族の具体的な家の位置や記憶を展示に実在するものとは扱わない。",
     "kind": "context"
   },
@@ -482,10 +482,12 @@
     "title": "nasutabi / #3.5 モロンダバのバオバブ旅行記（2025年4月2日）",
     "url": "https://note.com/liberty_living/n/n557ac595f117",
     "reported": "早朝のタクシーを手配し、緑が想像より多く、朝日に照らされたバオバブを見た本人の記録。学生時代から見たいと思っていたことにも言及。",
-    "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・兄妹・撮影企画は創作または別設定。",
+    "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・姉弟・撮影企画は創作または別設定。",
     "related": [
       "mg04",
-      "mg05"
+      "mg05",
+      "mg08",
+      "mg09"
     ]
   },
   "br01": {
@@ -497,7 +499,7 @@
   },
   "br02": {
     "title": "UNESCO, Capoeira circle",
-    "url": "https://ich.unesco.org/en/RL/capoeira-circle-00892",
+    "url": "https://ich.unesco.org/en/RL/roda-of-capoeira-00892",
     "reported": "音楽と動きを伴うカポエイラの輪、共同体での伝承。",
     "adapted": "ルシアの指導や拍取りの興行、稽古の出来事は創作。",
     "kind": "context"
@@ -1019,7 +1021,10 @@
     "url": "https://madagascar-tourisme.com/wp-content/uploads/2024/05/CATALOGUE-DES-CIRCUITS-Juin-2024.pdf#page=14",
     "reported": "西部のモロンダバとバオバブ並木を訪れる観光資料。",
     "adapted": "苗床、撮影企画、雨や車の出来事、個人の訪問時刻は創作。実際のツアーや運行条件ではない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "mg08"
+    ]
   },
   "br04": {
     "title": "IPHAN / Ofício das Baianas de Acarajé",
@@ -1527,7 +1532,8 @@
     "related": [
       "mg01",
       "mg05",
-      "mg06"
+      "mg06",
+      "mg09"
     ]
   },
   "br05": {
@@ -1580,6 +1586,20 @@
     "url": "https://uzbekistan.travel/en/o/samarkand-region-3-day-tour-program-domestic-pilgrimage-tourism/",
     "reported": "サマルカンドのシヨブ市場の名称と所在を確認。",
     "adapted": "市場での道案内、ナンの買い物と果物の量り売りのやり取りは創作。実際のツアー行程や時間は使用しない。",
+    "kind": "context"
+  },
+  "mg08": {
+    "title": "Office National du Tourisme de Madagascar / Morondava",
+    "url": "https://madagascar-tourisme.com/fr/destination/morondava/",
+    "reported": "モロンダバとバオバブ並木の地理を参照。",
+    "adapted": "苗床、撮影企画、雨や車の出来事、個人の訪問時刻は創作。実際のツアーや運行条件ではない。",
+    "kind": "context"
+  },
+  "mg09": {
+    "title": "Royal Botanic Gardens, Kew / Adansonia grandidieri",
+    "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A558630-1/general-information",
+    "reported": "マダガスカル固有のグランディディエバオバブ。作中の木一本の同定には用いていない。",
+    "adapted": "ヴォラの共同苗床は創作。保全団体の事業・栽培手法をそのまま再現したものではない。",
     "kind": "context"
   }
 }

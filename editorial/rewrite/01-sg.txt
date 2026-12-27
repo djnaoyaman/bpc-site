@@ -52,33 +52,58 @@
 >リナ|If I stop to take one, I won't get any.|撮ってたら私の分がなくなるもの。
 上段のベッドで明日のシャツを畳む。リナに教わったリトル・インディアの朝食の店。曲がる角も、列の長さも、頭に入っている。明日も来るの、とだけ聞きそびれた。下の段から、夕飯で聞いたばかりの笑い声がした。
 @sg-04|地図にない朝食の先生|sg04
-リトル・インディアの裏通りの食堂で、列の動きが分からずレンは立ち往生する。店員のプリヤが空いた場所へ呼んでくれた。
->レン|Do I order here or at the table?|ここで注文するんですか、それとも席で？
->プリヤ|Here. Then find yourself a seat.|ここよ。それから席を探してね。
-相席のバラが自分のロティ・プラタをちぎって見せる。レンはカレーの辛さを聞く。バラは日本のカレーも食べてみたいと言う。
->レン|Is it very spicy?|すごく辛いですか？
->バラ|Try a little first. You can always add more.|少し試してからにしなよ。あとで足せるから。
-食べ終えると、隣の席から旅行者が荷物を立てて去る。レンは食事をしながら話し合う人たちの声を聞いた。言葉は全部分からないが、席が空くと誰かが座ってまた食卓が始まる。バラも毎日ここに寄るわけではない。次に会うか分からないから、レンは彼に日本での食事を教えてほしいと頼まれたことを手帳に書いた。
->レン|Will you be here tomorrow morning?|明日の朝もここにいますか？
->プリヤ|I will. Now you know how to order!|いるよ。これで注文の仕方も分かったね！
-宿へ戻ると、今朝は道に迷っても困らなかったことをリナに話そうと携帯を取り出した。共用室には濃い灰色のポーチが椅子の下に落ちている。赤い持ち手がついていた。アミルに持ち主を確かめてから電話をかけた。
->アミル|Can you check with her? I'll keep it at the desk until she gets back.|本人に聞いてくれる？戻ってくるまで受付で預かっておくよ。
->レン|Thanks. I'll call her now.|ありがとう。今、連絡する。
-つい彼女を探しに走り出したくなったが、どこにいるかは本人に尋ねる方が早い。夜渡りとしての癖が、道を覚える旅にも持ち込まれていた。
+曲がり角はリナの言うとおりだった。列の長さも。リトル・インディアの食堂でレンがようやく先頭に立つと、後ろの人がひょいと横から金を払い、包みを受け取った。次の人もだ。ひとり、朝の流れに栓をしている。
+>レン|Do I order here or at the table?|注文はここですか、それとも席で？
+>プリヤ|Here, if you're eating in. They're picking up their orders.|食べていくならここよ。あの人たちは受け取りに来たの。
+ロティ・プラタを頼んだ。給仕のプリヤが指す方を見る。空いているのは椅子が一つ。向かいに座る人は、レンがそちらを見てからというもの、ずっと顎を上げたり下げたりしている。
+>レン|Is anyone sitting here?|ここ、どなたかいらっしゃいますか？
+>バラ|You are, if you put that bag down.|君だよ。その荷物を下ろせばね。
+バラと名乗ったその人が、焼きたての一枚を両手で裂いてみせた。薄い層の間に湯気が立つ。レンは真似をして、いちばんよく焼けたところを膝に落とした。バラが声を出さずに笑った。
+>レン|How hot is the curry?|カレー、どのくらい辛いですか？
+>バラ|Try a little first. You can always go back for more.|まずちょっとつけてみな。足りなきゃ、またつければいい。
+二口目は、浸したまま長いこと話を聞いた。日本のカレーを作る番組を見たそうだ。レンが答えようと手を上げると、指の間には乾いた端っこしか残っていなかった。今度は二人とも声を上げた。
+>バラ|Do you really put apples in it?|本当にりんごを入れるのかい？
+>レン|My friend does. I found out when I caught him using my apple.|友達は入れますよ。僕のりんごを使ってるところを見て知りました。
+隣の旅行者が荷を担ぐ。次の客がもう椅子に手を掛けていた。バラに明日も会えるか聞くと、いつもは家で食べるという。レンは手帳の余白にりんごを描いた。真ん中に一本線を入れ、片方に矢印を引いた。
+>レン|I think he grates about half of one.|半分くらい、すりおろすんだったかな。
+>バラ|Can I have that page? I'll give it a try.|そのページ、くれないか。やってみるよ。
+>レン|Hang on. Let me check what's on the back.|ちょっと待って。裏に何を書いたっけ。
+裏は白紙だった。切り取った跡を指でなぞりながら宿に戻る。今朝の話をしようとリナを捜した。昨日の籐椅子の下に、見覚えのある赤い輪がのぞいている。引っ張ると濃い灰色のポーチが出てきた。
+>レン|Amir, has anyone asked about a missing pouch?|アミル、ポーチをなくしたって人、来なかった？
+>アミル|Not yet. Where did you find it?|まだだよ。どこにあった？
+受付でアミルに渡した。中身を見ればすぐに分かる。二人ともファスナーを見て、それからレンの手の中の携帯を見た。昨夜ペンチを借りたときにはさんざん世話になったのに、こんな簡単なことも教わるのか。
+>レン|I think it's Lina's. She was sitting over there yesterday.|リナのだと思う。昨日あそこに座ってた。
+>アミル|Can you check with her? I'll keep it here at the desk.|本人に聞いてくれる？　ここで預かっとくよ。
+もう入口まで来ていた。リナが今朝行きたいと言っていた通りなら覚えている。人の後ろ姿を探して街へ出るのは、夜渡りの得意な仕事だ。電話をかけるほうが、よほど勇気がいった。
+>レン|Hi, Lina. It's Ren. Have you got a minute?|もしもし、リナ。レンだけど、今ちょっといい？
 @sg-05|待ち合わせは、二人で決める|sg05
-レンはポーチの特徴を電話で伝える。リナはてっきり別のカフェに置いたと思っていた。アミルが二人の場所を確認してくれる。
->レン|I think I found your pouch. Is it dark gray, with a red loop?|君のポーチを見つけたと思う。濃い灰色で赤い持ち手がついてる？
->リナ|Yes! I thought I'd left it at the café.|そう！カフェに置いてきたと思ってた。
-返却後、リナは礼に冷たい飲み物をおごると言い、レンはもう少し歩きたいと答える。二人は夜のカンポン・グラムへ。
->リナ|Do you have any plans this evening?|今晩は何か予定ある？
->レン|Not really. Shall we go for a walk?|特にないよ。散歩しない？
-彼女は写真を撮るときの癖を話す。レンが東京で何をする人か聞く。修理工房と答え、夜渡りのことはまだ言わない。
+アミルが受付の向こうから、ポーチの端をつまんで見せた。赤い輪を見ているうちに、昨夜リナがそこへ小指を引っ掛けたまま、器用に写真をめくっていたのを思い出した。
+>レン|Are you missing a dark gray pouch with a red loop on it?|赤い輪のついた濃い灰色のポーチ、なくしてない？
+>リナ|Yes! I thought I'd left it at the café.|そう！　カフェに置いてきたと思ってた。
+電話の向こうで、すみません、ありました、と誰かに言っている。もうカフェまで戻っていたのだ。持って行くよ、と言いかけたレンの耳に、紙をめくる音がした。
+>リナ|I drew you a map on the back of my receipt. I was going to leave it at the hostel.|レシートの裏に地図を描いたの。宿に置いとこうと思って。
+>レン|Did I get the wrong place for breakfast?|朝ごはんの店、僕、間違えた？
+>リナ|No, this one's for tonight.|ううん、こっちは今晩の。
+夕方、受付でアミルからポーチを受け取ると、リナはファスナーを開けて中を確かめた。レンが後ろにいるのはガラスに映って見えていたらしい。目が合うと、ポケットから地図を出してくれた。
+>リナ|Let me buy you a drink. How much time have you got?|一杯おごらせて。時間、どのくらいある？
+>レン|All evening. How far can we get on foot?|今晩はずっと空いてるよ。歩いてどこまで行けるかな。
+カンポン・グラムに着く頃、カップの氷が歩調に合わせて鳴り始めた。リナが左手首の時計を見てから、レシートに描いた角を一つ通り過ぎた。レンも黙ってついて行った。
+>レン|Wasn't that our turn?|今のところ、曲がるんじゃなかった？
+>リナ|It was. I like this stretch just before the lights come on.|そうよ。明かりがつく直前の、この通りが好きなの。
+段差に並んで腰を下ろす。店の明かりが一つずつ増えた。リナは膝のカメラに手を添えたまま、東京での仕事を聞いた。修理工房のことは話した。閉店後、何をしているかは話さなかった。
 >リナ|What do you miss most when you're away from home?|家を離れると、何がいちばん恋しくなる？
 >レン|My friends. And knowing exactly how to order breakfast.|友達かな。それと、朝ごはんの頼み方に迷わないこと。
-古い店の戸口の前で、リナはレンズを下げた。店主が客と話しているところを興味深く思ったが、撮る前に話しかける。店主は今日は撮られたくないと言った。
->リナ|No problem. Would it be all right if I came back another day?|大丈夫です。また別の日に来てもいいですか？
->店主|Of course. Come earlier, when it's quieter.|いいですよ。もっと静かな早い時間においで。
-二人が笑って歩く路地の外れで、自転車の荷物を直していた配達員ファリドがケースを運んだ仕事の話をした。レンが朝見かけた銀色のケースと似ている。まだ同じ物とは分からないので、まずファリドの話を聞く。
+>リナ|So what happened this morning?|で、今朝は何があったの？
+りんごの話が終わる頃、店先で客を見送る男の笑い声がした。リナが足を止めた。写真を一枚、と言い終える前に男の掌が上がる。リナはカメラを腰に戻した。
+>店主|I'd rather not have my picture taken today.|今日は写真、遠慮したいな。
+>リナ|Of course. Would it be all right if I came back another day?|わかりました。また別の日に来てもいいですか？
+>店主|Come by a bit earlier. It's quieter then.|もう少し早い時間においで。そのほうが静かだよ。
+路地の先で、配達員が自転車の荷を縛り直していた。リナがファリドと呼ぶと、返事の代わりに顎で紐を指した。レンが端を押さえる。昨夜ペンチで締めたザックの口が、背中でじりっと鳴った。
+>ファリド|Keep it tight till I get this knot done.|結び終わるまで、ぴんと張っといて。
+>レン|Tell me when I can let go.|放してよくなったら言って。
+朝はもっと手こずった、とファリドが片手を広げ、それから両手で四角を作った。銀色のケース。空港で灰色の客が持ち上げた箱の角が浮かぶ。傷があったでしょう、と喉まで出た。先にこちらの見たものを教えたら、返事まで自分で作ってしまいそうだった。
+>レン|What do you remember about the case?|そのケース、何か覚えてる？
+>ファリド|The handle. It kept folding back on my fingers.|持ち手だよ。何度も倒れてきて指を挟むんだ。
 @sg-06|道具は、次の旅まで|sg06
 閉めたそばからファスナーが開く。ファリドの自転車のかごに、レンの替えの靴下が片方落ちた。もう片方を拾ってくれたファリドが、通りの先で花が散っている店を教えてくれた。店の奥で、革の前掛けをした男が一部始終を見ていた。
 >レン|Could you repair the zipper on this bag?|このかばんのファスナーを直してもらえますか？

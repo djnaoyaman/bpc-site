@@ -98,6 +98,7 @@ for(const [id,name,details] of [
 const hashFile=a=>assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+a.path,import.meta.url))).digest('hex'),a.sha256,a.path);
 const proofRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/media-proofs.json',import.meta.url),'utf8'));
 const releaseRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/release-manifest.json',import.meta.url),'utf8'));
+execFileSync(process.execPath,[fileURLToPath(new URL('./build-backpackers-rewrite.mjs',import.meta.url)),'--check-panel-manifest']);
 for(const [id,proof] of Object.entries(proofRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.ok(ep&&proof.verified===false,id);
@@ -363,4 +364,26 @@ for(const id of ['sg-03','sg-06']){
  const release=releaseRecord.episodes[id], previous=release.previousManga.at(-1);
  assert.ok(previous.scriptSha256&&previous.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
  assert.ok(release.manga.scenes.every(s=>s.length===1),'Dedicated scene panels '+id);
+}
+
+const r33=scripts.filter(e=>['za','mg','br'].includes(e.countryId)||['sg-04','sg-05','in-02','in-03'].includes(e.id));
+assert.equal(r33.length,40);
+for(const e of r33){
+ const dialogue=e.scenes.flatMap(s=>s.lines);
+ assert.ok(e.scenes.length>=8&&dialogue.length>=14&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R33 coverage '+e.id);
+ for(const l of dialogue)assert.equal(counts.get(normalizedLine(l.en)),1,'R33 repeated English dialogue '+e.id+' '+l.en);
+}
+for(const [id,words] of [
+ ['sg-04',['りんご','赤い輪','アミル']],['sg-05',['左手首','りんご','持ち手']],
+ ['in-02',['腰掛け','録音機','店主']],['in-03',['切符','鉛筆','持ち手','棚']],
+ ['za-06',['左胸','封筒']],['mg-03',['右腰','遮光板']],['mg-12',['九秒','ヴォラ']],
+ ['br-01',['九秒','ミシン']],['br-04',['右胸','拍子札']],['br-12',['リナ','ラ・ボカ']]
+])assert.ok(words.every(w=>get(id).includes(w)),'R33 continuity '+id);
+for(const id of ['sg-04','sg-05','in-02','in-03']){
+ const release=releaseRecord.episodes[id];
+ assert.ok(release.manga.scenes.every((s,i)=>s.length===1&&s[0].panel===i+1),'Scene order '+id);
+ if(id.startsWith('sg-')){
+  const prior=release.previousManga.at(-1);
+  assert.ok(prior.scriptSha256&&prior.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
+ }
 }

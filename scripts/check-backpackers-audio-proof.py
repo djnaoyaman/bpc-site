@@ -113,7 +113,7 @@ def check_episode(folder, proof, script, voices):
             and (folder / f"{line_id}.txt").read_text(encoding="utf-8") == expected,
             f"{line_id}: synthesis input mismatch",
         )
-        speaker = line["speaker"].removesuffix("（メッセージ）").removesuffix("（通話）")
+        speaker = re.sub(r"（(?:メッセージ|通話|電話|音声|小声)）$", "", line["speaker"])
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")
         require(

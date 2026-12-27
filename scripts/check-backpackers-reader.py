@@ -29,7 +29,9 @@ expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
 final_arc_ids = [e["id"] for e in episodes if e["countryId"] in {"au","tw","uz","neva","oman","fr","es"}]
 assert len(final_arc_ids) == 42
 expanded_ids += final_arc_ids + ["sg-01", "sg-02"]
-assert len(expanded_ids) == len(set(expanded_ids)) == 157
+expanded_ids += ["sg-04", "sg-05", "in-02", "in-03"]
+expanded_ids += [f"{country}-{number:02}" for country in ("za", "mg", "br") for number in range(1, 13)]
+assert len(expanded_ids) == len(set(expanded_ids)) == 197
 chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (7, 12), "sg": (5, 8), "we": (8, 14), "ee": (8, 14), "us": (8, 14)}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
@@ -245,7 +247,11 @@ def check_panel_viewer(page, touch):
     assert page.url == root + "#" + episode_id
     assert page.evaluate("localStorage.getItem('bpc.rewrite.reader.v1')") == progress
 
-    panels.last.press("Space")
+    # A delayed close event must not undo a new keyboard selection.
+    panels.last.focus()
+    page.locator('dialog').evaluate("d => d.dispatchEvent(new Event('close'))")
+    expect(panels.last).to_be_focused()
+    page.keyboard.press("Space")
     expect(status).to_have_text(f"{panel_count} / {panel_count} コマ")
     expect(zoom).to_have_attribute("aria-pressed", "false")
     expect(following).to_have_attribute("aria-disabled", "true")

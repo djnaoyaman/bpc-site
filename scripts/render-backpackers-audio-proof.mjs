@@ -12,6 +12,8 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
+ 'ナディア':'slt','アミーナ':'slt','ヴォラ':'slt','トヴォ':'awb','アンドレ':'awb','デーヴィ':'slt',
+ '客':'awb','店主':'kal16','拍取り':'kal16','秒針師':'kal16','宛名師':'kal16',
  'ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
  'ムワナイディ':'slt','ハミシ':'awb','ファリダ':'slt','鍵括り':'kal16','エリック':'awb',
  'ドーラ':'slt','タンディ':'slt','テンダイ':'awb','チャーリー':'kal16','半券屋':'kal16',
@@ -37,10 +39,11 @@ for(const id of ids){
   const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka');
   fs.writeFileSync(txt,spokenText,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
-  const voice=voiceMap[l.speaker.replace(/（(?:メッセージ|通話)）$/u,'')]||'kal16';
+  const voice=voiceMap[l.speaker.replace(/（(?:メッセージ|通話|電話|音声|小声)）$/u,'')]||'kal16';
   // Produce WAV and analysis PCM in one pass. The independent Python checker
   // reopens the WAV and compares samples, peaks and boundaries with this report.
-  const fmt=['-ar','24000','-ac','1','-c:a','pcm_s16le'];
+  // Leave headroom for resampling overshoot in both WAV and analysis PCM.
+  const fmt=['-af','volume=-3dB','-ar','24000','-ac','1','-c:a','pcm_s16le'];
   const pcm=spawnSync('ffmpeg',['-nostdin','-v','error','-f','lavfi','-i','flite=textfile='+txt+':voice='+voice,...fmt,audio,...fmt,'-f','s16le','pipe:1'],{maxBuffer:8*1024*1024});
   if(pcm.status!==0||pcm.stdout.length%2||!fs.statSync(audio).size)throw Error('Cannot render '+lineId+' '+(pcm.stderr||pcm.error));
   const seconds=pcm.stdout.length/48000;

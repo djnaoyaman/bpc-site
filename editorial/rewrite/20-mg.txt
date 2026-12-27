@@ -1,261 +1,313 @@
 @mg-01|巨木の夕方|mg03
-マダガスカル西部のモロンダバに着くまで、レンは長い移動の間何度もバオバブの写真を思い描いた。やっと町の宿で荷物を下ろした午後、赤い土の道を走る車の窓の向こうに、大きく空へ枝を伸ばす木が見えた。
->レン|Are those the baobabs I've been looking for?|あれがずっと探してたバオバブの木ですか？
->運転手|You'll see more of them along the avenue. We're not there yet.|並木道でもっとたくさん見られるよ。まだ着いてないからね。
-途中で立ち寄った架空の共同苗床で、ヴォラが苗を並べ直していた。彼女と話すと、遠くの木だけではなく手元の土まで見てほしいと言う。レンは夕日を待つ時間の使い方を相談した。
->ヴォラ|What brought you here? The sunset?|何を見に来たの？　夕日？
->レン|Yes. I've dreamed of seeing these trees for a long time.|うん、この木をずっと見たいと思ってたんだ。
-日が落ちるころは並木道の景色に人が集まる。ヴォラは朝の道の方が好きだという。大きな木の周りにも働く人がいて、光の変わり方と仕事の時間は別々だ。
->ヴォラ|Have you seen them in the morning?|朝の木は見たことある？
->レン|Not yet. Do they look very different?|まだだよ。ずいぶん違って見える？
->ヴォラ|Come another day and find out.|別の日に来て、自分で確かめてみて。
-宿から出る前に相談しておいた車の帰りの時刻を、レンは携帯のメモで確認した。車窓から見た赤い土は、写真のように静止してはいない。道を歩いて仕事へ向かう人、店の前で荷物を積む人、すれ違う車の間から幹が見える。レンは苗床のヴォラから朝の光の話を聞いて、夕方だけでなくもう一度来られるか尋ねた。
->レン|What's the light like here first thing in the morning?|朝一番の光はどんな感じ？
->ヴォラ|Quite different. You should come and see for yourself.|ずいぶん違うよ。自分で見においで。
-苗床でヴォラはバオバブの太い幹と根の違いを指で描き、実や繊維が暮らしと結びついてきた話へ移った。種が違えば姿も育ち方も違う。レンは自分が調べた写真だけで木を見分けたつもりになっていたと認めた。ヴォラは名札のある苗を見せて、巨木になるまでの仕事を説明した。
->レン|Do people here use the fruit as well?|この辺りでは実も使うの？
->ヴォラ|They do, but the trees mean different things to different people.|使うよ。でも木への思いも使い方も、人によって違うんだ。
-レンは葉の高さから木を見上げるようにしゃがんでみた。
-帰りの車の窓から、レンはさっきまで気づかなかった低い草木を眺めた。ヴォラが苗の高さから見上げるよう促したせいか、遠くの大きな木より道の縁が気になる。運転手が水を買うため車を止めた店で、レンは冷えた飲み物を選び、運転手にもいるか尋ねた。彼は自分の水筒を示し、笑って断った。宿へきちんと戻れるよう、レンは明日の迎えを相談した。
->レン|Could we arrange another ride for tomorrow?|明日の車も手配できる？
->運転手|Let's check the time when we get back.|戻ったら時間を確認しましょう。
->レン|Great. I'd like to see a little more than the sunset.|いいね。夕日以外も少し見てみたくて。
-レンは夕景の下見だけで町へ戻った。自分が写真で覚えてきた木のほかにも、明日歩いてみたくなる道が増えた。
+バオバブを初めて肉眼で見たとき、レンは水を飲んでいた。大急ぎでボトルに蓋をして、車の後ろの窓に額をぶつけた。赤い土を巻き上げて走る車の、その土煙のてっぺんから、短い腕を幾本も突き出したような枝がのぞいている。
+>レン|Was that a baobab we just passed?|今通り過ぎたの、バオバブですか？
+>運転手|It was. Wait till you see a whole row of them.|そうですよ。ずらっと並んだところは見ものですよ。
+マダガスカル西部のモロンダバに着いて、宿に大きな荷物を置いて、昼飯を抜いてここまで来た。長い乗り継ぎのあいだ、何度も携帯で見た夕景の写真を、今度は運転席の横から差し出した。
+>レン|Could we stay till it looks like this?|こんな色になるまで、いられますか？
+>運転手|I've got another pickup in town, remember?|このあと町でもう一人、お迎えがあるんですよ。覚えてます？
+往復にかかる時間を聞いたのはついさっきだ。帰りに同じ道を走るぶんを、すっかり勘定に入れ忘れていた。額をさするレンを見て、運転手が知り合いのいる共同苗床に車を寄せてくれた。ここでも木が見えるという。
+>運転手|I'll be right here by the car. You've got twenty minutes.|車のところにいますからね。二十分ありますよ。
+>レン|Could you give me a shout when it's time to go?|時間になったら声をかけてもらえますか？
+日よけの下で、女の人が片手で鉢を浮かせ、下に挟まった札を引き出していた。ヴォラと名乗ったその人はレンの差し出した写真を二本の指でぐいと広げ、端に写った枝の先だけを大きくした。
+>ヴォラ|See that fork in the branch? Look up.|ほら、ここで枝が二股に分かれてるでしょ。上を見て。
+>レン|Wait, can you see that very tree from here?|えっ、ここからあの木が見えるの？
+見上げると、ずっと向こうに同じ形の枝があった。隣にも一本。その向こうにも。ヴォラが土のついた指を宙で二本に開いたまま笑っている。やられた。レンも笑った。
+>ヴォラ|I used to think I could tell them all apart.|私も前は一本ずつ見分けがつくつもりでいたの。
+>レン|How about these little ones? Can you tell them apart?|こっちの小さいのは？　見分けられる？
+苗の高さまでしゃがむと、葉の下に小さな札が横一列に並んだ。ヴォラがさっき拾った札を空いているところに戻す。大きな木は一番手前の葉っぱ一枚にすっぽり隠れてしまった。
+>ヴォラ|That's what the labels are for. Do you want to come back tomorrow?|そのために札があるのよ。明日も寄ってく？
+>レン|I'd love to. When's a good time for you?|ぜひ。何時ごろがいい？
+>ヴォラ|Come by in the afternoon. Save a morning for the trees, though.|午後においで。でも、木を見に行くなら朝も一日空けておいてね。
+呼ぶ声に立ち上がると膝が笑った。帰りに寄った店で、パンと水を買った。運転手のぶんも水を買おうとしたら、大きな水筒を振ってみせた。中で氷がいい音を立てた。
+>レン|Are you free to take me back out here tomorrow afternoon?|明日の午後、またここまでお願いできますか？
+>運転手|I can drop you off. Will you need a ride back too?|送りならできますよ。帰りの車も要りますか？
+>レン|Yes, please. I keep forgetting about the trip back.|お願いします。どうも帰りのことを忘れちゃうんです。
+明日の帰りは別の車を宿で頼むことになった。町までの道で、レンは袋の底に落ちたパン屑まで食べた。往きに見失った一本を、今度はずいぶん遠くから見つけた。近づくにつれて太い幹の陰からもう一本、ゆっくりと出てきた。
 @mg-02|明日の当番
-ヴォラが苗床を案内した。土の色は湿ると変わり、小さな苗には一つずつ目印がついている。仕事を見ただけで水やりの具合を分かったつもりになってはいけないとレンは思った。
->レン|Is there anything I can help you with?|何か手伝えることある？
->ヴォラ|You can carry those empty trays, if you like. I'll do the watering.|よかったら空の盆を運んでくれる？　水やりは私がするから。
-ヴォラには翌朝別の用事がある。苗床の当番を弟トヴォに頼むつもりだが、彼は配達の途中で戻っていない。レンは宿へ帰る道で伝えられると申し出た。
->ヴォラ|Could you ask Tovo if he's free tomorrow morning? I need to know before tonight.|トヴォに明日の朝時間があるか聞いてくれる？　今夜までに知りたいの。
->レン|Sure. I'll see him on my way back.|もちろん。帰り道に会って聞くよ。
-ヴォラは弟が無理なら自分で予定を組み直すと伝える。レンの役目は当番を決めることではなく、弟の都合を確認することだった。
->ヴォラ|Don't promise anything for him. Just ask.|彼の代わりに約束はしないで。聞くだけね。
->レン|Got it. I'll let you know what he says.|分かった。彼の答えを知らせるよ。
-作業を済ませたヴォラの手には土が少し残っていた。彼女は明朝の用事について説明するため、空の盆の横で小さな紙に時刻を書く。レンはトヴォの電話がつながらないことも想定し、帰る前にどう連絡を返すか確認した。紙を財布へしまうとき、写真のためのメモリーカードに目が留まった。両方とも濡れないように別の場所へ入れる。
->レン|What if I can't find him before dark?|暗くなるまでに見つけられなかったらどうする？
->ヴォラ|Just let me know. I'll make another arrangement if I need to.|知らせてくれればいいよ。必要なら別の手配をするから。
-盆を一枚重ねるたびに乾いた土が掌に落ちる。レンが持ってきた手袋を出すと、ヴォラは今日は空の盆だけだからいらないよと笑った。トヴォの当番の紙には希望時刻と連絡先が別々に書いてある。レンは紙を預かる前に、返事を知らせる期限をもう一度聞いた。
->レン|What time do you need an answer by?|何時までに返事が欲しい？
->ヴォラ|Before I start cooking tonight, if possible.|できれば今晩の料理を始める前にね。
-レンは携帯で短いメモを作った。写真を撮る時刻より先に、返事の時刻を書いた。
-風で空の盆が一枚ずれ、レンが拾おうとしたとき、ヴォラは苗の近くでは足元をよく見てと言った。彼は空いている地面へ回り込み、重ねる場所を指で示してもらった。苗床の端には土のついた小さな靴が干してあり、ここでは旅行者が来る前から仕事が始まっていることが分かる。ヴォラはトヴォを探すなら、いつもの場所に荷が届いたか先に聞くのが早いかもしれないと言った。
->ヴォラ|Ask whether he's finished his run, not where he is every minute.|今どこにいるか細かく聞くより、配達が終わったか聞いてね。
->レン|I'll ask the shopkeeper on my way back.|帰りに店の人に聞いてみるよ。
->ヴォラ|Thank you. That's all I need.|ありがとう。それだけでいいからね。
-空の盆を置いたあと、レンは時刻を見た。今晩こそ夕景を撮れると思うと先を急ぎたくなる。トヴォに先に会ってから並木へ行くことにした。
+翌日の午後、苗床で最初にレンを出迎えたのは、底の布が擦り切れて向こうが透けるほどの配達袋だった。自転車の荷台から袋を下ろした青年が、人の顔を見るなり、そこの角をつまんでくれと頼んだ。
+>トヴォ|Could you hold that corner up for me? The bottom's about to give way.|そっちの角、持ち上げてくれる？　底が抜けそうなんだ。
+>レン|Like this? There's something rolling around in here.|こう？　中で何か転がってるよ。
+袋の口から石鹸が一個、つるりとヴォラの手に落ちた。残りの荷を肩紐に白い縫い目のある鞄に移し替えると、弟のトヴォは古い袋を畳んだ。姉が次の配達先を聞く間もなく、もう自転車にまたがっている。
+>ヴォラ|Tovo, will you be back this way later?|トヴォ、あとでまたこっちを通る？
+>トヴォ|Only as far as the shop at the fork.|分かれ道の店までだよ。
+苗床の端に昨日はなかった空の盆が積んであった。レンが手伝いを申し出ると、ヴォラは水をやる手を休め、盆を重ねる向きを教えてくれた。縁の欠けたのを一番上にしておくと、次に使う人が手を切らずに済む。
+>レン|Where do you want these empty trays?|この空の盆、どこに置く？
+>ヴォラ|Under the bench. I'll take care of the watering.|長椅子の下にお願い。水やりは私がやるから。
+>レン|I think I can squeeze one more in there.|あと一枚くらい入りそうだな。
+最後の一枚を押し込んだところで、ヴォラの携帯が鳴った。話しながら左の耳に鉛筆を挟んで、紙を探して、今度は鉛筆を探している。レンは自分の左耳を指さした。
+>ヴォラ|My sewing machine's ready. I can pick it up tomorrow morning.|ミシンが直ったって。明日の朝、取りに行けるわ。
+>レン|Is that what you used to mend the strap on Tovo's bag?|トヴォの鞄の紐、あのミシンで直したの？
+>ヴォラ|I did that by hand. I couldn't feel my thumb for a week.|あれは手縫い。一週間、親指の感覚がなかったわ。
+明朝、町へ出る人がミシンを車に積んでくれる。今夜の夕飯の支度にかかる頃には、乗せてもらうかどうか返事をすることになった。明日の苗床は朝一番からヴォラの当番だ。弟の番号を二度押して、諦めた。
+>ヴォラ|Are you still meeting your driver at the shop?|迎えの車とはあの店で待ち合わせだっけ？
+>レン|Yes. I'll have a bit of time to kill there.|うん。店でちょっと時間をつぶすことになるかな。
+>ヴォラ|If you see Tovo, could you ask him to cover for me tomorrow morning?|トヴォに会ったら、明日の朝、当番を代われるか聞いてくれる？
+店で配達が終わったか聞けば、まだ来るかどうか分かる。レンがそう言うと、ヴォラは紙に自分と弟の電話番号、それに明朝の車が町へ発つ時刻を書いた。その下にぐるりと丸で囲ってもう一つ、時刻を足した。
+>レン|Is that when you need an answer by?|こっちは返事が欲しい時刻？
+>ヴォラ|Yes. Even if you miss him, give me a ring by then.|そう。会えなくても、その時間までには電話ちょうだいね。
+長椅子の脚に膝が当たった。縁の欠けた盆が、ほかの盆の上から半分滑り出した。レンはそれを引き出して、ほかの盆ごと少し奥へずらした。立ち上がったところで、道の方から自転車のベルが聞こえた。
+>レン|Was that him coming back already?|もう戻ってきたのかな？
+>ヴォラ|His bell hasn't worked in years.|あの子のベル、何年も前から壊れてるよ。
+紙を財布にしまった。迎えの車が来るまで、まだだいぶある。並木へ行く前にひと仕事済ませて、帰りに寄れたら、ミシンで何を縫うのか聞こう。そんなことを考えながら、レンは分かれ道へ急いだ。
 @mg-03|一枚だけの写真
-分かれ道を歩いていると、宿で顔を合わせた旅行者マヤが乗った車が止まった。今から夕日の写真を撮りに行く人と一緒だという。彼女はレンも誘った。
->マヤ|We're heading to the avenue. Do you want a lift?|並木に向かうところよ。乗ってく？
->レン|I've got a message to pass on first. It shouldn't take long.|先に伝言があるんだ。そんなにかからないと思うけど。
-写真講座の企画者を自称する秒針師が車のそばに立っていた。白っぽい砂色の短い上着は肩の二重折りで横に広く、腰から片側だけに青緑の細いひだが連なる。黒い丸型の遮光板がベルトで揺れた。
->秒針師|The right light disappears in seconds. You can run errands later.|いい光は数秒で消えます。用事はあとで済ませればいい。
-レンは近くでトヴォに会えればヴォラへの連絡も間に合うと考えた。夕景を撮れる時間は短い。先に撮影場所を見つけたい気持ちが強くなる。
->マヤ|Do you need to be somewhere at a certain time?|決まった時間に行かなきゃいけないところがあるの？
->レン|Not exactly. I just promised to get an answer before tonight.|厳密には違うよ。ただ今夜までに返事をもらうって約束してるだけ。
-秒針師はすぐ出発しようと声をかける。レンはトヴォを途中で見つけられると思い、移動に同乗した。
->マヤ|Just make sure you don't forget.|忘れないようにね。
->レン|I won't.|忘れないよ。
-マヤが車の後部座席で場所を空けてくれた。レンは夕日を撮るためなら遠回りを頼めると考え、秒針師にトヴォが通りそうな道を説明した。秒針師は予定の撮影時刻から動けないと答える。ヴォラの紙が財布の内側にあるのに、レンは先に乗り込んでしまう。窓から苗床へ向かう道が遠ざかっていった。
->マヤ|Are you sure you don't need to stop somewhere first?|先に寄るところがあるんじゃないの？
->レン|I think I'll catch him on the way.|途中で会えると思うんだ。
-車の窓の外に見えた荷車の横に、トヴォかと思う青年が一瞬立っていた。レンは運転手に止まってほしいと頼みかけたが、秒針師は安全に停車できる場所まで待つよう告げた。実際には別人だった。マヤは窓越しにレンの顔を見て、何か気がかりがあるのか聞いた。
->マヤ|Are you waiting to hear from someone?|誰かから連絡待ちなの？
->レン|I was meant to pass on a message. I thought I'd see him on the way.|伝言を頼まれててね。途中で会えると思ったんだ。
-マヤは彼が携帯を出すまで待ってくれた。レンはつながらない電話を鞄へ戻した。
-マヤが撮影用のレンズを出すと、秒針師は夕日を背に立つ人物の位置まで決めた図を見せた。彼女は自分の顔が広告に使われるのかと問い、答えが曖昧なままなら写りたくないと伝えた。レンは図に描き込まれた木の高さに目を奪われ、彼の撮影時間を優先してしまいそうになる。窓から見えた小さな店には人が集まっていたが、車はその先へ走った。
->マヤ|What are you planning to use these pictures for?|この写真は何に使うつもりなの？
->秒針師|For now, just the workshop.|今のところは講座だけです。
->マヤ|Then ask me again before you use my face anywhere else.|だったら、別の用途に私の顔を使うときはまた確認してね。
-小さな約束は頭の中で少しずつ写真の後ろへ押しやられる。
+道の右手に小さな店が見えた。軒先に自転車が二台。どちらにも荷台がない。レンが店の前で配達のことを聞いていると、後ろから車の窓を下ろす音がして、宿で同じ卓についたマヤが顔を出した。
+>店の人|Tovo's still out on his rounds. He'll be back for that parcel.|トヴォならまだ配達中だよ。あの包みを取りに戻ってくるけどね。
+>マヤ|We're heading to the avenue. Do you want a lift?|並木道まで行くんだけど、乗ってく？
+>レン|I'm waiting for someone. I've got a message to pass on.|人を待ってるんだ。伝言を頼まれてね。
+レンがマヤに携帯の夕景を見せていると、助手席から短い巻き毛の男が降りてきた。写真講座を開いている秒針師だ。砂白の短い上着は肩に二重の丸い折りが浮き、上向きの襟の間で首がくるりと回る。右腰の革帯に黒い丸形の遮光板。その下で青緑の細いひだだけが風を拾っていた。
+>秒針師|If you want the sun right in that fork, we'll have to get a move on.|あの枝の股にぴたりと太陽を入れたければ、そろそろ出ないと。
+>レン|You know which tree that is?|どの木だか分かるんですか？
+秒針師はレンの携帯の写真を一目見て、画面の隅の、幹から斜めに伸びる影を爪でなぞった。次に自分の撮った写真を三枚、順に見せる。光の玉が枝に引っ掛かり、少し潰れ、下へ抜ける。真ん中の一枚でレンの指が止まった。
+>秒針師|How long do you think I had to get that shot?|その一枚を撮るのに、何秒あったと思います？
+>レン|I don't know. Ten seconds, maybe?|さあ。十秒くらいですか？
+>秒針師|Four. I'd been there since three in the afternoon.|四秒です。午後三時からあそこにいました。
+店の人に聞くと、トヴォが戻ってくる方角は並木と同じだった。途中で会えたら降ろしてもらおう。マヤが膝の上に荷物を引き上げ、座席を空けた。
+>マヤ|What about the car you booked through the guesthouse?|宿で頼んだ車はどうするの？
+>レン|I'll call the driver. Maybe he can pick me up at the avenue instead.|運転手さんに電話するよ。迎えを並木の方に変えてもらえるかも。
+迎えの場所を変えてもらい、料金も聞いた。通話を切った手でそのままトヴォにかけてみた。やはりつながらない。目の前にある包みの紐の結び目から、小さな紙の端がぴんと立っていた。
+>マヤ|Are you sure you don't want to wait here?|ほんとにここで待ってなくていいの？
+>レン|He's coming this way. I'll keep an eye out for him.|向こうから来るんだ。見落とさないようにするよ。
+走り出してすぐ、助手席から一枚の紙が回ってきた。木の間に人が一人、小さく描き込んである。紙の下には講座の広告と同じ飾り文字。マヤが図の中の人の頭に、ぴたりと人差し指を置いた。
+>マヤ|Is that supposed to be me? Where's this photo going to end up?|これ、私のつもり？　撮った写真、どこに載せるの？
+>秒針師|Just in the workshop slides for now.|今のところは講座のスライドだけです。
+>マヤ|That's fine for the class. Ask me again if you want it for an ad.|講座ならいいよ。広告に使いたくなったら、また聞いてね。
+車が大きな轍をよけ、レンの肘がマヤの膝の荷物にぶつかった。あわてて支えた拍子に、紙が裏返った。裏一面に、同じ木を同じ角度から撮った小さな写真がぎっしり並んでいた。
+>レン|How many did you take before you got that one?|あの一枚が撮れるまでに、何枚撮ったんですか？
+>秒針師|Turn the page. There's another sheet underneath.|めくってごらんなさい。下にもう一枚ありますよ。
+二枚目の最後の列で、写真の中の太陽が二股の枝に収まった。顔を上げると、さっきまで開けていた道の片側がずっと藪になっている。自転車とすれ違ったかどうか、レンにはもう分からなかった。
 @mg-04|あとで間に合わない|mg01
-モロンダバ近郊、バオバブの巨木が並ぶ道の近くで車を降りた。光は傾いてきていた。枝の影が伸び、レンは目の前の景色に言葉を失った。秒針師は太陽の位置を見て撮影場所を選ぶ。マヤもカメラを構えた。
->マヤ|Wow. It's even bigger than I imagined.|わあ、想像してたよりずっと大きい。
->レン|I know. I feel tiny standing here.|本当だね。ここに立つと自分がすごく小さく感じる。
-トヴォが仕事の荷を持って歩くのを見かけた。声をかけようとしたが写真の位置を変える時間が来ていた。レンはまだすぐ話せるだろうと思い、先に一枚撮ることにした。
->レン|I'll catch him in a minute.|あと一分したら彼に声をかけるよ。
->秒針師|Don't move. This is the shot you've come all this way for.|動かないで。これこそ、はるばるここまで来た理由の一枚です。
-光が変わって撮影を終えると、トヴォはもう次の配達へ向かっていた。レンはようやくヴォラとの約束を思い出した。電話はつながらず、本人の予定はまだ分からない。
->マヤ|Did you manage to talk to him?|結局、彼と話せた？
->レン|No. I should have gone over when I saw him.|いや。見つけたときに声をかけておけばよかった。
-夕日が背の高い幹の間を照らし、マヤが息を呑んだ。レンも一緒に笑い、長い間見たかった景色を写真に収めたことに胸が熱くなる。紙に書いたトヴォとの約束が目の前に浮かぶのは、カメラをバッグに片づけてからだった。彼は財布の紙を開き、ヴォラへ確認できていないことを隠さず伝えようと決めた。
->レン|I'm sorry. I haven't actually spoken to him yet.|ごめん。実はまだ彼と話せていないんだ。
->ヴォラ（通話）|Let me know as soon as you hear from him.|連絡が取れたらすぐ知らせてね。
-秒針師の腰から片側に垂れる青緑の布のひだが、夕風で一枚ずつ離れた。彼は黒い丸型の遮光板を手にして、最後の光を狙う。レンはその横で携帯の画面を何度も見た。マヤが一枚撮れたならもう戻ろうかと言うのを聞き、肩に入っていた力が抜けた。
->マヤ|You've got your picture now. Shall we call it a day?|写真は撮れたね。今日はもう切り上げようか？
->レン|Yes. I've got someone I need to call.|うん。連絡しなきゃいけない人がいるんだ。
-光の中に人影があった。レンは構図を整えようと足を動かすが、道の向こうから荷を抱えた人が来る。撮影場所を譲って木の方を向き直ると、マヤが先ほどの青年の行き先を目で追っていた。たった一枚と思っていた写真は何枚にも増え、携帯の時計は約束の時間へ近づく。レンはもう一度シャッターを切らず、カメラの電源を切った。嬉しさと焦りは同時に胸の中にあった。
->マヤ|We've already got some lovely shots.|もう素敵な写真は何枚も撮れたよ。
->レン|You're right. I kept thinking the next one would be better.|そうだね。次こそもっといいのが撮れるって、ずっと思ってた。
->マヤ|That's how it gets you.|そこが曲者なのよね。
-ようやく事情を知らせたが、答えを届けるという約束はまだ果たせない。夕日を待った時間のうちに、彼女も連絡を待っていた。レンは景色を撮れた嬉しさと約束を果たせなかった気持ちを両方抱えて町へ戻ろうとした。
+車を降りると、木が一本、レンの左の視界をほとんど塞いだ。そのすぐ先にも一本。モロンダバから来る途中で見た木なら、両手を広げて幹に抱きつく自分が想像できた。ここでは腕の長さの見当がまるでつかない。
+>マヤ|How far back do I have to go to get the whole tree in?|木を丸ごと入れるには、どこまで下がればいいの？
+>レン|I'm using the widest lens I've got and I'm still missing the top.|一番広く撮れるレンズでも、まだ上が切れちゃうよ。
+道を横切るたびに車の通るのを待つ。秒針師は幅広いズボンの膝をつまんでしゃがみ、足首の絞りにかかった青緑のひだを後ろへ払った。手招きされた場所で片目を閉じてみる。昨日から何度も画面で見ていた、あの枝だ。
+>秒針師|Try it from down here. See the gap now?|この高さでどうですか。隙間が見えるでしょう？
+>レン|There it is. I thought those branches crossed.|あった。枝が重なってるんだと思ってました。
+幹の向こうから自転車を押す青年が出てきた。荷台に括った箱を片手で支えている。肩紐の白い縫い目。トヴォだ。レンが腕を上げると、肘にカメラの紐が引っ掛かった。
+>マヤ|Is that the guy you've been looking for?|あれ、探してた人じゃない？
+>レン|Yes. I'll catch him in a minute.|そうだ。すぐ追いつくよ。
+>秒針師|Don't move. Here it comes.|動かないで。来ますよ。
+枝の先が光った。たった今まで空に浮かんでいた太陽に、黒い小枝が一本食い込む。シャッターを切る。もう一本。指を離す寸前、二本の枝の間で光がぱっとはじけた。レンは思わずカメラから顔を上げた。声が出た。
+>レン|Did you see that? It looked like the branch caught fire!|見た？　枝に火がついたみたいだった！
+>マヤ|I heard you all the way over there.|あっちまで声が聞こえたよ。
+画面で一枚戻る。白く飛んでいた。少し暗くしてもう一枚。今度は枝の先が風に揺れた。揺れの戻りを待ってさらに一枚。マヤが隣に腰を下ろしたときには、太陽は枝をすっかり抜けていた。
+>マヤ|Did you manage to talk to him?|彼とは話せた？
+>レン|He was right there a second ago.|たった今までそこにいたのに。
+トヴォが出てきた幹まで走ってみた。まっすぐに見えた道が、その先で緩く折れている。荷を積んだ自転車なら歩く速さだと思った。乗ってしまえば、こちらがいくら走っても追いつかない。
+>レン|How long was I over there taking pictures?|僕、どれくらいあそこで撮ってた？
+>マヤ|Long enough for me to pose for him and walk back here.|私がモデルをやって、歩いてここまで戻ってこられるくらい。
+ポケットの携帯が震えた。ヴォラからだ。自分でかけるつもりだった時刻を三分過ぎている。レンはカメラの電源を切った。液晶画面が暗くなるまでのわずかな時間に、頭の中で言い訳が二つできた。
+>レン|Vola, I'm sorry. I saw him, but I didn't go over and ask.|ヴォラ、ごめん。見かけたのに、声をかけに行かなかったんだ。
+>ヴォラ（電話）|Have you got any way of reaching him now?|今から連絡を取るあてはある？
+>レン|I could try the shop. He had a parcel to pick up there.|店に聞いてみるよ。あそこに取りに行く荷物があったから。
+ヴォラが店に電話をかけ直すことになった。通話が切れてもレンの耳に、向こうで人が鍋の蓋を置く音が残っていた。撮った中にきっとあの光がある。早く見たい。その気持ちが少しも薄れていないのに、驚いた。
 @mg-05|雨で消えた道
-空の色が変わり、急な雨が降ってきた。道の低い部分に水がたまり、もとの赤い土が見えなくなる。トヴォが配達で通ったかもしれない支道を見たが、レンたちは進まなかった。
->マヤ|We shouldn't try that road in this rain.|この雨であの道を進むのはやめた方がいいわ。
->レン|You're right. There's no point making things worse.|その通り。これ以上状況を悪くしても仕方ないね。
-車の運転手は来た道について現地の状況を確認し、安全な待機場所を選んだ。秒針師は雨の中でもいい写真が撮れると粘ったが、マヤは撮影を切り上げる。
->秒針師|Rain like this gives you colours you can't get on a clear day.|こんな雨なら晴れた日にはない色が撮れますよ。
->マヤ|We'll take pictures another day. Let's keep everyone safe.|写真は別の日に撮りましょう。みんな安全な方を優先しよう。
-屋根のある場所へたどり着いてからヴォラに連絡した。レンは謝り、探しに行くのではなくトヴォ本人へ連絡を試みると説明した。風の音が強く、話が途切れた。
->レン|I'm sorry. I missed him. We're waiting somewhere dry for now.|ごめん。彼に会いそびれたんだ。今は濡れない所で待ってる。
->ヴォラ（電話）|Don't go looking for him in the rain. I'll try to reach him myself.|雨の中、捜し回らないで。私も連絡してみるから。
-待つ間、屋根を打つ雨の強さが何度も変わった。マヤはカメラバッグから取り出した布ではなく、屋根の下で借りた乾いた布をレンに手渡した。みんなが宿へ戻れるか心配していたが、誰も泥の中へ急いで出なかった。秒針師は窓の水滴をしばらく眺めて、今日はもう機材をしまうことにした。
->マヤ|Let's stay here until the driver says it's okay to go.|運転手さんが行けると言うまで、ここにいよう。
->秒針師|You're right. We've got enough photos for today.|そうだね。今日は十分撮れた。
-屋根から落ちる水が軒先に筋を作った。その下に空き缶が一つ置かれ、雨粒が当たる度に違う音がした。レンは乾いた布を返す前に、濡れた椅子を一つ拭く。運転手は現地で確認した道の情報を携帯で受け、まだ待つと決めた。秒針師もカメラの電源を切り、折り襟の内側に入った水をそっと払った。
->運転手|We're going to stay here until I know the road is passable.|道が通れると確認できるまで、ここで待ちます。
->レン|Understood. Let us know if you need anything.|分かりました。必要なものがあれば言ってください。
-待機している屋根の下では、店の人が床に水が入り込まないように商品の位置を変えていた。レンとマヤは手を貸そうとしたが、店の人は通り道だけ空けてほしいと答える。二人は濡れた鞄を隅へ動かし、温かい飲み物を注文した。出発できるかという話題から少し離れ、店の人が雨の日によく飲むものを聞く。秒針師もカメラを膝から降ろし、初めて一緒に座った。
+迎えの車に乗ったレンの真横に講座の車が止まった。窓越しにマヤが何か言っている。口の形を読もうとしたとき、窓に黒い点が二つついた。指でこすったとたん、点が百にも千にも増えて、マヤの顔がふっと消えた。
+>レン|Can you still see the turnoff up ahead?|この先の分かれ道、まだ見えますか？
+>運転手|I can see the sign. I can't see the road.|看板は見えます。道が見えないんです。
+低い支道を横から洗う水に、赤い土が丸ごと溶けていく。あの道から店へ戻る手もあると、乗るときに聞いたばかりだ。二台の運転手は連絡を取り合い、すぐ横の店で待機させてもらうことにした。
+>運転手|Leave the big bag in the boot. I'll get the door for you.|大きい鞄は荷台に置いたままで。私がドアを開けますから。
+>レン|Could you grab that blue one too? It's got my camera in it.|青いのも取ってもらえますか？　カメラが入ってます。
+軒下へ飛び込んだ秒針師の、上を向いた襟から水が一筋、首へ流れた。ひゃっと声を上げて襟を押さえる。手を離したら布が跳ね返り、今度はマヤの頬に水が飛んだ。
+>秒針師|Look at the colour of that water. I could get a lovely shot from the doorway.|あの水の色。戸口からなら、いい写真が撮れそうだ。
+>マヤ|You'll have to get in line. She's trying to move those sacks.|順番待ちね。お店の人が袋を運ぼうとしてるよ。
+店の人は床に置いた袋を棚に上げている。手を貸そうとしたレンの背中で、小さな缶がごろごろと鳴った。鞄が一つ、商品の箱に引っ掛かっている。自分の青い鞄だ。
 >レン|Where would you like us to put our bags?|鞄はどこに置けばいいですか？
->店の人|Over there, away from the doorway.|あちらに。出入口から離してね。
->マヤ|Two hot drinks, please. Anything warm will do.|温かい飲み物を二つお願いします。温かければ何でも。
-借りた布は屋根の下の人に返した。マヤも宿へ戻る手配を見直し、翌日の予定を延ばした。秒針師のカメラは袋のまま。撮れた写真に続く時間にも、旅はまだ続いている。
+>店の人|Under that table. I need the doorway clear.|そこのテーブルの下へ。出入口を空けておいてね。
+>マヤ|Could we have some hot tea once you're done?|ひと段落したら、温かいお茶をもらえますか？
+ヴォラから電話が来た。屋根の音が大きくて片耳を塞いだ。店へ戻った弟は包みを受け取るとすぐ出たそうだ。ミシンの車は、と聞いたところで、ひときわ大きな音が屋根を走った。
+>レン|Sorry, I couldn't hear that last bit. Did you get a ride?|ごめん、最後が聞こえなかった。車には乗せてもらえるの？
+>ヴォラ（電話）|I told them to go ahead without me. Where are you?|私は乗らないって伝えたよ。今どこ？
+>レン|We're sheltering at a shop near the avenue.|並木のそばの店で雨宿りしてる。
+軒先の空き缶に雨が注いでいた。底をたたく硬い音がだんだん柔らかくなって、やがて水が縁からあふれた。秒針師が茶を持ったまま窓を見ている。カメラは鞄の中にしまったようだ。
+>秒針師|How much longer do you reckon we'll be here?|ここであとどれくらい待つことになりそうですか？
+>運転手|Until I hear from someone who's made it through.|向こうまで通れた人から連絡が来るまでです。
+二杯目の茶を頼む頃、雨脚が緩んだ。運転手の携帯が鳴るたび、全員が口を閉じた。三度目は運転手の娘で、宿題に使う定規がどこかと聞いてきたらしい。
+>マヤ|Did she find her ruler?|定規、見つかったんですか？
+>運転手|It's in my glove box. I borrowed it yesterday.|うちの車の小物入れです。昨日、私が借りましてね。
+四度目に電話が鳴ったとき、運転手は自分の手の幅を一生懸命測っていた。娘に電話で十五センチを教えるためだ。今度は店の奥へ入って、長いこと戻ってこなかった。マヤの茶はとっくに冷めていた。誰もが窓の外の、赤い水の引き際を見つめていた。
 @mg-06|軒下で待つ
-雨が弱まり安全に移動できるようになってから、レンはヴォラと連絡を取って苗床近くの軒まで向かった。ヴォラは家族と温かい食事の支度をしている。濡れた靴を外に置き、レンは言い訳をせず話した。
->レン|I saw Tovo, but I decided to take a photo first. I'm sorry.|トヴォを見かけたけど、先に写真を撮ることにしたんだ。ごめん。
->ヴォラ|I would have asked him another way if I'd known.|そうと分かってたら、別の方法で頼んだのに。
-ヴォラの弟は自分の配達を先に終えなければならない。姉は連絡がつき次第、本人に明日について聞くつもりだ。レンは当番を代われるかと口にしたが、彼女の仕事は教わっていない。
->レン|Could I do his shift instead?|代わりに僕が当番をすることはできない？
->ヴォラ|You've only just seen the nursery. I can't leave the plants to you.|苗床を見たばかりでしょう。苗をあなたに任せるわけにはいかないわ。
-レンは台所に頼まれた器を運び、食卓に座った。米と豆の料理の湯気で手が温かい。ヴォラの家族に日本の雨と食事の話をすると、彼らも好きな食べ物の話をしてくれた。
->ヴォラ|What will you do if the weather stays like this tomorrow?|明日もこんな天気だったらどうする？
->レン|I'll change my plans. I don't want to be stuck chasing the same picture.|予定を変えるよ。同じ写真ばかり追いかけていたくないしね。
-ヴォラは食卓から、もう少し米を取るかと聞いた。レンが日本で雨の日によく食べるものを英語で説明すると、家族はどんな味なのか口々に聞く。米と豆の温かい食事に、レンは日本で働く友人のことを思い出した。連絡を忘れたことと自分が客として食卓にいることは、両方とも忘れず心に置いた。
->レン|What do you like to eat when it rains like this?|こんな雨の日は、何を食べるのが好き？
->ヴォラ|Anything hot, especially if I don't have to cook it myself.|温かいものなら何でも。自分で作らなくていいとなおいいね。
-食卓に置かれた器には米と豆の汁が少し残っていた。レンは借りてきた布の代わりに、家の人から皿を戻す棚を教わった。ヴォラは弟の返事が来なくても、明日の仕事を自分だけで全部引き受けるわけではないと言った。家族の食事と仕事の相談はどちらもこの家で行われる。
->レン|Would it help if I waited here a little longer?|もう少しここにいても、何か助けになる？
->ヴォラ|Stay for tea if you like. We'll sort out the work ourselves.|よかったらお茶飲んでいって。仕事は私たちで相談するよ。
-食事の最中、ヴォラは小さな包みから祖母が持っていた古い布を見せた。レンが写真を撮ってよいか聞くと、彼女は食卓で皆が見ているだけでよいと答える。彼女は旅人が土産を持ち帰る気持ちを分かっているが、この布は家族の誰かが使うためにここにある。レンは携帯を伏せて布の端の縫い目を見た。遠く離れた東京のハルの工房でも、直した物を渡す前に同じように布を撫でていた。
->レン|Is that something your family still uses?|今も家族で使ってるものなの？
->ヴォラ|Yes. It's not just something we keep in a drawer.|そうよ。引き出しにしまっておくだけのものじゃないの。
->レン|I see. It's lovely to see it being used.|なるほど。実際に使われてるのを見るっていいね。
-雨の合間には屋根から水滴が落ちる。トヴォは自分の仕事を終えるところだと知らせが来た。レンはそれを聞いて、勝手に弟の予定を埋めなかった。
+通れると分かったのは来た道だけだった。雨が小降りになり、運転手が自分で道の様子を確かめてから、二台は町の方へ引き返した。マヤを乗せた車と別れ、レンはヴォラにもう一度電話した。
+>レン|Could I stop by on my way back? I'd like to talk to you in person.|帰りに寄ってもいい？　会って話したいんだ。
+>ヴォラ（電話）|We're about to eat. Have you had dinner?|ちょうどご飯にするところ。もう食べた？
+苗床のそばの家で、濡れた靴を脱いだ。軒下の椅子に座るレンの前で、ヴォラは鍋から大きな匙で豆をすくっている。ひとすくいごとに米の白い山が片側から崩れた。
+>レン|I saw Tovo, but I decided to take a photo first. I'm sorry.|トヴォがいたのに、先に写真を撮ろうって決めたんだ。ごめん。
+>ヴォラ|I wish you'd called when you left the shop.|店を出るときに電話が欲しかったな。
+>レン|You could've left a message there.|そしたら店に伝言を頼めたね。
+ヴォラは頷いた。あの包みの紐に紙を挟んでもらえば済んだ。レンは財布にある紙を二つに折った。四つに折って、もう一度折ろうとしたところで、指先に豆の汁が一滴落ちた。
+>ヴォラ|Here, take your plate. It's hot.|はい、お皿を受け取って。熱いよ。
+>レン|What if I took the morning shift? I could be here early.|僕が朝の当番をやったらどうかな。早く来られるよ。
+>ヴォラ|Ren, you know where the empty trays go. That's about it.|レン、あなたが知ってるのは空の盆の置き場所くらいでしょう。
+熱いのは皿の底で、ひどく熱かった。両手で持ち替えながら食卓に運んだ。家族の分を並べてようやく向かいに腰を下ろしたヴォラは、一口食べるなり立ち上がった。塩を取りに行くという。
+>レン|I can get that. Is it the jar with the red lid?|僕が取るよ。赤い蓋の瓶？
+>ヴォラ|The other red lid. That one's sugar.|もう一つの赤い蓋。そっちは砂糖よ。
+二つの瓶を両手に提げて戻ると、ヴォラは吹き出した。米に砂糖をかけるのも案外いけるかもしれないと誰かが言い、日本で食べた甘い小豆と餅の話になった。今度はレンが、雨の日には何が食べたいか聞いた。
+>ヴォラ|Anything hot, especially if I don't have to cook it myself.|温かいものなら何でも。自分で作らずに済むなら、なおいいわ。
+>レン|Then who made the beans tonight?|じゃあ、今夜の豆は誰が作ったの？
+>ヴォラ|Who do you think? Pass the salt, will you?|誰だと思う？　お塩取ってくれる？
+食後、ヴォラは祖母が使っていたという布で、残ったパンを包んだ。四隅に細かいかがり縫いがある。一か所だけ色の違う糸のところで、指が行ったり来たりした。東京の工房でハルが客に直した品を返すときの手つきに似ていた。
+>レン|Would you mind if I took a picture of that stitching?|そこの縫い目、写真に撮ってもいい？
+>ヴォラ|I'd rather you didn't. Come closer if you want a better look.|撮るのはよしてほしいな。よく見たいならこっちにおいでよ。
+携帯を伏せて隣に座った。祖母の針目の大きいところに、小さな針目が二つずつ入っている。縫い直したのは誰だろう。布の裏を返して見せながら、ヴォラは玄関の方へ耳を澄ませた。
+>ヴォラ|Hear that scraping sound? That's my brother.|あの、こするような音、聞こえる？　弟だよ。
+>レン|How can you tell it's him from all the way in here?|こんな奥にいて、よく分かるね。
+ベルの鳴らない自転車の泥よけが、一回転ごとにタイヤをこする。音は軒下で止まった。次に聞こえたのは、玄関を上がる前に靴を脱ごうとしたトヴォの、短い悲鳴だった。
 @mg-07|弟の帰り道
-帰ってきたトヴォは荷を届けたあとだった。姉が今朝から伝えたかったことを話し始める。レンは立ち上がったが、まず二人の会話を邪魔しないよう座り直した。
->ヴォラ|Are you free tomorrow morning? We need someone at the nursery.|明日の朝、空いてる？　苗床の当番が必要なの。
->トヴォ|I can help after my first delivery, but not first thing.|最初の配達が終わったら手伝えるけど、朝一番は無理だよ。
-ヴォラは他の作業者にも都合を尋ねることにする。レンが電話で伝えるより、今話しているからこそ分かる条件があった。二人には調整する時間が必要だった。
->レン|Tovo, I saw you earlier. I should have stopped you and passed on her message.|トヴォ、さっき君を見かけたんだ。呼び止めて伝言を伝えるべきだった。
->トヴォ|I'm glad you told me. I may not have been able to stop then, either.|話してくれてよかったよ。僕もその時は止まれなかったかもしれない。
-トヴォは笑いながら夕食を取った。レンに今日の写真を見たいと頼む。撮っただけで終わったと思っていた景色の話を、今度は食卓の上で聞いてもらった。
->トヴォ|Did the trees look the way you thought they would?|木は思ってた通りだった？
->レン|No. The pictures never quite showed how it feels to stand there.|違ったよ。写真だと、そこに立った感じまでは伝わらなくてね。
->ヴォラ|Then don't let the pictures be the only thing you remember.|じゃあ写真だけが思い出にならないようにね。
-トヴォが写真を拡大すると、幹の根元ではなく枝のあたりに目を止めた。夕方に何度も通る道なのに、その光の色が好きだと言う。レンは彼の配達の帰り道を知りたくなったが、仕事と散策は別々の時間にすることにした。トヴォは明日姉と話し合って、時間があれば町の食べ物を案内してくれるという。
->トヴォ|Next time, I'll show you a place I like to eat.|今度、僕が好きな食事の店を案内するよ。
->レン|I'd love that. Whenever you're free.|ぜひ。時間があるときにね。
-トヴォは配達の途中で見かけた木の話をして、自分の携帯から違う時間帯の幹の写真を見せた。枝の形より、その横を通る車の音のほうが身近だと言う。レンが明日は自分も配達について行けばよいかと聞きかけると、トヴォは荷を積む時間には余裕がないと先に笑った。
->トヴォ|How about lunch instead? I'll be free then.|代わりに昼ごはんはどう？　その時間なら空いてるよ。
->レン|Perfect. I was hoping to try something new anyway.|いいね。何か初めての味を食べたいと思ってたんだ。
-食後、トヴォが配達用の袋を置いて水を飲んだ。彼は帰り道の雨で思ったより時間がかかっていたらしい。レンは気になっていたことを尋ねる。夕日の場所で呼び止めたとしても、その場で予定を決められたのか。トヴォは仕事先の返事が必要だったと言い、姉に自分の仕事の時間を改めて説明した。レンは自分がいれば何でも早く解決できると思っていたことに気づいた。
->レン|Would you have known your schedule if I'd stopped you earlier?|もっと早く声をかけてたら、予定は分かった？
->トヴォ|Not until I'd heard back from work.|仕事先から返事が来るまでは分からなかったよ。
->ヴォラ|Then we'll plan around that next time.|じゃあ次は、そのことも考えて予定を立てよう。
-翌朝の当番は家族と作業者が直接決めることになり、ヴォラは空いた時間にレンと短い散歩をするつもりでいる。レンは宿へ戻って明日の天候と予定を確かめた。
+片方の靴紐の結び目が締まってほどけない。もたもたしているところへ、軒先から雨水がまともに靴の中に流れ込んだ。片足で跳びながら靴を脱ぎ捨てる弟に、ヴォラが布を投げてやった。レンは立ち上がりかけ、膝の上にパンの包みがあるのに気づいて座り直した。
+>ヴォラ|Could you cover the morning shift at the nursery tomorrow?|明日の朝、苗床の当番を代わってくれる？
+>トヴォ|I can come after my first delivery. How early do you need me?|最初の配達が済んでからなら行けるよ。何時から？
+ヴォラが時刻を言った。弟は足を拭く手を止めて、首を振った。受け取る人がその時間にはまだ家にいない。帰りに寄った仕事先でようやく明日の配達の順番が決まったという。
+>レン|Tovo, I was supposed to ask you about that this afternoon.|トヴォ、今日の午後、僕がそのことを聞くはずだったんだ。
+>トヴォ|Were you the one waving at me by the trees?|木のところで僕に手を振ってたの、君だったの？
+>レン|You saw me? Why didn't you wave back?|見えてたの？　どうして振り返してくれなかったの？
+トヴォは左手に見えないハンドルを握り、右手で脇の箱を押さえた。そのまま右手を上げると、箱が落ちた。拾おうとして左手を離すと、自転車まで倒れた。最後に床の上から両手を振ってみせた。
+>レン|Fair enough. I should've walked over to you.|そりゃそうだ。僕からそっちへ行けばよかった。
+>トヴォ|I'd still have had to wait for an answer from work.|どっちにしても、仕事先の返事を待たなきゃならなかったよ。
+>ヴォラ|But I'd have known to ask someone else.|でも、それが分かればほかの人に頼めたわ。
+ヴォラが電話をかけに立った。弟は自分の皿を引き寄せた。冷えた豆の表面に匙の跡がくっきりつく。その跡に米を押し込んで一緒にすくうのがうまい。レンの視線に気づくと、まだ食べるかと皿を押しやった。
+>レン|No, thanks. I was wondering how you'll get the machine home.|もう十分だよ。ミシン、どうやって運ぶのかと思って。
+>トヴォ|She'll have to pay for a ride or wait till next week.|車を頼んでお金を払うか、来週まで待つかだね。
+別の当番が朝の一時間を引き受けてくれた。その人と電話で時間をすり合わせて、あとはトヴォが入る。ミシンはお金を払って取りに行くことにしたと、ヴォラは食卓に戻って言った。レンが財布を出すと、彼女は首を横に振った。
+>ヴォラ|Save your money. You'll need a ride back to town yourself.|しまっておきなよ。自分だって町へ帰る車代が要るでしょ。
+>レン|At least let me pay for dinner.|せめて夕飯代くらい払わせてよ。
+>ヴォラ|We've got a whole sink full of dishes, you know.|流しにお皿が山ほどあるんだけどな。
+レンが皿を洗っていると、トヴォが夕方の写真を見せてくれとせがんだ。手を拭いてカメラを渡した。光のはじけた一枚は、ひどくぶれていた。その前後の二枚を見比べていたトヴォが、ここの色が好きだと枝先を指した。
+>トヴォ|It's the colour of the inside of a mango.|マンゴーを切ったときの中の色だ。
+>レン|Now you've got me hungry again.|そんなこと言うから、またお腹がすいてきた。
+町へ戻る車が来た。ヴォラが近いうちに朝の道を歩こうと言い、トヴォはその足で好きな店へ昼を食べに行こうと言った。片方の靴がまだ乾かないので、弟は裸足のまま軒下まで送りに出た。
+>トヴォ|Give me a shout next time. I can always shout back.|今度は大声で呼んでよ。声なら返せるから。
+>レン|Let's try it now. Tovo!|今やってみようか。トヴォ！
+返事は車の窓を閉めてからも聞こえた。続いて姉の、近所に聞こえるでしょうという大声がした。レンは運転手と二人、町までの道をしばらく笑いながら走った。
 @mg-08|写真より大事なもの|mg03
-道の状況が回復した日、レンとマヤは現地の案内に従ってバオバブ並木へ出かけた。乾き始めた土と緑、巨木の太い幹を、訪問できる場所から眺める。早く写真を撮ろうとする秒針師も来ていた。
->秒針師|Last time we lost the best light. We can't let that happen again.|前回は一番いい光を逃しました。今度こそそうはさせません。
->レン|I'm not here to win against the sun.|僕は太陽に勝つために来たわけじゃありません。
-マヤは撮影に時間を使いたいが、レンは先にしばらく眺めたい。二人はお互いを待たせないよう、各自の時間と集合場所を決めた。人の暮らす場所を背景にするなら許可を得るということも確認する。
->マヤ|I'll take a few shots while you watch. Let's meet back here later.|あなたが眺めてる間に私は何枚か撮るわ。あとでここに集合しよう。
->レン|Perfect. Text me if your plans change.|いいね。予定が変わったら連絡して。
-日の光が傾き、木々の間に影が伸びる。レンは最後の数分だけ一枚撮った。秒針師は撮影の終わりまでシャッターを切り、レンの表情から何か違う楽しみ方があると気づいたようだった。
->秒針師|Won't you regret not taking more?|もっと撮らなくて後悔しませんか？
->レン|I might. But I'd regret forgetting what it felt like even more.|するかもしれません。でも、どんな感じだったか忘れる方がもっと後悔すると思う。
->マヤ|Let's put the cameras away now. Look at that sky.|もうカメラをしまおう。あの空、見て。
-木と木のあいだから光が差し込み、遠くに歩く人の影が小さく伸びた。マヤは離れた位置から木だけを撮り、レンは地面を流れる光を眺めた。以前なら最高の一枚を求めてもっと移動したかもしれない。二人は集合時刻になってから合流し、どんな写真になったかではなく、何を見ていたかを語り合った。
->マヤ|Did you get the shot you wanted?|撮りたかった写真は撮れた？
->レン|I did. And I got to watch the light change, too.|うん。それに光が変わっていくところも見られたよ。
-秒針師はタイマーを見ながら、次の光を撮り逃すなと誘った。レンは手にしたカメラを下ろし、彼に今日は他の客の同意を得た写真だけ使ってほしいと伝えた。片側の青緑のひだが、風に吹かれて彼の細い足から離れた。秒針師は帰りの集合だけは確認しようと答えた。
->秒針師|What are you going to do with the time you save?|写真を撮らないぶん、浮いた時間をどうする？
->レン|Nothing in particular. I just want to be here for a while.|特に何も。ただしばらくここにいたいんです。
-集合場所の近くで、マヤがレンにカメラの画面を見せた。彼女は木の根元から空へ伸びる形を何枚も撮ったが、気に入ったのは傾いた一枚だった。レンは自分なら消してしまいそうな写真だと言い、それでも彼女が気に入った理由を聞いた。秒針師が選びそうな一枚とは違い、二人がその場で笑った記憶が彼女には大事なのだそうだ。レンは自分の撮った一枚をもう一度見直した。
+道が通れるようになった日の午後、宿の受付にマヤが一枚の紙を持ってきた。二股の枝の下で、小さな人影が両手を上げている。講座の見本を一枚もらってきたという。よく見ると、足元がほんの少し地面から浮いていた。
+>レン|How many times did he make you jump?|何回跳ばされたの？
+>マヤ|The first one was his idea. The other six were mine.|最初の一回は先生の注文。あとの六回は私がやりたくて。
+並木までの車を二人で頼んだ。窓の外を流れていく木々の間に、ときおり水が光る。マヤは額を窓に寄せたまま、今日はあの枝の下から夕日を撮ってみたいと言った。跳んでいる間はずっと太陽を背にしていたのだ。
+>マヤ|Will you come and help me find the spot?|どの辺だったか、一緒に探してくれる？
+>レン|Sure. Then I might go off on my own for a bit.|いいよ。そのあとはちょっと一人でぶらぶらしようかな。
+>マヤ|Let's meet back at the car at half past five.|五時半に車のところで落ち合おうよ。
+現地の案内人に歩ける範囲を聞き、マヤの写真に写った幹の重なりを頼りに立ち位置を探した。あと少し右だとレンが言うと、左だと後ろから声がした。振り向くまでもない。砂白の丸い肩の影が地面に落ちていた。
+>秒針師|Two steps to your left. There. Remember me?|左へ二歩。そこです。私を覚えてますか？
+>マヤ|My knees certainly do.|膝がよく覚えてますよ。
+腰の右側で黒い遮光板がかたかた鳴った。秒針師が今日も四秒を狙うのかと聞いてきた。レンが首を振ると、意外そうに、あの日の写真を見せてくれと言った。ぶれた一枚を拡大して、じっと見ている。
+>秒針師|I know what happened here. You looked up.|これ、どうしたか分かりますよ。顔を上げたでしょう。
+>レン|I did. I wanted to see it with both eyes.|ええ。両目で見たくなって。
+>秒針師|I missed a whole lunar eclipse that way once.|私もそれで一度、月食を丸ごと撮り損ねました。
+マヤと別れ、木から少し離れたところで足を止めた。すぐ隣で秒針師が三脚の脚を伸ばしている。時々、頭の上を風が渡る。草は遅れて寝返りを打つ。あたりが黄色くなると、遠い幹の縁から薄い桃色がにじみ出た。夕日が真っ赤になるまでの、こんな色には覚えがなかった。
+>秒針師|Won't you regret not taking more?|もっと撮っておけばよかったと思いませんか？
+>レン|I might. Do you remember what the eclipse looked like?|思うかも。月食、どんなふうに見えたか覚えてますか？
+>秒針師|Every second of it.|一秒残らずね。
+レンは桃色の消えかけた幹を一枚撮って車に戻った。マヤも向こうから走ってきた。腕時計を高く掲げて、私の方が先だという顔をしている。レンが車の後ろからひょいと顔を出すと、構えたカメラががくりと傾いた。
+>マヤ|You made me jump! I thought I had you beat.|びっくりした！　私の勝ちだと思ったのに。
+>レン|Did you just take a picture of my ear?|もしかして今、僕の耳を撮った？
+画面にはぎりぎり耳の入っていない空と、右に大きく傾いたバオバブが二本。マヤは今日の一番はこれだと言った。枝の間に太陽がのぞく見事な一枚も撮れている。どうしてもそちらに目がいくレンを、マヤは肘でつついた。
 >レン|What made you pick that one?|どうしてその一枚を選んだの？
->マヤ|Because I remember laughing when I took it.|撮ったとき笑ってたことを覚えてるから。
->レン|I like that reason.|いい理由だね。
-空の光が消えるまで安全な場所で景色を眺めた。ヴォラには帰ったら写真を見せよう。レンは次に来るときの楽しみまで残せると思った。
+>マヤ|Because I remember laughing when I took it.|撮ったとき笑ってたのを覚えてるから。
+帰りの車で、二人は何度も画面を傾けて木をまっすぐにしてみた。まっすぐにしてしまうと、どうしたことか、ちっともおかしくない。マヤは写真を傾いたままレンの携帯に送った。
 @mg-09|鍵を預けずに
-宿の部屋で荷造りしていたマヤは、次の場所へ進む。レンにも同行する案を示したが、彼はあと一泊してヴォラと朝の道を見たいと思っている。旅仲間が違う方向へ進むのは寂しいが自然なことだ。
->マヤ|Are you sure you don't want to come with me?|本当に一緒に来なくていいの？
->レン|I'm sure. I'd like one more morning here.|うん。ここでもう一度朝を迎えたいんだ。
-マヤの宿の手配を手伝うのではなく、それぞれ自分の手配をする。レンは宿主に空室を尋ね、費用を確認して一泊延ばした。ヴォラにも散歩の時間に無理がないか聞いた。
->レン|Do you still have time for a walk tomorrow?|明日はまだ散歩する時間ある？
->ヴォラ（メッセージ）|A short one, if the weather's good. I'll need to get back to work afterwards.|天気がよければ短い散歩ならね。そのあとは仕事に戻らないと。
-マヤは乾いたカメラバッグに荷物を詰めた。別れのための食事では、ケープタウンでレンが食べたものや彼女が好きな料理について話した。旅人は時折、数日しか会っていないのに昔からの友達のようになる。
->マヤ|Keep in touch, will you?|連絡を取り続けてね。
->レン|Of course. Send me a picture of something I haven't seen.|もちろん。僕がまだ見たことないものの写真を送ってよ。
-マヤは宿のテーブルに地図を広げ、次の町の予定を説明した。レンが手伝いを申し出る前に、彼女はもう自分で移動を相談してあると言う。二人とも長い旅の財布を気にしているが、行きたい場所は少しずつ違う。帰国してから撮った写真を見せ合う約束をし、レンは旅先の知り合いを友人と呼べるようになったことが嬉しかった。
->マヤ|Keep in touch, will you? I'd like to hear about Brazil.|連絡ちょうだいね。ブラジルの話も聞きたいな。
->レン|Definitely. Send me some photos when you get there, too.|もちろん。そっちも着いたら写真を送ってね。
-別れの食事のあと、マヤは自分が撮った写真の中からレンと一緒に見た夕日の一枚を送った。レンは他人が写っていないものか確かめ、彼女が出発してから家の友人へ見せてもよいか尋ねた。マヤはその一枚ならいいよと言い、二人の名前を書いたメモを荷にしまった。
->マヤ|Don't lose my number. We might end up in the same city again.|連絡先なくさないでね。また同じ町に行くかもしれないし。
->レン|I won't. And don't wait for me to be the one to get in touch.|なくさないよ。連絡するのも僕を待たなくていいからね。
-チェックアウトするマヤは、レンに宿の共有棚に残したお茶を使ってもよいと教えた。レンは彼女の次の行き先を地図で聞きながら、二人で同じ景色を追った数日を思い出す。彼女は次の宿でゆっくり洗濯したいと言い、観光地の名前より先にその予定を指で数えてみせた。レンは一緒に過ごす旅は楽しいが、自分の洗濯の時間まで誰かに決められたくないと思い、二人で笑った。
->マヤ|My first stop is the laundry, believe it or not.|びっくりするかもしれないけど、まず洗濯よ。
->レン|That sounds like the perfect plan.|最高の計画だね。
->マヤ|Then I'll see where the day takes me.|あとは成り行きに任せるわ。
-レンは延泊の領収書をしまい、明朝の集合時刻を自分の手帳に記した。ヴォラの仕事はヴォラのもの、明日の旅程は自分のものだ。
+夜、宿の洗濯紐に掛けておいたシャツが一枚なくなっていた。中庭に出ると、マヤが自分のシャツの袖から、レンのシャツの袖を引き出している。風に吹かれて二枚まとめて地面に落ちたらしい。
+>マヤ|I'm afraid yours got the worst of it.|悪いけど、そっちの方がひどいよ。
+>レン|Is that mud all the way up to the collar?|これ、襟まで泥だらけ？
+>マヤ|Look on the bright side. You've still got a clean pocket.|いいところも見ようよ。ポケットはまだきれい。
+明日の朝、町を出るマヤは濡れた服を袋に詰めた。次の宿に着くなり洗濯するそうだ。レンが洗い直したシャツを絞っていると、テーブルの上に地図が広がった。マヤの指が海岸沿いに動いて止まった。
+>マヤ|There's room for one more in the car tomorrow.|明日の車、もう一人乗れるよ。
+>レン|I thought you were leaving first thing.|朝一番に出るんじゃなかった？
+>マヤ|We are. You could sleep most of the way.|そうよ。道中、ほとんど寝てていいから。
+一緒に行けば、次の宿でまた洗濯紐の両端を持って引っ張り合う。食べたことのないものが二つ並んでいたら、一つずつ頼んで半分食べたところで皿を取り替える。レンは地図の上をマヤと同じように指でたどった。
+>レン|How long have you known there was a spare seat?|いつから一人分空いてるって知ってたの？
+>マヤ|Since lunch. I've been trying to think of a good reason for you to come.|お昼から。一緒に来てもらううまい口実を考えてたの。
+受付で明朝の車の相談をした。町を出る車と、朝の並木を見て戻る車。もう一泊の部屋代まで足すと、ここに残る方が少し高くつく。迷っている間に、ヴォラから短い返事が来た。
+>ヴォラ（メッセージ）|I can spare half an hour tomorrow morning. Still up for that walk?|明日の朝、三十分なら空くよ。まだ散歩する気ある？
+>レン（メッセージ）|I'd love to. Shall I meet you at the nursery?|ぜひ。苗床で待ち合わせにしようか？
+>レン|Could I keep my room for one more night?|今の部屋にもう一泊できますか？
+マヤのところへ戻ると、夕飯の皿がもう二つ来ていた。レンが口を開く前に彼女は地図を畳んだ。手に持ったままの部屋の鍵を見れば分かるという。二人はしばらく黙って、魚の小骨を取った。
+>レン|I nearly said yes, you know.|もう少しで、一緒に行くって言うところだったよ。
+>マヤ|I know. You'd already started folding my map the wrong way.|知ってる。もう私の地図、逆向きに畳みかけてたもん。
+ケープタウンでナディアに教わった煮込みの話をした。青い唐辛子の種を抜くかどうかで意見が分かれた。最後のひと口でようやく、今日は皿を取り替えていないことに気づいた。マヤが小さくなった魚の身を二つに分けて片方をよこした。
+>マヤ|Will you send me a picture from Brazil? I want to see what you order.|ブラジルから写真送ってくれる？　何を頼むか見たいな。
+>レン|Only if you send me one of your first stop tomorrow.|そっちも明日、最初に寄ったところの写真を送ってくれるならね。
+>マヤ|You really want a picture of somebody's laundry?|そんなに洗濯物の写真が欲しいの？
+翌朝、マヤが鍵を返すために受付をのぞいた。まだ誰もいない。レンが手を出すと、マヤはその手にぱんと自分の手を打ち合わせ、脇にあった返却箱に鍵を落とした。
+>マヤ|There. Now you're free to wave me off with both hands.|これで両手でお見送りできるでしょ。
+>レン|I'll have to put my tea down first.|その前にお茶を置かなきゃ。
+茶を置いた。思い切り両手を振ると、車の後ろの窓で二本の腕が同じように揺れた。やがて道が空になった。自分の車が来るまで十分しかないのに、レンはもう、来たばかりの旅人の地図を横からのぞき込んでいた。
 @mg-10|木の外側の暮らし|mg07
-翌朝、雨の名残で地面の色が深く、草の先に小さな光があった。ヴォラの案内で訪ねた保護対象の地域周辺には太い幹のバオバブが立つ。モロンダバから続く景観は、暮らしと自然保全の双方に結びついている。
->レン|It's so different from yesterday evening.|昨日の夕方とは全然違うね。
->ヴォラ|I told you. In the morning, I come here to work, not to watch the sunset.|言ったでしょう。朝は夕日を見るためじゃなくて、仕事しにここへ来るんだから。
-歩ける道を通り、彼女は共同苗床で育てている苗を見せた。観光写真では大きな木しか見ていなかったが、作業に使う盆や布、土を扱う手の動きもこの場所に含まれる。
->レン|How do you keep track of all these seedlings?|こんなにたくさんの苗をどうやって管理してるの？
->ヴォラ|We label them and keep notes. You have to know which ones you're looking after.|札をつけて記録するの。どの苗を世話してるか分かってないとね。
-遠くから別の旅人が木を撮っている。レンは木に触れたり苗を勝手に動かしたりせず、ヴォラの説明を聞いた。昨日より緑が印象的で、朝早くても人の行き来があった。
->レン|I'd never noticed any of this in the sunset photos.|夕日の写真ではこんなこと全然気づかなかった。
->ヴォラ|You were looking for the trees. Now you're looking around them too.|木を探してたんだものね。今はその周りも見てるわ。
-ヴォラが少し先の道を指し、レンは夕方に見上げた巨木を反対側から眺め直した。朝日で見えた細かな幹の模様は、前に見た黒い輪郭とはまるで違う。共同苗床へ戻ると盆の並びも変わっていて、作業をした人の時間が見える。予定を一晩延ばした理由が、ようやく自分でも分かった。
->レン|I can't believe this is the same road as yesterday.|昨日と同じ道だなんて信じられないな。
->ヴォラ|That's why I told you to come in the morning.|だから朝にも来てって言ったのよ。
-苗床の脇でヴォラが籠に入った乾いた実を見せてくれた。西部の一部ではバオバブの実を使った製品づくりも地域の収入と保全に結びつくのだと聞く。彼女の共同苗床とその製品の事業は別のものだった。レンは土産として何か買える店があるか尋ねる。
->レン|Do you know where I could buy something made locally?|地元で作られたものを買える場所知ってる？
->ヴォラ|We can ask in town. Let's find out who makes it first.|町で聞いてみよう。まず誰が作っているか確かめようね。
-苗床の脇でヴォラが空になった札を取り替えるのを見て、レンは木の名前をノートに書いた。グランディディエバオバブは島の固有種で減少が心配されている。木だけでなく周囲の林や住民の生活との関係も大切だと聞いたことを思い出し、ここでの仕事の内容は彼女本人に尋ねた。ヴォラは苗を数える仲間の声を聞き、自分の持ち場へ戻る。レンは遠くの幹と足元の苗を同じ視界に入れて、一度だけ深く息をついた。
->レン|What are you keeping track of on those tags?|その札には何を記録してるの？
->ヴォラ|Which plants we're looking after. We need to know what belongs where.|世話している苗のこと。それぞれどこにあるのか把握しておかないとね。
->レン|I'd never noticed that part of the work.|そんな仕事があるとは気づかなかったよ。
-トヴォが配達から戻れる時間に合わせて散策を終え、三人は昼食を取った。同じ土地へ二度行った自分の旅程が、初めての日より豊かに感じられた。
+町を出た車の窓が白く曇る。袖で拭うと、昨日、桃色に染まった幹がまるで遠い建物のように見えた。道の両側には思いがけないほど緑が多い。水たまりをよけて歩く人の足元で、逆さになった木の梢が揺れた。
+>運転手|Same place as the other afternoon?|こないだの午後と同じところでいいですか？
+>レン|Yes, please. Have you still got ice in that bottle of yours?|お願いします。その水筒、今日も氷が入ってます？
+>運転手|At this hour? It's full of coffee.|こんな朝早くに？　コーヒーがたっぷり入ってますよ。
+ヴォラは苗床の前でコーヒーを飲んでいた。朝から二人に同じ匂いを嗅がされて、レンのお腹が鳴った。ヴォラは笑って、朝食のパンの端をちぎってくれた。二人で歩けるのは向こうの曲がり角までだという。
+>レン|Which side of the road do you usually walk on?|いつも道のどっち側を歩くの？
+>ヴォラ|Whichever side has fewer puddles. Today you're on your own.|水たまりの少ない方。今日は自分でなんとかしてね。
+道いっぱいの水を回り込むうちに、ヴォラとレンは両端に分かれた。水面の一番長い幹を、二人の影が両側から挟む。ヴォラがふと足を止め、レンの背後を指した。すぐ後ろに木の肌があった。
+>ヴォラ|Can you see the crease that runs all the way up the trunk?|幹のずっと上まで、しわが一本走ってるのが見える？
+>レン|It looks like the seam down the leg of my trousers.|ズボンの脇の縫い目みたいだね。
+昨日の夕方、影になっていた側だ。空を見上げても、二股の枝がどれかは分からなかった。幹の上を這う細いしわは、しばらく歩いて振り返っても一目で見つかった。レンは初めて自分で一本の木を見分けた。
+>レン|What do you call that one with the crease?|あのしわのある木、なんて呼んでるの？
+>ヴォラ|I've never given it a name. Have you got one in mind?|名前なんてつけたことないわ。何か思いついた？
+>レン|I was going to say Trousers, but it only has one leg.|ズボンにしようと思ったけど、片脚しかないな。
+曲がり角で振り返ると、背中にあった朝日が赤土の轍の底まで届いていた。ヴォラが先に歩いていく。レンは道に人がいなくなるのを待って、朝の一枚を撮った。シャツの胸に残っていたパン屑が、風にさらわれた。
+>ヴォラ|Did you get your trousers in the shot?|ズボンは写った？
+>レン|Just the hem, I think.|裾だけかな。
+苗床でヴォラが札に書いてくれた本当の種名は、グランディディエバオバブ。マダガスカル西部の固有種で、絶滅が危ぶまれている。並木を含む一帯で森を守る取り組みがある。ずらりと並ぶ巨木を眺めていたとき、レンにはその数が減っていくところなど想像もつかなかった。
+>レン|Do you grow all the seedlings for this area here?|この辺りの苗は全部ここで育ててるの？
+>ヴォラ|All of them? With the two of us and your stack of trays?|全部？　私たち二人と、あなたが積んだあの盆で？
+日よけの下で仲間が札を読み上げる。ヴォラが帳面の行を爪で追った。数の合わない行が一つあり、二人でもう一度最初から数えた。仲間が笑いながら自分の肘を上げると、下に一鉢隠れていた。
+>レン|How do you keep track of the ones that get moved?|場所を移した苗は、どうやって分かるようにしてるの？
+>ヴォラ|We write down where they went. That one's going under her other elbow.|移した先を書いておくの。あの鉢の行き先は反対の肘の下ね。
+三十分はとうに過ぎていた。レンは日よけを出て、昼にトヴォが戻るまで町で朝食の続きを食べることにした。車に乗る前に一度振り返った。遠い木のしわを捜す目に、今度はヴォラが両肘を思い切り広げているところが飛び込んできた。
 @mg-11|小さな苗の仕事|mg05
-ヴォラとトヴォは他の作業者と翌日の予定を確認する。姉が作業の注意点を弟に伝える。レンは空の盆を運ぶ依頼を受けた。昨日と違い、何をしてはいけないかも先に尋ねられる。
->レン|Which trays should I leave alone?|どの盆には触らない方がいい？
->ヴォラ|Anything with a plant in it. I'll tell you if I need a hand.|苗が入ってるもの全部ね。手が必要なら声をかけるわ。
-トヴォは自分の配達の仕事も続けながら、できる時間に当番をする。姉弟が話し合い、レンは観光客の短い滞在を基準に働き方を決めないようにした。
->トヴォ|I'll be back before the afternoon shift starts.|午後の当番が始まる前には戻るよ。
->ヴォラ|Let me know if anything changes. We'll work it out.|何か変わったら知らせて。相談して決めよう。
-昼休み、レンが次はブラジルへ向かうと話すと、トヴォはどんな町を見たいのか尋ねた。レンは港町の音や踊り、その土地の食べ物に出会いたいと答える。
->トヴォ|Another sunset, then?|じゃあまた夕日を見に行くの？
->レン|Maybe. But I'll make time for breakfast first.|そうかもね。でもまず朝ごはんの時間を取るよ。
-作業の合間にトヴォが昼食の包みを開ける。姉は彼が忙しい日に他の人が当番へ入れるか直接尋ねていた。レンは配達の道と苗床の仕事が一日の中でどう違うか聞くと、トヴォは小さな時計を示して笑う。昨日の失敗の埋め合わせに長居するのではなく、今日頼まれた盆を運び切ってからゆっくり休んだ。
->トヴォ|I've got one more delivery this afternoon, then I'm done.|午後にもう一件届ければ、今日は終わりだよ。
->レン|Shall I meet you for lunch another day, if I come back?|また来ることがあったら、別の日に一緒に昼ごはん食べない？
-トヴォの配達用の鞄には、持ち手を直した跡があった。レンが修理工房の話をすると、彼は次に破れたときどうするか尋ねた。生地の状態を見ずに新しい縫い方は教えられないが、帰国後も写真で相談ならできるとレンは答えた。
->トヴォ|Could I send you a picture the next time it needs fixing?|次に修理が必要になったら写真送ってもいい？
->レン|Of course. I'll show it to someone who knows more about bags than I do.|もちろん。僕より鞄に詳しい人に見せるよ。
-ハルにまた一つ聞いてみたいことができた。
-トヴォは昼食を食べながら、レンの荷がずいぶん重そうだと笑った。彼の配達袋とレンの旅の鞄を並べると、大きさは違っても持ち手に負担がかかる場所は似ている。レンは写真を撮る許可を取り、布の傷んだ部分だけを写した。人の顔や配達先の紙は画面に入れない。ハルに相談できるよう写真の裏に用途をメモする。トヴォはこれならいつか日本で会う理由ができたと冗談を言った。
->トヴォ|So your friend fixes bags for a living?|君の友達は鞄の修理を仕事にしてるの？
->レン|Yes. I'll ask him what he thinks, but I can't promise anything yet.|そう。意見を聞いてみるよ。でもまだ何も約束はできない。
->トヴォ|That's fine. This one's got a few more journeys in it.|いいさ。こいつはまだ何度か旅ができるから。
-ヴォラはそれを聞いて笑った。植物の世話は今日一日で終わらないし、レンが旅立っても続いていく。彼は空の盆を運び終えて手を洗い、昼食代を自分で払った。
+昼前に苗床に戻ってみると、長椅子の下が空っぽだった。さっきまで日よけの中に並んでいた鉢も、半分ほど消えている。通りへ出ると、荷台に盆を重ねた手押し車が、レンの方へでこぼこ道を跳ねてきた。
+>トヴォ|Catch that top one, will you? Mind the edge!|一番上のやつ、押さえてくれる？　縁に気をつけて！
+>レン|I know this tray. I put it there.|この盆、知ってるよ。僕が一番上に置いたんだ。
+ヴォラたちが苗を移し、配達帰りのトヴォが空の盆を引き取ってきたところだった。レンは長椅子の下に膝をついた。先日の雨で膨れた板の端が下がり、前と同じ枚数がどうしても入らない。
+>レン|Can I put the last two on top of the bench?|最後の二枚、長椅子の上でいい？
+>ヴォラ|Leave them by the door. I'd quite like to sit down.|戸口に置いて。そろそろ座りたいわ。
+>トヴォ|Don't get too comfortable. We've got a lunch date.|くつろぎすぎないでよ。昼飯の約束があるだろ。
+三人で手を洗い、トヴォの案内で道沿いの店へ行った。店先に乾いた実が籠いっぱいに盛ってある。一つ取って見せてもらうと、意外に軽い。振ると中でこつんと小さな音がした。
+>レン|Do people here eat the fruit as it is?|この辺では実をそのまま食べるの？
+>トヴォ|I do. I love the bit that sticks to the seeds.|僕は食べるよ。種にくっついてるところが好きなんだ。
+メナベにはグランディディエバオバブの果肉を粉にして売り、収入を得ている人たちがいる。樹皮の繊維から縄も作られてきた。町でその粉を買いたいと言うと、ヴォラは店の人にどこで作ったものを置いているか尋ねてくれた。
+>ヴォラ|They've sold out. We don't make any at the nursery, either.|売り切れだって。うちの苗床でも作ってないしね。
+>レン|Then I'll have whatever he's having. What is that?|じゃあ、彼と同じのを頼もうかな。それ、何？
+>トヴォ|Your lunch. Mine's on its way.|君の昼飯。僕のはこれから来るよ。
+トヴォが目の前の皿を押しやった。下から白い糸が一本ついてきた。膝に載せていた鞄の肩紐からだ。手縫いの白い糸の脇で、元の布の織り目がぱっくり開いている。ヴォラが親指をさすった。
+>レン|How long has that been coming apart?|そこ、いつからほつれてるの？
+>トヴォ|Since this morning. I was hoping she wouldn't notice till after lunch.|今朝から。昼飯が済むまでは姉さんに気づかれずにいたかったな。
+せっかくミシンを取りに行ったのに、ここはまた手で縫うことになりそうだとヴォラは言った。レンが東京のハルの話をすると、トヴォは肩紐を外して卓の上に広げた。穴のすぐ横の布も、光に透かすと薄くなっている。
+>トヴォ|Could you ask your friend where he'd put a patch?|君の友達ならどこに当て布をするか、聞いてもらえる？
+>レン|Can I take a close-up of the tear to show him?|ハルに見せるのに、破れたところを大きく撮ってもいい？
+>トヴォ|Hang on. Let me get the delivery slips out of the way.|ちょっと待って。配達の伝票をどけるから。
+一枚目は縫い目のところで光が反射した。皿をずらし、窓からの明かりを横に受けて二枚目。三枚目は裏側から。傷んだ箇所だけを写してはトヴォに見せる。気がつくと、ヴォラが手を伸ばして二人の皿に蓋をしていた。
+>ヴォラ|How many pictures does one little hole need?|小さな穴一つに何枚写真が要るの？
+>レン|I'm still looking for the right light.|ちょうどいい光を探してるんだ。
+>トヴォ|Well, you've got till the rice gets cold.|じゃあ、ご飯が冷めるまでだな。
+午後の配達には予備の鞄を使うそうだ。レンは携帯の写真に「肩紐の付け根。毎日、重いものを運ぶ」と書き添え、ハルに相談の文と一緒に送った。トヴォの皿も届いた。二人分の蓋を開けると、米の上で小さな水滴が弾けた。今度の写真は三枚とも、くっきりと糸の撚りまで写っていた。
 @mg-12|朝の時間を覚えて|mg03
-最後の朝、ヴォラとトヴォはそれぞれ仕事へ向かう。レンは二人に昨日撮った写真を見せた。夕景の巨木だけでなく、人を入れずに撮った朝の土の道もあった。
->ヴォラ|That's the road I take to work. You made me see it differently.|私が仕事へ行く道ね。違って見えるように撮ってくれたんだ。
->レン|You showed me where to look.|どこを見たらいいか君が教えてくれたんだよ。
-トヴォが荷物を抱えて帰りかけ、レンに食べ物を一つ渡した。彼はもう配達を終えていると思いかけたが、先に尋ねた。弟は今日は別の時間に仕事があるという。
+最後の朝、モロンダバの宿の台所へ下りると、椅子の上に見覚えのある包みがあった。大きな針目の間に、小さな針目が二つずつ。包みの口から、こんがり焼けたパンの頭がのぞいている。
+>レン|I thought we were meeting outside. How long have you been here?|外で待ち合わせだと思ってた。いつからいたの？
+>ヴォラ|Long enough to find out where they keep the tea.|お茶のありかを突き止めるくらいにはね。
+町の用事を済ませてから仕事に行く姉弟が、宿主に断って朝食の卓を借りてくれた。トヴォはもう配達を終えたのだろうか。腕にいつもの鞄がない。レンは急須の取っ手に手をかけた。
 >レン|Do you have time for one last cup of tea?|最後にお茶を一杯飲む時間ある？
->トヴォ|A quick one. I have to leave soon.|一杯だけなら。もうすぐ行かなきゃ。
-三人はわずかな時間を分け合った。次に来たい時期を話すと、ヴォラはそのときの天気も仕事の予定も分からないから近くなったら連絡してほしいという。
->ヴォラ|Don't make a promise for next year. Just tell me when you're coming.|来年の約束までしなくていいわ。来る時に知らせてね。
->レン|I will. And we'll find a time that works for both of us.|そうするよ。そのとき二人の都合がいい時間を探そう。
-宿へ戻る途中、レンは朝の道から見えた小さな仕事場を思い出し、木の写真の横に場所と日を記した。撮った景色がマダガスカル全体を語るわけではないが、自分が歩いた時間の記録にはなる。ヴォラとトヴォに次に来る日を約束しすぎず、ただ元気でいてほしいと伝えた。次の長旅へ向かう荷の中には別の友人へのメモが増えていた。
->ヴォラ|Let us know when you've made it to Brazil.|ブラジルに着いたら知らせてね。
->レン|I will. And I'll be thinking of those trees in the morning.|うん。あの朝の木々を思い出すだろうな。
-宿の台所でヴォラと分けたお茶の香りを思い出しながら、レンは荷物の重さを確かめた。この町で新しく買ったものは少ない。それでも手帳は、苗床で聞いた話やマヤの新しい連絡先で厚くなった。トヴォは別れ際に、次に日本の朝食を見せてくれと笑った。
->トヴォ|Send me a picture of what you eat when you get home.|帰ったら何を食べたか、写真送ってね。
->レン|Deal. Just don't expect it to look as good as your cooking.|約束。君の料理みたいにおいしそうには見えないかもよ。
-宿主から出発の時間を教わったあと、レンは携帯でマヤの短い知らせを読んだ。彼女は洗濯を終え、やっと街へ出たらしい。レンは苗床と朝の道の話を少しだけ返し、互いに次の場所の写真を楽しみにしていると伝えた。リナからは旅の途中で疲れたら予定を減らすように、と気遣う言葉が届いた。レンは次の長い移動で本を一冊読み終えるくらいの時間を取ろうと思った。
->マヤ（メッセージ）|The laundry's done. The adventure can begin again.|洗濯終了。これでまた冒険を始められるわ。
->レン（メッセージ）|Send me a picture when you find somewhere you like.|いい場所を見つけたら写真を送ってね。
->リナ（メッセージ）|And don't forget to get some sleep on the way.|それと移動中もちゃんと寝てね。
-移動の途中、レンはリナに朝の道の写真を送った。旅をすればするほど、見たい場所の数だけでなく、また会いたい人の数が増えていく。ブラジルへ向かう長い道のりの始まりには、巨木の影と朝のお茶の記憶が残った。
+>トヴォ|A quick one. My first delivery's just around the corner.|一杯だけね。最初の配達先がすぐそこなんだ。
+>ヴォラ|Give him the little cup or we'll be here all morning.|小さいのにしてやって。午前中いっぱいかかっちゃうから。
+レンは湯気が収まるのを待って、昨日の朝の道を二人に見せた。赤い轍の底に取り残された水。幹の裾。手前の隅に、白くぼけた小さな点があった。トヴォがそこを拡大した。
+>トヴォ|What's that flying across the road?|道を横切って飛んでるあれは何だ？
+>レン|A bit of your sister's breakfast, I think.|たぶん、君のお姉さんの朝ごはんのかけら。
+>ヴォラ|You managed to get a picture of a breadcrumb in midair?|宙を飛んでるパン屑を撮れたっていうの？
+何度大きくしても、白い点は白い点だった。ヴォラが元の大きさに戻し、しばらく見入った。毎朝歩くこの道に、こんなに赤い色が出るのは何時頃だろう。レンは写真の撮影時刻を呼び出した。
+>ヴォラ|Could you send me that one? The whole thing, with the road.|それ、送ってくれる？　道が入ってる、全体の方ね。
+>レン|It's on its way. Let me know if it doesn't come through.|今送ったよ。届かなかったら教えて。
+トヴォが椅子を引いた。半分残っていた茶を一気に飲み、あちちと言いながらパンを二つに割って、片方をレンの手に押しつけた。立ったまま、もう一つ写真を頼んでもいいかと聞く。
+>トヴォ|Send me a picture of your first breakfast back in Japan.|日本に帰ったら、最初の朝ごはんを撮って送ってよ。
+>レン|Even if it's just a piece of toast?|トースト一枚でも？
+>トヴォ|Especially if it's toast. I want to see the crumbs.|トーストなら大歓迎だよ。パン屑が見たいんだ。
+弟が出たあとで、ヴォラは空の布を畳んだ。四隅を合わせて真ん中を一度手のひらで押す。レンは来年の今頃なら、と口にしかけた。カレンダーをひと回りして同じ日に同じ町にいる自分が、どうにも浮かんでこない。
+>レン|I wish I knew when I could come back.|今度いつ来られるか、分かればいいんだけどな。
+>ヴォラ|Just give me a little notice. I might have a sewing machine to pick up.|少し前に知らせてね。ミシンを取りに行く日かもしれないから。
+>レン|How's it running, by the way?|そういえば、ミシンの調子はどう？
+>ヴォラ|Like a dream. You should hear it go.|快調よ。あの音、聞かせてあげたいくらい。
+宿の部屋へ戻るとマヤから写真が届いていた。物干し紐にシャツが一枚。もう一枚干せるだけの隙間をわざと空けて撮ったように見えた。リナには朝の道の写真と、明け方までかかってようやく荷造りを終えた話を送った。
+>マヤ（メッセージ）|The laundry's done. The adventure can begin again.|洗濯終了。また冒険を始められるわ。
+>レン（メッセージ）|That shirt looks lonely all by itself.|シャツ、一枚じゃ寂しそうだね。
+>リナ（メッセージ）|Get some sleep on the way, will you? The photos can wait.|移動中はちゃんと寝てよ。写真はあとでいいからね。
+ブラジルに着いたら知らせるとヴォラに約束して、長い乗り継ぎの旅に出た。ひと眠りして、乗り場の椅子で目を覚ますと、ヴォラから九秒の音が届いていた。たたたた、と走って、止まる。遠くで自転車の泥よけがこすれる。最後に笑い声。イヤホンを片耳ずつ深く差し直し、レンはもう一度、あの家の朝を聴いた。

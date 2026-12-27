@@ -1,262 +1,294 @@
 @za-01|山を背にした町|za01
-ケープタウンに着いた日の午後、レンは雲をかぶるテーブルマウンテンを見ていた。ある時まで山そのものだと思っていた灰色が、ゆっくり形を変える。宿から旧市街の方へ歩く途中、風に押された一通の封筒を見つけ、すぐ近くで探していたナディアに返した。
->レン|Excuse me, did you drop this?|すみません、これ落としませんでしたか？
->ナディア|Oh, that's mine. Thank you! I didn't even notice.|あ、それ私のです。ありがとう！全然気づかなかった。
-ナディアが抱えていた地図には、古い住所が書き込まれていた。レンが宛先を地図で探そうとすると、彼女はここは昔の家の住所なのだと言った。兄とその場所を訪れたいらしい。
->レン|Are you looking for a house you used to live in?|昔住んでいた家を探しているんですか？
->ナディア|I'm looking for where it stood. It's not that simple, though.|家が建っていた場所を探してるの。でもそう簡単じゃなくて。
-山の方を見上げているレンに、ナディアはこの辺りの歴史を知りたければ第六地区博物館を訪れるとよいと教えてくれた。自分も明日、そこで古い町の地図を見たいという。
->レン|Would you mind if I came with you?|一緒に行ってもかまいませんか？
->ナディア|As long as you don't mind me taking my time.|私がゆっくり見るのに付き合ってくれるならね。
-待ち合わせる時刻を決めたあと、二人で宿へ戻る方向に数軒の店をのぞいた。日差しは明るいのに、風を受けると急に寒い。ナディアが封筒を抱え直すのを見て、レンも自分の地図を折って上着の内側へ入れた。店の棚の焼き菓子からは甘い匂いがして、少し先まで歩くつもりが立ち止まってしまう。
+ケープタウンに着いて一時間、レンはまだ山のてっぺんに見当をつけかねていた。灰色の岩の端だと思っていたところが、見る間に下へ垂れてくる。風がシャツの背を膨らませた。くるぶしに紙の角が当たった。
+>レン|Excuse me, did you drop this?|すみません、これ、落としませんでしたか？
+>ナディア|Oh, thank goodness. I thought it had gone down the drain.|ああ、よかった。側溝に落ちたかと思った。
+女の人が手にしているのは地図だった。両手をふさいでいるその地図も風に持っていかれそうで、初対面の二人はしばらく肩をくっつけて紙を畳んだ。ナディアと名乗るのに、彼女は一度、口から鉛筆を外した。
+>レン|Shall I tuck the envelope in here?|封筒、ここに挟みましょうか？
+>ナディア|The other way up, please. There's writing along the fold.|上下を逆にしてくれる？　折り目のところに字があるの。
+日の当たる側にまわすと、封筒の裏に、横に寝かせたような小さい字が見えた。表の宛先は母が昔暮らした家で、裏はそこまでの道順だという。長いこと、二つ折りのまま裁縫箱の底に敷いてあった。
+>レン|Are you looking for the house?|その家を探してるんですか？
+>ナディア|I'm looking for where it stood. My brother and I can't agree on the corner.|家が建ってた場所をね。どの角だったかで兄と意見が割れてるの。
+ナディアが地図を広げていたのは、明日、第六地区博物館へ行く下調べだった。もう一度兄を誘いたい。その前に自分の足で歩くつもりだという。レンも宿でもらった案内を出した。同じ館の名前に丸をつけてある。
+>レン|Would you mind if I came with you?|僕も一緒に行っていいですか？
+>ナディア|As long as you don't mind me taking my time.|私、見るのに時間かかるけど、それでよければ。
+待ち合わせの時刻を決めたところで近くの店の扉が開いた。熱いバターの匂いがまともに来た。つい二歩ほど中へ入ってから、レンは昼に乗り継ぎの途中でパンを一つ食べたきりだったのを思い出した。
 >レン|Could I have two of those, please? The ones on the left.|あの左側のを二つください。
 >店員|Would you like them warmed up?|温めましょうか？
-店先のベンチで、ナディアがさっき折れた封筒の角を確かめて地図に挟んだ。旅人が行きたい観光地の目印ではない、自分で時間をかけて探したい場所なのだと教えてくれた。レンは店で買った焼き菓子を一つ差し出した。
->レン|Would you like one? I bought more than I can eat.|一つどう？　食べきれないくらい買っちゃって。
->ナディア|Only if you let me buy the tea tomorrow.|じゃあ明日のお茶は私におごらせてね。
-坂を下る途中、ナディアは通りの向こうに見える山を指した。山が見えれば方角が分かる、とレンが得意げに言うと、彼女は雲に隠れたらどうするのと笑った。宿の近くまで来たのに曲がる道を一本間違え、二人は店主に尋ねて戻る。彼女は古い地図を開かず、今日の道を覚えるよう促した。風で赤い紙袋が転がる。店主が拾い、二人はお礼を言った。
->ナディア|You can't always count on the mountain being visible.|いつも山が見えるとは限らないよ。
->レン|Fair enough. I'll remember the corner with the red door.|確かに。赤い扉のある角を覚えておくね。
+店先のベンチで、二つのうち、角に砂糖が固まっている方をナディアに勧めた。手のひらで受けた屑を口へ放り込んで、彼女は宿の場所は分かるかと聞いた。レンは大きく胸を張った。
+>ナディア|Let me buy you a cup of tea tomorrow.|明日のお茶は私におごらせてね。
+>レン|Deal. I can find my way back as long as I keep the mountain behind me.|じゃあ、お願い。帰りは山を背にして歩けば分かるよ。
+>ナディア|And if you can't see it?|山が見えなくなったら？
+五分後、赤い扉の店先で道を尋ねていた。山は雲の中。ナディアは一緒に間違えたくせに、腕を組んで店主と同じ方へうなずいている。確かに見覚えのある扉だった。行きに見たときは開いていた。
 >店主|It's the next turning, not this one.|曲がるのはここじゃなくて、次だよ。
-ナディアと別れ、レンは宿で夕食を取った。タンディから滝の写真が来る。画面の向こうの水煙と窓の向こうの雲。これまで知らなかった町を明日は誰かの記憶から見ていくことになった。
+>レン|I'll remember the corner with the red door.|赤い扉の角、覚えておきます。
+宿でタンディから届いた滝の写真を眺めていると、携帯がまた鳴った。ナディアからだ。「赤い扉の、一つ先よ」。手帳を開いた。たった今、自分の字で書いた「赤い扉を曲がる」の一行に、どうにか二文字をねじ込んだ。
 @za-02|昔と今の角|za07
-第六地区博物館でレンは、かつての通りを描いた地図と住民の残した記憶に触れた。アパルトヘイト下の1966年、第六地区が白人専用の居住地区に指定され、住民が強制移住させられてきた歴史がある。展示を読み、ナディアは母親が話していた住み慣れた町から離れた日のことを思い出した。
->ナディア|My family used to talk about this street as if it were still there.|家族はこの通りのことを、今もあるみたいに話してたの。
->レン|Did everyone remember it the same way?|みんな同じふうに覚えていたの？
-写真の前で彼女はしばらく黙った。母から聞いたことと兄から聞いたことは少し違う。二人は昔家族が暮らしていた場所を歩いたときも、曲がる角をめぐって言い争ったという。
->ナディア|My brother remembers things I don't. Sometimes I think he remembers them differently on purpose.|兄は私が忘れてることを覚えてるの。わざと違うふうに思い出してるんじゃないかって思うこともある。
->レン|Maybe you saw different things, even when you were together.|一緒にいても違うものを見てたのかもしれないね。
-展示を奥へ進むと、住民がかつての通りを記した資料が見えた。レンは歴史を一度見学したから理解したことにはならないと感じた。
->ナディア|I'd like to see this corner again, if we can find it.|この角をもう一度見てみたいの。見つかればね。
->レン|We'll take a look. You decide how far we go.|見に行こう。どこまで行くかは君が決めてね。
-館内の地図の前で、レンは足を止めたまま通りの名前を追った。展示に並ぶ記憶はそれぞれの住民が持っていたもので、一つの家の記憶をそのままナディアの家族に重ねることはできない。彼女は地図上の一角を眺めてから、母の話を思い出すため、もう少し時間が欲しいと伝えた。レンは離れた展示へ移る。
+翌朝、バイテンカント通りの第六地区博物館で、ナディアは真っ先に上を見た。幾つもの古い通りの名が重なっている。地図に目を落としたかと思うと、また顔を上げる。丸めた唇が、声を出さずに名前を読んでいた。
+>ナディア|My family used to talk about this street as if it were still there.|うちではこの通りのこと、今もあるみたいに話してたの。
+>レン|How did your mum say it?|お母さんはどう発音してたの？
+二度目は速かった。前後に買い物のおつかいを頼む言葉がついた。レンにも二度言わせ、母なら今ので通じたと笑った。展示の説明にあった一九六六年二月十一日という日付を境に、彼女の声が途切れた。
+>レン|Was that the day your family had to leave?|ご家族が家を出させられたのは、その日？
+>ナディア|No. Mum was still living there after that.|ううん。母はそのあともしばらくあそこで暮らしてた。
+アパルトヘイト下のその日、政府は第六地区を白人専用の居住地区に指定した。やがて大勢の人が家を追われた。母が自分の家を出た日のことを話すときは、いつも朝から借りに行った荷造りの紐の話が長かったという。
 >ナディア|Would you give me a few minutes here on my own?|ここで少し一人にしてもらえる？
->レン|Of course. I'll be just over there when you're ready.|もちろん。準備できたら、あっちにいるね。
-展示でかつての街路名を見たあと、ナディアは持参した地図の印がずれていることに気づいた。レンは書き直すべきだと口にしかけたが、その印をつけた人は彼女の母だった。新しい位置の候補は別の紙に書き、元の印を残すことにした。
->ナディア|Could you hold this while I make a note?|メモする間、これ持っててくれる？
->レン|Sure. I won't fold it the other way.|もちろん。逆には折らないよ。
-彼女は母の赤い印と、自分の鉛筆の印を見比べてから二枚を重ねた。
-展示を出たところで、レンは博物館の設立にまつわる説明を読み返した。ここでは家を失った人々の話を残すことが、今日の町を考える仕事にもつながっている。ナディアは自分の持つ封筒について調べる日を別に作りたいと言った。レンは自分が日本で祖母の古い写真を見ながら、同じように地名を聞いた夜を思い出した。彼女の家族の記憶と、自分の体験を同じものにはしない。
->レン|Would you like to spend a little more time here?|ここでもう少し時間を過ごす？
->ナディア|Not today. There's a lot for me to think about.|今日はいいよ。考えることがたくさんあるから。
->レン|Of course. We've got all afternoon.|もちろん。午後はまだたっぷりあるよ。
-博物館のあるバイテンカント通りに出ても風は止まず、山の上の雲がまだ動いている。昔の住所に似た場所を見つけても、それは今ここで誰かが暮らす場所。二人はその前提で出発した。
+>レン|Of course. I'll be just over there when you're ready.|もちろん。向こうにいるね。
+一九九四年、博物館は通りの地図と七十五枚の街路標識を掲げて開館した。強制移住を経験した人たちが記憶を語り、次の世代が聞きに来る。レンは一つの通りにいくつもの人の手が加わった跡を、少し離れて眺めた。
+>ナディア|Can I borrow your notebook? I need something to lean on.|手帳、貸してくれる？　下敷きにしたいの。
+>レン|Here, use the back. It's a bit firmer.|はい、裏を使って。そっちの方が硬いから。
+母の赤い丸があるのは、通りを一本越えたところだった。ナディアは小さな別紙をあてて鉛筆で角を写し取った。紙がずれるたび、赤い丸の中に入っては出ていく細い十字に、レンは妙にやきもきした。
+>レン|Would it help if I held that edge down?|そっちの端、押さえようか？
+>ナディア|Yes, right there. Mind the pinholes.|うん、そこ。針の穴に気をつけて。
+裁縫箱の底で、針が何度も貫いていた。ずっと前、祖母と古い写真を整理した夜、レンも裏の地名をボールペンでなぞろうとして叱られた。あのときは祖母の字が薄くなることしか心配していなかった。
+>レン|Can you still read the directions?|道順の字はまだ読める？
+>ナディア|Most of it. There's a hole where it says which way to turn.|だいたいね。どっちに曲がるかってところに穴があるの。
+通りへ出て、約束のお茶を飲んだ。ナディアは冷めるまで一度も口をつけず、ようやく飲み干してから、母の印のほうから歩いてみたいと言った。レンには紙を押さえた指の腹に、細かな穴の感触が残っていた。
+>レン|How far do you want to go today?|今日はどこまで行きたい？
+>ナディア|As far as we can get without knocking on anyone's door.|よそのお宅の戸をたたかずに行けるところまで。
+勘定を済ませて通りを渡った。歩きだしてすぐ、ナディアがごく小さな声で何か言った。さっき覚えたばかりの通りの名だった。今度はレンにも、その前についているおつかいの中身が、パン二つと分かった。
 @za-03|いま住む人と話す|za02
-古い地図と現在の通りを見比べていると、近くの住人アミーナが二人に気づいた。ナディアが古い住所について尋ねた。アミーナは自分の家の周囲について知っている範囲で話してくれた。
->ナディア|Do you know what used to be here? It's perfectly fine if you don't.|この辺りに昔何があったか、ご存じですか？分からなくても大丈夫です。
+母の赤い丸とナディアの鉛筆の十字の間を二往復したところで、二人は買い物用のカートの行く手をふさいでいたことに気づいた。持ち主は大きな空の鍋を小脇に抱えている。レンが飛びのくと、鍋のふたが歩道に落ち、立ったまま走った。
+>レン|I've got it! Shall I put it back on?|つかまえました！　ふた、戻しましょうか？
+>アミーナ|Better put it in the trolley. I'll wash it later.|カートに入れといてくれる？　あとで洗うから。
+アミーナは車輪の一つを靴で蹴って正面に向けた。貸した鍋を返してもらった帰りだという。ナディアは地図を小さく畳み直し、通りの名前だけを見せた。尋ねる間、手の中で鉛筆が一周した。
+>ナディア|Do you know what used to be here, by any chance?|ひょっとして、この辺に昔何があったかご存じですか？
 >アミーナ|Not much, I'm afraid. My family came here much later.|あまり知らないんです。うちが来たのはずっと後なので。
-レンはせっかくの場所だからと写真を撮りたくなったが、住まいも人も許可なしに写さないことにした。アミーナが通りの先の店を教えてくれる。週末はそこに知り合いと買い物に行くらしい。
->レン|Where do you like to go around here?|この辺りでよく行く場所はどこですか？
->アミーナ|There's a little shop I love just down that way. They know what I like.|少し先にお気に入りの小さなお店があるの。私の好みを覚えてくれてるわ。
-アミーナも昼食を取るところだと聞き、三人で教わった店へ向かった。アミーナの話と、ナディアの家族の昔の住所は別々に覚えておきたい。レンは自分が時折旅人の都合で街を単純に説明してしまうことを思い返す。
->ナディア|She lives here now. I don't want her to feel like her life doesn't count.|今ここに住んでるのは彼女だから。今の暮らしをないことにされたなんて思ってほしくないの。
->レン|You can care about the past without ignoring the present.|今を大切にしながら昔のことも思えるよね。
-食堂の窓の外でアミーナの知り合いが通り過ぎ、彼女は手を上げて挨拶した。ナディアが幼いころに食べたものを話すと、アミーナは自分は別の味が好きだと言った。レンはメニューに知らない名前が並ぶのを楽しみ、二人が何を頼むのか尋ねる。三人の会話は昔の住所から、今晩何を食べるかへと自然に変わった。
->レン|What's your favourite thing on the menu?|このメニューで一番好きなのは何？
->アミーナ|It depends on the day. Today I'd go for that one.|日によるね。今日はあれがいいな。
-食堂の奥から煮込んだ食事の匂いがして、アミーナは自分の分を注文してからレンにどのくらい食べるか聞いた。ナディアは故郷で食べた料理と同じものを探したつもりが、自分の家の味でなければ同じではないと気づいたようだった。
->アミーナ|Would you rather share, or have a plate of your own?|取り分ける？　それとも一人分ずつ頼む？
->レン|Let's share, if that's all right with both of you.|二人ともよければ、分け合おうよ。
-隣の卓が空くとアミーナは席を寄せた。古い住所よりも、彼女が今日どこへ行くかという話のほうが増えていた。
-昼食の会計でレンはまとめて払おうと財布を出した。アミーナは自分の分を払うと譲らず、釣り銭を受け取って窓際の店員と明日の仕事の話をする。ナディアは彼女の予定の多さに驚き、次に訪ねるならどんな曜日がいいかと聞いた。レンは二人が夕方また会う約束を取り付けると思っていたが、今日は店で話せただけで十分らしい。水を飲み干し、空いた席を次の客へ譲った。
->アミーナ|I've got a long shift tomorrow, but it was lovely meeting you.|明日は長い勤務だけど、会えてよかったわ。
->ナディア|Likewise. Don't let us keep you.|私も。引き止めちゃってごめんね。
->レン|Shall we leave the table clear?|卓を空けていこうか？
-店を出るとき、レンは再び来たいと伝えた。ナディアも母の作った料理を思い出したと言う。夕食は二人で、観光客がよく歩く通りから少し離れた場所を探すことにした。
+>ナディア|Thanks anyway. We've been going round in circles.|ありがとうございます。同じところをぐるぐる回ってて。
+二階の窓が開き、子供の手が伸びて洗濯物を一枚取り込んだ。窓越しの山を狙っていたレンはカメラを下ろした。アミーナが二人の顔を見比べて、自分が三度も二人とすれ違ったわけをようやく呑み込んだ。
+>アミーナ|Have you two eaten yet? I'm on my way to get lunch.|二人ともお昼は済んだ？　私、これから食べに行くの。
+>レン|Is it far? I think we've passed that gate six times.|遠いですか？　もうあの門の前、六回は通った気がします。
+教わった食堂には、カートの取っ手にぴったりの高さの、なめらかに擦れた柱があった。アミーナはそこに車を預け、鍋を椅子に座らせた。三人が席に着く前に、小皿に入った唐辛子の酢漬けが来た。
+>レン|What's your favourite thing on the menu?|ここの一番のお気に入りは？
+>アミーナ|You're looking at it. I order the fish just to go with these.|目の前にあるでしょ。これを食べたくて魚を頼むの。
+揚げたての白身魚を割ると、衣の下から湯気が上がった。レンは酢漬けを一切れのせた。酸っぱくて、噛むと甘い。そう言おうとしたところで辛さが来た。鍋が一席を占めていなければ、水に手が届いたのに。
+>レン|Could you pass the water before I change colour?|僕の顔の色が変わる前に、水、取ってもらえますか？
+>ナディア|Too late. Here you go.|もう変わってるよ。はい、どうぞ。
+ナディアは母が刻んだ青い唐辛子のことを話した。大きいのを選べば子供でも食べられたという。アミーナは黙って一番大きいのをレンの皿へ移した。食べなかった。彼女はますますレンが気に入ったようだった。
+>アミーナ|Would you mind watching my things while I pay?|お勘定してくる間、荷物を見ててくれる？
+>レン|I was going to get yours as well.|僕が一緒に払おうと思ってたんですけど。
+>アミーナ|Save it for your next trip round the block.|次にひと回りするときのために取っときなさい。
+釣り銭を数えながら戻ったアミーナは、明日は自分から長い勤務を引き受けたから、今夜のうちに大鍋いっぱいスープを作ると話した。ナディアが次にこの辺に来たらまた会えるかと尋ねた。
+>アミーナ|Try me here on a Saturday. I like that seat by the window.|土曜ならここをのぞいてみて。あの窓際の席が好きなの。
+>ナディア|I'll look out for the pot.|お鍋を目印にするわ。
+店を出ると、鍋のふたが車輪の回る調子に合わせて鳴った。ナディアは十字をつけた紙をポケットにしまい、次の土曜はひとりでもここへ来られると言った。二人はカートの音が一度もしなかった通りを選んで帰った。
 @za-04|地図より長い道|za03
-朝の空が明るくなり、レンはナディアと街の展望を楽しんだ。雲の切れ間からテーブルマウンテンの輪郭が現れる。彼女は昔兄妹で山が見える道を歩き、遠回りして帰ったと話した。
->レン|Why did you take the long way home?|どうして遠回りして帰ったの？
->ナディア|My brother liked making up stories about the people we passed.|兄はすれ違う人を見て物語をでっち上げるのが好きだったの。
-レンは東京の近くで生まれ育ったこと、家を離れてからも馴染んだ通りを思い出すことを話した。リナにこれまで何度も旅の話をしたが、自分の帰る場所の話は少なかったかもしれない。
->レン|It's hard to explain a place you've known all your life.|ずっと知ってる場所のことって、説明するのが難しいよね。
->ナディア|Especially when someone remembers it differently.|誰かと記憶が違うと、なおさらね。
-階段の途中で風が強くなり、二人は引き返して店に寄った。明日なら兄のユスフが電話をくれるはずだとナディアは言う。連絡を代わりにしてほしいという意味ではない。
->レン|Would you like me to leave you two to talk?|二人で話せるよう、僕は席を外そうか？
->ナディア|Yes, please. I'll tell you how it went later.|そうしてくれる？あとでどうだったか話すね。
-店でナディアは母が家で紅茶をいれてくれたときのカップの色を覚えていると話した。レンは東京の古い修理工房でハルが使うマグカップを思い出す。写真の中の故郷より、大きさや手触りが先に蘇る。リナへ短い連絡を入れようと思ったが、ナディアの話がまだ終わらない。画面を伏せて最後まで聞いた。
->ナディア|Is there a place back home that always makes you feel better?|故郷で、行くといつも元気が出る場所ってある？
->レン|My friend's workshop. There's always something to fix and someone to talk to.|友達の工房かな。直すものも話す相手もいつもいるんだ。
-店の人が風で立て看板をしまい始めた。ナディアは入り口に置かれたカップを持ち、レンに次に会ったら兄の好きな食べ物も尋ねたいと話した。彼の子供時代は自分の記憶と違ったかもしれない。レンはハルのマグカップの傷なら分かるのに、最後に一緒に飲んだ時の話題を思い出せなかった。
->ナディア|Do you call home very often when you're away?|旅に出てる時、家にはよく電話する？
->レン|Not as often as I should. I usually send pictures instead.|もっと電話すればいいんだけどね。たいてい写真を送って済ませちゃう。
-街を見下ろせる場所でレンは雲が切れるのを待った。ナディアは歩き疲れた足を気にして先に休む場所を探す。山を撮る計画と彼女の歩幅の間で迷ったレンは、カメラをしまい、肩紐を緩めてベンチを探した。帰り道の店には窓際の椅子が二つ空いていた。レンが紅茶を注文すると彼女は、母の話をするならここがいいと言って腰を下ろした。
->レン|Would you rather sit down for a bit?|少し座って休んだ方がいい？
+土曜の朝、空の青さに目が痛んだ。テーブルマウンテンの稜線が端から端までくっきり見える。昨日の十字からどこへ行くのかと思ったら、ナディアが広げたのは地図の裏で、山の絵からぐるりと一本、鉛筆の道が延びていた。
+>レン|Is that the way you used to walk home?|それが昔の帰り道？
+>ナディア|One of them. We took this one when my brother had a good story going.|いくつかあるうちの一つ。兄の話が面白いときはこっち。
+母が第六地区を追われ、別の町で子供を育てるようになってからの道だ。山の見えるところまで出て、大通りを渡り、同じ側へ渡り直す。兄ユスフはすれ違う人の身の上を、歩きながらでっち上げたという。
+>ナディア|See that man with the two hats? What do you think he does?|帽子を二つ持った人がいるでしょ。何してる人だと思う？
+>レン|Sells hats? Business looks pretty good.|帽子売り？　ずいぶん売れたみたいだね。
+>ナディア|Yusuf would have made him a man with two heads.|兄なら、頭が二つある男にしたね。
+なるほど一つはいま鞄の中で寝ているのか、とレンが相槌を打つ。ナディアは階段の途中で膝に手をついて笑った。ややあって、笑い終わっても手が膝から離れないのに気がついた。
+>レン|Would you rather sit down for a bit?|ちょっと座って休もうか？
 >ナディア|Yes, please. My legs are done for today.|うん、お願い。今日はもう足が限界。
->レン|Let's get something warm, then.|じゃあ温かいものを飲もう。
-レンはホテルの前から山をもう一度見上げた。風向きのせいか雲は形を変えていた。どの角度の山も本当なのに、家族の記憶だけ一つの形に決めようとしていたのかもしれない。
+また雲が出ていた。風に吹き払われる一瞬を待って撮ろうと構えたが、先に店の看板が倒れかけた。カメラをしまい、立て直すのを手伝った。窓辺の椅子が二脚空いていたので、そこで紅茶を頼んだ。
+>ナディア|When you go home, where do you go first?|帰ったら、真っ先にどこへ行くの？
+>レン|My friend Haru's workshop. There's always something to fix and someone to talk to.|友達のハルの工房。直すものも話す相手もいつもいるんだ。
+東京の近くで育ったレンが、もうひとりで電車に乗れるようになったころの話をした。目的の一駅先で降りて、知らない側から家へ帰る遊び。いつも同じクリーニング店に出てしまうのが悔しかった。
+>ナディア|Do you still do that?|今でもやるの？
+>レン|I suppose I do. The tickets cost a lot more now.|そういえば、やってるね。切符がだいぶ高くつくけど。
+ミルクを足したとたん、窓に映るナディアの手の中で紅茶が明るくなった。兄とは長く会っていない。最後に母の町を訪ねたとき、どの角を曲がるかでもめ、別々に帰った。電話は日曜に兄のほうからかけてくるという。
+>ナディア|I can always tell when he's about to hang up.|兄が電話を切る直前って分かるの。
+>レン|What gives him away?|どこで分かるの？
+立てた匙をカップの縁で、ち、ち、と二度鳴らした。紅茶を飲み終えると必ずそうする。それから電話を切る。明日こそ、その音がする前に、もう一度あの角へ行こうと誘うつもりだと彼女は言った。
+>レン|Would you like me to leave you two to talk?|電話が来たら席を外そうか？
+>ナディア|Please. I'll come and find you afterwards.|お願い。終わったらそっちへ行くね。
+宿に戻って、ハルが送ってきた車輪の写真を拡大した。隅に見覚えのある青いマグが写っていた。縁の欠けたところをいつも親指で押さえている友人の手を思い出せるのに、最後に聞いた声がすぐには出てこなかった。
 @za-05|日曜に聞く声
-日曜、ナディアは待っていた電話を受けた。兄ユスフとは長い間会っていないが、日曜に連絡をくれることは知っていた。レンは別の席に移動し、コーヒーを飲みながら今日の予定を見る。
->ナディア|I'd like us to go and look at the old neighbourhood together.|昔の町を一緒に見に行きたいな。
->ユスフ（電話）|I'd rather see you somewhere we can sit down and talk.|できれば座って話せるところで君に会いたいよ。
-通話のあと、ナディアは思っていた返事がもらえなかったと言った。兄は会いたくないのではなく、会う場所に違う希望がある。レンは二人の話を勝手に仲裁しないよう気をつけた。
->レン|Maybe we can ask him where he'd feel comfortable.|どこなら落ち着いて会えるか、聞いてみてもいいかも。
->ナディア|He never used to talk like that. Or perhaps I never listened.|前はそんな話をする人じゃなかったのに。それとも私が聞いてなかっただけかな。
-その午後、ユスフは妹の承諾を得て、レンも短い通話に加わってよいと伝えた。兄は翌日の予定を確認する時間を取る。かつての地図でなく、本人の住む町の話から聞くことになった。
->ユスフ（電話）|I can make some time tomorrow after work.|明日、仕事のあと少し時間を作れるよ。
->レン|Thanks. Let me know what works for you.|ありがとうございます。ご都合のよい時間を教えてください。
-ナディアが携帯を置いて手を温める間、カップから立つ湯気はすぐ窓側へ流れていった。レンは自分も旅の途中で家からの連絡を待つことがあると話す。相手に聞きたいことがいくつもあるのに、声を聞くと別の話をしてしまう。ナディアは兄に次に聞くことを一つだけ紙へ書いた。
->ナディア|I think I asked too many questions at once.|一度に聞きすぎたかもしれない。
->レン|Maybe just ask him what he'd like to do next.|次に何をしたいかだけ、聞いてみたら？
-午後の通話でユスフは妹に、仕事を終えてからなら町のどこかで時間が取れると言った。レンは声に笑いが混じるのを聞いて、ナディアに翌日会えるかもしれないと伝えたくなる。だが具体的な会い方はまだ二人で話している途中だ。
->ユスフ|I can make some time after work, but let me check first.|仕事のあと時間を作れるよ。ただ先に確認させて。
->レン|Of course. I won't make any plans for you.|もちろん。僕が二人の予定を決めたりしないよ。
-通話の途中でレンは自分の空いた時間を書き出した。あとでこれを兄妹の予定と取り違えてしまうことになる。
-帰ってからの通話の話になり、ナディアは兄の声を聞きながら料理が冷めてしまった日が以前あったと笑った。レンは自分もリナと話していて食堂の閉店を告げられたことがあると返す。二人は声しか届かない時間にも、相手の生活が動いていることを語り合った。レンは今日の連絡を急いでまとめたいと思うが、ナディアの携帯の充電は少なくなっていた。次の通話のため、短いケーブルを彼女に貸した。
->ナディア|Could I borrow your charger? Mine's back at home.|充電器借りてもいい？　私のは家に置いてきちゃった。
->レン|Of course. It's in the front pocket of my bag.|もちろん。鞄の前のポケットに入ってる。
->ナディア|Thanks. I'll call him when I'm ready.|ありがとう。準備ができたら兄に電話する。
-電話が切れるとナディアはずっと握っていた封筒をテーブルに置いた。レンは通話で得た情報だけを頭に留める。兄妹の次の時間はどんな場所に作れるだろう。
+日曜の朝、昨日と同じ店で、ナディアの携帯が鳴った。彼女はまだバターを塗っている途中のパンを、塗った面を下にして皿に置いた。レンは自分のコーヒーだけを持って、奥の席へ移った。
+>ユスフ（電話）|Can you hear me over that racket?|こんなにうるさくて、聞こえるか？
+>ナディア|Just about. Are you doing the washing-up?|どうにかね。洗い物してるの？
+兄は流しに匙を落としたところだった。ナディアは受話口を手で覆い、深く息を吸った。昨日の階段で笑っていたときより胸が苦しい。いつもならいちばん長くかかる、天気の話を飛ばした。
+>ナディア|I'd like us to go and look at the old neighbourhood together.|昔の町を一緒に見に行きたいの。
+>ユスフ（電話）|I'd rather see you somewhere we can sit down and talk.|僕はどこか、座って話せるところで会いたいな。
+>ナディア|You do want to see me, then?|じゃあ、会いたいとは思ってるの？
+返事は水音に消えた。蛇口を閉めて、もう一度言ってもらった。会いたいよ、と兄は言った。電話が終わるころには皿の上のバターがすっかり固まり、ナイフで剝がすとパンが真ん中から裂けた。
+>ナディア|Could I borrow your charger? Mine's back at home.|充電器借りてもいい？　家に置いてきちゃった。
+>レン|Of course. It's in the front pocket of my bag.|もちろん。鞄の前のポケットに入ってるよ。
+コードが短くて、二人とも壁際に移った。充電を待つ間にナディアが、兄にもう一度電話をするから付き合ってほしいと言った。自分があの角の話を始めたら、足を軽く蹴ってくれればいい。
+>レン|How about I just tap the table?|テーブルを軽くたたくのはどう？
+>ナディア|I might need something stronger.|それじゃ効かないかも。
+昼をまわって兄から連絡が入った。妹の友達で、一緒に町を歩いたという人に会ってみたい。あの角で妹がどうしていたか、聞きたいことがあるという。二人に断ってからレンも通話に加わった。
+>ユスフ（電話）|Ren, could you meet me after work tomorrow? Just the two of us.|レン、明日仕事のあと会えるかな。二人だけで。
+>レン|I can do that. Anywhere in particular?|大丈夫です。場所はどこか決まってますか？
+兄が挙げたパン屋の名をレンは予定表の月曜の欄に入れた。火曜も水曜も夕方からなら自分は空いている。ついでに火曜の欄に、三人で集まるのに分かりやすいところを一つ、仮に入れておいた。
+>ユスフ（電話）|I can usually get away by six. I'll let you know if I'm running late.|たいてい六時には上がれる。遅れそうなら知らせるよ。
+>レン|I'll wait inside the bakery, then.|じゃあ、パン屋の中で待ってます。
+兄は妹と二人で話したいと言った。レンは椅子を離れ、窓辺でハルに短い声の便りを吹き込んだ。一回目は声を作りすぎて、二回目は笑ってしまい、三回目は東京へ電話をかけているように話せた。
+>レン（音声）|Haru, are you still drinking out of that chipped mug?|ハル、あの欠けたマグ、まだ使ってるのか？
+>ハル（音声）|You're a fine one to talk. How old's that bag of yours?|お前が言うかね。そのザック、何年使ってんだよ。
+返事はすぐに来た。声を忘れていたのが嘘みたいだった。ナディアはまだ電話をしている。たたく役目を忘れていたテーブルに肘をついて、レンはハルの返事を五回聞いた。五回とも「お前」で頰が緩んだ。ナディアがコードを巻きながら戻ってきた。足を蹴られなくて済んだね、と笑った。
 @za-06|別の帰り先
-レンはユスフの了承を得て、彼の仕事が終わるころに待ち合わせた。兄は現在の町で働き、毎日見える風景を好んでいる。妹が覚えている遠回りの道は、ユスフには帰りたくても帰れない場所の記憶につながるという。
->ユスフ|I don't mind remembering the good times. I just don't want to start there.|楽しかったことを思い出すのが嫌なわけじゃない。ただ、そこから始めたくないんだ。
->レン|Where would you like to start?|どこから始めたいですか？
-二人は食事を買い、今の暮らしについて話した。ユスフは妹が昔好きだった味を覚えている。それより今何を食べたいかが知りたいと笑う。
->ユスフ|I haven't seen her in a while. I wonder what she likes to eat these days.|しばらく会ってないんだ。最近どんなものが好きなのかな。
->レン|Why don't you ask her?|本人に聞いてみたらどうですか？
-帰りの途中、店の窓で古い都市の地図を使った架空の展示広告を見た。折り線の入った薄灰色のロングジャケットを着た展示企画者、宛名師は封筒形の銀色ブローチを胸につけ、昔の住所を訪ねる取材を募っていた。
->宛名師|A real address makes a story people can believe.|実際の住所があれば、みんなが信じられる物語になりますよ。
->ユスフ|My family's address isn't material for your exhibition.|家族の住所はあなたの展示の材料じゃない。
-ユスフは店の入口で仕事用の袋を肩から下ろし、やっと一日の荷物が軽くなったと言った。宛名師の展示の表紙には整った街路の線があったが、ユスフは昔の家の写真より最近買った食材のことを妹に話したいらしい。彼は紙袋の中を見せた。レンには分からない味なので、どんな食べ方をするか尋ねた。
->レン|Is that something you and Nadia used to eat together?|それはナディアと昔よく一緒に食べたもの？
->ユスフ|Sometimes. I'd like her to try this one, though.|時々ね。でも今は、この味を試してみてほしいんだ。
-宛名師の薄灰色の衣服は背中で折り線が重なり、肩に沿わない大きな面を作っていた。展示広告の封筒形の銀色ブローチと同じ形が襟にも見える。ユスフが誘いを断ると、彼は妹のほうはどう思うだろうとレンに聞く。
->宛名師|Wouldn't she want a picture to remember the day by?|その日の記念に写真を残したくはないですか、妹さんは？
->ユスフ|Ask her yourself. Don't ask him to answer for her.|彼女に直接聞いてくれ。彼に代わりに答えさせないで。
-レンは紙袋を持ったユスフの横へ戻った。断った本人より主催者の方が困っている顔をしていた。
-宛名師は展示の最初の頁だけは決まっていると言い、胸元の銀の留め具を外した。封筒に見立てた形だが、開く中身は空だった。古い住所を紙に書いて渡せば、来場者が物語を理解しやすくなるという。ユスフは仕事袋を床に置かず、宛名師の手にある空の紙を見た。父の家の話と、今働いて帰る家の話とでは、自分が来場者に知らせたい内容が違うと告げた。レンは彼の横から紙に手を伸ばさなかった。
->宛名師|People need somewhere to begin. One address would do.|人はどこかを出発点にするものです。住所が一つあれば十分でしょう。
->ユスフ|That's your beginning, not necessarily mine.|それはあなたの出発点ですよ。僕のとは限らない。
->レン|Let's leave it blank for now.|今は空白のままにしましょう。
-レンとユスフはその場を離れた。宛名師が求める展示の内容が彼の希望とは違うのは明らかだ。ユスフが妹と直接話したいことを、レンは正確に持ち帰るつもりでいた。
+月曜、パン屋で携帯で教え合ったシャツの色を頼りにレンを見つけたユスフは、名乗る前に仕事鞄を肩から下ろした。鞄の幅だけ片方の肩が高くなっている。妹の言っていた通り、電話で聞いた声から想像したより十歳は上に見えた。
+>ユスフ|When you got to the corner, did she cross the road?|角に着いたとき、妹は道を渡ったかい？
+>レン|We crossed a few times. Why do you ask?|何度か渡りました。どうしてですか？
+最後に妹と行った日、ユスフは道路の向こう側で妹を待った。ナディアは背中を向けたまま、とうとう戻ってこなかった。家に帰って電話でなじられた。私を置いて帰るなんて、と。
+>ユスフ|I could see her the whole time. I thought she could see me too.|ずっと妹が見えてたんだ。向こうからも僕が見えてると思った。
+>レン|Would you go back with her?|また一緒に行きたいですか？
+>ユスフ|I don't mind remembering the good times. I just don't want to start there.|楽しかったことを思い出すのはいいよ。ただ、そこから始めたくないんだ。
+店員が一日の残りのパンを棚の片側へ寄せた。ユスフは干しぶどうの入った丸パンを二つ買い、一つをレンによこした。割ると果実のまわりが飴色に透け、指の間からカルダモンが香った。
+>ユスフ|She used to pick out the raisins and give them to me.|妹はよく干しぶどうをほじくり出して僕にくれたよ。
+>レン|Does she still do that?|今もそうなんですか？
+隣の貸し画廊で、椅子が一脚、通りへ運び出された。金の細い枠の中に旧市街の地図があり、手前の椅子に座ると頭の上にちょうど白い札が来る。写真展の参加者を募集しているらしい。
+>ユスフ|That's the trouble. I haven't the faintest idea.|それがさ、まるで見当がつかないんだよ。
+>宛名師|Would you care to try the chair? There's no charge for a portrait.|お掛けになりませんか。肖像写真は無料ですよ。
+薄灰色の長衣が二重の肩から斜めに折れて、細い腰をくるんでいる。白い球のような袖が椅子を引いた。左胸には封筒形の銀色ブローチ。宛名師と名乗る男が一人で企画する展覧会だった。
+>レン|Is this part of the museum's programme?|博物館の催しですか？
+>宛名師|No, it's my own show. I photograph families where they used to live.|いえ、私個人の展覧会です。ご家族を昔お住まいだった場所で撮るんです。
+宛名師が銀の留め具を開く。小さく畳んだ紙を抜き、四角い空白を爪でなぞった。ここへ住所を入れ、写真の上に掲げるのだという。ユスフは店で包んでもらったパンの口をもうひと巻き締めた。
+>宛名師|People need somewhere to begin. One address would do.|見る人には手がかりが要ります。住所を一つ頂ければ。
+>ユスフ|My family's address isn't material for your exhibition.|うちの住所を展示に使うのはお断りします。
+男の目がレンに移った。妹さんの分だけでも、と言う。パン屋の窓は開け放してあった。レンの手の中で、まだ半分残っているパンが急に冷たくなった気がした。
+>宛名師|Wouldn't she want a picture to remember the day by?|妹さんは記念に一枚お望みでは？
+>ユスフ|Don't ask him to speak for her.|妹の返事を彼にさせないでくれ。
+通りの向こうまで来て振り返ると、額の中の道が椅子の背に突き刺さって見えた。ユスフは口の端のパン屑を払って、会いたいと伝えてくれ、と言った。自分で電話もする、と。レンには椅子がもう一脚、横に並んで見えた。座面の高さを揃えたら、兄妹の背丈はどのくらい違うのだろう。
 @za-07|気持ちを取り違えた
-午後の天気は下り坂。レンはナディアと会い、兄が仕事のあと時間を取れると言っていたことを説明した。ナディアの表情が明るくなったのを見て、レンは自分の希望だった「昔の家へ行けると思う」を付け加えてしまった。
->レン|He wants to see the old place with you eventually.|いつかは君と昔の場所を見に行きたいって。
->ナディア|He said that? That's wonderful.|そう言ってたの？　よかった。
-宛名師が近くの店に取材の案内を持って現れた。ナディアは断ったが、昔の家の場所で兄妹の再会を写真にしたらどうかという誘いに少し心を動かされてしまう。
->宛名師|A reunion at the old address would be a powerful image.|昔の住所での再会なら、心を打つ写真になります。
->ナディア|It's for us, not for the camera.|私たちのための再会です。カメラのためじゃありません。
-ユスフから「昔の場所を訪ねる約束はしていない」という連絡が届く。ナディアが再び寂しそうな顔をしたので、レンは自分が付け加えた言葉の重さに気づいた。
->レン|I'm sorry. That was me assuming what he'd want, not what he actually said.|ごめん。彼が実際に言ったことじゃなくて、僕が勝手にそうだろうと思ったんだ。
->ナディア|Please don't tell me things just to cheer me up.|私を元気づけるために話を変えないで。
->レン|You're right. I'll tell him exactly what I've done.|その通りだね。僕が何をしたか、彼にきちんと話すよ。
-ナディアが封筒を開きかけたとき、レンは兄との会話を頭の中でなぞった。ユスフは「時間が取れる」と言っただけで、古い住所へ行くとは一度も言っていない。妹が何を知りたいか理解したつもりになり、一番美しい結末を勝手に想像した。レンは兄から聞いた言葉を手帳の端に書いてナディアに見せた。
->レン|This is the part I remember him saying.|彼が言った言葉で覚えているのはここまで。
->ナディア|Let me check that with him.|それは兄に確認してみるわ。
-レンが息をつく間もなく、ナディアは封筒をしまった。宛名師の前ではこれ以上詳しい話をしたくないようだった。レンはすぐ答えを取りに行くのではなく、彼女と店の奥の静かな席へ移った。
->レン|Would you rather talk without me for a while?|少しの間、僕抜きで話したい？
->ナディア|Then please tell him exactly what you told me.|じゃあ、あなたが私に言ったことを、そのまま兄に伝えて。
-彼女は兄が冷たく聞こえる理由をレンに説明してほしいのではなかった。レンは自分の間違いを二人ともに伝えることにした。
-雨宿りに入った軒で、ナディアは首をかしげながら、兄が今日どの店に行きたいと言っていたか尋ねた。レンは答えを思い出そうとするたびに、自分の想像した古い通りの景色が混ざる。仕事のあとなら時間がある、という言葉しか聞かなかった。携帯の予定表を開くと、彼自身が書いた集合場所が見えた。レンはその欄を消し、ナディアに画面を見せた。
->レン|This was my idea. Yusuf didn't suggest this place.|これは僕が考えた場所だよ。ユスフが提案したわけじゃない。
->ナディア|I'm glad you've told me. Please don't arrange anything else yet.|話してくれてよかった。まだ他の手配はしないでね。
->レン|I'll tell him exactly what I told you.|君に話したことをそのまま彼にも伝えるよ。
-雨が落ち始めた。レンは宛名師の提案から離れても、自分自身が美しい再会の絵を先に描いてしまった。今から直せるのは、二人の気持ちではなく自分の言ったことだけである。
+火曜の昼、ナディアの仕事がひと区切りつくのを待って、レンは昨日のパン屋で落ち合った。二晩続けて泊まる分の宿代を、朝のうちに払ってきた。木曜の朝に発つまでに、三人であの角を歩きたかった。
+>ナディア|Well? Did you get on with him?|で、兄とはうまくいった？
+>レン|We did. He wants to see you.|うん。君に会いたいって。
+ナディアの顔が明るくなる。窓の外を雲の影が走った。降りだす前なら、まだ山が見える。頭の中で、昨日の椅子に二人が腰掛けて笑った。レンはそこに自分の立つ位置まで、はっきり思い描いた。
+>レン|He wants to see the old place with you eventually.|いつかは君と昔の家のあったところへ行きたいって。
+>ナディア|He actually said that? About going back?|兄がそう言ったの？　また行きたいって？
+>レン|Yes. He just doesn't want to start there.|うん。ただ最初はほかのところがいいって。
+先に口から出た「うん」が、後半を言い終えても耳に残った。ナディアはもう兄に短い文を打っていた。うれしい。今夜でもいいよ。送信の小さな音がして、一瞬、店中の音が遠のいた。
+>ナディア|Where did he say we should meet first?|最初はどこで会おうって？
+>レン|I've got a place in my calendar. Hang on.|予定表に場所を入れてあるよ。ちょっと待って。
+ガラス越しに白い袖が動いた。宛名師が隣の画廊から案内状を持ってきて、店の許しを得て窓際に積んだ。一番上の紙に、知らない家族が肩を寄せた写真があった。ナディアの指がその一枚を引き出した。
+>宛名師|A reunion at the old address would make a wonderful photograph.|昔のご住所で再会なさったら、いい写真になりますよ。
+>ナディア|Could we have a print without putting it in the show?|展示に出さずに、私たちだけで一枚もらうことはできますか？
+男は案内状を裏返した。無料撮影の条件に、展示とその宣伝に使う旨が小さく刷ってある。ナディアはもう一度、表の写真を見た。二人並んだうちの片方が笑い出す直前の、頰のふくらみまでよく写った写真だった。
+>宛名師|The free sitting is for exhibitors only.|無料でお撮りするのは出展なさる方だけです。
+>ナディア|Then I'll pass. It's a lovely picture, though.|じゃあ遠慮します。でも、いい写真ですね。
+店の奥へ移ったところで、兄の返事が届いた。ナディアは携帯をレンに向けた。数字の並んだ時刻のところを爪で何度も押す。兄の返事と、レンの予定表の集合場所が、二つの画面に並んだ。
+>ユスフ（メッセージ）|I never said I'd go back to the old address. Where did you get that idea?|あの住所へまた行くとは言ってないよ。どうしてそう思ったの？
+>ナディア|When did you put that in your calendar?|その予定、いつ入れたの？
+日曜だ。兄に会ったのは月曜。赤い扉の角、午後六時半。自分で入れた集合場所を見たら、日曜に向かいに座っていたナディアの皿の上の、真っ二つに裂けたパンまでよみがえった。
+>レン|On Sunday. I picked that corner myself, before I even met him.|日曜だ。あの角は僕が自分で決めた。お兄さんに会う前に。
+>ナディア|And the part about him wanting to go back?|兄がまた行きたがってるっていうのは？
+>レン|I made that part up. I'm sorry.|そこは僕が勝手に付け足した。ごめん。
+予定を消した。白く戻った欄の向こうでナディアが自分の携帯で兄に送った「うれしい」の文字を眺めている。ここからは消せない。店の窓に雨の粒が一つずつつき始めた。ナディアは電話を手にしたまま言った。
+>ナディア|I want him to hear exactly what you told me.|私に言った通りのこと、兄にも聞かせて。
 @za-08|僕が言ったこと
-レンは兄妹に都合のよい時間を聞き、三人の通話を用意した。まず自分の発言を元の言葉と分けて伝える。二人が互いに抱くものを説明する役にはならない。
->レン|Yusuf, I gave Nadia the impression that you'd agreed to visit the old address. Those were my words, not yours.|ユスフ、昔の住所を訪ねることに同意したみたいにナディアに伝えてしまった。それは僕の言葉で、あなたの言葉じゃなかったです。
->ユスフ|I appreciate you telling me. But I need to speak to my sister myself.|話してくれてありがとう。でも妹とは自分で話したい。
-レンは通話の場から離れた。珈琲の向こうに窓があり、山の雲が底の方へ伸びて見える。兄妹は長く話したのち、ナディアの今の家で会うことに決めた。
->ナディア|I don't know if we'll ever go back to that corner together. But he wants to come for dinner.|いつかあの角に一緒に行けるかは分からない。でも夕飯には来てくれるって。
->レン|I'm glad you asked him yourself.|君が自分で聞けてよかった。
-通りに戻ったレンは宛名師と再びすれ違った。展示の依頼を受けたわけではないと告げ、写真も住所も渡さないと確認する。
->宛名師|Without the address, how will people know the family's story is real?|住所がなければ、それが本当の家族の物語だとどう分かるんです？
->レン|Some stories aren't mine to tell in the first place.|そもそも僕が語っていい話じゃないものもありますから。
-宛名師と別れてから、レンは近くの店で雨を避けながら自分がリナに送った旅の文章を読み返した。彼女も違う街で働いていて、離れているときには声の調子を想像するしかない。レンも夕食へ招かれたので、そのことを伝え、次に会うときはリナが行きたい場所も先に聞くと書いた。ほどなく短い返事が来る。
->リナ（メッセージ）|Have a lovely dinner. Tell me about it when we meet.|楽しい夕食を。会ったときに話を聞かせてね。
->レン（メッセージ）|I will. Where would you like us to go next?|うん。次、二人でどこへ行きたい？
-ナディアから届いた今の家の住所は画面で確認しただけで、旅の手帳には書き写さなかった。彼女はレンが来るなら一品だけ持ってきてと言い、兄の好きなものは兄に直接聞くと笑った。
->ナディア|Could you bring something for us to drink?|何か飲み物を持ってきてくれる？
->レン|Gladly. Anything you don't like?|喜んで。嫌いなものはある？
-それなら誰かの気持ちを代弁する必要はない。レンは買い物のメモに飲み物とだけ書いた。
-レンは雨に濡れた傘を畳んで、店の奥の席に移った。携帯に彼の早合点についてリナへの説明を書き始めたが、家族の古い住所までは伝えないことにする。彼女の返事は短かった。レンが人と会う予定を何度も変えてきたことを笑い、今度二人で過ごす日は午後を空白にしてはどうかと提案した。レンは画面の時差を見て、彼女が仕事を終えたか先に尋ねた。
->リナ（メッセージ）|Can we leave one afternoon free next time?|次は午後を一日分、空けておかない？
+パン屋の裏手に雨をよけられるくぼみがあった。二人でそこに立って、ユスフの休憩を待った。レンは頭の中で何度も謝った。言い方を考えるたびに、一番初めの主語が「僕」から「誤解」にすり替わった。
+>ナディア|He's got ten minutes. Are you ready?|十分なら話せるって。いい？
+>レン|Yes. Can we both be on the call from the start?|うん。最初から二人で電話に出てもいい？
+ユスフの耳にも雨が聞こえるらしい。声が遠いと言われ、レンはもう一度最初からやり直した。今度は何を言ってしまったのか、そのひと言をそっくり繰り返した。
+>レン|Yusuf, I told Nadia you wanted to go back to the old place with her someday.|ユスフ、僕はナディアに、いつか一緒に昔の家の跡へ行きたいとあなたが言ったって伝えました。
+>レン|You never said that. She asked if I was sure and I said yes. I'm sorry.|そんなこと言ってませんよね。念を押されたのに、僕はそうだって答えた。ごめんなさい。
+しばらく雨に混じって、紙を揉むような音だけがした。ユスフの昼の包み紙かもしれない。なぜ、と聞かれるのを待っていた。答えを用意してあったのはそこだった。
+>ユスフ（電話）|So that's why she sounded so happy.|だからあんなにうれしそうだったのか。
+>ナディア|I was happy. I still want to see you.|うれしかったよ。今だって会いたいよ。
+>ユスフ（電話）|Ren, could you give us the rest of my break?|レン、休憩の残りは妹と二人で話させてくれるかい？
+店先へ戻ると、宛名師が外の椅子を布で拭いていた。写真の件で妹さんの気が変わったら、と名刺を出され、レンは受け取らなかった。男の手には、行き場を失った名刺がぶら下がっていた。
+>宛名師|Without the address, how will people know the family's story is real?|住所がなければ、実在する家族の話だとどう分かるんです？
+>レン|I can't give you their address or their pictures. Please leave them out of it.|住所も写真もお渡しできません。二人は企画から外してください。
+雨垂れが軒を伝って、端から太い一本になって落ちた。レンは靴のつま先でその流れを二つに分けた。とうに十分は過ぎていた。ナディアが戻ってきたとき、右の靴だけが色を変えていた。
+>ナディア|He's coming over for dinner tomorrow. I finally told him I've got a table now.|明日うちに夕飯を食べに来るって。やっとうちにテーブルを買ったって話ができた。
+>レン|I should get going. I've taken up enough of your day.|僕はもう帰るね。ずいぶん時間を取らせたし。
+>ナディア|Wait. There are three chairs, you know.|待って。椅子は三つあるんだよ。
+兄もいいと言った。来るなら飲み物を持ってきて。そう言ったあと彼女は、さっきのことはまだ腹が立つと、同じ調子で付け加えた。レンは招かれたのがうれしくて、腹を立ててもらえたことも少しうれしかった。
+>レン|I'd love to come. How about some apple juice?|ぜひ行きたい。りんごジュースはどう？
+>ナディア|Fine by me. I'll ask him what he'd like.|私はそれでいいよ。兄の分は聞いてみる。
+別れてからリナに、自分がついた嘘の話を書いた。名前と地名を抜いても、恐れていたよりずっとよく伝わった。手帳の「リナと一日」を指で隠して、次に会う日をどう過ごしたいか尋ねた。
+>リナ（メッセージ）|Can we leave one afternoon free next time?|次に会うとき、午後は一日、空けておかない？
 >レン（メッセージ）|I'd like that. Are you still at work?|いいね。まだ仕事中？
->リナ（メッセージ）|Just finished. Now I can finish my coffee in peace.|終わったところ。これでゆっくり珈琲が飲める。
-自分は手伝いになれるのか、とレンはしばらく考えた。行くなら物語をまとめるためでなく、ただ食卓の客として行こうと思う。
+>リナ（メッセージ）|Just finished. Now I can finish my coffee in peace.|終わったところ。これでゆっくりコーヒーが飲める。
+せっかくだから丸一日、と書きかけた。待てよ。彼女は午前中に何をしたいのだろう。そもそも丸一日会えると思っていることを、彼女に一度でも話しただろうか。レンは手帳の文字をそのままにして、右の靴に詰める古新聞をもらいに店へ戻った。
 @za-09|今の住所を書こう|za05
-ナディアが兄に送るのは、今住んでいる家の住所だった。レンが手にしていた古い地図は本人に返した。子供のころの記憶をたどるためのものを、旅行者の手元に留め置く理由はない。
->ナディア|I'll send him the address and a few landmarks that will help.|住所と、目印になるものをいくつか送るわ。
->レン|Does he know what time dinner is?|夕食の時間は伝えてある？
->ナディア|We're keeping it flexible. He's coming after work.|時間には余裕を持たせてるの。仕事のあとに来るから。
-夕食は翌日になったので、レンは宿の仲間と港の方へ出た。風が弱まり、町と山の風景が一度に見える。魚の料理を前に、同行者が何をしていたのか聞いてきた。
->同行者|Have you been exploring the city with someone from here?|ここの人と街を回ってたの？
->レン|I've been learning about the city. A friend let me see part of her life, but that's her story to share.|街のことを学んでたんだ。友達が暮らしの一部を見せてくれたけど、話すのは彼女自身だよ。
-レンは博物館で知った歴史と個人的に話してもらったことを分けて話した。仲間は翌日博物館へ足を運びたいと考えた。夕暮れの山をリナに送る。
+火曜の午後、雨がやんだころ、ナディアから写真が届いた。白い紙に描いた道順の下半分だった。上半分には兄にだけ送る言葉があるらしい。二本の線が角を曲がり、最後はごく小さな四角い食卓になっている。
+>ナディア（電話）|Can you tell which way to turn from that drawing?|その絵でどっちに曲がるか分かる？
+>レン|I can if I'm walking towards the shop. Is that what you meant?|店に向かって歩いてるなら分かるよ。それで合ってる？
+>ナディア（電話）|Exactly. I'll put that in before I send it to him.|そうそう。兄に送る前にそう書き足すね。
+ナディアが用紙の上に書いたのは、今自分が住んでいる家の住所だった。兄が尋ねるまで、一度もうちに来たことがないのを忘れていたという。レンにも別に届いた宛先を確かめた。翌日の夕食まで、まだ一日ある。
+>レン|Did you find out what he'd like to drink?|お兄さん、飲み物は何がいいって？
+>ナディア（電話）|Apple juice. We could have saved ourselves a phone call.|りんごジュース。電話一本、節約できたね。
+宿の台所でパンの袋を開けたら、同室の旅行者が魚を食べに出ないかと誘いに来た。財布の中身を数えた。パンを明日の朝にまわして、今夜は魚を半分こすることにした。
+>レン|Would you be up for splitting a portion of fish and chips?|フィッシュ・アンド・チップス、一皿を二人で分けない？
+>旅行者|Sure, as long as I get my own chips.|いいよ。ポテトだけは自分の分を別に頼むけど。
+Ｖ＆Ａウォーターフロントの水辺で、二人は揚げた魚をナイフで分けた。船の出入りする港の向こうに山がある。仲間がその両方を一枚に収めようと立ち上がるたびに、鴎が一歩、ポテトの山へ近づいた。
+>旅行者|Could you keep an eye on my food for a second?|ちょっと僕の皿、見ててくれる？
+>レン|You've got about three seconds.|三秒くらいなら持ちそうだよ。
+危うく守り抜いたポテトを二本、礼に分けてもらった。仲間はレンがここ数日、誰と歩いていたか知りたがった。第六地区博物館の話をした。通りの名を一つ覚えて帰ったことも。
+>旅行者|Was it someone who used to live there who showed you round?|案内してくれたのは昔そこに住んでた人？
+>レン|I went with a friend. You'd have to ask her about her family.|友達と行ったんだ。家族のことは彼女から聞いてもらいたいな。
+友達、と言ってから、まだそう呼んでいいか考えた。向かいの旅人はもう朝の計画を立てていた。自分も館へ戻って、あの日最後まで見られなかった展示を見ようか。窓の白い光がたちまち橙に変わった。
+>旅行者|Would you be free for a walk tomorrow morning?|明日の朝、一緒に散歩できる？
+>レン|I'll walk you to the museum. I need to be back before lunch.|博物館まで一緒に歩くよ。昼前には戻らなきゃ。
+写真を一枚リナに送った。山の左端が窓枠で欠けていたが、彼女の好きな色の空だった。ほどなく、リナの指先が写った写真が返ってきた。爪の先が一つだけ、ほとんど同じ色に塗ってある。
 >リナ（メッセージ）|I love that sky. Wish I could see it with you.|その空、いいね。一緒に見られたらいいのに。
->レン（メッセージ）|Next time let's spend a whole day somewhere without a plan.|次はどこかで丸一日、予定なしで過ごそうよ。
-港へ出ると、海に面した町の食堂で働く人と客の声が混じり合っていた。仲間は山を背景にした写真を撮る場所を探すが、雲は不思議なほど早く移り変わる。レンは魚の料理を味わいながら今日の午後に約束がない時間を楽しんだ。旅仲間が明日も一緒に歩くか尋ねるので、翌日は夕食の手伝いがあるので昼までなら空いていると伝えた。
->旅行者|Would you be free for a walk tomorrow morning?|明日の朝、散歩できる？
->レン|Until lunchtime, yes. I have plans later on.|昼までならね。そのあと予定があるんだ。
-港の係留設備の向こうから船の音が聞こえる。山が雲で隠れても海の色は明るかった。レンは買い物袋に明日の飲み物を入れ、宿へ戻る道を仲間と歩いた。同行者は第六地区博物館へ一緒に来ないかとまた誘ってくれる。
->仲間|Would you like to join me in the morning?|明日の朝、一緒に行かない？
->レン|I can come along for a while, but I'll need to leave before lunch.|少しなら一緒に行けるよ。でも昼前には帰らないと。
-それでも旅先で会ったばかりの人がもう一度誘ってくれたことが嬉しかった。
-海面に白い光が走るたび、仲間は撮影しようと立ち上がった。レンは魚の皿を前に、船が動くのをしばらく眺めていた。港には観光のために歩く人のほか、荷を運ぶ人や仕事から帰る人もいる。仲間は明日の見学時間を決めるため携帯を出した。レンは宿の鍵をポケットから確かめ、自分は夕食までに一度戻る必要があることを伝えた。旅人同士の予定は同じでなくてよい。
->同行者|I'll go early, then. Maybe we'll bump into each other later.|じゃあ早めに行くね。あとでばったり会えるかも。
->レン|That'd be nice. Have a good visit.|そうだといいね。楽しんできて。
->同行者|You too. Enjoy your dinner tomorrow.|君も。明日の夕食、楽しんでね。
-ナディアから明日は雨になりそうだと知らせがあった。兄の道順の確認だけ手伝ってほしいという。レンはそれ以外に予定を足さなかった。
+>レン（メッセージ）|What did you have in mind for the morning?|午前中は何かしたいことがあるの？
+>リナ（メッセージ）|Sleep. You can start without me.|寝るの。先に始めてていいよ。
+港を離れる前に、りんごジュースを一本買った。ナディアから、明日も降りそうだから兄が迷ったら迎えに出てもらえるかと届いた。引き受けてから、もう一本買いに戻った。三人で二杯ずつ飲めるように。
 @za-10|迎えに行く雨
-夕食の日は急な雨で空が暗くなった。ユスフから仕事が予定より長引いたと連絡が入る。ナディアは食事の準備を続け、温かいまま待てるようにしている。
+水曜、博物館の前で宿の仲間と別れ、昼前に洗濯物を取り込んだ。靴下はまだ冷たかった。夕方、ナディアの台所でジュースを冷蔵庫に収めたときには、雨が窓を流れ、隣の屋根さえ波打って見えた。
 >ユスフ（電話）|I'm running a bit late. Don't hold dinner on my account.|少し遅くなる。僕のために夕飯を待たなくていいよ。
 >ナディア|Come when you can. We'll be here.|来られるときに来て。こっちで待ってるから。
-レンは頼まれた通りに、兄と安全な待ち合わせ場所を確認した。雨で道が見づらい。ユスフには無理に歩き続けず、落ち着いてから移動してもらった。明かりのある場所で再会した。
->ユスフ|Thanks for waiting. Sorry it's taken so long.|待っててくれてありがとう。ずいぶん遅くなってごめんね。
->レン|No problem. Is there anything I can carry for you?|大丈夫ですよ。何か荷物を持ちましょうか？
-ユスフは手に紙袋を一つ提げていた。中には妹への食べ物が入っている。雨が傘を叩く。二人はナディアの家の近くまで来て、玄関に明かりがついているのを見つけた。
->ユスフ|I don't think she's changed her mind, has she?|妹、気が変わってないよね？
->レン|She told me to help you find your way. You can ask her the rest.|道案内を頼まれましたよ。あとは本人に聞いてください。
-家の近くへ着くころ、ユスフの持つ紙袋の底が水を吸っていた。レンは空いていた布袋を差し出し、ユスフが中身を移すのを手伝った。玄関の明かりを背に、兄は髪についた雨粒を手で払う。レンは声をかけるのをやめ、彼が自分の言葉で妹を呼ぶのを待つ。妹を呼ぶ声を、この家の前で初めて聞いた。
->ユスフ|Could you hold this bag for a second?|少しだけ、この袋持っててくれる？
->レン|Sure. Take your time.|もちろん。急がなくていいよ。
-玄関の内側でナディアが二人の足音に気づいた。ユスフは食べ物より先に、びしょ濡れの靴について短く尋ねる。昔と変わらぬ調子にナディアは少し笑ってしまった。レンは布袋の底を押さえ、食べ物を濡らさないよう彼へ返す。
->ユスフ|Where would you like me to leave my shoes?|靴、どこに置けばいい？
->ナディア|Just here. Come in before you get any wetter.|ここでいいよ。これ以上濡れる前に入って。
-待ち合わせの店の庇でレンは、兄の手に渡すつもりで買った温かい飲み物を両手で包んだ。仕事帰りのユスフは一口飲むと、雨で遅くなったのはいつものことだと笑った。ナディアが道の角を説明したときに使った目印を、二人で画面を見ずに確かめる。レンが歩き出そうとすると、ユスフは残りを飲んでからでいいかと言った。二人は雨脚が弱まるまで少しだけ時間を使った。
+鍋の中で玉ねぎがもう形を失いかけていた。ナディアは火を落とし、ふたをずらした。兄のために出しておいた皿をもういちど熱い湯に浸す。道順の絵に描いた店まで迎えに出ようかとレンが電話を代わると、ユスフはひとつ条件をつけた。
+>ユスフ（電話）|Stay on the same side of the road as the shop, will you?|店と同じ側の歩道にいてくれるかい？
+>レン|I'll be right under the awning, by the light.|庇の下で待ってます。明かりのそばにいますよ。
+レンは店で熱いミルクティーを買った。紙のカップを交互に持ち替えていると、雨に光る仕事鞄が見えた。顔よりも先に、片方の肩が上がった歩き方で分かった。
+>ユスフ|How long have you been out here in the rain?|こんな雨の中、どのくらい待った？
+>レン|Long enough for this to be just about right.|これがちょうど飲みごろになるくらいです。
+ユスフは店の人に椅子を借りて座った。最初のひと口で、目がすっと閉じた。道のくぼみに溜まった水が車のたびに扇形にはねる。靴下の先がとうとう濡れたので、レンも諦めて隣に腰を下ろした。
 >ユスフ|Let's wait until it eases off a little.|もう少し雨が弱まるまで待とう。
->レン|Sure. We don't have to rush.|いいよ。急ぐ必要はないね。
->ユスフ|Thanks. I haven't sat down all afternoon.|ありがとう。午後はずっと座ってなかったんだ。
-レンは傘を畳み、兄妹が顔を合わせる場所から一歩下がった。二人が挨拶する間、濡れた靴を玄関の端に揃える。古い住所ではなく今の家に、二人のための夕食が待っていた。
+>レン|Sure. We've got a roof and two chairs.|いいですね。屋根も椅子も二人分あるし。
+>ユスフ|Thanks. I haven't sat down all afternoon.|ありがとう。午後はずっと立ちっぱなしだったんだ。
+雨脚が細くなり、二人は店に椅子を返した。道を曲がる手前でユスフが足を止めた。手に提げた紙袋の底に黒い線が走っている。中の包みがその線を押し広げ、今にも路面へ落ちそうだった。
+>レン|Quick, put your hand underneath! The bag's splitting.|急いで下に手を！　袋が破れそうです。
+>ユスフ|Could you hold my umbrella for a second?|ちょっと傘を持っててくれるかい？
+間に合った。ジュースを入れてきた布袋を出し、薄紙に包まれた丸いものを二人でそっと移した。濡れた紙袋から、あの日パン屋で嗅いだカルダモンが不意に濃く匂った。
+>ユスフ|She hasn't changed her mind, has she?|妹、気が変わったりしてないよね？
+>レン|When I left, she was warming your plate.|僕が出てきたとき、お兄さんのお皿を温めてましたよ。
+玄関灯が見えた。外から見たテンダイたちの家もこんなだろうか。ユスフは呼び鈴を探し、見当たらず、空いた手で木の戸を二度たたいた。二度目にはもう、向こうで椅子を引く音がしていた。
+>ユスフ|Nadia? It's me. Where would you like me to leave my shoes?|ナディア？　僕だよ。靴、どこに置けばいい？
+>ナディア|Just here. Come in before you get any wetter.|ここでいいよ。これ以上濡れる前に入って。
+ユスフは靴を脱ごうと片足で跳ねた。ナディアがさっと腕を出す。兄は妹の肘をつかみ、そのまましばらく体重を預けていた。レンは二本の傘を、先から落ちる水がすっかり切れるまで外へ向けていた。雨の音がしていて、ちょうどよかった。
 @za-11|食卓の二つの記憶
-食卓にはナディアの料理とユスフの持ってきた食べ物が並んだ。二人は昔家族が作った料理を思い出す。味付けの記憶からもう意見が違う。
->ナディア|Mum always made it sweeter than that.|母さんはいつも、もっと甘く作ってたわ。
->ユスフ|Are you sure? She used to tell me not to add any more sugar.|本当か？僕にはあんまり砂糖入れるなって言ってたよ。
-笑いが起きた。二人には一致しない家の記憶もあるが、どちらかが間違いという結論を出さずに話せた。ユスフが今の家について興味を持ち、ナディアの最近の仕事を聞く。
->ユスフ|I'm sorry I didn't ask you more about your life.|君の今の暮らしをもっと聞かなくてごめん。
->ナディア|I could have asked you too. Shall we try to do that more often?|私だって聞けたのにね。これからはもっと話そうか。
-レンは撮影せずに同じ席にいたが、食事のあとユスフが三人の写真を一枚撮ろうと誘った。全員が納得し、公開しない記念写真にする。
->レン|I'll keep this just for us. Let me know if you'd like a copy.|これは僕たちだけの写真にしますね。欲しかったら送ります。
->ナディア|Please do. It's a memory we can make tonight.|お願い。今夜作った思い出だから。
-食後には誰もが自分の皿を流しまで運んだ。ユスフはナディアが覚えていた昔の料理と今夜の料理を比べ、今度は自分が別の味を持ってくると話す。レンは何か特別な言葉を探したが、結局もう一杯飲んでいってよいか尋ねた。ナディアは笑って椅子を引き、兄は今度の週末の予定を考え始める。
->レン|Is there any more tea, or have we finished it all?|お茶、まだある？もう全部飲んじゃったかな？
->ナディア|There's plenty. You're not leaving just yet, are you?|まだたっぷりあるよ。もう帰るわけじゃないでしょ？
-食卓に戻ったユスフは撮った写真を三人に見せ、ナディアが嫌だと言った一枚は消した。レンにとっては面白い瞬間だったが、理由を尋ねて残そうとはしない。ナディアが自分の笑い声を思い出しながらもう一度笑う。
->ユスフ|Shall I send you the other one?|もう一枚のほう、送ろうか？
->ナディア|Please do. Let's keep it between us for now.|お願い。しばらくは私たちだけの写真にしようね。
-ナディアが棚から小さな皿を二枚出した。片方は昔の家から残ったものではない。近年、仕事帰りに気に入って買ったと話すと、兄は自分の家にも似た皿があると言う。レンは昔の物語が二人の間を取り持ってくれると想像していたが、今夜は新しい皿や今の仕事の話で時間が過ぎていく。ユスフが次は自分の家へ来てほしいと誘うと、ナディアは皿を卓の端へ寄せて日程を相談した。
+ナディアが椅子を三脚買ったわけが分かった。四脚目を置くと冷蔵庫が開かない。レンはジュースを注ぐ役を引き受けて冷蔵庫の脇に座った。ユスフの皿だけ湯気がひときわ高く上がった。
+>ユスフ|I remember Mum putting more chilli in this.|母さんはこれにもっと唐辛子を入れてた気がするな。
+>ナディア|Have you tried the bit at the bottom?|鍋の底のほう、もう食べてみた？
+煮込んだ肉を匙の背で崩すと、玉ねぎの甘みの奥に青い唐辛子がいた。レンは水差しを自分の側に寄せた。ナディアは兄の丸パンを割り、指を深く差し込んで、干しぶどうをひと粒取り出した。
+>ナディア|Mum always made the buns sweeter than this.|母さんのパンはいつもこれより甘かったよ。
+>ユスフ|Are you sure? She used to tell me not to add any more sugar.|本当か？　僕にはよく、もう砂糖を入れるなって言ってたよ。
+>ナディア|How much had you put in by then?|その時点で、お兄ちゃんどれだけ入れてたの？
+兄は大匙を立て、そこに見えない砂糖を山ほど盛ってみせた。二度、三度、四度。妹が笑って止めた。干しぶどうはユスフの皿へ行った。二つ目からはひと粒残らずナディアの口に入った。
+>ユスフ|I thought you hated raisins.|干しぶどう、嫌いだったろ？
+>ナディア|I liked watching you count them.|お兄ちゃんが数えるのを見るのが好きだったの。
+台所の隅で、やかんが鳴った。ユスフが、あの日は道路の向こうにいた、と言った。ナディアは湯を注ぎ終えてから、私はあの角でずっと、私の名前を呼んでくれるのを待っていた、と答えた。
+>ユスフ|I thought you'd seen me.|僕が見えてると思ってた。
+>ナディア|I had. I wanted you to come and get me.|見えてたよ。迎えに来てほしかったの。
+ユスフはカップの縁で匙を二度鳴らした。ナディアが顔を上げる。レンまで腰を浮かせた。兄はまだ帰る気配もなく、卓の端に置いた、妹の仕事の見本だという布にそっと指をかけた。
+>ユスフ|Did you do all this stitching by hand?|この縫い目、みんな手で縫ったのか？
+>ナディア|Just the hem. Turn it over and you'll see.|裾だけね。裏返してみて。
+布の下から小皿が二枚出てきた。今の家に越してきて、初めての給料日に買ったという。自分の家にも似た皿があると兄は携帯を取り出し、写真を探すうち、三人で一枚撮らないかと聞いた。
+>レン|That's fine with me, as long as it stays between us.|三人だけで見るなら、僕はいいよ。
+>ナディア|Me too. Give me a moment to get the crumbs off.|私も。ちょっとパン屑払わせて。
+セルフタイマーが二度光った。一枚目はナディアの頼みでユスフが消した。二枚目は三人とも食卓に肘をついている。レンはその場で大きくして見せてもらい、自分の携帯には送ってもらわなかった。
 >ユスフ|How about coming over to mine next time?|今度はうちに来ないか？
->ナディア|I'd love to. Let's check which weekend works for us.|喜んで。どの週末なら二人とも都合がいいか確認しよう。
->レン|I'll be miles away, but I hope you have a good time.|僕は遠くにいるけど、楽しい時間になるといいな。
-皿を片付けてから、ユスフがまた連絡すると約束した。レンにも次に町へ来たとき会おうと言ってくれた。窓から雨の上がった街の光が見え、レンは胸の中の旅の帰り先が増えた気がした。
+>ナディア|I can do the weekend after next. Shall I bring the plates?|再来週の週末なら行けるよ。お皿、持ってこうか？
+>ユスフ|Bring one. We'll see if they match.|一枚持ってきてくれ。おそろいかどうか見よう。
+雨は上がっていた。レンが最後のジュースを注ぐと、ユスフが立ち上がって妹の皿を下げた。流しで水音がした。ナディアは兄のいなくなった椅子の上に、脱いだ上着があるのを見てから、やっと自分の背を椅子に預けた。
 @za-12|もう一通の便り
-朝、ナディアは古い住所の封筒を机にしまい、別の紙に兄への短い手紙を書いた。昔の家にまつわる記録は手元に残す。今の約束は新しい紙に書く。
->ナディア|I want to keep both. The old address and a letter to my brother now.|両方残しておきたいの。古い住所も、今の兄への手紙も。
->レン|Those sound like two different kinds of treasure.|どちらも違う種類の宝物だね。
-ナディアはレンの恋人にも挨拶を伝えてほしいとカードを書いてくれた。レンがリナに送るなら自分の名前だけでよいという。兄妹の写真や封筒は預からず、きちんと本人のもとに置く。
->ナディア|Tell Lina she has a friend in Cape Town if she ever wants to visit.|リナに、ケープタウンへ来たくなったら友達がいるって伝えてね。
->レン|She'll be pleased to hear that. I'll tell her.|きっと喜ぶよ。伝えておくね。
-港の方で最後に一緒に飲み物を買った。宛名師の広告の前を通ったが、レンは彼を困らせるためにその話を広めることもしない。展示と歴史、人の個人的な記憶は別のものだ。
->ナディア|Where are you heading next?|次はどこに向かうの？
+木曜の朝、借りた布袋を返すからとナディアに呼ばれた。昨夜三人で肘をついた食卓が、窓にぴったり寄せてある。仕事机にもなるのだ。上に例の封筒と、まだ糊の匂いがする新しい一通が並んでいた。
+>ナディア|Hold this up to the light for me, will you?|これ、明かりに透かしてくれる？
+>レン|I can see the pinholes right through both sides.|針の穴、裏まで通ってるね。
+母の字が途切れたところに鉛筆が浮いていた。たぶん右、とナディアは言った。たぶん、のほうをもう一度言って鉛筆を下ろした。別紙に今日の日付と自分の読みを書き、母の地図に挟んで引き出しへ戻した。
+>レン|What's in the other envelope?|もう一つの封筒には何が入ってるの？
+>ナディア|A letter to Yusuf. I've asked him to meet me at the corner near his place.|ユスフへの手紙。兄の家の近くの角まで、迎えに来てって書いたの。
+今度は、待っていることを先に知らせておくのだという。兄は帽子を二つかぶって立っているかもしれない。そう言うと、手紙の追伸に何やら書き足し、今度こそ封をした。
+>ナディア|Do you think Lina would mind a note from a stranger?|知らない人から手紙をもらったら、リナは困るかな？
+>レン|She'd be delighted. She's had enough postcards in my handwriting.|喜ぶよ。僕の字の絵はがきはもう見飽きてるだろうから。
+小さなカードに、ケープタウンに友達がひとりいるからいつでも来て、と書いてくれた。署名はナディア。裏には帽子が二つ。レンは返してもらった布袋の中に、手帳で挟んだカードを入れた。
+>ナディア|Will you tell her what the hats are for?|帽子のこと、説明してくれる？
+>レン|I might let her guess first.|先に当ててもらおうかな。
+港で一杯ずつ紅茶を買った。通りの広告の中に、あの椅子があった。今朝はまっすぐ座った男の子の足が座面から二本、楽しそうにぶら下がっている。ナディアはそれを眺め、つま先で同じ振りをしてみせた。
+>ナディア|Where are you heading next?|次はどこへ向かうの？
 >レン|Madagascar. I've wanted to see the baobab trees for ages.|マダガスカル。ずっとバオバブの木を見たかったんだ。
-宿で荷物の底を整えると、各地の友人が渡したメモが小さな封筒に集まっていた。モンバサの料理名と、昨日の夕食でナディアが教えてくれた味の名前を別々に書く。彼女がリナに渡してほしいカードも封筒の一番上へ入れた。旅が進むほど手紙が増えることを思い、レンは紙を傷めないように薄い手帳を当てた。
->ナディア|Promise me you'll tell her she can visit whenever she's here.|彼女がここへ来たときは、いつでも遊びに来てって伝えてね。
->レン|I will. We'd both love to see you again.|うん。二人でまた会いたいな。
-レンは宿の主人に次の朝の移動を相談した。長い間持ち歩いた荷の留め具に少しほつれがある。ハルなら直す前にどこへ力がかかるのか確かめるだろう。帰国したら工房の前で待つ友人たちにも、ナディアから聞いた話を許される範囲で伝えたい。
->宿主|Are you travelling all the way home now?|もうこのまま家に帰るのかい？
->レン|Not yet. There are some trees I've wanted to see for ages.|まだです。ずっと見たかった木があるんですよ。
-木の名前を口にすると旅の次の頁が開いた気がした。
-ナディアと別れたあと、レンは店で封筒を一枚買った。リナへ送るカードを入れ、便りの端にケープタウンの山ではなく、雨上がりの晩に二人が笑っていたことを書いた。写真を使わなくても、家で待つ人に今日の気持ちを届けられる。帰り道、店主が行き先を尋ねる。レンは次の島へ向かうが道中で一度休む予定だと答えた。長旅はまだ続く。
->店主|Is this your last day in town?|今日でこの町は最後かい？
->レン|Yes, but I don't think it's my last visit.|そうです。でもここに来るのは最後じゃないと思います。
->店主|Well, have a good journey.|じゃあ、よい旅を。
-移動の準備をして、レンは空を仰いだ。山は風に押される雲の向こうに半分だけ見えている。次に来ても同じ眺めではない。彼はこの町で会いたい人ができたことを、リナに伝えるのが楽しみだった。
+>ナディア|Take the long way round for me.|私の分も遠回りしてきてね。
+別れ際、レンはこの町が好きになったと伝えた。ナディアは昨日の煮込みに入れたものを順番に言い、最後に青い唐辛子は種を抜いてもいいと笑った。レンは材料をモンバサの料理名の次の頁に書いた。
+>レン|I'm so glad I got to know you, Nadia.|ナディア、君と知り合えて本当によかった。
+>ナディア|I'm glad you were wearing long trousers. That envelope had sharp corners.|長いズボンをはいててくれてよかったよ。あの封筒、角が尖ってるでしょ。
+宿へ戻り、ザックを背負うとサムが替えたスライダーが鳴った。留め具の脇で縫い糸が少し浮いている。ハルならどこへ力がかかるか見るだろう。重い靴を背中寄りに移して、引きつれが緩むのを確かめた。
+>宿主|Going all the way home today?|今日はもう、まっすぐ家に帰るのかい？
+>レン|Not yet. I've got a long trip ahead, with a stop along the way.|まだです。途中でひと休みして、ずいぶん先まで行きます。
+リナへの封筒にナディアのカードと、自分の短い便りを入れた。「きのう、うまいものを食べた。二杯目をよそうとき、君の分まで皿を探した」。照れくさくなる前に封をして、迎えの車へ急いだ。窓の外を、開け放した赤い扉の細い縁が過ぎていった。

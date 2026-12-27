@@ -1026,6 +1026,118 @@
         ]
       },
       "published": false
+    },
+    "sg-10": {
+      "scriptSha256": "bfc0f24ed2206fe20698ed6b4d93f8d4c1f3daaf8970f98fc3e6ae0cbeaf9511",
+      "manga": {
+        "version": "sg-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T11:02:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "独立した新規8コマ。レン・リナ・ファリドの既刊および改稿第7–9話の顔・髪・服とザックの茶色、暗色の補修布を比較。配送仲間、書類、電話、コーヒー、夕食の約束、宿の鏡と夜渡りの支度を脚本順に見比べた。第8コマでは夜の宿に余計な人物がいる候補は採らず、ひとりで鏡の前にいる候補を選択。音声と最終完成検品は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-01.webp",
+            "sha256": "d62ec20bfd2bba572fb7c1a729d25037af06e3af21d2ec9c747ed960b00b18b8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-02.webp",
+            "sha256": "3ada1b924a0d19487044610dd22b92be95d240bf95e4920541af20d9eb19fba4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-03.webp",
+            "sha256": "9a05b6593a1303784025fa7ec91a11d5328cd40e48dcf7ad48aef1d882daa849",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-04.webp",
+            "sha256": "297ae3aa24a6b60eb4db534c7f174203a6c641fa41ad6b2f3508ee6bed30a08f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-05.webp",
+            "sha256": "7f044226b2305ffc547a32bb43d8a1a2f1c8976076ea8a541a841678c03d367e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-06.webp",
+            "sha256": "9efda73816658009b5b0565861b6240e7acabbb812ddcf4aca56a17ad7a974c4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-07.webp",
+            "sha256": "b5bcb34b33a0a3351cad67518e1cc79cb1dcaf83fd2b1c84498d932d5953bd32",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-10-manga-v1/panel-08.webp",
+            "sha256": "310df966b4ae2d739e4b97c75b869e23d69d079f3d073d8c2a10ba824edda526",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レン、リナ、ファリドと配送の仲間が、宿近くのカフェのテーブルを囲む。"
+            },
+            {
+              "panel": 2,
+              "alt": "ファリドが仕事の記録をテーブル上に広げる。"
+            },
+            {
+              "panel": 3,
+              "alt": "リナが日付についてファリドに確認する。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ファリドは店の外で配送所の職員に電話をする。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "相談を終え、リナがコーヒーを運ぶ。"
+            },
+            {
+              "panel": 6,
+              "alt": "レンがリナに二人で夕食を食べたいと伝える。"
+            },
+            {
+              "panel": 7,
+              "alt": "コーヒーを前に、レンとリナは笑顔で見つめ合う。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夜の宿、一人で鏡の前に座ったレンが夜渡りの装いを寝台に広げる。"
+            }
+          ]
+        ]
+      },
+      "published": false
     }
   }
 }

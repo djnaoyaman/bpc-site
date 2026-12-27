@@ -490,13 +490,19 @@
     "url": "https://whc.unesco.org/en/list/959/",
     "reported": "港町の丘陵と特徴的な都市構造。",
     "adapted": "町の人々、地図競技、架空の案内所・店・会話は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "cl04"
+    ]
   },
   "cl02": {
     "title": "Wanderfullivin, Chile: Part 1（2019年8月）",
     "url": "https://www.wanderfullivin.com/2019/08/17/chile-part-1/",
     "reported": "丘の階段や街路、坂を上る経路、街の絵に触れた本人の旅行記。",
-    "adapted": "斜度屋、道順選び、地図づくりと競技は創作。現在の交通・運行情報には用いない。"
+    "adapted": "斜度屋、道順選び、地図づくりと競技は創作。現在の交通・運行情報には用いない。",
+    "related": [
+      "cl04"
+    ]
   },
   "cl03": {
     "title": "Chile Travel, Cerro Alegre y Concepción",
@@ -509,7 +515,10 @@
     "title": "Thurids Kea Adventure, Stargazing in Tekapo（2019年）",
     "url": "https://vakantio.de/en/blog/thurids_keadventure/stargazing-in-tekapo",
     "reported": "テカポ湖の色、マウント・ジョン、写真と実際の夜空に触れた本人の旅行記。",
-    "adapted": "観察会の準備、登場人物、具体の観測日時や会話は創作。"
+    "adapted": "観察会の準備、登場人物、具体の観測日時や会話は創作。",
+    "related": [
+      "nz05"
+    ]
   },
   "nz02": {
     "title": "DarkSky, Aoraki Mackenzie International Dark Sky Reserve",
@@ -529,13 +538,19 @@
     "title": "Sho, テカポ湖 – 星空とハイキングの絶妙なバランス",
     "url": "https://note.com/cyu2kun/n/nc03e472868b0",
     "reported": "車窓から見た湖の鮮やかな色と、天候に左右される旅の本人の記録。",
-    "adapted": "朝食・パン屋・観察の記録を比べる場面と会話は創作。"
+    "adapted": "朝食・パン屋・観察の記録を比べる場面と会話は創作。",
+    "related": [
+      "nz05"
+    ]
   },
   "au01": {
     "title": "J and B van Aaloge, Outback Spirit Corner Country Tour（2026年8月）",
     "url": "https://jandbvanaloge.blogspot.com/2026/08/outback-spirit-corner-country-tour-9th.html",
     "reported": "ブロークンヒルの訪問と鉄道博物館の旅の記録。",
-    "adapted": "架空のホールの二つの入口、ネルと父の再会、催しは創作。"
+    "adapted": "架空のホールの二つの入口、ネルと父の再会、催しは創作。",
+    "related": [
+      "au04"
+    ]
   },
   "au02": {
     "title": "Broken Hill City Council, Sulphide Street Railway and Historical Museum",
@@ -555,7 +570,10 @@
     "title": "Sprinkle Happiness, Lukang",
     "url": "https://www.sprinklehappiness.com/lukang/",
     "reported": "鹿港の街歩き、バスから歩いた道や店、寺の周辺を訪ねた本人の旅行記。",
-    "adapted": "レンとリンの出会い、地図工房・朝食・会話は創作。"
+    "adapted": "レンとリンの出会い、地図工房・朝食・会話は創作。",
+    "related": [
+      "tw04"
+    ]
   },
   "tw02": {
     "title": "彰化県政府観光資訊網, Lukang Old Street",
@@ -569,7 +587,10 @@
     "url": "https://eng.taiwan.net.tw/m1.aspx?id=5964&sNo=0002016",
     "reported": "鹿港の歴史ある街並みと地域の生活文化。",
     "adapted": "架空の工房、展示、次の旅の紹介状は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "tw04"
+    ]
   },
   "uz01": {
     "title": "UNESCO, Samarkand – Crossroad of Cultures",
@@ -602,7 +623,10 @@
     "title": "Chris Travel Blog, Russia – White nights and open bridges in St. Petersburg（2015年）",
     "url": "https://www.christravelblog.com/russia-white-nights-and-open-bridges-in-st-petersburg-tbt/",
     "reported": "白夜に体内時計が狂い、散策中に食事の時刻を忘れた旅行者本人の記録。",
-    "adapted": "スープの店、レンの到着日・移動経路、ヴェーラとの出会いと芝居は創作。"
+    "adapted": "スープの店、レンの到着日・移動経路、ヴェーラとの出会いと芝居は創作。",
+    "related": [
+      "neva05"
+    ]
   },
   "neva02": {
     "title": "UNESCO, Historic Centre of Saint Petersburg and Related Groups of Monuments",
@@ -934,5 +958,40 @@
     "reported": "サルヴァドールの伝統的なアカラジェ作りと販売、豆を用いた生地、デンデ油で揚げる製法、宗教・文化との関係を記録。",
     "adapted": "アンドレとレンの注文・食卓・売り手の具体的な人物は創作。信仰や儀礼を悪役・興行の記号にしない。",
     "kind": "context"
+  },
+  "cl04": {
+    "kind": "context",
+    "title": "Chile Travel, Elevator Route",
+    "url": "https://chile.travel/en/attractions/elevator-route/",
+    "reported": "バルパライソの丘と町を結ぶアセンソールとその歴史について公式観光情報が紹介する。",
+    "adapted": "丘と港の高度差・昇降機の駅を道の目印として使用。競技、道順、運行状況は創作または現地確認事項。"
+  },
+  "nz05": {
+    "kind": "context",
+    "title": "Tourism New Zealand, New Zealand’s 10 blue wonders",
+    "url": "https://www.newzealand.com/nz/feature/new-zealands-10-blue-wonders/",
+    "reported": "テカポ湖などの色に氷河由来の細かな岩石粒子（rock flour）が関係することを紹介。",
+    "adapted": "湖の光と色の会話に着想。パン屋と観察会は創作。"
+  },
+  "au04": {
+    "kind": "context",
+    "title": "Destination NSW, Broken Hill City Art Gallery",
+    "url": "https://www.visitnsw.com/destinations/outback-nsw/broken-hill-area/broken-hill/attractions/broken-hill-city-art-gallery",
+    "reported": "1904年からの商店建物を活用した市立美術館を紹介。",
+    "adapted": "旧商店建物を活かす町の例。作中の二つの入口のホールと家族史は架空の別施設。"
+  },
+  "tw04": {
+    "kind": "context",
+    "title": "Taiwan Tourism Administration, Lukang Old Street",
+    "url": "https://eng.taiwan.net.tw/m1.aspx?id=5964&sNo=0002016",
+    "reported": "鹿港の曲がった赤れんがの街路や店舗が紹介されている。",
+    "adapted": "道・仕事・買い物を描く背景。メイの話や展示は創作で実在店舗の証言ではない。"
+  },
+  "neva05": {
+    "kind": "context",
+    "title": "State Hermitage Museum, Winter Palace",
+    "url": "https://www.hermitagemuseum.org/explore/buildings/building_B10?lng=en",
+    "reported": "冬宮殿のネヴァ川側の外観・建物を紹介。",
+    "adapted": "川沿いの外観を見た場面。架空の小劇場の所在地・舞台との直接関係は設定しない。"
   }
 }

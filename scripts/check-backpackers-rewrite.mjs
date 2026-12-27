@@ -15,7 +15,7 @@ assert.equal(dialogue.length,3188);
 assert.equal(phrases.length,2062);
 const seen=new Set(), scripts=data.episodes.filter(e=>e.status==='script');
 let lines=0, scenes=0;
-const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo','we','ee','us','sn','ke','zf','za','mg','br','ar']);
+const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo','we','ee','us','sn','ke','zf','za','mg','br','ar','cl','nz','au','tw','uz','neva','oman','fr','es']);
 let newManga=0,newAudio=0,completePublished=0;
 for(const e of data.episodes){
  assert.equal(e.status,'script',e.id);
@@ -120,6 +120,19 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
 }
 const costume=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/costume-studies.json',import.meta.url),'utf8'));
 assert.equal(costume.schema,1);
+assert.equal(Object.keys(costume.studies).length,29);
+assert.ok(Object.values(costume.studies).every(a=>a.designRevision==='runway-20261227'&&a.designSummary&&a.references.includes('F44')));
+assert.equal(new Set(Object.values(costume.studies).map(a=>a.sha256)).size,29);
+const reuse=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/audio-reuse-candidates.json',import.meta.url),'utf8'));
+assert.equal(reuse.schema,1);
+for(const c of reuse.candidates){
+ const ep=data.episodes.find(e=>e.id===c.episode), old=dialogue.find(l=>l.id===c.oldId);
+ const line=ep?.scenes[c.scene-1]?.lines[c.line-1];
+ assert.ok(line&&old&&old.episodeId===c.episode&&line.speaker===old.speaker&&line.en===old.en&&line.en===c.en,c.oldId);
+ assert.equal(ep.scriptSha256,c.scriptSha256,c.oldId);
+ if(c.checksumVerified)assert.ok(c.sourcePath.startsWith('assets/voice-')&&/^[0-9a-f]{40}$/.test(c.sourceBlobSha)&&c.durationSeconds>0,c.oldId);
+}
+
 for(const [id,a] of Object.entries(costume.studies)){
  assert.ok(data.episodes.some(e=>e.id===id)&&a.status==='draft'&&a.review&&a.source,id);
  assert.ok(a.path.startsWith('rewrite/versions/'+id+'-costume-study-v')&&a.path.endsWith('/model.webp')&&a.width>=900&&a.height>=600,id);

@@ -3,12 +3,14 @@
   "arcs": 31,
   "script": 332,
   "outline": 0,
-  "scenes": 1722,
-  "lines": 2888,
+  "scenes": 1743,
+  "lines": 2940,
   "sources": 132,
   "sourceLinkedScripts": 191,
   "artProofs": 3,
-  "newManga": 13,
+  "newManga": 3,
+  "drawnManga": 15,
+  "mangaRecheck": 12,
   "newAudio": 0,
   "completePublished": 0
 }

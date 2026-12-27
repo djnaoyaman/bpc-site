@@ -108,7 +108,17 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.equal(ep.scriptSha256,release.scriptSha256,id);
  if(release.manga){
-  assert.ok(ep.media.manga&&ep.art&&release.manga.verified===true,id);
+  assert.ok(ep.art&&release.manga.verified===true,id);
+  const qa=release.manga.artDirection;
+  assert.ok(qa&&qa.revision==='noir-r16'&&qa.version===release.manga.version,id);
+  assert.equal(ep.media.manga,qa.status==='pass',id);
+  assert.equal(ep.artReview.status,qa.status,id);
+  assert.deepEqual(qa.panelsReviewed,release.manga.assets.map(a=>a.panel),id);
+  if(qa.status==='pass'){
+   assert.ok(['linework','palette','anatomy','identity','composition','continuity'].every(k=>qa.axes[k]==='pass'),id);
+   assert.deepEqual(qa.panelNotes.map(a=>a.panel),qa.panelsReviewed,id);
+  }
+  for(const old of release.previousManga||[])old.assets.forEach(hashFile);
   release.manga.assets.forEach(hashFile);
   assert.equal(ep.art.scenes.length,ep.scenes.length,id);
   assert.deepEqual(ep.art.scenes.flat().map(x=>x.path),release.manga.assets.map(x=>x.path.slice('rewrite/'.length)),id);
@@ -166,7 +176,7 @@ for(const e of data.episodes){
 }
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
-assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);
+assert.equal(stats.drawnManga,data.episodes.filter(e=>e.art).length);assert.equal(stats.mangaRecheck,data.episodes.filter(e=>e.artReview?.status==='recheck').length);assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);
 for(const e of data.episodes.filter(e=>['sg','uz','neva','oman','fr','es'].includes(e.countryId))){
  assert.ok(e.scenes.length>=4&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8,'Deepened script '+e.id);
 }

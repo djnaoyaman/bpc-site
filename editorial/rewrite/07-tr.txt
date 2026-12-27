@@ -1,10 +1,13 @@
-@tr-01|船の待ち時間
+@tr-01|船の待ち時間|tr06
 イスタンブール、カドゥキョイ。波止場近くでシミットを買ったレンは、輪の形のパンをかじりながら着きそうな船を見る。目の前で小さな台車の留め金が外れ、荷を運ぶ女性が立ち止まる。
 >レン|Need a hand with that?|手伝いましょうか？
 >セリン|Yes, please. The latch won't stay shut.|ええ、お願いします。留め金が閉じたままにならないんです。
 レンは壊れた部分を確かめ、女性と台車を安全な場所に寄せる。レンの工具で軽い調整をすると留め金が閉じた。相手はセリンと名乗り、ちょうど同じ船で反対側へ渡るという。
 >セリン|You're waiting for the ferry too, aren't you?|あなたも船を待ってるんでしょ？
 >レン|That's right. I've been looking forward to crossing the Bosphorus.|そうです。ボスポラス海峡を渡るのを楽しみにしてたんですよ。
+調整を終えた台車が小さな段差を越える。レンはちぎりかけのシミットをもとの紙へ包む。船は目の前で桟橋を離れた。今から走っても間に合わない。セリンは申し訳ないと頭を下げたが、レンは次の船を待つ間にパンを食べ終えたかった。
+>セリン|You've missed your ferry because of me.|私のせいで船に乗り遅れちゃったね。
+>レン|It was my choice. I'll catch the next one.|僕が決めたことだから。次の船に乗るよ。
 船に乗るまで、二人で茶を飲む。セリンは観光客がなかなか立ち寄らない古い本の棚がある喫茶店を教える。レンが興味を示すと、明日案内してくれるという。
 >レン|What's your favorite place in the neighborhood?|この辺で一番好きな場所はどこですか？
 >セリン|A tiny café. The view isn't special, but the people are.|小さなカフェ。眺めは特別じゃないけど、人がいいの。
@@ -12,7 +15,7 @@
 乗船を待つ列で、セリンはレンがパンの輪をちぎって食べていたのを見て、一口分のチーズを差し出す。彼女も仕事へ向かう途中だった。船を降りたら別々の道になると思っていたのに、喫茶店の約束だけでこの町にもう一日いたくなった。
 >セリン|Do you live near the water back home?|地元でも水辺の近くに住んでるの？
 >レン|Not this close. I love watching people come and go from the harbor.|こんなに近くではないよ。港に来る人、出ていく人を見てるのが好きなんだ。
-船上では両岸の建物が遠ざかったり近づいたりする。レンはネパールで山を違う場所から見たことを思い出す。セリンに明日の約束をもう一度確かめ、初めて見る街の向こう側を楽しんだ。
+船上ではカドゥキョイの岸が離れ、カラキョイへ近づくにつれて、両岸の建物が遠ざかったり近づいたりする。レンはネパールで山を違う場所から見たことを思い出す。セリンに明日の約束をもう一度確かめ、初めて見る街の向こう側を楽しんだ。
 @tr-02|コーヒーを一緒に|tr04
 翌朝、セリンと喫茶店へ。小さなカップに入ったトルココーヒーをどう飲むのか、レンは常連たちを真似する。店主はセリンの顔を見ていつもの甘さを尋ねた。
 >店主|How would you like your coffee?|コーヒーはどんなふうに飲む？
@@ -24,6 +27,9 @@
 レンが封筒を預かろうとしたところ、セリンは自分で届けたいと答える。なら、まず会いやすい場所を探す程度でいい。ケマルがいつも注文していた大きなポガチャを、二人で一つ分けた。
 >レン|No pressure, then. He can decide whether to come.|じゃあ無理に誘わずに。来るかどうかは彼に決めてもらおう。
 >セリン|Exactly. You're easy to talk to, Ren.|そういうこと。レンって話しやすいね。
+セリンが封筒を出した場所には古いコーヒーの輪が残った。仕事をしていた頃、ケマルは給料日になるとここへ来て二人分のコーヒーをおごってくれたという。最後の給料については何も言わなくなった。レンが封筒に触れないまま待つと、セリンは店主に一言だけ伝言を頼んだ。
+>セリン|If he comes in, could you tell him I'm still around?|彼が来たら、私はまだこの辺にいるって伝えてくれる？
+>店主|Of course. I'll let him decide what to do with that.|もちろん。その先は彼に任せるよ。
 古い本の棚から、店主がケマルの好きだった一冊を取り出した。セリンは手に取ったが、そこにあった紙を勝手には開かない。レンはそれより自分で読める本を一冊見つけたいと思い、店主に短い物語の本を選んでもらった。
 >レン|Do you have anything that's easy to read in English?|英語で読みやすいものはありませんか？
 >店主|Try this one. You can read a story a day over coffee.|これを読んでみな。コーヒーを飲みながら一日に一話ずつね。
@@ -35,6 +41,9 @@
 律はケマルの勤務に関する記録を探していた。引き札屋と呼ばれる架空の仲介人が、都合のいい証明を売って他の人の名前を消しているという。ケマルもその件で職場を離れざるを得なくなったらしい。
 >律|If he has the old records, they might help clear this up.|彼が古い記録を持っていれば、この件を整理する助けになるかもな。
 >レン|He hasn't agreed to meet anyone yet. Let's not turn up uninvited.|まだ誰かと会うとは言ってない。突然押しかけるのはやめよう。
+甲板の風が冷たく、律の端末の画面に薄い水滴がつく。レンは彼が保存していた資料の一覧に、金額はあるのに名前の欄だけ空いた写しがあることに気づいた。律は誰が空欄にしたかまでは知らない。レンは自分が工房を離れた後、ハルの仕事がなかったことにされたらどんな気持ちだろうと思った。
+>レン|Is this the only copy you've seen?|君が見た写しはこれだけ？
+>律|So far. I need to hear both sides before I draw any conclusions.|今のところはな。結論を出すには双方の話を聞かないと。
 律は少し不服そうだが、セリンを紹介されて事情を聞く。船が岸へ近づく。レンは、用事が終わったら夕食を一緒に取ろうと誘った。
 >レン|Have you had any good food here yet?|こっちでうまいもの、何か食べた？
 >律|Not really. I've been too busy.|あんまりな。忙しすぎて。
@@ -51,6 +60,9 @@
 律はその足で別の場所へ行こうとする。レンはケマルから会う返事がない以上、今日は宿に戻って待つことを提案する。セリンも自分の仕事の時間がある。
 >セリン|I have to be at work tomorrow. Could you stay one more night?|明日は仕事があるの。もう一晩だけいてくれる？
 >レン|Of course. I'll change my booking.|もちろん。宿の予約を変えるよ。
+作業所の庇の下には、折り畳まれた台車が二台並んでいた。セリンが手を振ると、近所の人が以前ケマルが道具を貸してくれたと話してくれる。だが今の連絡先は知らなかった。レンは相手の名前を聞き、ケマルに伝えていいか確かめた。律は閉じた戸を撮影しようとしたが、今回は写真だけで何が分かるのかと言ってやめた。
+>近所の人|Tell him the old trolley's still here if he needs it.|もし必要なら、昔の台車はまだここにあるって伝えて。
+>セリン|I'll tell him. He'll be pleased someone remembers.|伝えるわ。覚えてくれてる人がいるって、喜ぶと思う。
 宿の食堂では他の旅人がカッパドキアへの行き方を話していた。夜行バスで行くと翌日には奇岩の町へ着くという。律は地図を広げ、自分も行きたい場所があると初めて明かした。
 >旅行者|Are you two traveling together?|二人は一緒に旅してるの？
 >律|Not exactly. We keep running into each other.|そういうわけじゃない。よくばったり会うんだ。
@@ -69,6 +81,9 @@
 二人は海の色をリナにも見せようと写真を一枚撮る。セリンがケマルへ短い招待を送る。来られないなら、来なくても構わないという一言を添えた。
 >セリン|I've told him where we'll be tomorrow. That's all I can do for now.|明日どこにいるか伝えたわ。今できるのはそれだけ。
 >レン|Then let's catch up again tomorrow.|じゃあ明日また話そう。
+向こうの席の人が店員と大笑いし、セリンはその声につられて笑った。レンはリナに送ろうとしていた写真を見て、二人で海を見たことは書いた方がいいと思った。隠すようなことではないのに、話の中心からセリンを外すのは妙な気がした。セリンは逆に、リナが撮った写真を見せてほしいと言う。
+>セリン|What kind of things does Lina like to photograph?|リナはどんなものを撮るのが好きなの？
+>レン|Little things people walk past without noticing. I think you'd get along.|みんなが気づかず通り過ぎる小さなもの。君とは気が合うと思う。
 セリンはレンの写真を見て、明日は向こう岸の写真も撮ってほしいと頼む。レンは彼女の仕事の終わる時刻を尋ね、自分の旅の予定と重ならない日を探した。二人の間に、次はいつ会えるかという小さな約束ができる。今のレンには、リナへの連絡とこうした約束を別々に持つことができた。
 >レン|What time do you finish work tomorrow?|明日は何時に仕事が終わるの？
 >セリン|I'll let you know in the afternoon. Don't plan your whole day around me.|午後に知らせるね。私に合わせて一日の予定を全部変えなくていいよ。
@@ -81,6 +96,9 @@
 >レン|Remember that time we got lost in Tokyo?|東京で二人して道に迷った時のこと、覚えてる？
 >律|Don't remind me. You insisted you knew the way.|思い出させるな。お前が道を知ってるって言い張っただろ。
 >レン|Well, now we're lost in a much nicer place.|まあ今はもっと素敵な場所で迷ってるんだから。
+二人が歩いていると、律があの仲介人のものと似て見える薄い封筒を持つ人を見かけた。律には手元の記録にあった封筒と似て見えたが、関係があるかは分からない。声をかけかけて足を止めた。手元にあるものだけでその客を責めるわけにはいかない。レンは空席の残った店の窓に目を向けながら、まずケマルが来たいと思える場所を残そうと言った。
+>律|I keep looking for a shortcut.|俺はどうも近道ばかり探してるな。
+>レン|Maybe this time the long way is the right way.|今回は遠回りの方が正しいのかもよ。
 海岸のベンチで、店主からセリンに連絡が入る。ケマルは明朝なら少し話せるという。律は嬉しそうに立ち上がったが、まず本人が話したいことを聞くと決める。
 >律|Let's meet him there tomorrow, then. No paperwork first.|じゃあ明日そこに行こう。書類の話は後だ。
 >レン|Good. We might even find out what kind of coffee he likes.|いいね。どんなコーヒーが好きかまで分かるかもしれない。
@@ -98,18 +116,24 @@
 ケマルは古い記録を保管している。だが他の人の名前も載っているので、全部を明かすことはしたくないという。セリンはまず彼と一緒に確認することを約束する。
 >セリン|We don't have to show anything you're not comfortable sharing.|あなたが見せたくないものは、見せなくていいのよ。
 >ケマル|I'd like to correct my own hours, at least.|せめて自分の勤務時間は訂正したい。
+ケマルは鞄から古い手帳を取り出し、勤務を終えた日だけに小さな丸を描いていたと説明した。欄外には昼を買いに行った店や、同僚の子の誕生日まで記されている。帳票がなくとも仕事を共にした日の記憶は残っていた。律はその頁を一枚ずつ撮りたいと言いかけたが、ケマルが自分から丸を指すまで待った。
+>ケマル|This page has nothing to do with the dispute. I'd like to keep it private.|この頁は揉めてる件と関係ない。自分だけのものにしたいんです。
+>律|Of course. Let's stick to the dates you want to discuss.|もちろんです。お話ししたい日付だけにしましょう。
 ケマルのスープが空になるころ、彼は職場で好きだった仕事について話し始める。セリンは久しぶりに聞く声を楽しそうに聞いていた。律は記録を急ぐ手を止め、ケマルが自分の仕事を好きだった理由を尋ねる。初めて会ったときより、彼の顔から力が抜けていた。
 >律|What did you enjoy most about working there?|そこで働いていて、一番楽しかったのは何ですか？
 >ケマル|Finishing a job with the others. We used to laugh a lot.|仲間と一緒に仕事を終えることかな。本当によく笑ってた。
 レンは仕事の記録を集める手段だけでなく、ケマルが自分の仕事を取り戻したいという思いを知る。四人でパンを分け、午後は本人の希望を聞いてから動く。
 @tr-08|海峡の夜
-引き札屋は濃紺の細い上着と、斜めの折り目をつけた襟をきちんと整え、透明な窓のない薄い封筒を持って閉店した作業所の近くへやってくる。律が直接問いかけようとするが、ケマルが前へ出る。本人が納得していない書類の内容を変えるよう、まず正式に求めた。
+閉店した作業所の庇の灯りに引き札屋が現れた。通りに面した作業台に、ケマルは自分の控えを置く。黒に近い濃紺の仕立ては腰で細く切り込み、斜めの折り目を持つ二重の前身頃が膝下へ流れている。左の浅い襟が胸の生成りの封筒を枠のように囲み、低く光る細い革靴と白い右袖口だけが足元と手元を強調した。どこから見ても隙がないように見えた。律が直接問いかけようとするが、ケマルが前へ出る。本人が納得していない書類の内容を変えるよう、まず正式に求めた。
 >ケマル|You've left out the hours I worked. I want that corrected.|僕が働いた時間が抜けています。訂正してほしいです。
 >引き札屋|You can buy another document. It would be easier for everyone.|別の証明書を買えばいいんです。みんな楽になりますよ。
 ケマルは買う必要はないと断る。仲間が保管していた自分の勤務分の控えを、必要な範囲だけ用いて、しかるべき窓口へ相談しようとする。律とレンは記録を新たに集める範囲を本人と確認する。
 >律|We can make a copy of only the part you want to submit.|提出したい部分だけ写しを作れますよ。
 >ケマル|Please do. I don't want anyone else's name involved.|お願いします。他の人の名前は巻き込みたくないんです。
-引き札屋が濃紺の上着を閉じ、薄い封筒を胸元へしまう。ケマルは買わないことを決め、残すのは自分の勤務記録の写しだけだと繰り返した。律が証拠として封筒の内容を見たいと言いかけると、セリンはケマル本人の判断を先に聞く。律は手を下ろした。
+引き札屋の白い右袖口が卓上の紙を払うように動いた。レンが体を動かすより早く、ケマルは自分の控えを机の端へ寄せた。その指は少し震えていたが、セリンの顔を見るともう一度紙を開いた。引き札屋は買うだけで何もなかった頃に戻れると、先ほどより低い声で言う。
+>引き札屋|You could walk away from all this today.|今日にでも、こんなこと全部終わらせられますよ。
+>ケマル|I'm not trying to walk away. I'm trying to get my work back.|逃げようとしているんじゃない。自分の仕事を取り戻そうとしているんです。
+引き札屋が長い前身頃を合わせ、薄い封筒を胸元へしまう。ケマルは買わないことを決め、残すのは自分の勤務記録の写しだけだと繰り返した。律が証拠として封筒の内容を見たいと言いかけると、セリンはケマル本人の判断を先に聞く。律は手を下ろした。
 >ケマル|I'll keep my own copy. I don't need yours.|自分の控えを残します。あなたの書類は要りません。
 >引き札屋|You'll have to wait much longer that way.|そのやり方だと、ずいぶん長く待つことになりますよ。
 >ケマル|Then I'll wait.|じゃあ待ちます。
@@ -129,6 +153,9 @@
 夜行バスが走り出す。車内で律は、いつか行きたい場所をレンに話す。彼には旅を続ける理由がある。レンとは違う土地でも、一緒に歩けると思う。
 >レン|Where would you go if nobody was waiting for you anywhere?|どこにも誰にも待たれてなかったら、どこへ行きたい？
 >律|Somewhere I don't know anything about. Just to see what happens.|何も知らない場所だな。何が起きるか見てみたいだけだ。
+バスの灯りが落ちて、窓には律の顔とレンの顔が並んだ。律が眠れないらしく席を立つと、レンは自分の座席で少し待つ。戻ってきた律は音を立てずに水を置く。工房で顔を合わせればいつも張り合っていた二人が、今日は相手を起こさないことにだけ気を遣っている。
+>レン|Do you want the window seat for a while?|しばらく窓側に座る？
+>律|No, you're finally getting comfortable. Stay where you are.|いや、ようやく落ち着いたんだろ。そのままでいろよ。
 途中の休憩で律が温かい茶を二杯買って戻った。レンは暗い駐車場で今まで越えてきた国境を数えようとするが、シンガポールのマヤの顔が先に浮かぶ。律は荷物を見張るのを交代しながら、戻ったら東京でも食事をしようと言う。
 >律|Want some tea? It's freezing out here.|お茶いるか？ 外は冷えるな。
 >レン|Thanks. Next time we're both in Tokyo, I'll buy you one.|ありがとう。今度二人とも東京にいたら、おごるよ。
@@ -143,6 +170,9 @@
 朝食を取りながら、旅人たちに訪れたい谷の名前を聞く。二人の計画は別々になり、それでいて夕食時にまた会う約束は自然にできた。
 >レン|Does anyone know how long the walk usually takes?|普段、その散歩はどのくらいかかるか分かる人いますか？
 >宿の客|It depends on the route. Let's check with the hostel first.|道によるね。まず宿の人に聞こう。
+食堂の片隅に置かれた棚に、旅人が残していった地図が何枚も挟まっていた。丸印と日付はあるが、それぞれの道は違う。レンが目を留めた紙には一つの谷だけでなく、戻った時に寄った店まで書かれている。地図の持ち主はすでにこの町を離れたのだろう。レンも次の人のために、自分が確かめたことだけを残したいと思う。
+>宿の人|You can take that map, but some of the notes may be out of date.|その地図は持っていっていいけど、書き込みは古いかもしれないよ。
+>レン|Thanks. I'll check with you before I set out.|ありがとう。出かける前に確認させてください。
 宿の案内人に歩ける範囲を聞き、レンは地図を広げた。朝食の席で会った旅人が同じ場所に丸をつける。レンは昨日の海のことを絵のように話し、相手は昨日までいた町を教えてくれた。ここでも知らない人と一緒に行く楽しみが始まった。
 >レン|Mind if I mark that valley on my map?|その谷、僕の地図にも印をつけていい？
 >旅人|Go ahead. We can meet at the door tomorrow morning.|どうぞ。明日の朝、入口で待ち合わせよう。
@@ -154,6 +184,9 @@
 旅仲間の一人が地元の町を訪ねる予定を話す。次の谷では早朝に光が岩に当たると教わる。レンもまたいつか見に来たいと思う。
 >旅人|I've got another day here. Are you staying much longer?|ここにもう一日いるんだ。君はもう少し滞在する？
 >レン|I'd like to, but I'm moving on soon. I'll have to come back.|そうしたいけど、もうすぐ次へ行くんだ。また来なくちゃ。
+谷の途中で隣を歩いていた旅行者が、白い岩を両手で指し示した。少し離れると影の輪郭が変わる。レンは山のテンジンのように、撮る前に何が見えているのか確かめる。歩いてきた方向を振り返ると、さっき見た形がもう分からない。何度も来た人にしか見えないものがあるのだと聞いて、まだ帰りたくない気持ちが強くなった。
+>旅人|Does it look the same to you from here?|ここから見ても同じ形に見える？
+>レン|Not at all. I wouldn't recognize it if I hadn't walked here with you.|全然。君とここまで歩いてなかったら、同じ岩だって気づかないよ。
 夕方、宿で律に会う。ケマルが窓口から連絡を受け、仲間の了解が得られたことだけを次の段階に進めるそうだ。話したかったことを本人が話せるようになったと二人は喜ぶ。
 >律|Kemal sounds a lot happier today.|今日のケマル、ずいぶん明るい声だったよ。
 >レン|I'm glad. I hope we see him again someday.|よかった。いつかまた会えるといいな。
@@ -172,6 +205,9 @@
 宿の入口で荷物を持ち直す。石畳に置かれた古い荷札の端に、方位磁針のような小さな星が描かれていた。切り欠きとは違う形だが気になる。レンは手帳に描く。律は今すぐそれを追わず、必要なら連絡し合おうと提案した。
 >律|We've got time. We don't have to solve everything today.|時間はある。今日すべて解く必要はない。
 >レン|Right. There are still places I want to see.|そうだね。まだ見たい場所があるんだ。
+レンは以前の手帳から、シンガポールの小さな印の写しを探した。星と同じだと言いたくなるほど、今までの出会いを一つの線でつなぎたかった。しかし並べてみると、線の角度も切り欠きの位置も違う。律が写真を撮るなら出所だけ一緒に記録しておけと勧める。
+>律|Don't turn a resemblance into a connection just because it looks good on paper.|紙の上で都合よく似てるからって、つながりがあることにするなよ。
+>レン|I'll write down where we saw it, nothing more.|どこで見たかだけ書いておく。それ以上は書かないよ。
 二人は荷札をその場で持ち去らず、宿の人に落とし物かもしれないと知らせる。レンは手帳を閉じた。律の次の町はまだ聞いていない。前なら知りたがっただろうが、今は相手も自分と同じように旅を楽しむための余白がほしいのだと思った。
 >レン|So, are you going to tell me where you're off to?|それで、どこへ行くか教えてくれるの？
 >律|When I get there. It'll give me something to write to you about.|着いたらな。お前に連絡するいい話題ができる。

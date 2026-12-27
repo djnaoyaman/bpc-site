@@ -220,14 +220,39 @@
         "F03",
         "F44"
       ],
-      "path": "rewrite/versions/np-08-costume-study-v1/model.webp",
-      "sha256": "e8e272313b591bfda8d7ac6f5cb0af506a0b76ea0a5e8e1da1118d3aa5799b84",
-      "width": 1199,
-      "height": 1312,
-      "review": "高地の防寒着の厚いフェルト・錆赤編地の量感と絞った腰、細い脚の対比を目視。背面の輪郭は整合、反対側側面と既刊顔は未照合。",
+      "path": "rewrite/versions/np-08-costume-study-v2/model.webp",
+      "sha256": "57dc9fa8c150041433b9f2400b005cb7418b741d02746d43f9933de1e5c0ac52",
+      "width": 1536,
+      "height": 1024,
+      "review": "v1の三方向から正面・着用者左側面・右側面・背面の四方向へ更新。灰のフェルトと錆赤の厚い編地、左肩の盛り上がり、細い腰と灰色の脚、茶の折返し靴を比較。台紙が左手にも出る初候補を修正し、右手に統一（左側面は奥に隠れる）。脚本np-08の登場と売らないという少年の選択に反映。既刊の顔・着用動作・漫画内照合は引き続き未確定。",
       "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
       "designRevision": "runway-20261227",
-      "designSummary": "チャコールのフェルトと錆赤の編地。山の稜線を思わせる曲面と高地の防寒。"
+      "designSummary": "チャコールのフェルトと錆赤の編地。山の稜線を思わせる曲面と高地の防寒。",
+      "viewOrder": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ],
+      "previousVersions": [
+        {
+          "name": "写真売り",
+          "status": "draft",
+          "references": [
+            "F39",
+            "F03",
+            "F44"
+          ],
+          "path": "rewrite/versions/np-08-costume-study-v1/model.webp",
+          "sha256": "e8e272313b591bfda8d7ac6f5cb0af506a0b76ea0a5e8e1da1118d3aa5799b84",
+          "width": 1199,
+          "height": 1312,
+          "review": "高地の防寒着の厚いフェルト・錆赤編地の量感と絞った腰、細い脚の対比を目視。背面の輪郭は整合、反対側側面と既刊顔は未照合。",
+          "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
+          "designRevision": "runway-20261227",
+          "designSummary": "チャコールのフェルトと錆赤の編地。山の稜線を思わせる曲面と高地の防寒。"
+        }
+      ]
     },
     "ee-05": {
       "name": "額縁師",

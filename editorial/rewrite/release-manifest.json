@@ -2303,6 +2303,362 @@
         }
       },
       "published": false
+    },
+    "th-04": {
+      "scriptSha256": "ea20e35eaaa110080262db4bcc97fba6e52b0c3e5091ef68018fa0f08d2c3c12",
+      "manga": {
+        "version": "th-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T13:59:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "既刊タイth-04-02のマイの黒いボブ・濃藍シャツを確認して再作画。初候補の男性化、ノックの登場順、腕の青い布、レンの調理中のザックを修正した。第2・3話と同じ黒インク・青灰の陰影・暖色の限定、現実的な人体と顔を確認。共同設備、夕食、仕事・旅の選択、昼夜の連続性を場面ごとに照合した。背景は架空の宿であり実在店舗の正確な再現ではない。新音声・全巻の最終校了は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-04-manga-v1/panel-01.webp",
+            "sha256": "f41afc2a81f7545e7ca27cf5153de2c77b0d14e76b4c1cf07462f62e017fdffa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-04-manga-v1/panel-02.webp",
+            "sha256": "8571b0df44616b2f501b9ede4f114f1bdc8b84ca31e850d0aed066f28e14259a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-04-manga-v1/panel-03.webp",
+            "sha256": "35ede9b8909473027e6b1052a92ac22b8ae21d088b60c3d987d5d99314105549",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-04-manga-v1/panel-04.webp",
+            "sha256": "68932228b1a62d75e5ca104bb0e8ac501738fc062110a2272fe719cf3ec261a1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-04-manga-v1/panel-05.webp",
+            "sha256": "8a4d3ab76447a30786ec498b3b1c0ca98490f293493044291e4fb0e1883b6902",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-04-manga-v1/panel-06.webp",
+            "sha256": "f11ae2b9e14879102d5774e1fe4d29cdf0901d01c3ab8e80220693b62c966881",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-04-manga-v1/panel-07.webp",
+            "sha256": "61027a1450bc89babb90d1253c57b6bfafa416a69a74220fa004d073a7464814",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-04-manga-v1/panel-08.webp",
+            "sha256": "8e513462e8339b2dd5994c4ab99f75a8b7a89379375d9b252d818eec2a26208b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "タイの宿の台所でレンが米を量るのをマイが止める。"
+            },
+            {
+              "panel": 2,
+              "alt": "マイが共用の食材の棚を指してレンに説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ノックがバナナの袋を持ってきて、米を洗うレンに声をかける。"
+            },
+            {
+              "panel": 4,
+              "alt": "仕事の疲れを話すノック。レンは流しの前から話を聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "窓辺でレンが工房のハルに電話をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "マイが鍋を拭き、別の旅人が皿を貸す。"
+            },
+            {
+              "panel": 7,
+              "alt": "マイがノックとレンにパットを紹介する話をする。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夜の共同室でレンが予算を考え、ノックは仕事仲間に電話する。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T13:59:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "既刊タイth-04-02のマイの黒いボブ・濃藍シャツを確認して再作画。初候補の男性化、ノックの登場順、腕の青い布、レンの調理中のザックを修正した。第2・3話と同じ黒インク・青灰の陰影・暖色の限定、現実的な人体と顔を確認。共同設備、夕食、仕事・旅の選択、昼夜の連続性を場面ごとに照合した。背景は架空の宿であり実在店舗の正確な再現ではない。新音声・全巻の最終校了は未了。",
+          "references": [
+            "comic-art-direction.md R16/R17",
+            "bpc-images固定 dd6f654: th-04-02.webp; th-08-03.webp",
+            "th-02-manga-v1 / th-03-manga-v1（レン・ノック）"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "共同台所の炊飯器と米袋、マイの制止の手、ノックが到着する前の二人のみ。背景混入を除去。"
+            },
+            {
+              "panel": 2,
+              "notes": "マイの指差しと計量カップ、レンとマイの顔を既刊に照合。ノック混入を除去。"
+            },
+            {
+              "panel": 3,
+              "notes": "バナナの袋、ノックの左手首の青布、レンが米をとぐ手とザックなし。"
+            },
+            {
+              "panel": 4,
+              "notes": "ノックの青布を左手首へ統一、疲れた表情と台所の奥行き。"
+            },
+            {
+              "panel": 5,
+              "notes": "レンが一人で電話する場面。顔、濃藍の衣服、暖色の窓の光と影。"
+            },
+            {
+              "panel": 6,
+              "notes": "鍋と布巾・皿を差し出す手・マイの顔。奥のレンとノックの話の連続性。"
+            },
+            {
+              "panel": 7,
+              "notes": "夕食の卓。黒いボブのマイ・ノックの左青布・レンの異なる輪郭と視線。"
+            },
+            {
+              "panel": 8,
+              "notes": "夜。予算ノートと硬貨、ノックの電話、椅子の傍のザックと青灰の外、人物の連続性。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-05": {
+      "scriptSha256": "c645f1fd51aaa6243b4162ec5f5e16d6d196010594776d1c9ffaccf83c0e48a8",
+      "manga": {
+        "version": "th-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T13:59:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "既刊タイth-05-02 / th-08-03のパットの灰髪・丸眼鏡・赤茶の仕事着を参照して全コマを再生成。第4話との画風・レンとノック、ラットの生成りとオリーブを照合。作業場を別店舗と混同した候補、手元の木片の形と退場時のザックを修正。雨を原稿に明記し日中の到着から夕暮れへ。記録原本、控え、舟にならなかった木片の因果を検品。架空の木工作業場であり、実在店舗の正確な再現ではない。新音声および全巻最終校了は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-05-manga-v1/panel-01.webp",
+            "sha256": "059146768cfb22763c1a60da630286f03abdf23f627fc13545c56b1d3b88c4de",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-05-manga-v1/panel-02.webp",
+            "sha256": "1afeacaa93e6979f15c3e9c1383cc63dd2d17bfc83b236a1af774c6489b0d8bb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-05-manga-v1/panel-03.webp",
+            "sha256": "759114f082d736969de22a48c1faf57d050775ebba4307c4614de7ace3b64055",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-05-manga-v1/panel-04.webp",
+            "sha256": "bc20e114a33bdec3d3d6c5e31399e32e70e53c57b8d7d3b6df35d9c9891aca2f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-05-manga-v1/panel-05.webp",
+            "sha256": "3f39cef15f8b18ec6285ea9259a89dc8d42ef656740607caaed0589407236b71",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-05-manga-v1/panel-06.webp",
+            "sha256": "1ada222eceff059243b47d29b4fb6f812f00aef4d48993062497bbe7b3407d6d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-05-manga-v1/panel-07.webp",
+            "sha256": "0156b24cfc647dba04e94a8924ef899fb666555bf88f8c79e899a718dab48638",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-05-manga-v1/panel-08.webp",
+            "sha256": "557d3a6c380f9f47cc68f9763f2ec4b1cf74aaae93d8d64b1414f0c3f0e083fd",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "川沿いの木工房へ来たレンとノック。パットが舟の模型を作っている。"
+            },
+            {
+              "panel": 2,
+              "alt": "パットが孫娘の模型をレンに示す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ノックが控えを示してパットに船の受け渡しを聞く。"
+            },
+            {
+              "panel": 4,
+              "alt": "作業台でパットが記録の冊子を開き、ラット、レン、ノックが見る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ラットがパットに他の作業員への連絡について尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "パットに教わりレンは木材を削る。"
+            },
+            {
+              "panel": 7,
+              "alt": "パットが欠けた小さな木片を回してレンに示す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夕暮れ。原本はパットに残し、ノックとレンは工房を離れる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T13:59:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "既刊タイth-05-02 / th-08-03のパットの灰髪・丸眼鏡・赤茶の仕事着を参照して全コマを再生成。第4話との画風・レンとノック、ラットの生成りとオリーブを照合。作業場を別店舗と混同した候補、手元の木片の形と退場時のザックを修正。雨を原稿に明記し日中の到着から夕暮れへ。記録原本、控え、舟にならなかった木片の因果を検品。架空の木工作業場であり、実在店舗の正確な再現ではない。新音声および全巻最終校了は未了。",
+          "references": [
+            "comic-art-direction.md R16/R17",
+            "bpc-images固定 dd6f654: th-05-02.webp; th-08-03.webp",
+            "th-03-manga-v1 / th-04-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "船着き場の奥に木の模型と作業台。灰髪・眼鏡のパット、ノック左手の青、レンの茶ザック。"
+            },
+            {
+              "panel": 2,
+              "notes": "模型と工具、パットの顔・赤茶シャツ、レンの視線を確認。旅の技術交流。"
+            },
+            {
+              "panel": 3,
+              "notes": "控えとノックの左青布、パットの記憶の表情。工房の舟、雨を確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "原本を書き留めた冊子と四人の位置、ラットの服、黒い影の大面積。"
+            },
+            {
+              "panel": 5,
+              "notes": "二人の話し合い。量りのある別店舗を木工道具・舟の棚へ修正、同じパットの服と顔。"
+            },
+            {
+              "panel": 6,
+              "notes": "レンが板を削る動作、自然な指と工具、パットの姿勢。"
+            },
+            {
+              "panel": 7,
+              "notes": "木片を机の上で示すパットの手とレンの顔、木片の形を平らな端材に修正。"
+            },
+            {
+              "panel": 8,
+              "notes": "パットの原本とノックの控えを分離、夕暮れの出口、レンの茶ザックと木片。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

@@ -3122,66 +3122,66 @@
     "sg-11": {
       "scriptSha256": "f26ea64814e2b0298d896051cdb3066265b193e6dcdf048c88689d20e719d19e",
       "manga": {
-        "version": "sg-11-manga-v1",
+        "version": "sg-11-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T11:56:00+09:00",
-        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-        "review": "独立8コマ。スプールの既刊顔・葡萄色・青い欠け輪の既刊衣装と琥珀色の駒、ファリドの髪・口ひげ、リナの髪と上衣、夜渡りの第10話衣装を照合。夜の救助と人数確認から日の出、配達員や職員の同席が連続する。時間帯とリナの連絡を修正して再生成。場面と日英台詞の対応は検品したが録音・音の発音・最終完成公開は未了。",
+        "checkedAt": "2026-12-27T23:09:32+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "旧8コマをR16の代表と通読し1・2は同じバイトを新パスに保全。3–8を再制作。倉庫の部分消灯と奥のケース、追跡より救出を選ぶ夜渡り、配送所職員の案内、人数確認とリナの電話、各自が持つ記録、泥の袖口と朝の光を場面順に照合。葡萄色のコート・青い首の弧・琥珀の駒は既刊の系譜。新候補の記録場のスプールと朝の重ね着の混在を除外。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-01.webp",
             "sha256": "11209f9d4e8aecfc1c16b1b506c9d0dcfccd6084e4b6094a3a1bd44fe935f3b6",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-02.webp",
             "sha256": "6ee5ccb2a05e23531225132327aab1cecc9fe7da57c5f00ba5dbb08ae45b7b32",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-03.webp",
-            "sha256": "9a8876d0e9fee1931551b673b24a71729eb6c1a8c2f5c928826ac7ec78ccdbe8",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-03.webp",
+            "sha256": "1341dc534632ee050cb0707ee270cf50a2a175d9445fc5f29be590e0df0594dd",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-04.webp",
-            "sha256": "5a6e2b907a70c923cc384b1b7a2705aa702f27c0aec20ff78a2544dc3bc0cb42",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-04.webp",
+            "sha256": "bb6196292f764c1611f47b85c0ed0fcb55dad84f9b732690b75921f3f372efc1",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-05.webp",
-            "sha256": "001642621714f3a85ec8295c62b289982f764fff16f9176a9d3a6005fd7cee69",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-05.webp",
+            "sha256": "2cd3c021af1beefa712bae2b3fbbfd6d134cca16165d0878a9edba84e2cf8558",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-06.webp",
-            "sha256": "fc8aa46119ed1ed24fe5459a242cbd08091875e4fee18e35f0dc16782d3b957d",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-06.webp",
+            "sha256": "323c430136aeaca2254aac7a4057de96e008a428175c004648d3881b9932b2da",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-07.webp",
-            "sha256": "1504a7b726467a8b7863630d2e07112c924fbb20478c948ac3e6bc2043e65301",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-07.webp",
+            "sha256": "31029d716183cbe0a04a244fe4c90911837f94e6a272a6a9e115a1f01bcd4308",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-11-manga-v1/panel-08.webp",
-            "sha256": "be120cf8e9e952d16edc553beb9eeef7512c7498e9ec0a7f2ebe71b39ecc3967",
+            "path": "rewrite/versions/sg-11-manga-v2/panel-08.webp",
+            "sha256": "7522b513c1b2339edc7afaf3018b23b7dfe54aab201fe674830ee5feeecc9e94",
             "width": 1536,
             "height": 1024
           }
@@ -3190,53 +3190,53 @@
           [
             {
               "panel": 1,
-              "alt": "配送所の卓でファリドたちとスプールが話し合う。"
+              "alt": "港の配送所の卓で、葡萄色の衣装と琥珀の小物のスプールにファリドたちが向き合う。"
             },
             {
               "panel": 2,
-              "alt": "スプールが琥珀色の駒を持ち、ファリドが答える。"
+              "alt": "倉庫でスプールが琥珀の駒を持ち、ファリドと対立する。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "暗くなった場内でファリドが配達員のいる方向を指す。"
+              "alt": "一部の照明が消えた倉庫で、銀のケースを持った人物が奥へ走りファリドが仲間の方を示す。"
             }
           ],
           [
             {
               "panel": 4,
-              "alt": "夜渡りと職員たちが配達員を出口へ案内する。"
+              "alt": "夜渡りと配送所職員が配達員を支えて安全な場所へ導き、ファリドとリナが待つ。"
             },
             {
               "panel": 5,
-              "alt": "夜の配送所でリナが連絡を取り、ファリドたちが人数を確認する。"
+              "alt": "サムとファリドが人数を確認し、リナは電話で連絡する。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "ファリドとサムたちがそれぞれの記録を確かめる。"
+              "alt": "ファリドは自分の記録を手にレンと話し、奥の仲間もそれぞれ書類を保管する。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "朝の通りをレン、リナ、ファリドが歩く。"
+              "alt": "朝の店先でファリドが朝食へ誘う。レンの袖は泥で汚れている。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "朝の喫茶店でレンとリナがファリドと笑顔を交わす。"
+              "alt": "朝食の席でリナとレンが微笑み、ファリドも隣で笑う。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-11-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-11-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T23:09:32+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -3247,15 +3247,193 @@
             7,
             8
           ],
-          "notes": "配送所の救助が明るい照明で安全な通路を歩く印象。救助の切迫と夜から朝への変化、スプールの造形・顔の大きさを再照合。",
+          "notes": "旧8コマをR16の代表と通読し1・2は同じバイトを新パスに保全。3–8を再制作。倉庫の部分消灯と奥のケース、追跡より救出を選ぶ夜渡り、配送所職員の案内、人数確認とリナの電話、各自が持つ記録、泥の袖口と朝の光を場面順に照合。葡萄色のコート・青い首の弧・琥珀の駒は既刊の系譜。新候補の記録場のスプールと朝の重ね着の混在を除外。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "原稿sg-11",
+            "R16・SG01-v5・SG10-v2",
+            "旧sg-11-manga-v1・スプール既刊と固定衣装"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "スプールの葡萄色・青弧・琥珀と四人の交渉。"
+            },
+            {
+              "panel": 2,
+              "notes": "同じ衣装、ファリドとスプールの視線。"
+            },
+            {
+              "panel": 3,
+              "notes": "一部の暗い照明、奥へ去る人物の銀ケース、ファリドの合図。"
+            },
+            {
+              "panel": 4,
+              "notes": "配送員を支える夜渡りと職員、通路・安全側の二人。"
+            },
+            {
+              "panel": 5,
+              "notes": "サムの帳面とファリドの人数確認、リナの電話、汚れた袖。"
+            },
+            {
+              "panel": 6,
+              "notes": "自分たちの記録、レンが聞く、奥で書類を持つ各人。"
+            },
+            {
+              "panel": 7,
+              "notes": "夜明け、オレンジの服と左時計、砂色シャツ、レンの泥の袖。"
+            },
+            {
+              "panel": 8,
+              "notes": "同じ朝の三人、泥の袖とリナの左時計、恋愛の余韻。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-11-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T11:56:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "独立8コマ。スプールの既刊顔・葡萄色・青い欠け輪の既刊衣装と琥珀色の駒、ファリドの髪・口ひげ、リナの髪と上衣、夜渡りの第10話衣装を照合。夜の救助と人数確認から日の出、配達員や職員の同席が連続する。時間帯とリナの連絡を修正して再生成。場面と日英台詞の対応は検品したが録音・音の発音・最終完成公開は未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-01.webp",
+              "sha256": "11209f9d4e8aecfc1c16b1b506c9d0dcfccd6084e4b6094a3a1bd44fe935f3b6",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-02.webp",
+              "sha256": "6ee5ccb2a05e23531225132327aab1cecc9fe7da57c5f00ba5dbb08ae45b7b32",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-03.webp",
+              "sha256": "9a8876d0e9fee1931551b673b24a71729eb6c1a8c2f5c928826ac7ec78ccdbe8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-04.webp",
+              "sha256": "5a6e2b907a70c923cc384b1b7a2705aa702f27c0aec20ff78a2544dc3bc0cb42",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-05.webp",
+              "sha256": "001642621714f3a85ec8295c62b289982f764fff16f9176a9d3a6005fd7cee69",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-06.webp",
+              "sha256": "fc8aa46119ed1ed24fe5459a242cbd08091875e4fee18e35f0dc16782d3b957d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-07.webp",
+              "sha256": "1504a7b726467a8b7863630d2e07112c924fbb20478c948ac3e6bc2043e65301",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-11-manga-v1/panel-08.webp",
+              "sha256": "be120cf8e9e952d16edc553beb9eeef7512c7498e9ec0a7f2ebe71b39ecc3967",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "配送所の卓でファリドたちとスプールが話し合う。"
+              },
+              {
+                "panel": 2,
+                "alt": "スプールが琥珀色の駒を持ち、ファリドが答える。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "暗くなった場内でファリドが配達員のいる方向を指す。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "夜渡りと職員たちが配達員を出口へ案内する。"
+              },
+              {
+                "panel": 5,
+                "alt": "夜の配送所でリナが連絡を取り、ファリドたちが人数を確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "ファリドとサムたちがそれぞれの記録を確かめる。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "朝の通りをレン、リナ、ファリドが歩く。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "朝の喫茶店でレンとリナがファリドと笑顔を交わす。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-11-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "配送所の救助が明るい照明で安全な通路を歩く印象。救助の切迫と夜から朝への変化、スプールの造形・顔の大きさを再照合。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-12": {
       "scriptSha256": "2d73f9a8647dc369f5e4b73ebc0c1e5a7e6c5dc50d55a8639eae09c62b37eda7",
@@ -6211,6 +6389,188 @@
             {
               "panel": 8,
               "notes": "同じ店主と食堂、空いた椅子と夕食。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-05": {
+      "scriptSha256": "cadde0e2db999a3b3ceed2e22f268a3faf17261c36e4c0dc88d1fe61bd9c163d",
+      "manga": {
+        "version": "kh-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T23:09:31+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R16とKH01–04の線・顔・布・光に照らし独立8コマ。チェンダの灰色短髪、赤茶・生成り、レンの旅装、運転手の濃青緑と赤白クロマー、整備士の炭灰、赤い車を固定。修理待ちの時間・語学・布選び・上映会の不穏な知らせの流れを通読。初候補の車体の色、運転手と整備士の服、織物売りの衣装、購入した布の持ち主、町から見える遠景を再制作して改善。地理の景色は架空の街路、特定の実在施設ではない。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-01.webp",
+            "sha256": "80a23086072b1e72d07d5d40071854b82d52049c84a40a3b62aeb065dadca55f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-02.webp",
+            "sha256": "c6771cd64ecfb81870a515e7180b1db4a31a86c27a07990aef3ad4105cccfeb4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-03.webp",
+            "sha256": "bc9e0affd86ea2ae2388badde95fd3f9a4203dc5f83a768b41a153fb7fb97c84",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-04.webp",
+            "sha256": "d2c5a9543df64cbfa2ea9b131481b0c82b86bfa254c0ad20c30bc5d2d6e6d222",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-05.webp",
+            "sha256": "58e3400dc88ecbc7186591069684e9942288a528be8ba3406e81358ae9067a7e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-06.webp",
+            "sha256": "95a77b24d33a5dea3ac1b10544120e39530f783eab49bdb6edbfb3daf077effe",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-07.webp",
+            "sha256": "20754bb42adad9cdbb05fc7007856510175577c28918f0dbe1e23da0b88f6161",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-05-manga-v1/panel-08.webp",
+            "sha256": "eb9f8f868458a41124339cebfd630da67988d31c34880c29775355003a900eee",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "木陰の修理場でタイヤを直す整備士、運転手とレン、椅子のチェンダ。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "チェンダが椅子に格子の布を広げ、運転手は赤いクロマーで汗を拭く。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "紙に道と木を描く運転手と、言葉を教え合い笑うチェンダとレン。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "織物売りの前でチェンダは青い布を選び、レンは鏡の前で赤い布を試す。"
+            },
+            {
+              "panel": 5,
+              "alt": "チェンダがレンに濃い青の格子のクロマーを巻く。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "修理後の赤いトゥクトゥクで市場に向かうレンとチェンダ。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "映写機の絵のある掲示の前で電話するレン、チェンダと案内を見る女性。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "食堂で携帯の知らせに顔を曇らせるレンをチェンダが制し、青い布が卓上にある。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T23:09:31+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R16とKH01–04の線・顔・布・光に照らし独立8コマ。チェンダの灰色短髪、赤茶・生成り、レンの旅装、運転手の濃青緑と赤白クロマー、整備士の炭灰、赤い車を固定。修理待ちの時間・語学・布選び・上映会の不穏な知らせの流れを通読。初候補の車体の色、運転手と整備士の服、織物売りの衣装、購入した布の持ち主、町から見える遠景を再制作して改善。地理の景色は架空の街路、特定の実在施設ではない。",
+          "references": [
+            "原稿kh-05",
+            "R16・KH01–04・既刊KHの人物",
+            "チェンダの既刊kh-26-02・R23固定参照"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "修理場・運転手と整備士・日陰の椅子。"
+            },
+            {
+              "panel": 2,
+              "notes": "クロマーは運転手の赤白、チェンダの布を椅子へ。"
+            },
+            {
+              "panel": 3,
+              "notes": "言葉と紙の地図、運転手の同じ青緑シャツ。"
+            },
+            {
+              "panel": 4,
+              "notes": "売り手のオリーブと赤紫の前掛け、色選び。"
+            },
+            {
+              "panel": 5,
+              "notes": "青い格子布をレンへ、同じ売り手。"
+            },
+            {
+              "panel": 6,
+              "notes": "修理後の赤い車、人物と布の位置、引きの構図。"
+            },
+            {
+              "panel": 7,
+              "notes": "電話・映画の架空掲示、青いクロマー。"
+            },
+            {
+              "panel": 8,
+              "notes": "食堂内の知らせ、卓上のレンの青布。"
             }
           ]
         }

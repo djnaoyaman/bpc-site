@@ -348,16 +348,44 @@
       "references": [
         "F17",
         "F12",
-        "F44"
+        "F44",
+        "F57",
+        "F58",
+        "F59"
       ],
-      "path": "rewrite/versions/sn-03-costume-study-v1/model.webp",
-      "sha256": "ae3d6d6a3c7fc722581e8c5dac76e0c4191989360ea019320c830432d11c5a14",
-      "width": 1199,
-      "height": 1312,
-      "review": "軽い透過布と銅色二段の前後位置、透明札、白袖と黒の下衣を目視。前後左右の布の落ち方・既刊顔は照合を継続。",
-      "source": "本チャットの独自デザイン研究、ユーザー提示写真から造形原理のみ参照。既刊確認・最終設定とは区別。",
+      "path": "rewrite/versions/sn-03-costume-study-v2/model.webp",
+      "sha256": "52c015e5860f3b4da5685925191c7f8a00e46210b0a09eb5e09fd8dfc5220678",
+      "width": 1536,
+      "height": 1024,
+      "review": "正面・右側面・背面・左側面で左肩の高さ、藍黒の透過ひだ、銅の二つの輪、白袖、膝下丈の黒パンツ、銅褐のサンダル、髪・髭と胸札を確認。既刊の顔、胸札の出し入れ、歩行・座位での帯の動きの照合は未了。研究稿。",
+      "source": "本チャットの独自衣装研究。既刊・旧版と資料の構造原理を参照、実物やモデルは複製しない。",
       "designRevision": "runway-20261227",
-      "designSummary": "透ける藍黒の長衣、銅色の二段の帯、風をまとう軽い構造。"
+      "designSummary": "着用者左肩の大きな張り出しと右肩へ下る透過ひだ、身体から離れる藍黒の筒形の長衣、腰下の銅色の構築帯二段。白袖・黒い幅広膝下パンツ、銅褐サンダル、透明胸札に会場図。",
+      "previousVersions": [
+        {
+          "name": "正面屋",
+          "status": "draft",
+          "references": [
+            "F17",
+            "F12",
+            "F44"
+          ],
+          "path": "rewrite/versions/sn-03-costume-study-v1/model.webp",
+          "sha256": "ae3d6d6a3c7fc722581e8c5dac76e0c4191989360ea019320c830432d11c5a14",
+          "width": 1199,
+          "height": 1312,
+          "review": "軽い透過布と銅色二段の前後位置、透明札、白袖と黒の下衣を目視。前後左右の布の落ち方・既刊顔は照合を継続。",
+          "source": "本チャットの独自デザイン研究、ユーザー提示写真から造形原理のみ参照。既刊確認・最終設定とは区別。",
+          "designRevision": "runway-20261227",
+          "designSummary": "透ける藍黒の長衣、銅色の二段の帯、風をまとう軽い構造。"
+        }
+      ],
+      "viewOrder": [
+        "front",
+        "right",
+        "back",
+        "left"
+      ]
     },
     "ke-07": {
       "name": "鍵括り",

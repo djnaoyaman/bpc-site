@@ -1459,5 +1459,45 @@
     "reported": "ライマートパーク広場は43rd PlaceとDegnan Boulevardの近く。2022年K Line開業イベントの開催地。",
     "adapted": "広場を歩く人物・架空の夜会と会場、音源・撮影ルールは創作。イベント日時や出演者は用いない。",
     "kind": "context"
+  },
+  "sn05": {
+    "title": "UNESCO World Heritage Canopy / Saint-Louis",
+    "url": "https://whc.unesco.org/en/canopy/saint-louis",
+    "reported": "サン＝ルイの世界遺産都市の保全、都市の歴史的な建物・暮らしと維持の課題。",
+    "adapted": "劇の会場・修理・契約・人物は創作。実在建物の所有者や具体的な修理状態を示さない。",
+    "kind": "context",
+    "related": [
+      "sn02"
+    ]
+  },
+  "ke08": {
+    "title": "University of Kansas / Hujambo, Book 1, p.21",
+    "url": "https://olrc.ku.edu/sites/olrc/files/documents/projects/kiswahili/Hujambo%20Book%201.pdf#page=21",
+    "reported": "スワヒリ語の感謝の表現 asante。",
+    "adapted": "屋台の接客、学んだ人物と会話は創作。",
+    "kind": "context",
+    "related": [
+      "ke01"
+    ]
+  },
+  "ke09": {
+    "title": "Kenya Tourism Board / Mombasa Marine National Park & Reserve",
+    "url": "https://tic.magicalkenya.com/listing/mombasa-marine-national-park-reserve/",
+    "reported": "モンバサの港の歴史的な交易、植民支配と奴隷貿易を含む歴史の背景。",
+    "adapted": "港周辺を歩く人物、会話、店の経営は創作。海洋公園への訪問は描かない。",
+    "kind": "context",
+    "related": [
+      "ke02"
+    ]
+  },
+  "zf06": {
+    "title": "Zimbabwe Parks and Wildlife Management Authority / Victoria Falls National Park",
+    "url": "https://www.zimparks.org.zw/victoria-falls-national-park/",
+    "reported": "滝の水煙により湿潤な森林が維持される環境。",
+    "adapted": "人物が散策する際の会話・行程・案内は創作。現地の安全状況や入域条件を保証しない。",
+    "kind": "context",
+    "related": [
+      "zf02"
+    ]
   }
 }

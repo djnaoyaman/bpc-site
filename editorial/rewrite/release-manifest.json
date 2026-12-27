@@ -942,66 +942,66 @@
     "sg-04": {
       "scriptSha256": "792225c0d4dd6b41491cb8124514ce0786cae5ac1c0a505e31ab926a28ac1f7b",
       "manga": {
-        "version": "sg-04-manga-v1",
+        "version": "sg-04-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T09:05:00+09:00",
-        "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
-        "review": "5場面8コマ、プリヤ・バラ・アミルの既刊衣装と顔を参照。注文・相席・食後・宿のポーチ・受付・電話の前後を目視。ポーチは既刊の濃灰、赤い輪に原稿を訂正。アミルにポーチを預け、街へ探しに走らない場面。食事・店内の具体的構図は創作。 音声照合と完成版確認は未実施。",
+        "checkedAt": "2026-12-27T15:49:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "SG04の旧v1を保存して全8コマをR16基準で再作画。第1コマのプリヤのベージュシャツと暗い前掛けを再生成し、濃緑シャツ・赤茶色前掛けを第2・5コマと統一。バラの格子シャツと灰髪、レンの濃藍黒と茶ザック、アミルのオリーブ色と短髪、ポーチの濃灰と赤い持ち手、食堂と宿の場面差、食事から手帳、発見と確認から電話まで原稿を通読して対応を確認。旧版、他話のR16/R18固定画と比較。独立1536×1024、台詞を画像へ焼き込まない。新音声・全巻校了は未了。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-01.webp",
-            "sha256": "d72c5fd253db424d43df5e24eb6c56ce92697cf2bf74d25e602359be43148276",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-01.webp",
+            "sha256": "7e965024393cd00cbf495b01239670311ce54cc66eb2c0e77fb185f567ebb419",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-02.webp",
-            "sha256": "9c7f797689b52d650bb9d8c1828c2050ca70e4584b2fc351ec9a50f6187e6dc4",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-02.webp",
+            "sha256": "ffa6635933b1c572a32e6112a29c494096e25600fd3971dfc8364d8551b63005",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-03.webp",
-            "sha256": "8f769f3d399ee7238cb563e4b7f9f7708ef9e035254a65403af6aa446710cc04",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-03.webp",
+            "sha256": "0fe5deec59fdb7022d1a1a53394b4bf7a39f34553330eb3e85e0aa8a8e9fbdb7",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-04.webp",
-            "sha256": "d865b522929eed1c8e6511b986bcbaca064faa8ba695c461de8b19f302392211",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-04.webp",
+            "sha256": "8127af693bc276a09779f8465588539e642647864e1c81f1b1b7722082252bdd",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-05.webp",
-            "sha256": "4b4badca1584349e1f9edda0e2bde54b76a0a366e3f8c62e06a7ee5f35305851",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-05.webp",
+            "sha256": "d97851ce57e111cc575f3e2c70713aa09f542e38ce44ff752a28534893066919",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-06.webp",
-            "sha256": "a9285f8185e82c633f12104f5fe3e2c88e531173bf3b15c9fdce67b10b06f5ed",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-06.webp",
+            "sha256": "edf3a0f190a96b6658f0c5e35430f077fb968938af256abe0858c9ef89ed7afe",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-07.webp",
-            "sha256": "8da400061fd92c8aac4f72ef4169d0e70f031e8290d29aa2e5378654325a501c",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-07.webp",
+            "sha256": "f28f6b541830162f7a84f9d94226e2a238f4dfe66a8c76fffa3371a3206858b5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-04-manga-v1/panel-08.webp",
-            "sha256": "acab331aebf214f703b6235b218c67747403bf9334f84efc6690e1c2c8553c01",
+            "path": "rewrite/versions/sg-04-manga-v2/panel-08.webp",
+            "sha256": "189695202dee1c83b7fb02f1d1bf13bd7d1d9d2f6824a459d31789d1df373750",
             "width": 1536,
             "height": 1024
           }
@@ -1010,51 +1010,51 @@
           [
             {
               "panel": 1,
-              "alt": "リトル・インディアの食堂に並ぶレンと客。"
+              "alt": "リトル・インディアの食堂、列の横で戸惑うレンにプリヤが声をかける。"
             },
             {
               "panel": 2,
-              "alt": "プリヤが注文してから席を探すよう教える。"
+              "alt": "プリヤが空いている食卓の方向を手で示す。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "相席のバラがロティ・プラタをちぎって見せる。"
+              "alt": "格子シャツのバラがロティ・プラタをちぎって見せる。"
             },
             {
               "panel": 4,
-              "alt": "カレーに少しパンを浸すレン。"
+              "alt": "レンがロティ・プラタをカレーに浸し、バラと笑い合う。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "バラとレンが食事の話をしながら手帳を広げる。"
+              "alt": "食べ終わった食卓でレンが手帳に書き、別の客がザックを持つ。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "共用室の椅子の下、赤い輪のついた濃灰のポーチを見つける。"
+              "alt": "宿の共用室の籐椅子の下に、濃灰のポーチと赤い持ち手を見つけるレン。"
             },
             {
               "panel": 7,
-              "alt": "レンがアミルにポーチを預ける。"
+              "alt": "レンがポーチの持ち主をアミルに確認する。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "アミルの受付近くでリナに電話する。"
+              "alt": "宿の出入口で携帯を耳に当て、街の方を向くレン。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-04-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-04-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T15:49:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -1065,15 +1065,191 @@
             7,
             8
           ],
-          "notes": "食事の会話が同じ大きさの二人の並びに寄る。発見した灰色ポーチへの視線・手の寄りと、店内の影の階層が必要。",
+          "notes": "SG04の旧v1を保存して全8コマをR16基準で再作画。第1コマのプリヤのベージュシャツと暗い前掛けを再生成し、濃緑シャツ・赤茶色前掛けを第2・5コマと統一。バラの格子シャツと灰髪、レンの濃藍黒と茶ザック、アミルのオリーブ色と短髪、ポーチの濃灰と赤い持ち手、食堂と宿の場面差、食事から手帳、発見と確認から電話まで原稿を通読して対応を確認。旧版、他話のR16/R18固定画と比較。独立1536×1024、台詞を画像へ焼き込まない。新音声・全巻校了は未了。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "comic-art-direction.md R16/R18/R19",
+            "sg-01-manga-v5 / sg-02-manga-v4 / sg-03-manga-v4",
+            "sg-04-manga-v1 と R19の独立新規画像"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "列・店内、レンの茶ザック、プリヤの濃緑シャツと赤茶の前掛け。再制作で色を訂正。"
+            },
+            {
+              "panel": 2,
+              "notes": "プリヤの顔・低い結い髪・赤茶前掛け、空席を指す。"
+            },
+            {
+              "panel": 3,
+              "notes": "バラの灰髪と格子シャツ、食べ方・手の位置。"
+            },
+            {
+              "panel": 4,
+              "notes": "同じ二人と食卓、カレーを試すレンの笑顔。"
+            },
+            {
+              "panel": 5,
+              "notes": "手帳を持つレン、食べ終えた皿、去る旅行者とプリヤ。"
+            },
+            {
+              "panel": 6,
+              "notes": "宿の籐椅子、濃灰ポーチと赤い持ち手、携帯を持つレン。"
+            },
+            {
+              "panel": 7,
+              "notes": "アミルにポーチを確認し、携帯を持つレン。"
+            },
+            {
+              "panel": 8,
+              "notes": "アミルとカウンター、レンの電話、日の光のある通り。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-04-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T09:05:00+09:00",
+          "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
+          "review": "5場面8コマ、プリヤ・バラ・アミルの既刊衣装と顔を参照。注文・相席・食後・宿のポーチ・受付・電話の前後を目視。ポーチは既刊の濃灰、赤い輪に原稿を訂正。アミルにポーチを預け、街へ探しに走らない場面。食事・店内の具体的構図は創作。 音声照合と完成版確認は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-01.webp",
+              "sha256": "d72c5fd253db424d43df5e24eb6c56ce92697cf2bf74d25e602359be43148276",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-02.webp",
+              "sha256": "9c7f797689b52d650bb9d8c1828c2050ca70e4584b2fc351ec9a50f6187e6dc4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-03.webp",
+              "sha256": "8f769f3d399ee7238cb563e4b7f9f7708ef9e035254a65403af6aa446710cc04",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-04.webp",
+              "sha256": "d865b522929eed1c8e6511b986bcbaca064faa8ba695c461de8b19f302392211",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-05.webp",
+              "sha256": "4b4badca1584349e1f9edda0e2bde54b76a0a366e3f8c62e06a7ee5f35305851",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-06.webp",
+              "sha256": "a9285f8185e82c633f12104f5fe3e2c88e531173bf3b15c9fdce67b10b06f5ed",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-07.webp",
+              "sha256": "8da400061fd92c8aac4f72ef4169d0e70f031e8290d29aa2e5378654325a501c",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-04-manga-v1/panel-08.webp",
+              "sha256": "acab331aebf214f703b6235b218c67747403bf9334f84efc6690e1c2c8553c01",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "リトル・インディアの食堂に並ぶレンと客。"
+              },
+              {
+                "panel": 2,
+                "alt": "プリヤが注文してから席を探すよう教える。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "相席のバラがロティ・プラタをちぎって見せる。"
+              },
+              {
+                "panel": 4,
+                "alt": "カレーに少しパンを浸すレン。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "バラとレンが食事の話をしながら手帳を広げる。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "共用室の椅子の下、赤い輪のついた濃灰のポーチを見つける。"
+              },
+              {
+                "panel": 7,
+                "alt": "レンがアミルにポーチを預ける。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "アミルの受付近くでリナに電話する。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-04-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "食事の会話が同じ大きさの二人の並びに寄る。発見した灰色ポーチへの視線・手の寄りと、店内の影の階層が必要。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-05": {
       "scriptSha256": "92eb5dce46857421fc68a2ee93d4873316f19561847ed94d9e8d69a44141d0b6",
@@ -3006,6 +3182,362 @@
             {
               "panel": 8,
               "notes": "パットの原本とノックの控えを分離、夕暮れの出口、レンの茶ザックと木片。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-06": {
+      "scriptSha256": "86853de45d8adf532f608b5298985bd5b8a43ffe8f1fb368c2bee6f59f11c8c0",
+      "manga": {
+        "version": "th-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T15:49:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R18の候補7枚を通読・コマ別に照合し、左手首が逆の第1コマを新規生成で修正。8コマ独立の1536×1024、R16の人物・ペン線・暖色と深い黒の陰影・工員の衣服と背景の密度を維持。ノックの青布はすべて左手首、レンの茶のザック、ラットの作業着、朝の食事と仕事、夕方の再会を検品。市場の細部・食卓は創作で実在店を再現しない。全巻校了・新録音は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-06-manga-v1/panel-01.webp",
+            "sha256": "c2378b7f352a99de6f0c3357fdcb385231e97904c587647ad1552f65578ccc17",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-06-manga-v1/panel-02.webp",
+            "sha256": "00d976d291d54f9bd2d919f7c531446e575465face1aa2de50f5c7def051b5cb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-06-manga-v1/panel-03.webp",
+            "sha256": "f238b61e3fd8dd881f7d58a18d68c6d2445dd0aa955778304d1265e83edfed1b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-06-manga-v1/panel-04.webp",
+            "sha256": "22e8c7f3e7f84d662b43bd7cd1fe633be59c8204dd8c40c21c8dbcc207ca351d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-06-manga-v1/panel-05.webp",
+            "sha256": "de0b23ba172061a5b684296aa9182a2410fe6ca7c1a8850bed946fcb0fb341e7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-06-manga-v1/panel-06.webp",
+            "sha256": "3f9e82828b9f4ff0695eee3c930c57bfca7bd355adbe0c32ce4f036d66b88517",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-06-manga-v1/panel-07.webp",
+            "sha256": "4f50a4142034aa1f0c642111e47cab2d54124434d5dfeaae2ceb1fec5edcf8cc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-06-manga-v1/panel-08.webp",
+            "sha256": "ea393848bd12c582f74a77936bbd058891458928eb56e5384f7b4cb3f7732252",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "朝の花市場で船員の食卓へ向かうレンとノック。"
+            },
+            {
+              "panel": 2,
+              "alt": "レンが船員たちに空席を使ってよいか聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "仕分けをする男性がノックの控えと地図を確かめる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ノックが食べ歩きの手掛かりを手帳に描く。"
+            },
+            {
+              "panel": 5,
+              "alt": "食卓で船員の冗談を聞いて笑うレンとノック。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ラットと配達員が仕事について話し、ノックとレンが聞く。"
+            },
+            {
+              "panel": 7,
+              "alt": "ノックにまた会いたいと話すレン。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夕方の川辺で再会し歩くレンとノック。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T15:49:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R18の候補7枚を通読・コマ別に照合し、左手首が逆の第1コマを新規生成で修正。8コマ独立の1536×1024、R16の人物・ペン線・暖色と深い黒の陰影・工員の衣服と背景の密度を維持。ノックの青布はすべて左手首、レンの茶のザック、ラットの作業着、朝の食事と仕事、夕方の再会を検品。市場の細部・食卓は創作で実在店を再現しない。全巻校了・新録音は未了。",
+          "references": [
+            "comic-art-direction.md R16/R19",
+            "th-02-manga-v1 / th-03-manga-v1 / th-04-manga-v1 / th-05-manga-v1",
+            "R18候補とR19第1コマ"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "花市場の濡れた床とノック左手首青布、レンのザック。"
+            },
+            {
+              "panel": 2,
+              "notes": "船員の食卓にレンが立って尋ねる。ノックの左の青布。"
+            },
+            {
+              "panel": 3,
+              "notes": "別の仕分け役が地図を示しノックは控えを持つ。"
+            },
+            {
+              "panel": 4,
+              "notes": "左手首の青布、手帳のスケッチ、茶のザックは足元。"
+            },
+            {
+              "panel": 5,
+              "notes": "食事、船員の話と笑顔、同じ衣服。"
+            },
+            {
+              "panel": 6,
+              "notes": "ラットの作業着と手帳、配達員の台車、移動の話。"
+            },
+            {
+              "panel": 7,
+              "notes": "レンはザックを背に、ノック左青布、短い会話。"
+            },
+            {
+              "panel": 8,
+              "notes": "川面、夕暮れ、二人の全身と衣服を維持。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-07": {
+      "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2",
+      "manga": {
+        "version": "th-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T15:49:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R18候補6枚と第3・4コマの新規制作を通読し、暗朱の折布を着用者左のみ、右白カフ、ノックの左青布、灰色のシャツ、濡れた桟橋の反射へ統一。第3コマは最初の候補のノックの腕が不明瞭なため、ウェイクの全身と客のシルエットを中心とする低い視点に再制作。第4コマは折布が肩を越えない新画へ。立ち位置、紹介状を受領しないこと、古い手袋、マイの濃藍服とボブ、洗濯物の動きを確認。全巻校了・新録音は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-07-manga-v1/panel-01.webp",
+            "sha256": "25d9358bd40cc33426b58576463a480dba30a02d7781cc2101ae14a618621748",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-07-manga-v1/panel-02.webp",
+            "sha256": "2737af4a2b6626c1937cbb74e068247fa6bd6cdbc35d2ef281ef649ff20e8cdf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-07-manga-v1/panel-03.webp",
+            "sha256": "7fd30ceaddaf8c2cb928470d957025943b42456ec6c4d1097ff53f8da9826218",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-07-manga-v1/panel-04.webp",
+            "sha256": "5414b6d1785f207d133d28c1e66d5a29588cb1253b32abf6bfb2114eff4d645d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-07-manga-v1/panel-05.webp",
+            "sha256": "ad9b1c5a810c84d1d49460dd79945536659c3d215bd0b106514baf669298b10b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-07-manga-v1/panel-06.webp",
+            "sha256": "705b5cf1f0679ac5d3eb92c82d237d4b50644d658ac15e781c2996f09f70fddb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-07-manga-v1/panel-07.webp",
+            "sha256": "6e6d2d50c8add62fd824ebd0e07f23b1c9bd7875992168e7f1f29d5745197585",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-07-manga-v1/panel-08.webp",
+            "sha256": "be6013d68cc16576091109168a14f5f73d6af305d43c419e4856f9e24a0563de",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "雨上がり、ノックが古いザックを乾かして夜渡りの手袋を見つける。"
+            },
+            {
+              "panel": 2,
+              "alt": "手袋を手にレンがノックへ夜渡りのことを話す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ウェイクの左暗朱の折布と右白カフが濡れた床に映る。"
+            },
+            {
+              "panel": 4,
+              "alt": "ウェイクが紹介状を持ち、ノックはその角に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンは紹介状を受け取らず、ノックが問いを投げかける。"
+            },
+            {
+              "panel": 6,
+              "alt": "ノックが仕事を断った場合をウェイクに尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ウェイクが去った川辺でレンが手袋を握り、ノックが話す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "宿でマイとレンがシーツをたたむ。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T15:49:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R18候補6枚と第3・4コマの新規制作を通読し、暗朱の折布を着用者左のみ、右白カフ、ノックの左青布、灰色のシャツ、濡れた桟橋の反射へ統一。第3コマは最初の候補のノックの腕が不明瞭なため、ウェイクの全身と客のシルエットを中心とする低い視点に再制作。第4コマは折布が肩を越えない新画へ。立ち位置、紹介状を受領しないこと、古い手袋、マイの濃藍服とボブ、洗濯物の動きを確認。全巻校了・新録音は未了。",
+          "references": [
+            "comic-art-direction.md R16/R19",
+            "th-02-manga-v1 / th-03-manga-v1 / th-06-manga-v1",
+            "th-02-costume-study-v3研究形状を照合、衣装の全巻確定とはしない"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "ノックの左青布、古い茶のザックと手袋一組。"
+            },
+            {
+              "panel": 2,
+              "notes": "レンが手袋を見せ、ノックが聞く。"
+            },
+            {
+              "panel": 3,
+              "notes": "ウェイクの全身プロポーション、左暗朱、黒い右肩、右白カフ、紹介状。"
+            },
+            {
+              "panel": 4,
+              "notes": "紹介状にノックが指を触れる。左右の青布・白カフ・暗朱。"
+            },
+            {
+              "panel": 5,
+              "notes": "レンが一歩引く、立位の三人、ウェイクの折布と右白。"
+            },
+            {
+              "panel": 6,
+              "notes": "相手の問いにウェイクが紙を自分の手に戻す。"
+            },
+            {
+              "panel": 7,
+              "notes": "帰路の桟橋、手袋を握るレンとノック。"
+            },
+            {
+              "panel": 8,
+              "notes": "宿のマイとレン、シーツをたたむ手、手袋は卓上。"
             }
           ]
         }

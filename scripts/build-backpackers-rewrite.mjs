@@ -161,7 +161,7 @@ const cards=(latest)=>studyEntries.flatMap(([id,s])=>latest?(s.designRevision===
  if(!s.path.startsWith('rewrite/versions/')||s.path.includes('..'))throw Error('Invalid costume path '+id);
  const src=escHTML(s.path.slice(8));
  const viewNames={front:'正面',left:'左側面',right:'右側面',back:'背面'};
- if(s.viewOrder&&(!Array.isArray(s.viewOrder)||s.viewOrder.length!==4||new Set(s.viewOrder).size!==4||s.viewOrder.some(v=>!Object.hasOwn(viewNames,v))||s.viewOrder[0]!=='front'||s.viewOrder[3]!=='back'))throw Error('Invalid turnaround order '+id);
+ if(s.viewOrder&&(!Array.isArray(s.viewOrder)||s.viewOrder.length!==4||new Set(s.viewOrder).size!==4||s.viewOrder.some(v=>!Object.hasOwn(viewNames,v))||s.viewOrder[0]!=='front'))throw Error('Invalid turnaround order '+id);
  const views=s.viewOrder?.map(v=>viewNames[v]).join(' → ');
  return `<article class="study-card"><a class="study-image" href="${src}" aria-label="${escHTML(s.name)}の研究画像を拡大"><img src="${src}" width="${Number(s.width)}" height="${Number(s.height)}" loading="lazy" decoding="async" alt="${escHTML(s.name)}の衣装研究。${views?escHTML(views):'全身の輪郭と前後・側面の比較。'}"></a><div class="study-caption"><p class="study-region">${escHTML(arc.name)}</p><h2>${escHTML(s.name)}</h2>${s.designSummary?'<p>'+escHTML(s.designSummary)+'</p>':''}<p><a href="./#${id}">登場する脚本を読む</a></p><details><summary>検品記録・参照ID</summary>${views?'<p>左から ' + escHTML(views)+'</p>':''}<p>${escHTML(s.review)}</p><p>${escHTML(s.references.join(' / '))}</p></details></div></article>`;
 }).join('\n');

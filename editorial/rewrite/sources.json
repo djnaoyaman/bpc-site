@@ -292,20 +292,30 @@
     "url": "https://ecs.gda.pl/en/ecs/",
     "reported": "造船所地区にある欧州連帯センターが市民運動と連帯の歴史を伝え、文化活動を行っていること。",
     "adapted": "架空の写真・記録担当との会話は創作。写真の真贋や来歴を同センターが鑑定した話ではない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "ee06",
+      "ee08"
+    ]
   },
   "ee02": {
     "title": "Lumbardhi Foundation, About",
     "url": "https://lumbardhi.org/about/lumbardhi-foundation/",
     "reported": "プリズレンの旧映画館の保存・地域文化の活動を引き継ぐ財団について。",
     "adapted": "写真の手掛かりの別の映画館跡、原本、調査、額縁師はすべて創作。実在の財団・映画館を事件と結びつけない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "ee07"
+    ]
   },
   "ee03": {
     "title": "Check In Out, Solo Backpacking in the Balkans: Bulgaria, North Macedonia and Albania",
     "url": "https://check-in-out.com/en/solo-backpacking-balkans/",
     "reported": "スコピエの相部屋の宿で多国籍の旅人と知り合い、交流しつつ観光は一人で楽しむことを選んだ本人の記録。",
-    "adapted": "アダ・ミラ・レンの別行動や映画会、宿・会話は創作。"
+    "adapted": "アダ・ミラ・レンの別行動や映画会、宿・会話は創作。",
+    "related": [
+      "ee04"
+    ]
   },
   "ee04": {
     "title": "City of Skopje, Cultural institutions / Museum of the City of Skopje",
@@ -318,14 +328,20 @@
     "title": "VWMusic, Digging In Paradise: Moodies Records (2021-01-03)",
     "url": "https://vinylwritermusic.wordpress.com/2021/01/03/digging-in-paradise-moodies-records/",
     "reported": "友人とレコード店を訪ね、入店前の期待と店の佇まいを記した本人の体験。",
-    "adapted": "ブロンクスの架空の店・イマニ・盤・混合音源の内容・会話は創作。実在店の営業状況や事件を描くものではない。"
+    "adapted": "ブロンクスの架空の店・イマニ・盤・混合音源の内容・会話は創作。実在店の営業状況や事件を描くものではない。",
+    "related": [
+      "us03"
+    ]
   },
   "us02": {
     "title": "Discover Los Angeles, Discover Leimert Park in Los Angeles",
     "url": "https://www.discoverlosangeles.com/things-to-do/discover-leimert-park-in-los-angeles",
     "reported": "ライマートパークの黒人文化、ジャズ、ヒップホップ、詩の集いなどの文化的背景を紹介。",
     "adapted": "ソル、ダニ、レイラ、カウント、小会場・架空の盤と演奏は創作。実在の曲やメロディーの再製作を意図しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "us04"
+    ]
   },
   "sn01": {
     "title": "UNESCO World Heritage Centre, Island of Saint-Louis",
@@ -334,14 +350,19 @@
     "adapted": "アワ、ビンタ、イドリサ、舞台、小会場・公演は創作。",
     "kind": "context",
     "related": [
-      "sn03"
+      "sn03",
+      "sn04"
     ]
   },
   "sn02": {
     "title": "Team Hazard Rides Again, First Look at Saint Louis from Santhiaba – Senegal Travel Diary #12",
     "url": "https://www.teamhazardridesagain.com/saint-louis-santhiaba-fishing-village-senegal-travel-diary/",
     "reported": "島の外側の地区に宿を取り、川沿いの仕事や日常の往来を見た本人の記録。",
-    "adapted": "架空の劇団と人々、別の岸の会場、食事と影絵は創作。特定の住民・仕事と架空事件を結びつけない。"
+    "adapted": "架空の劇団と人々、別の岸の会場、食事と影絵は創作。特定の住民・仕事と架空事件を結びつけない。",
+    "related": [
+      "sn01",
+      "sn03"
+    ]
   },
   "ke01": {
     "title": "Kenya Tourism Board / 48 Hours in Mombasa, Culinary Exploration",
@@ -350,7 +371,8 @@
     "adapted": "マジェンゴの架空の屋台、ファリダ・ムワナイディの営業、価格や材料の相談は創作。料理の紹介で実在店舗の事件を意味しない。",
     "kind": "context",
     "related": [
-      "ke04"
+      "ke04",
+      "ke07"
     ]
   },
   "ke02": {
@@ -360,7 +382,8 @@
     "adapted": "配達人ハミシと歩く場面、旅仲間と食事、会話や経路は創作。砦の歴史は別途ke03参照。",
     "related": [
       "ke05",
-      "ke03"
+      "ke03",
+      "ke06"
     ]
   },
   "ke03": {
@@ -1050,6 +1073,62 @@
     "url": "https://www.visitlisboa.com/en/places/no-28-tram",
     "reported": "観光公式案内の黄色い路面電車、坂、アズレージョをまとった建物と旧市街。",
     "adapted": "登場人物の移動・待ち合わせは創作。運行時刻や現行の経路案内は提供しない。",
+    "kind": "context"
+  },
+  "ee06": {
+    "title": "European Solidarity Centre, Permanent Exhibition",
+    "url": "https://ecs.gda.pl/en/permanent-exhibition/",
+    "reported": "連帯と中東欧の変化について資料、原文書、写真、映像、展示機器を用いた常設展示。",
+    "adapted": "ミラの職場やアダの記録、写真調査の経緯は創作。",
+    "kind": "context"
+  },
+  "ee07": {
+    "title": "Lumbardhi Foundation, Lumbardhi Cinema",
+    "url": "https://lumbardhi.org/about/lumbardhi-cinema/",
+    "reported": "1952年の開館、屋外上映、地域の映画文化と保存活動の歴史。",
+    "adapted": "実在館は外観と文化史の参照のみ。別の上映・元映写技師・写真・額縁師は創作。現在の開館状況を示さない。",
+    "kind": "context"
+  },
+  "ee08": {
+    "title": "European Solidarity Centre, Opening hours / Entry to the building",
+    "url": "https://ecs.gda.pl/en/plan-your-visit/opening-hours/",
+    "reported": "グダニスク造船所の歴史的な第二門と別の入口を案内。",
+    "adapted": "駅から歩く旅程と人物の食事・写真は創作。営業案内は使用しない。",
+    "kind": "context"
+  },
+  "us03": {
+    "title": "City of New York DOT, Sign Shop / Hip Hop Boulevard Sign",
+    "url": "https://www.nyc.gov/html/dot/html/infrastructure/custom-signs.shtml",
+    "reported": "ブロンクスのセジウィック・アベニューと1973年のパーティーを記念する場所・ヒップホップの歴史。",
+    "adapted": "訪問店、店主・イマニとの会話は創作。実在建物の居住者と物語を関連づけない。",
+    "kind": "context"
+  },
+  "us04": {
+    "title": "City of Los Angeles Department of Cultural Affairs, Cultural Treasures of South LA / Leimert Park",
+    "url": "https://sla.culture.lacity.gov/portfolio_page/leimert-park",
+    "reported": "ライマートパークの黒人文化、芸術、住民の広場・音楽・店の営み。",
+    "adapted": "夜会、カウント、ダニ、演奏・撮影問題は架空。実在の施設や出演者と結びつけない。",
+    "kind": "context"
+  },
+  "sn04": {
+    "title": "Sénégal, Secrétariat d’État à la Culture, Grand Théâtre national Doudou Ndiaye Coumba Rose",
+    "url": "https://www.culture.gouv.sn/index.php/grand-theatre-national-doudou-ndiaye-coumba-rose/",
+    "reported": "国立大劇場の正式名称と所在地。",
+    "adapted": "劇場の近くで紙人形を作るアワ、レンの会話・旅・影絵は創作。劇場の公演や運営とは無関係。",
+    "kind": "context"
+  },
+  "ke06": {
+    "title": "National Museums of Kenya, Fort Jesus National Monument",
+    "url": "https://museums.or.ke/fort-jesus-mombasa/",
+    "reported": "モンバサ港の交易・支配の歴史を伝える砦と、その改変から読み取れる多様な文化の影響。",
+    "adapted": "ハミシとの訪問・会話と架空の店の事業は創作。現在の見学範囲や時刻の案内ではない。",
+    "kind": "context"
+  },
+  "ke07": {
+    "title": "Kenya Coast Tourists Association, Best Street Foods in Mombasa You Must Try",
+    "url": "https://kcta.co.ke/best-street-foods-in-mombasa-you-must-try/",
+    "reported": "マハムリの三角形、ココナッツミルク・カルダモンの香り、モンバサでの朝食や軽食。",
+    "adapted": "ムワナイディの家族の店・具体的な食卓は創作。店によって料理と習慣は異なる。",
     "kind": "context"
   }
 }

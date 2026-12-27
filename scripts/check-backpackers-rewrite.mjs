@@ -156,7 +156,7 @@ for(const [id,a] of Object.entries(costume.studies)){
   assert.ok(!costumePaths.has(study.path),'Duplicate costume version '+study.path);costumePaths.add(study.path);
   hashFile(study);assert.ok(costumeGallery.includes(study.path.slice(8)),study.path);
   if(study.viewOrder){
-   assert.equal(study.viewOrder[0],'front',study.path);assert.equal(study.viewOrder[3],'back',study.path);
+   assert.equal(study.viewOrder[0],'front',study.path);// The four explicitly labelled views can be in any order after the front.
    assert.deepEqual([...study.viewOrder].sort(),['back','front','left','right'],study.path);
    assert.ok(costumeGallery.includes(study.viewOrder.map(v=>({front:'正面',left:'左側面',right:'右側面',back:'背面'}[v])).join(' → ')),study.path);
   }
@@ -179,6 +179,10 @@ assert.equal(stats.outline,0);
 assert.equal(stats.drawnManga,data.episodes.filter(e=>e.art).length);assert.equal(stats.mangaRecheck,data.episodes.filter(e=>e.artReview?.status==='recheck').length);assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);
 for(const e of data.episodes.filter(e=>['sg','uz','neva','oman','fr','es'].includes(e.countryId))){
  assert.ok(e.scenes.length>=4&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8,'Deepened script '+e.id);
+}
+// R19: these four chapters underwent a second substantive, episode-specific pass.
+for(const e of data.episodes.filter(e=>['ee','us','sn','ke'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=6&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=450,'R19 regression '+e.id);
 }
 const get=id=>data.episodes.find(e=>e.id===id).scenes.map(s=>s.text+' '+s.lines.map(l=>l.ja).join(' ')).join(' ');
 for(const [id,markers] of [['tw-08',['サマルカンド','裏']],['uz-01',['六つの穴','リン']],['uz-08',['写真','ヴェーラ']],['neva-04',['二枚の板','白線']],['neva-08',['オマーン','写真']],['oman-07',['旅費','板','リナ']],['es-01',['東京','ハル','リナ','マヤ','写真','朝ごはん']]])assert.ok(markers.every(k=>get(id).includes(k)),id);

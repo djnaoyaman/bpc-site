@@ -203,14 +203,39 @@
         "F15",
         "F44"
       ],
-      "path": "rewrite/versions/we-08-costume-study-v1/model.webp",
-      "sha256": "912d39fe9bf4dd898b26fbda5557b93fbbd95e4ea4d231dad39e593e99564a4c",
-      "width": 1199,
-      "height": 1312,
-      "review": "上半身の大きな二段折り襟、腰の絞りと長い裾を確認。正面・側面・背面の段差を目視した。欠ける側面と定規の位置、既刊顔の照合は未了。",
+      "path": "rewrite/versions/we-08-costume-study-v2/model.webp",
+      "sha256": "41a0f588d4d4a04e728ccfc05bfeafea679cb0f1f07420b405008ea81bd5c4f2",
+      "width": 1536,
+      "height": 1024,
+      "review": "v1にはなかった反対側を追加し、前面・着用者右側面・背面・左側面を目視。銀色の定規を右胸に統一し右側面のみ見えること、砂色の布の二段襟と左右非対称な段差、狭い腰と濃紺の大きな長い襞、赤茶の細靴、灰髪を照合。正面での裾の動きと背面の垂下を比較。座位と実際の漫画全コマの照合は未了のため研究版として保存。",
       "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
       "designRevision": "runway-20261227",
-      "designSummary": "砂色の大きな二段折り衿、濃紺の精密な仕立て、長い裾。"
+      "designSummary": "砂色の大きな二段折り衿、濃紺の精密な仕立て、長い裾。",
+      "previousVersions": [
+        {
+          "name": "見出し屋",
+          "status": "draft",
+          "references": [
+            "F02",
+            "F15",
+            "F44"
+          ],
+          "path": "rewrite/versions/we-08-costume-study-v1/model.webp",
+          "sha256": "912d39fe9bf4dd898b26fbda5557b93fbbd95e4ea4d231dad39e593e99564a4c",
+          "width": 1199,
+          "height": 1312,
+          "review": "上半身の大きな二段折り襟、腰の絞りと長い裾を確認。正面・側面・背面の段差を目視した。欠ける側面と定規の位置、既刊顔の照合は未了。",
+          "source": "本チャットの新規ランウェイ水準衣装研究。ユーザー提示写真のシルエット・仕立て・素材の原理を独立して再構成。実在服・人物の複製はしていない。研究稿。",
+          "designRevision": "runway-20261227",
+          "designSummary": "砂色の大きな二段折り衿、濃紺の精密な仕立て、長い裾。"
+        }
+      ],
+      "viewOrder": [
+        "front",
+        "right",
+        "back",
+        "left"
+      ]
     },
     "np-08": {
       "name": "写真売り",

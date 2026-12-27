@@ -2190,65 +2190,65 @@
     "sg-09": {
       "scriptSha256": "0ddd6ee81dde36f43264d979c80a16b35a77f3a296cffd739bff50e750f9053d",
       "manga": {
-        "version": "sg-09-manga-v1",
+        "version": "sg-09-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T10:03:00+09:00",
-        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-        "review": "8コマを独立作画。リナ・レンの服と髪、カード仲間と受付の人物、携帯の受け取り、再連絡、店から宿への流れを場面と目視照合。最後のコマは未合流の人物が描かれていたため二人の修正版に変更。実際の店やバスを特定しない。ザックの持ち運びの細部と全方向設定、録音および同期は最終検品で再確認。",
+        "checkedAt": "2026-12-27T21:01:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "旧8コマを通読比較し、2の店員、5の背景人物、6のザックを再制作。1・3・4・7・8はR16の顔、服、線と空間、物の時系列を目視照合し旧版の同一バイトを新パスに保存。ファリドは電話のみ。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-01.webp",
             "sha256": "086256d5d835f3f36a408672f7e9071144408d7856f9534108d62fd0a73e5ca7",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-02.webp",
-            "sha256": "72891080109df22f03fef8218ea65e8e6fcb9e99e09d93330c7843618becaede",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-02.webp",
+            "sha256": "36903db08ca2b380d846014b2c42d3dd588ad19775c95448922e44eb04440249",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-03.webp",
             "sha256": "d3e6e588462b5b36eff7cf2985ad6bf47ac368a45368ca58a174717ac6236355",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-04.webp",
             "sha256": "8b95d9d30e6e1cfe0487678a89998b9e96529e71eebd598ded53ab78155f082b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-05.webp",
-            "sha256": "8653db9d39878f7d34bb529d7548c44ea47fc89aefb9046492f6ba95d243f5c1",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-05.webp",
+            "sha256": "51c0b69b6d92c958f7ba31550b66a2775d247a8b405b766b606b58fd115951f1",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-06.webp",
-            "sha256": "89efe511afd273b261e1bee4dcb6351ac4503d6507fc6fc3f40d05df56b2c0fe",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-06.webp",
+            "sha256": "021f8e0ba5b56b17f235c3c19da3399be69ebf2e2563c4c3503b430ec9837776",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-07.webp",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-07.webp",
             "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-09-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/sg-09-manga-v2/panel-08.webp",
             "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
             "width": 1536,
             "height": 1024
@@ -2258,51 +2258,51 @@
           [
             {
               "panel": 1,
-              "alt": "飲み物の店の近くでポケットを確かめるレンとリナ。"
+              "alt": "飲み物の店で携帯が見つからないレン。"
             },
             {
               "panel": 2,
-              "alt": "店員に携帯の落とし物について聞く。"
+              "alt": "店員に落とし物が届いたか尋ねる。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "リナが自分の携帯から電話をかける。"
+              "alt": "リナが携帯でレンの番号にかける。"
             },
             {
               "panel": 4,
-              "alt": "宿の受付でカード仲間がレンへ携帯を返す。"
+              "alt": "宿の受付で戻ってきた携帯を受け取る。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "レンが携帯を見てバスの予約と予定を検討する。"
+              "alt": "日程を変えられるかレンとリナが確認する。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "レンが宿で携帯を届けてくれた仲間に礼を言う。"
+              "alt": "カード仲間にレンが感謝する。"
             },
             {
               "panel": 7,
-              "alt": "宿の近くでレンがファリドと電話で話す。"
+              "alt": "宿の近くでファリドへ電話するレン。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "リナがレンの背中に手を添えて歩く。"
+              "alt": "リナがレンの肩を叩き歩く。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-09-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-09-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T21:01:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -2313,15 +2313,191 @@
             7,
             8
           ],
-          "notes": "会話の二人・三人のミディアム面が多い。顔の成人的な輪郭、黒と白の比率、紙と道具の手の所在を再検品。",
+          "notes": "旧8コマを通読比較し、2の店員、5の背景人物、6のザックを再制作。1・3・4・7・8はR16の顔、服、線と空間、物の時系列を目視照合し旧版の同一バイトを新パスに保存。ファリドは電話のみ。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "原稿sg-09",
+            "SG07-v2のカード仲間、SG08-v2のリナとレン",
+            "旧sg-09-manga-v1の全8コマ"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "携帯なし、店先のふたり。"
+            },
+            {
+              "panel": 2,
+              "notes": "男性店員のいる飲み物店、正しい立場。"
+            },
+            {
+              "panel": 3,
+              "notes": "リナの電話、レンは携帯未回収。"
+            },
+            {
+              "panel": 4,
+              "notes": "アミルが受付で戻し、カード仲間とリナが同席。"
+            },
+            {
+              "panel": 5,
+              "notes": "戻った電話で予約確認、ファリド不在。"
+            },
+            {
+              "panel": 6,
+              "notes": "同じカード仲間に礼、レンにザックなし。"
+            },
+            {
+              "panel": 7,
+              "notes": "ファリドは通話越し、リナはそば。"
+            },
+            {
+              "panel": 8,
+              "notes": "二人の歩幅と肩への手、午後の道。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-09-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T10:03:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "8コマを独立作画。リナ・レンの服と髪、カード仲間と受付の人物、携帯の受け取り、再連絡、店から宿への流れを場面と目視照合。最後のコマは未合流の人物が描かれていたため二人の修正版に変更。実際の店やバスを特定しない。ザックの持ち運びの細部と全方向設定、録音および同期は最終検品で再確認。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-01.webp",
+              "sha256": "086256d5d835f3f36a408672f7e9071144408d7856f9534108d62fd0a73e5ca7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-02.webp",
+              "sha256": "72891080109df22f03fef8218ea65e8e6fcb9e99e09d93330c7843618becaede",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-03.webp",
+              "sha256": "d3e6e588462b5b36eff7cf2985ad6bf47ac368a45368ca58a174717ac6236355",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-04.webp",
+              "sha256": "8b95d9d30e6e1cfe0487678a89998b9e96529e71eebd598ded53ab78155f082b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-05.webp",
+              "sha256": "8653db9d39878f7d34bb529d7548c44ea47fc89aefb9046492f6ba95d243f5c1",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-06.webp",
+              "sha256": "89efe511afd273b261e1bee4dcb6351ac4503d6507fc6fc3f40d05df56b2c0fe",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-07.webp",
+              "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-09-manga-v1/panel-08.webp",
+              "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "飲み物の店の近くでポケットを確かめるレンとリナ。"
+              },
+              {
+                "panel": 2,
+                "alt": "店員に携帯の落とし物について聞く。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "リナが自分の携帯から電話をかける。"
+              },
+              {
+                "panel": 4,
+                "alt": "宿の受付でカード仲間がレンへ携帯を返す。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "レンが携帯を見てバスの予約と予定を検討する。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "レンが宿で携帯を届けてくれた仲間に礼を言う。"
+              },
+              {
+                "panel": 7,
+                "alt": "宿の近くでレンがファリドと電話で話す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "リナがレンの背中に手を添えて歩く。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-09-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "会話の二人・三人のミディアム面が多い。顔の成人的な輪郭、黒と白の比率、紙と道具の手の所在を再検品。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-08": {
       "scriptSha256": "aeb992ef1b49d41033c84a1af56b7e5d399de93750207421c69f12ee910af5e3",
@@ -5496,6 +5672,188 @@
             {
               "panel": 8,
               "notes": "夜の返信、同じ人物と衣装。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-03": {
+      "scriptSha256": "b6c7c8c022a24458f6d3486fe7ba5fdcdb9bac3367f6c21b4d8760e251c7abb3",
+      "manga": {
+        "version": "kh-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T21:01:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R16統一基準で独立8コマ。KH01・02とレン、レイ、チェンダの顔・衣装、食堂の店主と子、入店から昼食、連絡、夜まで照合。2（レイとチェンダが早すぎる登場）と8（複数画面）を再制作。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-01.webp",
+            "sha256": "30c6c34a51127deaadf9bb325f203b66fe2058852f435027d5be74051e2b83f9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-02.webp",
+            "sha256": "c91bd0726c7458abb747d74ceca81a8922164e3dfec1e1dd6027ab592c569865",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-03.webp",
+            "sha256": "6b29e22c8bd52e1535ca36d0750bc73cb4009efdf5d07c387db8e7e8a12347c9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-04.webp",
+            "sha256": "e3dcb2676adeb80e306bc2fec87e8c708bf973f48c06f4654340213b2df28407",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-05.webp",
+            "sha256": "c482b34301c5d19001feead7e238c8cd8fe3d6c9268bf496ca9608fea1ba96d0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-06.webp",
+            "sha256": "82fae45df3d6f88371645fec406b06a23f8d140457a8608d2e8c8f0a2adad89d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-07.webp",
+            "sha256": "578e19fc6bd8a5ecb8cc23a66109caea0230b07eea25d65757d552b09c153f40",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-03-manga-v1/panel-08.webp",
+            "sha256": "a4d7705acb37e0fc0a520a3d0c9a77459ec339bf47b67e985297773b70e03f7a",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "サンカー川近くの食堂で足を気遣われるレン。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "子どもが地図を手に、レンは宿へ延泊を相談する。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レイとチェンダが食堂でレンに会う。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "店主がご飯と魚、辛味の小皿を出す。"
+            },
+            {
+              "panel": 5,
+              "alt": "辛味を入れすぎてチェンダと笑うレン。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "果物の屋台をスケッチし店の家族に見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "レイがヴァンナックの都合を伝える。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夜の宿で足を休ませハルへメッセージを送るレン。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T21:01:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R16統一基準で独立8コマ。KH01・02とレン、レイ、チェンダの顔・衣装、食堂の店主と子、入店から昼食、連絡、夜まで照合。2（レイとチェンダが早すぎる登場）と8（複数画面）を再制作。",
+          "references": [
+            "原稿kh-03",
+            "R16・KH01/02、SG01-v5",
+            "食堂・店主・家族・食事は創作"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "痛む足と店主、窓の昼光。"
+            },
+            {
+              "panel": 2,
+              "notes": "三人のみ、地図と電話、前のコマと食堂を一致。"
+            },
+            {
+              "panel": 3,
+              "notes": "レイの短いボブと琥珀、チェンダ灰髪・赤茶と生成り。"
+            },
+            {
+              "panel": 4,
+              "notes": "米飯と魚、小皿の辛味、同じ店主。"
+            },
+            {
+              "panel": 5,
+              "notes": "辛味に驚く表情、チェンダとの笑い。"
+            },
+            {
+              "panel": 6,
+              "notes": "屋台のスケッチ、店主の子。"
+            },
+            {
+              "panel": 7,
+              "notes": "レイの携帯、ヴァンナックは画面にいない。"
+            },
+            {
+              "panel": 8,
+              "notes": "私室の夜、足を休めるレン、茶ザック。"
             }
           ]
         }

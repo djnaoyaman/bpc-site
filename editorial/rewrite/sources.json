@@ -810,7 +810,11 @@
     "url": "https://museotextildeoaxaca.org/museo/",
     "reported": "歴史的な建物と織物の研究、手仕事と現代デザインの交流、展示・教育活動。",
     "adapted": "レンの訪問、係員の撮影可否とスケッチは創作。実際の展示・撮影規則は断定しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "mx06",
+      "mx07"
+    ]
   },
   "mx05": {
     "title": "Secretaría de Agricultura y Desarrollo Rural, Los sabores de México presentes en una Tlayuda",
@@ -920,7 +924,10 @@
     "url": "https://lapaz.bo/turismo/sur-teleferico-verde/",
     "reported": "ラパスの索道は市民の公共交通としても利用される。",
     "adapted": "到着時の車窓、トマスと宿主のやり取りは創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "bo07"
+    ]
   },
   "sg09": {
     "title": "Singapore Land Transport Authority, The Downtown Line, p.10",
@@ -1369,6 +1376,38 @@
     "related": [
       "eg03",
       "eg04"
+    ]
+  },
+  "mx06": {
+    "kind": "context",
+    "title": "Museo Textil de Oaxaca / Conservación y Restauración",
+    "url": "https://museotextildeoaxaca.org/conservacion/",
+    "reported": "古い織物の保存は新しい布の処置と異なり、安定化や作品の来歴を踏まえた倫理的判断が必要。2026年12月27日閲覧。",
+    "adapted": "レンの見学・係員の会話・ザックの補修案は創作。展示品の具体的な構造や手法を特定していない。",
+    "related": [
+      "mx04"
+    ]
+  },
+  "mx07": {
+    "kind": "context",
+    "title": "Museo Textil de Oaxaca / Planea tu visita",
+    "url": "https://museotextildeoaxaca.org/visitanos/",
+    "reported": "織物展示の保存のため触れないよう求め、見学と展示に関する案内を行う。2026年12月27日閲覧。",
+    "adapted": "レンの受付での質問・案内人・撮影の可否のやりとりは創作。実際の撮影規則や開館時刻は作品で断定しない。",
+    "related": [
+      "mx04",
+      "mx06"
+    ]
+  },
+  "bo07": {
+    "kind": "context",
+    "title": "Gobierno Autónomo Municipal de La Paz / La Paz te deja sin aliento",
+    "url": "https://lapaz.bo/turismo/la-paz-te-deja-sin-aliento/",
+    "reported": "アンデスの谷に広がるラパスの高低差と、市街の移動を支えるロープウェイの交通網。2026年12月27日閲覧。",
+    "adapted": "宿主との会話、レンとトマスの観察・予約・行動は創作。特定の路線・時刻・営業状態を保証しない。",
+    "related": [
+      "bo03",
+      "bo05"
     ]
   }
 }

@@ -184,6 +184,10 @@ for(const e of data.episodes.filter(e=>['sg','uz','neva','oman','fr','es'].inclu
 for(const e of data.episodes.filter(e=>['ee','us','sn','ke'].includes(e.countryId))){
  assert.ok(e.scenes.length>=6&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=450,'R19 regression '+e.id);
 }
+// R20: second substantive pass in southern Africa, Madagascar and South America.
+for(const e of data.episodes.filter(e=>['zf','za','mg','br','ar'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=6&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=10&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=490,'R20 regression '+e.id);
+}
 const get=id=>data.episodes.find(e=>e.id===id).scenes.map(s=>s.text+' '+s.lines.map(l=>l.ja).join(' ')).join(' ');
 for(const [id,markers] of [['tw-08',['サマルカンド','裏']],['uz-01',['六つの穴','リン']],['uz-08',['写真','ヴェーラ']],['neva-04',['二枚の板','白線']],['neva-08',['オマーン','写真']],['oman-07',['旅費','板','リナ']],['es-01',['東京','ハル','リナ','マヤ','写真','朝ごはん']]])assert.ok(markers.every(k=>get(id).includes(k)),id);
 assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);

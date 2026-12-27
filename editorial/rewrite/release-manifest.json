@@ -1254,66 +1254,66 @@
     "sg-05": {
       "scriptSha256": "92eb5dce46857421fc68a2ee93d4873316f19561847ed94d9e8d69a44141d0b6",
       "manga": {
-        "version": "sg-05-manga-v1",
+        "version": "sg-05-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T09:05:00+09:00",
-        "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
-        "review": "5場面8コマ。既刊リナの橙ブラウスとポニーテール、アミル、ファリドの顔・服とポーチの色・持ち手を照合。昼の返却、夕方から夜の歩行、店主の意思、ファリドの配達の話を順に描いた。ケースは過去の出来事であり、この場に存在しない。 音声照合と完成版確認は未実施。",
+        "checkedAt": "2026-12-27T17:05:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "SG05旧v1をR16で再制作した独立8コマ1536×1024。SG03/04の人物・橙服・カメラ・灰色ポーチの赤い輪、アミルのオリーブ服・ファリドの砂色のシャツと口髭・レンの茶ザックを固定して旧版と前後話に照合。第1コマの電話相手リナが受付に先に現れた初候補を不採用、電話相手を別の場所に置く。第8コマの荷物と自転車の変更を再制作で修正。受取前後、飲み物を持つ街歩き、座って話す時間、撮影許可、ファリドの荷と会話という順序、まだ同一と分からない銀ケースを描かないことを確認。画面の場所は実在の店を忠実に描いたものではない。旧版を保全し、新録音・全巻校了・完全公開は未了。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-01.webp",
-            "sha256": "87f9dc22097dc04970b5fc050a4e4549bbcdf124b1b51232873fefb4eed56a57",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-01.webp",
+            "sha256": "733e9159cf744b02b00ac2cb4e4a6844af2ea973da058e91ae4e16c58b293c50",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-02.webp",
-            "sha256": "c0c1a7cb2dc50f37b7ad30a69655fe6ac8bb56b4701fc9333e19184b7cd96e26",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-02.webp",
+            "sha256": "ec6d1f85ecf6a6f1714dce3eaf2b40c38f9c983edcdfc6a3f6023a8b35f6805e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-03.webp",
-            "sha256": "a0ae00b7423b1c44e74b32f4f276905fc5b5c9fba398136fd75e0a21007c402d",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-03.webp",
+            "sha256": "40204f43c4e91a0c3934a1b4c4c94c674710e69afa814178bef6f7010edbf2c4",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-04.webp",
-            "sha256": "2c72ae47b622a864292f23b1739885967044474454bf148f76125a46f9fe8ea4",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-04.webp",
+            "sha256": "c884f6d7b79568ae9c6f641bb57e701e2bdb2429bfafb401056fbb4c9d31090a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-05.webp",
-            "sha256": "f5e174acb4e530dd9d61d646c5ea12a5dd1c5f63e26ee41d05e59d1ff2de7e4e",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-05.webp",
+            "sha256": "b8393450e81a1c9ba09ba4a8c65973cbabbabb1e30e625c03eaffe354740c704",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-06.webp",
-            "sha256": "9fd25ff80c191acb3c826fc4c019b4fc5c37fbb13317fca981073f471753902b",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-06.webp",
+            "sha256": "a0527f2bff630a532dc5b6bab61ee5511ca75b7283a301974e157ef4a05a223a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-07.webp",
-            "sha256": "8675853b4a63e3d906baab7efbd7e5d91eaa25a7590082c56a6a5170739d6039",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-07.webp",
+            "sha256": "621e17f80c028b6c73d33b284d6241252dc97b255dbb11e511b18f51785dc156",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-05-manga-v1/panel-08.webp",
-            "sha256": "7ecc6702cac26583530621390b5c2f44175f2292493398964c3abeb84b657e9a",
+            "path": "rewrite/versions/sg-05-manga-v2/panel-08.webp",
+            "sha256": "087bd5ad99b0ea6aa44de9bac373713ff3014e350f8944fb05746fbb882fcdf4",
             "width": 1536,
             "height": 1024
           }
@@ -1322,51 +1322,51 @@
           [
             {
               "panel": 1,
-              "alt": "受付でポーチの特徴をレンがリナに電話で伝える。"
+              "alt": "宿の受付でアミルが灰色のポーチを示しながら、レンはリナに電話する。"
             },
             {
               "panel": 2,
-              "alt": "外でリナが電話を受ける。"
+              "alt": "街の別の場所で電話を受けるリナ。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "アミルの受付でポーチをリナに返す。"
+              "alt": "受付でアミルが灰色のポーチをリナへ渡す。"
             },
             {
               "panel": 4,
-              "alt": "冷たい飲み物を手にカンポン・グラムを歩く二人。"
+              "alt": "夕暮れのカンポン・グラムで冷たい飲み物を手に歩く二人。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "リナとレンが互いの生活を話す。"
+              "alt": "腰を下ろして旅先と故郷について話すリナとレン。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "写真を撮らないでほしいという店主にリナがカメラを下ろす。"
+              "alt": "店主が撮影を断り、リナがカメラを下げたまま話を聞く。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "自転車の荷を整えるファリドと二人が会う。"
+              "alt": "ファリドが自転車の荷物の紐を結び直している。"
             },
             {
               "panel": 8,
-              "alt": "銀色のケースを運んだ過去の仕事を話すファリド。現在の手元にケースは描かない。"
+              "alt": "ファリドが荷を積んだ同じ自転車のそばで、レンとリナに以前の配達について話す。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-05-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-05-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T17:05:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -1377,15 +1377,191 @@
             7,
             8
           ],
-          "notes": "夜のカンポン・グラムが日中のような黄金色に見えるコマがある。リナと夜の歩行、店主の許可・ファリドの荷物に画面の差をつける。",
+          "notes": "SG05旧v1をR16で再制作した独立8コマ1536×1024。SG03/04の人物・橙服・カメラ・灰色ポーチの赤い輪、アミルのオリーブ服・ファリドの砂色のシャツと口髭・レンの茶ザックを固定して旧版と前後話に照合。第1コマの電話相手リナが受付に先に現れた初候補を不採用、電話相手を別の場所に置く。第8コマの荷物と自転車の変更を再制作で修正。受取前後、飲み物を持つ街歩き、座って話す時間、撮影許可、ファリドの荷と会話という順序、まだ同一と分からない銀ケースを描かないことを確認。画面の場所は実在の店を忠実に描いたものではない。旧版を保全し、新録音・全巻校了・完全公開は未了。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "comic-art-direction.md R16/R18/R19/R20",
+            "sg-03-manga-v4 / sg-04-manga-v2 / sg-01-manga-v5",
+            "SG05旧v1、既刊リナ・ファリド人物画とポーチ参照"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "電話中のレン、アミルの手の灰色ポーチと赤い輪。リナは未到着。"
+            },
+            {
+              "panel": 2,
+              "notes": "街の別の場所にいるリナ、橙色上衣と茶鞄、カメラ、携帯。"
+            },
+            {
+              "panel": 3,
+              "notes": "ポーチ受領の手、レンが見守る。受付配置、衣服を維持。"
+            },
+            {
+              "panel": 4,
+              "notes": "夕暮れに移り、飲み物を手に歩く二人、カメラとバッグ。"
+            },
+            {
+              "panel": 5,
+              "notes": "座って話す二人、レンの茶ザックは足元、リナの視線と手、暖色の街灯。"
+            },
+            {
+              "panel": 6,
+              "notes": "店主の断り、リナはカメラを持ち上げずに聞く。"
+            },
+            {
+              "panel": 7,
+              "notes": "ファリドが荷を結ぶ。二人の到着、包装された荷と自転車。"
+            },
+            {
+              "panel": 8,
+              "notes": "荷と紐、同じ後部荷台、ファリドの口髭と手の動き、二人が聞く。銀色ケースは描かない。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-05-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T09:05:00+09:00",
+          "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
+          "review": "5場面8コマ。既刊リナの橙ブラウスとポニーテール、アミル、ファリドの顔・服とポーチの色・持ち手を照合。昼の返却、夕方から夜の歩行、店主の意思、ファリドの配達の話を順に描いた。ケースは過去の出来事であり、この場に存在しない。 音声照合と完成版確認は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-01.webp",
+              "sha256": "87f9dc22097dc04970b5fc050a4e4549bbcdf124b1b51232873fefb4eed56a57",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-02.webp",
+              "sha256": "c0c1a7cb2dc50f37b7ad30a69655fe6ac8bb56b4701fc9333e19184b7cd96e26",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-03.webp",
+              "sha256": "a0ae00b7423b1c44e74b32f4f276905fc5b5c9fba398136fd75e0a21007c402d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-04.webp",
+              "sha256": "2c72ae47b622a864292f23b1739885967044474454bf148f76125a46f9fe8ea4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-05.webp",
+              "sha256": "f5e174acb4e530dd9d61d646c5ea12a5dd1c5f63e26ee41d05e59d1ff2de7e4e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-06.webp",
+              "sha256": "9fd25ff80c191acb3c826fc4c019b4fc5c37fbb13317fca981073f471753902b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-07.webp",
+              "sha256": "8675853b4a63e3d906baab7efbd7e5d91eaa25a7590082c56a6a5170739d6039",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-05-manga-v1/panel-08.webp",
+              "sha256": "7ecc6702cac26583530621390b5c2f44175f2292493398964c3abeb84b657e9a",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "受付でポーチの特徴をレンがリナに電話で伝える。"
+              },
+              {
+                "panel": 2,
+                "alt": "外でリナが電話を受ける。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "アミルの受付でポーチをリナに返す。"
+              },
+              {
+                "panel": 4,
+                "alt": "冷たい飲み物を手にカンポン・グラムを歩く二人。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "リナとレンが互いの生活を話す。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "写真を撮らないでほしいという店主にリナがカメラを下ろす。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "自転車の荷を整えるファリドと二人が会う。"
+              },
+              {
+                "panel": 8,
+                "alt": "銀色のケースを運んだ過去の仕事を話すファリド。現在の手元にケースは描かない。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-05-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "夜のカンポン・グラムが日中のような黄金色に見えるコマがある。リナと夜の歩行、店主の許可・ファリドの荷物に画面の差をつける。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-06": {
       "scriptSha256": "f1e9cc5e80cb5b844ea761c55d35715f72be31ffe68567f627cbe5040c47483e",
@@ -3538,6 +3714,184 @@
             {
               "panel": 8,
               "notes": "宿のマイとレン、シーツをたたむ手、手袋は卓上。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-08": {
+      "scriptSha256": "a5f6dbbe4b20029226c576161b8dce44f867a874358daa959585d256e4fb5313",
+      "manga": {
+        "version": "th-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T17:05:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R16基準の独立8コマ1536×1024。パットの灰色の髪・細い眼鏡・赤茶の仕事着、ノックの左青布とオリーブ、ラットの生成り袖と前掛け、レンの黒藍の旅装・茶ザックを既刊とR19代表コマで照合。第3コマに未返却の青い箱を描いた初候補、第8コマの通話終了後も携帯が耳にあった候補を不採用とし、修正画に入れ替えた。子どもへの模型の受け渡し、別々の記録、借りた皿、川での通話と宿、木片と通話終了の順序を確認。実在の店・人物の再現ではない。新録音・全巻校了・完全版公開は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-08-manga-v1/panel-01.webp",
+            "sha256": "981e118dbd5afa02766f716b06ade0f0912c9b696da12c075355380c196ae20a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-08-manga-v1/panel-02.webp",
+            "sha256": "dc27651cf061b19ec71247b389801b95abb42ad178dcc142957a0716cd184416",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-08-manga-v1/panel-03.webp",
+            "sha256": "c2b2c54bc069e440872c47b5515f5f6d00e729c44c488f9983aa1259f4effac7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-08-manga-v1/panel-04.webp",
+            "sha256": "314df33f5df526f5fc81f6958ecd1ceadef0fd18e291080842bf92b743265016",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-08-manga-v1/panel-05.webp",
+            "sha256": "5fce57b0dc7626e6eb2a1607ac94e54e0932ebea21ebe34f2c7ebbffbfe48fd5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-08-manga-v1/panel-06.webp",
+            "sha256": "605e394329fb42efc5d7ddca1c484252b8027cfb6ee21bda9895014447e7f453",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-08-manga-v1/panel-07.webp",
+            "sha256": "c2d854e813af73c1dd62fbfc4fc014e0e96ee85f479b498148d3a981f3e6b350",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-08-manga-v1/panel-08.webp",
+            "sha256": "6b1469e76eeee3fd054b7b717540b0456d1713f0b44942137d62049dcbc16520",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "パットが模型の船を子どもに手渡す。ノック、レン、ラット、子どもの保護者が見守る。"
+            },
+            {
+              "panel": 2,
+              "alt": "子どもが帰った後、パットがレンに昔の船着き場の仲間について話す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ラットが異なる印の記録を並べ、船員が控えを示す。"
+            },
+            {
+              "panel": 4,
+              "alt": "ラットとノックが届け先を確かめ、レンとパットが見守る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "近所の店主がラットに皿を手渡す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夕暮れの川辺でレンがリナと通話する。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "宿で小さな木片を手に、レンがリナと通話する。"
+            },
+            {
+              "panel": 8,
+              "alt": "通話を終えたレンが携帯を置き、木片を見つめる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T17:05:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R16基準の独立8コマ1536×1024。パットの灰色の髪・細い眼鏡・赤茶の仕事着、ノックの左青布とオリーブ、ラットの生成り袖と前掛け、レンの黒藍の旅装・茶ザックを既刊とR19代表コマで照合。第3コマに未返却の青い箱を描いた初候補、第8コマの通話終了後も携帯が耳にあった候補を不採用とし、修正画に入れ替えた。子どもへの模型の受け渡し、別々の記録、借りた皿、川での通話と宿、木片と通話終了の順序を確認。実在の店・人物の再現ではない。新録音・全巻校了・完全版公開は未了。",
+          "references": [
+            "comic-art-direction.md R16/R19/R20",
+            "th-06-manga-v1 / th-07-manga-v1 / th-04-manga-v1",
+            "既刊タイ th-08-03.webp パットの顔"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "保護者と児童に模型を引き渡す。ノック左の青布、パットの眼鏡・髪・赤茶服。"
+            },
+            {
+              "panel": 2,
+              "notes": "子どもが帰った後の工房、同じ模型や工具とパット・レンの衣服。"
+            },
+            {
+              "panel": 3,
+              "notes": "二つの印の紙、船員が控えを示す。未返却の箱を除去し、ノックの青い布は左手首。"
+            },
+            {
+              "panel": 4,
+              "notes": "ラットが控えを見ながら指す。ノック左青布、細縁眼鏡のパット、レンのザック。"
+            },
+            {
+              "panel": 5,
+              "notes": "皿の受渡し、店主とラットの別の顔、袖・前掛け。"
+            },
+            {
+              "panel": 6,
+              "notes": "夕暮れの川、携帯電話、茶ザック、レン一人。"
+            },
+            {
+              "panel": 7,
+              "notes": "宿で通話中のレン、木片の形と手、同じ携帯とザック。"
+            },
+            {
+              "panel": 8,
+              "notes": "電話を机に置いた後、同じ木片、宿の静かな夜、手と髪の整合。"
             }
           ]
         }

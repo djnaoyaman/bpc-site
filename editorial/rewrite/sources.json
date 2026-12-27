@@ -398,7 +398,10 @@
     "url": "https://whc.unesco.org/en/list/509/",
     "reported": "ザンビア・ジンバブエにまたがる世界遺産。川、峡谷、滝の位置・保護区の概要。",
     "adapted": "滝の地理の根拠。半券屋、二つの散策企画、宿、説明会は創作。入国・入園手続きの具体値は時代により異なるため断定しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "zf05"
+    ]
   },
   "zf02": {
     "title": "Katie Barber / A Tale of Two Cities: Livingstone, Zambia and Victoria Falls, Zimbabwe（2014）",
@@ -421,7 +424,10 @@
     "url": "https://www.thetablemountainfund.org.za/our-famous-life-giving-tablecloth/",
     "reported": "テーブルマウンテンを覆う雲が風や地形によって生じる仕組みと生態との関係を紹介。",
     "adapted": "到着日や見上げる場所、封筒を拾う場面とナディアは創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "za06"
+    ]
   },
   "za02": {
     "title": "District Six Museum / Commemorations, 11 February; Streets: Retracing District Six",
@@ -430,7 +436,8 @@
     "adapted": "ナディア・ユスフの家族、個々の記憶・住まい・封筒・会話は創作。歴史的な被害や現在の住民の実際の証言をこれら人物に帰属させない。",
     "kind": "context",
     "related": [
-      "za04"
+      "za04",
+      "za06"
     ]
   },
   "za03": {
@@ -453,7 +460,9 @@
     "adapted": "保全の背景。ヴォラ・トヴォの共同苗床の名称、場所、管理方法、事業との関係は創作で、実在団体の活動とは別。",
     "kind": "context",
     "related": [
-      "mg04"
+      "mg04",
+      "mg05",
+      "mg06"
     ]
   },
   "mg03": {
@@ -462,7 +471,8 @@
     "reported": "早朝のタクシーを手配し、緑が想像より多く、朝日に照らされたバオバブを見た本人の記録。学生時代から見たいと思っていたことにも言及。",
     "adapted": "レンは夕景への憧れから朝の散策へ関心を広げる。時間・交通費・雨による待機・苗床・兄妹・撮影企画は創作または別設定。",
     "related": [
-      "mg04"
+      "mg04",
+      "mg05"
     ]
   },
   "br01": {
@@ -495,7 +505,8 @@
     "adapted": "看板店、画家、店主、架空の展覧会と会話は創作。",
     "kind": "context",
     "related": [
-      "ar02"
+      "ar02",
+      "ar04"
     ]
   },
   "ar02": {
@@ -1129,6 +1140,41 @@
     "url": "https://kcta.co.ke/best-street-foods-in-mombasa-you-must-try/",
     "reported": "マハムリの三角形、ココナッツミルク・カルダモンの香り、モンバサでの朝食や軽食。",
     "adapted": "ムワナイディの家族の店・具体的な食卓は創作。店によって料理と習慣は異なる。",
+    "kind": "context"
+  },
+  "zf05": {
+    "title": "Zambia Tourism / Museums Overview: Railway Museum",
+    "url": "https://www.zambiatourism.com/museums/",
+    "reported": "リビングストンの鉄道博物館で歴史的な蒸気機関車、客車、鉄道の資料を扱う。",
+    "adapted": "宿の掲示板、発見と帰国後の会話は創作。実際の開館時刻や見学手配は記載しない。",
+    "kind": "context"
+  },
+  "za06": {
+    "title": "District Six Museum / Museum Information",
+    "url": "https://www.districtsix.co.za/museum-information/",
+    "reported": "第六地区博物館の所在地はBuitenkant Street, Cape Town。",
+    "adapted": "ナディア家族の住所、歩く順路と会話は創作。住民の実際の記録と混同しない。",
+    "kind": "context"
+  },
+  "mg05": {
+    "title": "Madagasikara Voakajy / Sustainable management of the Grandidier’s baobab",
+    "url": "https://www.madagasikara-voakajy.org/field-news/species-conservation/sustainable-management-of-the-grandidier-s-baobab",
+    "reported": "メナベのバオバブが地域の暮らしと保全に関わる。果実が食用、樹皮がロープ等に使われることなど。",
+    "adapted": "共同苗床、ヴォラ、話す内容は創作。保全団体の事業や具体的栽培手順を再現しない。",
+    "kind": "context"
+  },
+  "mg06": {
+    "title": "Madagasikara Voakajy / Baobab valorization in Menabe: a source of income and motivation for local communities",
+    "url": "https://www.madagasikara-voakajy.org/field-news/community-livelihoods/baobab-valorization-in-menabe-a-source-of-income-and-motivation-for-local-communities",
+    "reported": "メナベでバオバブの果肉を加工する取り組みと地域コミュニティの収入、地域主体の活動の報告。",
+    "adapted": "苗床の家族と買い物は架空。本編の苗床を実在の事業や製品の売り手と関連づけない。",
+    "kind": "context"
+  },
+  "ar04": {
+    "title": "Buenos Aires Turismo / Caminito",
+    "url": "https://turismo.buenosaires.gob.ar/en/otros-establecimientos/caminito",
+    "reported": "ラ・ボカにある色鮮やかな家と街路博物館。旧鉄道の経路と住民・芸術家が関わった再生の背景。",
+    "adapted": "ピラール、ブルーノの看板仕事と食堂、出会いは創作。実在の画家や店舗の作品を再現しない。",
     "kind": "context"
   }
 }

@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
 import data from '../rewrite/data.mjs';
 import {episodes,dialogue,phrases} from '../data/content.mjs';
 const stats=JSON.parse(fs.readFileSync(new URL('../rewrite/status.json',import.meta.url),'utf8'));
@@ -133,15 +135,35 @@ for(const c of reuse.candidates){
  if(c.checksumVerified)assert.ok(c.sourcePath.startsWith('assets/voice-')&&/^[0-9a-f]{40}$/.test(c.sourceBlobSha)&&c.durationSeconds>0,c.oldId);
 }
 
+const costumePaths=new Set(), costumeGallery=fs.readFileSync(new URL('../rewrite/costumes.html',import.meta.url),'utf8');
 for(const [id,a] of Object.entries(costume.studies)){
  assert.ok(data.episodes.some(e=>e.id===id)&&a.status==='draft'&&a.review&&a.source,id);
  assert.ok(a.path.startsWith('rewrite/versions/'+id+'-costume-study-v')&&a.path.endsWith('/model.webp')&&a.width>=900&&a.height>=600,id);
  assert.ok(a.references.every(k=>guide.includes('|'+k+'|')),id);
- hashFile(a);
- for(const prev of a.previousVersions||[]){assert.equal(prev.status,'draft');hashFile(prev);}
- assert.ok(fs.readFileSync(new URL('../rewrite/costumes.html',import.meta.url),'utf8').includes(a.path.slice(8)),id);
+ for(const study of [a,...(a.previousVersions||[])]){
+  assert.equal(study.status,'draft',id);
+  assert.ok(study.path.startsWith('rewrite/versions/'+id+'-costume-study-v')&&study.path.endsWith('/model.webp')&&study.width>=900&&study.height>=600,study.path);
+  assert.ok(!costumePaths.has(study.path),'Duplicate costume version '+study.path);costumePaths.add(study.path);
+  hashFile(study);assert.ok(costumeGallery.includes(study.path.slice(8)),study.path);
+  if(study.viewOrder){
+   assert.equal(study.viewOrder[0],'front',study.path);assert.equal(study.viewOrder[3],'back',study.path);
+   assert.deepEqual([...study.viewOrder].sort(),['back','front','left','right'],study.path);
+   assert.ok(costumeGallery.includes(study.viewOrder.map(v=>({front:'正面',left:'左側面',right:'右側面',back:'背面'}[v])).join(' → ')),study.path);
+  }
+ }
 }
 assert.equal(stats.artProofs,data.episodes.filter(e=>e.artProof).length);
+const recordingPlan=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./plan-backpackers-recording.mjs',import.meta.url))],{encoding:'utf8',maxBuffer:8*1024*1024}));
+assert.ok(recordingPlan.estimateOnly&&recordingPlan.requiresApproval);
+assert.equal(recordingPlan.lines,lines);assert.equal(recordingPlan.episodes,332);
+assert.ok(recordingPlan.batches.every(b=>b.speakers.length>=1&&b.speakers.length<=2&&b.characters<=3500));
+for(const e of data.episodes){
+ let seq=0;
+ const expected=e.scenes.flatMap((sc,j)=>sc.lines.map(l=>({sceneId:e.id+'-s'+String(j+1).padStart(2,'0'),lineId:e.id+'-l'+String(++seq).padStart(2,'0'),...l})));
+ const batches=recordingPlan.batches.filter(b=>b.episode===e.id);
+ assert.ok(batches.length&&batches.every(b=>b.scriptSha256===e.scriptSha256));
+ assert.deepEqual(batches.flatMap(b=>b.lines),expected,e.id+' recording plan');
+}
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
 assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);

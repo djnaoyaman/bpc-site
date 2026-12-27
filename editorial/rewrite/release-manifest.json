@@ -1138,6 +1138,348 @@
         ]
       },
       "published": false
+    },
+    "sg-11": {
+      "scriptSha256": "f26ea64814e2b0298d896051cdb3066265b193e6dcdf048c88689d20e719d19e",
+      "manga": {
+        "version": "sg-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T11:56:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "独立8コマ。スプールの既刊顔・葡萄色・青い欠け輪の既刊衣装と琥珀色の駒、ファリドの髪・口ひげ、リナの髪と上衣、夜渡りの第10話衣装を照合。夜の救助と人数確認から日の出、配達員や職員の同席が連続する。時間帯とリナの連絡を修正して再生成。場面と日英台詞の対応は検品したが録音・音の発音・最終完成公開は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-01.webp",
+            "sha256": "11209f9d4e8aecfc1c16b1b506c9d0dcfccd6084e4b6094a3a1bd44fe935f3b6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-02.webp",
+            "sha256": "6ee5ccb2a05e23531225132327aab1cecc9fe7da57c5f00ba5dbb08ae45b7b32",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-03.webp",
+            "sha256": "9a8876d0e9fee1931551b673b24a71729eb6c1a8c2f5c928826ac7ec78ccdbe8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-04.webp",
+            "sha256": "5a6e2b907a70c923cc384b1b7a2705aa702f27c0aec20ff78a2544dc3bc0cb42",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-05.webp",
+            "sha256": "001642621714f3a85ec8295c62b289982f764fff16f9176a9d3a6005fd7cee69",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-06.webp",
+            "sha256": "fc8aa46119ed1ed24fe5459a242cbd08091875e4fee18e35f0dc16782d3b957d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-07.webp",
+            "sha256": "1504a7b726467a8b7863630d2e07112c924fbb20478c948ac3e6bc2043e65301",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-11-manga-v1/panel-08.webp",
+            "sha256": "be120cf8e9e952d16edc553beb9eeef7512c7498e9ec0a7f2ebe71b39ecc3967",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "配送所の卓でファリドたちとスプールが話し合う。"
+            },
+            {
+              "panel": 2,
+              "alt": "スプールが琥珀色の駒を持ち、ファリドが答える。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "暗くなった場内でファリドが配達員のいる方向を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "夜渡りと職員たちが配達員を出口へ案内する。"
+            },
+            {
+              "panel": 5,
+              "alt": "夜の配送所でリナが連絡を取り、ファリドたちが人数を確認する。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ファリドとサムたちがそれぞれの記録を確かめる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "朝の通りをレン、リナ、ファリドが歩く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "朝の喫茶店でレンとリナがファリドと笑顔を交わす。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    },
+    "sg-12": {
+      "scriptSha256": "2d73f9a8647dc369f5e4b73ebc0c1e5a7e6c5dc50d55a8639eae09c62b37eda7",
+      "manga": {
+        "version": "sg-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T11:56:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "独立8コマ。マヤの髪・前掛け、ファリドとリナの既刊顔・衣服、縫い直した茶のザックと、翌章へつながる絵葉書を照合。前夜と出発日の回想を分け、リナが出発ロビーへ付き添う描写を原稿に明示。搭乗口の不適切な市街ランドマークを再生成で除去し、実在空港の特定設備を再現したものではない。発音・録音と全話の最終完成確認は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-01.webp",
+            "sha256": "781c3e7b3e20a79f5cca47d9fe901f0005253adb10a16100ff3fc97137f1bf12",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-02.webp",
+            "sha256": "8399bf2d6da12c93e7a586cc51dd9d9c7abe853529a643946acda2d21ff472f8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-03.webp",
+            "sha256": "2b970f7d23a88407d4c96917fa70f720856bb9fc65e626a73fff9421dd21deeb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-04.webp",
+            "sha256": "cac26ab46aaede92d201110c07c3f694053aa7f9b188a2c74c6962779b273c5e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-05.webp",
+            "sha256": "751c41e2c19392f5a1f3b612901e4a9b2cea2d66eb05111a1853a2690e67d572",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-06.webp",
+            "sha256": "8ed0860ef2dd16e24682af5fc62a8b350e2fded6d5bb47294f9d901b15b75685",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-07.webp",
+            "sha256": "50f4bb813254a5f7cc32fe6705337b5c6c502e6c756b0cbe0d5c48e0b087d255",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-12-manga-v1/panel-08.webp",
+            "sha256": "e2fb86d6f07eb8b20e12f9977dc63f4999f39b711cf5d0617d324c4f3d00bd08",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "空港の喫茶店でレン、リナ、ファリドがマヤの話を聞く。"
+            },
+            {
+              "panel": 2,
+              "alt": "レンが日本の町の写真をマヤに見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "前夜、レンとリナが二人で夕食を取る。"
+            },
+            {
+              "panel": 4,
+              "alt": "出発前、リナが街角で携帯の写真を見せる。"
+            },
+            {
+              "panel": 5,
+              "alt": "レンとリナが宿の前で話す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "空港の喫茶店でレンとファリドが握手し、リナとマヤが見守る。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "出発口へ向かうレンをリナとファリドが見送る。"
+            },
+            {
+              "panel": 8,
+              "alt": "搭乗口でレンが一人、ノックから届いたバンコクの絵葉書を見る。"
+            }
+          ]
+        ]
+      },
+      "published": false
+    },
+    "th-01": {
+      "scriptSha256": "bb039028f3abc17054d8d667035c15b58160b908dd66849595dce3db4e80f237",
+      "manga": {
+        "version": "th-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T11:56:00+09:00",
+        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+        "review": "独立8コマ。既刊タイのノックの顔・オリーブ色の作業着・青い腕布を参照。候補でリナやファリドが混入したため2–6・8コマを再生成し、別人物を除去。ラットの新しい店の空の棚、夕景から夜の変化、川と絵葉書の対応を目視。第7コマを別カメラ角度に改稿し、第8コマの場所を正本内で明示。ザックの補修布の色味は照明・描線によりシンガポール編より明るく見えるため全巻の最終統一検品を続ける。現実の店舗の再現、録音・発音・最終完成公開は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-01-manga-v1/panel-01.webp",
+            "sha256": "f5f120c61350a87f3a9f15896b2518c78f0386971d1c2a425a60eaf24152a6bb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-01-manga-v1/panel-02.webp",
+            "sha256": "d519faee929352102ca604d86391eb017b7483301a78314926585aa8a7eb4be5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-01-manga-v1/panel-03.webp",
+            "sha256": "6d6cbcbf0284a5c9fbef78c4476a49e1f228ab39b014809ae0a1ac2f88b1bd82",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-01-manga-v1/panel-04.webp",
+            "sha256": "74baaf682fa1fa48afe4d85571ecf37dfe3d8994464182da67acd4353828bbbd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-01-manga-v1/panel-05.webp",
+            "sha256": "7e6bdcb01af9aa56ea03bed5cbe2ef11306047be9c52c2a19603aa63d666f3dc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-01-manga-v1/panel-06.webp",
+            "sha256": "0d19170bf98cc7507c9856bd3a092db6e620420951191afe4aaa0cdc6bc300cd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-01-manga-v1/panel-07.webp",
+            "sha256": "5962dedcb22fffa05cfa059422c2026218542e3549a1184cb5130f24d4b81a70",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-01-manga-v1/panel-08.webp",
+            "sha256": "42e5d1729bb871f2a0a4994f67327a9cd18a447cb59fb4d5f4cb9ba19d14abfa",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ター・ティアンの船着き場でレンが絵葉書を持ち、ノックが水筒から飲む。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが船の係員に対岸行きか尋ね、ノックが隣で見守る。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "夕暮れの川を渡る船の座席からレンとノックが対岸を眺める。"
+            },
+            {
+              "panel": 4,
+              "alt": "船でノックとレンがチェンマイについて話す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "川近くの花売りの通りをレンとノックが歩く。"
+            },
+            {
+              "panel": 6,
+              "alt": "新しい店の入口でラットが箱が届かないことを話す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ラットが空っぽの棚を二人に見せる。"
+            },
+            {
+              "panel": 8,
+              "alt": "隣の店の軒先でレンが予算を手帳に書き、ノックが水を飲む。"
+            }
+          ]
+        ]
+      },
+      "published": false
     }
   }
 }

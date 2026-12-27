@@ -76,6 +76,8 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
 const reviewedDescriptions=new Map();
+const reviewedNotes=new Map();
+const reviewKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
@@ -143,14 +145,18 @@ const clean=targets.map(e=>{
       !Array.isArray(qa.panelsReviewed)||JSON.stringify(qa.panelsReviewed)!==JSON.stringify(a.assets.map(x=>x.panel)))throw Error('Missing art direction review '+e.id);
     if(qa.status==='pass'&&(!qa.axes||ART_AXES.some(k=>qa.axes[k]!=='pass')||!Array.isArray(qa.panelNotes)||qa.panelNotes.length!==a.assets.length||qa.panelNotes.some((p,i)=>p.panel!==a.assets[i].panel||!p.notes?.trim())))throw Error('Incomplete art direction pass '+e.id);
     if(qa.status==='pass'){
-     // Readers identify individual panels by their descriptions in the zoom dialog.
-     const unique=items=>new Set(items.map(t=>t.normalize('NFKC').replace(/\s+/gu,'').trim())).size===items.length;
-     if(!unique(a.scenes.flat().map(p=>p.alt))||!unique(qa.panelNotes.map(p=>p.notes)))throw Error('Repeated panel description or review '+e.id);
+     // Distinct descriptions and notes help identify each panel and its individual review.
      for(const {panel,alt} of a.scenes.flat()){
-      const description=alt.normalize('NFKC').replace(/\s+/gu,'');
-      const prior=reviewedDescriptions.get(description);
-      if(prior)throw Error('Repeated accessible panel description '+prior+' / '+e.id+' #'+panel);
-      reviewedDescriptions.set(description,e.id+' #'+panel);
+      const label=e.id+' #'+panel;
+      for(const [items,key,kind] of [
+       [reviewedDescriptions,reviewKey(alt),'accessible panel description'],
+       [reviewedNotes,reviewKey(qa.panelNotes[panel-1].notes),'panel review note']
+      ]){
+       if(!key)throw Error('Empty '+kind+' '+label);
+       const prior=items.get(key);
+       if(prior)throw Error('Repeated '+kind+' '+prior+' / '+label);
+       items.set(key,label);
+      }
      }
     }
     artReview={status:qa.status,revision:qa.revision};
@@ -206,7 +212,7 @@ versionReference('index.html',/\.\/reader\.mjs\?v=[a-zA-Z0-9_-]+/, './reader.mjs
 versionReference('index.html',/\.\/reader\.css\?v=[a-zA-Z0-9_-]+/, './reader.css?v='+versionOf('reader.css'));
 
 const stats={episodes:clean.length,arcs:arcs.length,script:clean.filter(x=>x.status==='script').length,outline:clean.filter(x=>x.status==='outline').length,scenes:clean.reduce((n,e)=>n+e.scenes.length,0),lines:clean.reduce((n,e)=>n+e.scenes.reduce((n,s)=>n+s.lines.length,0),0),sources:Object.keys(sourceNotes).length,sourceLinkedScripts:clean.filter(e=>e.status==='script'&&e.source).length,artProofs:clean.filter(e=>e.artProof).length,newManga:clean.filter(e=>e.media.manga).length,drawnManga:clean.filter(e=>e.art).length,mangaRecheck:clean.filter(e=>e.artReview?.status==='recheck').length,newAudio:clean.filter(e=>e.media.audio).length,completePublished:clean.filter(e=>e.media.published).length};
-const progress=`- 構成稿のみの話は${stats.outline}話。新脚本の漫画は${stats.drawnManga}話を作画（美術合格${stats.newManga}話、再検品中${stats.mangaRecheck}話）。検品済みの新音声は${stats.newAudio}話、完成公開は${stats.completePublished}話。`;
+const progress=`- 構成稿のみの話は${stats.outline}話。新脚本の漫画は${stats.drawnManga}話を作画（全コマの美術検品に合格 ${stats.newManga}話、美術再検品中 ${stats.mangaRecheck}話）。検品済みの新音声は${stats.newAudio}話、完成公開は${stats.completePublished}話。`;
 const updatedReadme=readme.replace(progressLine,progress);
 if(updatedReadme!==readme)fs.writeFileSync(readmePath,updatedReadme);
 console.log(JSON.stringify(stats,null,2));

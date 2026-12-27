@@ -108,6 +108,8 @@ def check_episode(folder, proof, script, voices):
         # documented punctuation normalization and local pronunciation cues.
         raw = unicodedata.normalize("NFKC", line["en"]).translate(str.maketrans({"‘": chr(39), "’": chr(39), "“": chr(34), "”": chr(34)}))
         expected = re.sub(r"\bOaxaca\b", "Wahaka", raw) if "spokenText" in row else raw
+        if "spokenText" in row:
+            expected = re.sub(r"\bJaipur\b", "Jai poor", expected)
         require(
             row.get("spokenText", raw) == expected
             and (folder / f"{line_id}.txt").read_text(encoding="utf-8") == expected,

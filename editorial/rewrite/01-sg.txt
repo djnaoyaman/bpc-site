@@ -133,33 +133,58 @@
 >レン|Have you got the address they gave you in writing?|向こうが指定した住所、何かに書いてある？
 >ファリド|I've got the message. I'll show you once I'm off work.|メッセージが残ってる。仕事が終わったら見せるよ。
 @sg-07|洗濯物が乾くまで|sg01
-宿の洗濯機の前で、旅人たちが空きを待ってカードを配っている。レンが洗濯かごをどけてと言うと、リナは自分が邪魔なのかと聞き返した。
->レン|Could you move that basket a little?|そのかごを少しずらしてくれる？
->リナ|Oh, the basket. I thought you meant me!|ああ、かごね。私のことかと思った！
-笑って席を詰め、アミルの勧めでカードゲームに加わる。外国語のルール説明で何度も負けたレンに、リナは手札を一枚見せる。
->レン|Wait, can you explain the rules one more time?|待って、もう一度ルールを説明してくれる？
->アミル|You'll learn faster if you play another round.|もう一回やればすぐ覚えるよ。
-一段落した夜、レンは予約を延ばせるか受付で聞く。他の街にも行きたいが、ここで過ごす時間も増やしたい。
->レン|Do you have a bed for two more nights?|あと二泊、ベッドは空いてますか？
->アミル|Yes, but you'll need to switch bunks.|空いてるよ。ただベッドを移ってもらうけどね。
-上段ベッドから下段へ荷物を移す。相部屋の人に場所を譲ってもらい、レンは次の街の案内を見せてもらった。リナは窓辺で冷たいお茶を飲んでいる。二泊増えたと告げると、明日の取材が終わったら朝食に行こうと言った。
->リナ|Did you change your plans just to stay here?|ここにいるために予定を変えたの？
->レン|A little. I'd like to spend more time with the people I've met.|少しね。出会った人たちと、もう少し時間を過ごしたいんだ。
-乾いた服を畳むと、旅の出発を今夜決めなくてよいという安堵があった。延泊という小さな自由は、誰かの次の予定も尊重して使うことを覚えよう。
+片方は自転車のかごに落ち、もう片方は道で拾ってもらった靴下を、レンは揃えて洗濯機に放り込んだ。宿の裏手のタイルに、水の跡が蛇行している。扉を開けきるのに、あと少し場所がいる。
+>レン|Could you move over a bit?|ちょっとずれてくれる？
+>リナ|How far? I'm practically in the garden already.|どこまで？　私、もうほとんど庭にいるけど。
+腰を浮かせたリナを見て、慌ててかごを指さした。ひとつ向こうの卓からも笑い声が上がる。昨日までなら、こんなところで英語を間違えた晩は、寝床に戻ってからひとりで何度も言い直しただろう。
+>レン|Sorry, I meant the basket. You're fine where you are.|ごめん、かごのこと。君はそこにいて。
+>リナ|That's a relief. I'd hate to have to sit out in the rain.|よかった。雨の中で座るの、嫌だもの。
+まだ降ってないよ、と言った途端、庇がぱらぱら鳴りだした。アミルが椅子を足す。卓の四隅にカードが飛んでくる。レンは説明の半分も聞き取れなかったが、アミルの眉が上がるときには、一枚引けばいいらしい。
+>レン|Hang on. Do I draw a card or play one?|待った。一枚引くの？　それとも出すの？
+>アミル|If you can't play anything, you draw.|出せる札がなかったら引くんだよ。
+三回続けて負けたところで、リナがとうとう自分の手札を一枚見せた。レンは首の後ろをかいた。ずっと手の内にあった、あの一枚で上がれたのだ。洗濯機が止まった。誰も椅子を引かなかった。
+>リナ|You could've played that on my eight.|私が八を出したとき、それを出せたのに。
+>レン|Deal me in again. I've got it now.|もう一回、僕にも配って。今度こそ分かった。
+結局、もう一回が四回になった。洗濯物を乾燥機に移し、受付に戻ったアミルを追いかける。明日ここを発てば、次の町で丸二日遊べる。そう計算した途端、明日の晩、あの卓に別の誰かが座っているのが見えた。
+>レン|Any chance I could stay another two nights?|あと二泊、なんとか泊まれないかな。
+>アミル|Sure, if you don't mind switching bunks tonight.|いいよ。今夜のうちにベッドを移ってくれるならね。
+下段を空けてくれた男は、上で寝るほうが涼しいと言って、薄い毛布を抱えた。レンはサムの直したスライダーを引き、ザックを下ろす。見上げると、さっきまで自分の頭があったところから、男の足が二本ぶら下がっていた。
+>レン|Did I leave anything up there?|上に何か忘れてない？
+>旅人|Just a very good view of the ceiling.|天井がよく見える特等席だけだよ。
+共用室の窓際にサンドイッチが一切れ残っていた。リナのグラスの氷がかすかに鳴った。延泊した、と言うと、ふうん、と氷をもう一度鳴らす。明日の取材は早く済むらしい。誘ってくれるまでの数秒が長くて、レンは先に口を開いた。
+>レン|Would you like to get breakfast together after your interview?|取材が済んだら、一緒に朝ごはんでもどう？
+>リナ|Is that why you're staying?|それで泊まることにしたの？
+>レン|It's one of the reasons. The other one's a card game.|理由のひとつ。もうひとつはトランプ。
+>リナ|In that order, I hope.|その順番だといいけど。
+乾いたシャツを膝の上で畳んだ。角を合わせて半分にしてから、くるくる巻こうとした手を止める。今夜は明日の朝に着る一枚を、枕元に置いておける。靴下を二つ重ねてその上に載せた。雨の音の向こうで、また誰かが札を切っている。
 @sg-08|二人で歩くと、街が広くなる
-取材を終えたリナはレンに好きな路地を案内する。観光名所から外れ、日陰の壁画の前で二人は互いの写真を撮る。
->リナ|Would you like me to take a picture of you here?|ここで写真撮ってあげようか？
->レン|Only if we can take one together as well.|一緒に写るのも撮れるならね。
-そこへファリドがやって来る。報酬を請求すれば仕事がなくなるのではないかと怖がっている。配送を取り仕切るスプールは、名前ごとに残っていた仕事の記録を一つにして管理しようとしていた。個別の報酬が確認できなくなれば、配達員は自分の仕事を証明しにくい。
->ファリド|I'm not the only one who hasn't been paid.|代金をもらってないのは僕だけじゃないんだ。
->リナ|Do the others know what happened to you?|ほかの人は君の事情を知っているの？
-レンは夜渡りの出番だと考えかけたが、リナが先に「三人で相談しよう」と提案した。
->レン|What if we meet the other riders tomorrow?|明日、ほかの配達員にも会わないか？
->ファリド|I'll ask them. They know me.|僕から聞いてみるよ。知り合いだから。
-ファリドが帰るとリナは、今すぐ誰かを悪者にするのではなく本人たちの記録を見たいと言った。レンは朝の男のことを思い出す。灰色の客とスプールは別人だ。気になる理由だけで人を追わないと決める。
->リナ|Are you listening to him, or are you already looking for the man with the case?|彼の話を聞いてる？それとも、もうケースの男を探してる？
->レン|You're right. Let's hear what the other riders say first.|そうだね。まず他の配達員の話を聞こう。
-帰り道、レンはリナの手に触れかけて引っ込める。彼女は歩幅を緩め、夕飯の店を尋ねた。レンは、誰かを助けるより先に誰かと並んで歩くことを覚える。
+取材帰りのリナと遅い朝ごはんを食べた。路地に入ると彼女は十歩に一度立ち止まり、振り返った。壁画の前でようやく鞄からカメラを出す。ここなら、昼前に向こうの木の影が魚の群れみたいに走るのだという。
+>リナ|A bit to your left. Your other left.|もうちょっと左。そっちと反対の左ね。
+>レン|Couldn't you just move the tree?|木のほうを動かせないかな。
+二人分の場所を空けて、低い三脚にカメラを据えた。タイマーの間にリナが滑り込む。肩に彼女の頭が触れて、レンは目を閉じた。撮り直そうと言ったのに、再生画面をのぞき込むと、もう一人も目を閉じていた。
+>レン|Neither of us is looking at the camera.|二人ともカメラを見てないよ。
+>リナ|I know. Can we keep this one?|うん。これ、残していい？
+>レン|Will you send me a copy, too?|僕にも送ってくれる？
+飲み物を頼んだ店先にファリドが来た。昨夜遅く、今日はここで、と連絡をくれたのだ。彼は道に自転車を寄せたまま、空いた椅子には座らなかった。リナの手にあるカメラに気づいて、ポケットから出しかけた紙を押し戻す。
+>ファリド|Is this going in a story?|これ、記事にするつもり？
+>リナ|No. I'll put the camera away.|ううん。カメラ、しまうね。
+折り目が白く擦れた紙が卓に広がった。昨日の契約の控えと、携帯に残る配達先の指示。番地は同じだ。違うのは受取欄のすぐ下。前は一便ごとにあった配達員の名が、今度の用紙では一番上に一人分しか入らない。
+>ファリド|Spool says one name will cover the whole shift.|スプールは一人の名前でその時間帯の全員分をまとめるって。
+>レン|Then how do you show which trips were yours?|それじゃ、どの便を君が運んだって、どうやって示すの？
+>ファリド|That's what I asked. I haven't had a job since.|僕もそう聞いたよ。あれから仕事が来ない。
+店の外へ出ると、ファリドは腕を固く組んだ。もう二人、代金をもらっていない仲間がいる。夜渡りなら、今夜のうちに配送所の窓まで上がれる。レンが屋根を見上げたとき、リナが三人の足もとを指さした。
+>リナ|Let's work out what the three of us can do right here.|ここで私たち三人に何ができるか、考えようよ。
+>レン|Could we meet the other two tomorrow?|明日、その二人にも会えるかな。
+>ファリド|Let me ask them myself. They know me.|僕から聞かせてくれ。僕なら顔を知ってるから。
+明日の朝、宿の近くで。そう言ってファリドは自転車を押していった。背中が角を曲がってから、リナがカメラを出した。二人で目を閉じている一枚を、レンにもう一度見せてくれた。頬と頬のあいだに葉の影が落ちていた。
+>レン|I thought you were going to take his picture.|彼の写真を撮るのかと思った。
+>リナ|He only just got comfortable talking to us.|やっと安心して話してくれたところだもの。
+日が傾くまで歩き、腰を下ろした。銀のケースを持った灰色の客とスプールは別人だ。あの箱の中身を知ったところで、一便ごとの名前が消えた紙に、ファリドの名が戻るわけでもない。口をついて出たのは、ずっと気になっていた別のことだった。
+>レン|Did you notice how he kept looking at his bike?|彼、何度も自転車を見てたよね。
+>リナ|He rents it by the day. He told me while you were paying.|一日ごとに借り賃がかかるんだって。あなたがお会計してる間に聞いたの。
+帰り道、リナの手の甲に指がかすった。あわてて歩調を速めると、後ろで笑う声がした。今度はレンが立ち止まり、振り返った。あれほど何度もリナが振り返ってくれた路地を、今度は彼が後ろ向きに三歩歩いた。晩飯のあとは、また宿でトランプだ。携帯の電池がもう赤い。共用室のあの席、まだ空いてるといいな。
+>リナ|If you're going to walk backwards, at least let me steer.|後ろ向きに歩くなら、せめて私に道案内させて。
+>レン|Anywhere you like, as long as there's dinner.|晩ごはんが食べられるなら、どこへでも。
 @sg-09|なくしたのは、携帯だけ
 ファリドが待ち合わせに来ない。レンは携帯をなくしたことにも気づく。昨日の飲み物の店まで戻るが、端末は見つからない。
 >レン|Has anyone handed in a phone today?|今日、携帯の落とし物は届いてませんか？

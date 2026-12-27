@@ -94,59 +94,67 @@
 ジョードプルのホームで、デーヴィは軽く手を振ると、えんじ色のかばんを提げて歩きだした。ナイナがきちんと畳んだ上着を返してくれる。受け取る前に、レンはハルに一行だけ送った。「棚、やりかけで出てきてごめん」。返事は上着に袖を通すより早かった。
 >ハル（メッセージ）|Which shelf?|どの棚？
 @in-04|青い街の姉妹|in06
-ジョードプルの砦を遠くに見ながら坂を下り、家々の青い壁に沿って歩く。ミーラの家の扉をノックする前、ナイナは急に口数が減った。いつも旅に出ている妹に、姉は呆れているかもしれないという。
->ナイナ|I haven't told her I'm bringing someone.|誰か連れていくって、姉には言ってないの。
->レン|I can wait outside if you'd rather go in first.|先に入るほうがよければ、外で待ってるよ。
-扉が開く。ミーラはナイナを一目見るなり抱きしめ、レンにはかばんを下ろす場所を示す。棚には古い写真と小さな金属の器。鍋から豆の煮える匂いがする。
->ミーラ|Come in. Have you two eaten?|入って。二人とも何か食べた？
->レン|Not since we got off the train. Thank you for having me.|列車を降りてからは何も。お邪魔します。
-ナイナが写真の子どもを指さす。姉妹は子どもの頃、雨が降ると屋上で鍋に水滴を受けて遊んだ。レンは自分とハルが初めて工房で直した道具の話をする。姉妹の笑い声が重なる。
->ミーラ|She used to take our father's radio apart.|この子、よく父のラジオを分解していたのよ。
->ナイナ|I put it back together! Most of the time.|ちゃんと元に戻したでしょ！ たいていは。
->レン|That sounds exactly like my workshop.|うちの工房とまったく同じだ。
-ミーラは棚からケーブルを取り出すが、端子の形が少し違う。町のユスフに見せればいい、と紙に店の場所を描く。
->レン|Could I stay somewhere nearby for a couple of nights?|この近くに二晩くらい泊まれるところはありますか？
->ミーラ|I'll ask my neighbor. Stay for dinner first.|お隣に聞いてあげる。まず夕ごはんを食べていって。
-青い壁の小さな窓から午後の日が差す。ミーラはレンが背負っていたザックを一度持ってみて、妹も家を出るときはいつも荷が重いと笑った。ナイナは機材以外を減らせないのだと反論する。レンは二人のやり取りを聞きながら、毎回何かを持って帰るために旅に出るのか、荷物を下ろす場所を探すためなのか、分からなくなった。
->ミーラ|What on earth have you got in this bag?|一体このかばんに何が入っているの？
->レン|Mostly things I thought I couldn't travel without.|ほとんど、ないと旅ができないと思ってたものです。
->ナイナ|Ask him again in a month's time.|一か月後にもう一度聞いてみてよ。
-食事を待つ間、ミーラが洗濯物を取り込む。ナイナはいつもの場所にたたんで置いた。レンも手伝うつもりで布を手に取るが、角を合わせるのが下手で姉妹に笑われる。旅先で才能を見せようとする夜渡りの癖を、こんな簡単な仕事でも捨てられる。
->ミーラ|You're very good at fixing radios, apparently. What about folding clothes?|ラジオを直すのは得意なんですってね。洗濯物をたたむのは？
->レン|You'll have to teach me that part.|そこは教えてもらわないと。
-洗濯物を片付けると、ミーラは忘れていた約束を妹に思い出させる。明日は家の用事を一緒にする日だった。ナイナは市場の修理を午後にずらす。レンも自分の機材を優先してほしいとは言わない。
->ミーラ|You said you'd help me tomorrow. Is that still on?|明日手伝うって言ってたよね。その約束はまだ大丈夫？
->ナイナ|Yes. I'll go to the market afterwards.|うん。そのあとで市場に行くから。
-食卓の端でミーラは皿をレンの方へ押した。薄いロティが乾かないよう重ねてある。彼が一枚を半分にすると、姉妹は声をそろえてもう一枚食べればいいと言った。その瞬間、チェンダと食堂で交わした小さな約束を思い出す。旅のたびに帰る家が増えていくのは、うれしいことなのに少し寂しくもあった。
->ミーラ|Have another one. There's plenty left.|もう一枚どうぞ。まだたくさんあるよ。
->レン|At this rate, I'll never make it to the desert.|この調子だと砂漠までたどり着けませんね。
-窓の外で青い壁が薄暗くなる。レンは夕陽を撮りに行くのをやめた。写真になる町の中に、もう実際に帰る家ができた。
-@in-05|市場で見つけた耳|in06
-時計塔の近くの市場を抜け、ユスフの店を探す。並んだ金属部品の中にも欲しいケーブルはない。ユスフは古いラジオの修理にかかっていて、閉店の札を手にしていた。
+砦の下で青い家々の境目が消えかけている。ジョードプルの坂を下りる途中、ナイナは一枚の扉の前で足を止めた。叩こうとした手をいったん降ろす。レンはハルに返すつもりだった「窓の下の棚」の五文字を消し、携帯を上着のポケットにしまった。
+>ナイナ|I said I'd be home for dinner. I didn't say there'd be two of us.|夕飯には帰るって言ったの。二人で帰るとは言ってない。
+>レン|I can wait out here while you ask her.|聞いてくる間、外で待ってるよ。
+>ナイナ|She'll hear you breathing.|息してたら、ばれるよ。
+扉が内側から開いた。姉のミーラが妹を抱きしめる。その肩越しに、レンの足もとを見た。行儀よく脱いだつもりの靴が二足、戸の閉まるところに並んでいる。台所で蓋がかたかた鳴って、煮えた豆の匂いがした。
+>ミーラ|Move those shoes over, will you? Both pairs.|その靴、横に寄せてくれる？　二人の分ね。
+>レン|Sorry about the short notice. I'm Ren.|急にお邪魔してすみません。レンです。
+>ミーラ|I know. She's been talking about you since Jaipur.|知ってる。ジャイプールからずっと、あなたの話ばっかり。
+棚の古いラジオに、片方だけ白いつまみが付いていた。レンがそこへ顔を寄せると、ナイナが「見つかった」と小さく言った。子どもの頃、父親の留守に分解して、転がったつまみを探すうちに日が暮れたという。
+>ナイナ|I got it working again before he came home.|帰ってくるまでに音は出るようにしたんだよ。
+>ミーラ|And I had to find a new knob for the stove.|おかげで私は、こんろのつまみを探す羽目になったけど。
+ミーラが引き出しの古い線を出してくれた。録音機の端子には合わない。町の修理屋のユスフなら、と紙に角を二つ描き、二つ目の角に小さな丸を足した。丸は目印の時計塔だそうだ。レンの腹が鳴った。
+>レン|Do you know anywhere cheap I could stay for three nights?|三晩、安く泊まれるところをご存じですか？
+>ミーラ|I'll ask next door. Can you keep an eye on the pot?|隣に聞いてみる。ちょっと鍋を見ててくれる？
+隣の空き部屋を見に行こうと、レンが靴を履き終えると、ミーラがザックの持ち手を両手でつかんだ。せえの。底が床から離れたのはほんの一瞬だった。宿代を聞いて、レンは頭の中で三倍した。これなら明日、二人分のお茶ぐらいはおごれる。
+>ミーラ|What have you got in there, a spare engine?|何を入れてるの、予備のエンジン？
+>レン|Tools. I actually took a few out before I left.|工具です。これでも出発前に少し減らしたんですけど。
+>ナイナ|Ask him how many pairs of trousers he packed.|ズボンは何本持ってきたか、聞いてみて。
+>レン|You're looking at them.|今、はいてるのが全部。
+洗濯物のかごから大きな布が出てきた。端を持てと言われ、ナイナと向かい合う。畳むたびに角が合わない。レンが引けば向こうも引く。三度目にとうとう真ん中で二人の額が軽くぶつかった。
+>ナイナ|Let go of the corner on your right.|右の角、放してみて。
+>レン|My right or yours?|僕の右？　君の右？
+>ナイナ|We really ought to label you.|あなたにも左右の印つけなきゃね。
+畳んだ布を受け取るミーラが、明日の朝、棚を動かす約束は覚えてるよね、と聞いた。ナイナが、さっきぶつけてずれた眼鏡を直した。レンは先に、自分ひとりでも店は分かる、と言った。
+>ミーラ|If you have to be somewhere, I can ask next door.|行くところがあるなら、お隣に頼むけど。
+>ナイナ|We said we'd do it together. The market can wait.|二人でやろうって言ったじゃない。市場はあとでいいよ。
+夕飯のロティを半分にちぎった。皿にもう一枚置かれる。半分を戻すと、もう一枚来た。カンボジアの食堂でチェンダと別れてから、こんなふうに自分の皿を見張ってくれる人が恋しかったのだと、三枚目で気がついた。
+>レン|If I finish this one, will you let me help with the dishes?|これを食べたら、お皿を洗わせてもらえますか。
+>ミーラ|All yours. Mind the one with the chipped edge.|じゃ、お願い。縁の欠けたのが一枚あるから気をつけて。
+窓の向こうで砦に明かりがともっていた。写真を撮ろうと出した携帯で、ハルに「窓の下の棚。右の脚が短い」と送った。返事が来る。「だから畳んだ紙が挟んであったのか」。笑った拍子に、台所からも同じ声で、何がおかしいの、と二人が呼んだ。
+@in-05|市場で見つけた耳|in09
+棚の後ろから出てきた写真を姉妹が一枚ずつ見ていたら、午後も遅くなった。時計塔の周りのサルダール市場。ミーラの地図の丸を半周余計に回って、ようやくたどり着いた店で、ユスフがシャッターを下ろすところだった。
 >レン|Could you take a look at this cable tomorrow?|明日、このケーブルを見てもらえますか？
->ユスフ|Bring it before the market gets busy. I'll see what I can do.|市場が混む前に持ってきて。できることをやってみるよ。
-仕方なく二人は屋台でサモサを買う。ナイナは音の仕事を始めたばかりの頃に緊張して自分の名前を言い忘れた話をする。レンは思わず大笑いして、サモサを落としかける。
->ナイナ|I was so nervous that I forgot my own introduction.|緊張しすぎて、自分の自己紹介まで忘れたの。
->レン|And now you're teaching me how to talk to strangers.|今じゃ僕に知らない人との話し方を教えてくれてる。
-市場から時計塔を見上げると、買い物をする人の声が上から降ってくるようだった。ナイナは売場の色を指で追いながら、録音器を買うために貯金した頃の話をする。必要な部品の値段を聞いて戻り、また別の店を見に行く。今日はレンのために同じことをしている。彼は値段が分からなくても、直せるものを買い替えずにすむうれしさは分かった。
->レン|Do you always compare prices before you buy equipment?|機材を買う前はいつも値段を比べるの？
->ナイナ|Not always, but I don't buy things just because they're new.|いつもじゃないけど、新しいってだけで買うことはないよ。
-翌朝、店のシャッターが半分開いたころ、荷物の搬入を待つユスフを二人は手伝う。店主は同じ端子を持つ別のケーブルを探し出す。ジャイプールの茶屋と同じように、借りた線なら左右とも入る。元の線に戻し、古い端子の根元をそっと曲げると左の表示が一瞬だけ戻った。ユスフは不調の箇所に紙を巻いて印をつけ、新しいケーブルをレンに渡した。レンは自分で差し直し、二本の表示がそろうのを見届ける。
->ユスフ|Try it now. Does the left channel work?|今、試してみな。左は入るか？
->レン|It does! How much do I owe you?|入ります！ おいくらですか？
-店の外でナイナの電話が鳴る。演奏会に貸し出す機材の話が変わり、出演者にも早く返事をしなければならない。彼女は楽しみにしていた夜明けの公演を中止したくない。
->ナイナ|I'm afraid the equipment isn't the only problem anymore.|機材だけの問題じゃなくなってきたみたい。
->レン|Let's hear what the others have to say first.|まずは他の人たちの話を聞こう。
-ユスフは代金を受け取っても、古いケーブルを捨てなかった。レンは不良箇所を見せてもらい、工房のハルへ知らせたいと思う。番号を控えた紙にはユスフの手書きの値段もある。売り場の雑踏で返信を待っていると、ハルから「今度持って帰ったら見せてくれ」と返ってきた。
->レン|Can I take this old cable with me? I'd like to show a friend what's wrong with it.|古いケーブルを持って行ってもいいですか？ 友人に故障箇所を見せたくて。
->ユスフ|Take it. It belongs to you, after all.|持って行きな。もともと君の物だろ。
-ユスフは会話を終えたナイナに、機材を貸す側も支払いを待っていることがあると話した。彼自身は修理の見積もりを出す際、部品を買う金と仕事への代金を分けて説明する。レンのケーブルの袋にも、新しいケーブルと点検料を分けた小さな控えを入れてくれた。カンボジアで見たV字の紙とは違い、どちらの端もまっすぐだ。レンは何でも疑うのをやめ、技術者の説明を最後まで聞いた。
->ユスフ|Ask what the money is for. That's a fair question.|何に払うお金か聞いてごらん。当然の質問だよ。
->ナイナ|I'll ask before promising anything else.|これ以上約束する前に聞いてみる。
-ナイナの電話の相手は、機材代を立て替えていた仲間だった。貸し手が条件を変え、返事の期限を短くしたらしい。レンが支払うと言いかけると、彼女は首を横に振った。
->ナイナ|It's not just about the money. I need to know what we're being asked to agree to.|お金だけの問題じゃないの。何に同意しろと言われてるのか知りたい。
->レン|All right. Let's see the terms before we decide.|分かった。決める前に条件を見よう。
-レンは二本の音が戻った録音機をケースへしまう。修理代を払ったのに、これからが本当の旅のような気がしてきた。
+>ユスフ|Come by when I open. Bring whatever you plug it into, too.|朝一番においで。つなぐほうも持ってきて。
+揚げたてのサモサを割ると、湯気が鼻の頭に当たった。ナイナは初仕事の晩、舞台に出て、出演者を全員紹介してから、自分の名前だけどうしても出てこなかったそうだ。笑ったレンの手から皮が滑る。
+>ナイナ|I stood there with the mic, waiting for someone to introduce me.|マイク持ったまま、誰かが私を紹介してくれるのを待ってた。
+>レン|Did anyone come to the rescue?|誰か助けてくれたの？
+>ナイナ|My sister. From the very back row.|お姉ちゃん。客席のいちばん後ろから。
+帰りに通った店のガラス越しに、新品の録音機が見えた。レンの機械なら、暗いところでも親指の腹に引っかかる傷で録音のボタンが分かる。そう話すと、ガラスに映ったナイナと目が合った。
+>ナイナ|You're hoping I won't tell you to buy a new one.|買い替えろって私が言わないか、心配してるでしょ。
+>レン|I was hoping you'd lend me yours again.|もう一度、君のを貸してくれないかなと思ってた。
+>ナイナ|The cable, yes. The recorder, no.|線ならいいよ。録音機はだめ。
+翌朝、ユスフの作業台で借りた線に替えると、ジャイプールの茶屋と同じく両方に音が入った。元の線で端子の根元を曲げる。左の表示が一瞬戻った。紙を細く巻いてそこに印をつけ、ユスフは新しいケーブルをレンに差し出した。
+>ユスフ|Try moving it around a bit. Any sound cutting out?|少し動かしてみて。音が途切れるかい？
+>レン|No, I can even hear your clock ticking.|いいえ。お店の時計の針まで聞こえます。
+>ユスフ|That's my watch. The clock stopped years ago.|そりゃ私の腕時計だ。店の時計は何年も前に止まったよ。
+店先でナイナが電話に出た。すぐに眼鏡の奥から笑いが消えた。夜明けの演奏会の機材代を立て替えた仲間からだ。貸し手が、今朝になって別の条件を持ち出した。返事をする時間も短くなったらしい。
+>ナイナ|Hang on. Has anybody said yes yet?|待って。もう誰か、いいって返事したの？
+>ナイナ|Can you give me ten minutes to call you back?|十分だけ待って。こっちからかけ直していい？
+ユスフは古い線を、印をつけたまま返してくれた。ハルに写真を送ると、「そこを持って抜く奴が、うちにも一人いる」と返ってきた。東京の工房の、椅子から立たずに壁のコンセントへ手を伸ばす自分の姿が浮かんだ。
+>レン|How did you know where to look?|どうしてそこだって分かったんですか？
+>ユスフ|I watched you unplug it.|君が抜くところを見てたからさ。
+代金の控えに数字が二つ。ケーブル一本と点検料。紙の端はまっすぐだ。カンボジア以来、まず切り口にＶ字を探す癖がついていた。ユスフがナイナにも見えるよう控えを回す。彼女は紙を見たまま、さっきの電話の内容を話した。
+>ナイナ|We paid for the gear. Now they want a say in who plays.|機材代は払ったのに、今度は誰が演奏するかまで口を出すって。
+>ユスフ|Did they put that in writing?|その話、書いたものはあるのかい？
+>ナイナ|I'll ask them to send it over.|送ってもらう。
+ポケットから財布を半分引き出したところで、ナイナが首を横に振った。何を言うつもりだったか、もう分かってしまったらしい。鞄の底の帰りの分まで数えていたのが、急に恥ずかしくなった。
+>ナイナ|You can't buy us more time, Ren.|お金を出しても、返事の期限は延びないよ、レン。
+>レン|I know. What can I do while you make the calls?|そうだね。君が電話してる間、僕にできることは？
+>ナイナ|Listen to the test we just did. All the way through.|今の試し録り、最後まで聴いて。
+録音機をしまう前に、もう一度ヘッドホンをかけ、頭から再生した。時計の音。ねじの転がる音。すぐそばでナイナが小さく「よかった」と言っていた。左の耳が戻らなければ、聞き逃していた声だ。店を出る彼女に追いつくまで、もう一度だけ、そこを聴いた。
 @in-06|姉の席を残す|in06
 ミーラの家で夕食を囲む。熱いロティをちぎり、豆の料理を食べる。ナイナが演奏会に誘うとミーラは首を振る。しばらく家を離れられない自分の事情がある。
 >ナイナ|Are you sure you can't come? It would mean a lot to me.|本当に来られない？ 来てくれたらすごくうれしいんだけど。

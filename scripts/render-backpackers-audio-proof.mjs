@@ -14,7 +14,7 @@ fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
  'ナディア':'slt','アミーナ':'slt','ヴォラ':'slt','トヴォ':'awb','アンドレ':'awb','デーヴィ':'slt',
  '客':'awb','店主':'kal16','拍取り':'kal16','秒針師':'kal16','宛名師':'kal16',
- 'ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
+ 'ミーラ':'slt','住人':'awb','参加者':'kal16','店の仲間':'rms','相方':'awb','宿の人':'awb','宿の客':'kal16','旅人':'awb','ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
  'ムワナイディ':'slt','ハミシ':'awb','ファリダ':'slt','鍵括り':'kal16','エリック':'awb',
  'ドーラ':'slt','タンディ':'slt','テンダイ':'awb','チャーリー':'kal16','半券屋':'kal16',
  'リライト':'slt','家主':'slt','男性':'awb','エルヴァ':'slt','マルゴ':'slt','ジョアン':'awb','ノラ':'slt','見出し屋':'awb','額縁師':'awb','アダ':'slt','エディン':'awb','ミラ':'slt','イマニ':'slt','カウント':'kal16','ダニ':'slt','ソル':'awb','レイラ':'slt','レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
@@ -36,7 +36,7 @@ for(const id of ids){
  for(const [sceneIndex,scene] of ep.scenes.entries())for(const l of scene.lines){
   const lineId=id+'-l'+String(++n).padStart(2,'0'),speech=l.en.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[“”]/g,'"');
   const txt=path.join(dir,lineId+'.txt'),audio=path.join(dir,lineId+'.wav');
-  const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka');
+  const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka').replace(/\bJaipur\b/g,'Jai poor');
   fs.writeFileSync(txt,spokenText,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
   const voice=voiceMap[l.speaker.replace(/（(?:メッセージ|通話|電話|音声|小声)）$/u,'')]||'kal16';

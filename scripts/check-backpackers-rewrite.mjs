@@ -111,6 +111,12 @@ for(const [id,proof] of Object.entries(proofRecord.episodes)){
   else assert.equal(ep.artProof.path,proof.path.slice('rewrite/'.length),id);
  }else assert.equal(ep.artProof,undefined,id);
 }
+for(const ep of data.episodes){
+ const manga=releaseRecord.episodes[ep.id]?.manga;
+ assert.equal(Boolean(ep.art),Boolean(manga),'Generated art matches manifest '+ep.id);
+ assert.equal(Boolean(ep.artReview),Boolean(manga),'Generated review matches manifest '+ep.id);
+ assert.equal(ep.media.manga,manga?.artDirection?.status==='pass','Only a full panel review counts '+ep.id);
+}
 for(const [id,release] of Object.entries(releaseRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.equal(ep.scriptSha256,release.scriptSha256,id);
@@ -119,16 +125,21 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   const qa=release.manga.artDirection;
   assert.ok(qa&&qa.revision==='noir-r16'&&qa.version===release.manga.version,id);
   assert.equal(ep.media.manga,qa.status==='pass',id);
-  assert.equal(ep.artReview.status,qa.status,id);
+  assert.ok(['pass','recheck'].includes(qa.status)&&qa.notes?.trim()&&qa.checkedAt&&qa.references?.length,id);
+  assert.deepEqual(ep.artReview,{status:qa.status,revision:qa.revision},id);
   assert.deepEqual(qa.panelsReviewed,release.manga.assets.map(a=>a.panel),id);
   if(qa.status==='pass'){
    assert.ok(['linework','palette','anatomy','identity','composition','continuity'].every(k=>qa.axes[k]==='pass'),id);
    assert.deepEqual(qa.panelNotes.map(a=>a.panel),qa.panelsReviewed,id);
+   assert.ok(qa.panelNotes.every(a=>a.notes?.trim()),'Individual review notes '+id);
   }
   for(const old of release.previousManga||[])old.assets.forEach(hashFile);
   release.manga.assets.forEach(hashFile);
   assert.equal(ep.art.scenes.length,ep.scenes.length,id);
-  assert.deepEqual(ep.art.scenes.flat().map(x=>x.path),release.manga.assets.map(x=>x.path.slice('rewrite/'.length)),id);
+  assert.deepEqual(ep.art.scenes,release.manga.scenes.map(scene=>scene.map(panel=>{
+   const asset=release.manga.assets[panel.panel-1];
+   return {...panel,path:asset.path.slice('rewrite/'.length),width:asset.width,height:asset.height};
+  })),'Published panel descriptions and artwork match the review '+id);
  }
  if(release.audio){
   release.audio.assets.forEach(hashFile);
@@ -184,9 +195,10 @@ for(const e of data.episodes){
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
 assert.equal(stats.drawnManga,data.episodes.filter(e=>e.art).length);assert.equal(stats.mangaRecheck,data.episodes.filter(e=>e.artReview?.status==='recheck').length);assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);
+assert.equal(stats.drawnManga,stats.newManga+stats.mangaRecheck,'Drawn manga review categories');
 const readme=fs.readFileSync(new URL('../editorial/rewrite/README.md',import.meta.url),'utf8');
 assert.deepEqual(readme.match(/^- 構成稿のみの話は[^\r\n]+/gm),[
- `- 構成稿のみの話は${stats.outline}話。新脚本の漫画は${stats.drawnManga}話を作画（美術合格${stats.newManga}話、再検品中${stats.mangaRecheck}話）。検品済みの新音声は${stats.newAudio}話、完成公開は${stats.completePublished}話。`
+ `- 構成稿のみの話は${stats.outline}話。新脚本の漫画は${stats.drawnManga}話を作画（全コマの美術検品に合格 ${stats.newManga}話、美術再検品中 ${stats.mangaRecheck}話）。検品済みの新音声は${stats.newAudio}話、完成公開は${stats.completePublished}話。`
 ],'Rewrite README progress summary');
 for(const e of data.episodes.filter(e=>['sg','uz','neva','oman','fr','es'].includes(e.countryId))){
  assert.ok(e.scenes.length>=4&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8,'Deepened script '+e.id);
@@ -294,7 +306,6 @@ for(const [id,markers] of [
  ['nz-11',['予報師','雲','写真']],['nz-12',['赤い線','丘の地図','パン袋']]
 ])assert.ok(markers.every(k=>get(id).includes(k)),'R28 scene/continuity '+id);
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
-console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));
 
 // R29. Trace the last seven arcs to the first breakfast and the key left behind.
 const homecoming = data.episodes.filter(e=>['au','tw','uz','neva','oman','fr','es'].includes(e.countryId));
@@ -358,8 +369,13 @@ for(const [id,words] of [
  ['in-05',['左の表示','端子','新しいケーブル','ハル']],['sn-12',['祖父','魚']],['ke-12',['釣り銭','十一分','リビングストン']],
  ['zf-01',['サム','縫い目']],['zf-12',['スライダー','サム']]
 ])assert.ok(words.every(w=>get(id).includes(w)),'R32 continuity '+id);
-const accessiblePanels=scripts.filter(e=>e.media.manga).flatMap(e=>e.art.scenes.flat().map(p=>p.alt.normalize('NFKC').replace(/\s+/gu,'')));
+const reviewKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
+const accessiblePanels=scripts.filter(e=>e.media.manga).flatMap(e=>e.art.scenes.flat().map(p=>reviewKey(p.alt)));
+assert.ok(accessiblePanels.every(Boolean),'Empty panel description');
 assert.equal(new Set(accessiblePanels).size,accessiblePanels.length,'Duplicate panel description across chapters');
+const panelNotes=scripts.filter(e=>e.media.manga).flatMap(e=>releaseRecord.episodes[e.id].manga.artDirection.panelNotes.map(p=>reviewKey(p.notes)));
+assert.ok(panelNotes.every(Boolean),'Empty panel review note');
+assert.equal(new Set(panelNotes).size,panelNotes.length,'Duplicate panel review note across chapters');
 for(const id of ['sg-03','sg-06']){
  const release=releaseRecord.episodes[id], previous=release.previousManga.at(-1);
  assert.ok(previous.scriptSha256&&previous.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
@@ -387,3 +403,24 @@ for(const id of ['sg-04','sg-05','in-02','in-03']){
   assert.ok(prior.scriptSha256&&prior.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
  }
 }
+
+
+// R34. Follow the sign, route and star chart, and the Singapore and India handoffs.
+const r34Regions=['ar','cl','nz'];
+const r34Episodes=['sg-07','sg-08','in-04','in-05'];
+const r34=scripts.filter(e=>r34Regions.includes(e.countryId)||r34Episodes.includes(e.id));
+assert.equal(r34.length,40,'R34 coverage');
+for(const countryId of r34Regions)assert.equal(r34.filter(e=>e.countryId===countryId).length,12,'R34 chapter '+countryId);
+for(const id of r34Episodes)assert.ok(r34.some(e=>e.id===id),'Missing R34 script '+id);
+for(const e of r34){
+ const dialogue=e.scenes.flatMap(s=>s.lines);
+ assert.ok(e.scenes.length>=8&&dialogue.length>=15&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=700,'R34 coverage '+e.id);
+ for(const l of dialogue)assert.equal(counts.get(normalizedLine(l.en)),1,'R34 repeated English dialogue '+e.id+' '+l.en);
+}
+for(const [id,words] of [
+ ['sg-07',['靴下','下段','延泊','八']],['sg-08',['タイマー','配達員','灰色','別人']],
+ ['in-04',['姉','かご','夕飯','ミーラ']],['in-05',['左の表示','ハル','点検料','ユスフ']],
+ ['ar-09',['透明枠','端材']],['ar-12',['ナプキン','ピラール']],
+ ['cl-12',['試し紙','主催者に返した','カミラ']],['nz-10',['払い戻し','星図円盤']],['nz-12',['豆腐屋','手帳','ブロークンヒル']]
+])assert.ok(words.every(w=>get(id).includes(w)),'R34 continuity '+id);
+console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

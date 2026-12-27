@@ -574,7 +574,7 @@
   },
   "nz02": {
     "title": "DarkSky, Aoraki Mackenzie International Dark Sky Reserve",
-    "url": "https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/0/",
+    "url": "https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/",
     "reported": "星空保護区と光環境の背景。",
     "adapted": "エヴァと予報師の観察会・当日の天候は創作で、実在の保護区の事業ではない。",
     "kind": "context"
@@ -1293,6 +1293,14 @@
       "in01",
       "in04"
     ]
+  },
+  "in09": {
+    "kind": "context",
+    "title": "Incredible India, Ghanta Ghar, Jodhpur",
+    "url": "https://www.incredibleindia.gov.in/en/rajasthan/jodhpur/ghanta-ghar",
+    "reported": "ジョードプル旧市街の時計塔と周囲のサルダール市場の位置関係。",
+    "adapted": "ユスフの店と営業時間、修理の経緯、演奏会は創作。",
+    "related": ["in06"]
   },
   "vn06": {
     "kind": "context",

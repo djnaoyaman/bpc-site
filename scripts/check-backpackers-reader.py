@@ -31,7 +31,11 @@ assert len(final_arc_ids) == 42
 expanded_ids += final_arc_ids + ["sg-01", "sg-02"]
 expanded_ids += ["sg-04", "sg-05", "in-02", "in-03"]
 expanded_ids += [f"{country}-{number:02}" for country in ("za", "mg", "br") for number in range(1, 13)]
-assert len(expanded_ids) == len(set(expanded_ids)) == 197
+expanded_ids += ["sg-07", "sg-08", "in-04", "in-05"]
+assert len(expanded_ids) == len(set(expanded_ids)) == 201
+expanded_set = set(expanded_ids)
+assert expanded_set <= episodes_by_id.keys()
+assert len(episodes_by_id) == len(episodes) == 332
 chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (7, 12), "sg": (5, 8), "we": (8, 14), "ee": (8, 14), "us": (8, 14)}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
@@ -411,9 +415,13 @@ with sync_playwright() as playwright:
         check_layout(page, "contents")
         # A fresh browser context keeps production bookmarks out of this local check.
         panels = sum(check_manga(page, episode_id) for episode_id in manga_ids)
-        for episode_id in expanded_ids:
+        # All 31 regions, including the shorter scripts that predate expansion.
+        for episode_id in episodes_by_id:
             open_episode(page, episode_id)
-            min_scenes, min_dialogue = chapter_minimums.get(episodes_by_id[episode_id]["countryId"], (7, 12))
+            region = episodes_by_id[episode_id]["countryId"]
+            min_scenes, min_dialogue = chapter_minimums.get(region, (7, 12)) if episode_id in expanded_set else (1, 1)
+            if region in {"ar", "cl", "nz"} or episode_id in {"sg-07", "sg-08", "in-04", "in-05"}:
+                min_scenes, min_dialogue = 8, 15
             assert page.locator(".scene").count() >= min_scenes, episode_id
             assert page.locator(".dialogue").count() >= min_dialogue, episode_id
             check_dialogue_and_navigation(page, episode_id)
@@ -426,7 +434,7 @@ with sync_playwright() as playwright:
         assert not errors, errors
         print(
             f"{width}px: {len(manga_ids)} manga / {panels} decoded panels, "
-            f"{len(expanded_ids)} bilingual scripts, 29 costume studies / {len(archived_studies)} archived, "
+            f"{len(episodes_by_id)} bilingual scripts, 29 costume studies / {len(archived_studies)} archived, "
             "filters, translations, reading progress, panel viewer, keyboard and history navigation, and layout"
         )
         page.close()

@@ -3454,67 +3454,67 @@
       ]
     },
     "sg-09": {
-      "scriptSha256": "0ddd6ee81dde36f43264d979c80a16b35a77f3a296cffd739bff50e750f9053d",
+      "scriptSha256": "5585f1a9ebca66a34d35ea2a0bffffe93f51d2c51a3daab820acd281575ca234",
       "manga": {
-        "version": "sg-09-manga-v2",
+        "version": "sg-09-manga-v3",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T21:01:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "旧8コマを通読比較し、2の店員、5の背景人物、6のザックを再制作。1・3・4・7・8はR16の顔、服、線と空間、物の時系列を目視照合し旧版の同一バイトを新パスに保存。ファリドは電話のみ。",
+        "checkedAt": "2026-12-28T07:55:39+09:00",
+        "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+        "review": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-01.webp",
-            "sha256": "086256d5d835f3f36a408672f7e9071144408d7856f9534108d62fd0a73e5ca7",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-01.webp",
+            "sha256": "849ae47f2383508e32d54cd4b04ac13feb383d2319e196f3c9e2f4d0c3fc5032",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-02.webp",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-02.webp",
             "sha256": "36903db08ca2b380d846014b2c42d3dd588ad19775c95448922e44eb04440249",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-03.webp",
-            "sha256": "d3e6e588462b5b36eff7cf2985ad6bf47ac368a45368ca58a174717ac6236355",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-03.webp",
+            "sha256": "e5162cc068edbc38f495f63234d94329c9ac2add6a8fef248e8a7d24df73cdcf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-04.webp",
-            "sha256": "8b95d9d30e6e1cfe0487678a89998b9e96529e71eebd598ded53ab78155f082b",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-04.webp",
+            "sha256": "216d1d671b7fdad937b3dbcf93aa8b785f851858dc0c76462dc313f014fa07ec",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-05.webp",
-            "sha256": "51c0b69b6d92c958f7ba31550b66a2775d247a8b405b766b606b58fd115951f1",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-05.webp",
+            "sha256": "6c16326f5ce12c1fc68e1e15a89d9f93eff9b53fc7bdb9f501be76e549669780",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-06.webp",
-            "sha256": "021f8e0ba5b56b17f235c3c19da3399be69ebf2e2563c4c3503b430ec9837776",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-06.webp",
+            "sha256": "b7369f54ead978d2c5148df8a5fbde4d2da041718d2b962fc0693279d5c3c446",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-07.webp",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-07.webp",
             "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-09-manga-v2/panel-08.webp",
+            "path": "rewrite/versions/sg-09-manga-v3/panel-08.webp",
             "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
             "width": 1536,
             "height": 1024
@@ -3524,8 +3524,10 @@
           [
             {
               "panel": 1,
-              "alt": "飲み物の店で携帯が見つからないレン。"
-            },
+              "alt": "リナが通りを振り向く横で、レンがパーカのポケットを裏返す。"
+            }
+          ],
+          [
             {
               "panel": 2,
               "alt": "店員に落とし物が届いたか尋ねる。"
@@ -3534,41 +3536,45 @@
           [
             {
               "panel": 3,
-              "alt": "リナが携帯でレンの番号にかける。"
-            },
+              "alt": "宿の緑の窓の前でリナが番号を押す。レンは両手を卓につく。"
+            }
+          ],
+          [
             {
               "panel": 4,
-              "alt": "宿の受付で戻ってきた携帯を受け取る。"
+              "alt": "アミルが受付の向こうから黒い携帯を差し出す。隣には昨夜のカード仲間。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "日程を変えられるかレンとリナが確認する。"
+              "alt": "卓には地図。携帯を見つめるレンの横からリナがのぞき込む。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "カード仲間にレンが感謝する。"
-            },
+              "alt": "出発前のベンと、携帯を左手に持ったレンが握手する。"
+            }
+          ],
+          [
             {
               "panel": 7,
-              "alt": "宿の近くでファリドへ電話するレン。"
+              "alt": "宿の外で電話を受けるレンをリナが見守る。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "リナがレンの肩を叩き歩く。"
+              "alt": "通りを歩くリナの右手がレンの肩に触れる。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-09-manga-v2",
+          "version": "sg-09-manga-v3",
           "status": "pass",
-          "checkedAt": "2026-12-27T21:01:00+09:00",
+          "checkedAt": "2026-12-28T07:55:39+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -3579,11 +3585,11 @@
             7,
             8
           ],
-          "notes": "旧8コマを通読比較し、2の店員、5の背景人物、6のザックを再制作。1・3・4・7・8はR16の顔、服、線と空間、物の時系列を目視照合し旧版の同一バイトを新パスに保存。ファリドは電話のみ。",
+          "notes": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。",
           "references": [
-            "原稿sg-09",
-            "SG07-v2のカード仲間、SG08-v2のリナとレン",
-            "旧sg-09-manga-v1の全8コマ"
+            "sg-08-manga-v3/panel-07",
+            "sg-09-manga-v2 全8枚",
+            "sg-10-manga-v3/panel-01"
           ],
           "axes": {
             "linework": "pass",
@@ -3596,35 +3602,35 @@
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "携帯なし、店先のふたり。"
+              "notes": "左手首を下げたリナ。右手の素肌とポケットを引く両手を区別。"
             },
             {
               "panel": 2,
-              "notes": "男性店員のいる飲み物店、正しい立場。"
+              "notes": "カウンターの明暗をまたいで二人の開いた手のひらが応答。"
             },
             {
               "panel": 3,
-              "notes": "リナの電話、レンは携帯未回収。"
+              "notes": "番号を押す右手、電話を支える左手にだけ銀時計。"
             },
             {
               "panel": 4,
-              "notes": "アミルが受付で戻し、カード仲間とリナが同席。"
+              "notes": "手前の裸の右腕と受付の細い明部の間に端末が渡る。"
             },
             {
               "panel": 5,
-              "notes": "戻った電話で予約確認、ファリド不在。"
+              "notes": "卓に体重を預ける裸の右腕と地図を手前、画面を二人の視線の先に置く。"
             },
             {
               "panel": 6,
-              "notes": "同じカード仲間に礼、レンにザックなし。"
+              "notes": "握手は右手同士。奥でカウンターに置いたリナの右腕は素肌。"
             },
             {
               "panel": 7,
-              "notes": "ファリドは通話越し、リナはそば。"
+              "notes": "黒い髪の上に葉の光。電話と背後で腕を組むリナの左時計が別れる。"
             },
             {
               "panel": 8,
-              "notes": "二人の歩幅と肩への手、午後の道。"
+              "notes": "後ろから左手首を見せて右手で肩へ。歩道の消失点を進行方向に残す。"
             }
           ]
         }
@@ -3762,6 +3768,181 @@
               "第15回までの13話の全コマ比較"
             ]
           }
+        },
+        {
+          "version": "sg-09-manga-v2",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T21:01:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "旧8コマを通読比較し、2の店員、5の背景人物、6のザックを再制作。1・3・4・7・8はR16の顔、服、線と空間、物の時系列を目視照合し旧版の同一バイトを新パスに保存。ファリドは電話のみ。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-01.webp",
+              "sha256": "086256d5d835f3f36a408672f7e9071144408d7856f9534108d62fd0a73e5ca7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-02.webp",
+              "sha256": "36903db08ca2b380d846014b2c42d3dd588ad19775c95448922e44eb04440249",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-03.webp",
+              "sha256": "d3e6e588462b5b36eff7cf2985ad6bf47ac368a45368ca58a174717ac6236355",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-04.webp",
+              "sha256": "8b95d9d30e6e1cfe0487678a89998b9e96529e71eebd598ded53ab78155f082b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-05.webp",
+              "sha256": "51c0b69b6d92c958f7ba31550b66a2775d247a8b405b766b606b58fd115951f1",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-06.webp",
+              "sha256": "021f8e0ba5b56b17f235c3c19da3399be69ebf2e2563c4c3503b430ec9837776",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-07.webp",
+              "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-09-manga-v2/panel-08.webp",
+              "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "飲み物の店で携帯が見つからないレン。"
+              },
+              {
+                "panel": 2,
+                "alt": "店員に落とし物が届いたか尋ねる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "リナが携帯でレンの番号にかける。"
+              },
+              {
+                "panel": 4,
+                "alt": "宿の受付で戻ってきた携帯を受け取る。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "日程を変えられるかレンとリナが確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "カード仲間にレンが感謝する。"
+              },
+              {
+                "panel": 7,
+                "alt": "宿の近くでファリドへ電話するレン。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "リナがレンの肩を叩き歩く。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-09-manga-v2",
+            "status": "pass",
+            "checkedAt": "2026-12-27T21:01:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "旧8コマを通読比較し、2の店員、5の背景人物、6のザックを再制作。1・3・4・7・8はR16の顔、服、線と空間、物の時系列を目視照合し旧版の同一バイトを新パスに保存。ファリドは電話のみ。",
+            "references": [
+              "原稿sg-09",
+              "SG07-v2のカード仲間、SG08-v2のリナとレン",
+              "旧sg-09-manga-v1の全8コマ"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "携帯なし、店先のふたり。"
+              },
+              {
+                "panel": 2,
+                "notes": "男性店員のいる飲み物店、正しい立場。"
+              },
+              {
+                "panel": 3,
+                "notes": "リナの電話、レンは携帯未回収。"
+              },
+              {
+                "panel": 4,
+                "notes": "アミルが受付で戻し、カード仲間とリナが同席。"
+              },
+              {
+                "panel": 5,
+                "notes": "戻った電話で予約確認、ファリド不在。"
+              },
+              {
+                "panel": 6,
+                "notes": "同じカード仲間に礼、レンにザックなし。"
+              },
+              {
+                "panel": 7,
+                "notes": "ファリドは通話越し、リナはそば。"
+              },
+              {
+                "panel": 8,
+                "notes": "二人の歩幅と肩への手、午後の道。"
+              }
+            ]
+          },
+          "scriptSha256": "0ddd6ee81dde36f43264d979c80a16b35a77f3a296cffd739bff50e750f9053d"
         }
       ]
     },
@@ -4259,67 +4440,67 @@
       ]
     },
     "sg-10": {
-      "scriptSha256": "bfc0f24ed2206fe20698ed6b4d93f8d4c1f3daaf8970f98fc3e6ae0cbeaf9511",
+      "scriptSha256": "db703e1f8a43961ea74731849bb43f1d3e2f09df917e05af0de44231ea7fafff",
       "manga": {
-        "version": "sg-10-manga-v2",
+        "version": "sg-10-manga-v3",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T22:04:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "旧8コマを通読比較。1–4は同じバイト列を新パスに保全しR16の顔・服・光・小物を再検品。5–7はファリドを除き、同じ外の席・柄のあるカップ・左腕時計と二人の距離を維持。7の初候補は室内とカップの違いから不採用。同話の終幕は私室と鏡、夜渡りの装束を再制作。",
+        "checkedAt": "2026-12-28T07:55:40+09:00",
+        "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+        "review": "配達員を含む五人から三人、二人、一人へ。三枚目の時計を修正。日中の青い絵付けから夜の青い窓へ。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-01.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-01.webp",
             "sha256": "d62ec20bfd2bba572fb7c1a729d25037af06e3af21d2ec9c747ed960b00b18b8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-02.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-02.webp",
             "sha256": "3ada1b924a0d19487044610dd22b92be95d240bf95e4920541af20d9eb19fba4",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-03.webp",
-            "sha256": "9a05b6593a1303784025fa7ec91a11d5328cd40e48dcf7ad48aef1d882daa849",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-03.webp",
+            "sha256": "05aeba5e24abec1099d75e4112d1b57d07199851047379dc8e4647a6413af1e6",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-04.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-04.webp",
             "sha256": "297ae3aa24a6b60eb4db534c7f174203a6c641fa41ad6b2f3508ee6bed30a08f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-05.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-05.webp",
             "sha256": "b03399c7ba898f9851860941e27c37e6b2c164672dfcc0f8dac19d3aea29d152",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-06.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-06.webp",
             "sha256": "3285e4ba7ccfd98f31e75fd46eb56bae33db4df59401eef322b5de8d5df0741a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-07.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-07.webp",
             "sha256": "9bdaabcffca5d54124a6211746cf7efcff8b81ea8337ed3fa6fb82aceee34fe5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-10-manga-v2/panel-08.webp",
+            "path": "rewrite/versions/sg-10-manga-v3/panel-08.webp",
             "sha256": "76d3d19ecbda06d7f73ff2bc143b7408ff56476f07ddba6d7a1cb37236d0d270",
             "width": 1536,
             "height": 1024
@@ -4329,15 +4510,19 @@
           [
             {
               "panel": 1,
-              "alt": "ファリドと配送仲間が報酬記録を見せ合う。"
-            },
+              "alt": "舟の壁画の前で五人が卓を囲む。赤と緑のシャツの二人の前に紙がある。"
+            }
+          ],
+          [
             {
               "panel": 2,
-              "alt": "三人で名義と記録を確認する。"
-            },
+              "alt": "ファリドが紙を重ねて指し、向かいの二人が目を落とす。"
+            }
+          ],
+          [
             {
               "panel": 3,
-              "alt": "ファリドが紙の記録を説明する。"
+              "alt": "リナが両手で控えを持ち、ファリドが一行を指している。手前にカメラ。"
             }
           ],
           [
@@ -4350,11 +4535,15 @@
             {
               "panel": 5,
               "alt": "コーヒーを持ってリナがレンの席に戻る。"
-            },
+            }
+          ],
+          [
             {
               "panel": 6,
               "alt": "レンがリナを夕食へ誘う。"
-            },
+            }
+          ],
+          [
             {
               "panel": 7,
               "alt": "二人が向き合い、リナが誘いを受ける。"
@@ -4363,15 +4552,15 @@
           [
             {
               "panel": 8,
-              "alt": "鏡の前で夜渡りの衣装と手袋を取り出すレン。"
+              "alt": "夜の宿。黒い手袋を広げたレンが鏡に映る。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-10-manga-v2",
+          "version": "sg-10-manga-v3",
           "status": "pass",
-          "checkedAt": "2026-12-27T22:04:00+09:00",
+          "checkedAt": "2026-12-28T07:55:40+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -4382,11 +4571,11 @@
             7,
             8
           ],
-          "notes": "旧8コマを通読比較。1–4は同じバイト列を新パスに保全しR16の顔・服・光・小物を再検品。5–7はファリドを除き、同じ外の席・柄のあるカップ・左腕時計と二人の距離を維持。7の初候補は室内とカップの違いから不採用。同話の終幕は私室と鏡、夜渡りの装束を再制作。",
+          "notes": "配達員を含む五人から三人、二人、一人へ。三枚目の時計を修正。日中の青い絵付けから夜の青い窓へ。",
           "references": [
-            "原稿sg-10",
-            "R16・SG07–09の人物と輪郭",
-            "旧sg-10-manga-v1の全8コマ"
+            "sg-09-manga-v3/panel-08",
+            "sg-10-manga-v2 全8枚",
+            "sg-11-manga-v2/panel-01"
           ],
           "axes": {
             "linework": "pass",
@@ -4399,35 +4588,35 @@
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "配送仲間の記録と五人。"
+              "notes": "緑、赤のシャツで二人を描き分け、奥の舟と机の対角を交差。"
             },
             {
               "panel": 2,
-              "notes": "ファリドの砂色と口髭、レンとリナ。"
+              "notes": "二枚の紙と指の影。腕組みしたリナの左手に時計。"
             },
             {
               "panel": 3,
-              "notes": "実際の記録、同じテーブル。"
+              "notes": "紙を支える右手首の時計を削除し、左の手首は紙の陰。"
             },
             {
               "panel": 4,
-              "notes": "配送所へ連絡するファリド。"
+              "notes": "ファリドを右に離し、電話に背を向けない二人と距離を取る。"
             },
             {
               "panel": 5,
-              "notes": "リナがコーヒーを運ぶ、二人のみ。"
+              "notes": "青い二客を片方ずつ。座ったレンと立つリナの視線が重なる。"
             },
             {
               "panel": 6,
-              "notes": "誘う手の仕草、リナの左時計、同じ二つのカップ。"
+              "notes": "卓の円弧の上に開いた片手。リナの頬杖と時計の位置を固定。"
             },
             {
               "panel": 7,
-              "notes": "リナの笑顔とレンの視線、同場所。"
+              "notes": "前コマより近い二人の顎。左の時計、手首の曲がり、器の数を維持。"
             },
             {
               "panel": 8,
-              "notes": "暗い私室、鏡の中の顔、手袋と装い。"
+              "notes": "寝床、鏡、手袋の順で距離を取る。レンと鏡像の横顔の向きを比較。"
             }
           ]
         }
@@ -4563,6 +4752,179 @@
               "第15回までの13話の全コマ比較"
             ]
           }
+        },
+        {
+          "version": "sg-10-manga-v2",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T22:04:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "旧8コマを通読比較。1–4は同じバイト列を新パスに保全しR16の顔・服・光・小物を再検品。5–7はファリドを除き、同じ外の席・柄のあるカップ・左腕時計と二人の距離を維持。7の初候補は室内とカップの違いから不採用。同話の終幕は私室と鏡、夜渡りの装束を再制作。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-01.webp",
+              "sha256": "d62ec20bfd2bba572fb7c1a729d25037af06e3af21d2ec9c747ed960b00b18b8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-02.webp",
+              "sha256": "3ada1b924a0d19487044610dd22b92be95d240bf95e4920541af20d9eb19fba4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-03.webp",
+              "sha256": "9a05b6593a1303784025fa7ec91a11d5328cd40e48dcf7ad48aef1d882daa849",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-04.webp",
+              "sha256": "297ae3aa24a6b60eb4db534c7f174203a6c641fa41ad6b2f3508ee6bed30a08f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-05.webp",
+              "sha256": "b03399c7ba898f9851860941e27c37e6b2c164672dfcc0f8dac19d3aea29d152",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-06.webp",
+              "sha256": "3285e4ba7ccfd98f31e75fd46eb56bae33db4df59401eef322b5de8d5df0741a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-07.webp",
+              "sha256": "9bdaabcffca5d54124a6211746cf7efcff8b81ea8337ed3fa6fb82aceee34fe5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-10-manga-v2/panel-08.webp",
+              "sha256": "76d3d19ecbda06d7f73ff2bc143b7408ff56476f07ddba6d7a1cb37236d0d270",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "ファリドと配送仲間が報酬記録を見せ合う。"
+              },
+              {
+                "panel": 2,
+                "alt": "三人で名義と記録を確認する。"
+              },
+              {
+                "panel": 3,
+                "alt": "ファリドが紙の記録を説明する。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "ファリドが配送所に電話する。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "コーヒーを持ってリナがレンの席に戻る。"
+              },
+              {
+                "panel": 6,
+                "alt": "レンがリナを夕食へ誘う。"
+              },
+              {
+                "panel": 7,
+                "alt": "二人が向き合い、リナが誘いを受ける。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "鏡の前で夜渡りの衣装と手袋を取り出すレン。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-10-manga-v2",
+            "status": "pass",
+            "checkedAt": "2026-12-27T22:04:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "旧8コマを通読比較。1–4は同じバイト列を新パスに保全しR16の顔・服・光・小物を再検品。5–7はファリドを除き、同じ外の席・柄のあるカップ・左腕時計と二人の距離を維持。7の初候補は室内とカップの違いから不採用。同話の終幕は私室と鏡、夜渡りの装束を再制作。",
+            "references": [
+              "原稿sg-10",
+              "R16・SG07–09の人物と輪郭",
+              "旧sg-10-manga-v1の全8コマ"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "配送仲間の記録と五人。"
+              },
+              {
+                "panel": 2,
+                "notes": "ファリドの砂色と口髭、レンとリナ。"
+              },
+              {
+                "panel": 3,
+                "notes": "実際の記録、同じテーブル。"
+              },
+              {
+                "panel": 4,
+                "notes": "配送所へ連絡するファリド。"
+              },
+              {
+                "panel": 5,
+                "notes": "リナがコーヒーを運ぶ、二人のみ。"
+              },
+              {
+                "panel": 6,
+                "notes": "誘う手の仕草、リナの左時計、同じ二つのカップ。"
+              },
+              {
+                "panel": 7,
+                "notes": "リナの笑顔とレンの視線、同場所。"
+              },
+              {
+                "panel": 8,
+                "notes": "暗い私室、鏡の中の顔、手袋と装い。"
+              }
+            ]
+          },
+          "scriptSha256": "bfc0f24ed2206fe20698ed6b4d93f8d4c1f3daaf8970f98fc3e6ae0cbeaf9511"
         }
       ]
     },
@@ -10643,6 +11005,374 @@
             {
               "panel": 9,
               "notes": "黒いヘッドホンと指先の録音機を手前に、遠くに錆色の後ろ姿を残す。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "in-06": {
+      "scriptSha256": "78558acad2b26907f6298bebfe44f6390371f4b35ccb7551aef75a592f75b5f2",
+      "manga": {
+        "version": "in-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T07:55:40+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "ジョードプル三晩目。食卓の配置と姉妹の髪、眼鏡、家の青と灯火を既刊に照合。最後の車窓だけを朝の白へ。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/in-06-manga-v1/panel-01.webp",
+            "sha256": "f4fad4462f2878a30c9784b1b766fa95baae9bd4def719df7ae2e42ee213eb0d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/in-06-manga-v1/panel-02.webp",
+            "sha256": "2fe74cb97a85775196ba98cb5e459c62ac1177153a5edc34b60dc43bcab467ea",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/in-06-manga-v1/panel-03.webp",
+            "sha256": "f3262e58176015bf74dce69e88330f8b12bd49c7ee4d7193873a78fff7e0af48",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/in-06-manga-v1/panel-04.webp",
+            "sha256": "e4a2d4645445e27a149d3178a9caddb8a9d9ad8d25d55c79ed90b6611e709360",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/in-06-manga-v1/panel-05.webp",
+            "sha256": "7fa268ec86e1e4416ef7f02b640c4781d8047b1b05601eee79d2a078ba53ce7b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/in-06-manga-v1/panel-06.webp",
+            "sha256": "f5055751e71fc0562f8de27a8592771333e06662ad043c4101dac7c7d751d99a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/in-06-manga-v1/panel-07.webp",
+            "sha256": "a7f35f1f942a4d4f353dbf435872b9bf36fbdcebfa2ae53643486acd8d73e9a9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/in-06-manga-v1/panel-08.webp",
+            "sha256": "b5ebee24bfcbfdbaa32bcfe16c4cce46819e4606adb0cc630ea7a1e9c37fd3bc",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜の食卓を囲むナイナ、レン、ミーラ。卓の上だけが丸く照らされる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが金属のコップを両手で包み、奥で姉妹が話す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "台所の掛け布の端をつまむ姉と、その手元を見ている妹。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ナイナの持つ携帯にミーラが指を伸ばす。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ミーラが緑の旅行鞄を掲げ、ナイナが頬杖をついて見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "青い路地。石段に並んだ二人が二階の灯を見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "台所で抱き合う姉妹。金属の弁当箱と畳んだ布が手前にある。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "列車の窓越しに明るい大地。手帳を開くレンの前でナイナが弁当箱を抱えている。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "in-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T07:55:40+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "ジョードプル三晩目。食卓の配置と姉妹の髪、眼鏡、家の青と灯火を既刊に照合。最後の車窓だけを朝の白へ。",
+          "references": [
+            "in-04-manga-v1/panel-02",
+            "in-04-manga-v1/panel-08",
+            "in-05-manga-v1/panel-08"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "視線の三角に丸い皿を重ね、眼鏡の妹は画面左に据える。"
+            },
+            {
+              "panel": 2,
+              "notes": "カップの硬い反射と口元の黒。背後の姉妹の席を入れ替えない。"
+            },
+            {
+              "panel": 3,
+              "notes": "長い編み髪と掛け布の縁の指を横顔の右に抜いた。"
+            },
+            {
+              "panel": 4,
+              "notes": "携帯の影から姉の指先に移る。背後のラジオは従来の棚。"
+            },
+            {
+              "panel": 5,
+              "notes": "緑の鞄の弛んだ底と持ち手の張りを区別。姉の金色の袖を維持。"
+            },
+            {
+              "panel": 6,
+              "notes": "戸口から向かいの二階へ見上げる背中。砦まで通りを抜く。"
+            },
+            {
+              "panel": 7,
+              "notes": "重なる腕の付け根と下がる眼鏡。包む前の布と弁当箱を並置。"
+            },
+            {
+              "panel": 8,
+              "notes": "窓の横桟、手帳の白と二段の弁当。座面の傾きと両膝を照合。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "in-07": {
+      "scriptSha256": "22124dfc800f0f37ce36bbbdb28d0367936316f1b691890ae7704a2b3226bfef",
+      "manga": {
+        "version": "in-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T07:55:41+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "青空から斜光の中庭へ。見開きの往復で左腰の襞、右手のケース、逆光のボブを四面設定と照合。冒頭の時間帯と紙の切り口を再制作。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/in-07-manga-v1/panel-01.webp",
+            "sha256": "5cfac8d0bd39f051eea54293e76633d0b08ced3c29958cea9d232c12956093a0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/in-07-manga-v1/panel-02.webp",
+            "sha256": "9a411022e9c566295c558d27bc446f6dea6430f0062d459baf4fced5c04e9904",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/in-07-manga-v1/panel-03.webp",
+            "sha256": "103e1722c381906fe1f935e34feaa12a6bc357006c84ab6bb48d6d97e4a62bcf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/in-07-manga-v1/panel-04.webp",
+            "sha256": "e1e8ab09ac7ec5059bceff1fc62ac97999170e07c6882a4b959ca9a22f5cd94b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/in-07-manga-v1/panel-05.webp",
+            "sha256": "f3905ec04729d9e0f0594b346a619edcd0e1346a263e83d748e0b604a6d598fb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/in-07-manga-v1/panel-06.webp",
+            "sha256": "1d9f19e40243f3183af5bb1ed54e046aad08c76e3b7980f9c1484df633142a13",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/in-07-manga-v1/panel-07.webp",
+            "sha256": "11e015e707649e390e28a0a4c54d6498e3d34bf4a63e26f14c29210bab7b63f4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/in-07-manga-v1/panel-08.webp",
+            "sha256": "6ac00f7d8b466e1d0e9bd88944d15b91109ff5f8d2f3de27288e1862d348d8fd",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "屋上の欄干に並ぶレンとナイナ。青い空の下に金色の砦が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "マルワーンが二枚の細い木片を両手に分けて掲げる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンの手から木片が膝へ落ち、隣でナイナが笑っている。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "石の門から現れたスイッチ。右手に白線の赤いケース、左腰に黄土色の裏を見せる藍の襞。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "スイッチの肩越しに、眼鏡の奥から相手を見上げるナイナ。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "マルワーンが卓の紙に指を置き、スイッチに向き直る。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "控えの右端の小さなＶ字を黒い袖の指が示す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンの視線の先を、赤いケースを右手に提げたスイッチが門へ歩き去る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "in-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T07:55:41+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "青空から斜光の中庭へ。見開きの往復で左腰の襞、右手のケース、逆光のボブを四面設定と照合。冒頭の時間帯と紙の切り口を再制作。",
+          "references": [
+            "in-06-manga-v1/panel-08",
+            "in-07-costume-study-v2/model.webp",
+            "kh-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "太陽が沈む前の青を残す。二人の後ろ姿から砦まで遠近を三層に。"
+            },
+            {
+              "panel": 2,
+              "notes": "髭と緑の衿。木片の薄い縁と親指を見分けられる。"
+            },
+            {
+              "panel": 3,
+              "notes": "握った一枚と掌を抜ける一枚。ナイナの眼鏡と笑いの傾き。"
+            },
+            {
+              "panel": 4,
+              "notes": "右胸の留め具一つ、右手の赤い硬質ケース一筋、左腰の襞と靴の着地を照合。"
+            },
+            {
+              "panel": 5,
+              "notes": "暗い右手前のボブからナイナの眼鏡の光へ。二人の立ち位置を保つ。"
+            },
+            {
+              "panel": 6,
+              "notes": "欠席者の行を指す手とマルワーンの視線を直交させる。"
+            },
+            {
+              "panel": 7,
+              "notes": "切り口を爪幅未満に縮小。指の腹と紙の端が離れ、外側の木がのぞく。"
+            },
+            {
+              "panel": 8,
+              "notes": "背面でも左の山と黄土裏、右のケースは正面と逆の画面側。影の長さで歩幅を出す。"
             }
           ]
         }

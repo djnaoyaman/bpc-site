@@ -156,59 +156,65 @@
 >ナイナ|Listen to the test we just did. All the way through.|今の試し録り、最後まで聴いて。
 録音機をしまう前に、もう一度ヘッドホンをかけ、頭から再生した。時計の音。ねじの転がる音。すぐそばでナイナが小さく「よかった」と言っていた。左の耳が戻らなければ、聞き逃していた声だ。店を出る彼女に追いつくまで、もう一度だけ、そこを聴いた。
 @in-06|姉の席を残す|in06
-ミーラの家で夕食を囲む。熱いロティをちぎり、豆の料理を食べる。ナイナが演奏会に誘うとミーラは首を振る。しばらく家を離れられない自分の事情がある。
->ナイナ|Are you sure you can't come? It would mean a lot to me.|本当に来られない？ 来てくれたらすごくうれしいんだけど。
->ミーラ|I'd love to, but not this time.|行きたいけどね、今回は無理なの。
-ナイナは一瞬だけ黙る。姉がいつも家族の予定を優先してきたことを知っている。レンは「なら自分が代わりに」と言いかけて、やめた。家族の事情など、初めて会った自分が簡単に解けるものではない。
->ナイナ|I'll tell you about it when I get back.|戻ったらどんなだったか話すよ。
->ミーラ|I want to hear the funny parts, not just how well it went.|うまくいった話だけじゃなく、面白かった話も聞きたいわ。
-ミーラは壁に掛かった古い布のほつれをつまみ、妹が機材のひもを直す時と同じ手つきで糸を結んだ。昔から二人は同じ家の物を使っていたが、大人になってからは別々のことが好きになった。ナイナが家族に聴かせたい音を録る理由には、帰って話したい人がいることも含まれていた。
->ナイナ|Do you remember when we tried to record the rain on that old machine?|前の機械で雨の音を録ろうとしたの、覚えてる？
->ミーラ|Of course. You recorded me shouting at you instead.|もちろん。私があなたに怒鳴る声が録れたんじゃない。
->レン|Now that's a recording I'd like to hear.|それは聴いてみたいな。
-出発の支度中、ミーラは二人に干した布と弁当を渡す。レンはナイナの姉ではなく、ミーラという人に、また会いたくなった。
->レン|Could we have dinner together again when I'm back here?|またここへ来たら、一緒に夕飯を食べてもいいですか？
->ミーラ|Of course. Bring your appetite.|もちろん。お腹を空かせて来てね。
-食後、ナイナは祖父の古い録音を姉に聴かせる。ミーラは途中で止め、祖父の声のあとに混じった子どもの笑い声は自分だと言う。レンは録音に含まれる人が、いま目の前でロティを皿に重ねていることに驚く。姉の不参加は演奏会への無関心ではなかった。ミーラは翌週に友人と出かける予定を楽しみにしている。ナイナが姉のために帰りの日を早めようとすると、ミーラはかえってそれを止めた。
->ミーラ|Don't cut your trip short for me. I have plans of my own.|私のために旅を切り上げないで。私にも予定があるのよ。
->ナイナ|Then you'll have to tell me about your trip, too.|じゃあ、お姉ちゃんの旅の話も聞かせてね。
->ミーラ|Play that bit again. I think that's me in the background.|そこをもう一度聴かせて。後ろにいるのはたぶん私よ。
->ナイナ|I'll send you a recording when everyone agrees to share it.|みんなが公開していいと言ったら、今度の録音も送るね。
-夕方、家の外でナイナが一人になったので、レンは隣に腰を下ろした。姉の席を空けておくことを約束したのに、寂しそうな顔をしている。レンはカンボジアでチェンダが去った朝のことを少し話した。ナイナは言葉を途中で遮らず、聞き終わってからミーラの家の窓を見上げた。
->ナイナ|You can't take everyone with you, can you?|みんなを連れて行くことはできないんだね。
->レン|No. But I can tell them where I've been.|うん。でもどんなところへ行ったかは話せるよ。
-姉妹は台所で一度だけぎゅっと抱き合った。レンは旅程に空白の日を一日残す。翌朝、二人はジャイサルメールへ向かう列車に乗った。
->ナイナ|Thanks for not trying to change her mind.|姉を説得しようとしなかったこと、ありがとう。
->レン|I hope she's there the next time we visit.|次に来たときも会えたらいいね。
+ジョードプルで三度目の晩飯に、ナイナはロティを半分に裂いたきり、どっちも食べなかった。朝の電話のあと、出演順はみんなが揃うまで決めない、と折り返した。貸し手とは明日、向こうで会う。もう一つ、返事を待っている。
+>ナイナ|I've saved you a seat in the front row.|一番前に、お姉ちゃんの席、取ってあるよ。
+>ミーラ|I know. I still can't go.|うん。でも、やっぱり行けない。
+ミーラは明日から三日、家で縫い直しの品を引き渡す。届けて回りましょうか。レンの唇はそこまで動きかけた。ステンレスのコップの底に自分の鼻が丸く映っている。誰に何を届けるのか、一人も知らない。
+>ミーラ|They'll want to try things on. I may have to let a seam out.|みんな、ここで着てみるの。縫い代を少し出すかもしれないし。
+>レン|Oh. I was about to offer to make the deliveries.|ああ。僕、配って回ろうかって言いかけました。
+>ミーラ|How are you with a needle?|針のほうは、腕はどう？
+皿を下げに立ったミーラが、台所の掛け布から垂れた糸に小さな結び目を作った。指に巻いて、親指の腹でちょっとこする。ナイナが機材の袋の口をくくる時の、あの手だ。妹がいきなり吹き出した。
+>ナイナ|Remember the time I tried to record the rain?|私が雨の音を録ろうとしたの、覚えてる？
+>ミーラ|All you got was me yelling, “Bring the washing in!”|録れたの、私の「洗濯物入れて！」だけでしょ。
+>レン|Did you get the washing in?|で、洗濯物は入れたの？
+食卓へ戻っても二人の言い分は食い違った。ナイナが携帯で祖父の古い録音を探し出す。雨の話を決着させるはずが、歌の切れ目で、ミーラの手が宙に止まった。子どもが鼻で笑う、ほんの一瞬。
+>ミーラ|Go back a little. That's me!|ちょっと戻して。これ、私だ！
+>ナイナ|I always thought it was me.|ずっと私だと思ってた。
+>ミーラ|You were asleep on my lap. My foot went numb.|あんたは私の膝で寝てた。足がしびれちゃってさ。
+帰りを一日早めようかと妹が言うと、姉は立って棚から緑の旅行鞄を下ろした。来週、友達と出かけるのだ。底にまだ値札の糸がついていた。レンは初めて、ミーラがこの家を出る朝のことを考えた。
+>ミーラ|Don't cut your trip short for me. I've got plans of my own.|私のために旅を切り上げないで。私にも予定があるのよ。
+>ナイナ|When were you going to tell me?|いつ教えてくれるつもりだったのよ。
+>ミーラ|When you finally asked about the bag.|あんたがやっと鞄に気づいたらね。
+通りに腰を下ろすと、二階の窓に灯が入った。ナイナはどうしても姉に最初の一音を聴かせたかったのだと言った。レンはチェンダの発った朝の話をした。行く方にも、残る方にもなった。どっちも、あまり上手にはできない。
+>ナイナ|What do I do with her seat?|お姉ちゃんの席、どうしよう。
+>レン|I think she'd want a good story about whoever sat there.|そこに座った人の面白い話を、聞きたがるんじゃないかな。
+夜のうちに弁当を二つ、乾いた布に包む。台所で抱き合ったまま、姉妹はまだ、あの日どっちが物干しへ走ったかで揉めていた。レンは入口から首を伸ばして、姉と次の約束を交わした。
+>レン|Can I come back for dinner and hear about your trip?|旅の話を聞きに、また夕飯に来てもいいですか。
+>ミーラ|Bring an appetite. And a better story than the one about the rain.|お腹を空かせてね。雨の話より面白いのも一つ持ってきて。
+翌朝、ジャイサルメールへ向かう列車で、手帳を開いた。帰りにジョードプルで降りるとしたら、と指で日を繰る。昨日まで、空いた日があれば知らない町の名をぎっしり書き入れた。今日は一日、白いままにしておいた。
+>ナイナ|Thanks for not trying to talk her into it.|姉を説得しようとしないでくれて、ありがとう。
+>レン|I nearly did. Then she asked me if I could sew.|危なかったよ。縫い物はできるかって聞かれて助かった。
 @in-07|金の壁の向こう|in03
-乾いた町の向こうで、砦の黄砂岩が夕日を受けて金色になる。宿に荷を置き、ナイナの仲間の演奏家マルワーンに会う。彼の楽器の音が路地まで届いていた。
->マルワーン|You're the one who came all the way from Japan?|君がはるばる日本から来た人？
->レン|Yes. I came for the music, but I stayed for the people.|ええ。音楽を聴きに来たんですが、人が好きで長居してるんです。
-マルワーンは手の内に収まる木の打楽器を二つ持たせてくれた。木片が重なって生まれる高い音と低い音が、角度ひとつで変わる。西ラージャスターンにはこうした楽器を用いる音楽の系譜があると、ナイナは話した。レンは演奏家の出自を勝手に決めず、その人自身が大切にしている曲を聞いた。
->レン|What's the name of this instrument?|この楽器は何ていうんですか？
->マルワーン|Khartal. Listen to the different sounds the wood makes.|カルタールだよ。木が出すいろんな音を聴いてごらん。
->レン|It sounds much fuller than I expected.|思っていたよりずっと豊かな音だ。
-中庭に、白い縦線の入った赤いケースが置かれる。黒いボブのスイッチは濃い藍の短い上着を着ている。左脇に大きく畳んだ布、右胸に真鍮の留め具が一つ。ケースに手を添え、貸し出しの条件を出す。機材を確保するには、彼女の選んだ演奏者が最初に出演し、それ以外は時間が余ったときだけだという。
->スイッチ|I can give you everything you need. But I choose the opening act.|必要な機材は全部用意できる。でも最初の出演者は私が決める。
->ナイナ|We planned this together. I can't promise that on my own.|みんなで企画してきたの。私一人では約束できない。
-マルワーンは同席していない仲間の名前を挙げる。レンは赤いケースを見て、確かにこれがあれば演奏会は楽になると思う。しかし最初に音を鳴らすのは、機械ではない。
->レン|What happens to the musicians who aren't on your list?|そのリストにない演奏者はどうなるんです？
->スイッチ|They can wait. A show needs a schedule.|待っていてもらうわ。公演には進行表が必要なのよ。
-スイッチの左脇で上着の折り目が開く。マルワーンが出演料の内訳を指さすと、彼女は折り畳んだ進行表をもう一度広げた。出演者ごとの額は空欄なのに、赤いケースを借りる額だけは書かれている。レンはそこを正そうとするマルワーンの手を見て、彼が自分の仕事の主役でもあることを思い出した。
->マルワーン|Before we talk about the running order, can we see what each musician will be paid?|出演順の前に、演奏者それぞれにいくら払われるのか見せてもらえる？
->スイッチ|I can’t settle those figures until the order is fixed.|順番が決まるまで、その金額は決められないわ。
->ナイナ|Then we'll need time to decide.|それなら、決める時間が必要ね。
-スイッチが渡した条件表の右端に、あのV字の切り欠きがあった。リライトの紙と同じ輪郭だ。左腰に張り出した濃藍の布が彼女の立ち上がる動きで一瞬大きな扇形を作り、黄土の裏地が赤いケースを照らすように見えた。レンは手帳を開こうとして、ナイナの目の前で推測を広めるのはやめた。紙を渡された本人に確認を求める。
->夜渡り|Where did this form come from?|この書式はどこから来たんです？
->スイッチ|My suppliers use it. You've seen one before, haven't you?|私の取引先が使うの。前にも見たことがあるんでしょう？
->夜渡り|Perhaps. I'd rather know than assume.|たぶんね。決めつけるよりちゃんと知りたいんだ。
-スイッチは紙を置いて帰る。夕方の茶屋でナイナは悔しそうに目を伏せた。レンは旅行者としてできることを尋ねる。
->レン|Can I help you find somewhere else to play?|ほかに演奏できる場所を探すのを手伝ってもいい？
->ナイナ|Let's start by talking to the musicians. It's their festival too.|まず演奏する人たちに聞こう。みんなの演奏会だから。
-ナイナは紙の余白に「出演料」「座席数」「返却時刻」と書き、マルワーンに読んでもらう。彼は都合のいい答えが返ってくるまで署名しないと言った。
->マルワーン|If we say no, can we get our deposit back?|断ったら、預けたお金は戻るのか？
->ナイナ|That's the first thing I'll ask her tomorrow.|明日、まずそれを聞くつもり。
-レンの手帳には、砦の絵よりも、人の名前のほうが増えていった。
+宿の屋上から、ジャイサルメールの砦が見えた。洗ったばかりの髪を手拭いでこすっていたら、青い空の下で黄砂岩の壁があんまり金色に光るので、手を止めた。髪の先から肘まで水が伝った。路地で、かちっ、かちっ、と木の触れる音がする。
+>レン|Can we stay till the light goes?|日が落ちきるまで、ここにいていい？
+>ナイナ|Hear that? He's already started without us.|聞こえる？　もう私たち抜きで始めてるよ。
+階段を二段ずつ下りた。隣の中庭でマルワーンが両手に一枚ずつ木片を持って、縁のささくれを調べていた。てっきり曲だと思って聴いていたのは、彼が合わせてみた木の音だった。口髭の下に白い歯がのぞいた。
+>マルワーン|You came all the way from Japan to watch me check for splinters?|はるばる日本から、ささくれの点検を見に来たのかい？
+>レン|I thought that was the opening number.|一曲目かと思いましたよ。
+>マルワーン|Wait till you hear the rest of it, then.|じゃ、続きも聴いていきなよ。
+カルタール。二枚を片手に収めてもらうと、汗をかいた方の一枚が膝に落ちた。ナイナが笑った拍子にもう一枚も落ちた。木と木を打ち合わせるたび、マルワーンの掌の中で、小さな部屋の戸が開いたり閉まったりする。
+>レン|How do you get that low note out of these?|これでどうやってあんな低い音を出すんですか。
+>マルワーン|Leave a little room in your palm. There you go.|手のひらにちょっと隙間を作って。そう、それ。
+>ナイナ|Keep that up and we'll have to pay you.|その調子だと、レンにも出演料を払わなきゃね。
+乾いた靴音が一つ重なった。門からスイッチが入ってきた。黒いボブの下で濃い藍の襟が立ち、右胸の真鍮の留め具が一度光った。左腰から離れた大きな襞が、石段を下りるたびに黄土の裏を見せる。右手に白い縦線が一本入った赤いケース。
+>スイッチ|I can have the speakers here in an hour.|一時間あればスピーカーをここに届けられるわ。
+>ナイナ|We’ve already paid for them. What's changed?|もう代金は払ったよね。何が変わったの？
+ケースを卓に置く音で、向こうの椅子を引く音がやんだ。夜明けの最初の曲だけ、客を連れてくる歌い手に替える。あとは時間が余れば、とスイッチは言った。ナイナは笑わなかった。昨日、電話で十分もらったときより静かな声だった。
+>スイッチ|My singer opens. People will come for her.|最初はうちの歌手よ。あの人目当てで客が来る。
+>ナイナ|And if her set runs over, who gets cut?|その人の出番が延びたら、誰の番がなくなるの？
+>スイッチ|I've played to an empty courtyard. Once was enough.|私も客が一人もいない中庭で演奏したわ。一度で十分よ。
+マルワーンが紙を広げた。機材の欄には仲間が立て替えた額が入っていた。奏者の取り分の欄は端から端まで白い。彼は自分の名を飛ばして、朝の仕事を一つ断って来るという、まだここにいない人の行を指した。
+>マルワーン|What do I tell him he's getting paid?|いくらもらえるって、彼に伝えればいい？
+>スイッチ|That depends on how long he plays.|何分演奏するかによるわ。
+>マルワーン|And you can't promise him a single minute.|その一分だって約束できないんだね。
+ナイナに渡された控えの右端に、Ｖ字の切り欠きがあった。バッタンバンでリライトが出した紙。レンは隣のナイナに目で断ってから、指を寄せた。夜渡りの目で見れば、紙の向こうにいくつもの町が透ける。今、口にできるのは一つだけだった。
+>夜渡り|Where did you get these forms?|この用紙、どこから仕入れたんです？
+>スイッチ|They come with the equipment. Why? Have you seen them before?|機材に付いてくるの。どうして？　前にも見たことがある？
+>夜渡り|I've seen that cut. I don't know who made it.|その切り口には見覚えがある。誰が切ったかは知らない。
+今夜の試し弾きに拡声機は要らない。機材代を返してもらえるのか、返事がほしい。ナイナは二つに分けて伝えた。スイッチが背を向けると、左腰の布の山がほどけ、また畳まれた。レンは赤いケースを目で追った。背後で一枚、木が鳴った。
+>ナイナ|We'll try it without the speakers. Can we get our money back?|スピーカーなしで試すよ。お金は返してもらえる？
+>スイッチ|I'll have to get back to you on that.|それはあとで返事をするわ。
+>マルワーン|Ren, how far away can you stand and still hear this?|レン、これ、どこまで離れても聞こえるか試してくれる？
 @in-08|星の下のリハーサル|in07
 夕方、砂漠の縁の空き地に演奏家が集まる。マルワーンが木の打楽器を鳴らすと、別の人が弦を弾く。借りるはずの拡声機は届いていない。スイッチが決めるという出演順を、誰も承諾していなかった。
 >演奏家|If we turn down her offer, will anyone hear us?|彼女の申し出を断ったら、誰かに聴いてもらえるのかな？

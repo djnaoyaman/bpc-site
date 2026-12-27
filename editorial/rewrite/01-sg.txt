@@ -186,32 +186,64 @@
 >リナ|If you're going to walk backwards, at least let me steer.|後ろ向きに歩くなら、せめて私に道案内させて。
 >レン|Anywhere you like, as long as there's dinner.|晩ごはんが食べられるなら、どこへでも。
 @sg-09|なくしたのは、携帯だけ
-ファリドが待ち合わせに来ない。レンは携帯をなくしたことにも気づく。昨日の飲み物の店まで戻るが、端末は見つからない。
+リナが左手首の時計を見た。待ち合わせから十五分。店先の丸い卓を、カップを持ち上げてもう一度見た。次にパーカの両ポケットを裏返した。ファリドのことなら、さっきまで心配していたのに。
+>レン|Could you check under your chair for me?|椅子の下、ちょっと見てくれる？
+>リナ|What are we looking for this time?|今度は何を探すの？
+>レン|My phone. I was going to call Farid.|携帯。ファリドに電話しようと思って。
+昨日、飲み物を買った店まで引き返した。ここで払ったとき、確かにあった。勘定台の向こうの人が、空き缶の中を一つずつ見せてくれた。髪留め、部屋の鍵、片方だけの小さな銀の靴。あれは赤ん坊が履くんだろうか。両親も今ごろ道を引き返しているのだろうか。
 >レン|Has anyone handed in a phone today?|今日、携帯の落とし物は届いてませんか？
->店員|What does it look like?|どんな携帯ですか？
-リナが自分の携帯からレンの番号にかける。鳴ったのは宿の共用室。昨日のカード仲間が受付に届けてくれていた。
->レン|I can't believe I left it there.|あそこに置いてきたなんて信じられない。
->リナ|At least you know where to come back to.|戻る場所が分かっていてよかったじゃない。
-安心した直後、ファリドから連絡が入る。仲間が配送の取引について相談したいという。レンは予定していた翌朝のバスの予約を確認し、取り消し可能な条件を調べて移動を遅らせた。
->リナ|Are you sure you want to miss your bus?|本当にバスを一本逃してもいいの？
->レン|There'll be another bus. Let's find him first.|次のバスも探せるよ。まず彼の話を聞こう。
-宿の受付で、携帯を届けてくれたカード仲間に礼を言う。旅先で物をなくしたとき、自分だけで解決しなくてよいのがうれしかった。レンはファリドとの待ち合わせも相手の場所が分かってから出かける。
->レン|Could you tell us where you are? We'll meet you somewhere safe.|今いる場所を教えてくれる？安全な場所で会おう。
->ファリド|I'll be at the café near the guesthouse.|宿の近くのカフェにいるよ。
-リナはレンの背中を叩く。昨日まで知らなかった街に、頼れる顔がいくつもある。明日の移動を遅らせることと、旅を諦めることは違う。
+>店員|No, sorry. Where did you last use it?|今日は届いてないなあ。最後に使ったのはどこ？
+>レン|Here, I think. Wait. I charged it last night.|ここだと思うんですけど。待てよ。夜、充電したんだ。
+宿へ駆け戻った。共用室のソファと壁の隙間から白いコードを引っ張ると、先っぽが軽く跳ねた。リナが番号を押す。呼び出し音がするたび、二人で床に耳を近づけた。二度目に鳴ったところで、廊下の先からアミルの声がした。
+>リナ|Hang on. I can hear it through the wall.|ちょっと待って。壁の向こうで鳴ってる。
+>アミル|Are you two going to answer this or shall I?|君たち二人のどっちかが出る？　僕が出ようか？
+受付には昨夜のトランプ仲間がいた。今朝、チェックアウトの前にソファを動かして探してくれたそうだ。よく僕のだと分かったねと言うと、彼は自分の足をちょっと上げて、靴の先でコードをまたぐ真似をした。
+>ベン|You tripped over that cord three times last night.|昨日の晩、君、そのコードに三回もつまずいたろ。
+>レン|And here I was hoping you'd remember me for my card tricks.|手品のうまい奴って覚えてほしかったなあ。
+ファリドから三件。集合場所を一本隣の通りに変えたい。仲間が二人とも来られる。返事がないけど、大丈夫か。画面の上から、明朝のバスの予約通知が下りてきた。取り消し料がかからないのはあと九分。地図を広げておいて、レンはちらとも見なかった。
+>リナ|What time's the next bus after that one?|その次のバスは何時に出るの？
+>レン|I haven't checked. I want to have breakfast with you tomorrow.|調べてない。明日の朝、君と朝ごはんが食べたいんだ。
+>リナ|Well, you could've asked me sooner.|なんだ、それならもっと早く誘ってよ。
+取り消しのメールが来るころ、トランプ仲間が荷物を背負っていた。握手をして、手を離して、それから名前を聞いた。昨夜は二時間も向かい合っていたのに。彼のバスにはまだ間に合う。レンはドアを押さえた。
+>レン|Thanks for moving that sofa, Ben.|ベン、ソファを動かしてくれてありがとう。
+>ベン|You owe me a rematch.|次はもう一勝負、付き合えよ。
+外へ出たとたん、携帯が鳴った。こっちからかけるつもりだった電話だ。通りの向こうでバスが発車する。窓際で誰かが手を振っていた。レンも片手を上げた。向こうが誰だか分からなくても、上げてよかった。
+>ファリド|I've been trying to reach you all morning.|朝からずっと電話してたんだよ。
+>レン|Sorry, Farid. Are you still at the café on the next street?|ごめん、ファリド。まだ隣の通りのカフェにいる？
+>ファリド|Yeah. Look for the boats on the wall.|いるよ。壁に舟の絵がある店だよ。
+日向に出たところで、背中をとんと叩かれた。コードは？　声が出なかった。振り返ると、肩から手を離したリナがポケットを探った。輪にした白い線が出てきて、目の前でぶらぶら揺れた。何か返そうと口を開くより先に、彼女の肩が震え始めた。
+>リナ|I've got it. You're buying breakfast.|持ってきたよ。朝ごはん、おごってね。
+>レン|How about I throw in lunch as well?|お昼もつけようか？
 @sg-10|もう一杯の約束
-ファリドたちは宿の近くに集まる。配送報酬の記録が書き換わり、自分の名前が消えたという仲間がいる。ファリドの紙を見たリナは、日付と仕事の内容を本人に確かめる。店のテーブルに全員の記録を広げる時も、関係のない個人情報は見せない。
->ファリド|He's expecting us at the loading bay tonight.|今夜、積み込み場で僕たちを待っているんだ。
->レン|Let's not go in alone. We should ask the staff for help.|一人で行くのはやめよう。職員に相談しないか。
-ファリドは配送所の職員に連絡し、仲間の安全を保ちながら話し合える場所を確認する。スプールが同意しない時にも、自分たちだけで取り返しに行かないと決めた。
->ファリド|What if he says the money was never ours?|もし、最初から僕たちのお金じゃないって言ったら？
->リナ|Then let the people who can deal with the records look at them.|その時は、記録を扱える人たちに見てもらおう。
-相談が終わった後、リナがコーヒーを手に席へ戻る。レンは皆の話が片づいたら二人で会いたいと伝える。
->レン|When this is over, I'd like to take you out for dinner.|これが終わったら、君を夕食に誘いたい。
->リナ|Just the two of us?|二人だけで？
->レン|If you'd like that.|君もよければ。
->リナ|I'd like that very much.|ぜひ行きたいな。
-夜、宿の鏡の前でレンは夜渡りの装いを取り出す。旅に来てまでこんなことをすると思わなかった。だが今夜は守りたい人の顔がある。
+舟の絵の下で、緑のシャツと赤いシャツが、交互に身を乗り出しては話した。聞きながらファリドがパンを三つに切って配る。むっとして赤い方がいちばん大きいのを彼の皿に押し返した。昨夜から三人でこれをやっているらしい。
+>ファリド|He won't let me give him my share.|僕の分をこいつが受け取ってくれないんだ。
+>配達員|It's my pay I want, Farid. Eat your toast.|僕が欲しいのは働いた分だよ、ファリド。パンは自分で食えよ。
+仲間が次の配達に出たあと、卓の上に残ったのはファリドの控えと、二人が日付と件数だけ書き出した紙だった。同じ角にある店へ、同じ晩に二度。鉛筆を持つ前に、リナは二枚を並べ直した。
+>リナ|Could these be two copies of the same order?|これ、同じ注文の控えが二枚あるってことはない？
+>ファリド|I went back for the cake. They'd forgotten the candles, too.|ケーキを取りに戻ったんだ。ろうそくも入れ忘れててさ。
+>レン|So who took the candles?|じゃあ、ろうそくを運んだのは？
+卓の端のカメラは、レンズをレンたちの方へ向けて電源を切ってある。リナは両手で紙を持ち、ファリドが示した行を読んだ。そのろうそくを届けた赤いシャツが、配達を一件もしていないことになっていた。三人分を合わせると数だけは合う。
+>ファリド|See that name at the top? That's mine.|上の名前、見える？　僕のだよ。
+>リナ|Did you know Spool was putting everything under your name?|スプールが全部あなたの名前でつけてたこと、知ってた？
+>ファリド|Not until I asked for a copy. Now they think I kept the money.|控えをもらって初めて知った。僕が金をくすねたと思われてる。
+朝、二人が着く前に、葡萄色のコートのスプールがここへ来た。今夜、積み込み場で三人まとめて払うと言いに。ファリドは電話を持って店の入口へ移り、一度喉を鳴らした。自分の名前を名乗るところが、いちばん大きな声だった。
+>ファリド|Could someone from the office sit in on our meeting tonight?|今夜の話し合いに事務所の方も立ち会っていただけますか。
+>ファリド|Yes, all three of us. I'll tell the others where to meet.|はい、三人ともです。集合場所は僕から二人に伝えます。
+二人に連絡がつくまで、レンたちも店に残った。席を外したリナが、通りに面した小さな卓にコーヒーを二つ運んできた。もう一杯ずつ頼んだ覚えはない。青い花模様のカップの下に、四つ折りの伝票が一枚挟まっていた。
+>リナ|These are from the guy in the red shirt.|赤いシャツの彼からだって。
+>レン|I didn't even get his name.|僕、名前も聞かなかったな。
+>リナ|You can ask him tonight.|今夜、聞けばいいよ。
+熱いのを一口すすった。朝ごはんの約束なら、あんなにすらすら出てきた。今度は口の中で三度も主語が変わる。みんなで、僕たちで、僕が。リナがカップを置いて、片手で頬を支えた。
+>レン|When this is over, I'd like to take you out for dinner.|これが一段落したら、君を夕飯に誘いたいんだ。
+>リナ|Just the two of us?|二人っきりで？
+>レン|That's the part I keep having trouble saying.|そこがさっきからうまく言えなくて。
+向かいのリナも耳が赤い。初めて会ったとき、何でも気楽に言える人だと思った。頬杖をつく手の向こうで、彼女は一度、下唇を噛んだ。ふと目を落とすと、離れて置いたカップの青い花と青い花が、ちょうど向かい合っていた。
+>リナ|I'd love to. And when I get to Tokyo, dinner's on me.|行きたい。で、東京に行ったら、夕飯は私がおごる。
+>レン|Any idea when that'll be?|いつごろになりそう？
+>リナ|Let me get through this one first.|まず、こっちの夕飯を無事に済ませてからね。
+夜。宿の鏡に、ベッドの下段で黒い手袋を伸ばす自分が映った。赤いシャツの男の名前を、今夜も聞きそびれそうな気がする。レンは手袋を一度脱いだ。待ち合わせの場所と、帰りに全員で落ち合う場所をサムにもう一度聞いておく。
+>レン|Sam, where do we meet if we get separated?|サム、はぐれたらどこで落ち合うんだっけ？
+>サム|Back at the office. I'll wait there till everyone's out.|事務所に戻ってくれ。全員出てくるまで、そこで待つよ。
 @sg-11|夜渡り、港の灯を守る
 配送所で職員を交え話をすることになった。スプールは朝のカフェの時と同じ葡萄色のコートを着て、琥珀色の駒を手のひらに収めた。自分が全部取り仕切る方が配送は早く進むと主張する。ファリドは仲間の報酬を自分の名前と一緒に残すよう求めた。
 >スプール|One name is all we need to keep things moving.|仕事を進めるのに名前は一つあれば十分でしょう。

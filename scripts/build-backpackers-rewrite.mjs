@@ -75,6 +75,22 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
 }
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
+const sceneOwners=new Map();
+for(const e of targets){
+ const row=rows.get(e.id);
+ if(!row)throw Error('Missing '+e.id);
+ if(e.number>=291){
+  const pairs=row.scenes.reduce((n,s)=>n+s.lines.length,0);
+  const narration=row.scenes.reduce((n,s)=>n+s.text.length,0);
+  if(row.status!=='script'||row.scenes.length<8||pairs<15||narration<700){
+   throw Error('R35 coverage '+e.id+' ('+row.scenes.length+' scenes, '+pairs+' pairs, '+narration+' narration characters)');
+  }
+ }
+ for(const {text} of row.scenes){
+  if(sceneOwners.has(text))throw Error('Duplicate scene narration '+sceneOwners.get(text)+' / '+e.id);
+  sceneOwners.set(text,e.id);
+ }
+}
 const reviewedDescriptions=new Map();
 const reviewedNotes=new Map();
 const reviewKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');

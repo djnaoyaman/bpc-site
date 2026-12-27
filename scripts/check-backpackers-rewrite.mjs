@@ -307,22 +307,38 @@ for(const [id,markers] of [
 ])assert.ok(markers.every(k=>get(id).includes(k)),'R28 scene/continuity '+id);
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 
-// R29. Trace the last seven arcs to the first breakfast and the key left behind.
+// R35. Trace the last seven arcs to the first breakfast and the key left behind.
 const homecoming = data.episodes.filter(e=>['au','tw','uz','neva','oman','fr','es'].includes(e.countryId));
 assert.equal(homecoming.length,42);
 assert.deepEqual(homecoming.map(e=>e.number),Array.from({length:42},(_,i)=>291+i));
 const normalizedLine=s=>s.normalize('NFKC').toLowerCase().replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim();
 const counts=new Map();
+// Ren's answer at the end echoes the first breakfast. Only these two occurrences are intentional.
+const breakfastEcho=normalizedLine("I haven't decided yet. That's the best part.");
+const echoEpisodes=[];
 for(const e of scripts)for(const {en} of e.scenes.flatMap(s=>s.lines)){
  const key=normalizedLine(en);counts.set(key,(counts.get(key)||0)+1);
+ if(key===breakfastEcho)echoEpisodes.push(e.id);
 }
-for(const e of homecoming){
+assert.deepEqual(echoEpisodes.sort(),['es-01','sg-01'],'R35 breakfast echo');
+const earlyRevisions=['sg-09','sg-10','in-06','in-07'].map(id=>scripts.find(e=>e.id===id));
+for(const e of earlyRevisions){
+ assert.equal(e.scenes.length,8,e.id);
+ assert.equal(e.media.manga,true,e.id);
+ assert.deepEqual(e.art.scenes.map(scene=>scene.map(p=>p.panel)),Array.from({length:8},(_,i)=>[i+1]),'Panel order '+e.id);
+}
+for(const e of [...homecoming,...earlyRevisions]){
  const dialogue=e.scenes.flatMap(s=>s.lines);
- assert.ok(e.scenes.length>=7&&dialogue.length>=13&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R29 coverage '+e.id);
- assert.ok(continuity.includes('|'+e.id+'|'),'Missing R29 note '+e.id);
- for(const l of dialogue)assert.equal(counts.get(normalizedLine(l.en)),1,'Repeated English dialogue '+e.id+' '+l.en);
+ assert.ok(e.scenes.length>=8&&dialogue.length>=15&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=700,'R35 coverage '+e.id);
+ assert.ok(continuity.includes('|'+e.id+'|'),'Missing continuity note '+e.id);
+ for(const {en} of dialogue){
+  const key=normalizedLine(en);
+  assert.equal(counts.get(key),key===breakfastEcho&&e.id==='es-01'?2:1,'R35 repeated English dialogue '+e.id+' '+en);
+ }
 }
 for(const [id,words] of [
+ ['sg-09',['左手首','コード','ベン','明朝のバス']],['sg-10',['赤いシャツ','ろうそく','葡萄色','東京','サム']],
+ ['in-06',['三度目','ミーラ','笑う','旅行鞄','列車']],['in-07',['カルタール','右胸','左腰','右手','白い縦線','切り欠き']],
  ['sg-01',['ハル','仕事の鍵','マヤ']],['sg-12',['夕食','旅先だから']],
  ['au-04',['17時30分','18時','歯ブラシ']],['au-08',['洗濯ばさみ','白紙の札']],
  ['tw-05',['ネル','川側']],['tw-08',['丸印','リナ','遠回り']],

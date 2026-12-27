@@ -1534,5 +1534,39 @@
       "br03",
       "br04"
     ]
+  },
+  "ar05": {
+    "title": "Turismo Buenos Aires / El Fileteado, un genuino arte porteño",
+    "url": "https://turismo.buenosaires.gob.ar/es/article/el-fileteado-un-genuino-arte-porte%C3%B1o",
+    "reported": "市観光局は、荷車に小さな装飾を施し、やがて持ち主の頭文字を入れた例を紹介する。",
+    "adapted": "文字と装飾の関係の参考。食堂ドス・プラトス、常連客の注文と看板の意匠は創作。",
+    "kind": "context",
+    "related": [
+      "ar02",
+      "ar04"
+    ]
+  },
+  "cl06": {
+    "title": "Consejo de Monumentos Nacionales de Chile / Apuntes y actividades, Patrimonio Mundial, Valparaíso",
+    "url": "https://www.monumentos.gob.cl/sites/default/files/2024-12/Apuntes%20y%20Actividades%20Patrimonio%20Mundial.pdf#page=9",
+    "reported": "アレグレとコンセプシオンの丘の小路、広場、見晴らしのよい場所、階段、昇降機の駅を紹介。",
+    "adapted": "パン屋の上下の入口、札を巡る道順、帰着時間、仲間の競技は創作。実在の道案内や運行状況ではない。",
+    "kind": "context",
+    "related": [
+      "cl01",
+      "cl03",
+      "cl05"
+    ]
+  },
+  "nz06": {
+    "title": "Te Ara / Night sky, Southern stars",
+    "url": "https://teara.govt.nz/en/night-sky/page-3",
+    "reported": "ケンタウルス座のアルファ星とベータ星を結ぶ線の延長が南十字の方向を示す。",
+    "adapted": "鉛筆をかざして見比べる三人、木を指す失敗、観察会での実演は創作。特定の晩の観測記録ではない。",
+    "kind": "context",
+    "related": [
+      "nz03",
+      "nz02"
+    ]
   }
 }

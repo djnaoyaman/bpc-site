@@ -77,7 +77,7 @@ for(const [id,name,details] of [
  ['za-06','宛名師',['薄灰色','銀色ブローチ']],
  ['mg-03','秒針師',['青緑','遮光板']],
  ['br-04','拍取り',['墨黒','珊瑚色','拍子札']],
- ['ar-03','白抜き',['紺','白い横長','文字枠']],
+ ['ar-03','白抜き',['紺のダブルベスト','左の腰','白い一枚布が横に張り出して','左胸','透明の文字枠']],
  ['cl-02','斜度屋',['柿色','片腕','三角定規']],
  ['nz-04','予報師',['青灰色','円弧','星図円盤']],
  ['au-02','二針',['赤茶','白い両袖口','針の印']],
@@ -183,6 +183,10 @@ for(const e of data.episodes){
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
 assert.equal(stats.drawnManga,data.episodes.filter(e=>e.art).length);assert.equal(stats.mangaRecheck,data.episodes.filter(e=>e.artReview?.status==='recheck').length);assert.equal(stats.newManga,newManga);assert.equal(stats.newAudio,newAudio);assert.equal(stats.completePublished,completePublished);
+const readme=fs.readFileSync(new URL('../editorial/rewrite/README.md',import.meta.url),'utf8');
+assert.deepEqual(readme.match(/^- 構成稿のみの話は[^\r\n]+/gm),[
+ `- 構成稿のみの話は${stats.outline}話。新脚本の漫画は${stats.drawnManga}話を作画（美術合格${stats.newManga}話、再検品中${stats.mangaRecheck}話）。検品済みの新音声は${stats.newAudio}話、完成公開は${stats.completePublished}話。`
+],'Rewrite README progress summary');
 for(const e of data.episodes.filter(e=>['sg','uz','neva','oman','fr','es'].includes(e.countryId))){
  assert.ok(e.scenes.length>=4&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=8,'Deepened script '+e.id);
 }
@@ -249,5 +253,39 @@ for(const e of data.episodes.filter(e=>['za','mg','br'].includes(e.countryId))){
  for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R27 probable narrative inside dialogue '+e.id+' '+l.speaker);
 }
 for(const [id,markers] of [['za-02',['博物館','祖母','地図']],['za-06',['銀','封筒','空白']],['za-07',['予定表','自分','集合場所']],['za-09',['翌日','港','昼前']],['za-11',['皿','週末','写真']],['mg-03',['広告','秒針師','伝言']],['mg-04',['シャッター','トヴォ','電源']],['mg-05',['運転手','出入口','待機']],['mg-07',['配達','仕事先','返事']],['mg-10',['グランディディエ','固有種','苗']],['br-03',['アカラジェ','信仰','オブリガード']],['br-04',['珊瑚','拍子札','見栄え']],['br-08',['休憩','決まった']],['br-10',['椅子','通路','水']],['br-12',['ハル','アテ・ロゴ','リナ']]])assert.ok(markers.every(k=>get(id).includes(k)),'R27 scene/continuity '+id);
+// The ferry and screening redraws must keep the old version and use independent panels.
+for(const [id,minimum] of [['th-01',8],['kh-07',7]]){
+ const current=releaseRecord.episodes[id].manga;
+ assert.ok(current.scenes.length>=minimum && current.scenes.every(scene=>scene.length>0),id);
+ assert.equal(new Set(current.assets.map(a=>a.sha256)).size,current.assets.length,id);
+ for(const image of current.assets)assert.ok(image.width>=1536 && image.height>=1024,image.path);
+}
+const oldPier=releaseRecord.episodes['th-01'].previousManga.find(a=>a.version==='th-01-manga-v1');
+assert.equal(oldPier.scriptSha256,'bb039028f3abc17054d8d667035c15b58160b908dd66849595dce3db4e80f237');
+assert.equal(oldPier.assets.length,8);
+for(const [id,keys] of [
+ ['th-01',['絵葉書','水筒','紫の花束','青い木箱','手帳']],
+ ['kh-07',['映写機','担当者','友人に電話']],['kh-08',['地図の裏','麺','三本と四本']],
+ ['kh-09',['桟橋','送ろう','ジャイプール']],['kh-10',['電話','連れの男','きしむ音']],
+ ['kh-11',['二つ折り','疑問符']],['kh-12',['麺を一本','太い線','すり鉢']]
+])assert.ok(keys.every(k=>get(id).includes(k)),id+' story link');
+assert.ok(data.episodes.find(e=>e.id==='kh-10').scenes.some(s=>s.lines.some(l=>l.speaker==='友人'&&l.en.includes('squeak'))),'KH10 friend speaks');
+// R28: Argentina, Chile and New Zealand, with complete bilingual dialogue and continuity notes.
+for(const countryId of ['ar','cl','nz']){
+ const chapter=data.episodes.filter(e=>e.countryId===countryId);
+ assert.equal(chapter.length,12,'R28 chapter coverage '+countryId);
+ for(const e of chapter){
+  const dialogue=e.scenes.flatMap(s=>s.lines);
+  assert.ok(e.scenes.length>=7&&dialogue.length>=12&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R28 read-through regression '+e.id);
+  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R28 continuity ledger '+e.id);
+  for(const l of dialogue)assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R28 probable narrative inside dialogue '+e.id+' '+l.speaker);
+ }
+}
+for(const [id,markers] of [
+ ['ar-01',['ドス・プラトス']],['ar-04',['注文帳']],['ar-11',['玉ねぎ']],
+ ['cl-01',['パン屋']],['cl-06',['折れ目']],['cl-12',['パン屋','ピラール']],
+ ['nz-02',['玉ねぎ','手袋']],['nz-04',['星図円盤','疑問符']],['nz-08',['ケンタウルス座','星図']],
+ ['nz-11',['予報師','雲','写真']],['nz-12',['赤い線','丘の地図','パン袋']]
+])assert.ok(markers.every(k=>get(id).includes(k)),'R28 scene/continuity '+id);
 assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

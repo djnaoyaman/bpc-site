@@ -1,0 +1,235 @@
+"""From the repository root, serve the reader on localhost:8803 and run this file with Playwright.
+BPC_CHROME optionally selects an installed Chromium executable.
+"""
+import json
+import os
+from pathlib import Path
+
+from playwright.sync_api import expect, sync_playwright
+
+
+def read_json(filename):
+    return json.loads(Path(filename).read_text(encoding="utf-8"))
+
+
+stats = read_json("rewrite/status.json")
+data_module = Path("rewrite/data.mjs").read_text(encoding="utf-8")
+episodes = json.loads(data_module.split("export default ", 1)[1].strip().removesuffix(";"))["episodes"]
+episodes_by_id = {episode["id"]: episode for episode in episodes}
+releases = read_json("editorial/rewrite/release-manifest.json")["episodes"]
+studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
+
+root = "http://127.0.0.1:8803/rewrite/"
+chrome = os.environ.get("BPC_CHROME")
+manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
+expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz") for number in range(1, 13)]
+assert len(manga_ids) == stats["drawnManga"]
+expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
+assert len(expanded_ids) == len(set(expanded_ids)) == 41
+
+latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
+assert len(latest_studies) == 29
+assert all(study["designRevision"] == "runway-20261227" for study in latest_studies)
+archived_studies = [old for study in latest_studies for old in study.get("previousVersions", [])]
+
+
+def original_link(page, episode_id):
+    country_id = episodes_by_id[episode_id]["countryId"]
+    return page.locator(f'.view-controls a[href="../journeys/{country_id}/{episode_id}/"]')
+
+
+def open_episode(page, episode_id):
+    page.goto(root + "#" + episode_id, wait_until="domcontentloaded")
+    expect(original_link(page, episode_id)).to_be_visible()
+    expect(page.locator(".episode-heading h1")).to_have_text(episodes_by_id[episode_id]["title"])
+
+
+def check_layout(page, label):
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), f"Overflow: {label}"
+
+
+def follow_episode_link(page, link, target):
+    link.click()
+    expect(original_link(page, target)).to_be_visible()
+    assert page.url == root + "#" + target
+
+
+def decode_images(images):
+    return images.evaluate_all(r"""async (images) => Promise.all(images.map(async (image) => {
+        image.loading = 'eager';
+        await image.decode();
+        return [
+            'rewrite/' + image.getAttribute('src').replace(/^\.\//, ''),
+            image.naturalWidth,
+            image.naturalHeight,
+            image.alt,
+        ];
+    }))""")
+
+
+def asset_details(asset):
+    return [asset["path"], asset["width"], asset["height"]]
+
+
+def check_dialogue_and_navigation(page, episode_id):
+    current = episodes_by_id[episode_id]
+    actual = page.locator(".scenes > .scene").evaluate_all("""(scenes) => scenes.map((scene) => ({
+        text: scene.querySelector('.scene-narration')?.textContent,
+        lines: Array.from(scene.querySelectorAll('.dialogue'), (line) => ({
+            speaker: line.querySelector('.speaker')?.textContent,
+            en: line.querySelector('p[lang="en"]')?.textContent,
+            ja: line.querySelector('p[lang="ja"].translation')?.textContent,
+        })),
+    }))""")
+    assert actual == current["scenes"], f"Scene or bilingual dialogue mismatch: {episode_id}"
+    expect(page.locator(".translation").first).to_be_visible()
+
+    index = current["number"] - 1
+    neighbors = episodes[max(index - 1, 0):index] + episodes[index + 1:index + 2]
+    links = page.locator(".prev-next a")
+    assert links.evaluate_all("(links) => links.map((link) => link.getAttribute('href'))") == [
+        "#" + neighbor["id"] for neighbor in neighbors
+    ], episode_id
+
+
+def check_translation_toggle(page):
+    toggle = page.locator("#translation")
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed", "false")
+    expect(page.locator(".translation:visible")).to_have_count(0)
+    expect(page.locator('.dialogue p[lang="en"]').first).to_be_visible()
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+    expect(page.locator(".translation").first).to_be_visible()
+
+
+def check_filters(page):
+    page.goto(root, wait_until="domcontentloaded")
+    expect(page.locator("#search")).to_be_visible()
+    scripts_only = sum(
+        episode["status"] == "script" and "art" not in episode and not episode["media"]["audio"]
+        for episode in episodes
+    )
+    filters = {"script": scripts_only}
+    for stage, stat in [
+        ("manga", "newManga"), ("recheck", "mangaRecheck"), ("audio", "newAudio"),
+        ("complete", "completePublished"), ("outline", "outline"),
+    ]:
+        radio = page.locator(f'[name="stage"][value="{stage}"]')
+        if stats[stat]:
+            filters[stage] = stats[stat]
+        else:
+            expect(radio).to_have_count(0)
+    filters["all"] = stats["episodes"]
+    assert page.locator('[name="stage"]').count() == len(filters)
+    for stage, count in filters.items():
+        page.locator(f'[name="stage"][value="{stage}"]').check()
+        expect(page.locator("#matches")).to_have_text(f"{count}話")
+        expect(page.locator(".episodes a")).to_have_count(count)
+    page.locator("#search").fill("nz-12")
+    expect(page.locator("#matches")).to_have_text("1話")
+    expect(page.locator(".episodes a")).to_have_attribute("href", "#nz-12")
+    page.locator("#search").fill("")
+
+
+def check_manga(page, episode_id):
+    release = releases[episode_id]
+    manga = release["manga"]
+    open_episode(page, episode_id)
+    check_dialogue_and_navigation(page, episode_id)
+
+    scenes = page.locator(".scene").evaluate_all("""(scenes) => scenes.map(
+        (scene) => scene.querySelectorAll('.art-panel img').length
+    )""")
+    assert scenes == [len(scene) for scene in manga["scenes"]], episode_id
+    alts = [panel["alt"] for scene in manga["scenes"] for panel in scene]
+    expected = [asset_details(asset) + [alt] for asset, alt in zip(manga["assets"], alts, strict=True)]
+    assert decode_images(page.locator(".art-panel img")) == expected, f"Panel mismatch: {episode_id}"
+    expect(page.locator("audio")).to_have_count(len(release.get("audio", {}).get("assets", [])))
+
+    toggle = page.locator("#proof-toggle")
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed", "false")
+    expect(page.locator(".art-panels:visible")).to_have_count(0)
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+    expect(page.locator(".art-panels:visible")).to_have_count(len(manga["scenes"]))
+    check_translation_toggle(page)
+    check_layout(page, episode_id)
+    return len(expected)
+
+
+def check_reading_progress(page):
+    episode_id = "nz-12"
+    open_episode(page, episode_id)
+    toggle = page.locator("#read-toggle")
+    expect(toggle).to_have_attribute("aria-pressed", "false")
+    toggle.click()
+    page.locator("#translation").click()
+    page.reload(wait_until="domcontentloaded")
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#read-message")).to_have_text(f"読了 1 / {stats['script']} 話")
+    expect(page.locator("#translation")).to_have_attribute("aria-pressed", "false")
+    expect(page.locator(".translation:visible")).to_have_count(0)
+    page.locator("#translation").click()
+
+    follow_episode_link(page, page.locator(".prev-next a").first, "nz-11")
+    follow_episode_link(page, page.locator(".prev-next a").last, episode_id)
+    expect(toggle).to_have_attribute("aria-pressed", "true")
+    page.locator(".return-link a").click()
+    expect(page.locator(".progress-summary progress")).to_have_attribute("value", "1")
+    expect(page.locator(f'.episodes a[href="#{episode_id}"] .read-mark')).to_have_text("読了")
+    follow_episode_link(page, page.locator(".resume-link"), episode_id)
+    toggle.click()
+    expect(toggle).to_have_attribute("aria-pressed", "false")
+    expect(page.locator("#read-message")).to_have_text(f"読了 0 / {stats['script']} 話")
+
+
+def check_costumes(page):
+    page.goto(root + "costumes.html", wait_until="domcontentloaded")
+    latest = page.locator(".study-gallery > .study-grid img")
+    archive = page.locator(".study-archive img")
+    expect(latest).to_have_count(29)
+    expect(archive).to_have_count(len(archived_studies))
+    if archived_studies:
+        expect(archive.first).to_be_hidden()
+        page.locator(".study-archive > summary").click()
+        expect(archive.first).to_be_visible()
+
+    for images, expected in [(latest, latest_studies), (archive, archived_studies)]:
+        actual = decode_images(images)
+        assert [image[:3] for image in actual] == [asset_details(study) for study in expected]
+        assert all(study["name"] in image[3] for image, study in zip(actual, expected, strict=True))
+    check_layout(page, "costumes")
+    assert page.locator(".study-gallery > .study-grid").evaluate(
+        "(grid) => getComputedStyle(grid).gridTemplateColumns.split(' ').length"
+    ) == (1 if page.viewport_size["width"] <= 650 else 2)
+
+
+with sync_playwright() as playwright:
+    browser = playwright.chromium.launch(headless=True, executable_path=chrome, args=["--disable-dev-shm-usage"])
+    for width in (390, 1280):
+        page = browser.new_page(viewport={"width": width, "height": 844})
+        errors = []
+        page.on("pageerror", lambda error: errors.append(str(error)))
+        check_filters(page)
+        check_layout(page, "contents")
+        # A fresh browser context keeps production bookmarks out of this local check.
+        panels = sum(check_manga(page, episode_id) for episode_id in manga_ids)
+        for episode_id in expanded_ids:
+            open_episode(page, episode_id)
+            assert page.locator(".scene").count() >= 7, episode_id
+            assert page.locator(".dialogue").count() >= 12, episode_id
+            check_dialogue_and_navigation(page, episode_id)
+            check_layout(page, episode_id)
+        check_reading_progress(page)
+        check_costumes(page)
+        assert not errors, errors
+        print(
+            f"{width}px: {len(manga_ids)} manga / {panels} decoded panels, "
+            f"{len(expanded_ids)} bilingual scripts, 29 costume studies / {len(archived_studies)} archived, "
+            "filters, translations, reading progress, navigation and layout"
+        )
+        page.close()
+    browser.close()

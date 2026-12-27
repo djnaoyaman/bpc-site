@@ -3744,68 +3744,68 @@
       ]
     },
     "th-01": {
-      "scriptSha256": "bb039028f3abc17054d8d667035c15b58160b908dd66849595dce3db4e80f237",
+      "scriptSha256": "d475c77a96203de541bef629e9a667fbcc10ab80439f8b0d8cd686ddb205c809",
       "manga": {
-        "version": "th-01-manga-v1",
+        "version": "th-01-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T11:56:00+09:00",
-        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-        "review": "独立8コマ。既刊タイのノックの顔・オリーブ色の作業着・青い腕布を参照。候補でリナやファリドが混入したため2–6・8コマを再生成し、別人物を除去。ラットの新しい店の空の棚、夕景から夜の変化、川と絵葉書の対応を目視。第7コマを別カメラ角度に改稿し、第8コマの場所を正本内で明示。ザックの補修布の色味は照明・描線によりシンガポール編より明るく見えるため全巻の最終統一検品を続ける。現実の店舗の再現、録音・発音・最終完成公開は未了。",
+        "checkedAt": "2026-12-28T01:03:38+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "SG12の絵葉書からTH02の皿を待つ空棚へ。旧版の黄褐色に寄る光を改め、白昼の石段から船の夕映え、花の紫、青い路地と軒の白熱灯に移す。レンの髪と濃藍、補修跡のある茶ザック、ノックの作業着と左手首、ラットの結い髪と前掛けを隣接話と照合。8場面を新たに独立した8コマで構成。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-01-manga-v1/panel-01.webp",
-            "sha256": "f5f120c61350a87f3a9f15896b2518c78f0386971d1c2a425a60eaf24152a6bb",
+            "path": "rewrite/versions/th-01-manga-v2/panel-01.webp",
+            "sha256": "d1d4bb2b9bda20c5a99203fb0a2dceabf2bc419f18ce28747c675297effffa62",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-01-manga-v1/panel-02.webp",
-            "sha256": "d519faee929352102ca604d86391eb017b7483301a78314926585aa8a7eb4be5",
+            "path": "rewrite/versions/th-01-manga-v2/panel-02.webp",
+            "sha256": "c69898e952ef17bb8366f0a2429856c7256af16c8f87ef4ac6c043d13ae0a62b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-01-manga-v1/panel-03.webp",
-            "sha256": "6d6cbcbf0284a5c9fbef78c4476a49e1f228ab39b014809ae0a1ac2f88b1bd82",
+            "path": "rewrite/versions/th-01-manga-v2/panel-03.webp",
+            "sha256": "7507a32d78d05bbd15de39d4c53cbfa4ae1319b774573fd1cc07179a987f821f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-01-manga-v1/panel-04.webp",
-            "sha256": "74baaf682fa1fa48afe4d85571ecf37dfe3d8994464182da67acd4353828bbbd",
+            "path": "rewrite/versions/th-01-manga-v2/panel-04.webp",
+            "sha256": "1a70bdb2e2bf6a84b556035de4cd3cd665bba62f474c669d829bf5e543a273a8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-01-manga-v1/panel-05.webp",
-            "sha256": "7e6bdcb01af9aa56ea03bed5cbe2ef11306047be9c52c2a19603aa63d666f3dc",
+            "path": "rewrite/versions/th-01-manga-v2/panel-05.webp",
+            "sha256": "88345e52f5b0f5e0ebd440ee44683ade7c064d57db8161816afd6b848142873f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-01-manga-v1/panel-06.webp",
-            "sha256": "0d19170bf98cc7507c9856bd3a092db6e620420951191afe4aaa0cdc6bc300cd",
+            "path": "rewrite/versions/th-01-manga-v2/panel-06.webp",
+            "sha256": "057c633da3fc3a7df69b6f536e741fe70842e19b669a630f13bc11f7bbe46a3e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-01-manga-v1/panel-07.webp",
-            "sha256": "5962dedcb22fffa05cfa059422c2026218542e3549a1184cb5130f24d4b81a70",
+            "path": "rewrite/versions/th-01-manga-v2/panel-07.webp",
+            "sha256": "2b2b102787070978979dd3acb7f8c66f5583bc133b1f8955b19699d01d313b6b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-01-manga-v1/panel-08.webp",
-            "sha256": "42e5d1729bb871f2a0a4994f67327a9cd18a447cb59fb4d5f4cb9ba19d14abfa",
+            "path": "rewrite/versions/th-01-manga-v2/panel-08.webp",
+            "sha256": "15f06f8ea004baa07979a9f57417a99875cddabf118182f19ab0e3072a6289da",
             "width": 1536,
             "height": 1024
           }
@@ -3814,51 +3814,57 @@
           [
             {
               "panel": 1,
-              "alt": "ター・ティアンの船着き場でレンが絵葉書を持ち、ノックが水筒から飲む。"
+              "alt": "昼の船着き場で、レンが絵葉書と地図を見比べる。川向こうに尖塔。ノックは銀色の水筒を開ける。"
             }
           ],
           [
             {
               "panel": 2,
-              "alt": "レンが船の係員に対岸行きか尋ね、ノックが隣で見守る。"
+              "alt": "船を待つ列の先でレンが身をかがめ、窓口の係員に行き先を尋ねる。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "夕暮れの川を渡る船の座席からレンとノックが対岸を眺める。"
-            },
+              "alt": "椅子の下、乗客の靴の間を転がる水筒へ、膝をついたレンの指が伸びる。"
+            }
+          ],
+          [
             {
               "panel": 4,
-              "alt": "船でノックとレンがチェンマイについて話す。"
+              "alt": "暮れかけた川を背に、左手首に青い布を巻いたノックが船の手すりでレンに打ち明ける。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "川近くの花売りの通りをレンとノックが歩く。"
-            },
+              "alt": "紫の花束を古紙に包む手の向こうへ、ザックを背負ったレンとノックが歩いていく。"
+            }
+          ],
+          [
             {
               "panel": 6,
-              "alt": "新しい店の入口でラットが箱が届かないことを話す。"
+              "alt": "路地の店先から前掛け姿のラットが顔を出し、荷車を探す。手前には二人の後ろ姿。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "ラットが空っぽの棚を二人に見せる。"
-            },
+              "alt": "空の棚が並ぶ店の戸口でラットが片手を広げ、二人は棚の奥を見上げる。"
+            }
+          ],
+          [
             {
               "panel": 8,
-              "alt": "隣の店の軒先でレンが予算を手帳に書き、ノックが水を飲む。"
+              "alt": "隣の軒下、レンが膝に手帳を載せて書き込む。少し先のテーブルではノックが通りを眺めている。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-01-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "th-01-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-28T01:03:38+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -3869,15 +3875,192 @@
             7,
             8
           ],
-          "notes": "既刊の青灰色の川景色よりも全コマが金橙に寄る。レンのザック補修部の色、ノックの左手首、昼から夕方の明暗と顔の差を見直す。",
+          "notes": "SG12の絵葉書からTH02の皿を待つ空棚へ。旧版の黄褐色に寄る光を改め、白昼の石段から船の夕映え、花の紫、青い路地と軒の白熱灯に移す。レンの髪と濃藍、補修跡のある茶ザック、ノックの作業着と左手首、ラットの結い髪と前掛けを隣接話と照合。8場面を新たに独立した8コマで構成。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "SG12 v2・空港の絵葉書",
+            "TH01の原稿と旧版8コマ・TH02の店先",
+            "R16・フェルメール編と既刊の濃い影"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "地図・絵葉書・銀の水筒、対岸の向き。"
+            },
+            {
+              "panel": 2,
+              "notes": "窓口と列。聞き返す時に前へ出る肩。"
+            },
+            {
+              "panel": 3,
+              "notes": "床面から靴と伸ばす指を確認。靴が止める一瞬前。"
+            },
+            {
+              "panel": 4,
+              "notes": "左手首、欄干と川面。右手で話を切り出す。"
+            },
+            {
+              "panel": 5,
+              "notes": "足を止める直前の背中、紙の文字は地の文で補う。"
+            },
+            {
+              "panel": 6,
+              "notes": "店先のラットと開いた戸から見える空の棚。"
+            },
+            {
+              "panel": 7,
+              "notes": "前掛けと束ねた髪、棚の透視。皿や箱はまだ置かない。"
+            },
+            {
+              "panel": 8,
+              "notes": "ノックの左手、濃藍の袖と手帳、背負っていた荷物。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "th-01-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T11:56:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "独立8コマ。既刊タイのノックの顔・オリーブ色の作業着・青い腕布を参照。候補でリナやファリドが混入したため2–6・8コマを再生成し、別人物を除去。ラットの新しい店の空の棚、夕景から夜の変化、川と絵葉書の対応を目視。第7コマを別カメラ角度に改稿し、第8コマの場所を正本内で明示。ザックの補修布の色味は照明・描線によりシンガポール編より明るく見えるため全巻の最終統一検品を続ける。現実の店舗の再現、録音・発音・最終完成公開は未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-01-manga-v1/panel-01.webp",
+              "sha256": "f5f120c61350a87f3a9f15896b2518c78f0386971d1c2a425a60eaf24152a6bb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-01-manga-v1/panel-02.webp",
+              "sha256": "d519faee929352102ca604d86391eb017b7483301a78314926585aa8a7eb4be5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-01-manga-v1/panel-03.webp",
+              "sha256": "6d6cbcbf0284a5c9fbef78c4476a49e1f228ab39b014809ae0a1ac2f88b1bd82",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-01-manga-v1/panel-04.webp",
+              "sha256": "74baaf682fa1fa48afe4d85571ecf37dfe3d8994464182da67acd4353828bbbd",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-01-manga-v1/panel-05.webp",
+              "sha256": "7e6bdcb01af9aa56ea03bed5cbe2ef11306047be9c52c2a19603aa63d666f3dc",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-01-manga-v1/panel-06.webp",
+              "sha256": "0d19170bf98cc7507c9856bd3a092db6e620420951191afe4aaa0cdc6bc300cd",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-01-manga-v1/panel-07.webp",
+              "sha256": "5962dedcb22fffa05cfa059422c2026218542e3549a1184cb5130f24d4b81a70",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-01-manga-v1/panel-08.webp",
+              "sha256": "42e5d1729bb871f2a0a4994f67327a9cd18a447cb59fb4d5f4cb9ba19d14abfa",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "ター・ティアンの船着き場でレンが絵葉書を持ち、ノックが水筒から飲む。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "レンが船の係員に対岸行きか尋ね、ノックが隣で見守る。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "夕暮れの川を渡る船の座席からレンとノックが対岸を眺める。"
+              },
+              {
+                "panel": 4,
+                "alt": "船でノックとレンがチェンマイについて話す。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "川近くの花売りの通りをレンとノックが歩く。"
+              },
+              {
+                "panel": 6,
+                "alt": "新しい店の入口でラットが箱が届かないことを話す。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "ラットが空っぽの棚を二人に見せる。"
+              },
+              {
+                "panel": 8,
+                "alt": "隣の店の軒先でレンが予算を手帳に書き、ノックが水を飲む。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-01-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "既刊の青灰色の川景色よりも全コマが金橙に寄る。レンのザック補修部の色、ノックの左手首、昼から夕方の明暗と顔の差を見直す。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          },
+          "scriptSha256": "bb039028f3abc17054d8d667035c15b58160b908dd66849595dce3db4e80f237"
+        }
+      ]
     },
     "th-03": {
       "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",
@@ -6911,6 +7094,172 @@
             {
               "panel": 7,
               "notes": "白壁は空の試写光のみ、家主は同じ人物。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-07": {
+      "scriptSha256": "98e4a451f5e90cd50739e78682faed144f806771db2715842dec96eba93e013a",
+      "manga": {
+        "version": "kh-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T01:03:14+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "KH06の試写の翌場面。雨で冷えた中庭から食堂の湯気へ移る。レイの芥子色、家主の巻いた淡色袖と前掛け、チェンダの灰髪と生成り、男性の緑、レンの濃藍と補修したザックを追う。第1候補の雨を受ける映写機を棄却し、制止の手と乾いた軒を両立。第4は遠くのリライトの肩と銀の斜線を拡大確認。第7は電話を耳に戻した拍。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-01.webp",
+            "sha256": "df10f9b4a2bdbc3cb63d4db2ade4fefbe6d734fb429f2c19d2d4ac04fe8d0030",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-02.webp",
+            "sha256": "47e2f188e973c0119b9781c359d93848e99a7564e4df9caac3e30f62ba8f1665",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-03.webp",
+            "sha256": "d0b2cbfc83aadf5b24a32a379385c7d7ea64a46c620cb8809b80a7c391686d9a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-04.webp",
+            "sha256": "03469a31ccbb24dc3907f3904efdc5d1e554bb60586e8794848ed12e24b5a74b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-05.webp",
+            "sha256": "7e67305433c0d26797cf5f477c2338004abb264c51e6a5d29322ba455a9b75e3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-06.webp",
+            "sha256": "f35c289ed0e30ac25a0fa1725662ae6dc4302fd02a1287331c3d8bd9372827c3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-07-manga-v1/panel-07.webp",
+            "sha256": "460a3f0f0b8f32c9efd44f5ac78209f08dc229ae5c431934d053fcf3b839c93f",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "軒下の映写機へ手を伸ばす夜渡りを、芥子色の首布を巻いたレイが制する。中庭に雨が降り込む。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "家主が門を押さえ、椅子の倒れた雨の中で夜渡りが年配の男性に手を差し伸べる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "濡れたレンが家主のタオルを受け取る。門から入った男性も屋根の下にいる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "電話中のレイがメモを指す。チェンダとレンは手元を見つめ、雨の向こうにも電話をする人影がある。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "椅子を運ぶ人たちを背に、レイが胸にメモ帳を抱いてレンに話す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "皆が集まった食堂で、座ったレンのそばからチェンダが温かい食事を探しに立つ。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "白壁は暗いまま。レンが卓を拭く横で、男性は食堂の音を友人に聞かせた電話を耳へ戻す。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T01:03:14+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "notes": "KH06の試写の翌場面。雨で冷えた中庭から食堂の湯気へ移る。レイの芥子色、家主の巻いた淡色袖と前掛け、チェンダの灰髪と生成り、男性の緑、レンの濃藍と補修したザックを追う。第1候補の雨を受ける映写機を棄却し、制止の手と乾いた軒を両立。第4は遠くのリライトの肩と銀の斜線を拡大確認。第7は電話を耳に戻した拍。",
+          "references": [
+            "KH07原稿・KH06の白壁と家主",
+            "KH04–06のリライト、レイとチェンダ",
+            "R16・フェルメール編の光と既刊レン"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "電気機器は左下の乾いた軒内。胸の前で制止。"
+            },
+            {
+              "panel": 2,
+              "notes": "突風の椅子から離す導線。家主と門の位置。"
+            },
+            {
+              "panel": 3,
+              "notes": "同じ男性が屋内へ。濡れた服からタオルへ視線を渡す。"
+            },
+            {
+              "panel": 4,
+              "notes": "メモと携帯、遠景の黒い肩と斜線。遠景で顔の細部は判定しない。"
+            },
+            {
+              "panel": 5,
+              "notes": "手帳を胸に、椅子を上げる人が奥に残る。"
+            },
+            {
+              "panel": 6,
+              "notes": "チェンダの立ち姿とレンの座位で視点の高さを替える。"
+            },
+            {
+              "panel": 7,
+              "notes": "受話口を戻す指、濡れた卓と未上映の壁。"
             }
           ]
         }

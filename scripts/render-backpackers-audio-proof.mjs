@@ -12,7 +12,9 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const run=(cmd,args)=>{const r=spawnSync(cmd,args,{encoding:'utf8',maxBuffer:1024*1024});if(r.status!==0)throw Error(r.stderr||r.error||cmd);return r.stdout;};
-const voiceMap={'レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16'};
+const voiceMap={'レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
+ '夜渡り':'rms','ノック':'awb','ラット':'slt','スレイ・レイ':'slt','チェンダ':'awb',
+ 'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16'};
 const report={schema:1,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
@@ -22,18 +24,27 @@ for(const id of ids){
  const dir=path.join(root,id);fs.mkdirSync(dir,{mode:0o700});
  let n=0;
  const rows=[];
+ let endSample=0;
  for(const [sceneIndex,scene] of ep.scenes.entries())for(const l of scene.lines){
   const lineId=id+'-l'+String(++n).padStart(2,'0'),speech=l.en.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[“”]/g,'"');
   const txt=path.join(dir,lineId+'.txt'),audio=path.join(dir,lineId+'.wav');
   fs.writeFileSync(txt,speech,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
-  const voice=voiceMap[l.speaker]||'kal16';
+  const voice=voiceMap[l.speaker.replace(/（メッセージ）$/u,'')]||'kal16';
   run('ffmpeg',['-nostdin','-v','error','-f','lavfi','-i','flite=textfile='+txt+':voice='+voice,'-ar','24000','-ac','1','-c:a','pcm_s16le',audio]);
   const seconds=Number(run('ffprobe',['-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',audio]).trim());
   if(!Number.isFinite(seconds)||seconds<0.2||!fs.statSync(audio).size)throw Error('Invalid timing '+lineId);
-  rows.push({lineId,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,en:l.en,ja:l.ja,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
+  // Keep an exact, gapless sample timeline for a listening pass. Reject blank proofs and flag peaks at full scale.
+  const pcm=spawnSync('ffmpeg',['-nostdin','-v','error','-i',audio,'-f','s16le','pipe:1'],{maxBuffer:8*1024*1024});
+  if(pcm.status!==0||pcm.stdout.length%2)throw Error('Cannot decode '+lineId);
+  let peak=0;
+  for(let j=0;j<pcm.stdout.length;j+=2)peak=Math.max(peak,Math.abs(pcm.stdout.readInt16LE(j)));
+  const startSample=endSample;
+  endSample+=pcm.stdout.length/2;
+  if(peak===0||Math.abs(seconds*24000-(endSample-startSample))>1)throw Error('Silent or mistimed '+lineId);
+  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,en:l.en,ja:l.ja,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
  }
- report.episodes.push({id,scriptSha256:sha,lines:rows});
+ report.episodes.push({id,scriptSha256:sha,sampleRate:24000,totalSamples:endSample,lines:rows});
 }
 fs.writeFileSync(path.join(root,'report.json'),JSON.stringify(report,null,2)+'\n',{mode:0o600});
 console.log(JSON.stringify({verified:false,folder:root,episodes:report.episodes.map(e=>({id:e.id,lines:e.lines.length,seconds:e.lines.reduce((n,l)=>n+l.seconds,0)}))},null,2));

@@ -732,16 +732,46 @@
         "F15",
         "F25",
         "F44",
-        "F49"
+        "F49",
+        "F63",
+        "F64",
+        "F65"
       ],
-      "path": "rewrite/versions/ar-03-costume-study-v1/model.webp",
-      "sha256": "af5acb324060d53524708f8389fe0f09b4e2a5a18bd51b3a2ec689a8442a9ee0",
+      "path": "rewrite/versions/ar-03-costume-study-v2/model.webp",
+      "sha256": "3007da7fb5a3be475c769a5feb59246073060a7b05c6bc5dc0bf91cac7c020f1",
       "width": 1536,
       "height": 1024,
-      "review": "正面と左右、背面を目視。顔は既刊未照合の暫定。透明の文字枠が未描画。白い一枚布の左腰に対する背面固定と歩行時の裾を次稿で確認。",
+      "review": "第二稿。左胸の小さな透明枠、白布の付け根、背中の無地を四方向で比較。第一候補は白布が背を覆うため見送り。背面で見える端の幅、歩く際の揺れと腕の通り、実際のコマでの顔は引き続き検証する。",
       "source": "本チャットで新規制作した独自衣装研究。既刊とユーザー提示写真は造形原理の参考のみ。実在衣装・モデル・商標は複写せず、原画像は再配布しない。",
       "designRevision": "runway-20261227",
-      "designSummary": "紺テーラードの細い上体に大きな白布を一枚、脚は横へ広がる深いプリーツ。"
+      "designSummary": "文字を読む一秒間。紺の広い肩からダブルの身頃を高い腰に絞り、左腰だけ白い余白が宙へ出る。細いリブ袖、深いひだのワイドパンツ、象牙色の爪先。",
+      "previousVersions": [
+        {
+          "name": "白抜き",
+          "status": "draft",
+          "references": [
+            "F10",
+            "F15",
+            "F25",
+            "F44",
+            "F49"
+          ],
+          "path": "rewrite/versions/ar-03-costume-study-v1/model.webp",
+          "sha256": "af5acb324060d53524708f8389fe0f09b4e2a5a18bd51b3a2ec689a8442a9ee0",
+          "width": 1536,
+          "height": 1024,
+          "review": "正面と左右、背面を目視。顔は既刊未照合の暫定。透明の文字枠が未描画。白い一枚布の左腰に対する背面固定と歩行時の裾を次稿で確認。",
+          "source": "本チャットで新規制作した独自衣装研究。既刊とユーザー提示写真は造形原理の参考のみ。実在衣装・モデル・商標は複写せず、原画像は再配布しない。",
+          "designRevision": "runway-20261227",
+          "designSummary": "紺テーラードの細い上体に大きな白布を一枚、脚は横へ広がる深いプリーツ。"
+        }
+      ],
+      "viewOrder": [
+        "front",
+        "left",
+        "right",
+        "back"
+      ]
     },
     "cl-02": {
       "name": "斜度屋",

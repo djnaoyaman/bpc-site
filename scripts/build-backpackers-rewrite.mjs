@@ -8,6 +8,10 @@ const dir=path.join(base,'editorial/rewrite');
 const sourceNotes=JSON.parse(fs.readFileSync(path.join(dir,'sources.json'),'utf8'));
 const releaseManifest=JSON.parse(fs.readFileSync(path.join(dir,'release-manifest.json'),'utf8'));
 const proofManifest=JSON.parse(fs.readFileSync(path.join(dir,'media-proofs.json'),'utf8'));
+const readmePath=path.join(dir,'README.md');
+const readme=fs.readFileSync(readmePath,'utf8');
+const progressLine=/^- 構成稿のみの話は[^\r\n]+/gm;
+if(readme.match(progressLine)?.length!==1)throw Error('Expected one rewrite README progress line');
 if(proofManifest.schema!==1||!proofManifest.episodes||Array.isArray(proofManifest.episodes))throw Error('Invalid proof manifest');
 if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseManifest.episodes))throw Error('Invalid release manifest');
 const ART_DIRECTION='noir-r16';
@@ -160,6 +164,9 @@ versionReference('index.html',/\.\/reader\.mjs\?v=[a-zA-Z0-9_-]+/, './reader.mjs
 versionReference('index.html',/\.\/reader\.css\?v=[a-zA-Z0-9_-]+/, './reader.css?v='+versionOf('reader.css'));
 
 const stats={episodes:clean.length,arcs:arcs.length,script:clean.filter(x=>x.status==='script').length,outline:clean.filter(x=>x.status==='outline').length,scenes:clean.reduce((n,e)=>n+e.scenes.length,0),lines:clean.reduce((n,e)=>n+e.scenes.reduce((n,s)=>n+s.lines.length,0),0),sources:Object.keys(sourceNotes).length,sourceLinkedScripts:clean.filter(e=>e.status==='script'&&e.source).length,artProofs:clean.filter(e=>e.artProof).length,newManga:clean.filter(e=>e.media.manga).length,drawnManga:clean.filter(e=>e.art).length,mangaRecheck:clean.filter(e=>e.artReview?.status==='recheck').length,newAudio:clean.filter(e=>e.media.audio).length,completePublished:clean.filter(e=>e.media.published).length};
+const progress=`- 構成稿のみの話は${stats.outline}話。新脚本の漫画は${stats.drawnManga}話を作画（美術合格${stats.newManga}話、再検品中${stats.mangaRecheck}話）。検品済みの新音声は${stats.newAudio}話、完成公開は${stats.completePublished}話。`;
+const updatedReadme=readme.replace(progressLine,progress);
+if(updatedReadme!==readme)fs.writeFileSync(readmePath,updatedReadme);
 console.log(JSON.stringify(stats,null,2));
 fs.writeFileSync(path.join(base,'rewrite/status.json'),JSON.stringify(stats,null,2)+'\n');
 const completed=clean.filter(e=>e.status==='script').map(e=>e.id);

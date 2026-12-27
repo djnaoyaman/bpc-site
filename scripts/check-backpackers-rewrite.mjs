@@ -319,3 +319,26 @@ for(const [id,words] of [
  ['oman-07',['旅費','リナ']],['oman-08',['下書き','木札','ドール']],
  ['fr-01',['椅子','チェンダ','橋']],['es-01',['サルマ','仕事の鍵','木札','ナヴォへ返送','夕飯','旅先だから']]
 ])assert.ok(words.every(word=>get(id).includes(word)),'R29 handoff '+id);
+
+const r31=scripts.filter(e=>['we','ee','us'].includes(e.countryId)||['kh-10','kh-11'].includes(e.id));
+assert.equal(r31.length,38);
+for(const e of r31){
+ const dialogue=e.scenes.flatMap(s=>s.lines);
+ assert.ok(e.scenes.length>=8&&dialogue.length>=14&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R31 coverage '+e.id);
+ for(const l of dialogue)assert.equal(counts.get(normalizedLine(l.en)),1,'R31 repeated English dialogue '+e.id+' '+l.en);
+}
+for(const [id,words] of [
+ ['kh-10',['右端','V字','曲木','きしむ音']],['kh-11',['左胸','疑問符','タイマー']],
+ ['we-12',['リナ','週末','造船所']],['ee-12',['写真','朝の食卓','茶色い染み']],['us-08',['撮影担当','合図']],
+ ['us-10',['二分','持ち時間']],['us-11',['ピアノ','二分']],['us-12',['ひと箱','セネガル']]
+])assert.ok(words.every(w=>get(id).includes(w)),'R31 continuity '+id);
+
+// R31. Retain the first two editions' evidence even when a revision retires its proof.
+for(const [id,motifs] of [['sg-01',['鍵','半熟卵','右肩','おかわり']],['sg-02',['留め金','渡れ','連絡先','鉛筆']]]){
+ const ep=scripts.find(s=>s.id===id);
+ assert.ok(motifs.every(word=>get(id).includes(word)),'Singapore continuity '+id);
+ const original=proofRecord.episodes[id];
+ assert.ok(releaseRecord.episodes[id].previousManga.some(m=>m.scriptSha256===original.scriptSha256),'Original script reference '+id);
+ assert.notEqual(ep.scriptSha256,original.scriptSha256);
+ assert.equal(ep.artProof,undefined,'Do not substitute retired artwork for '+id);
+}

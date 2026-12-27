@@ -2,67 +2,67 @@
   "schema": 1,
   "episodes": {
     "sg-01": {
-      "scriptSha256": "530081146f7d130434edd03cb3687b20a9a23a6582b7abcaf8515df671271cc7",
+      "scriptSha256": "4fccdf1085aff092be64d3f5d96d8c57c65c859d0c919a6aad8e440e07722d5c",
       "manga": {
-        "version": "sg-01-manga-v5",
+        "version": "sg-01-manga-v6",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T12:53:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
-        "review": "R16の第1話全面やり直し8コマ。旧v4は保全し非上書き。東京とシンガポールの場面を明確に分け、既刊のレンとマヤ、既刊スプールの鋭い顔・灰黒の髪、v3四方向の右肩に立つ青い弧と葡萄色の折布を参照。隣客を誤ってスプールにした3・4、背景で人物が混ざった5・8、髭や青の付け位置が違った2・6を再生成。2の歩行全身と6の座位で同じ衣装の形と既刊顔を確認。黒の形、抑制した青灰と黄土、朝の柔らかい光、事件の予感と朝食の決断を描き分ける。新基準の美術合格だが、後続話の衣装・顔、音声・最終校了は継続。",
+        "checkedAt": "2026-12-28T04:01:43+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "東京の夜の工房から朝の空港へ。卓の部品箱と一つのザック、隣の客と卵、肩紐を外してまた背負う癖を通読。右の欠け輪と胸元の折布、駒と銀のケースを再確認。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-01.webp",
-            "sha256": "731ab90ae253b77c969da9bdce1da747cf13a3f7638cea663dea04bb3dabceaa",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-01.webp",
+            "sha256": "615d7e74186fd61cf97a8821bbc924bad4d2a636c6c9df04d652543206023f73",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-02.webp",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-02.webp",
             "sha256": "725813bb1f4d235e7884afba27ab11831c0367ac7e7966aa591660b097ae20c8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-03.webp",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-03.webp",
             "sha256": "c921c5bac29f1708e1fcba4811210f37a9d00f144ee8bf6b0a058eaac3823ae3",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-04.webp",
-            "sha256": "5c700e956bfe63ea71257cd05ecbf9b7d7376337979eccbd18c12d5a68d6632a",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-04.webp",
+            "sha256": "b472dc53331e1300a9b8a76196e2f0483b1a5858c095f001e6f95960a710781a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-05.webp",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-05.webp",
             "sha256": "7e9cc4847dcc5cbb8150ef9912a89f461348f0d173431c113b90c3e74a016f97",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-06.webp",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-06.webp",
             "sha256": "a9985fa9bfcbdda65f5b201c88962ecdefcc6d51433c5f6e99f32fd5c05a76e2",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-07.webp",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-07.webp",
             "sha256": "dc5a1e56d6558baf20f06b2c7d1f46601882b4ce2af1a0c33ffb5b992a33d3a9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-01-manga-v5/panel-08.webp",
+            "path": "rewrite/versions/sg-01-manga-v6/panel-08.webp",
             "sha256": "67af424020e5215f9bca1fb341a16ce88c2541ba47a82b07548e8bc5927924f6",
             "width": 1536,
             "height": 1024
@@ -72,7 +72,7 @@
           [
             {
               "panel": 1,
-              "alt": "東京の修理工房でレンがハルに鍵を手渡す。"
+              "alt": "東京の工房で鍵を差し出すレン。背中にザック、卓には開いた部品箱。"
             },
             {
               "panel": 2,
@@ -86,7 +86,7 @@
             },
             {
               "panel": 4,
-              "alt": "隣客のやり方を見ながらレンも卵にトーストをつける。"
+              "alt": "椅子にザックを戻したレンが、黄身の滴るトーストを持ち上げる。"
             }
           ],
           [
@@ -114,9 +114,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-01-manga-v5",
+          "version": "sg-01-manga-v6",
           "status": "pass",
-          "checkedAt": "2026-12-27T12:53:00+09:00",
+          "checkedAt": "2026-12-28T04:01:43+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -127,8 +127,12 @@
             7,
             8
           ],
-          "notes": "R16の第1話全面やり直し8コマ。旧v4は保全し非上書き。東京とシンガポールの場面を明確に分け、既刊のレンとマヤ、既刊スプールの鋭い顔・灰黒の髪、v3四方向の右肩に立つ青い弧と葡萄色の折布を参照。隣客を誤ってスプールにした3・4、背景で人物が混ざった5・8、髭や青の付け位置が違った2・6を再生成。2の歩行全身と6の座位で同じ衣装の形と既刊顔を確認。黒の形、抑制した青灰と黄土、朝の柔らかい光、事件の予感と朝食の決断を描き分ける。新基準の美術合格だが、後続話の衣装・顔、音声・最終校了は継続。",
+          "notes": "東京の夜の工房から朝の空港へ。卓の部品箱と一つのザック、隣の客と卵、肩紐を外してまた背負う癖を通読。右の欠け輪と胸元の折布、駒と銀のケースを再確認。",
           "references": [
+            "sg-01-manga-v5/panel-02",
+            "sg-01-manga-v5/panel-03",
+            "sg-01-manga-v5/panel-05",
+            "sg-01-manga-v5/panel-07",
             "comic-art-direction.md",
             "data/noir-art.mjs：既刊レン・マヤ",
             "lib/villains.mjs：スプール既刊",
@@ -146,7 +150,7 @@
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "工房の工具とペンダント灯、鍵の受け渡し、東京の夜を背景にした冒頭の近景。"
+              "notes": "鍵を持つ指と受け手の隙間。卓の鞄を金属の部品箱へ変更。"
             },
             {
               "panel": 2,
@@ -158,7 +162,7 @@
             },
             {
               "panel": 4,
-              "notes": "眼鏡の同一隣客、レンが自ら卵の食べ方を試す場面。目線と手、器と食物を確認。"
+              "notes": "半熟の黄身が糸を引く。切り卵は不採用。ザックは椅子の背へ。"
             },
             {
               "panel": 5,
@@ -312,71 +316,248 @@
               "第15回までの13話の全コマ比較"
             ]
           }
+        },
+        {
+          "version": "sg-01-manga-v5",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T12:53:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
+          "review": "R16の第1話全面やり直し8コマ。旧v4は保全し非上書き。東京とシンガポールの場面を明確に分け、既刊のレンとマヤ、既刊スプールの鋭い顔・灰黒の髪、v3四方向の右肩に立つ青い弧と葡萄色の折布を参照。隣客を誤ってスプールにした3・4、背景で人物が混ざった5・8、髭や青の付け位置が違った2・6を再生成。2の歩行全身と6の座位で同じ衣装の形と既刊顔を確認。黒の形、抑制した青灰と黄土、朝の柔らかい光、事件の予感と朝食の決断を描き分ける。新基準の美術合格だが、後続話の衣装・顔、音声・最終校了は継続。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-01.webp",
+              "sha256": "731ab90ae253b77c969da9bdce1da747cf13a3f7638cea663dea04bb3dabceaa",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-02.webp",
+              "sha256": "725813bb1f4d235e7884afba27ab11831c0367ac7e7966aa591660b097ae20c8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-03.webp",
+              "sha256": "c921c5bac29f1708e1fcba4811210f37a9d00f144ee8bf6b0a058eaac3823ae3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-04.webp",
+              "sha256": "5c700e956bfe63ea71257cd05ecbf9b7d7376337979eccbd18c12d5a68d6632a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-05.webp",
+              "sha256": "7e9cc4847dcc5cbb8150ef9912a89f461348f0d173431c113b90c3e74a016f97",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-06.webp",
+              "sha256": "a9985fa9bfcbdda65f5b201c88962ecdefcc6d51433c5f6e99f32fd5c05a76e2",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-07.webp",
+              "sha256": "dc5a1e56d6558baf20f06b2c7d1f46601882b4ce2af1a0c33ffb5b992a33d3a9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-01-manga-v5/panel-08.webp",
+              "sha256": "67af424020e5215f9bca1fb341a16ce88c2541ba47a82b07548e8bc5927924f6",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "東京の修理工房でレンがハルに鍵を手渡す。"
+              },
+              {
+                "panel": 2,
+                "alt": "朝のチャンギのカフェでマヤがメニューを示し、奥をスプールが通りかかる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "眼鏡の隣客がカヤトーストを半熟卵につける。"
+              },
+              {
+                "panel": 4,
+                "alt": "隣客のやり方を見ながらレンも卵にトーストをつける。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "マヤがレンにコーヒーを出す。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "スプールが琥珀の駒を止め、灰色の客が傷のある銀色のケースを持ち上げる。"
+              },
+              {
+                "panel": 7,
+                "alt": "レンがひとりで残った卵を口に運ぶ。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "マヤが街への方向を示し、レンがザックを背負って歩き出す。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-01-manga-v5",
+            "status": "pass",
+            "checkedAt": "2026-12-27T12:53:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "R16の第1話全面やり直し8コマ。旧v4は保全し非上書き。東京とシンガポールの場面を明確に分け、既刊のレンとマヤ、既刊スプールの鋭い顔・灰黒の髪、v3四方向の右肩に立つ青い弧と葡萄色の折布を参照。隣客を誤ってスプールにした3・4、背景で人物が混ざった5・8、髭や青の付け位置が違った2・6を再生成。2の歩行全身と6の座位で同じ衣装の形と既刊顔を確認。黒の形、抑制した青灰と黄土、朝の柔らかい光、事件の予感と朝食の決断を描き分ける。新基準の美術合格だが、後続話の衣装・顔、音声・最終校了は継続。",
+            "references": [
+              "comic-art-direction.md",
+              "data/noir-art.mjs：既刊レン・マヤ",
+              "lib/villains.mjs：スプール既刊",
+              "rewrite/versions/sg-01-costume-study-v3/model.webp：四方向",
+              "sg-01-manga-v4：旧版比較"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "工房の工具とペンダント灯、鍵の受け渡し、東京の夜を背景にした冒頭の近景。"
+              },
+              {
+                "panel": 2,
+                "notes": "新規再生成。マヤの髪・前掛け、レンの髪と黒紺、奥のスプールの大きな青い右肩弧、葡萄色の折布と靴・パンツまで確認。"
+              },
+              {
+                "panel": 3,
+                "notes": "隣客をスプールでない眼鏡の中年客に修正、笑顔と朝の光。二枚のトーストと卵。"
+              },
+              {
+                "panel": 4,
+                "notes": "眼鏡の同一隣客、レンが自ら卵の食べ方を試す場面。目線と手、器と食物を確認。"
+              },
+              {
+                "panel": 5,
+                "notes": "マヤの既刊結い髪と前掛け、コーヒーと残りのトースト、背景からスプールを除去。"
+              },
+              {
+                "panel": 6,
+                "notes": "既刊スプールの髭なしの顔、黒灰の髪、右肩の立体的な弧・琥珀の留め具、右指先の駒、灰色の客の銀ケースを修正・照合。"
+              },
+              {
+                "panel": 7,
+                "notes": "レンの横顔と黒い陰影、残った卵を食べる。追うのでなく自分の食事を選択した瞬間。"
+              },
+              {
+                "panel": 8,
+                "notes": "マヤが方向を示す。出発するレンの茶ザック、同じカフェの窓の光。余分な人物を除去。"
+              }
+            ]
+          },
+          "scriptSha256": "530081146f7d130434edd03cb3687b20a9a23a6582b7abcaf8515df671271cc7"
         }
       ]
     },
     "sg-02": {
-      "scriptSha256": "7b166b3ac52f0dd29a458d3462b5e173a3d923ffe03d1e8e9d05184dc194554a",
+      "scriptSha256": "a820116a794c7383ea4d6f55048fca713f9eca1147c0c1b0cea51a2881b7369a",
       "manga": {
-        "version": "sg-02-manga-v4",
+        "version": "sg-02-manga-v5",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T14:54:00+09:00",
+        "checkedAt": "2026-12-28T04:01:46+09:00",
         "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "全8コマをR16基準で再作画し既刊のノアの短い巻き毛・赤茶色シャツとレンの濃藍パーカーを照合。前版より駅の案内、車内、別れ、雨上がりの庇、地図の順序が明瞭。昼の光と黒いインク、雨の反射、全身と手元の構図を検品。駅の具体的な路線図は架空で実用案内ではない。地図メモの文字は読ませない。全巻校了・新音声は未了。",
+        "review": "ホームで同じ留め金、膝に載せ、肩に戻して別れる。ノアの髪と赤茶、駅の庇を打つ雨、通りの案内、雨脚の弱まった店内を通読。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-01.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-01.webp",
             "sha256": "479f05d22196bdeba54e3d989bbd7ad8a56f92e1d04864de6fc193ccdc9ea55b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-02.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-02.webp",
             "sha256": "7aed81ca8799411d81dcdf7d9cabf46cb0d82cfe8f314660539f8f5a9b97126d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-03.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-03.webp",
             "sha256": "c839b26033db0953d47b55edacd98fc95f8df348035542cb2891f8ecaf1fb6f9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-04.webp",
-            "sha256": "136dd7a7188a3a19876b0f62ccd4e708cdbae5815b1ef37a7f395a95822fbc7d",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-04.webp",
+            "sha256": "b37da300a6c901ad06d97b03f86c3fcda772d42fe3311dcd3ebde841fef26ad5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-05.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-05.webp",
             "sha256": "84d417be347331d33cfe36ac8e6c22446e307924f9959b7904bd137b3d7cb626",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-06.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-06.webp",
             "sha256": "8d87f95071e73a477c5fe8b48ea1bd194188dade5b6be16ae89ac80b73e2b6fb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-07.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-07.webp",
             "sha256": "418be37109c7dbec8165e96dfb18e206fd6a4e3ce6733b0cccf7dafb7b7e0052",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-02-manga-v4/panel-08.webp",
+            "path": "rewrite/versions/sg-02-manga-v5/panel-08.webp",
             "sha256": "acd2ed0b0efd9ae86f1fb5eb79e15842621f106f7c200d3a55aebdc328a05bf7",
             "width": 1536,
             "height": 1024
@@ -400,7 +581,7 @@
             },
             {
               "panel": 4,
-              "alt": "車内で旅程について話すノアとレン。"
+              "alt": "ノアとレンが車内で一つずつ膝にザックを抱え、旅程の話をする。"
             }
           ],
           [
@@ -412,11 +593,11 @@
           [
             {
               "panel": 6,
-              "alt": "雨上がりの駅の庇と排水口を歩くレン。"
+              "alt": "駅の庇から雨が落ち、レンの横で排水口に水が流れ込む。"
             },
             {
               "panel": 7,
-              "alt": "通りすがりの男性が出口の方向を示す。"
+              "alt": "案内図の横で、通りすがりの人が道を渡れる方角を指す。"
             }
           ],
           [
@@ -428,9 +609,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-02-manga-v4",
+          "version": "sg-02-manga-v5",
           "status": "pass",
-          "checkedAt": "2026-12-27T14:54:00+09:00",
+          "checkedAt": "2026-12-28T04:01:46+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -441,8 +622,12 @@
             7,
             8
           ],
-          "notes": "全8コマをR16基準で再作画し既刊のノアの短い巻き毛・赤茶色シャツとレンの濃藍パーカーを照合。前版より駅の案内、車内、別れ、雨上がりの庇、地図の順序が明瞭。昼の光と黒いインク、雨の反射、全身と手元の構図を検品。駅の具体的な路線図は架空で実用案内ではない。地図メモの文字は読ませない。全巻校了・新音声は未了。",
+          "notes": "ホームで同じ留め金、膝に載せ、肩に戻して別れる。ノアの髪と赤茶、駅の庇を打つ雨、通りの案内、雨脚の弱まった店内を通読。",
           "references": [
+            "sg-02-manga-v4/panel-02",
+            "sg-02-manga-v4/panel-03",
+            "sg-02-manga-v4/panel-05",
+            "sg-02-manga-v4/panel-07",
             "comic-art-direction.md R16/R18",
             "bpc-images固定 dd6f654: sg-02既刊人物",
             "sg-01-manga-v5 R16代表画; sg-02-manga-v3（前版）"
@@ -470,7 +655,7 @@
             },
             {
               "panel": 4,
-              "notes": "座席で自然に話す二人。ノアとレンの顔、車内の奥行き。"
+              "notes": "車窓の反射、ノアの肘とレンの肩線を確認。肩紐を除き膝上の荷物だけにした。"
             },
             {
               "panel": 5,
@@ -478,11 +663,11 @@
             },
             {
               "panel": 6,
-              "notes": "駅の庇、濡れた床・排水溝、レンの全身、旅先の光。"
+              "notes": "ザックを肩へ戻したレンの全身。庇の雨筋と排水口への流れを読む。"
             },
             {
               "panel": 7,
-              "notes": "方向を示す通りすがりの男性。案内は架空の背景。"
+              "notes": "道を尋ねるレンと標識を指す腕。周囲の雨は6から続く。"
             },
             {
               "panel": 8,
@@ -624,6 +809,181 @@
               "第15回までの13話の全コマ比較"
             ]
           }
+        },
+        {
+          "version": "sg-02-manga-v4",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T14:54:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "全8コマをR16基準で再作画し既刊のノアの短い巻き毛・赤茶色シャツとレンの濃藍パーカーを照合。前版より駅の案内、車内、別れ、雨上がりの庇、地図の順序が明瞭。昼の光と黒いインク、雨の反射、全身と手元の構図を検品。駅の具体的な路線図は架空で実用案内ではない。地図メモの文字は読ませない。全巻校了・新音声は未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-01.webp",
+              "sha256": "479f05d22196bdeba54e3d989bbd7ad8a56f92e1d04864de6fc193ccdc9ea55b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-02.webp",
+              "sha256": "7aed81ca8799411d81dcdf7d9cabf46cb0d82cfe8f314660539f8f5a9b97126d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-03.webp",
+              "sha256": "c839b26033db0953d47b55edacd98fc95f8df348035542cb2891f8ecaf1fb6f9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-04.webp",
+              "sha256": "136dd7a7188a3a19876b0f62ccd4e708cdbae5815b1ef37a7f395a95822fbc7d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-05.webp",
+              "sha256": "84d417be347331d33cfe36ac8e6c22446e307924f9959b7904bd137b3d7cb626",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-06.webp",
+              "sha256": "8d87f95071e73a477c5fe8b48ea1bd194188dade5b6be16ae89ac80b73e2b6fb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-07.webp",
+              "sha256": "418be37109c7dbec8165e96dfb18e206fd6a4e3ce6733b0cccf7dafb7b7e0052",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-02-manga-v4/panel-08.webp",
+              "sha256": "acd2ed0b0efd9ae86f1fb5eb79e15842621f106f7c200d3a55aebdc328a05bf7",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "駅員が路線図を指してレンに乗り換えを案内する。"
+              },
+              {
+                "panel": 2,
+                "alt": "ノアとレンがホームの案内表示を見上げる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "二人が路線図と宿までの道を見直す。"
+              },
+              {
+                "panel": 4,
+                "alt": "車内で旅程について話すノアとレン。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "先に降りたノアが車内のレンに手を振る。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "雨上がりの駅の庇と排水口を歩くレン。"
+              },
+              {
+                "panel": 7,
+                "alt": "通りすがりの男性が出口の方向を示す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "カフェでレンが地図に朝食の店を書き込む。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-02-manga-v4",
+            "status": "pass",
+            "checkedAt": "2026-12-27T14:54:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "全8コマをR16基準で再作画し既刊のノアの短い巻き毛・赤茶色シャツとレンの濃藍パーカーを照合。前版より駅の案内、車内、別れ、雨上がりの庇、地図の順序が明瞭。昼の光と黒いインク、雨の反射、全身と手元の構図を検品。駅の具体的な路線図は架空で実用案内ではない。地図メモの文字は読ませない。全巻校了・新音声は未了。",
+            "references": [
+              "comic-art-direction.md R16/R18",
+              "bpc-images固定 dd6f654: sg-02既刊人物",
+              "sg-01-manga-v5 R16代表画; sg-02-manga-v3（前版）"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "女性駅員とレンの案内のやりとり、茶のザック、駅の遠近。"
+              },
+              {
+                "panel": 2,
+                "notes": "巻き毛と赤茶の上着のノア、ホームの案内と同じザック。"
+              },
+              {
+                "panel": 3,
+                "notes": "今後の宿と経路を紙上で確かめる手、二人の顔と色。"
+              },
+              {
+                "panel": 4,
+                "notes": "座席で自然に話す二人。ノアとレンの顔、車内の奥行き。"
+              },
+              {
+                "panel": 5,
+                "notes": "ノアが降車して見送るレン。ザックを維持、扉が閉じる直前。"
+              },
+              {
+                "panel": 6,
+                "notes": "駅の庇、濡れた床・排水溝、レンの全身、旅先の光。"
+              },
+              {
+                "panel": 7,
+                "notes": "方向を示す通りすがりの男性。案内は架空の背景。"
+              },
+              {
+                "panel": 8,
+                "notes": "雨上がりの街路と地図メモ、レンの顔と手、カフェの暖色。"
+              }
+            ]
+          },
+          "scriptSha256": "7b166b3ac52f0dd29a458d3462b5e173a3d923ffe03d1e8e9d05184dc194554a"
         }
       ]
     },
@@ -7628,6 +7988,378 @@
             {
               "panel": 8,
               "notes": "橋の長い影と水面の細い光へ引く。肩紐の下のフードと手帳の重なり、同行二人の距離を確認。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-10": {
+      "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
+      "manga": {
+        "version": "kh-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T04:02:33+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "KH06の試写、KH07の電話、KH09の顔と比較。夕日の墨の肩と銀灰の裾、左の一房、手帳のV字と修理した縦桟の椅子、脇口の別席、上映開始の光を通読。3・4は再作画し鉛筆の混同を解消。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-01.webp",
+            "sha256": "fb49b3b9d456665f36f6f87d4f0f371d80efd14ab35590a89acb69d9fa6fdd36",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-02.webp",
+            "sha256": "66f5c12a3cfac963530cb04cd618d672397679682c5b2b42bef18525a0b3ebd3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-03.webp",
+            "sha256": "ba662deaba7ac442bdb167df94dd48d1769c24ae86da5d4b127547c11e04930c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-04.webp",
+            "sha256": "7da780f9c8649d68c9689cb66bda9220cb9a3a46c437a2740ea635dbf59ad5ec",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-05.webp",
+            "sha256": "da654030065cf425eb03274648906ba0ff45b87bd0c5f918ab221a04007aa89e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-06.webp",
+            "sha256": "8a78b681a0151374960c1110b15bae4b488d5d23d3a4fc4e00853f49d63ad947",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-07.webp",
+            "sha256": "fc848723608e3c7bcf119e54429d6b6d1c0b4f1c636e2291dd5a8c1200b9d1e4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-10-manga-v1/panel-08.webp",
+            "sha256": "8d885449fa5620a92bac9d0c327b6795598adbd3ec517fc38618f3d0a14f158f",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンと眼鏡のヴァンナックが木の椅子の脚を挟んでしゃがむ。奥では映写の試験中。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "夕日を背に、リライトが上映案内と鉛筆を手に門をくぐる。銀灰の巻き布が片脚を覆う。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンの手帳には右端に三角の切り欠きがある紙の輪郭。卓の向かいでリライトが薄く笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "門柱を挟んで向き合うレイとリライト。頬を汗が伝うレイは顎を上げている。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "脇口の丸い椅子にレイが手を置き、レンと二人で通りを遠ざかるリライトを見送る。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "親子が門を入ってくる。家主が示す壁際へレンが椅子を抱えていく。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "友人は腰掛けたままサンダルの両足を宙に浮かせ、先日電話していた男性が椅子に耳を寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "映写機のそばでレイとヴァンナックが顔を見合わせ、門のレンが映画に見入る客を見守る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T04:02:33+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "KH06の試写、KH07の電話、KH09の顔と比較。夕日の墨の肩と銀灰の裾、左の一房、手帳のV字と修理した縦桟の椅子、脇口の別席、上映開始の光を通読。3・4は再作画し鉛筆の混同を解消。",
+          "references": [
+            "kh-06-manga-v1/panel-01",
+            "kh-06-manga-v1/panel-06",
+            "kh-07-manga-v1/panel-07",
+            "kh-09-manga-v1/panel-01",
+            "kh-04-costume-study-v2/model"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "低い目線を木脚とタイルの接点に置く。シャツの格子、眼鏡、レンの肩紐を保持。"
+            },
+            {
+              "panel": 2,
+              "notes": "門を額縁にした全身。左の銀髪と斜めの縁、右手の筆記具、下衣の返りを分離。"
+            },
+            {
+              "panel": 3,
+              "notes": "初稿の方形を内向きのV字に修正。木軸はレンの右手。案内と手帳を混同させない。"
+            },
+            {
+              "panel": 4,
+              "notes": "道具を切り、左の銀髪とレイの汗に寄る。柱を境に二つの目線がぶつかる。"
+            },
+            {
+              "panel": 5,
+              "notes": "曲木の席は修理した角椅子と区別。銀灰の布と箱型の背が路地の青に遠ざかる。"
+            },
+            {
+              "panel": 6,
+              "notes": "歩く親子の足元に動線を残す。レイの黄と家主の赤、壁面は試写の光。"
+            },
+            {
+              "panel": 7,
+              "notes": "踵と床の間に空間。座面は沈まず修理した椅子の接地を第1コマと比較。"
+            },
+            {
+              "panel": 8,
+              "notes": "門に立つ影とレイの襟を残し、客席の陰影を低い位置からの反射に変える。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-11": {
+      "scriptSha256": "3359f73d7ccbb65aad3b53ef81cd62edc96310ebc1e64a5525a3658d5e4e7c6a",
+      "manga": {
+        "version": "kh-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T04:02:53+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "KH10の父子、丸椅子、銀の一房と鉛筆を追う。指を立てる二人を対比。上映の光、門外の拍手、点灯、片付け後の食卓を区別。第8コマは写真を撮る直前、チェンダは返信のみ。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-01.webp",
+            "sha256": "23054f55f64ff8325d2f9d2b1c4de0ad6ee6521e6389b82b09c879f290a0331f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-02.webp",
+            "sha256": "b4ec8f31556b03a696ee4dc3d705fb103a99c7963bdcc31efd846db105340b2c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-03.webp",
+            "sha256": "a5573941cbe4595af4756b87515f1327f9fd6880ff6bd38f0317aa1ed6d2f306",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-04.webp",
+            "sha256": "c4e16365cf2a85e54ed34c88f6c171ff35d1c5dbb5ba5c6ae9d11996859fd73c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-05.webp",
+            "sha256": "5c1aaf0677c286d458ed3ff881a521f5e893ed6d48953a74f2566f51a4927c8d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-06.webp",
+            "sha256": "da506efc5461464a04eaaa52c07cc2aeb61182736a0b346b9d7ced4a12611ea6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-07.webp",
+            "sha256": "1a3926f5861918395e580071a321a06f4ebb0a03255fbb654ac4d092b3e943d8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-11-manga-v1/panel-08.webp",
+            "sha256": "75f226f4fe9377c900b4d8c36a9a7adfbf7c24548c8bd40a221e3fad948f80ba",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "市場のバナナを指して歓声を上げる父親。隣の息子が唇に指を当てる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "桟橋が大きく映る壁の前で、年配の撮影者が手を水平にかざす。子どもがその手を見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "門の向こうをバイクが通る。レンに静かにするよう合図した客の前で、子どもたちが笑っている。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "門の外でリライトが静かに拍手をする。左胸に差した黒い鉛筆の頭が光る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "上映案内を手にしたリライトが、レイの指した箇所に目を落とす。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "丸い曲木の椅子に置かれた上映案内。折り目を挟んで左に多く、右に少なく、鉛筆の線が並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "上映の終わった中庭。レイのもとに市場の場面を見た親子が戻ってくる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "椅子を片付けたあと、レンが携帯に届いた返事を読む。レイとヴァンナックと家主の笑顔が食卓に並ぶ。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T04:02:53+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "KH10の父子、丸椅子、銀の一房と鉛筆を追う。指を立てる二人を対比。上映の光、門外の拍手、点灯、片付け後の食卓を区別。第8コマは写真を撮る直前、チェンダは返信のみ。",
+          "references": [
+            "kh-10-manga-v1/panel-05",
+            "kh-10-manga-v1/panel-06",
+            "kh-10-manga-v1/panel-08",
+            "kh-09-manga-v1/panel-06",
+            "kh-04-costume-study-v2/model"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "父親の赤いシャツと生成りの肩布。指先から投影した果物へ視線が走る。"
+            },
+            {
+              "panel": 2,
+              "notes": "手の下に顎の空間。桟橋と客席を同一画面に戻し、息子の服を合わせた。"
+            },
+            {
+              "panel": 3,
+              "notes": "手前の子供、身を屈めるレン、門を抜ける騒音の順に奥行きをとる。"
+            },
+            {
+              "panel": 4,
+              "notes": "光の切れ目に左の銀髪と真鍮の頭を残し、拍手は胸の高さで小さく。"
+            },
+            {
+              "panel": 5,
+              "notes": "掲げる側と指す側の手を区別し、夕方の門柱と人物の左右を照合。"
+            },
+            {
+              "panel": 6,
+              "notes": "紙の折り目と椅子の背の曲線を分離。小さすぎた集計を二群に描き直した。"
+            },
+            {
+              "panel": 7,
+              "notes": "上映後に戻る親子を第1コマと比較。レンを二重に描いた版は使わない。"
+            },
+            {
+              "panel": 8,
+              "notes": "上映中の背景を積んだ椅子に改め、遠方の送り手を連想させる同席者を外した。"
             }
           ]
         }

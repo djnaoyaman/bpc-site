@@ -27,8 +27,31 @@ main{max-width:1020px;margin:0 auto;padding:clamp(24px,5vw,64px) 22px 64px;min-h
 .art-panel img{display:block;width:100%;height:auto}
 @media(max-width:560px){.art-panels:not(.proof-panels){gap:6px}.view-controls button{min-height:44px}.view-controls a{min-height:44px;display:flex;align-items:center}}
 
+.panel-open{position:relative;display:block;width:100%;padding:0;border:0;background:none;color:#fff;cursor:zoom-in}
+.proof-panel .panel-open{position:absolute;inset:0;overflow:hidden}
+.panel-open span{position:absolute;right:8px;bottom:8px;border-radius:4px;padding:4px 10px;color:#fff;background:#202222;font-size:13px;font-weight:650}
+.panel-open:focus-visible{outline-offset:-4px;outline-color:#f1cc85;z-index:1}
+html:has(.panel-dialog[open]){overflow:hidden}
+.panel-dialog{
+ width:min(68rem,calc(100% - 1rem));height:min(55rem,calc(100dvh - 1rem));max-width:none;max-height:none;
+ padding:0;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);
+}
+.panel-dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.panel-dialog::backdrop{background:#191b1cd9}
+.panel-dialog header,.panel-controls{display:flex;gap:6px;justify-content:space-between;align-items:center;padding:8px}
+.panel-dialog h2{font-size:16px;margin:0 0 0 4px}
+.panel-dialog button{min-width:44px;min-height:44px;padding:4px 10px;border:1px solid #958a76;border-radius:4px;color:var(--ink);background:#fffdf8;cursor:pointer;font-size:14px}
+.panel-dialog button[aria-disabled=true]{color:#625f58;background:var(--soft);cursor:default}
+.panel-dialog button[aria-pressed=true]{color:#fff;background:#282a29}
+.panel-viewport{display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;background:#231f1a}
+.panel-viewport:focus-visible{outline-offset:-4px;outline-color:#f1cc85;z-index:1}
+.panel-viewport figure{width:100%;flex:none;margin:auto}
+.panel-viewport.is-zoomed figure{width:200%;align-self:flex-start;margin-left:0}
+.panel-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel-controls p{grid-column:1/-1;margin:0;text-align:center;color:var(--muted);font-size:13px}
+
 .dialogue audio{display:block;width:100%;max-width:100%;margin-top:10px;height:42px}.filter fieldset label{display:inline-flex;align-items:center;gap:5px;min-height:44px;cursor:pointer}.filter fieldset input{accent-color:#4c5b48}
-@media print{.dialogue audio{display:none}}
+@media print{.dialogue audio,.panel-dialog,.panel-open span{display:none!important}}
 
 /* Research-only costume lookbook, independent of the reading and completion UI. */
 .study-gallery{max-width:1180px}.study-heading{max-width:760px;margin-bottom:36px}.study-heading h1{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-weight:600;font-size:clamp(32px,6vw,60px);line-height:1.25;margin-bottom:16px}.study-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px}.study-card{min-width:0;border-bottom:1px solid var(--line);padding-bottom:20px}.study-image{display:flex;align-items:center;justify-content:center;background:#f5f1e9;min-height:0}.study-image img{display:block;width:100%;height:auto;object-fit:contain}.study-caption{padding-top:16px}.study-region{color:var(--muted);font-size:13px;margin:0 0 2px}.study-caption h2{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-size:27px;margin:0 0 8px}.study-caption p{margin:0 0 10px}.study-caption details{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}.study-caption details summary,.study-archive summary{cursor:pointer;min-height:44px}.study-archive{margin-top:36px}.study-archive>summary{font-weight:650;display:list-item}.study-archive .study-grid{margin-top:18px}@media(max-width:650px){.study-grid{grid-template-columns:minmax(0,1fr);gap:28px}.study-caption h2{font-size:23px}} 

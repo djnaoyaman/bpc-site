@@ -119,6 +119,11 @@ const clean=targets.map(e=>{
     if(!qa||qa.revision!==ART_DIRECTION||qa.version!==a.version||!['pass','recheck'].includes(qa.status)||!qa.checkedAt||!qa.notes?.trim()||!Array.isArray(qa.references)||!qa.references.length||
       !Array.isArray(qa.panelsReviewed)||JSON.stringify(qa.panelsReviewed)!==JSON.stringify(a.assets.map(x=>x.panel)))throw Error('Missing art direction review '+e.id);
     if(qa.status==='pass'&&(!qa.axes||ART_AXES.some(k=>qa.axes[k]!=='pass')||!Array.isArray(qa.panelNotes)||qa.panelNotes.length!==a.assets.length||qa.panelNotes.some((p,i)=>p.panel!==a.assets[i].panel||!p.notes?.trim())))throw Error('Incomplete art direction pass '+e.id);
+    if(qa.status==='pass'){
+     // Readers identify individual panels by their descriptions in the zoom dialog.
+     const unique=items=>new Set(items.map(t=>t.normalize('NFKC').replace(/\s+/gu,'').trim())).size===items.length;
+     if(!unique(a.scenes.flat().map(p=>p.alt))||!unique(qa.panelNotes.map(p=>p.notes)))throw Error('Repeated panel description or review '+e.id);
+    }
     artReview={status:qa.status,revision:qa.revision};
     return qa.status==='pass';
 

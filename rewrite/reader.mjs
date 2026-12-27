@@ -1,4 +1,4 @@
-import data from './data.mjs?v=1400af6f134ffbb9';
+import data from './data.mjs?v=76e1e70e48904a30';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -50,14 +50,82 @@ function renderResults(){
  }).join('')||'<p>条件に合う話がありません。検索語を変えてください。</p>';
 }
 // Individual high-resolution art is aligned to scenes, with text and translations retained.
+function panelButton(panel,image){
+ return '<button class="panel-open" type="button" aria-haspopup="dialog" aria-label="第'+panel.panel+'コマを拡大。'+e(panel.alt)+'">'+image+'<span aria-hidden="true">拡大</span></button>';
+}
 function artPanels(art,scene,approved){
  if(!art)return '';
  const hidden=approved?'':' hidden';
- if(art.format==='panels')return '<div class="art-panels"'+hidden+'>'+art.scenes[scene].map((p,i)=>'<figure class="art-panel"><img src="./'+e(p.path)+'" alt="'+e(p.alt)+'" '+(scene===0&&i===0&&approved?'fetchpriority="high"':'loading="lazy"')+' decoding="async" width="'+p.width+'" height="'+p.height+'"></figure>').join('')+'</div>';
+ if(art.format==='panels')return '<div class="art-panels"'+hidden+'>'+art.scenes[scene].map((p,i)=>'<figure class="art-panel">'+panelButton(p,'<img src="./'+e(p.path)+'" alt="'+e(p.alt)+'" '+(scene===0&&i===0&&approved?'fetchpriority="high"':'loading="lazy"')+' decoding="async" width="'+p.width+'" height="'+p.height+'">')+'</figure>').join('')+'</div>';
  return '<div class="art-panels proof-panels"'+hidden+'>'+art.scenes[scene].map(panel=>{
   const column=(panel.panel-1)%art.columns,row=Math.floor((panel.panel-1)/art.columns);
-  return '<figure class="proof-panel" style="--panel-ratio:'+art.width/art.columns+'/'+art.height/art.rows+'"><img src="./'+e(art.path)+'" alt="'+e(panel.alt)+'" loading="lazy" decoding="async" width="'+art.width+'" height="'+art.height+'" style="--panel-w:'+art.columns*100+'%;--panel-h:'+art.rows*100+'%;--panel-x:'+(-100*column)+'%;--panel-y:'+(-100*row)+'%"></figure>';
+  return '<figure class="proof-panel" style="--panel-ratio:'+art.width/art.columns+'/'+art.height/art.rows+'">'+panelButton(panel,'<img src="./'+e(art.path)+'" alt="'+e(panel.alt)+'" loading="lazy" decoding="async" width="'+art.width+'" height="'+art.height+'" style="--panel-w:'+art.columns*100+'%;--panel-h:'+art.rows*100+'%;--panel-x:'+(-100*column)+'%;--panel-y:'+(-100*row)+'%">')+'</figure>';
  }).join('')+'</div>';
+}
+function bindPanelViewer(){
+ const panels=[...main.querySelectorAll('.panel-open')];
+ if(!panels.length)return;
+ const dialog=document.createElement('dialog');
+ dialog.className='panel-dialog';
+ dialog.setAttribute('aria-labelledby','panel-viewer-title');
+ dialog.setAttribute('aria-describedby','panel-viewer-status');
+ dialog.innerHTML=`<header><h2 id="panel-viewer-title">漫画のコマ</h2><button type="button" class="panel-close" autofocus>閉じる</button></header>
+ <div class="panel-viewport" role="region" aria-label="コマの画像" tabindex="0"></div>
+ <div class="panel-controls"><button type="button" class="panel-prev">前のコマ</button><button type="button" class="panel-zoom" aria-pressed="false">拡大</button><button type="button" class="panel-next">次のコマ</button><p id="panel-viewer-status" role="status"></p></div>`;
+ main.append(dialog);
+
+ const viewport=dialog.querySelector('.panel-viewport');
+ const close=dialog.querySelector('.panel-close');
+ const previous=dialog.querySelector('.panel-prev');
+ const next=dialog.querySelector('.panel-next');
+ const zoom=dialog.querySelector('.panel-zoom');
+ const status=dialog.querySelector('[role=status]');
+ let opener, index;
+ function setZoom(enabled){
+  zoom.setAttribute('aria-pressed',String(enabled));
+  viewport.classList.toggle('is-zoomed',enabled);
+  viewport.scrollTo(0,0);
+ }
+ function showPanel(position){
+  if(position<0||position>=panels.length)return;
+  index=position;
+  const figure=panels[index].parentElement.cloneNode(false);
+  const image=panels[index].querySelector('img').cloneNode();
+  image.loading='eager';
+  image.removeAttribute('fetchpriority');
+  figure.append(image);
+  viewport.replaceChildren(figure);
+  setZoom(false);
+  previous.setAttribute('aria-disabled',String(index===0));
+  next.setAttribute('aria-disabled',String(index===panels.length-1));
+  status.textContent=(index+1)+' / '+panels.length+' コマ';
+ }
+ panels.forEach((panel,position)=>panel.addEventListener('click',()=>{
+  opener=panel;
+  showPanel(position);
+  dialog.showModal();
+ }));
+ previous.addEventListener('click',()=>showPanel(index-1));
+ next.addEventListener('click',()=>showPanel(index+1));
+ zoom.addEventListener('click',()=>setZoom(zoom.getAttribute('aria-pressed')==='false'));
+ close.addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('close',()=>{if(opener?.isConnected&&!dialog.open)opener.focus({preventScroll:true});});
+ dialog.addEventListener('keydown',ev=>{
+  if(ev.key==='Tab'&&!ev.altKey&&!ev.ctrlKey&&!ev.metaKey){
+   const last=ev.shiftKey?close:next;
+   if(ev.target===last){
+    ev.preventDefault();
+    (ev.shiftKey?next:close).focus();
+   }
+   return;
+  }
+  if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;
+  if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight')return;
+  // Magnified artwork can be panned with the arrow keys when the image area has focus.
+  if(ev.target===viewport&&viewport.classList.contains('is-zoomed'))return;
+  ev.preventDefault();
+  showPanel(index+(ev.key==='ArrowLeft'?-1:1));
+ });
 }
 function renderEpisode(r){
  const c=arcs.find(a=>a.id===r.countryId),i=eps.indexOf(r);
@@ -71,6 +139,7 @@ function renderEpisode(r){
   return clip?'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
  };
  main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1 tabindex="-1">'+e(r.title)+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳<span aria-hidden="true"> '+(translate?'ON':'OFF')+'</span></button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+'<span aria-hidden="true">'+(approved?'を隠す':'を表示')+'</span></button>':'')+'</div>'+(artPass?'<p class="notice">新脚本と美術基準に対応した検品済み漫画です。'+(r.media.audio?'台詞ごとの新音声も再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':approved?'<p class="notice">新しい美術基準で再検品中の漫画です。旧版の画像は保持しています。完成数には含みません。</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?'改稿脚本（深化・素材制作中）。'+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header><div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">読了<span aria-hidden="true">'+(readIds.has(r.id)?'済み · 取り消す':'にする')+'</span></button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav><p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
+ bindPanelViewer();
  const players=[...main.querySelectorAll('audio')];
  players.forEach(a=>a.addEventListener('play',()=>players.forEach(p=>{if(p!==a)p.pause()})));
  document.querySelector('#proof-toggle')?.addEventListener('click',ev=>{

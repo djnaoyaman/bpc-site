@@ -1,5 +1,6 @@
 """From the repository root, serve the reader on localhost:8803 and run this file with Playwright.
 BPC_CHROME optionally selects an installed Chromium executable.
+BPC_READER_URL optionally selects a different local reader URL.
 """
 import json
 import os
@@ -19,17 +20,17 @@ episodes_by_id = {episode["id"]: episode for episode in episodes}
 releases = read_json("editorial/rewrite/release-manifest.json")["episodes"]
 studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 
-root = "http://127.0.0.1:8803/rewrite/"
+root = os.environ.get("BPC_READER_URL", "http://127.0.0.1:8803/rewrite/")
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
-expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo") for number in range(1, 13)]
+expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo", "we", "ee", "us") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
 final_arc_ids = [e["id"] for e in episodes if e["countryId"] in {"au","tw","uz","neva","oman","fr","es"}]
 assert len(final_arc_ids) == 42
-expanded_ids += final_arc_ids
-assert len(expanded_ids) == len(set(expanded_ids)) == 119
-chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (7, 12)}
+expanded_ids += final_arc_ids + ["sg-01", "sg-02"]
+assert len(expanded_ids) == len(set(expanded_ids)) == 157
+chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (7, 12), "sg": (5, 8), "we": (8, 14), "ee": (8, 14), "us": (8, 14)}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
 assert len(latest_studies) == 29
@@ -190,6 +191,76 @@ def check_reading_progress(page):
     expect(page.get_by_role("status")).to_have_text(f"読了 0 / {stats['script']} 話")
 
 
+def check_panel_viewer(page, touch):
+    episode_id = manga_ids[0]
+    open_episode(page, episode_id)
+    panels = page.locator(".panel-open")
+    panel_count = panels.count()
+    assert panel_count > 2
+    dialog = page.get_by_role("dialog", name="漫画のコマ")
+    previous = dialog.get_by_role("button", name="前のコマ")
+    following = dialog.get_by_role("button", name="次のコマ")
+    close = dialog.get_by_role("button", name="閉じる")
+    zoom = dialog.get_by_role("button", name="拡大")
+    viewport = dialog.get_by_role("region", name="コマの画像")
+    status = dialog.get_by_role("status")
+    progress = page.evaluate("localStorage.getItem('bpc.rewrite.reader.v1')")
+
+    panels.first.scroll_into_view_if_needed()
+    scroll_before = page.evaluate("scrollY")
+    if touch:
+        panels.first.tap()
+    else:
+        panels.first.press("Enter")
+    expect(dialog).to_be_visible()
+    expect(close).to_be_focused()
+    expect(previous).to_have_attribute("aria-disabled", "true")
+    expect(status).to_have_text(f"1 / {panel_count} コマ")
+    if touch:
+        following.tap()
+    else:
+        page.keyboard.press("ArrowLeft")
+        expect(status).to_have_text(f"1 / {panel_count} コマ")
+        page.keyboard.press("ArrowRight")
+    expect(status).to_have_text(f"2 / {panel_count} コマ")
+    for attribute in ("src", "alt"):
+        expect(viewport.locator("img")).to_have_attribute(attribute, panels.nth(1).locator("img").get_attribute(attribute))
+    if touch:
+        zoom.tap()
+    else:
+        zoom.press("Space")
+    expect(zoom).to_have_attribute("aria-pressed", "true")
+    assert viewport.evaluate("area => area.scrollWidth > area.clientWidth")
+    check_layout(page, "zoomed panel")
+    if touch:
+        close.tap()
+    else:
+        for _ in range(8):
+            page.keyboard.press("Tab")
+            assert dialog.evaluate("element => element.contains(document.activeElement)")
+        page.keyboard.press("Escape")
+    expect(dialog).to_be_hidden()
+    expect(panels.first).to_be_focused()
+    assert page.evaluate("scrollY") == scroll_before
+    assert page.url == root + "#" + episode_id
+    assert page.evaluate("localStorage.getItem('bpc.rewrite.reader.v1')") == progress
+
+    panels.last.press("Space")
+    expect(status).to_have_text(f"{panel_count} / {panel_count} コマ")
+    expect(zoom).to_have_attribute("aria-pressed", "false")
+    expect(following).to_have_attribute("aria-disabled", "true")
+    page.keyboard.press("ArrowRight")
+    expect(status).to_have_text(f"{panel_count} / {panel_count} コマ")
+    page.keyboard.press("ArrowLeft")
+    expect(status).to_have_text(f"{panel_count - 1} / {panel_count} コマ")
+    page.evaluate("location.hash = 'mx-05'")
+    expect(dialog).to_have_count(0)
+    expect(page.get_by_role("heading", level=1)).to_be_focused()
+    page.go_back()
+    expect(dialog).to_be_hidden()
+    expect(original_link(page, episode_id)).to_be_visible()
+
+
 def check_keyboard_navigation(page):
     page.goto(root, wait_until="domcontentloaded")
     page.keyboard.press("Tab")
@@ -268,7 +339,7 @@ def check_costumes(page):
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch(headless=True, executable_path=chrome, args=["--disable-dev-shm-usage"])
     for width in (390, 1280):
-        page = browser.new_page(viewport={"width": width, "height": 844})
+        page = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
         check_filters(page)
@@ -284,12 +355,13 @@ with sync_playwright() as playwright:
             check_layout(page, episode_id)
         check_reading_progress(page)
         check_keyboard_navigation(page)
+        check_panel_viewer(page, touch=width == 390)
         check_costumes(page)
         assert not errors, errors
         print(
             f"{width}px: {len(manga_ids)} manga / {panels} decoded panels, "
             f"{len(expanded_ids)} bilingual scripts, 29 costume studies / {len(archived_studies)} archived, "
-            "filters, translations, reading progress, keyboard and history navigation, and layout"
+            "filters, translations, reading progress, panel viewer, keyboard and history navigation, and layout"
         )
         page.close()
     browser.close()

@@ -1176,5 +1176,34 @@
     "reported": "ラ・ボカにある色鮮やかな家と街路博物館。旧鉄道の経路と住民・芸術家が関わった再生の背景。",
     "adapted": "ピラール、ブルーノの看板仕事と食堂、出会いは創作。実在の画家や店舗の作品を再現しない。",
     "kind": "context"
+  },
+  "cl05": {
+    "title": "Chile Travel / Magic Elevators of Valparaíso: Heritage Treasures",
+    "url": "https://chile.travel/en/blog/magic-elevators-of-valparaiso-heritage-treasures-2/",
+    "reported": "コンセプシオンやアレグレの丘、昇降機と周辺の街並みを紹介。運行状況は時点によって変わり得る。",
+    "adapted": "徒歩競技、道順、人物、会話は創作。",
+    "related": [
+      "cl01",
+      "cl03",
+      "cl04"
+    ]
+  },
+  "au05": {
+    "title": "Broken Hill City Art Gallery / About",
+    "url": "https://www.bhartgallery.com.au/About",
+    "reported": "旧Sully’s Emporiumの商店建物を保存・改修して美術館が2004年に移転したことを紹介。",
+    "adapted": "レンの街歩き、ネルのホール、再会と会話は創作。",
+    "related": [
+      "au04"
+    ]
+  },
+  "uz05": {
+    "title": "UNESCO / Palov culture and tradition (2016)",
+    "url": "https://ich.unesco.org/en/RL/palov-culture-and-tradition-01166",
+    "reported": "米・肉・香辛料・野菜などで作られるパロフを普段の食事やもてなし・行事で分け合う文化を記録。2016年代表一覧表記載。",
+    "adapted": "宿の三人の食事、店、旅程と会話は創作。",
+    "related": [
+      "uz03"
+    ]
   }
 }

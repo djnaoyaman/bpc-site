@@ -803,14 +803,40 @@
         "F27",
         "F44"
       ],
-      "path": "rewrite/versions/nz-04-costume-study-v1/model.webp",
-      "sha256": "a3bea9ba7ed25f0b4355bf2009eb7781c9d38cd4df66e4ee51c43644438447d1",
+      "path": "rewrite/versions/nz-04-costume-study-v2/model.webp",
+      "sha256": "0c7421da0bb1739d1b53de0f7b995b55a25d45484fcaf87e0ba5e23132f1ed34",
       "width": 1536,
       "height": 1024,
-      "review": "前後左右を目視。顔と性別は旧画の照合前の暫定。後ろへ流れる布の長さ・右肩の黄の位置と星図円盤を着用設定で厳密に指定する。",
+      "review": "正面・右側面・背面・左側面を目視。着用者の右肩の薄黄、円形の星図留め具、空間を包む青灰の透過層と腰の交差、後ろへ流れる裾と靴の連続性を確認。身体と顔の既刊照合、着座・歩行時の布と風、実際のコマでの一貫性は未確定。",
       "source": "本チャットで独自制作した衣装研究。既刊およびユーザー提示写真の造形原理を参照。実物、モデル、商標のコピー・写真転載は行わない。",
       "designRevision": "runway-20261227",
-      "designSummary": "青灰の透ける布が後ろへ大きな弧を描く。薄黄の肩、星図を示す襟、細い脚。"
+      "designSummary": "青灰の薄布が肩から離れ、大きく湾曲しながら背面と脚を包む。着用者右肩の薄黄、星図襟の円盤、交差する黒灰の仕立てと細い脚。",
+      "viewOrder": [
+        "front",
+        "right",
+        "back",
+        "left"
+      ],
+      "previousVersions": [
+        {
+          "name": "予報師",
+          "status": "draft",
+          "references": [
+            "F05",
+            "F16",
+            "F27",
+            "F44"
+          ],
+          "path": "rewrite/versions/nz-04-costume-study-v1/model.webp",
+          "sha256": "a3bea9ba7ed25f0b4355bf2009eb7781c9d38cd4df66e4ee51c43644438447d1",
+          "width": 1536,
+          "height": 1024,
+          "review": "前後左右を目視。顔と性別は旧画の照合前の暫定。後ろへ流れる布の長さ・右肩の黄の位置と星図円盤を着用設定で厳密に指定する。",
+          "source": "本チャットで独自制作した衣装研究。既刊およびユーザー提示写真の造形原理を参照。実物、モデル、商標のコピー・写真転載は行わない。",
+          "designRevision": "runway-20261227",
+          "designSummary": "青灰の透ける布が後ろへ大きな弧を描く。薄黄の肩、星図を示す襟、細い脚。"
+        }
+      ]
     },
     "vn-08": {
       "name": "バオ",

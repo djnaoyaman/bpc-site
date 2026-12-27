@@ -1566,65 +1566,65 @@
     "sg-06": {
       "scriptSha256": "f1e9cc5e80cb5b844ea761c55d35715f72be31ffe68567f627cbe5040c47483e",
       "manga": {
-        "version": "sg-06-manga-v1",
+        "version": "sg-06-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T09:05:00+09:00",
-        "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
-        "review": "5場面8コマ。既刊サムの眼鏡・青緑のシャツ・黄土のエプロン、ファリドのシャツと髭・自転車、レンのザックの色と形。故障した同じザックを持参し、地図の話、スライダーのみの交換、修理後のザックとファリドの紙を照合。工具・店・布の細部は架空。 音声照合と完成版確認は未実施。",
+        "checkedAt": "2026-12-27T18:01:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "旧v1で修理前後の繰り返し構図とザックの所在を再検品し、1–3、5、7番を更新。既刊のレン・サム・ファリドの顔と装い、店内外、同じザックと地図、修理したスライダー、契約紙と自転車を全8コマで照合。音声・最終校了は未了。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-01.webp",
-            "sha256": "dc357cd85ac3d5f937935ecda6e7e63f3c1aa85e535bcddd4c5d6b9c15fd1e30",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-01.webp",
+            "sha256": "4baa6cbe09616868ab8bacf43cd43a6a7a555d53ee0e2ee399ca75e1ce7ae13c",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-02.webp",
-            "sha256": "6045bee478630a6efaa445445f3251d224307eeeec4c6f2f17c807bc0d54975b",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-02.webp",
+            "sha256": "6f6dd51ef136ac250c9e7cad832a372d1227bd4c6e77a53186fefb587247914a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-03.webp",
-            "sha256": "88d0092b7cdbb0fa82ec582647ffc5142b02dd56936c22e3a09d27ce281afe14",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-03.webp",
+            "sha256": "be4c03235d760928b84c96868f0b8b55302e96d8822fe28cc03719dda43d6d2e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-04.webp",
             "sha256": "3fcd4846b14035d1cfb5db1623f2779d92842c310f2b47da69d1d0847a8ecc1f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-05.webp",
-            "sha256": "6b5608f7371b7cdf13e159f38db85ca75b4895d7f6bd40be3abd63c6ad9f0ab5",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-05.webp",
+            "sha256": "4d34749a5e87d3d0178ffdcb13d1eac383f599b972adef59319b729586798f2a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-06.webp",
             "sha256": "24cbb7c4b3e658749a8fedbaac55a8936a4911018f03fd04bacab180e82ad072",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-07.webp",
-            "sha256": "cf009639c9045f99621863e8bf4b02ad41e1c755c165a465a34f85f22361492e",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-07.webp",
+            "sha256": "823be2ce4206f63c62e15d9279a546467940805d9efccb5cc0b5205b5976e22d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-06-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/sg-06-manga-v2/panel-08.webp",
             "sha256": "1adcb15138b94e0cfe5f4b30e29447cd56c21611aa54fba8165192e7e9bd549b",
             "width": 1536,
             "height": 1024
@@ -1634,17 +1634,17 @@
           [
             {
               "panel": 1,
-              "alt": "ザックを背負い修理屋サムを訪ねる。"
+              "alt": "ザックを背負い修理店を訪ねるレン。"
             },
             {
               "panel": 2,
-              "alt": "カウンターにザックを置き、サムが状態を確認する。"
+              "alt": "サムがザックの壊れたファスナーを確認する。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "サムが修理の理由を尋ね、レンが説明する。"
+              "alt": "サムが旅をしてきたザックを見ながらレンと話す。"
             }
           ],
           [
@@ -1656,7 +1656,7 @@
           [
             {
               "panel": 5,
-              "alt": "ザックのファスナーを修理するサム。"
+              "alt": "昼食のあとレンが修理店に戻り、サムが直したザックを見せる。"
             },
             {
               "panel": 6,
@@ -1676,9 +1676,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-06-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-06-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T18:01:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -1689,15 +1689,191 @@
             7,
             8
           ],
-          "notes": "ザック修理の場面の画角と光が類似。道具の機能、手と素材の質感、修理前後の識別と影を再検品。",
+          "notes": "旧v1で修理前後の繰り返し構図とザックの所在を再検品し、1–3、5、7番を更新。既刊のレン・サム・ファリドの顔と装い、店内外、同じザックと地図、修理したスライダー、契約紙と自転車を全8コマで照合。音声・最終校了は未了。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "既刊レン・サム・ファリドの固定画",
+            "R16 シンガポール第1–5話",
+            "シンガポール第6話正本と旧v1の全コマ"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "屋外から入店、ザック一つ、サムの眼鏡と前掛け。"
+            },
+            {
+              "panel": 2,
+              "notes": "交換前の部品を拡大し、傷と金具、手を確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "旅の道具の話を手の動きと視線で対話。"
+            },
+            {
+              "panel": 4,
+              "notes": "地図に移る視点と修理待ち。"
+            },
+            {
+              "panel": 5,
+              "notes": "午後の帰店、ザックはカウンターのみ。"
+            },
+            {
+              "panel": 6,
+              "notes": "古いスライダーと新しいスライダー、縫い目。"
+            },
+            {
+              "panel": 7,
+              "notes": "修理後のザックと契約紙、背景の別物を確認。"
+            },
+            {
+              "panel": 8,
+              "notes": "ファリドの自転車と並んで歩く。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-06-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T09:05:00+09:00",
+          "source": "本チャット内蔵生成で独立8コマを新規作画。漫画の人物と画風は既刊のユーザー所有BPC資料を参照、新規素材は版別に保全。",
+          "review": "5場面8コマ。既刊サムの眼鏡・青緑のシャツ・黄土のエプロン、ファリドのシャツと髭・自転車、レンのザックの色と形。故障した同じザックを持参し、地図の話、スライダーのみの交換、修理後のザックとファリドの紙を照合。工具・店・布の細部は架空。 音声照合と完成版確認は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-01.webp",
+              "sha256": "dc357cd85ac3d5f937935ecda6e7e63f3c1aa85e535bcddd4c5d6b9c15fd1e30",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-02.webp",
+              "sha256": "6045bee478630a6efaa445445f3251d224307eeeec4c6f2f17c807bc0d54975b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-03.webp",
+              "sha256": "88d0092b7cdbb0fa82ec582647ffc5142b02dd56936c22e3a09d27ce281afe14",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-04.webp",
+              "sha256": "3fcd4846b14035d1cfb5db1623f2779d92842c310f2b47da69d1d0847a8ecc1f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-05.webp",
+              "sha256": "6b5608f7371b7cdf13e159f38db85ca75b4895d7f6bd40be3abd63c6ad9f0ab5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-06.webp",
+              "sha256": "24cbb7c4b3e658749a8fedbaac55a8936a4911018f03fd04bacab180e82ad072",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-07.webp",
+              "sha256": "cf009639c9045f99621863e8bf4b02ad41e1c755c165a465a34f85f22361492e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-06-manga-v1/panel-08.webp",
+              "sha256": "1adcb15138b94e0cfe5f4b30e29447cd56c21611aa54fba8165192e7e9bd549b",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "ザックを背負い修理屋サムを訪ねる。"
+              },
+              {
+                "panel": 2,
+                "alt": "カウンターにザックを置き、サムが状態を確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "サムが修理の理由を尋ね、レンが説明する。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "サムが地図を広げ配達経路を説明する。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "ザックのファスナーを修理するサム。"
+              },
+              {
+                "panel": 6,
+                "alt": "交換したスライダーと縫い目を確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "店先でファリドが契約の紙を持ち、レンが声を掛ける。"
+              },
+              {
+                "panel": 8,
+                "alt": "レンは直ったザックを背負い、自転車を押すファリドと歩く。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-06-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "ザック修理の場面の画角と光が類似。道具の機能、手と素材の質感、修理前後の識別と影を再検品。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-07": {
       "scriptSha256": "1ee71c06ff3f73d548fceefa426323eb1da5affa0f1e58d6549464025e37d52c",
@@ -3892,6 +4068,184 @@
             {
               "panel": 8,
               "notes": "電話を机に置いた後、同じ木片、宿の静かな夜、手と髪の整合。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-09": {
+      "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da",
+      "manga": {
+        "version": "th-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T18:01:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "5場面の独立8コマ。延泊代、予算、棚の修理、食べ歩き、電話と店へ戻るまでの時間順、レンのザック、マイ・ラット・ノックの衣装と顔を確認。ノックの左青布を全コマで統一。電話前にラットが食卓にいる候補を不採用とし再制作。翌話の荷物引渡しは先取りしない。音声と最終校了は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-09-manga-v1/panel-01.webp",
+            "sha256": "57173eb6c3d73734c78ca4c7f1cc13a8f0d630d30449cc540fe63529707822b6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-09-manga-v1/panel-02.webp",
+            "sha256": "41beefccf27942253af02186dd66190a71c520db5ce8aa4de16da6e4cfbdbabf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-09-manga-v1/panel-03.webp",
+            "sha256": "b041005f534d9c0c6a94e2e17b317ff718d8c1081204de78b45930fef39201c3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-09-manga-v1/panel-04.webp",
+            "sha256": "c317417a40e04e89112ba238cbeb17a0eeaa0d25d8ac2233fcfd04b9edc64d6a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-09-manga-v1/panel-05.webp",
+            "sha256": "6efcf8d220a41afe272d2d3fc49279eea05bfed8c3627526920e4bac4572ba21",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-09-manga-v1/panel-06.webp",
+            "sha256": "1845f7b62436bddab6784ca1546884a1e435e82220b287cee48f6e782ee428e5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-09-manga-v1/panel-07.webp",
+            "sha256": "b82454738dd208f317367842fce614999575f66f9246f0b2acac1c5965905f52",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-09-manga-v1/panel-08.webp",
+            "sha256": "bd37d800e07767b50de336772300117a1cb9250e6591856096d031ab035c6b80",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "マイとレンが宿の延泊を相談する。"
+            },
+            {
+              "panel": 2,
+              "alt": "財布を開き北行きの交通費を計算するレン。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ラットの店で棚を修理するレンとラット。"
+            },
+            {
+              "panel": 4,
+              "alt": "夕方、川辺でレンとノックが屋台料理を食べる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンがノックの翌朝の仕事を尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "笑いながら最後の串をノックに手渡すレン。"
+            },
+            {
+              "panel": 7,
+              "alt": "ラットからの電話が鳴りノックが受ける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "包んだデザートを持ってラットの店へ戻る二人。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T18:01:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "5場面の独立8コマ。延泊代、予算、棚の修理、食べ歩き、電話と店へ戻るまでの時間順、レンのザック、マイ・ラット・ノックの衣装と顔を確認。ノックの左青布を全コマで統一。電話前にラットが食卓にいる候補を不採用とし再制作。翌話の荷物引渡しは先取りしない。音声と最終校了は未了。",
+          "references": [
+            "タイ第8話 R16固定画",
+            "既刊レン・マイ・ラット・ノック",
+            "タイ第9話原稿・次話の正本"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "マイの黒髪のボブと宿帳、レンの財布。"
+            },
+            {
+              "panel": 2,
+              "notes": "財布と紙幣、交通費の計算、ザック。"
+            },
+            {
+              "panel": 3,
+              "notes": "棚の固定金具を直す手、ラットの前掛けと袖。"
+            },
+            {
+              "panel": 4,
+              "notes": "夕景、屋台の串と果物、青布は左手。"
+            },
+            {
+              "panel": 5,
+              "notes": "二人の視線と明日の仕事への会話。"
+            },
+            {
+              "panel": 6,
+              "notes": "ノックの左青布、最後の串、二人の笑顔。"
+            },
+            {
+              "panel": 7,
+              "notes": "携帯電話、左青布、開いた財布と食事。"
+            },
+            {
+              "panel": 8,
+              "notes": "川辺の店、包装したデザート、左青布、ラットの前掛け。"
             }
           ]
         }

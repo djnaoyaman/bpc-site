@@ -79,7 +79,8 @@
     "reported": "ホイアンの宿で家族や宿泊客と食べ、英語を教え、街を案内された本人の記録。",
     "adapted": "宿での食事と家族・旅行者との交流を着想にした。架空の宿、リンの家族、旅行者、会話、仕事場の事件は創作。",
     "related": [
-      "vn05"
+      "vn05",
+      "vn06"
     ]
   },
   "in01": {
@@ -150,7 +151,10 @@
     "title": "Kanako｜旅好きフリーランス「ベトナム鉄道16時間の旅」",
     "url": "https://note.com/kanako_kurihara/n/n3fb86d80595f",
     "reported": "2025年のハノイからダナンへの鉄道旅。途中から乗車した同室の旅行者と挨拶・交流をし、朝に飲み物の車内販売があり、ハイヴァン峠を経た本人の記録。",
-    "adapted": "レンとズエン、会話、ミシンを運ぶ旅は創作。実在列車の時刻・便・規則を案内するものではない。"
+    "adapted": "レンとズエン、会話、ミシンを運ぶ旅は創作。実在列車の時刻・便・規則を案内するものではない。",
+    "related": [
+      "vn07"
+    ]
   },
   "np01": {
     "title": "Walking In Circles, Everest Base Camp (Part 2): A Day-to-Day Trekking Guide",
@@ -834,14 +838,20 @@
     "title": "Vietnam Tourism / The perfect weekend in Ha Noi",
     "url": "https://vietnam.travel/things-to-do/perfect-weekend-ha-noi/",
     "reported": "ホアンキエム湖とハノイのフォーを含む街歩きの背景。",
-    "adapted": "フォーの店・修理屋・ミシンの受け渡しは創作。資料の実名店とは異なる。"
+    "adapted": "フォーの店・修理屋・ミシンの受け渡しは創作。資料の実名店とは異なる。",
+    "related": [
+      "vn07"
+    ]
   },
   "vn05": {
     "kind": "context",
     "title": "Vietnam Tourism / Explore the food of Hoi An",
     "url": "https://vietnam.travel/things-to-do/explore-food-hoi-an/",
     "reported": "ホイアンの料理カオラウの麺、香草などの食文化。",
-    "adapted": "店・料理を食べる二人・雨の日の仕事は創作。"
+    "adapted": "店・料理を食べる二人・雨の日の仕事は創作。",
+    "related": [
+      "vn06"
+    ]
   },
   "np03": {
     "kind": "context",
@@ -1204,6 +1214,104 @@
     "adapted": "宿の三人の食事、店、旅程と会話は創作。",
     "related": [
       "uz03"
+    ]
+  },
+  "kh06": {
+    "kind": "context",
+    "title": "Bophana Audiovisual Resource Center, About the Center",
+    "url": "https://bophana.org/abouts?lang=en",
+    "reported": "カンボジアの映像・写真・音声資料を収集し、公開アクセスを提供する実在の文化機関。映像を読み解く教育・制作の意義を紹介。",
+    "adapted": "映画の名義を巡る事件、リライト、レイ、工房・中庭での上映、撮影者と写真はすべて架空。実在の機関の出来事・協賛契約ではない。",
+    "related": [
+      "kh04",
+      "kh07"
+    ]
+  },
+  "kh07": {
+    "kind": "context",
+    "title": "UNESCO Creative Cities Network, Battambang",
+    "url": "https://www.unesco.org/en/creative-cities/battambang",
+    "reported": "バッタンバンの米を基盤とする食文化、川沿いのナイトマーケットなど地域の食文化を紹介。",
+    "adapted": "食堂、屋台、会場、中庭、映画の観客・料理の具体的な場面は創作。制度登録年は劇中で断定しない。",
+    "related": [
+      "kh01",
+      "kh05",
+      "kh06"
+    ]
+  },
+  "in07": {
+    "kind": "context",
+    "title": "Rajasthan Tourism, Rhythm of the Desert (楽器資料) / Village of Manganiyars",
+    "url": "https://www.tourism.rajasthan.gov.in/content/dam/rajasthan-tourism/english/pdf/office-order-circulars/Rhythm_of_the_Desert.pdf",
+    "reported": "西ラージャスターンの民俗音楽で用いるカルタール（khadtal）の木片による打楽器と演奏方法を紹介。",
+    "adapted": "マルワーン、曲・公演・貸出契約は架空。人物の宗教・出自を実在コミュニティと同一視しない。",
+    "related": [
+      "in03",
+      "in06"
+    ]
+  },
+  "in08": {
+    "kind": "context",
+    "title": "Indian Railways, Commercial Manual, Chapter VI — Reservation of Berths",
+    "url": "https://rb.indianrailways.gov.in/uploads/codesmanual/CommManual-I/ComercialManualCh6_data.htm",
+    "reported": "鉄道車両内の寝台・座席の割当てと区分を説明する公式資料。",
+    "adapted": "特定列車名・時刻・現行条件を断定せず、レンとサヴィタの相席・会話・経路の細部を創作。",
+    "related": [
+      "in01",
+      "in04"
+    ]
+  },
+  "vn06": {
+    "kind": "context",
+    "title": "UNESCO World Heritage Centre, Hoi An Ancient Town",
+    "url": "https://whc.unesco.org/en/list/948/",
+    "reported": "ホイアンが多地域と取引をした歴史的港町で、多様な文化の建築と街路を伝えることを確認。",
+    "adapted": "現地の店、駅の切符の仲介、契約争い、名前・切り欠きの謎、旅人は架空。実在組織や世界遺産管理者との関係を示さない。",
+    "related": [
+      "vn02",
+      "vn05"
+    ]
+  },
+  "vn07": {
+    "kind": "context",
+    "title": "Vietnam Tourism, Explore the Old Quarter your way",
+    "url": "https://vietnam.travel/things-to-do/explore-old-quarter-your-way/",
+    "reported": "ハノイ旧市街の歩道に広がる店、細い通りのバイク、麺や花の香り、商業と生活の風景。",
+    "adapted": "湖の朝食、ハーの工房、修理や荷物運び、人物と会話は創作。",
+    "related": [
+      "vn04"
+    ]
+  },
+  "np04": {
+    "kind": "context",
+    "title": "Nepal Tourism Board / Namche Bazaar",
+    "url": "https://ntb.gov.np/namche-bazaar",
+    "reported": "斜面の交易町、登山用品などの商店、ヤクのチーズ・バター、住民文化の紹介。",
+    "adapted": "宿・客・店員・絵はがきと紙袋、会話・台詞は創作。",
+    "related": [
+      "np01",
+      "np03"
+    ]
+  },
+  "np05": {
+    "kind": "context",
+    "title": "Nepal Tourism Board / Tengboche Monastery",
+    "url": "https://ntb.gov.np/en/tengboche-monastery--solu",
+    "reported": "テンボチェ僧院とアマ・ダブラムを背景とする立地、クンブ地方の宗教文化。",
+    "adapted": "具体的な見学可否、会話、絵と写真に関する出来事は創作。参観時の実際の規則は現地の案内による。",
+    "related": [
+      "np02",
+      "np03"
+    ]
+  },
+  "np06": {
+    "kind": "context",
+    "title": "UNESCO World Heritage Centre / Sagarmatha National Park",
+    "url": "https://whc.unesco.org/en/list/120/",
+    "reported": "サガルマータ国立公園の山岳、氷河、深い谷、地域の居住とシェルパ文化。",
+    "adapted": "人物・会話・具体的旅程は創作、登山ルート・日程・健康管理の案内ではない。",
+    "related": [
+      "np03"
     ]
   }
 }

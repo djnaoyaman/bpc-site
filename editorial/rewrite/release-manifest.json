@@ -1878,65 +1878,65 @@
     "sg-07": {
       "scriptSha256": "1ee71c06ff3f73d548fceefa426323eb1da5affa0f1e58d6549464025e37d52c",
       "manga": {
-        "version": "sg-07-manga-v1",
+        "version": "sg-07-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T10:03:00+09:00",
-        "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-        "review": "8コマ独立作画。レン、リナ、アミルと既刊の髪・服、宿の色調、修理済みザックの色と補修布、日中から夜への推移を目視確認。1、4、5、6、8を再生成し修正。場面と台詞を対応、実店舗の再現ではない。音声・同期と最終完成検品は未実施。",
+        "checkedAt": "2026-12-27T19:09:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R16再検品。カードの時にレンのザックを背負わないこと、窓辺での二人の服、下段への移動を3、6、7の再制作で修正。1、2、4、5、8の旧コマは全話で線と顔・小物・場所を比較して保存。新旧8コマの明暗と時間順を確認。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-01.webp",
             "sha256": "15f43717e19dbc82d19be238fcc9c5e851122a4eedfa48fc6c962a4f9456a0c7",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-02.webp",
             "sha256": "1b17a23009a8480238353bd2c1f534e474eed62243f89bcb54ebbb0bb9f3acf2",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-03.webp",
-            "sha256": "28a4c1cf8d65e8c108048f1974b89c18877efebbb9f2208c0f9a1d38ee3ff419",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-03.webp",
+            "sha256": "29f02e8d8c18284d3dd4da2bc61472b3725c5f88a3d83bc1c507407a975141b8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-04.webp",
             "sha256": "8c08ff7f3e65c9a117d41ba6712f2d299a395104a8a5f35316936438e310932e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-05.webp",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-05.webp",
             "sha256": "7d6ffbc60288279a096eb50a1541f40c1ce2c4f661bbe19e64731021eaf266ec",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-06.webp",
-            "sha256": "96e4660d6e52108eb5d312565ebfd001bed80b7ec46f9c7acf7112b99b26726f",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-06.webp",
+            "sha256": "33939046ed1c1a7fdcf2e98a74cdbc2043f9f389d352e800255278899b7ee355",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-07.webp",
-            "sha256": "8455931ad7adedbef762f4b558c61d43ff8780b05b6169332ca21c151fd807f5",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-07.webp",
+            "sha256": "6b767d1ac9f23a6e2372e5a2c9307517014ae4307f60bb63f68030eddc1a9685",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-07-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/sg-07-manga-v2/panel-08.webp",
             "sha256": "bd379ce7b9e847bb6bfe9430dfcbc5d76d2e3973b0f230fb357e1c544a653296",
             "width": 1536,
             "height": 1024
@@ -1946,51 +1946,51 @@
           [
             {
               "panel": 1,
-              "alt": "宿の洗濯室でレンとリナがかごを移す。"
+              "alt": "宿の洗濯機前でレンとリナが洗濯かごを移す。"
             },
             {
               "panel": 2,
-              "alt": "旅人たちがカードを扱う。"
+              "alt": "かごを指したレンと、勘違いして笑うリナ。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "アミルと旅人たちがカードゲームを教える。"
+              "alt": "レンとリナ、アミル、旅人が食卓でカードを配る。"
             },
             {
               "panel": 4,
-              "alt": "レンとリナが卓を囲み笑う。"
+              "alt": "リナが手札の一枚をレンに見せる。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "レンが受付で延泊を相談する。"
+              "alt": "受付でレンがアミルにあと二泊の空きを尋ねる。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "夜の相部屋でレンがザックを下段に移す。"
+              "alt": "レンが相部屋の人に譲ってもらった下段ベッドへ茶ザックを移す。"
             },
             {
               "panel": 7,
-              "alt": "リナとレンが夜の窓辺で話す。"
+              "alt": "窓辺のリナとレンが延泊と翌朝の話をする。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "レンが乾いた白い服を畳む。"
+              "alt": "下段の寝床で乾いた服を畳むレン。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-07-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-27T12:44:00+09:00",
+          "version": "sg-07-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-27T19:09:00+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -2001,15 +2001,191 @@
             7,
             8
           ],
-          "notes": "共用洗濯室とカード卓の黄調が強く、夜・相部屋への光の変化が弱い。会話の寄り、指とカード、衣服の形を再照合。",
+          "notes": "R16再検品。カードの時にレンのザックを背負わないこと、窓辺での二人の服、下段への移動を3、6、7の再制作で修正。1、2、4、5、8の旧コマは全話で線と顔・小物・場所を比較して保存。新旧8コマの明暗と時間順を確認。",
           "references": [
-            "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-            "固定参照の既刊レン・地域別人物画",
-            "第15回までの13話の全コマ比較"
+            "シンガポール第3–6話 R16固定画",
+            "sg-07原稿と旧v1の全8コマ",
+            "宿の洗濯・カード・延泊と寝床の順序"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "旧版の洗濯機と共用スペース、顔と服。"
+            },
+            {
+              "panel": 2,
+              "notes": "勘違いの笑い、かごを指す手。"
+            },
+            {
+              "panel": 3,
+              "notes": "カード、レン濃藍とリナ橙、アミルオリーブ。"
+            },
+            {
+              "panel": 4,
+              "notes": "手札を見せるリナとレン。"
+            },
+            {
+              "panel": 5,
+              "notes": "受付の台と宿帳。"
+            },
+            {
+              "panel": 6,
+              "notes": "下段ベッドのザック、相部屋の人物。"
+            },
+            {
+              "panel": 7,
+              "notes": "夜の窓と二人、ザックは背負わない。"
+            },
+            {
+              "panel": 8,
+              "notes": "服を畳むレンとザック。"
+            }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-07-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T10:03:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "8コマ独立作画。レン、リナ、アミルと既刊の髪・服、宿の色調、修理済みザックの色と補修布、日中から夜への推移を目視確認。1、4、5、6、8を再生成し修正。場面と台詞を対応、実店舗の再現ではない。音声・同期と最終完成検品は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-01.webp",
+              "sha256": "15f43717e19dbc82d19be238fcc9c5e851122a4eedfa48fc6c962a4f9456a0c7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-02.webp",
+              "sha256": "1b17a23009a8480238353bd2c1f534e474eed62243f89bcb54ebbb0bb9f3acf2",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-03.webp",
+              "sha256": "28a4c1cf8d65e8c108048f1974b89c18877efebbb9f2208c0f9a1d38ee3ff419",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-04.webp",
+              "sha256": "8c08ff7f3e65c9a117d41ba6712f2d299a395104a8a5f35316936438e310932e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-05.webp",
+              "sha256": "7d6ffbc60288279a096eb50a1541f40c1ce2c4f661bbe19e64731021eaf266ec",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-06.webp",
+              "sha256": "96e4660d6e52108eb5d312565ebfd001bed80b7ec46f9c7acf7112b99b26726f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-07.webp",
+              "sha256": "8455931ad7adedbef762f4b558c61d43ff8780b05b6169332ca21c151fd807f5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-07-manga-v1/panel-08.webp",
+              "sha256": "bd379ce7b9e847bb6bfe9430dfcbc5d76d2e3973b0f230fb357e1c544a653296",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "宿の洗濯室でレンとリナがかごを移す。"
+              },
+              {
+                "panel": 2,
+                "alt": "旅人たちがカードを扱う。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "アミルと旅人たちがカードゲームを教える。"
+              },
+              {
+                "panel": 4,
+                "alt": "レンとリナが卓を囲み笑う。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "レンが受付で延泊を相談する。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "夜の相部屋でレンがザックを下段に移す。"
+              },
+              {
+                "panel": 7,
+                "alt": "リナとレンが夜の窓辺で話す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "レンが乾いた白い服を畳む。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-07-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "共用洗濯室とカード卓の黄調が強く、夜・相部屋への光の変化が弱い。会話の寄り、指とカード、衣服の形を再照合。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        }
+      ]
     },
     "sg-09": {
       "scriptSha256": "0ddd6ee81dde36f43264d979c80a16b35a77f3a296cffd739bff50e750f9053d",
@@ -4246,6 +4422,540 @@
             {
               "panel": 8,
               "notes": "川辺の店、包装したデザート、左青布、ラットの前掛け。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-12": {
+      "scriptSha256": "6281a65c3c1d2d9aa06bb0b24f43300feb8886c63834a8d87c9e3cbff2289738",
+      "manga": {
+        "version": "th-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T19:09:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "5場面独立8コマを通読。夜行列車、宿の予約違い、翌朝同じ宿主との再会、ワローロット市場、ノックへの連絡とカンボジアへの旅程、夜の地図を時系列で照合。宿主の口髭と服、女性の売り手、緑の服の旅仲間、レンの茶ザックの位置を再制作して固定。タイ既刊とR16のインク、面影、明暗、構図を目視比較。市場・宿は物語の架空描写。新音声と全巻校了は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-12-manga-v1/panel-01.webp",
+            "sha256": "18b642c19438dfa0bc236c95cf5fa6b7f7d7bc17b4c1e365aa1d955c15e472b0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-12-manga-v1/panel-02.webp",
+            "sha256": "7e40863180ae1926c82d2138fda2d9608a961bee62a7572c603b5b6ca7cc0813",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-12-manga-v1/panel-03.webp",
+            "sha256": "5d860d831196487a50599f4fbce2009367c2d64b2ff3e633c793a9e58e949a7b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-12-manga-v1/panel-04.webp",
+            "sha256": "fba04e2161afa51d701311d6c5541bf75b147fb628219c083bb7d22332d13ac1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-12-manga-v1/panel-05.webp",
+            "sha256": "59bc546c400508ba721a89511bacd8236c762c9fff67f02cf9b848cd0dd5bf18",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-12-manga-v1/panel-06.webp",
+            "sha256": "3b1d45c6d82a6a66ac76f17c9c1e7a21a328b6320677f9c3248b466a4afa3141",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-12-manga-v1/panel-07.webp",
+            "sha256": "fe15de0d98fabe1009a3e15c52035aac346aa1e7c2ab14ad88c896fc004596eb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-12-manga-v1/panel-08.webp",
+            "sha256": "01d8f302d4d6769a4ac00cd36896fb173a49a45f29ad3c87a0aea2bcdfc85fc7",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜行列車の窓からチェンマイへ近づく朝の光を見るレン。"
+            },
+            {
+              "panel": 2,
+              "alt": "予約が見つからないレンに宿主が空室の状況を説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "紹介された別の宿で横になり、ようやく休むレン。"
+            },
+            {
+              "panel": 4,
+              "alt": "翌朝、レンを迎える小さな宿の主人。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ワローロット市場で旅仲間とソーセージや緑の唐辛子ペーストを見る。"
+            },
+            {
+              "panel": 6,
+              "alt": "同じ女性の売り手に緑のペーストについて尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "市場写真を携帯で送り、旅仲間と地図を見て次の旅を話すレン。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夜、小さな宿の机に地図を広げて旅を振り返る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T19:09:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "5場面独立8コマを通読。夜行列車、宿の予約違い、翌朝同じ宿主との再会、ワローロット市場、ノックへの連絡とカンボジアへの旅程、夜の地図を時系列で照合。宿主の口髭と服、女性の売り手、緑の服の旅仲間、レンの茶ザックの位置を再制作して固定。タイ既刊とR16のインク、面影、明暗、構図を目視比較。市場・宿は物語の架空描写。新音声と全巻校了は未了。",
+          "references": [
+            "R16固定画とタイ第8・9話のレン",
+            "タイ第12話正本、既刊タイ第1話の顔と旅装",
+            "タイ第12話の再制作候補4・6・7と全8コマ"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "朝の車窓、レンの茶ザックは手元。"
+            },
+            {
+              "panel": 2,
+              "notes": "小宿の木の受付、同じ主人と携帯。"
+            },
+            {
+              "panel": 3,
+              "notes": "別宿の寝床と足元にザック。"
+            },
+            {
+              "panel": 4,
+              "notes": "翌朝の同じ口髭、生成りの服、入口。"
+            },
+            {
+              "panel": 5,
+              "notes": "市場の緑のペーストとソーセージ、旅仲間の緑の服。"
+            },
+            {
+              "panel": 6,
+              "notes": "同一の女性の売り手と食材、三人の視線。"
+            },
+            {
+              "panel": 7,
+              "notes": "ザックは椅子横、写真を送る携帯と紙地図。"
+            },
+            {
+              "panel": 8,
+              "notes": "夜の窓と手元の地図、静かな視線。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-10": {
+      "scriptSha256": "393cc692652549ea25b4b6825647554373944bce9c2fc040841e835780e1425e",
+      "manga": {
+        "version": "th-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T19:09:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "独立8コマ・5場面。ラットの店、対岸へ渡る船、倉庫でウェイクの介入、荷の事故、責任者の中断、別々の宛先の確認、店の帰着。ウェイクの左暗朱・右白カフとノックの左青布を既刊TH07と実コマで比較し、TH10-01、02、08から時系列に不要なウェイクを取り除いた。青箱・別の荷、控えの位置、レンのザック、人物数・視線と倉庫の奥行きを通読。新録音・総合校了未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-10-manga-v1/panel-01.webp",
+            "sha256": "d6b73b729eee8b51f0c786f6954e321cbef546267c1208d67fe98a228a3dd7a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-10-manga-v1/panel-02.webp",
+            "sha256": "9d67403cb8417bc1e45aeb0ad187a7c81b22bf12f64d26bf0115fbc32724c715",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-10-manga-v1/panel-03.webp",
+            "sha256": "991a3f6d2c890c872828647d5fcfccb25ed4d5610412e01c80ebae55cf86c78b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-10-manga-v1/panel-04.webp",
+            "sha256": "5ef449d38c305ab7a651b5ab653b54abccb6a677cb1cbb99a60c0b6a297c4cbb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-10-manga-v1/panel-05.webp",
+            "sha256": "4a8eb63e9a24fad92a070b6ee5dd167ec30cc66e2ef72875d60d0c04b6b85dda",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-10-manga-v1/panel-06.webp",
+            "sha256": "a2d7d6fb72ddf9d9d2ffd616220053af6a0883296a330fa5687a6432d5e4016e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-10-manga-v1/panel-07.webp",
+            "sha256": "4b4d37226aa119188bfbb4af3daada23107604b5c954344c0c76af2bbf02ae1d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-10-manga-v1/panel-08.webp",
+            "sha256": "8d0dd5cae056b817f634837570e70c1f64c6f509e3a344ec0a9a2565cd8bf70f",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ラットの店でレンとノックが二つの控えについてラットと確認する。"
+            },
+            {
+              "panel": 2,
+              "alt": "二つの控えを持ち、対岸の倉庫へ船で渡る三人。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "倉庫で長身のウェイクと荷の責任者を前に、ラットが控えを示す。"
+            },
+            {
+              "panel": 4,
+              "alt": "ウェイクの白い右袖口が控えに伸び、ラットが紙をテーブルに置く。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "崩れた荷の前でよろめく船員を見たレンがノックを呼び止める。"
+            },
+            {
+              "panel": 6,
+              "alt": "担当者と作業員が船員を確認し、レンとノックは場所を空ける。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ラットとノック、もう一人の船員がそれぞれの荷の控えを確認する。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "戻った店でラットが開店の連絡、ノックが配達報告を行う。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T19:09:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "独立8コマ・5場面。ラットの店、対岸へ渡る船、倉庫でウェイクの介入、荷の事故、責任者の中断、別々の宛先の確認、店の帰着。ウェイクの左暗朱・右白カフとノックの左青布を既刊TH07と実コマで比較し、TH10-01、02、08から時系列に不要なウェイクを取り除いた。青箱・別の荷、控えの位置、レンのザック、人物数・視線と倉庫の奥行きを通読。新録音・総合校了未了。",
+          "references": [
+            "タイ第7話ウェイクの固定画とR16",
+            "タイ第9話のラット・レン・ノック",
+            "タイ第10話の正本と個別候補"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "店の紙2枚と三人、ウェイク不在。"
+            },
+            {
+              "panel": 2,
+              "notes": "川と船、ラットが紙を確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "倉庫の大きい箱、ウェイク黒と暗朱、ラットが紙を示す。"
+            },
+            {
+              "panel": 4,
+              "notes": "ウェイク右カフ白と伸ばす手、ノック左青布。"
+            },
+            {
+              "panel": 5,
+              "notes": "荷崩れ、レンが手を上げてノックを止める、ウェイクの後姿。"
+            },
+            {
+              "panel": 6,
+              "notes": "責任者が職員に対応を任せ、レンとノックが距離を取る、木箱2つ。"
+            },
+            {
+              "panel": 7,
+              "notes": "青箱と別箱、控え2枚と船員。"
+            },
+            {
+              "panel": 8,
+              "notes": "店の机、ラットの電話とノックの報告、ウェイク不在。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-11": {
+      "scriptSha256": "47b595658e753a89b0551baedbcb04c40526db601aaa4a338c1f05e09114a96a",
+      "manga": {
+        "version": "th-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T19:09:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "青い箱の皿が戻って食卓を迎える、ノックの休みと仕事の選択、マイの夕方の訪問、レンの手帳という一話。ウェイクは本話に登場しないため初候補の1–5、7に混入した人物を再制作。ノックの左青布、ラット低い結い髪と生成り・前掛け、マイの黒ボブ・濃藍シャツを固定。第3コマの昼光、第4コマの米飯のスプーンとフォーク、第5コマの近所の店主の青布誤入も再制作。食器と昼夕の光、レンの衣装、顔、ザックと手帳を8コマで照合。音声と総合校了未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-11-manga-v1/panel-01.webp",
+            "sha256": "c6392bddab8fabc1a04be60349866b74fba4b59bbaa189fe9cb17705414496ef",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-11-manga-v1/panel-02.webp",
+            "sha256": "b2a0a57bd24622e89f53ac8392ff1f022235d56317bba49572d81e6404dd1338",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-11-manga-v1/panel-03.webp",
+            "sha256": "7290c92227d20eb32da54afb18b66f0d44f2b757d12ee0c929d3ac798bb7fda1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-11-manga-v1/panel-04.webp",
+            "sha256": "fb3dcf86d52353f544b737e5f1324f5a4f280a17630536ac85c381f6dcb7056d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-11-manga-v1/panel-05.webp",
+            "sha256": "278a861f8431224d51f94fab9892a7c2b77ad56dcc0a110cd4191eb17a0afff7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-11-manga-v1/panel-06.webp",
+            "sha256": "20c104bc55a7e3d9f8e94c1ba911940df763185caa8d312b635b161d0830b1db",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-11-manga-v1/panel-07.webp",
+            "sha256": "4e323da8dfc0a1033903296f66d4fbca0e7d9a7fb6dfa32936f63be28e8ed347",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-11-manga-v1/panel-08.webp",
+            "sha256": "3a9272b64e1f071db4ad5f40b5c57c73757b8939502b476504fdfb25f335454c",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "青い木箱から新聞紙に包まれた皿を取り出すラットとレン。"
+            },
+            {
+              "panel": 2,
+              "alt": "青い縁のある古い皿をひっくり返して調べるラット。"
+            },
+            {
+              "panel": 3,
+              "alt": "ラットが温かい食事をレンへ運ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ノックとレンが食事をしながらチェンマイへの旅を話す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "近所の店主とラットが借りた皿を確認する。"
+            },
+            {
+              "panel": 6,
+              "alt": "ノックが今後の仕事をレンと話し合う。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "夕方、マイが店に寄りレンと話す。ラットは奥で働く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが手帳に仲間の連絡先を書き直し、旅支度をする。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T19:09:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "青い箱の皿が戻って食卓を迎える、ノックの休みと仕事の選択、マイの夕方の訪問、レンの手帳という一話。ウェイクは本話に登場しないため初候補の1–5、7に混入した人物を再制作。ノックの左青布、ラット低い結い髪と生成り・前掛け、マイの黒ボブ・濃藍シャツを固定。第3コマの昼光、第4コマの米飯のスプーンとフォーク、第5コマの近所の店主の青布誤入も再制作。食器と昼夕の光、レンの衣装、顔、ザックと手帳を8コマで照合。音声と総合校了未了。",
+          "references": [
+            "タイ第8–10話のR16固定画",
+            "タイ第11話正本と既刊マイ、ラット、ノック",
+            "全8コマの再検品とウェイク不在・人物小物の照合"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "青木箱、新聞紙と皿、レンのザックは椅子横。"
+            },
+            {
+              "panel": 2,
+              "notes": "皿を調べる両手、同じ人物。"
+            },
+            {
+              "panel": 3,
+              "notes": "温かい料理を運ぶラットとレン。"
+            },
+            {
+              "panel": 4,
+              "notes": "ノックの左手首の青布、食事と会話。"
+            },
+            {
+              "panel": 5,
+              "notes": "近所の店主とラットが重ねた皿の数を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "食後の表情とノック左青布、ザックは椅子の側。"
+            },
+            {
+              "panel": 7,
+              "notes": "マイとレン、背景でラット、別人の顔と髪。"
+            },
+            {
+              "panel": 8,
+              "notes": "夜の手帳と茶ザック、静かな余韻。"
             }
           ]
         }

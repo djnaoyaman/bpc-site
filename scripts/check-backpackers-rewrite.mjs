@@ -195,5 +195,16 @@ for(const e of data.episodes.filter(e=>['cl','nz','au','tw','uz','neva','oman','
 }
 const get=id=>data.episodes.find(e=>e.id===id).scenes.map(s=>s.text+' '+s.lines.map(l=>l.ja).join(' ')).join(' ');
 for(const [id,markers] of [['tw-08',['サマルカンド','裏']],['uz-01',['六つの穴','リン']],['uz-08',['写真','ヴェーラ']],['neva-04',['二枚の板','白線']],['neva-08',['オマーン','写真']],['oman-07',['旅費','板','リナ']],['es-01',['東京','ハル','リナ','マヤ','写真','朝ごはん']]])assert.ok(markers.every(k=>get(id).includes(k)),id);
-assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
+assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);// R22: full second/third reading pass. Catch accidental narrative inside a Japanese dialogue.
+for(const e of data.episodes.filter(e=>['kh','in','vn','np'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=7&&e.scenes.flatMap(s=>s.lines).length>=13&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R22 read-through regression '+e.id);
+ for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R22 probable narrative inside dialogue '+e.id+' '+l.speaker);
+}
+const continuity=fs.readFileSync(new URL('../editorial/rewrite/continuity-ledger.md',import.meta.url),'utf8');
+for(const e of data.episodes.filter(e=>['kh','in','vn','np'].includes(e.countryId)))assert.ok(continuity.includes('|'+e.id+'|'),'Missing continuity ledger '+e.id);
+for(const id of ['kh-04','kh-10','kh-12','in-07','in-08','vn-04','vn-10','np-04','np-08']){
+ const e=data.episodes.find(e=>e.id===id);
+ assert.ok(e.scenes.some(s=>/切り欠|[VＶ]字/.test(s.text)),'Missing V-notch clue '+id);
+}
+assert.equal(stats.lines,lines);assert.equal(stats.scenes,scenes);
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

@@ -2,6 +2,9 @@
 ハノイ、ホアンキエム湖。小さな椅子に座って、湯気を立てるフォーを食べた。香草を少しずつ入れると味が変わる。隣の客は慣れた手で麺をすくっていた。
 >レン|Is this the right way to eat it?|こうやって食べればいいですか？
 >客|Try a little lime. See if you like it.|ライムを少し入れてみて。好きだったらね。
+湖の水面が明るくなるにつれ、旧市街から荷を運ぶ音とバイクの声が聞こえた。レンが屋台の小さな椅子から立つと、店主は飲み物を飲み終えるまで慌てなくていいと言う。インドで覚えた耳の使い方で、今朝は何が聞こえるか数えてみた。湖の周囲を歩く人々が、店を一度も見ずに挨拶だけしていく。観光客として初めての場所でも、誰かにはいつもの朝なのだ。
+>レン|Do you get the same customers every morning?|毎朝、同じお客さんが来るんですか？
+>店主|Most days. They know which seat they like.|だいたいね。好きな席も決まってるのよ。
 東京の工房でハルが話していた古いミシンの修理屋を探しているというレンに、店主が近所の職人ハーの店を描いてくれた。写真より頼りになる手描きの地図。狭い路地を曲がると、金槌の音がする。
 >レン|I'm looking for a sewing machine repair shop. Do you know Ha?|ミシンの修理店を探していて。ハーという人をご存じですか？
 >店主|Just past the next corner. If the door is closed, knock.|次の角を過ぎたところよ。戸が閉まってたらノックしてね。
@@ -11,6 +14,9 @@
 ハーは小さな金属片を手のひらに載せる。ぴったりな部品が手元にないなら、形を合わせることから始めるという。レンは自分の道具を出さず、まず教えてもらう。
 >レン|Would you mind if I watched for a while?|しばらく見ていてもいいですか？
 >ハー|Sure. But first, let's have some coffee.|いいとも。だがまずコーヒーを飲もう。
+ハーの店は専門の修理部品がきれいに並んでいる場所ばかりではない。小さな椅子を寄せれば客がもう一人座れるし、傘を預かる鉤もある。客が壊れた扇風機を持って来たとき、ハーは動かないところだけでなくいつから使っているか聞いた。レンはハルの工房と似ていると思った。道具の修理が、その物と暮らしてきた時間を取り戻す仕事に見えた。
+>ハー|How long have you had it?|これはどれくらい使ってますか？
+>客|Since my son was little. I'd like to keep it if I can.|息子が小さかった時から。できれば使い続けたいの。
 ハーがかがんで作業台の下から取り出した缶には、工具ではなく昔の修理票が入っていた。何を直したかだけでなく、次にどんな相談が来たかが書いてある。レンはハルにも似た癖があることを話した。次の客は壊れた扇風機を持って訪れ、ハーはミシンを覆って迎えた。
 >ハー|Sometimes the machine comes back before the person does.|時々、持ち主より先に機械が戻ってくるんだ。
 >レン|My friend says something like that, too. You two should meet.|友人も似たようなことを言います。二人に会ってほしいな。
@@ -25,6 +31,10 @@
 糸は途中で切れた。レンは落胆するが、ハーは糸の通り道をもう一度示す。二度目の縫い目はするすると伸びた。通りかかった常連客に二人で見せると、客が拍手する。
 >レン|Look! It's working now.|見て！ 動くようになりました。
 >ハー|Much better. The next test is with its owner.|ずっといい。次は持ち主に使ってもらわないとな。
+端切れを引き抜くと、縫い目がまっすぐ伸びていなかった。レンは二本目を勝手に縫い直しそうになったが、ハーは片側の糸を指して笑った。機械が故障していた頃は、リンの手首が少し疲れるまで手縫いをしていたという。直った道具の価値は、レンがきれいに縫えるかではなく、持ち主が一日の仕事を終えられるかにある。
+>レン|I don't think that line's very straight.|この縫い目、あんまりまっすぐじゃないですね。
+>ハー|The machine's working. The tailor needs more practice.|機械は動いてるよ。仕立て屋の方がもっと練習しないと。
+>レン|That's fair. I'll stick to fixing things for now.|ごもっとも。今のところ修理に専念します。
 昼休み、ハーは古い工具を借りてきた経緯を話す。レンは背中のかばんからハルが直してくれた道具を出す。使い込んだ物を見せると、不思議と好きな人の話になる。
 >ハー|What's the one thing you never leave home without?|いつも持ち歩いている物って何だい？
 >レン|This little tool kit. A friend of mine gave it to me.|この小さな工具セットです。友人にもらったんですよ。
@@ -37,6 +47,9 @@
 ハーは修理票の裏に、調整した箇所と交換した部品を別々に書いた。レンが工賃の一部を出そうとすると、持ち主と合意した仕事だから、と断られた。
 >ハー|Linh and I agreed on the price. I'll tell her if anything changes.|リンと金額は決めてある。変わることがあれば彼女に伝えるよ。
 >レン|Understood. I'll leave that between you two.|分かりました。そこはお二人に任せます。
+金属の本体を手で軽くなでると、古い塗装の下から小さな傷が見える。機械にはリンが覚えている傷とハーが加えた修理があり、レンが新しいものを買って渡すのとは意味が違う。ハルにその話をメッセージで送ると、短く「持ち主に使ってもらえるのが一番だ」と返ってきた。
+>レン（メッセージ）|It's not new, but it's going to work again.|新品じゃないけど、また使えるようになるよ。
+>ハル（メッセージ）|That's worth the trip, then.|なら、旅する価値があったな。
 ハーがリンへ電話をかける。明日もう一度、引き渡す場所や荷物の大きさを確かめる。レンは初めて聞く町の名前を地図で探した。
 @vn-03|行き先は、知らない町|vn04
 昼ごろ、ハーの店へ戻るとリンから電話があった。旅人のレンがミシンを運ぶことを承知してくれ、駅から先の受け渡し場所を説明してくれる。
@@ -49,30 +62,43 @@
 >宿の客|Have you booked a seat yet?|もう席は予約した？
 >レン|Not yet. I'd like to take the train to Da Nang.|まだ。ダナンまで列車で行きたいんだ。
 >宿の客|Then check the luggage rules too. That's quite a load.|じゃあ荷物の規則も調べたほうがいいよ。なかなか重そうだし。
+レンは旅の荷物に新しい荷が加わっただけで、町の見え方が変わることを知る。昨日は香りのよいコーヒー屋へ細い道を抜けたが、箱を抱えたら通れるかどうかさえ分からない。ハーと荷の写真を確かめ、無理に歩くのではなく乗り物を使える場所を選んだ。渡す相手が待っているとなると、今日の目的が自分の観光とは違う。
+>レン|I thought I travelled light until today.|今日までは身軽な旅をしてると思ってました。
+>ハー|Then remember how it feels when you have to carry someone else's work.|なら、誰かの仕事を運ぶってどんな感じか覚えておいて。
 荷物を量ると、背負って歩くには思ったより重い。ハーは台車を借りて駅まで運ぶ方法を一緒に考える。レンは旅先から旅先へ人の荷を運ぶことなど初めてだった。荷札に書いた返却先をハーと読み合わせ、箱はもう旅の道具の一つになった。
 >レン|If there's a problem on the way, who should I call first?|途中で何か問題があったら、まず誰に連絡しましょうか？
 >ハー|Call me, and we'll speak to Linh together.|私に電話して。二人でリンに話そう。
 箱を運ぶ方法を決めたあと、レンは宿の予約を一晩取り直した。ハーとリンの指定が変わっても無理なく連絡できるよう、荷物の写真と連絡先は二人にだけ送った。
 >ハー|Don't leave the box with someone you haven't agreed on with Linh.|リンと話のついていない人には箱を預けないでくれ。
 >レン|I won't. She'll be the one who tells me where to leave it.|分かりました。どこに置くかは彼女に確認します。
+宿の台所から出たレンは、ザックとミシンの箱を見下ろした。手のひらに残った機械油の匂いを落としてから、いつもの朝食代と乗り物の代金を手帳に記す。ここ数日、行き先を変えるたび旅費が減っている。好奇心だけで約束を引き受けて、後から誰かに負担を押しつけないようにしたい。
+>レン|Can I leave the box here until my ride arrives?|迎えが来るまで箱をここに置いてもいいですか？
+>宿主|Yes, right beside the desk. I'll see you off.|いいですよ、受付のすぐ横へ。見送りますね。
 翌朝、いつものフォーの店で別れを告げる。店の女性が「また」と手を振る。レンにとってハノイは、湖と旧市街だけの町ではなくなっていた。
-@vn-04|片道の切符
+@vn-04|片道の切符|vn03
 ハノイ駅前、荷物の重さで肩が痛くなってきた。カウンターへ向かう途中でクアンという男が声をかける。ダナン行きの予約を手伝うと言い、行き先の表示と予約内容をレンに見せた。
 >クアン|Do you want a return ticket as well?|往復の切符も欲しいですか？
 >レン|Just one way, please. I'm not sure when I'll be back.|片道でお願いします。いつ戻るか分からないんです。
-レンは自分でも予約内容を確かめる。受け取った紙の切符入れには右端にV字の切り欠きがあった。どこかで見たような輪郭だが、すぐには思い出せない。荷物の預け方も係員に確認する。
+レンは自分でも予約内容を確かめる。受け取った紙の切符入れには右端にV字の切り欠きがあった。どこで見たかすぐ思い出した。映画の申込書と機材の条件表だ。荷物の預け方も係員に確認する。
 >レン|Is this bag okay to take on board?|この荷物は車内に持ち込んで大丈夫ですか？
 >係員|Let me check the size for you.|大きさを確認しましょう。
+クアンは切符入れの紙をもう一枚差し出そうとした。右端の切り欠きはバッタンバンの映画の紙、ジャイサルメールの機材貸出条件表にあったものと同じ形に見える。レンは記憶に頼りすぎないよう手帳を開いた。日付と場所を比べても、それだけでは同じ人物の仕事とは言えない。荷物の受け渡し先を聞いたクアンには、今日買うのは切符だけだと伝える。
+>夜渡り|Who printed these ticket holders?|この切符入れはどこで印刷したんです？
+>クアン|A supplier. Why, do you like the design?|取引先さ。どうした、デザインが気に入ったか？
+>夜渡り|I've seen a similar shape in another country.|別の国で似た形を見たんです。
 待合室で旅人ズエンが、レンの大きな荷物を面白がる。彼女もダナンで降りるという。隣の売店へ行くことになり、二人でバインミーを分ける。
 >ズエン|What's in the box? It looks heavy.|箱の中は何？ 重そうね。
 >レン|A sewing machine. I'm delivering it to someone in Hoi An.|ミシンだよ。ホイアンにいる人に届けるんだ。
 >ズエン|That's a new one. Most people just bring a backpack.|珍しいね。たいていはリュックだけなのに。
 ズエンは、レンが切符入れの右端を何度も指でなぞるのに気づいた。自分の切符入れには切り欠きがない。印刷が違うなら別の店の物かもしれない、と彼女は言う。レンは紙を写真に残したが、他の客の名前や切符番号までは撮らなかった。
 >ズエン|Is there something special about that little notch?|その小さな切り欠き、何か特別なの？
->レン|I'm not sure. It just looks familiar.|分からないんだ。ただ見覚えがあって。
+>レン|I've seen that shape twice. I don't know what it means yet.|同じ形を二度見たんだ。どういう意味かはまだ分からない。
 レンが笑うと、乗車案内が始まる。二人は自分たちの車両を確かめ、重い箱を無理なく運べるよう協力する。クアンから「ホイアンの受取人の連絡先も登録しておくか」とメッセージが来る。切符を買う話とは違う、とレンは考えた。
 >レン|Thanks, but I've already arranged the delivery. I only need the ticket.|ありがとう。でも荷物の受け渡しは手配済みです。切符だけで大丈夫です。
 >ズエン|Good. Let's go before the crowd gets any bigger.|いいね。これ以上混む前に行こう。
+列車へ向かう途中、ズエンが空いた手でレンの小さな袋を持ってくれた。顔をしかめた彼に、自分の力だけで旅をしたいならミシンを運ぶ約束は向いていないと冗談を言う。笑いながら、レンは箱の持ち方を変えた。彼女に荷物全部を預けるわけでも、助けを拒むわけでもない。二人で数歩ずつ進むと、遠くに感じた乗車口が近くなった。
+>ズエン|Want me to take the smaller bag?|小さい袋の方、持とうか？
+>レン|Please. I can manage the box if you take that.|お願い。それを持ってくれたら箱は運べるよ。
 レンは切符入れをポケットに入れた。
 @vn-05|海が見える席|vn03
 南へ向かう列車の通路を車内販売の飲み物が通る。夜が明けて田畑が見える頃、ズエンとレンはお茶を買う。二人は通路側と窓側を交代して、外の景色を眺める。
@@ -85,12 +111,18 @@
 レンはベトナム語の挨拶を教えてもらい、代わりに日本語の言い方を教える。列車の揺れに合わせて二人で発音を試す。
 >レン|How do I say 'thank you very much' in Vietnamese?|ベトナム語で「本当にありがとう」は何て言うの？
 >ズエン|Cảm ơn nhiều. That's it. Try it again.|Cảm ơn nhiều（本当にありがとう）。そうそう。もう一度ね。
+海と山の境が見えると、車内の何人かが窓へ顔を向けた。ズエンはレンに「ほら」とだけ言い、先に窓を譲る。潮の色が斜面の緑の向こうで変わっていく。バッタンバンの川もラージャスターンの砂漠も、そこにいる誰かが教えてくれなければ、こんなに違う景色だったと気づかなかっただろう。
+>レン|It's even more beautiful than I expected.|想像していたよりずっときれいだね。
+>ズエン|I know. I still look up from my phone every time.|でしょ。何度通っても携帯から目を上げちゃう。
 列車が揺れ、ズエンが持っていた紙のカップから茶が少しこぼれた。二人で拭きながら、レンは彼女が自分の故郷へ帰る列車でも旅を楽しめるのか尋ねる。ズエンは祖母が会うたび違う話をしてくれるから、同じ道でもつまらなくないと答えた。
 >レン|Don't you ever get bored taking the same train?|同じ列車に何度も乗って飽きない？
 >ズエン|Not when there's someone at the other end I want to see.|着いた先に会いたい人がいるならね。
 窓の景色が変わるたび、レンは次の町の写真を撮りたくなった。ズエンは窓際で眠りかけている。スマートフォンを置き、彼女のカップが倒れない場所へ移した。
 >レン|Would you like me to wake you before we get there?|着く前に起こそうか？
 >ズエン|Please. I think I could sleep through anything right now.|お願い。今なら何があっても眠っていそう。
+途中の短い停車で、人が入れ替わった。ズエンは祖母に持って行く小さなお菓子を鞄から出して見せた。レンが一つ欲しそうな顔をしたら、忘れずにもう一袋買うことにするからと半分分けてくれる。インドの列車でデーヴィと食べた時から、移動する時間が到着までの空白ではなくなっていた。
+>レン|Are you sure? I don't want to eat your grandmother's present.|いいの？ おばあちゃんへのお土産を食べたくないよ。
+>ズエン|She'll laugh when I tell her why half of it's missing.|半分なくなった理由を話したらおばあちゃんも笑うよ。
 ダナンに着く。一度別れる二人は、ズエンもホイアンを訪ねるつもりだと分かり、宿の近くのカフェを待ち合わせ場所に決める。レンは箱を持ち、リンに到着を知らせた。
 @vn-06|夕食に間に合う|vn02
 ホイアンへ移動し、リンと市場の近くで会う。彼女は藍色の布をほどき、傷のある本体をなでる。ハノイから荷が戻ってきたことを、何度も感謝する。
@@ -99,6 +131,10 @@
 リンは元の店を閉めざるを得なかった事情を説明する。今日はミシンを家に置くしかない。レンが手を貸そうと申し出たら、彼女はまず夕飯に来ないかと誘う。
 >リン|Have you had dinner yet? My family would love to meet you.|夕ごはんはまだ？ 家族があなたに会いたがってるの。
 >レン|I'd love to come. Is it all right if I bring a friend?|ぜひ。友達も一人誘っていいですか？
+リンは箱の横に置いた代金の控えを手にした後、ミシンの傷を一つずつ確かめた。子どもの頃の写真を眺めるような顔だった。ハーに電話をかけ、長い間待った事への感謝を自分の言葉で伝える。レンはその電話が終わるまで箱を開けたまま待った。運び終えたときに初めて分かったのは、何キロの機械だったかではなく、どれだけ待っていた人がいたかだった。
+>リン|Look, this little scratch was there before I sent it.|ほら、この小さな傷は修理に出す前からあったの。
+>レン|I'm glad it's the very same machine.|まったく同じ機械が戻ってきてよかったね。
+>リン|Of course. I know it better than any new one.|そうよ。どんな新品よりもよく分かってるもの。
 ズエンも合流し、家族で米飯と魚、野菜、汁物を囲む。リンは子どもの学校の話をし、レンに箸の使い方を説明しようとして、レンが日本から来たことを思い出し大笑いする。
 >ズエン|He's been using chopsticks since he was a kid!|子どもの頃から使ってるよ！
 >レン|But I'm still not very good at picking up tiny things.|でも小さいものをつまむのは今でも苦手なんだ。
@@ -112,6 +148,10 @@
 >ズエン|Do you remember the way back to your hostel?|宿までの帰り道、覚えてる？
 >レン|About half of it. The half near the river.|半分くらいね。川のそばの半分。
 >リン|Then let her show you the other half.|じゃあ残りの半分は彼女に案内してもらいなさい。
+夕食後、リンの子どもは糸の色を選ぶ箱を持って見せに来た。黄色い糸ばかりを選ぶので、ズエンが違う色はどうかと尋ねる。子どもは、雨の日に外から見つけてもらいやすい方がいいと言った。レンは紺のザックの補修布を見て、黄色が一針くらいあってもいいと思い始めた。
+>ズエン|Is yellow your favourite colour?|黄色が一番好きなの？
+>子ども|On rainy days, yes.|雨の日はね。
+>レン|Then I'll look for a bit of yellow on the way back.|じゃあ帰り道で黄色のものを少し探そうかな。
 レンは宿に戻り、もう明日の観光よりも朝食が楽しみになっていた。
 @vn-07|朝が家に近づく|vn02
 宿の食堂で朝ごはんを食べる。宿主のお母さんが皿を置いてくれる。レンは昨日教わったベトナム語の挨拶を試してみると、驚いた顔をしたあと、にっこり笑ってくれた。
@@ -126,6 +166,10 @@
 浜辺の店で水を頼み、リンは手の甲についた糸を払った。ズエンが砂に長方形を描き、必要な作業台の幅を確かめる。リンは机の広さだけでなく、電気代と急ぎの注文が重なったときの置き場所も数える。レンは自分が借りる宿とは違い、移動すれば終わるような契約ではないと知った。
 >リン|I could manage a smaller shop, but I need somewhere I can keep my things overnight.|小さな店でもやっていけるけど、夜も道具を置いておける場所が必要なの。
 >ズエン|Let's make a list before we go to see the space.|場所を見に行く前に、必要なことをリストにしよう。
+田んぼの向こうに海がのぞく。リンは波の近くで店を出せればと夢を描いたが、観光客がよく通るところほど家賃が気になる。レンは自分ならどこを借りるか言おうとしたところで、ズエンがリンに「いつの客が一番大事なの」と聞いた。リンは帰宅する人のズボンの丈を直したり、学校帰りの子の袖を縫ったりする時間が好きだと答える。海沿いの店が必ず幸せとは限らない。
+>ズエン|Would you rather have more tourists or more regular customers?|旅行者のお客さんが多い方と、常連さんが多い方、どっちがいい？
+>リン|I like the people who come back because something needs fixing.|直すものができてまた来てくれる人たちが好きかな。
+>レン|Then I might be a good customer after all.|じゃあ僕は案外いいお客さんかもね。
 三人で空いた場所を想像すると、ようやくリンにも笑顔が戻った。レンは客として最初に直してもらうものを決めたいと思った。
 >レン|How much room would you need behind the machine?|ミシンの後ろにはどのくらい場所が必要？
 >リン|Enough to stand up without knocking over someone else's chair.|立ち上がっても隣の椅子を倒さないくらいね。
@@ -137,12 +181,19 @@
 バオは、その場合も自分を通すことになると答える。以前からの客と直接やりとりできなければ、値段も納期も自分では決められない。リンは長く使ってきた店の札をかばんから出す。
 >リン|I want to keep working under my own name.|自分の名前で仕事を続けたいんです。
 >バオ|Then I'm afraid this space isn't for you.|それなら残念ですが、この場所は使えませんね。
+バオが書類ばさみを開いたとき、青灰銀の薄い布が胸の細い縦縞を斜めに覆い、短い仕立てと長いパンツの縦線が互いに逆へ伸びた。眼鏡の角が紙の角と同じように揃っている。彼はリンが自分で仕入れる布にも料金をつけるつもりだという。ズエンは立派な作業場が欲しくても、仕事の名前が変わってしまっては客を探せなくなると口にした。
+>バオ|Everything here will look more professional under one name.|ここは全部同じ店名にすれば、もっとちゃんとした店に見える。
+>リン|My customers come because they know who I am.|お客様は私が誰か知っているから来てくださるんです。
+>ズエン|Can they still call her directly?|お客さんはこれまで通り彼女に直接電話できますか？
 リンは値段を書いた紙をもう一度読む。バオが書類の角をそろえて示した見本には、彼の屋号だけが大きく印刷されている。以前の客が電話で直接仕事を頼めるなら受けるとリンは提案したが、バオは頷かない。二人は紙を持ち帰ることを頼み、その場では何にも署名しなかった。
 >リン|May I take a copy of these terms home with me?|この条件の写しを持ち帰ってもいいですか？
 >バオ|You can. But the offer won't be open forever.|いいですよ。でもいつまでも空けておけませんよ。
 バオは引き留める代わりに、最初の一か月だけ家賃を下げると条件を足した。リンは魅力的な額だと思ったが、翌月の金額が示されるまで答えられない。
 >リン|What will the rent be after the first month?|最初の一か月が終わったら、家賃はいくらになりますか？
 >バオ|We'll discuss that once you're settled in.|落ち着いてから相談しましょう。
+レンは机の値段と契約の名前欄を別々に考えた。カンボジアの映写室とインドの演奏会で、どちらも場所や機材と引き換えに選ぶ権利を求められた。だが、リンは映画監督でも演奏家でもない。家族と長く暮らせる店を探している彼女に、前の町と同じ答えを押しつけたくない。バオが窓に映ると、レンは追跡より彼女の返事を待った。
+>レン|What's the one thing you don't want to give up?|これだけは譲りたくないっていうものは何？
+>リン|Being able to decide when to work and who to work for.|いつ働くか、誰の依頼を受けるか自分で決められること。
 外へ出ると、空に厚い雲がたまっている。レンはバオを追いたい気持ちを抑え、以前の客へ心当たりを聞いてみてもいいかリンに尋ねる。
 >レン|Would it help if we asked around for another place?|別の場所がないか聞いて回ったら、役に立つかな？
 >リン|Yes, but I'll speak to the customers myself. They already know me.|ええ。でもお客さんには私が直接話すわ。皆、私を知っているから。
@@ -163,17 +214,28 @@
 祝いに飲み物でも買おうと、レンはズエンと路地へ出る。仕事を待つリンの前に置くと、トゥイが「机半分なら飲み物も半分」と言って笑った。ズエンが濡れた袖のままレンに近づき、傘の中へ誘う。二人は雨粒が落ちる軒下で足を止めた。
 >ズエン|You've got rain all down your back. Come under here.|背中がびしょびしょだよ。こっち入って。
 >レン|I was going to ask you the same thing.|僕も君にそう言おうと思ってた。
-茶色がかった麺と香草を食べ、店を出るとランタンが夜の水辺に灯る。レンは二人で歩くうち、次の宿の予約を一晩ずらすことにした。
-@vn-10|雨上がりの縫い目
+店の軒下を離れると、旧市街の窓からの光が雨粒に混じった。ホイアンはかつて多くの地域と取引をしてきた港町で、通りには異なる文化の建物が残っている。ズエンはその通りを歩く時、観光客の目に見える店より、どんな人が戻って暮らしているか知りたいと言った。カオラウという歯応えのある麺と香草、豚肉を選び、小さな卓で二人で分ける。レンは雨で冷たくなった手をカップの温かさに包んだ。
+>レン|What do you call these noodles?|この麺は何て呼ぶの？
+>ズエン|Cao lau. Try some with the herbs. That's my favourite way to eat it.|カオラウ。香草と一緒に食べてみて。私はそれが好きなの。
+>レン|Now I wish we'd ordered two bowls.|二杯頼めばよかったな。
+カオラウを食べ終え、店を出るとランタンが夜の水辺に灯る。レンは二人で歩くうち、次の宿の予約を一晩ずらすことにした。
+@vn-10|雨上がりの縫い目|vn06
 雨上がりの路地。リンが昨日注文を受けた母親に、先に直した雨合羽を渡す。子どもが得意げに腕を振り、母親がリンへお金を払う。トゥイも隣で布を裁っている。
 >客|How much do I owe you for this?|これ、おいくらですか？
 >リン|Just what we agreed on yesterday.|昨日お話しした金額で大丈夫です。
 そこへバオが現れる。青灰色の上着から茶色の書類ばさみを取り出し、自分が話をまとめた場所にしか機械を置けないはずだと言い、ミシンを持ち出そうとする。リンは手をついてそれを止め、修理票を取り出す。ハーが電話で、誰から預かった機械か証言する。
 >リン|This machine belongs to me. Please don't touch it.|このミシンは私のものです。触らないでください。
 >トゥイ|She rents this space from me. If there's a problem, we can discuss it here.|この場所は私が彼女に貸しています。問題があるならここで話しましょう。
+バオの手から机の足まで影が伸びた。そばにいた子どもが怖がって雨合羽の袖を握る。レンは机の間に立ち、客が通りへ戻れるようにした。トゥイは布を裁つ手を止め、リンが話すのを見守る。バオは自分の提示した条件を声高に繰り返したが、署名を確かめられず言葉が途切れた。ここで力づくの競争を始めれば、ミシンそのものが傷むだけだ。
+>夜渡り|Nobody's taking the machine anywhere until we've talked this through.|話が終わるまでは、誰もこのミシンを動かさない。
+>バオ|You're not the owner. Why are you standing there?|君は持ち主じゃないだろう。なぜそこに立っている？
+>夜渡り|Because she's talking, and you're not listening.|彼女が話しているのに、あなたが聞いていないからです。
 レンは夜渡りとして背後に回りたくなるが、まず客と子どもの安全を確かめる。バオの持っていた紙に、駅でもらった切符入れと似た切り欠きが目に入る。リンは人の集まる場所で所有権をはっきりさせる。修理票と受渡し確認を見せ、何に基づいて持ち出すつもりなのかを聞く。バオは答えず、眼鏡越しに周囲の人々を見回した。
 >リン|Could you show me where I agreed to that? I haven't signed anything.|私が同意した箇所を見せてもらえますか？ 何にも署名していません。
 >レン|Let's keep the machine where it is until this is sorted out.|話が片づくまでは、ミシンはここに置いておきましょう。
+バオは切り欠きのある紙を茶色の書類ばさみに戻した。レンはクアンの切符入れ、スイッチの貸出表、リライトの申込書を頭の中で並べた。同じ端の形だけで同じ組織だとは断定できない。だが、旅行者と働く人の選択にどう影響するかは、今までに見てきた。リンは返した紙を奪い取らず、自分の修理票を指した。
+>リン|If you have a claim, bring the agreement. I'll discuss it with you.|何か権利があるというなら、合意書を持ってきてください。話し合いますから。
+>バオ|We'll see what happens.|どうなるか見ていよう。
 バオは手を引いて去る。
 >レン|Linh, are you all right? Shall I stay for a while?|リン、大丈夫？ しばらくここにいようか？
 >リン|I'm fine. But I'd like you to stay for tea.|大丈夫。でもお茶を飲んでいってほしいな。
@@ -188,9 +250,15 @@
 リンの作業場に寄る。昨日の客がもう友人を連れてきている。今日はズエンも一つ直してもらう服がある。レンは店の札を含む写真を撮ってよいか尋ね、許可を受けて一枚記録する。
 >レン|Can I take a picture of your new shop?|新しい店の写真、撮ってもいい？
 >リン|Of course. Make sure you get both our names in it.|いいよ。私たち二人の名前も入れてね。
+作業台の角に既に二人の名前の札があり、リンとトゥイが別々の糸の色を選んでいた。レンは昨日の雨合羽の子どもが、自分の荷物に小さな黄色い飾りをつけてくれた話をする。ズエンはその色なら山へ行ってもレンを見つけやすいと言った。昨日の争いのことではなく、今日直すものへ話が移ったのがうれしかった。
+>トゥイ|Are you going to wear that patch all the way to the mountains?|その補修布、山までつけたまま行くの？
+>レン|I think so. It'll remind me who's helped me so far.|そのつもり。今まで助けてくれた人を思い出せるように。
 帰りの手配のために立ち寄った仲介窓口で、予約のついでに他の旅行者の名簿を持っていないか尋ねられる。レンには理由が分からない。男は追加料金を払えば早く次の席を確保できるとささやいたが、名簿を渡す条件なのか判然としない。
 >レン|Is giving you those numbers a condition of booking the ticket?|その番号を渡すことが切符の予約条件なんですか？
 >係の男|It's just a way for us to keep in touch.|連絡を取りやすくするだけですよ。
+窓口の人はレンの話に飽きたように、他の客の名を知っていれば便利だと繰り返す。夜渡りは大声を出さず、誰のためのどの手続きか明らかになるまで情報を渡さないと返した。ズエンは店から出る時、同じ町の別の道を自分たちで探そうと言う。レンは携帯をしまい、旅そのものを疑って歩くのはやめようと思った。
+>夜渡り|I don't have permission to share anyone else's details.|他の人の連絡先を共有する許可はありません。
+>ズエン|Come on. We have time to arrange it another way.|行こう。別の方法で手配する時間はあるよ。
 レンは切符だけ自分で別に取ると決め、窓口を出た。
 >係の男|Do you have the telephone numbers of the people who helped with the delivery?|荷物を届けるのを手伝った人たちの電話番号はありますか？
 >レン|No. I'd rather just book a ticket for myself.|いいえ。自分の切符だけ予約したいんです。
@@ -202,6 +270,9 @@
 出発の朝、レンは旧市街を一人で歩く。まだ開いていない店の向こうに黄色い壁が伸び、川には小舟が浮かぶ。昨日と同じ料理をもう一度食べてから、リンとトゥイの作業場へ向かう。
 >リン|Are you leaving today?|今日、出発するの？
 >レン|Yes. I wanted to see how things were going before I left.|うん。行く前に、お店の様子を見たくて。
+川の近くまで歩くと、古い商家の窓に日が差し始めていた。レンは昨晩ズエンと食べた麺の店で、同じ一杯をもう一度頼む。今日は一人だが、店主が前の日の話を覚えている。帰ってしまえば写真の一枚になる通りにも、昼の仕事を始める人、今夜の食事を用意する人がいる。自分がまた訪れる場所が本当に続いていくと思うとうれしくなった。
+>店主|Back for another bowl?|もう一杯食べに戻ってきたの？
+>レン|Yes. I won't be able to get this where I'm going next.|はい。次の行き先じゃ食べられそうにないですから。
 リンはミシンを踏み、トゥイは別の布を裁つ。子どもが先日直した雨合羽を着て学校へ出かける。レンのザックの補修布が少し浮いていた。リンは直すと言ったが、レンは自分でも縫えるように端切れを一枚求めた。
 >レン|Could you show me how to mend this seam myself?|この縫い目を自分で直すやり方を教えてもらえますか？
 >リン|Certainly. Come and sit beside me for a minute.|もちろん。ちょっと私の隣に座って。レンはあの大きな箱を持ってきた日のことを思い出し、ハーに二人の写真を送った。
@@ -213,6 +284,10 @@
 車を待つ日陰でズエンは小さなメモに、ホイアンで二人が食べた麺の名前を書いた。レンがこんど山で会った旅人に勧めるかもしれない、と言うと、彼女は白い歯を見せて笑う。旅は持っていく情報ばかりではない。人と食べた味を思い出す手がかりでいっぱいになる。
 >ズエン|If you forget my name, at least remember the noodles.|私の名前を忘れても、麺のことだけは覚えててね。
 >レン|I won't forget either of them.|どっちも忘れないよ。
+レンは海辺の日陰でズエンにもう一度ありがとうと言った。彼女が機械を運ぶのを助けてくれたこと、雨の中で傘に入れてくれたこと、まだ知らなかった町に自分の場所を作ってくれたこと。ズエンは「今度はそんなに大きな箱を持ってこないで」と笑う。手帳にネパールへの旅路を書き、切り欠きの記録とは別に、二人の約束を新しいページへ残した。
+>ズエン|Next time, travel with just one bag, will you?|次はかばん一つだけで来てね。
+>レン|I'll try. But I can't promise I won't pick up another adventure.|努力するよ。でもまた冒険を拾わないとは約束できないな。
+>ズエン|I'd be surprised if you didn't.|拾わなかったら、びっくりするよ。
 ダナンへ向かう車が来る。レンは駅の仲介人ではなく自分で次の移動を手配する。ポケットの紙の切符入れはまだ残していたが、今日持って帰るのは謎だけではない。何も壊れない朝も好きになっていた。
 >ズエン|Don't forget us when you get there.|着いても私たちのこと忘れないでね。
 >レン|How could I? I'll be back.|忘れるわけないだろ。また来るよ。

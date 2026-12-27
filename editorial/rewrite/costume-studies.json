@@ -860,17 +860,43 @@
       "status": "draft",
       "references": [
         "F37",
-        "F01",
+        "F02",
+        "F07",
         "F44"
       ],
-      "path": "rewrite/versions/in-07-costume-study-v1/model.webp",
-      "sha256": "eaf9198231cd60b927b84e82f96e639449de8d265e69d66958b7ae03c9d5c636",
+      "path": "rewrite/versions/in-07-costume-study-v2/model.webp",
+      "sha256": "d2ba4a7dbec8281de3745440eedc8e1e65aa38df65227f3e75c45acac765453c",
       "width": 1536,
       "height": 1024,
-      "review": "既刊女性の黒いボブと赤いケース、黄土色を継承。正面と両側と背面を目視。ケースに白線があり、右側からの撮影時の持ち手と金具の数を確定稿で揃える。",
+      "review": "正面・右側・背面・左側を目視。黒いボブ、右胸の留め具一つ、濃藍の短いテーラリングと着用者左腰から張り出す構築的折布、黄土の裏、脚全体の量を確認。赤ケースの持ち手・白線、左右の携行位置と歩行時の折り布の変形は実コマで再確認する。研究段階。",
       "source": "本チャットで独自制作した衣装研究。既刊およびユーザー提示写真の造形原理を参照。実物、モデル、商標のコピー・写真転載は行わない。",
       "designRevision": "runway-20261227",
-      "designSummary": "構築的な濃藍の折り布が左腰に張り出す。黄土の内側、広いハイウエストパンツ、赤ケース。"
+      "designSummary": "身体から離れる濃藍の折り布が左腰を大きく構成し、黄土の裏が覗く。絞った腰、広いハイウエストパンツ、細い足元、黒ボブ、赤ケース。",
+      "viewOrder": [
+        "front",
+        "right",
+        "back",
+        "left"
+      ],
+      "previousVersions": [
+        {
+          "name": "スイッチ",
+          "status": "draft",
+          "references": [
+            "F37",
+            "F01",
+            "F44"
+          ],
+          "path": "rewrite/versions/in-07-costume-study-v1/model.webp",
+          "sha256": "eaf9198231cd60b927b84e82f96e639449de8d265e69d66958b7ae03c9d5c636",
+          "width": 1536,
+          "height": 1024,
+          "review": "既刊女性の黒いボブと赤いケース、黄土色を継承。正面と両側と背面を目視。ケースに白線があり、右側からの撮影時の持ち手と金具の数を確定稿で揃える。",
+          "source": "本チャットで独自制作した衣装研究。既刊およびユーザー提示写真の造形原理を参照。実物、モデル、商標のコピー・写真転載は行わない。",
+          "designRevision": "runway-20261227",
+          "designSummary": "構築的な濃藍の折り布が左腰に張り出す。黄土の内側、広いハイウエストパンツ、赤ケース。"
+        }
+      ]
     }
   }
 }

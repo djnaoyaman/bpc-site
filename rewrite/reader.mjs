@@ -1,4 +1,4 @@
-import data from './data.mjs?v=76e1e70e48904a30';
+import data from './data.mjs?v=86f02ebc31273a95';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -70,7 +70,7 @@ function bindPanelViewer(){
  dialog.setAttribute('aria-labelledby','panel-viewer-title');
  dialog.setAttribute('aria-describedby','panel-viewer-status');
  dialog.innerHTML=`<header><h2 id="panel-viewer-title">漫画のコマ</h2><button type="button" class="panel-close" autofocus>閉じる</button></header>
- <div class="panel-viewport" role="region" aria-label="コマの画像" tabindex="0"></div>
+ <div class="panel-viewport" role="region" aria-label="コマの画像" tabindex="0"><div class="panel-feedback"><p role="status"></p><button type="button" class="panel-retry" hidden>再試行</button></div></div>
  <div class="panel-controls"><button type="button" class="panel-prev">前のコマ</button><button type="button" class="panel-zoom" aria-pressed="false">拡大</button><button type="button" class="panel-next">次のコマ</button><p id="panel-viewer-status" role="status"></p></div>`;
  main.append(dialog);
 
@@ -79,26 +79,47 @@ function bindPanelViewer(){
  const previous=dialog.querySelector('.panel-prev');
  const next=dialog.querySelector('.panel-next');
  const zoom=dialog.querySelector('.panel-zoom');
- const status=dialog.querySelector('[role=status]');
- let opener, index;
+ const status=dialog.querySelector('#panel-viewer-status');
+ const feedback=dialog.querySelector('.panel-feedback');
+ const message=feedback.querySelector('[role=status]');
+ const retry=feedback.querySelector('.panel-retry');
+ let opener, index, request=0;
  function setZoom(enabled){
   zoom.setAttribute('aria-pressed',String(enabled));
   viewport.classList.toggle('is-zoomed',enabled);
   viewport.scrollTo(0,0);
  }
- function showPanel(position){
+ async function showPanel(position){
   if(position<0||position>=panels.length)return;
+  const current=++request;
   index=position;
-  const figure=panels[index].parentElement.cloneNode(false);
-  const image=panels[index].querySelector('img').cloneNode();
-  image.loading='eager';
-  image.removeAttribute('fetchpriority');
-  figure.append(image);
-  viewport.replaceChildren(figure);
+  if(document.activeElement===retry)viewport.focus();
+  retry.hidden=true;
+  feedback.hidden=false;
+  message.textContent='コマの画像を読み込み中…';
+  viewport.querySelector('figure')?.remove();
   setZoom(false);
   previous.setAttribute('aria-disabled',String(index===0));
   next.setAttribute('aria-disabled',String(index===panels.length-1));
   status.textContent=(index+1)+' / '+panels.length+' コマ';
+
+  const figure=panels[index].parentElement.cloneNode(false);
+  const image=panels[index].querySelector('img').cloneNode();
+  image.loading='eager';
+  image.removeAttribute('fetchpriority');
+  try{
+   await image.decode();
+  }catch{
+   if(current!==request||!dialog.open||!dialog.isConnected)return;
+   message.textContent='コマの画像を読み込めませんでした。';
+   retry.hidden=false;
+   return;
+  }
+  if(current!==request||!dialog.open||!dialog.isConnected)return;
+  message.textContent='';
+  feedback.hidden=true;
+  figure.append(image);
+  viewport.append(figure);
  }
  panels.forEach((panel,position)=>panel.addEventListener('click',()=>{
   opener=panel;
@@ -107,6 +128,7 @@ function bindPanelViewer(){
  }));
  previous.addEventListener('click',()=>showPanel(index-1));
  next.addEventListener('click',()=>showPanel(index+1));
+ retry.addEventListener('click',()=>showPanel(index));
  zoom.addEventListener('click',()=>setZoom(zoom.getAttribute('aria-pressed')==='false'));
  close.addEventListener('click',()=>dialog.close());
  dialog.addEventListener('close',()=>{if(opener?.isConnected&&!dialog.open)opener.focus({preventScroll:true});});
@@ -122,7 +144,7 @@ function bindPanelViewer(){
   if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;
   if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight')return;
   // Magnified artwork can be panned with the arrow keys when the image area has focus.
-  if(ev.target===viewport&&viewport.classList.contains('is-zoomed'))return;
+  if(ev.target===viewport&&feedback.hidden&&viewport.classList.contains('is-zoomed'))return;
   ev.preventDefault();
   showPanel(index+(ev.key==='ArrowLeft'?-1:1));
  });

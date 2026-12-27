@@ -146,7 +146,7 @@ assert.equal(reuse.schema,1);
 for(const c of reuse.candidates){
  const ep=data.episodes.find(e=>e.id===c.episode), old=dialogue.find(l=>l.id===c.oldId);
  const line=ep?.scenes[c.scene-1]?.lines[c.line-1];
- assert.ok(line&&old&&old.episodeId===c.episode&&line.speaker===old.speaker&&line.en===old.en&&line.en===c.en,c.oldId);
+ assert.ok(line&&old&&old.episodeId===c.episode&&line.speaker===old.speaker&&line.en===old.en&&line.en===c.en&&line.ja===c.ja&&line.speaker===c.speaker,c.oldId);
  assert.equal(ep.scriptSha256,c.scriptSha256,c.oldId);
  if(c.checksumVerified)assert.ok(c.sourcePath.startsWith('assets/voice-')&&/^[0-9a-f]{40}$/.test(c.sourceBlobSha)&&c.durationSeconds>0,c.oldId);
 }
@@ -341,4 +341,26 @@ for(const [id,motifs] of [['sg-01',['鍵','半熟卵','右肩','おかわり']],
  assert.ok(releaseRecord.episodes[id].previousManga.some(m=>m.scriptSha256===original.scriptSha256),'Original script reference '+id);
  assert.notEqual(ep.scriptSha256,original.scriptSha256);
  assert.equal(ep.artProof,undefined,'Do not substitute retired artwork for '+id);
+}
+
+// R32. Distinguish replaced hardware from stitching, and a loan from a repair.
+const r32=scripts.filter(e=>['sn','ke','zf'].includes(e.countryId)||['sg-03','sg-06','kh-12','in-01','in-05'].includes(e.id));
+assert.equal(r32.length,41);
+for(const e of r32){
+ const dialogue=e.scenes.flatMap(s=>s.lines);
+ assert.ok(e.scenes.length>=8&&dialogue.length>=14&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R32 coverage '+e.id);
+ for(const l of dialogue)assert.equal(counts.get(normalizedLine(l.en)),1,'R32 repeated English dialogue '+e.id+' '+l.en);
+}
+for(const [id,words] of [
+ ['sg-03',['肘','左手首','一時間']],['sg-06',['補強','スライダー','ペンチ']],
+ ['kh-12',['地図','右端','まだ分からない','サム']],['in-01',['左のケーブル','右の表示','予備','デリー','返金','レイ']],
+ ['in-05',['左の表示','端子','新しいケーブル','ハル']],['sn-12',['祖父','魚']],['ke-12',['釣り銭','十一分','リビングストン']],
+ ['zf-01',['サム','縫い目']],['zf-12',['スライダー','サム']]
+])assert.ok(words.every(w=>get(id).includes(w)),'R32 continuity '+id);
+const accessiblePanels=scripts.filter(e=>e.media.manga).flatMap(e=>e.art.scenes.flat().map(p=>p.alt.normalize('NFKC').replace(/\s+/gu,'')));
+assert.equal(new Set(accessiblePanels).size,accessiblePanels.length,'Duplicate panel description across chapters');
+for(const id of ['sg-03','sg-06']){
+ const release=releaseRecord.episodes[id], previous=release.previousManga.at(-1);
+ assert.ok(previous.scriptSha256&&previous.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
+ assert.ok(release.manga.scenes.every(s=>s.length===1),'Dedicated scene panels '+id);
 }

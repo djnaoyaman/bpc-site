@@ -11,7 +11,11 @@ if(!out||!ids.length||new Set(ids).size!==ids.length||!ids.every(x=>/^[a-z]+-\d+
 const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
-const voiceMap={'リライト':'slt','家主':'slt','男性':'awb','エルヴァ':'slt','マルゴ':'slt','ジョアン':'awb','ノラ':'slt','見出し屋':'awb','額縁師':'awb','アダ':'slt','エディン':'awb','ミラ':'slt','イマニ':'slt','カウント':'kal16','ダニ':'slt','ソル':'awb','レイラ':'slt','レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
+const voiceMap={
+ 'ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
+ 'ムワナイディ':'slt','ハミシ':'awb','ファリダ':'slt','鍵括り':'kal16','エリック':'awb',
+ 'ドーラ':'slt','タンディ':'slt','テンダイ':'awb','チャーリー':'kal16','半券屋':'kal16',
+ 'リライト':'slt','家主':'slt','男性':'awb','エルヴァ':'slt','マルゴ':'slt','ジョアン':'awb','ノラ':'slt','見出し屋':'awb','額縁師':'awb','アダ':'slt','エディン':'awb','ミラ':'slt','イマニ':'slt','カウント':'kal16','ダニ':'slt','ソル':'awb','レイラ':'slt','レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
  '夜渡り':'rms','ノック':'awb','ラット':'slt','スレイ・レイ':'slt','チェンダ':'awb',
  'イネス':'slt','エレナ':'slt','ルシア':'slt','ルペ':'slt','ドリフト':'awb','マーチャント':'kal16','撮影者':'awb','ヴァンナック':'kal16',
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
@@ -33,7 +37,7 @@ for(const id of ids){
   const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka');
   fs.writeFileSync(txt,spokenText,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
-  const voice=voiceMap[l.speaker.replace(/（メッセージ）$/u,'')]||'kal16';
+  const voice=voiceMap[l.speaker.replace(/（(?:メッセージ|通話)）$/u,'')]||'kal16';
   // Produce WAV and analysis PCM in one pass. The independent Python checker
   // reopens the WAV and compares samples, peaks and boundaries with this report.
   const fmt=['-ar','24000','-ac','1','-c:a','pcm_s16le'];

@@ -203,7 +203,7 @@ def check_panel_viewer(page, touch):
     close = dialog.get_by_role("button", name="閉じる")
     zoom = dialog.get_by_role("button", name="拡大")
     viewport = dialog.get_by_role("region", name="コマの画像")
-    status = dialog.get_by_role("status")
+    status = dialog.locator("#panel-viewer-status")
     progress = page.evaluate("localStorage.getItem('bpc.rewrite.reader.v1')")
 
     panels.first.scroll_into_view_if_needed()
@@ -259,6 +259,65 @@ def check_panel_viewer(page, touch):
     page.go_back()
     expect(dialog).to_be_hidden()
     expect(original_link(page, episode_id)).to_be_visible()
+
+
+def check_panel_loading(page):
+    open_episode(page, manga_ids[0])
+    panels = page.locator(".panel-open")
+    dialog = page.get_by_role("dialog", name="漫画のコマ")
+    viewport = dialog.get_by_role("region", name="コマの画像")
+    message = viewport.get_by_role("status")
+    retry = viewport.get_by_role("button", name="再試行")
+    image = viewport.locator("img")
+    page.evaluate("""() => {
+        const prototype = HTMLImageElement.prototype;
+        const decode = prototype.decode;
+        const pending = [];
+        window.panelDecodes = pending;
+        window.restorePanelDecode = () => { prototype.decode = decode; };
+        prototype.decode = function () {
+            return new Promise((resolve, reject) => {
+                pending.push({
+                    succeed: () => decode.call(this).then(resolve, reject),
+                    fail: () => reject(new Error("Simulated panel decode failure")),
+                });
+            });
+        };
+    }""")
+
+    try:
+        panels.first.press("Enter")
+        expect(message).to_have_text("コマの画像を読み込み中…")
+        expect(image).to_have_count(0)
+        page.keyboard.press("ArrowRight")
+        page.keyboard.press("ArrowLeft")
+        page.evaluate("async () => { await window.panelDecodes[0].succeed(); window.panelDecodes[1].fail(); }")
+        expect(message).to_have_text("コマの画像を読み込み中…")
+        expect(image).to_have_count(0)
+        expect(retry).to_be_hidden()
+
+        page.evaluate("window.panelDecodes[2].fail()")
+        expect(message).to_have_text("コマの画像を読み込めませんでした。")
+        expect(retry).to_be_visible()
+        retry.press("Enter")
+        expect(viewport).to_be_focused()
+        expect(message).to_have_text("コマの画像を読み込み中…")
+        page.evaluate("window.panelDecodes[3].succeed()")
+        expect(image).to_have_attribute("src", panels.first.locator("img").get_attribute("src"))
+        expect(message).to_be_hidden()
+
+        page.keyboard.press("ArrowRight")
+        page.keyboard.press("Escape")
+        expect(panels.first).to_be_focused()
+        panels.nth(2).press("Enter")
+        page.evaluate("window.panelDecodes[4].succeed()")
+        expect(message).to_have_text("コマの画像を読み込み中…")
+        expect(image).to_have_count(0)
+        page.evaluate("window.panelDecodes[5].succeed()")
+        expect(image).to_have_attribute("src", panels.nth(2).locator("img").get_attribute("src"))
+        page.keyboard.press("Escape")
+    finally:
+        page.evaluate("window.restorePanelDecode()")
 
 
 def check_keyboard_navigation(page):
@@ -356,6 +415,7 @@ with sync_playwright() as playwright:
         check_reading_progress(page)
         check_keyboard_navigation(page)
         check_panel_viewer(page, touch=width == 390)
+        check_panel_loading(page)
         check_costumes(page)
         assert not errors, errors
         print(

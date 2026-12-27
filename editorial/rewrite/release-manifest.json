@@ -988,67 +988,67 @@
       ]
     },
     "sg-03": {
-      "scriptSha256": "8074759a99e1f7ea3b67807b0ac17c3dc60ffadeb88f5afa4bf6bfd6a342b10e",
+      "scriptSha256": "fc7c05fb4b1bdf2af0ef130c4ed173ae2c1e697fe91aa245bb510422daec4c15",
       "manga": {
-        "version": "sg-03-manga-v4",
+        "version": "sg-03-manga-v5",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T14:54:00+09:00",
+        "checkedAt": "2026-12-28T04:51:11+09:00",
         "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "既刊のリナ・アミルとR16のレンを参照し8コマを再作画。鍵受領前の携帯、荷物の保管、チェックイン後のザックなし、夕食の同行者と食卓、上段ベッドを照合。初候補の鍵・ザック・食卓人数・寝床を修正。背景の店は架空。全巻校了・新音声未了。",
+        "review": "上段ベッド、預けたザック、共用室の写真、リナの左腕時計、夜の五人を順に確認。旧版4・5の左右を修正し、ほか6枚は同一データで保存。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-01.webp",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-01.webp",
             "sha256": "76edc954e0b2a814d9b2125d100e4577aab8edefd5c3d73acf1ac909827fa015",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-02.webp",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-02.webp",
             "sha256": "5764aa3d04fd508551917bc461cd46e7fefc34229cdb38d7554d3d2dae986c8f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-03.webp",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-03.webp",
             "sha256": "58cdcd41751a592b0c41ac252da8608c245756a89a9218dd70a1290ebb911bcf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-04.webp",
-            "sha256": "cd68af467fa8adb72741b749eaf7d3365a1d395052eec0f454e52a74d4a5ddb4",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-04.webp",
+            "sha256": "d19ed5a8fd7687842608f5a7f89db4e72b0df7ffe1b28df96c38202ad7a66184",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-05.webp",
-            "sha256": "fc0afe33bcde2be81e3ac8f3be81be5748c1d83dd86b552f4687921f90065569",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-05.webp",
+            "sha256": "0aef59ad8628e00164c8909c30e5c9c19587c41d76f42ef5437daaef6d705b04",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-06.webp",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-06.webp",
             "sha256": "d1e5968dcc391ef64267377015d03a3334f8594eb2e7ca40ce50f72f4fdee0c1",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-07.webp",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-07.webp",
             "sha256": "7d8f5fe01a807cf7b2b9886396a571642df68818d9c2ed1e49da85f917abddba",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-03-manga-v4/panel-08.webp",
+            "path": "rewrite/versions/sg-03-manga-v5/panel-08.webp",
             "sha256": "807c976030b9397b3fe26b72f39370842c0c8e59e813e671eeb6afc26fe43b1b",
             "width": 1536,
             "height": 1024
@@ -1059,7 +1059,9 @@
             {
               "panel": 1,
               "alt": "宿の受付でレンが携帯を示してアミルに預け荷を相談する。"
-            },
+            }
+          ],
+          [
             {
               "panel": 2,
               "alt": "アミルが保管場所を開けレンがザックを置く。"
@@ -1068,24 +1070,28 @@
           [
             {
               "panel": 3,
-              "alt": "荷を預けたレンが街路の店を眺める。"
-            },
+              "alt": "荷物を預けたレンが、花の咲く通りでガラス越しに店の品を見る。"
+            }
+          ],
+          [
             {
               "panel": 4,
-              "alt": "共用室でリナが写真を整理するのをレンが見る。"
+              "alt": "宿のソファで、橙のシャツのリナが写真を広げる。隣のレンも身を乗り出す。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "リナがレンを夕食に誘う。"
+              "alt": "リナが食卓の写真を右手で見せ、銀時計をした左手をレンの方へ広げる。"
             }
           ],
           [
             {
               "panel": 6,
               "alt": "リナとアミル、旅行者たちとレンが夜の食事へ歩く。"
-            },
+            }
+          ],
+          [
             {
               "panel": 7,
               "alt": "五人の食卓で食事を囲んで話すレンとリナ。"
@@ -1100,9 +1106,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-03-manga-v4",
+          "version": "sg-03-manga-v5",
           "status": "pass",
-          "checkedAt": "2026-12-27T14:54:00+09:00",
+          "checkedAt": "2026-12-28T04:51:11+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -1113,11 +1119,12 @@
             7,
             8
           ],
-          "notes": "既刊のリナ・アミルとR16のレンを参照し8コマを再作画。鍵受領前の携帯、荷物の保管、チェックイン後のザックなし、夕食の同行者と食卓、上段ベッドを照合。初候補の鍵・ザック・食卓人数・寝床を修正。背景の店は架空。全巻校了・新音声未了。",
+          "notes": "上段ベッド、預けたザック、共用室の写真、リナの左腕時計、夜の五人を順に確認。旧版4・5の左右を修正し、ほか6枚は同一データで保存。",
           "references": [
-            "comic-art-direction.md R16/R18",
-            "bpc-images固定 dd6f654: sg-03既刊人物",
-            "sg-01-manga-v5 / sg-02-manga-v4 R16代表画; sg-03-manga-v3（前版）"
+            "sg-01-manga-v6/panel-01",
+            "sg-02-manga-v5/panel-08",
+            "sg-03-manga-v4/panel-06",
+            "sg-03-manga-v4/panel-07"
           ],
           "axes": {
             "linework": "pass",
@@ -1142,11 +1149,11 @@
             },
             {
               "panel": 4,
-              "notes": "黒い髪、橙のシャツとカメラ・写真のリナ。レンはザックを外している。"
+              "notes": "写真を置く手首は裸。向かって右、宙に持つ写真の側に銀時計を移した。"
             },
             {
               "panel": 5,
-              "notes": "リナが写真を手に誘う。レンはザックなし。"
+              "notes": "カメラとカップは卓上。写真を持つ右手と時計をつけた左手の役割を分けた。"
             },
             {
               "panel": 6,
@@ -1296,6 +1303,181 @@
               "第15回までの13話の全コマ比較"
             ]
           }
+        },
+        {
+          "version": "sg-03-manga-v4",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T14:54:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "既刊のリナ・アミルとR16のレンを参照し8コマを再作画。鍵受領前の携帯、荷物の保管、チェックイン後のザックなし、夕食の同行者と食卓、上段ベッドを照合。初候補の鍵・ザック・食卓人数・寝床を修正。背景の店は架空。全巻校了・新音声未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-01.webp",
+              "sha256": "76edc954e0b2a814d9b2125d100e4577aab8edefd5c3d73acf1ac909827fa015",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-02.webp",
+              "sha256": "5764aa3d04fd508551917bc461cd46e7fefc34229cdb38d7554d3d2dae986c8f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-03.webp",
+              "sha256": "58cdcd41751a592b0c41ac252da8608c245756a89a9218dd70a1290ebb911bcf",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-04.webp",
+              "sha256": "cd68af467fa8adb72741b749eaf7d3365a1d395052eec0f454e52a74d4a5ddb4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-05.webp",
+              "sha256": "fc0afe33bcde2be81e3ac8f3be81be5748c1d83dd86b552f4687921f90065569",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-06.webp",
+              "sha256": "d1e5968dcc391ef64267377015d03a3334f8594eb2e7ca40ce50f72f4fdee0c1",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-07.webp",
+              "sha256": "7d8f5fe01a807cf7b2b9886396a571642df68818d9c2ed1e49da85f917abddba",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-03-manga-v4/panel-08.webp",
+              "sha256": "807c976030b9397b3fe26b72f39370842c0c8e59e813e671eeb6afc26fe43b1b",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "宿の受付でレンが携帯を示してアミルに預け荷を相談する。"
+              },
+              {
+                "panel": 2,
+                "alt": "アミルが保管場所を開けレンがザックを置く。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "荷を預けたレンが街路の店を眺める。"
+              },
+              {
+                "panel": 4,
+                "alt": "共用室でリナが写真を整理するのをレンが見る。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "リナがレンを夕食に誘う。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "リナとアミル、旅行者たちとレンが夜の食事へ歩く。"
+              },
+              {
+                "panel": 7,
+                "alt": "五人の食卓で食事を囲んで話すレンとリナ。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "上段ベッドでレンがシャツを広げる。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-03-manga-v4",
+            "status": "pass",
+            "checkedAt": "2026-12-27T14:54:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "既刊のリナ・アミルとR16のレンを参照し8コマを再作画。鍵受領前の携帯、荷物の保管、チェックイン後のザックなし、夕食の同行者と食卓、上段ベッドを照合。初候補の鍵・ザック・食卓人数・寝床を修正。背景の店は架空。全巻校了・新音声未了。",
+            "references": [
+              "comic-art-direction.md R16/R18",
+              "bpc-images固定 dd6f654: sg-03既刊人物",
+              "sg-01-manga-v5 / sg-02-manga-v4 R16代表画; sg-03-manga-v3（前版）"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "携帯を示すレン、まだ鍵は受け取らず。受付にアミル。"
+              },
+              {
+                "panel": 2,
+                "notes": "保管ロッカーに茶のザックを置く。アミルのオリーブ色の服。"
+              },
+              {
+                "panel": 3,
+                "notes": "荷物なしで街路を歩くレン。晴れ間と街並み。"
+              },
+              {
+                "panel": 4,
+                "notes": "黒い髪、橙のシャツとカメラ・写真のリナ。レンはザックを外している。"
+              },
+              {
+                "panel": 5,
+                "notes": "リナが写真を手に誘う。レンはザックなし。"
+              },
+              {
+                "panel": 6,
+                "notes": "夜の五人の歩行。リナ、レン、アミル、ほかの旅行者。"
+              },
+              {
+                "panel": 7,
+                "notes": "五人同じ食卓、料理と器、自然な視線と体の向き。"
+              },
+              {
+                "panel": 8,
+                "notes": "上段の寝床のシャツと荷物を確認。夜の宿の静けさ。"
+              }
+            ]
+          },
+          "scriptSha256": "8074759a99e1f7ea3b67807b0ac17c3dc60ffadeb88f5afa4bf6bfd6a342b10e"
         }
       ]
     },
@@ -1924,67 +2106,67 @@
       ]
     },
     "sg-06": {
-      "scriptSha256": "f1e9cc5e80cb5b844ea761c55d35715f72be31ffe68567f627cbe5040c47483e",
+      "scriptSha256": "2489b4fd3560c81773becb8ef6835f40299c1d454ac536e3c670c317da683e00",
       "manga": {
-        "version": "sg-06-manga-v2",
+        "version": "sg-06-manga-v3",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T18:01:00+09:00",
+        "checkedAt": "2026-12-28T04:54:34+09:00",
         "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "旧v1で修理前後の繰り返し構図とザックの所在を再検品し、1–3、5、7番を更新。既刊のレン・サム・ファリドの顔と装い、店内外、同じザックと地図、修理したスライダー、契約紙と自転車を全8コマで照合。音声・最終校了は未了。",
+        "review": "第2・6コマの新旧スライダーと第3コマの補強箇所を区別。サムの眼鏡、前掛け、ファリドの自転車、紙、ザックの移動を確認。布の当て方は角度で見え方が違い、今後は側面図で固定する。既刊8枚を同一バイトで引継ぎ。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-01.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-01.webp",
             "sha256": "4baa6cbe09616868ab8bacf43cd43a6a7a555d53ee0e2ee399ca75e1ce7ae13c",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-02.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-02.webp",
             "sha256": "6f6dd51ef136ac250c9e7cad832a372d1227bd4c6e77a53186fefb587247914a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-03.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-03.webp",
             "sha256": "be4c03235d760928b84c96868f0b8b55302e96d8822fe28cc03719dda43d6d2e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-04.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-04.webp",
             "sha256": "3fcd4846b14035d1cfb5db1623f2779d92842c310f2b47da69d1d0847a8ecc1f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-05.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-05.webp",
             "sha256": "4d34749a5e87d3d0178ffdcb13d1eac383f599b972adef59319b729586798f2a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-06.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-06.webp",
             "sha256": "24cbb7c4b3e658749a8fedbaac55a8936a4911018f03fd04bacab180e82ad072",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-07.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-07.webp",
             "sha256": "823be2ce4206f63c62e15d9279a546467940805d9efccb5cc0b5205b5976e22d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-06-manga-v2/panel-08.webp",
+            "path": "rewrite/versions/sg-06-manga-v3/panel-08.webp",
             "sha256": "1adcb15138b94e0cfe5f4b30e29447cd56c21611aa54fba8165192e7e9bd549b",
             "width": 1536,
             "height": 1024
@@ -1995,16 +2177,18 @@
             {
               "panel": 1,
               "alt": "ザックを背負い修理店を訪ねるレン。"
-            },
+            }
+          ],
+          [
             {
               "panel": 2,
-              "alt": "サムがザックの壊れたファスナーを確認する。"
+              "alt": "灯の下でサムが取り外した金具をつまむ。レンも身をかがめて歯の列をのぞく。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "サムが旅をしてきたザックを見ながらレンと話す。"
+              "alt": "サムがザック脇の傷んだ布を指で示す。卓上に色違いの糸巻き。"
             }
           ],
           [
@@ -2017,17 +2201,21 @@
             {
               "panel": 5,
               "alt": "昼食のあとレンが修理店に戻り、サムが直したザックを見せる。"
-            },
+            }
+          ],
+          [
             {
               "panel": 6,
-              "alt": "交換したスライダーと縫い目を確認する。"
+              "alt": "サムが交換したスライダーを指し、作業台には古い金具が残る。"
             }
           ],
           [
             {
               "panel": 7,
               "alt": "店先でファリドが契約の紙を持ち、レンが声を掛ける。"
-            },
+            }
+          ],
+          [
             {
               "panel": 8,
               "alt": "レンは直ったザックを背負い、自転車を押すファリドと歩く。"
@@ -2036,9 +2224,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-06-manga-v2",
+          "version": "sg-06-manga-v3",
           "status": "pass",
-          "checkedAt": "2026-12-27T18:01:00+09:00",
+          "checkedAt": "2026-12-28T04:54:34+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -2049,11 +2237,11 @@
             7,
             8
           ],
-          "notes": "旧v1で修理前後の繰り返し構図とザックの所在を再検品し、1–3、5、7番を更新。既刊のレン・サム・ファリドの顔と装い、店内外、同じザックと地図、修理したスライダー、契約紙と自転車を全8コマで照合。音声・最終校了は未了。",
+          "notes": "第2・6コマの新旧スライダーと第3コマの補強箇所を区別。サムの眼鏡、前掛け、ファリドの自転車、紙、ザックの移動を確認。布の当て方は角度で見え方が違い、今後は側面図で固定する。既刊8枚を同一バイトで引継ぎ。",
           "references": [
-            "既刊レン・サム・ファリドの固定画",
-            "R16 シンガポール第1–5話",
-            "シンガポール第6話正本と旧v1の全コマ"
+            "sg-06-manga-v2/panel-02",
+            "sg-06-manga-v2/panel-06",
+            "sg-05-manga-v2/panel-08"
           ],
           "axes": {
             "linework": "pass",
@@ -2074,7 +2262,7 @@
             },
             {
               "panel": 3,
-              "notes": "旅の道具の話を手の動きと視線で対話。"
+              "notes": "ザック脇の布と糸巻き。補強前にサムが張りを確かめる。"
             },
             {
               "panel": 4,
@@ -2086,7 +2274,7 @@
             },
             {
               "panel": 6,
-              "notes": "古いスライダーと新しいスライダー、縫い目。"
+              "notes": "卓上の旧品と交換済みの新しい金具を区別。作業台の二人の位置を照合。"
             },
             {
               "panel": 7,
@@ -2232,6 +2420,181 @@
               "第15回までの13話の全コマ比較"
             ]
           }
+        },
+        {
+          "version": "sg-06-manga-v2",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T18:01:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "旧v1で修理前後の繰り返し構図とザックの所在を再検品し、1–3、5、7番を更新。既刊のレン・サム・ファリドの顔と装い、店内外、同じザックと地図、修理したスライダー、契約紙と自転車を全8コマで照合。音声・最終校了は未了。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-01.webp",
+              "sha256": "4baa6cbe09616868ab8bacf43cd43a6a7a555d53ee0e2ee399ca75e1ce7ae13c",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-02.webp",
+              "sha256": "6f6dd51ef136ac250c9e7cad832a372d1227bd4c6e77a53186fefb587247914a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-03.webp",
+              "sha256": "be4c03235d760928b84c96868f0b8b55302e96d8822fe28cc03719dda43d6d2e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-04.webp",
+              "sha256": "3fcd4846b14035d1cfb5db1623f2779d92842c310f2b47da69d1d0847a8ecc1f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-05.webp",
+              "sha256": "4d34749a5e87d3d0178ffdcb13d1eac383f599b972adef59319b729586798f2a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-06.webp",
+              "sha256": "24cbb7c4b3e658749a8fedbaac55a8936a4911018f03fd04bacab180e82ad072",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-07.webp",
+              "sha256": "823be2ce4206f63c62e15d9279a546467940805d9efccb5cc0b5205b5976e22d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-06-manga-v2/panel-08.webp",
+              "sha256": "1adcb15138b94e0cfe5f4b30e29447cd56c21611aa54fba8165192e7e9bd549b",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "ザックを背負い修理店を訪ねるレン。"
+              },
+              {
+                "panel": 2,
+                "alt": "サムがザックの壊れたファスナーを確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "サムが旅をしてきたザックを見ながらレンと話す。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "サムが地図を広げ配達経路を説明する。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "昼食のあとレンが修理店に戻り、サムが直したザックを見せる。"
+              },
+              {
+                "panel": 6,
+                "alt": "交換したスライダーと縫い目を確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "店先でファリドが契約の紙を持ち、レンが声を掛ける。"
+              },
+              {
+                "panel": 8,
+                "alt": "レンは直ったザックを背負い、自転車を押すファリドと歩く。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-06-manga-v2",
+            "status": "pass",
+            "checkedAt": "2026-12-27T18:01:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "旧v1で修理前後の繰り返し構図とザックの所在を再検品し、1–3、5、7番を更新。既刊のレン・サム・ファリドの顔と装い、店内外、同じザックと地図、修理したスライダー、契約紙と自転車を全8コマで照合。音声・最終校了は未了。",
+            "references": [
+              "既刊レン・サム・ファリドの固定画",
+              "R16 シンガポール第1–5話",
+              "シンガポール第6話正本と旧v1の全コマ"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "屋外から入店、ザック一つ、サムの眼鏡と前掛け。"
+              },
+              {
+                "panel": 2,
+                "notes": "交換前の部品を拡大し、傷と金具、手を確認。"
+              },
+              {
+                "panel": 3,
+                "notes": "旅の道具の話を手の動きと視線で対話。"
+              },
+              {
+                "panel": 4,
+                "notes": "地図に移る視点と修理待ち。"
+              },
+              {
+                "panel": 5,
+                "notes": "午後の帰店、ザックはカウンターのみ。"
+              },
+              {
+                "panel": 6,
+                "notes": "古いスライダーと新しいスライダー、縫い目。"
+              },
+              {
+                "panel": 7,
+                "notes": "修理後のザックと契約紙、背景の別物を確認。"
+              },
+              {
+                "panel": 8,
+                "notes": "ファリドの自転車と並んで歩く。"
+              }
+            ]
+          },
+          "scriptSha256": "f1e9cc5e80cb5b844ea761c55d35715f72be31ffe68567f627cbe5040c47483e"
         }
       ]
     },
@@ -8360,6 +8723,394 @@
             {
               "panel": 8,
               "notes": "上映中の背景を積んだ椅子に改め、遠方の送り手を連想させる同席者を外した。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "kh-12": {
+      "scriptSha256": "3c51c4ed68ff789f57d1f6d05fad8f125adb212f51431a80666f7d74940c8ffa",
+      "manga": {
+        "version": "kh-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T04:55:39+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "食堂の窓・母子・鉢をKH03から引継ぎ、上映後の二人をKH11と比較。4の手を再制作。6の切り欠きと箱は別図、7は手帳。地図の裏の本数は私信の本文で伝える。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-01.webp",
+            "sha256": "d5780a110d98a36a663509c51fb3aabba03fa74f4a08ba3ccd517a62d3ee57ea",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-02.webp",
+            "sha256": "b65ba649aaccd8eebf305a5114e868b903ba5f212ac2f457aad02dfc65fe6e0f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-03.webp",
+            "sha256": "e307a9293d24bbc36356def15bc0b6ab61efed0ef69ccdae24b14fb72ff857a0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-04.webp",
+            "sha256": "46e430cebbd87959389592a5924d7483911feb13af09ec145302faf4b9f923e3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-05.webp",
+            "sha256": "e15941f5886d27b8a2c1c2486f25f8feed6b0c79d3e92d05e3ca04688875d4a1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-06.webp",
+            "sha256": "5acdfdb754371aa57e1b6536a5fa2f8721bcf55c0f39524834f2c6d2216be39e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-07.webp",
+            "sha256": "c016dfb5d0f4a62b4f80fcdefdec01bddd7b5799234fa69bfc510496af1c7111",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-12-manga-v1/panel-08.webp",
+            "sha256": "29efd38e77abbe10f2eb54a549908e690596b00b092b1a74e7a7e35f5a4bb7e8",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "食堂で、髪をまとめた店主が黒い石のすり鉢をレンの前へ差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "香草の入った鉢を両手で抱えて踏ん張る息子を、店主とレンが笑って見ている。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "杵を握るレンの頬に緑の葉が貼りついた。隣で子どもが大笑いする。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "夜の食卓。黄色い首巻きのレイが身を乗り出し、眼鏡のヴァンナックが一本指を立てる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "川に灯が長く映る。録音機を水面へ向けたレンの隣でレイが目を閉じる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "手帳の左に箱、右には端に三角の切り欠きがある紙の輪郭。レンが鉛筆を止めている。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "宿の灯の下、手帳に湯気の立つ丼。ベッドに腰を下ろしたレンが携帯に目を落として笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "朝の窓辺に置かれた石の鉢。母子が手を振り、ザックを背負ったレンが振り返る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "kh-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T04:55:39+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "食堂の窓・母子・鉢をKH03から引継ぎ、上映後の二人をKH11と比較。4の手を再制作。6の切り欠きと箱は別図、7は手帳。地図の裏の本数は私信の本文で伝える。",
+          "references": [
+            "kh-03-manga-v1/panel-04",
+            "kh-11-manga-v1/panel-08",
+            "kh-10-manga-v1/panel-03",
+            "kh-09-manga-v1/panel-08"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "鉢は空、杵は斜め。店主のえんじの前掛けと低い結髪を第8コマまで維持。"
+            },
+            {
+              "panel": 2,
+              "notes": "子の両手と鉢底の重さが読める。食堂の窓と母の身を屈める向きを確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "葉が頬に残る。杵を押す腕と器を支える腕、布巾の層を分離。"
+            },
+            {
+              "panel": 4,
+              "notes": "レイを腕組みに変更し指の見え方を改善。ヴァンナックの右手だけが数を示す。"
+            },
+            {
+              "panel": 5,
+              "notes": "黄の首巻きと深い青の岸辺。水音を録る静止をくしゃみの直前に置く。"
+            },
+            {
+              "panel": 6,
+              "notes": "見開きの間に線なし。右縁のV字と止まる鉛筆を確認。箱は鉛筆の素描。"
+            },
+            {
+              "panel": 7,
+              "notes": "光源を携帯と卓上灯に絞る。丼の写生と地図の略画を混同しない。"
+            },
+            {
+              "panel": 8,
+              "notes": "第1コマの鉢は室内、ザックは外。窓枠の水平と子の背丈で朝の距離を出す。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "in-01": {
+      "scriptSha256": "382211a5232c11b05232aaca68a9594739e8470d70a6fc653e9714340a29b34e",
+      "manga": {
+        "version": "in-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T04:55:52+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "既刊の街路・機器とKH終幕の旅装を照合。初対面から移動の決断までを一本道で追い、3を閉眼の横顔に再制作。左右の音は台詞と本文で指定し、目盛の左右に依存しない。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/in-01-manga-v1/panel-01.webp",
+            "sha256": "9a6be1ce441731d0f42632934e80825b614e71434921eca7d351d4bc60186bb7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/in-01-manga-v1/panel-02.webp",
+            "sha256": "f88e4672df386b436cbe1a15af8f4c24e4d714f671718d4427bd8b484566587c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/in-01-manga-v1/panel-03.webp",
+            "sha256": "6af5574464e7bba71a7d7e0234b08331f867e317f1dc40b3208d0a578e315866",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/in-01-manga-v1/panel-04.webp",
+            "sha256": "cac12976cd904e3014dc8a5d3c86214e717dea1fefd247432346abec88e17fa1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/in-01-manga-v1/panel-05.webp",
+            "sha256": "57964d66ece73ff08f9e0e9033aad3ae1c59526dd998e800ce7b976cb5d73d59",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/in-01-manga-v1/panel-06.webp",
+            "sha256": "3b54d2211d6ff638621ccd06e8a29f5170b3cb9871bd049df6726ac7b984ab71",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/in-01-manga-v1/panel-07.webp",
+            "sha256": "b25a5772092663c4f511616f7458775225cd23f885b7348f48b05bbbfa6cc4e3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/in-01-manga-v1/panel-08.webp",
+            "sha256": "3a2abc9114325f9219d2300105b03cc1f5fcba288289707abc8ed3b89be71453",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/in-01-manga-v1/panel-09.webp",
+            "sha256": "61859442c6a8280d181b6b7da7e2c80d04e9dead01f255a36f48349a4a915196",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "朝のハワー・マハルの前を自転車が通る。日陰のレンは録音機を見下ろす。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "丸眼鏡のナイナがケーブルの端を調べている。卓上にはチャイが二杯と録音機、藍布のケース。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが目を閉じ、黒いヘッドホンで演奏前の音に耳を澄ませる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ナイナが人差し指を上げて笑う。向かいのレンはヘッドホンを着けている。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンが携帯を確かめるそばで、ナイナが茶屋の店主に代金を渡す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "宿のカウンターに紙幣と硬貨を並べ、電話を耳に当てて硬貨を数えるレン。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "柱の陰で首の後ろに手をやるレン。ナイナは藍のケースを抱えて話を聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが日を透かす布をつまむと、布の向こうでナイナが振り返って笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "屋上から夕日と町を見渡し、レンが膝に広げた地図に鉛筆で線を引く。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "in-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T04:55:52+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "既刊の街路・機器とKH終幕の旅装を照合。初対面から移動の決断までを一本道で追い、3を閉眼の横顔に再制作。左右の音は台詞と本文で指定し、目盛の左右に依存しない。",
+          "references": [
+            "kh-11-manga-v1/panel-08",
+            "kh-12-manga-v1/panel-08",
+            "bpc-images dd6f654 noir-india/in-37-01.jpg",
+            "bpc-images dd6f654 noir-india/in-37-02.jpg"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "庇の影と小窓の並ぶファサードを分け、下を通る車輪と手前の録音機を同時に見せる。"
+            },
+            {
+              "panel": 2,
+              "notes": "丸眼鏡、低い結び髪、赤茶の綿、ケースの藍。両手とケーブル先端の距離を確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "大きな目の初稿を退け成人の横顔に変更。頬の陰と金属の湯気を分離。"
+            },
+            {
+              "panel": 4,
+              "notes": "ナイナの一本指、レンの耳を覆う黒い機器。卓の二杯は2と同じ。"
+            },
+            {
+              "panel": 5,
+              "notes": "ヘッドホンを外した後。紙幣を渡す向き、相手とレンの視線を分けた。"
+            },
+            {
+              "panel": 6,
+              "notes": "宿の電話は携帯。手前の硬貨と紙幣に落ちる光を見せ、切符は出さない。"
+            },
+            {
+              "panel": 7,
+              "notes": "朱茶の袖と藍布の境を確認。ザックはレンの肩、音響ケースはナイナの腕の中。"
+            },
+            {
+              "panel": 8,
+              "notes": "薄布の透過と厚い畳み布を対比。幅を測る直前、片手で端を取る。"
+            },
+            {
+              "panel": 9,
+              "notes": "地図と鉛筆、肩越しの屋根、空の凧へ視線を送り、路線図の精度を根拠にしない。"
             }
           ]
         }

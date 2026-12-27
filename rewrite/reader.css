@@ -45,6 +45,9 @@ html:has(.panel-dialog[open]){overflow:hidden}
 .panel-dialog button[aria-pressed=true]{color:#fff;background:#282a29}
 .panel-viewport{display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;background:#231f1a}
 .panel-viewport:focus-visible{outline-offset:-4px;outline-color:#f1cc85;z-index:1}
+.panel-feedback{margin:auto;padding:16px;text-align:center;color:#fffdf8}
+.panel-feedback p{margin:0}
+.panel-retry{margin-top:8px}
 .panel-viewport figure{width:100%;flex:none;margin:auto}
 .panel-viewport.is-zoomed figure{width:200%;align-self:flex-start;margin-left:0}
 .panel-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}

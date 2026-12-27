@@ -29,7 +29,7 @@ for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.txt')).sort()){
    row={id,title,status:'script',source:source||null,scenes:[]};add(row);scene=null;
   }else if(l.startsWith('>')){
    const fields=l.slice(1).split('|');
-   if(fields.length!==3||!scene||fields.some(x=>!x.trim()))throw Error(f+': malformed dialogue '+l);
+   if(fields.length!==3||!scene||fields.some(x=>!x.trim()||x.trim()!==x)||!/[A-Za-z]/.test(fields[1])||/[ぁ-んァ-ヶ一-龯]/.test(fields[1])||!/[ぁ-んァ-ヶ一-龯]/.test(fields[2]))throw Error(f+': malformed dialogue '+l);
    scene.lines.push({speaker:fields[0],en:fields[1],ja:fields[2]});
   }else{
    if(!row)throw Error('No episode '+f);
@@ -46,6 +46,7 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
 const reviewedPanels=new Map();
+const reviewedDescriptions=new Map();
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
@@ -123,6 +124,12 @@ const clean=targets.map(e=>{
      // Readers identify individual panels by their descriptions in the zoom dialog.
      const unique=items=>new Set(items.map(t=>t.normalize('NFKC').replace(/\s+/gu,'').trim())).size===items.length;
      if(!unique(a.scenes.flat().map(p=>p.alt))||!unique(qa.panelNotes.map(p=>p.notes)))throw Error('Repeated panel description or review '+e.id);
+     for(const {panel,alt} of a.scenes.flat()){
+      const description=alt.normalize('NFKC').replace(/\s+/gu,'');
+      const prior=reviewedDescriptions.get(description);
+      if(prior)throw Error('Repeated accessible panel description '+prior+' / '+e.id+' #'+panel);
+      reviewedDescriptions.set(description,e.id+' #'+panel);
+     }
     }
     artReview={status:qa.status,revision:qa.revision};
     return qa.status==='pass';

@@ -13427,7 +13427,7 @@
       "published": false
     },
     "in-13": {
-      "scriptSha256": "5b4541c9d0cbb764ed5fbe5ebbcc34c5e99b315252d7aebef4b84d4799666d9b",
+      "scriptSha256": "f0e973c8eb0e4d388f31f77dda98685fb0f66c8d9fad80efdddd2afe4cde012f",
       "manga": {
         "version": "in-13-manga-v1",
         "format": "panels",
@@ -13607,7 +13607,18 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "5b4541c9d0cbb764ed5fbe5ebbcc34c5e99b315252d7aebef4b84d4799666d9b",
+          "scriptSha256": "f0e973c8eb0e4d388f31f77dda98685fb0f66c8d9fad80efdddd2afe4cde012f",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            1
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。荷物の置き場所を尋ねる自然な和訳に整える。"
+        }
+      ]
     },
     "in-14": {
       "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592",
@@ -13793,7 +13804,7 @@
       "published": false
     },
     "vn-01": {
-      "scriptSha256": "d1e05cec53e2ca03add8ab5053335b81f61a2646feb51b35e92e2bdb79784dc7",
+      "scriptSha256": "4707af2df0ef0ecff8e3beaa517f93d38185541c410c0f77d8005648f5fe08a7",
       "manga": {
         "version": "vn-01-manga-v1",
         "format": "panels",
@@ -13991,10 +14002,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "d1e05cec53e2ca03add8ab5053335b81f61a2646feb51b35e92e2bdb79784dc7",
+          "scriptSha256": "4707af2df0ef0ecff8e3beaa517f93d38185541c410c0f77d8005648f5fe08a7",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            8
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。扇風機を思い出として使う客の話を最後まで聞く選択を明示。"
+        }
+      ]
     },
     "vn-02": {
-      "scriptSha256": "89dfa895b50c812e13c83ef5a5d95acbbad3da9ec1d4ef7a45c26d165f886856",
+      "scriptSha256": "16c668fcfdff993efc73b890a27f3a0678871542e6cd0a37aaee73599b75b02c",
       "manga": {
         "version": "vn-02-manga-v1",
         "format": "panels",
@@ -14192,10 +14214,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "89dfa895b50c812e13c83ef5a5d95acbbad3da9ec1d4ef7a45c26d165f886856",
+          "scriptSha256": "16c668fcfdff993efc73b890a27f3a0678871542e6cd0a37aaee73599b75b02c",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            8
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。撮影→切り出すか迷う→東京へ送る、の順序に修正。"
+        }
+      ]
     },
     "vn-03": {
-      "scriptSha256": "c207bbeb3092800b394606e4f9bd922bf92931f6ccfbb71b7651e7dc13546d6b",
+      "scriptSha256": "f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649",
       "manga": {
         "version": "vn-03-manga-v1",
         "format": "panels",
@@ -14393,10 +14426,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "c207bbeb3092800b394606e4f9bd922bf92931f6ccfbb71b7651e7dc13546d6b",
+          "scriptSha256": "f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            1
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。まだ運んでいない機械の受け渡し前の通話へ、英日を整合。"
+        }
+      ]
     },
     "vn-04": {
-      "scriptSha256": "d1007358d413405faf93d9515ba73f0ab133243fc0d6208b2fb03a13eb31411b",
+      "scriptSha256": "e69f263a57e9a32c578c34b3348fd783061ab74fcc969734fc4febad5a056c4b",
       "manga": {
         "version": "vn-04-manga-v1",
         "format": "panels",
@@ -14594,7 +14638,19 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "d1007358d413405faf93d9515ba73f0ab133243fc0d6208b2fb03a13eb31411b",
+          "scriptSha256": "e69f263a57e9a32c578c34b3348fd783061ab74fcc969734fc4febad5a056c4b",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            1,
+            6
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。往復券の自然な英日、写真は二枚の入れ物全体。切り欠きは似た形で同一物と断定しない。"
+        }
+      ]
     },
     "vn-05": {
       "scriptSha256": "43f8153200ab81acdee9b7bbd1119c946df9ec90e13e2ff7f874bd33944eb8ca",
@@ -14798,7 +14854,7 @@
       "published": false
     },
     "vn-06": {
-      "scriptSha256": "f64e5aa2e50393fadbbf453590ed1ca029decc52a3da100da5dfaf7918c9c018",
+      "scriptSha256": "31ccd5cf576876c55ce0db193571c2d4f434e3649a64e1b7db43cdd78acb888d",
       "manga": {
         "version": "vn-06-manga-v1",
         "format": "panels",
@@ -14996,10 +15052,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "f64e5aa2e50393fadbbf453590ed1ca029decc52a3da100da5dfaf7918c9c018",
+          "scriptSha256": "31ccd5cf576876c55ce0db193571c2d4f434e3649a64e1b7db43cdd78acb888d",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            3
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。赤いざるの食堂からリンの家へ移動後の機械の傷。"
+        }
+      ]
     },
     "vn-07": {
-      "scriptSha256": "a725848a68016c2b844f66545cd8e3164278bd35d7dae5d939bc2e5928158250",
+      "scriptSha256": "5fbd306e746a115ebc214bf89a22acdb4be64a51037d147e257e99ce3a13c12c",
       "manga": {
         "version": "vn-07-manga-v1",
         "format": "panels",
@@ -15179,10 +15246,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "a725848a68016c2b844f66545cd8e3164278bd35d7dae5d939bc2e5928158250",
+          "scriptSha256": "5fbd306e746a115ebc214bf89a22acdb4be64a51037d147e257e99ce3a13c12c",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            5
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。袖に絡む糸と砂の間取り。短期旅行者と作業場の契約の差を具体化。"
+        }
+      ]
     },
     "vn-08": {
-      "scriptSha256": "39df27ab1b9ea9934a5557592bea17498a0ffc73788346f6ddeb0adf1ce0fc33",
+      "scriptSha256": "3989ddf5101e8338e5a4deb2a9981c7b3c18b8ae3da5b826e1a94b88ac7646fc",
       "manga": {
         "version": "vn-08-manga-v1",
         "format": "panels",
@@ -15380,10 +15458,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "39df27ab1b9ea9934a5557592bea17498a0ffc73788346f6ddeb0adf1ce0fc33",
+          "scriptSha256": "3989ddf5101e8338e5a4deb2a9981c7b3c18b8ae3da5b826e1a94b88ac7646fc",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            9
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。雨合羽の直しを頼んだ客からの耳打ちを、次話の共有工房へ引き継ぐ。"
+        }
+      ]
     },
     "vn-09": {
-      "scriptSha256": "f4fba3e3d1cdb5e50ab1afaae949d809e882e0503ba3285ccef13dc3b1c41cef",
+      "scriptSha256": "bb4a2dbacde2d34d37f82fca090f6a0c43187e8684bd3582af0ab84706f64653",
       "manga": {
         "version": "vn-09-manga-v1",
         "format": "panels",
@@ -15581,10 +15670,22 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "f4fba3e3d1cdb5e50ab1afaae949d809e882e0503ba3285ccef13dc3b1c41cef",
+          "scriptSha256": "bb4a2dbacde2d34d37f82fca090f6a0c43187e8684bd3582af0ab84706f64653",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            1,
+            8
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。前話終盤の雨と軒下、川辺で一杯を分ける丼を合わせる。次話の一人一杯との対比を保持。"
+        }
+      ]
     },
     "vn-10": {
-      "scriptSha256": "303a19294e383eb212cebc6da0dead3fcbf0ff398377025f4f07a977d2e86862",
+      "scriptSha256": "99d211a1ddfaed7f055129bc719cba7bdd4b8320de1ba5853a191547433181d3",
       "manga": {
         "version": "vn-10-manga-v1",
         "format": "panels",
@@ -15782,10 +15883,22 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "303a19294e383eb212cebc6da0dead3fcbf0ff398377025f4f07a977d2e86862",
+          "scriptSha256": "99d211a1ddfaed7f055129bc719cba7bdd4b8320de1ba5853a191547433181d3",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            6,
+            8
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。再び雨。鉛筆を持つ手と机上の氷入りグラスに会話を修正。"
+        }
+      ]
     },
     "vn-11": {
-      "scriptSha256": "d5ea523c61e8551911c998d4db6b16341dffe770d0bd9eaca97e5840ac734ef7",
+      "scriptSha256": "c34e6646f22c41a4cca68f531960bb004bec73d05f31523d554046bcd9f176aa",
       "manga": {
         "version": "vn-11-manga-v1",
         "format": "panels",
@@ -15983,7 +16096,19 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "d5ea523c61e8551911c998d4db6b16341dffe770d0bd9eaca97e5840ac734ef7",
+          "scriptSha256": "c34e6646f22c41a4cca68f531960bb004bec73d05f31523d554046bcd9f176aa",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            6,
+            7
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。本人の同意と絵本の表裏、贈り物を探してから電話を思いつく順序。"
+        }
+      ]
     },
     "vn-12": {
       "scriptSha256": "69619aed04c9d01b0ece8e40f93ae26a31c42b3cab83e2801e15ec50622b4e53",
@@ -16607,7 +16732,7 @@
       "published": false
     },
     "np-03": {
-      "scriptSha256": "de6808cf035d66bdc0673f9d6849c616ab9ce3e4e0453461a6e3ee0ae2846c34",
+      "scriptSha256": "fd00e87a3de7136e962ddb55db6979f1173797b3e62c3e13f6242eb4f2b91a67",
       "manga": {
         "version": "np-03-manga-v1",
         "format": "panels",
@@ -16805,10 +16930,21 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "de6808cf035d66bdc0673f9d6849c616ab9ce3e4e0453461a6e3ee0ae2846c34",
+          "scriptSha256": "fd00e87a3de7136e962ddb55db6979f1173797b3e62c3e13f6242eb4f2b91a67",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            4
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。蛇口から滴る水を受ける問いに合わせた自然な和訳。"
+        }
+      ]
     },
     "np-04": {
-      "scriptSha256": "7d42bf20e1f029380534cc20ca5906ebb957cc67b0e865e6d7c82cf0aa3fed00",
+      "scriptSha256": "0cfbda57b91b2e4208493152835c421d4ad3c1b0d67d95a6a8ea06afc6dfe3e2",
       "manga": {
         "version": "np-04-manga-v1",
         "format": "panels",
@@ -16988,7 +17124,20 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "7d42bf20e1f029380534cc20ca5906ebb957cc67b0e865e6d7c82cf0aa3fed00",
+          "scriptSha256": "0cfbda57b91b2e4208493152835c421d4ad3c1b0d67d95a6a8ea06afc6dfe3e2",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            4,
+            5,
+            6
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。初めてとの思い込み、半分こ、三切れのツケを明確にし最終話の約束へ。"
+        }
+      ]
     },
     "np-05": {
       "scriptSha256": "5a57ed7e6b3a4be232841882a452a28035aa341170d8de0ee5b904446ddf0b15",
@@ -17960,7 +18109,7 @@
       "published": false
     },
     "np-10": {
-      "scriptSha256": "3ac147e3ab58edae55ae5f12fbbaeed6756e8bd19ac37ddf93c7fdca27a371a6",
+      "scriptSha256": "a0de5a1aa54c8dc414c3aeee13c43bb884332fb3efa5cf0eb9d265acf8c22fa3",
       "manga": {
         "version": "np-10-manga-v1",
         "format": "panels",
@@ -18140,7 +18289,18 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "3ac147e3ab58edae55ae5f12fbbaeed6756e8bd19ac37ddf93c7fdca27a371a6",
+          "scriptSha256": "a0de5a1aa54c8dc414c3aeee13c43bb884332fb3efa5cf0eb9d265acf8c22fa3",
+          "checkedAt": "2026-12-29T02:56:49+09:00",
+          "panels": [
+            4
+          ],
+          "review": "R54 GPT-6.3 Astra 原画・台本照合。十三日目の会話と出発前の修理の時間を合わせる。"
+        }
+      ]
     },
     "np-11": {
       "scriptSha256": "801ef050c001bcaff4725e3856dacd9f498385c4e1f5db3a407178280e57985f",

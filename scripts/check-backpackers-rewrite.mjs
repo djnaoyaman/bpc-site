@@ -602,4 +602,15 @@ for(const id of [
  assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'Distinct reviewed panels '+id);
  assert.equal(new Set(manga.scenes.flat().map(p=>p.alt.normalize("NFKC").trim())).size,ep.scenes.length,"Distinct panel descriptions "+id);
 }
+// R54: current-script revisions are bound to actual review panels, not new art.
+for(const [id,panels] of [
+  ['in-13',[1]],['vn-01',[8]],['vn-02',[8]],['vn-03',[1]],['vn-04',[1,6]],
+  ['vn-06',[3]],['vn-07',[5]],['vn-08',[9]],['vn-09',[1,8]],['vn-10',[6,8]],
+  ['vn-11',[6,7]],['np-03',[4]],['np-04',[4,5,6]],['np-10',[4]]
+]){
+ const record=releaseRecord.episodes[id];
+ const review=record.scriptRevisions.find(r=>r.review.startsWith('R54 GPT-6.3 Astra'));
+ assert.ok(review,'Missing R54 manuscript and panel comparison '+id);
+ assert.deepEqual(review.panels,panels,id+' reviewed panels');
+}
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,drawnManga:stats.drawnManga,drawnPanels,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

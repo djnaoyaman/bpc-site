@@ -355,7 +355,7 @@
 >レン（メッセージ）|No, but I can whistle it now.|録れなかったけど、もう口笛で吹けるよ。
 @in-13|ひとりになった列車|in08
 数日後。乗り継ぎを重ねて東へ向かう夜の列車で、レンは二つ続けて空席を見つける癖がまだ抜けていないことに気づいた。自分の寝台の番号を確かめて腰を下ろす。向かいの女性の膝に、丸い弁当箱が三段。
->レン|Is there room for my pack under there?|その下、僕のザックが入る余地、ありますか？
+>レン|Is there room for my pack under there?|その下、僕のザックも入りますか？
 >サヴィタ|Only if you can get my sandals out first.|先に私のサンダルを出してくれたらね。
 サンダルは片方ずつ違う向きで、片方だけが妙に重かった。中に小さな足が入っている。隣で眠った子どもが、寝返りを打った拍子に足を突っ込んだらしい。二人で息を詰めて、踵が浮くのを待った。
 >サヴィタ|There goes my chance of getting off at the next stop.|これじゃ次の駅で降りられないわね。

@@ -20865,6 +20865,464 @@
         }
       },
       "published": false
+    },
+    "ma-01": {
+      "scriptSha256": "f8c11e444e8207b5c48571e1a11f449c94d0641dc0479f0998653cdca1377933",
+      "manga": {
+        "version": "ma-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T01:06:22+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全11コマをGPT-6.1 Terraで独立原寸検品。レン、ヤスミン、少年、茶屋主人と青緑の門・金物の通り・宿を連続して確認。少年は台詞のない背景にも登場。第9・11コマの再作画後に確認、靴の写真は両足が右向き。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-01.webp",
+            "sha256": "73dd9d5720e0cd26a1e371b44bea7a788146100f4f0fbe8673b854caaae21db0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-02.webp",
+            "sha256": "b98ba99ab46ea369dbfa3150b567607e9d433700487189d226edb5da59a25883",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-03.webp",
+            "sha256": "72d1f0d0ab3d90ff7a4249ee84a797681601060f3c21aba04a7cdfda5f56b871",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-04.webp",
+            "sha256": "ef9d3f74bf525a3fbd86fd4a5e838915362aa390e8329b63a1d66a6e88fc3b44",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-05.webp",
+            "sha256": "b9f4af544aede92d92d8ed752a97b94b268360a8822f768a3acfced789f682b2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-06.webp",
+            "sha256": "6f793141109fc8f481ba0598d0a14a86b7c90de8bf202edd83bca0516c98be3e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-07.webp",
+            "sha256": "f4df016163c4a58d70f48269850d4f1826ea357395794617d4f9ff68d6fb649f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-08.webp",
+            "sha256": "507597bd7eb85b13826b1a1ae21e33ba7e5764432c8a29fdde58e61b7b818db3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-09.webp",
+            "sha256": "c4ff383614339c7f51a7bcb9d2323c5ff7be67860ee4229386b9b78577084c84",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-10.webp",
+            "sha256": "672cd2bf3a654858763061496a44613bc76bd3b431b30c65c08b12e7e84d2427",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/ma-01-manga-v1/panel-11.webp",
+            "sha256": "fecdba2ef111690db205c18c4d504000749c7eb7f6cf06acdefb5c6f8a425b98",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "青緑の門の内側でレンがヤスミンに道を尋ねる"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "荷車をよけるレンをパンを持った少年が助ける"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "茶屋の卓でレンとヤスミンが話す"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "主人が欠けた鍋敷きを持ち上げる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "茶屋主人が三つのグラスで宿への道を示す"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンがヤスミンと次の日の約束をする"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "金物職人の並ぶ通りでヤスミンがレンに手帳を見せる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "ひとりになったレンがパンの少年に道を尋ねる"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "少年の家のパン屋でレンが丸いパンを買う"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "レンが携帯で両足が右を向いた写真を送る"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "相部屋の二段ベッドでレンが左足のかかとを確かめる"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-29T01:06:22+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "全11コマをGPT-6.1 Terraで独立原寸検品。レン、ヤスミン、少年、茶屋主人と青緑の門・金物の通り・宿を連続して確認。少年は台詞のない背景にも登場。第9・11コマの再作画後に確認、靴の写真は両足が右向き。",
+          "references": [
+            "ma-02-manga-v1",
+            "tr-12-manga-v1",
+            "Vermeer-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "門の緑、藍の頭布、旅装"
+            },
+            {
+              "panel": 2,
+              "notes": "石壁、車輪、肩とザック"
+            },
+            {
+              "panel": 3,
+              "notes": "青白の鍋敷き、茶、二人の顔"
+            },
+            {
+              "panel": 4,
+              "notes": "年長の茶屋主人、手と欠けた陶片"
+            },
+            {
+              "panel": 5,
+              "notes": "盆、グラスとポット、視線の向き"
+            },
+            {
+              "panel": 6,
+              "notes": "茶の卓、距離と表情"
+            },
+            {
+              "panel": 7,
+              "notes": "金属器、石畳、地図の頁"
+            },
+            {
+              "panel": 8,
+              "notes": "空の籠、石段、別れた後の二人"
+            },
+            {
+              "panel": 9,
+              "notes": "パンの棚、手渡す手、レンの旅装"
+            },
+            {
+              "panel": 10,
+              "notes": "両方の靴、石の溝、画面を持つ手"
+            },
+            {
+              "panel": 11,
+              "notes": "上段、靴下、ひとりの夜"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "ma-03": {
+      "scriptSha256": "c5e6aa300437450ff6ce51478edc86866ac2627ea32d47d95b17b71a78952d0c",
+      "manga": {
+        "version": "ma-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T01:06:35+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全10場面と人物、衣装の左右、星印の札、板、器、店内の動作順を独立原寸照合。型取り屋の右腰の箱・橙の裏地、鉛色の生地と顔を保持。第1・3・4・6・7コマを含む修正版。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-01.webp",
+            "sha256": "2546dd3081cfa33f55c798639fa8ca2025a76965de260a37da42cec45a645d67",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-02.webp",
+            "sha256": "c225e383c777694c61f2ce6915c16d51a210a366ed9ae9eaf12e7b36c6065fa0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-03.webp",
+            "sha256": "da9f962dfd10dd57e92d00cb269f574859908eda460ade1d294e026c5b8c2633",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-04.webp",
+            "sha256": "3b841064b79f5638946159d0bc0f63f7d37e2a21481768143112d30257e0c944",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-05.webp",
+            "sha256": "8108ac32c4d24eeb151cb28fc03573919786c60214119a3f90e3999f7d3b17d3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-06.webp",
+            "sha256": "46ad7a4c2776366cd41987d260f1843d7f73a61ce50c976ea024bc11eefb6e24",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-07.webp",
+            "sha256": "2ffe2f4a47475fe03341b967530f1fa3df7bfacf54e412b7cc5be2857b6db15f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-08.webp",
+            "sha256": "df36e0ae4140e76fcc14ae304c004fb3e62c122d6a70d6865f579352aa8c2a8c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-09.webp",
+            "sha256": "b16f2e7f1a5c2cd15c05d3ed58f0b2d2abab40458a21b3dbf7a02aabb1d29dcc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-03-manga-v1/panel-10.webp",
+            "sha256": "23591889732024074895d0e5bb7f45535e30d47efc96132763ab46f1c3a287fe",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "市場でイドリスがレンの前へ腕を伸ばす"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "型取り屋が注文札を示しイドリスと向き合う"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "型取り屋が二枚の橙縁の星の札を示す"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "客が割れた椀と別の椀を重ねる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ヤスミンとイドリスが仕入れの件を話す"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "売り子とイドリスが並んだ椀を確かめる"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "店主が札を付けようとする型取り屋を止める"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが星を手帳に描きヤスミンが窓を指す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "イドリスがラシードに電話しレンが古い星の記録を見返す"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "電話先の声を聞くイドリスとレン"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-29T01:06:35+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "全10場面と人物、衣装の左右、星印の札、板、器、店内の動作順を独立原寸照合。型取り屋の右腰の箱・橙の裏地、鉛色の生地と顔を保持。第1・3・4・6・7コマを含む修正版。",
+          "references": [
+            "ma-02-manga-v1",
+            "ma-03-costume-v2",
+            "Vermeer-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "木箱、二人とヤスミン、星の板"
+            },
+            {
+              "panel": 2,
+              "notes": "鉛色の衣装、右腰箱の橙、長い裾"
+            },
+            {
+              "panel": 3,
+              "notes": "二枚の札と割れた椀、女性客"
+            },
+            {
+              "panel": 4,
+              "notes": "手と器、木箱、女性客と型取り屋"
+            },
+            {
+              "panel": 5,
+              "notes": "市場の通り、二人の距離"
+            },
+            {
+              "panel": 6,
+              "notes": "器を返す客、若い売り子、工房主"
+            },
+            {
+              "panel": 7,
+              "notes": "店主、札と器、箱"
+            },
+            {
+              "panel": 8,
+              "notes": "木格子、二人、手帳と鉛筆"
+            },
+            {
+              "panel": 9,
+              "notes": "電話、木の通り、手帳"
+            },
+            {
+              "panel": 10,
+              "notes": "食卓への誘い、夜へつながる市場"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

@@ -37,6 +37,11 @@ export function recordingRole(id,sceneIndex,speaker){
   if(sceneIndex===5)return 'フェズの陶器店の売り子';
   throw Error('Review Fes pottery assistant in scene '+(sceneIndex+1));
  }
+ const chapterRoles={"neva":{"案内係":"ネヴァの案内係","客":"ネヴァの傘の客","観客":"赤ん坊を抱く観客","子ども":"ネヴァの男の子","店員":"ネヴァのパン屋","宿の人":"ネヴァの宿の人","果物売り":"ネヴァの果物売り"},"oman":{"店主":"スールの店主","客":"スールの鉛筆の男","隣の客":"スールの隣室の客","食堂の男":"スールの食堂の男","父親":"娘をもつ見学者","来訪者":"スールの中央の見学者","サルマ":"スールのサルマ","ラシド":"スールのラシド"},"fr":{"店員":"ドールの店員","常連客":"ドールの常連客","連れの男":"ドールの監督"},"es":{"ラシド":"スールのラシド","客":"東京の鞄の客","オリオル":"オリオル"},"ma":{"若者":"フェズの見習い"}};
+ const chapter=id.split('-')[0];
+ const suffix=speaker.match(/（(?:メッセージ|通話|電話|音声|小声)）$/u)?.[0]??'';
+ const root=suffix?speaker.slice(0,-suffix.length):speaker;
+ if(chapterRoles[chapter]?.[root])return chapterRoles[chapter][root]+suffix;
  if(id!=='vn-01')return speaker;
  if(speaker==='客'){
   if(sceneIndex===0)return '湖畔の客';

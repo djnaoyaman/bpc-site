@@ -234,7 +234,14 @@ for(const e of data.episodes){
  const roleMap=e.countryId==='au'?{'カメラの男':'二針','旅人':'ブロークンヒルの上段の旅人','客':'八つの鍋の女性','父':'ネルの父','叔母':'ネルの叔母','青年':'鍋の女性の息子'}:
  e.id==='ma-01'?{'主人':'フェズの茶屋の主人'}:
  e.id==='ma-03'?{'客':'椀を持った女性客','店主':'フェズの陶器店主','売り子':'フェズの陶器店の売り子'}:{};
- recorded.forEach((line,i)=>assert.equal(line.castRole,roles[i+1]??roleMap[line.speaker]??line.speaker,line.lineId+' casting'));
+ const chapterRoles={"neva":{"案内係":"ネヴァの案内係","客":"ネヴァの傘の客","観客":"赤ん坊を抱く観客","子ども":"ネヴァの男の子","店員":"ネヴァのパン屋","宿の人":"ネヴァの宿の人","果物売り":"ネヴァの果物売り"},"oman":{"店主":"スールの店主","客":"スールの鉛筆の男","隣の客":"スールの隣室の客","食堂の男":"スールの食堂の男","父親":"娘をもつ見学者","来訪者":"スールの中央の見学者","サルマ":"スールのサルマ","ラシド":"スールのラシド"},"fr":{"店員":"ドールの店員","常連客":"ドールの常連客","連れの男":"ドールの監督"},"es":{"客":"東京の鞄の客","オリオル":"オリオル"},"ma":{"若者":"フェズの見習い"}};
+ if(e.countryId==='es')chapterRoles.es['ラシド']='スールのラシド';
+ recorded.forEach((line,i)=>{
+  const suffix=line.speaker.match(/（(?:メッセージ|通話|電話|音声|小声)）$/u)?.[0]??'';
+  const root=suffix?line.speaker.slice(0,-suffix.length):line.speaker;
+  const cast=chapterRoles[e.countryId]?.[root];
+  assert.equal(line.castRole,roles[i+1]??roleMap[line.speaker]??(cast?cast+suffix:line.speaker),line.lineId+' casting');
+ });
 }
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
@@ -325,6 +332,17 @@ for(const e of r51){
  assert.ok(e.scenes.length>=12&&e.scenes.every(scene=>scene.lines.length>=2)&&e.scenes.flatMap(scene=>scene.lines).length>=26&&e.scenes.reduce((n,scene)=>n+scene.text.length,0)>=1000,'R51 read-through regression '+e.id);
  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R51 continuity ledger '+e.id);
 }
+// R52: last four chapters. Every revised scene has bilingual conversation.
+const r52Counts={neva:8,oman:8,fr:1,es:1};
+for(const [countryId,count] of Object.entries(r52Counts)){
+ const chapter=data.episodes.filter(e=>e.countryId===countryId);
+ assert.equal(chapter.length,count,'R52 chapter '+countryId);
+ for(const e of chapter){
+  assert.ok(e.scenes.length>=12&&e.scenes.every(scene=>scene.lines.length>=2)&&e.scenes.flatMap(scene=>scene.lines).length>=26&&e.scenes.reduce((n,scene)=>n+scene.text.length,0)>=1000,'R52 read-through '+e.id);
+  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R52 ledger '+e.id);
+ }
+}
+assert.ok(get('es-01').includes('リナが描いたとおり'), 'Oman breakfast drawing continuity');
 // R50: Argentina, Chile, New Zealand read-through and scene-level dialogue.
 for(const e of data.episodes.filter(e=>['ar','cl','nz'].includes(e.countryId))){
  assert.ok(e.scenes.length>=12&&e.scenes.every(scene=>scene.lines.length>=2)&&e.scenes.flatMap(scene=>scene.lines).length>=26&&e.scenes.reduce((n,scene)=>n+scene.text.length,0)>=1000,'R50 read-through regression '+e.id);
@@ -562,7 +580,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-02',
+ 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;

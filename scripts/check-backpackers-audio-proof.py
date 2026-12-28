@@ -74,7 +74,7 @@ def check_pcm(path, row, start):
 
 
 def check_episode(folder, proof, script, voices, cue_version=1):
-    require(cue_version in (1, 2, 3, 4, 5, 6), "Unsupported pronunciation cues")
+    require(cue_version in (1, 2, 3, 4, 5, 6, 7), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -171,6 +171,17 @@ def check_episode(folder, proof, script, voices, cue_version=1):
                     role, expected_voice = fes_roles[(episode_id, role, scene_number)]
                     require(row["voice"] == expected_voice, f"{line_id}: Fes casting")
                     speaker = role
+            if cue_version >= 7:
+                chapter_roles = {'neva': {'案内係': ('ネヴァの案内係', 'slt'), '客': ('ネヴァの傘の客', 'slt'), '観客': ('赤ん坊を抱く観客', 'slt'), '子ども': ('ネヴァの男の子', 'slt'), '店員': ('ネヴァのパン屋', 'awb'), '宿の人': ('ネヴァの宿の人', 'awb'), '果物売り': ('ネヴァの果物売り', 'kal16')}, 'oman': {'店主': ('スールの店主', 'awb'), '客': ('スールの鉛筆の男', 'kal16'), '隣の客': ('スールの隣室の客', 'awb'), '食堂の男': ('スールの食堂の男', 'awb'), '父親': ('娘をもつ見学者', 'awb'), '来訪者': ('スールの中央の見学者', 'kal16'), 'サルマ': ('スールのサルマ', 'slt'), 'ラシド': ('スールのラシド', 'rms')}, 'fr': {'店員': ('ドールの店員', 'awb'), '常連客': ('ドールの常連客', 'awb'), '連れの男': ('ドールの監督', 'kal16')}, 'es': {'客': ('東京の鞄の客', 'slt'), 'オリオル': ('オリオル', 'awb'), 'ラシド': ('スールのラシド', 'rms')}, 'ma': {'若者': ('フェズの見習い', 'rms')}}
+                chapter = episode_id.split("-")[0]
+                suffix_match = re.search(r"（(?:メッセージ|通話|電話|音声|小声)）$", role)
+                suffix = suffix_match.group(0) if suffix_match else ""
+                root = role[:-len(suffix)] if suffix else role
+                if root in chapter_roles.get(chapter, {}):
+                    resolved, expected_voice = chapter_roles[chapter][root]
+                    role = resolved + suffix
+                    require(row["voice"] == expected_voice, f"{line_id}: R52 casting")
+                    speaker = resolved
             require(row["castRole"] == role, f"{line_id}: wrong cast role")
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")

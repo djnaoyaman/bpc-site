@@ -66,9 +66,38 @@ def episodes(ref):
     rows=json.loads(raw)['episodes']
     ids=[e['id'] for e in rows]
     assert len(ids)==len(set(ids)) and len(ids)>=332
-    return set(ids)
+    return {e['id']:e for e in rows}
 a,b=episodes(base),episodes('HEAD')
-assert a<=b, 'Lost episode ID'
-for key in ('script','newManga','drawnManga','newAudio','completePublished'):
-    assert json.loads(read('HEAD','rewrite/status.json'))[key]>=json.loads(read(base,'rewrite/status.json'))[key],key
+assert a.keys()<=b.keys(), 'Lost episode ID'
+before,after=(json.loads(read(ref,'rewrite/status.json')) for ref in (base,'HEAD'))
+for key in ('script','drawnManga','newAudio','completePublished'):
+    assert after[key]>=before[key],key
+# BPC art quality is not monotonic: a repeat inspection may explicitly
+# downgrade an existing approved episode. Do not permit lost art or silently
+# lowered counts; require an identified reviewed downgrade with byte-preserved
+# assets and an auditable new review. The other publication protections remain.
+def verify_art_review(a,b,before,after,old_release,new_release):
+    for rows,stats in ((a,before),(b,after)):
+        assert len([e for e in rows.values() if e.get('art')])==stats['drawnManga']
+        assert len([e for e in rows.values() if e['media']['manga']])==stats['newManga']
+        assert len([e for e in rows.values() if e.get('artReview',{}).get('status')=='recheck'])==stats['mangaRecheck']
+        assert stats['newManga']+stats['mangaRecheck']==stats['drawnManga']
+    for id,e in a.items():
+        n=b[id]
+        if e.get('art'):
+            assert n.get('art'), ('lost drawn manga',id)
+        if e['media']['manga'] and not n['media']['manga']:
+            assert n.get('artReview',{}).get('status')=='recheck', ('missing explicit recheck',id)
+            old=old_release[id]['manga'];new=new_release[id]['manga'];qa=new['artDirection']
+            assert qa['status']=='recheck' and qa['checkedAt']!=old['artDirection']['checkedAt'], ('missing new inspection',id)
+            assert qa['notes']!=old['artDirection']['notes'] and new['review']!=old['review'], ('missing review record',id)
+            assert any(v!='pass' for v in qa['axes'].values()), ('missing recorded failing axis',id)
+            assert any(x['version']==old['version'] and x['assets']==old['assets']
+                       for x in [new,*new_release[id].get('previousManga',[])]), ('lost reviewed edition',id)
+            for asset in old['assets']:
+                assert read(base,asset['path'])==read('HEAD',asset['path']), ('modified original art',asset['path'])
+            print('Explicit artwork recheck with original edition preserved:',id)
+old_release,new_release=(json.loads(read(ref,'editorial/rewrite/release-manifest.json'))['episodes'] for ref in (base,'HEAD'))
+verify_art_review(a,b,before,after,old_release,new_release)
 print('Protected episode IDs:',len(b))
+

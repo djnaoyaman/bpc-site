@@ -235,8 +235,8 @@ for(const e of data.episodes){
  const batches=recordingPlan.batches.filter(b=>b.episode===e.id);
  assert.ok(batches.length&&batches.every(b=>b.scriptSha256===e.scriptSha256));
  const recorded=batches.flatMap(b=>b.lines);
- assert.deepEqual(recorded.map(({castRole,...line})=>line),expected,e.id+' recording plan');
- for(const batch of batches)assert.deepEqual(batch.speakers,[...new Set(batch.lines.map(l=>l.castRole))]);
+ assert.deepEqual(recorded.map(({castRole,voiceIdentity,sourceIdentity,delivery,...line})=>line),expected,e.id+' recording plan');
+ for(const batch of batches)assert.deepEqual(batch.speakers,[...new Set(batch.lines.map(l=>l.voiceIdentity))]);
  const roles={"th-06":{"2":"花市場の頭巾の船員","3":"花市場で地図を指す男性","7":"花市場の帽子の船員"},"kh-11":{"2":"市場の場面で声を上げた父親","7":"上映会の最後列の男性","9":"上映会の最後列の男性","19":"市場の場面で声を上げた父親"}}[e.id]??(e.id==='vn-01'?{2:'湖畔の客',4:'湖畔の店主',6:'湖畔の店主',12:'扇風機の客'}:
   e.id==='tr-09'?{3:'ジョー',17:'イスタンブール行きの旅人'}:e.id==='tr-10'?{1:'ジョー'}:
   e.id==='np-07'?{6:'ディンボチェの女主人',9:'ディンボチェの女主人'}:{});
@@ -653,4 +653,6 @@ for(const [id,panels] of [
  assert.ok(review,'Missing R54 manuscript and panel comparison '+id);
  assert.deepEqual(review.panels,panels,id+' reviewed panels');
 }
+execFileSync(process.execPath,[fileURLToPath(new URL('./check-backpackers-recording-plan.mjs',import.meta.url))],{stdio:'inherit'});
+execFileSync(process.execPath,[fileURLToPath(new URL('./build-backpackers-voice-catalog.mjs',import.meta.url)),'--check'],{stdio:'inherit'});
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,drawnManga:stats.drawnManga,drawnPanels,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

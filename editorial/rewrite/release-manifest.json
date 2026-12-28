@@ -7166,66 +7166,66 @@
     "sg-12": {
       "scriptSha256": "b59e233460a354998dd279beb8cd450736cba7f1270d209218f8ef8b9573950d",
       "manga": {
-        "version": "sg-12-manga-v3",
+        "version": "sg-12-manga-v4",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-28T09:00:43+09:00",
+        "checkedAt": "2026-12-29T06:56:06+09:00",
         "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-        "review": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。",
+        "review": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。\nR59: GPT-6.1 Terra独立検品、GPT-6.2 Sol全8コマ原寸再審と前後話照合。7点改版、03は同一バイト。リナの左腕の丸銀時計、ザックを椅子に置く順、蓋と二本バックル、側面補強の左右、携帯の閉眼写真、次話の青い川と桟橋・尖塔を描く絵葉書を確認。細部の文面は本文併読。全方向の確定衣装・本録音・全巻最終校了とは別。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-01.webp",
-            "sha256": "6298bc30a6afb0af8c8d11e8272cc42c3d92142d4f3089ed7acba8a1764ca048",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-01.webp",
+            "sha256": "8b8b0010a47bd23d1009d64732fb105799d8d2c6a7362345ad79c857f7826a74",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-02.webp",
-            "sha256": "633f49d1e6c4d38459632c75470ebdcf0abe20bef0ed1188272690dca41fabdf",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-02.webp",
+            "sha256": "3ba7b759dfd07eb7c86bd0b801c828195a01b5642cdd44de5efe72dac351f4d5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-03.webp",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-03.webp",
             "sha256": "2b970f7d23a88407d4c96917fa70f720856bb9fc65e626a73fff9421dd21deeb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-04.webp",
-            "sha256": "02d38e170c336dccb37f2766e98f1bb5edeb9d31604bbb868d38cf1b1f12f490",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-04.webp",
+            "sha256": "cb8efdb396ec6116c9db174c901c02507ad55139dd7e92ac5525fae33d9209ab",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-05.webp",
-            "sha256": "d830f55b4852dbd37f76f373761cc05db58bc892ec3406e539db1bde9c68ac73",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-05.webp",
+            "sha256": "318bc268caf2852982072d8232062a02157d08b68d54c0352ea7241dd35925bc",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-06.webp",
-            "sha256": "8ed0860ef2dd16e24682af5fc62a8b350e2fded6d5bb47294f9d901b15b75685",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-06.webp",
+            "sha256": "055d6ca496ba55514c1082a94027eaf8119ecec7c732670b5c52513397831a6c",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-07.webp",
-            "sha256": "50f4bb813254a5f7cc32fe6705337b5c6c502e6c756b0cbe0d5c48e0b087d255",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-07.webp",
+            "sha256": "ee9057a012e06a20786d73b17a550a54af518628e010b417cc29e4926f1402ad",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-12-manga-v3/panel-08.webp",
-            "sha256": "e2fb86d6f07eb8b20e12f9977dc63f4999f39b711cf5d0617d324c4f3d00bd08",
+            "path": "rewrite/versions/sg-12-manga-v4/panel-08.webp",
+            "sha256": "3dba2c047a3e33820a0e6a71b47f877dbe73b7b08c0fc6351f5012d621073043",
             "width": 1536,
             "height": 1024
           }
@@ -7234,57 +7234,57 @@
           [
             {
               "panel": 1,
-              "alt": "チャンギ空港の窓際で朝食を頼むレン、リナ、ファリド"
+              "alt": "空港のカフェでレン、リナ、ファリドがマヤの持つメニューを見る。"
             }
           ],
           [
             {
               "panel": 2,
-              "alt": "マヤたちに工房の前で撮った雪の写真を見せるレン"
+              "alt": "カフェの四人がレンの携帯に映る雪の写真をのぞき込む。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "前夜、夕食の卓で東京の食堂の話をする二人"
+              "alt": "前夜の店先でレンとリナが二人で夕食をとる。"
             }
           ],
           [
             {
               "panel": 4,
-              "alt": "朝の店先でリナが二人の写真を見せる"
+              "alt": "朝の店先でリナが二人の写真をレンに見せる。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "木陰で足を止め、顔を合わせる二人"
+              "alt": "朝の店の前でリナとレンが向かい合う。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "空港のカフェでファリドと握手するレン"
+              "alt": "空港のカフェでレンがファリドと握手し、リナが見守る。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "出発口の方から肩越しに二人を振り返るレン"
+              "alt": "出発へ向かうレンが肩紐を握って振り返り、手帳を抱えるリナとファリドが見送る。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "隣席に旅の荷を置いたまま、ノックの絵葉書を読むレン"
+              "alt": "搭乗待ちのレンが隣にザックを置き、川の絵葉書を見る。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-12-manga-v3",
-          "status": "recheck",
-          "checkedAt": "2026-12-29T04:56:50+09:00",
+          "version": "sg-12-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-29T06:56:06+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -7295,12 +7295,16 @@
             7,
             8
           ],
-          "notes": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。",
+          "notes": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。\nR59: GPT-6.1 Terra独立検品、GPT-6.2 Sol全8コマ原寸再審と前後話照合。7点改版、03は同一バイト。リナの左腕の丸銀時計、ザックを椅子に置く順、蓋と二本バックル、側面補強の左右、携帯の閉眼写真、次話の青い川と桟橋・尖塔を描く絵葉書を確認。細部の文面は本文併読。全方向の確定衣装・本録音・全巻最終校了とは別。",
           "references": [
             "sg-01-manga-v6",
             "sg-10-manga-v3",
             "sg-12-manga-v2",
-            "sg-11-manga-v3"
+            "sg-11-manga-v3",
+            "sg-08-manga-v4/panel-02",
+            "R59選定8コマ",
+            "th-01-manga-v2/panel-01",
+            "Vermeer-01"
           ],
           "axes": {
             "linework": "pass",
@@ -7308,40 +7312,40 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "初回のカヤトーストを窓際へ。店員と食卓の三人を奥行きで分ける。"
+              "notes": "注文前の卓、リナ左腕の丸銀時計。ザックは椅子に置かれ肩紐は身体にかからず、蓋と二本バックル、正面から見て左側面の赤茶補強を06・08と照合。"
             },
             {
               "panel": 2,
-              "notes": "携帯を差し出す手と寄ってくる顔を近景へ。東京の写真を見る輪。"
+              "notes": "左腕の丸時計、雪景色、飲み物とトースト。雪かきと工房の隣店の詳細は本文併読。"
             },
             {
               "panel": 3,
-              "notes": "窓の外の赤い灯とザックのない肩で前夜へ移る。"
+              "notes": "前夜の二人の食事。左手首は時計の裏側が見え文字盤は判別できない。"
             },
             {
               "panel": 4,
-              "notes": "逆光の店先で携帯の持ち手をリナに移し、写真を見る視線を下げる。"
+              "notes": "画面に肩を寄せ目を閉じた二人、左腕の丸銀時計。ザックの蓋と二本留め、側面補強を確認。"
             },
             {
               "panel": 5,
-              "notes": "同じ並木で携帯をしまい、歩道の余白を残して互いを見る。"
+              "notes": "時計は裏側、ザックの蓋・二本バックルと側面補強。リナは携帯をしまった後の場面として読める。"
             },
             {
               "panel": 6,
-              "notes": "ファリドとレンの握手を中央に、背後にカフェのマヤ。"
+              "notes": "卓のカップ、左腕の丸時計、椅子に置かれたザックの蓋と二本バックル、側面補強を確認。"
             },
             {
               "panel": 7,
-              "notes": "相手の手から自分の肩紐へ。褐色の荷とリナの手帳を別々に読める。"
+              "notes": "左手首の丸銀時計、蓋と二本バックル。見える右側面に補強布はなく、01・06・08の補強側はこの角度で隠れる。"
             },
             {
               "panel": 8,
-              "notes": "ザックを動かす直前、絵葉書の表を読む瞬間。前コマと同じ荷の縫い目。"
+              "notes": "青い川、左の屋根付き桟橋、右の淡色の尖塔がTH01 v2-01の絵葉書と対応。蓋と二本バックル、側面補強。裏面の文は本文併読。"
             }
           ]
         }
@@ -7650,6 +7654,188 @@
             ]
           },
           "scriptSha256": "2d73f9a8647dc369f5e4b73ebc0c1e5a7e6c5dc50d55a8639eae09c62b37eda7"
+        },
+        {
+          "version": "sg-12-manga-v3",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-28T09:00:43+09:00",
+          "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+          "review": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-01.webp",
+              "sha256": "6298bc30a6afb0af8c8d11e8272cc42c3d92142d4f3089ed7acba8a1764ca048",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-02.webp",
+              "sha256": "633f49d1e6c4d38459632c75470ebdcf0abe20bef0ed1188272690dca41fabdf",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-03.webp",
+              "sha256": "2b970f7d23a88407d4c96917fa70f720856bb9fc65e626a73fff9421dd21deeb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-04.webp",
+              "sha256": "02d38e170c336dccb37f2766e98f1bb5edeb9d31604bbb868d38cf1b1f12f490",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-05.webp",
+              "sha256": "d830f55b4852dbd37f76f373761cc05db58bc892ec3406e539db1bde9c68ac73",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-06.webp",
+              "sha256": "8ed0860ef2dd16e24682af5fc62a8b350e2fded6d5bb47294f9d901b15b75685",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-07.webp",
+              "sha256": "50f4bb813254a5f7cc32fe6705337b5c6c502e6c756b0cbe0d5c48e0b087d255",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-12-manga-v3/panel-08.webp",
+              "sha256": "e2fb86d6f07eb8b20e12f9977dc63f4999f39b711cf5d0617d324c4f3d00bd08",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "チャンギ空港の窓際で朝食を頼むレン、リナ、ファリド"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "マヤたちに工房の前で撮った雪の写真を見せるレン"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "前夜、夕食の卓で東京の食堂の話をする二人"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "朝の店先でリナが二人の写真を見せる"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "木陰で足を止め、顔を合わせる二人"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "空港のカフェでファリドと握手するレン"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "出発口の方から肩越しに二人を振り返るレン"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "隣席に旅の荷を置いたまま、ノックの絵葉書を読むレン"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-12-manga-v3",
+            "status": "recheck",
+            "checkedAt": "2026-12-29T04:56:50+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。",
+            "references": [
+              "sg-01-manga-v6",
+              "sg-10-manga-v3",
+              "sg-12-manga-v2",
+              "sg-11-manga-v3"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "初回のカヤトーストを窓際へ。店員と食卓の三人を奥行きで分ける。"
+              },
+              {
+                "panel": 2,
+                "notes": "携帯を差し出す手と寄ってくる顔を近景へ。東京の写真を見る輪。"
+              },
+              {
+                "panel": 3,
+                "notes": "窓の外の赤い灯とザックのない肩で前夜へ移る。"
+              },
+              {
+                "panel": 4,
+                "notes": "逆光の店先で携帯の持ち手をリナに移し、写真を見る視線を下げる。"
+              },
+              {
+                "panel": 5,
+                "notes": "同じ並木で携帯をしまい、歩道の余白を残して互いを見る。"
+              },
+              {
+                "panel": 6,
+                "notes": "ファリドとレンの握手を中央に、背後にカフェのマヤ。"
+              },
+              {
+                "panel": 7,
+                "notes": "相手の手から自分の肩紐へ。褐色の荷とリナの手帳を別々に読める。"
+              },
+              {
+                "panel": 8,
+                "notes": "ザックを動かす直前、絵葉書の表を読む瞬間。前コマと同じ荷の縫い目。"
+              }
+            ]
+          },
+          "scriptSha256": "b59e233460a354998dd279beb8cd450736cba7f1270d209218f8ef8b9573950d"
         }
       ],
       "scriptRevisions": [

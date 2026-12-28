@@ -13227,6 +13227,408 @@
         }
       },
       "published": false
+    },
+    "vn-02": {
+      "scriptSha256": "89dfa895b50c812e13c83ef5a5d95acbbad3da9ec1d4ef7a45c26d165f886856",
+      "manga": {
+        "version": "vn-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T11:04:31+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "前話の青緑の鎧戸と作業灯を固定し、白い端切れを失敗から土産へとつなぐ。二人の目線、手帳の持ち主、台を外した本体、昼の路地を全九コマで確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-01.webp",
+            "sha256": "089487f49cf5d8216695bb05705e1c700dcc7ecd14dc703ca267a732d5926a9b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-02.webp",
+            "sha256": "58448520457f1af1c69df778561dfaaa506892976b038882d5f3a6c28e96cc13",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-03.webp",
+            "sha256": "748d10b78e8c20b9bb1083efc434c1832d39f63968881076640a35be49879329",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-04.webp",
+            "sha256": "75e07f4ccd9e5f2d3e934b5643f6a2dea0ade82360147898898f45450cd27acd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-05.webp",
+            "sha256": "6d830f44c215ae2bc17581e823a28e2b74fcec1f65ec37f45a15f3d42750ae8c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-06.webp",
+            "sha256": "698b7d8686f420067590a9729f828c5b6012534f7c32a9b28667a456ec191ec2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-07.webp",
+            "sha256": "3febb8465710e761f62a973b2c47b513cac6be122efb13beaf9b1fb9f14e8b4a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-08.webp",
+            "sha256": "9618c8bc8c1ba533271911989c26f516843a3c7c1193294f3b32ad876037e43a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-02-manga-v1/panel-09.webp",
+            "sha256": "a06e448d0e81b12300c10d0eda5e1b911364c3f85ee7ea83a84dd87d2df6d4de",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ハーが黒いミシンのはずみ車に手を掛け、レンの前に白い端切れを置く。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "針の下で糸が切れ、ハーの指が小さな鉤を指す。針の根元に掛け忘れた糸案内がある。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ハーが曲がった縫い目を広げる。レンは首の後ろをかき、戸口で客が拍手する。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "昼の作業台を挟み、ハーはやすりを、レンは古びた工具入れを取り出す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "開いた手帳を片手にレンに話しかけるハー。奥に修理したミシンがある。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "台のないミシン本体を両手で持ち上げ、塗装を見つめるレン。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "財布を開くレンの前で、ハーが空のグラス二つを前に指を二本立てる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "端切れを携帯の画面に収める。黒い糸の縫い目が白地を蛇行する。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "リンに電話するハーを背に、レンが指二本で携帯の地図を縮める。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T11:04:31+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "前話の青緑の鎧戸と作業灯を固定し、白い端切れを失敗から土産へとつなぐ。二人の目線、手帳の持ち主、台を外した本体、昼の路地を全九コマで確認。",
+          "references": [
+            "vn-01-manga-v1",
+            "sg-12-manga-v3"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "袖を肘まで上げたレンの横に褐色のザック。手前の天板とはずみ車を分離。"
+            },
+            {
+              "panel": 2,
+              "notes": "切れた糸の先に余白を置く。針の金属光と黒い糸、鉤の位置を描き分けた。"
+            },
+            {
+              "panel": 3,
+              "notes": "笑うハーと、目を伏せたレン、拍手する客の三角形。布の左右の指を確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "やすりの斜線を工具入れへ向け、背後のミシンと交差させない。"
+            },
+            {
+              "panel": 5,
+              "notes": "ハーが開く手帳と作業着の胸当てを分離。レンの両手は膝に残る。"
+            },
+            {
+              "panel": 6,
+              "notes": "脚台を付けず、両手を底に回す。手首と曲がる肘に重みを乗せる。"
+            },
+            {
+              "panel": 7,
+              "notes": "二本の指とグラス二客。手前の財布と修理票を段違いに配置。"
+            },
+            {
+              "panel": 8,
+              "notes": "画面と端切れの縫い線に注目する距離。反射を抑え糸の黒を残す。"
+            },
+            {
+              "panel": 9,
+              "notes": "手前の海岸線の青と奥の作業灯の橙。電話を二人で取り違えない。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-03": {
+      "scriptSha256": "c207bbeb3092800b394606e4f9bd922bf92931f6ccfbb71b7651e7dc13546d6b",
+      "manga": {
+        "version": "vn-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T11:04:32+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "地図、荷札、車輪と視点を下げ、最後に初日の低い椅子から湖を望む。赤いざるの数、荷の包み方、ハーとレンの手の分担、夜から翌朝の光を照合。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-01.webp",
+            "sha256": "74400a98fc23a5d2a10454e71c8cf83dc1348c48abfc93a45d5420a82e7b4a45",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-02.webp",
+            "sha256": "ad5b9333a3382f6f5adb82fbf16820351f0723231734376469c1e5dfff39d83e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-03.webp",
+            "sha256": "54c550e9b89d481b830706540047e8a88ac985f38f117e4f075202ba087f4224",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-04.webp",
+            "sha256": "cfb1312ccef0a6e916665c5a8bf3e8ef7c99ecd14ae9910b4315c1f64c14bf5e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-05.webp",
+            "sha256": "7cd57f62fc2bbbc99f59b01747611cff7834e59098901e88ff0b54413d4d168c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-06.webp",
+            "sha256": "22efab10d162560726c385e6800ac3cb25accfc23468dfacedbf8da697434471",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-07.webp",
+            "sha256": "ca8728d09526c0845a65c8f05481775ad39ff7000430414b653ca10607d6f68c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-08.webp",
+            "sha256": "04ede292eded83ba4525e35f71ca5a3649453f9dbcc96957b2c38d4fbda27548",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-03-manga-v1/panel-09.webp",
+            "sha256": "763a32e0244f9f056dda82e85c5a6da8ab0eaefdc106aeb1629875d1453d96cb",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "工房の机に大きな地図を広げ、レンとハーが携帯を通してリンと話す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "リンの目印を聞き、レンが手帳に赤いざるを三つ描き入れる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ハーが箱の中の黒いミシンに藍布を巻き込む。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "食事客で狭くなった路地で、レンの顎まで段ボール箱がせり上がる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンがザックを量る横で、ハーが荷札を掲げる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "石畳の上で台車が傾き、両側から二人が箱を支える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "荷札の白い裏を手前にして、レンが台車の箱を携帯で撮る。ハーが身をかがめて声を落とす。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夜の台所。レンが流しの前で爪を確かめる。傍らに開いた手帳。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "湖畔の低い椅子に戻り、顔なじみの老人の隣で丼にライムを搾るレン。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T11:04:32+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "地図、荷札、車輪と視点を下げ、最後に初日の低い椅子から湖を望む。赤いざるの数、荷の包み方、ハーとレンの手の分担、夜から翌朝の光を照合。",
+          "references": [
+            "vn-01-manga-v1",
+            "vn-02-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "前話末尾の小画面と対になる俯瞰。両者が別の端で紙の折れを押さえる。"
+            },
+            {
+              "panel": 2,
+              "notes": "赤い目印は三つ。手帳を使う人物が前話のハーからレンに替わる。"
+            },
+            {
+              "panel": 3,
+              "notes": "針側と布を別の色面にし、箱の内側へ藍を押し込む腕に光を置いた。"
+            },
+            {
+              "panel": 4,
+              "notes": "足元を塞ぐ箱の角と頭を引くレン。雑踏にハーの姿を残す。"
+            },
+            {
+              "panel": 5,
+              "notes": "荷物は秤から下ろし、ザックだけが載る。秤の針と荷札が別々に読める。"
+            },
+            {
+              "panel": 6,
+              "notes": "一方に荷がずれる力を台車の傾きと左右の踏ん張る脚で見せる。"
+            },
+            {
+              "panel": 7,
+              "notes": "腰を落としたレンの画面に箱が収まる。現物も写真も荷札は無地の裏面。"
+            },
+            {
+              "panel": 8,
+              "notes": "夜の小窓と水道、爪を調べる横顔。工房の工具類を置かない。"
+            },
+            {
+              "panel": 9,
+              "notes": "初日の老人の白髪と白いシャツ、低い食卓を再確認。逆光の湖で朝に戻る。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

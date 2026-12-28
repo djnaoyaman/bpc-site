@@ -13,6 +13,7 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
+ 'イドリス':'awb','ラシード':'kal16','型取り屋':'kal16','ヤスミン':'slt','ヤスミンの母':'slt','サミア':'slt','マリアム':'slt','ユースフ':'awb','幕屋':'kal16','大学生':'kal16','旅仲間':'awb','主人':'awb','職人':'awb','責任者':'awb',
  '湖畔の客':'awb','扇風機の客':'slt','湖畔の店主':'slt',
  'トビー':'awb','ジョー':'awb','パサンの友人':'kal16','自転車の人':'kal16',
  'セリン':'slt','ケマル':'awb','引き札屋':'kal16','写真売り':'awb','テンジン':'kal16','パサン':'slt','おかみ':'slt','荷運びの人':'awb','案内人':'kal16','近所の人':'slt','受付':'awb','律':'kal16',

@@ -482,24 +482,25 @@ for(const [id,narration,speaker,en,ja] of [
  )),'R36 dialogue attribution and scene '+id+' '+speaker);
 }
 
-// R37 chapters keep their full script coverage and production continuity.
-for(const countryId of ['np','tr']){
+// Keep the revised chapters bound to the continuity ledger.
+for(const [countryId,revision] of [['np','R37'],['tr','R37'],['ma','R38'],['eg','R38']]){
  const chapter=scripts.filter(e=>e.countryId===countryId);
  const expected=original.filter(e=>e.countryId===countryId).map(e=>e.id);
- assert.deepEqual(chapter.map(e=>e.id),expected,'R37 chapter coverage '+countryId);
+ assert.equal(expected.length,12,revision+' canonical chapter coverage '+countryId);
+ assert.deepEqual(chapter.map(e=>e.id),expected,revision+' chapter coverage '+countryId);
  for(const e of chapter){
   const pairs=e.scenes.reduce((n,s)=>n+s.lines.length,0);
   const narration=e.scenes.reduce((n,s)=>n+s.text.length,0);
-  assert.ok(e.scenes.length>=8&&pairs>=16&&narration>=740,'R37 read-through regression '+e.id);
-  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R37 continuity note '+e.id);
+  assert.ok(e.scenes.length>=8&&pairs>=16&&narration>=740,revision+' read-through regression '+e.id);
+  assert.ok(continuity.includes('|'+e.id+'|'),'Missing '+revision+' continuity note '+e.id);
  }
 }
-for(const id of ['in-12','in-13','in-14','vn-01']){
+for(const id of ['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05']){
  const manga=releaseRecord.episodes[id]?.manga;
  if(!manga)continue;
  const ep=scripts.find(e=>e.id===id);
  const expected=ep.scenes.map((_,i)=>[i+1]);
- assert.deepEqual(manga.scenes.map(scene=>scene.map(p=>p.panel)),expected,'R37 reviewed panel order '+id);
- assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'R37 distinct panels '+id);
+ assert.deepEqual(manga.scenes.map(scene=>scene.map(p=>p.panel)),expected,'Reviewed panel order '+id);
+ assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'Distinct reviewed panels '+id);
 }
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

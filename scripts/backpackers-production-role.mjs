@@ -36,6 +36,11 @@ export function productionRole(id,sceneIndex,speaker){
     if(!voiceIdentity)throw Error('Review identity: '+id+' '+root);
     sourceIdentity=voiceIdentity;
   }
+  if(id==='eg-01'&&root==='ギザの宿の主人'){
+    // EG01 takes place at a restaurant, not at the accommodation. Keep the historical proof role.
+    voiceIdentity='ギザの食堂の主人';
+    sourceIdentity=voiceIdentity;
+  }
   if(root==='参加者'){
     voiceIdentity=region==='nz'?'テカポの孫を連れた参加者':participants[id+':'+(sceneIndex+1)];
     if(!voiceIdentity)throw Error('Review event participant: '+id+' '+(sceneIndex+1));

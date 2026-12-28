@@ -220,3 +220,6 @@ python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof-r29
 ## R59 本録音用の配役台帳（音声未制作）
 
 `node scripts/build-backpackers-rewrite.mjs` で台本の識別値、読書画面と未配役の `voice-catalog.json` を再生成する。`node scripts/plan-backpackers-recording.mjs sg-01` は原稿順の英日キューを出力し、`--summary` は全件集計。旧仮読みの `castRole` は保持し、本録音では `voiceIdentity`（発話する人物）、`sourceIdentity`（文面の発信元）、`delivery`（直接、通信、録音、小声、代読等）を区別する。同名の別人を同一の声にせず、同じ人物の別称と通信種別は声を変えない。CL06の親友の文面はカミラが代読する。CL10→CL11の二人組について個別の話者が明確でない箇所は配役時に再確認する。カタログの754試聴用キューは実際の原稿から抜粋し、全454候補役に対する発音・演技・継続性比較の起点とする。声ID、音声、聴取合格を捏造せず、全役未配役。自動検査は原稿と全8,093対訳・順序・識別値・話者・通信種別・収録単位を検証する。仮読み証拠と完成音声は別管理。
+
+## R60　モロッコ終章からエジプトの再読
+15話の日英深化と、脚本対応の配役・同期仮読みを更新。索引で「第116話」「エジプト 1」「エジプト編第１話」、全角ID、複数語ANDが使える。新漫画の候補3点は美術不合格のため公開せず、既刊90合格話・再検品2話の区分を保持。詳細は r60-review.md と r60-audio-proof-summary.json。

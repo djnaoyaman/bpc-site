@@ -159,6 +159,16 @@ def check_filters(page):
     page.locator("#search").fill("nz-12")
     expect(page.locator("#matches")).to_have_text("1話")
     expect(page.locator(".episodes a")).to_have_attribute("href", "#nz-12")
+    for query, target in [("116", episodes[115]["id"]), ("第１１６話", episodes[115]["id"]),
+                          ("エジプト 1", "eg-01"), ("エジプト編第１話", "eg-01"), ("ＥＧ-０１", "eg-01")]:
+        page.locator("#search").fill(query)
+        expect(page.locator("#matches")).to_have_text("1話")
+        expect(page.locator(".episodes a")).to_have_attribute("href", "#" + target)
+    page.locator("#search").fill("エジプト coffee")
+    expected = {e["id"] for e in episodes if e["countryId"] == "eg" and "coffee" in json.dumps(e, ensure_ascii=False).lower()}
+    assert set(page.locator(".episodes a").evaluate_all("links => links.map(link => link.hash.slice(1))")) == expected
+    page.locator("#search").fill("第999話")
+    expect(page.locator("#matches")).to_have_text("0話")
     page.locator("#search").fill("")
 
 

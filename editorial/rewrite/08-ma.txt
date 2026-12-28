@@ -300,12 +300,12 @@
 >旅行者|When are you leaving?|いつ出発するの？
 >レン|The day after tomorrow, if I don't change my mind again.|また気が変わらなければ、明後日かな。
 山へ行く男に、帰ってきたらまたスープを作ろうと言いかけた。彼が山から戻る頃には、台所の入口のあの椅子に、別の誰かが座っている。鍋の底に残る甘いにんじんは、そいつの口に入る。急にそいつがうらやましくなった。ヤスミンは自分の携帯で休みの日を確かめていた。
->ヤスミン|If you stay, I've got Sunday off. We could go to the coast.|泊まっていくなら、私、日曜が休みだよ。海まで行けるよ。
->レン|How far is it from here?|ここからどれくらいかかる？
+>ヤスミン|I've got Sunday off. If you stay a little longer, we could go to the coast.|私、日曜は休みなの。もう少しいられるなら、海に行かない？
+>レン|How long does it take to get there by bus?|バスでどれくらいかかる？
 >ヤスミン|Ren, do you want to spend Sunday with me?|レン。日曜日、私と一緒に過ごしたい？
 食後、イドリスが皆を裏の作業台に連れていった。旅行者が灯りの下でサミアの色紙をくるくる回した。サミアは昨日の自分と同じ所で相手の手が止まると、今度は自分から椅子を引き、隣に座るように手招きした。
 >旅行者|Could I come back tomorrow and watch you do that?|明日また来て、見せてもらっても構わない？
->サミア|I'll be here in the evening. You can sit next to me.|夕方に来るよ。私の隣に座って。
+>サミア|Come by tomorrow evening. I'll show you how to fit that last piece in.|明日の夕方おいでよ。その最後の一枚、どうやって収めるか教えるね。
 借りた椅子を返しに行く。旅行者は後ろ向きに担いだ椅子の脚で、危うく店の日除けを引っかけるところだった。レンも一本隣の通りへ曲がりかけた。閉まった戸の前を通ると、焼きたてのパンの匂いがまだ少しした。
 >旅行者|Could you show me the way back to our hostel?|宿への帰り道、教えてもらえる？
 >レン|I think I can. Give me one wrong turn, though.|たぶんね。でも一回だけ道を間違えても許して。
@@ -316,7 +316,7 @@
 >レン|Especially when my own workshop gets too quiet.|自分の工房が静かすぎる時には特にね。
 戸締まりを待つ間に、旅費を書いた頁を開いた。海へ行く金はある。エジプトへ発つ日をずらして、リナに日取りの返事をもう少し待ってもらえばいい。「オアハカ」の横に鉛筆の先ほどの穴があいた。ヤスミンはさっきから、もう乾いた皿を同じ布で拭いている。夕食の時から返事を待たせていた。
 >レン|I do. I should've told you that at dinner. But I'm leaving the day after tomorrow.|過ごしたい。ごはんの時にそう言えばよかった。でも、明後日ここを発つよ。
->ヤスミン|I was hoping you'd say yes. I even checked the bus times.|うんって言ってほしかったな。バスの時間まで調べたんだよ。
+>ヤスミン|I was hoping you'd stay. I even looked up the bus times.|もう少しいてくれるかなって。バスの時間まで調べてたんだよ。
 窓辺のヤスミンは妹に日曜の予定を尋ねる短い便りを送った。携帯をしまうと、出発の朝は門まで一緒に行こうと言った。レンは開きっぱなしの宿の画面を閉じた。山への行き方は、あとでそっと手帳に写した。
 >レン|Can we still have breakfast together tomorrow?|明日の朝、一緒に朝ごはん食べられる？
 >ヤスミン|If you're buying, I'll set my alarm.|ごちそうしてくれるなら、目覚ましかけるよ。
@@ -324,7 +324,7 @@
 @ma-11|最後にもう一度|ma03
 最初の茶屋でヤスミンはあくびを三つした。レンが二人分の茶を注文する前に、主人が青い星の鍋敷きを出した。欠けた白い角が手前にくるよう、指一本ですっと回す。ヤスミンが目を閉じたまま笑った。
 >主人|Back again? Same tea today?|また来たね。今日も同じお茶？
->レン|Yes, please. And whatever you had this morning.|はい。それと、今朝あなたが食べたものを。
+>レン|Yes, two, please. And could we have what you had for breakfast?|はい、二つ。あと、今朝ご主人が食べたのと同じもの、いただけますか？
 薄いパンをちぎるたび、指先に油が光った。レンはあの鍋敷きが欲しくなった。売ってくれとはさすがに言えない。せめて同じものを探せないかと、裏をのぞこうとして主人に笑われた。
 >ヤスミン|How much space have you got left in that pack?|そのザック、あとどのくらい入るの？
 >レン|Depends on how many shirts I'm willing to part with.|シャツを何枚あきらめるかによるね。
@@ -332,7 +332,7 @@
 >レン|I know the way now. Can I keep the drawing, though?|もう道は分かります。でも、この絵はもらっていいですか？
 >主人|Go ahead. Just don't show his dad the ears.|いいとも。耳のところは親父さんに見せるなよ。
 セッファリーン広場へ寄り道をした。ふいに低い響きが腹に届いた。初日に聞いたあの音だ。広場の端で大きな器に金槌が下りた。甲高い音。隣で小さな器を返す手が止まっても、あの低音は続いている。三人目の手元を追いかけたところで、ヤスミンが仕事に遅れると走りだした。
->ヤスミン|What about your blue pot stand?|青い鍋敷き、どうするの？
+>ヤスミン|Still thinking about buying that blue pot stand?|まだあの青い鍋敷き、買おうか迷ってるの？
 >レン|I've already got a crooked green one waiting for me!|曲がった緑のがもう待ってるよ！
 ラシードの店の裏でイドリスはレンの板を指先で一周なぞり、引っかかる所だけを整えた。鍋を置くには小さすぎるが、東京の工房でねじを置くならちょうどいい。夕方、休みのサミアがやって来た。レンの話を聞くと、工具箱からねじを一つ借りて板の上に転がしてみた。レンは机の下で両手を広げた。
 >サミア|See? It rolls right into that gap you left.|ほら。あなたが空けた隙間に、すっぽり収まる。
@@ -344,12 +344,12 @@
 イドリスが薄い板を二枚探し出した。レンはテンジンにもらった山の絵の写しをザックから取り出す。板と一緒に挟めば紙がよれずに済むかと思ったが、陶片の角がちょうど峰に当たった。絵は元の包みに戻した。
 >イドリス|What'll you tell people back home when they ask what it's for?|帰ったら、その板、何に使うのか聞かれるぞ。何て答える？
 >レン|It's a screw tray. Samia and I tested it ourselves.|ねじ置きです。サミアと二人で、ちゃんと試しましたから。
-緑の角の周りに布を足し、上下を板で挟んだ。紐を引いても、もう中で動く音がしない。練習した片手結びを披露するつもりが、レンが紐の端を拾う間にイドリスは両手でもう結び終えていた。包み代を出そうとしたら、片手で断られた。
+緑の星の端に、一か所だけ青い角がある。そこに布をもう一枚当て、上下を板で挟んだ。紐を引いても、もう中で動く音がしない。練習した片手結びを披露するつもりが、レンが紐の端を拾う間にイドリスは両手でもう結び終えていた。包み代を出そうとしたら、片手で断られた。
 >レン|Does yesterday's fee cover the packing, too?|昨日払った分に、包み代も入ってますか？
 >イドリス|It does if you give me my screw back.|僕のねじを返してくれたらね。
 戸口で口笛が鳴った。明日、山へ向かう旅行者が手を振っている。借りたねじがまだレンの手の中にあった。板を包むあいだ、落とさないように握っていたせいで、掌に細い筋が斜めに四本ついていた。
->レン|Here you go. I'd better give it back before I pack it by mistake.|はい、どうぞ。間違って荷物に入れる前に返しておきます。
->イドリス|I was wondering how you were going to get that out of there.|どうやって包みから取り出すつもりかと思ってたよ。
+>レン|Here you go. I nearly packed it by mistake.|はい、どうぞ。うっかり一緒に包むところでした。
+>イドリス|Good. I just tied that knot.|よかった。今、結んだばかりだぞ。
 旅行者に色紙の並べ方を教え終えたサミアが時計を見た。ラシードが机に布を掛け、サミアが端を折り込む。レンは二人の許しを得て写真を撮った。帰り際、あの星の鍋敷きのことをもう一度だけ聞いた。
 >レン|Did you make the pot stand at the tea shop?|茶屋の鍋敷きも、あなたが作ったんですか？
 >イドリス|I made the first one. Ask Rashid who made the replacement.|最初のはね。二代目は誰が作ったか、ラシードに聞いてごらん。
@@ -363,10 +363,10 @@
 >レン|Send me a picture when you're happy with it.|納得のいくものができたら写真を送ってよ。
 店を出る時、ラシードが指を三本立てた。茶屋の二代目は自分が作った。今使っているのは三代目だという。迎えに来たヤスミンにそう話すと、笑って海辺の町の話の続きを始めた。日曜は妹と二人で出かける。今度は彼女が靴の番をするそうだ。
 >ヤスミン|Next time, let me show you the coast.|次は海の方も案内させてね。
->レン|I'd love that. I'll tell you before I come.|ぜひ。来る前に連絡するよ。
-門へ向かう途中で、最後の茶を一杯。鍋敷きの裏を見せてほしいと頼んだ。小さな字が幾つも連なっている。ヤスミンの指がすっと横に動く。イドリス。ひとつ飛ばしてラシード。この二人なら、おととい、二人の名が並んだ札を見て覚えた。三代目を足に落とした時、皆で一片ずつ直した。白く欠けた角だけ、主人が残したそうだ。
+>レン|I'd love that. I'll call you before I come. This time I'll look up the bus times.|ぜひ。行く前に電話するよ。今度は僕がバスの時間を調べるね。
+門へ向かう途中で、最後の茶を一杯。鍋敷きの裏を見せてほしいと頼んだ。小さな字が幾つも連なっている。ヤスミンの指がすっと横に動く。イドリス。ひとつ飛ばしてラシード。この二人なら、おととい、二人の名が並んだ札を見て覚えた。三代目を足に落としたとき、みんなで一片ずつ直しては、裏に名前を入れたという。白く欠けた角だけ、主人が残したそうだ。
 >主人|You could've asked me that on your first day.|そんなこと、初日に聞いてくれればよかったのに。
->レン|I wouldn't have known a single name on there.|あの日じゃ、名前を一つも読めなかったよ。
+>レン|I wouldn't have recognized a single name back then.|あの日なら、知ってる名前なんて一つもなかったよ。
 主人と握手をしたあと、パン屋に寄った。店の前には空の籠だけが置いてあった。門まであと少しだ。角を行ったり来たりしているうちに、細長い影がレンの背中の上まで伸びてきた。少年が両手で肩をつかみ、くるりと店のほうを向かせた。
 >少年|Did you forget which way the gate is?|門がどっちか、もう忘れちゃったの？
 >レン|No. I was hoping I'd run into you.|ううん。君に会えたらと思ってたんだ。

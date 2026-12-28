@@ -3,11 +3,11 @@
 >レン|Do you ever get used to seeing the pyramids from here?|ここからピラミッドが見えるのって、慣れてしまうものですか？
 >マリアム|Sometimes I forget they're there. Then the light changes.|時々、そこにあるのを忘れちゃう。光が変わると、あ、いたって。
 日が傾き、三角の片面がすっと暗くなった。フェズで別れたヤスミンに到着の報せを送る。窓からの写真も添えたが、これじゃ洗濯物しか見えない。送り直そうとしたら、青いシャツの左袖の下、と返ってきた。食堂の主人がレンの椅子を少し引く。袖が風に持ち上がり、頂が現れた。
->レン|Can you see the pyramids from the roof as well?|屋上からもピラミッドが見えるんですか？
+>レン|Can you see the pyramids from your roof, too?|ここの屋上からもピラミッドが見えるんですか？
 >主人|You can. I go up there for the sunsets, though.|見えるよ。僕が上がるのは夕日が目当てだけどね。
 隣の女性は巡回劇団の役者で、名をマリアムといった。川辺で芝居が見たくてエジプトに来た、と言うと、笑いながら衣装袋を足元へ寄せた。ルクソールで公演がある。ところが明後日の出発を前に、肝心なものが見当たらない。
 >レン|Something for a show?|芝居で使うもの？
->マリアム|A blue curtain. It has been with our group for years.|青い幕よ。何年も私たちの劇団で使ってきたものなの。
+>マリアム|Our blue curtain. We've been taking it on tour for years.|うちの青い幕。もう何年も、巡業のたびに一緒に旅してきたの。
 主人が注文票の裏を広げて出演を願い出た。マリアムが主人に父親の役を振り、娘になって卓を二度たたく。旅から帰った娘を迎えに出た父は、両腕をぱっと広げた。その手が娘の鼻先で揉み手に変わり、勘定を請求した。レンは飲みかけの水でむせた。
 >主人|Do I get paid for the audition too?|今のオーディションにもギャラは出るかい？
 >マリアム|I'll pay you in applause. Is that enough?|拍手で払うわ。それで十分？
@@ -15,7 +15,7 @@
 >レン|Can I come along when you look for it?|探しに行くとき、僕も一緒に行っていい？
 >マリアム|If you don't mind getting up early, yes.|早起きが嫌じゃなければ、もちろん。
 豆の煮込みとパンが来た。マリアムはパンの端を裂き、くぼみを作って豆をすくった。レンが真似をすると、豆が底を抜けて皿に落ちた。彼女が笑いそうになるたび、大真面目な顔でもう一度やった。気づけば二人の皿が空だった。
->レン|Shall we share another plate? I'm not in a hurry.|もう一皿分けない？　僕は急いでないよ。
+>レン|How about splitting another plate? I could use the practice.|もう一皿、二人でどう？　僕、もうちょっと練習したいんだ。
 >マリアム|Only if you let me buy the tea.|じゃあお茶は私におごらせてね。
 開いた戸から砂が吹き込み、マリアムが衣装袋を膝に避難させた。口からのぞいた刺繍の袖は肘のところだけ糸が白っぽい。祖母の服かと尋ねて、思い切り笑われた。昨年仕立てたばかりだという。
 >レン|Did you make that costume yourself?|その衣装、自分で作ったの？
@@ -35,8 +35,8 @@
 >マリアム|Our curtain has a repair near the bottom, on the right.|私たちの幕は、裾の右側に補修したところがあるんです。
 >職人|I remember it. Youssef helped me mend that corner.|覚えてる。ユースフと一緒にその角を直したよ。
 職人が教えてくれたのは、舞台大工のユースフが支柱を組んでいる別の倉庫だった。開くまでに少し間がある。針が抜けるたび、耳元で硬い紙を破るような音がした。レンは携帯を出し、録音の画面を見せた。
->レン|Would it be all right if I recorded the sound of the sewing?|縫っている音を録ってもいいですか？
->職人|Just the sound, please. I'm working.|音だけならね。仕事中だから。
+>レン|Would you mind if I recorded the sound of the needle going through the cloth?|針が布を抜ける音、録ってもいいですか？
+>職人|Go ahead. Just the sound, please.|いいよ。音だけにしてね。
 巻布を肩に載せた人が通りの入口からやってきた。カドゥキョイでセリンの台車を通したときの要領で、レンはさっと壁に張りついた。巻布がそこで縦に起きた。背中の板が、ふっと奥へ引っ込んだ。壁だと思っていたのは戸だった。マリアムがレンの手を引いた。
 >マリアム|Better give him the whole doorway.|戸口、丸ごと空けてあげようか。
 >レン|I thought I was leaning against a wall.|壁にもたれたつもりだったんだけどな。
@@ -48,7 +48,7 @@
 >職人|That one's for sale. The scraps are for my next job.|それは売り物だよ。端布は次の仕事に使うんだ。
 店先で光に透かすと、花の真ん中に細い三日月が浮いた。裏で布が三枚重なって、そこだけ光が届かない。レンは東京の工房で道具を干す窓を思い浮かべた。朝一番に窓を開けるのはいつもハルで、自分はよく外からその手に缶コーヒーを放った。
 >職人|Where are you going to put it when you get home?|家に帰ったら、どこに置くんだい？
->レン|Somewhere the morning light can reach it.|朝の光が当たるところかな。
+>レン|In our workshop window. Haru gets there first. He'll see it light up.|うちの工房の窓に。朝一番に来るハルが、光が透けるところを見られるように。
 包む前にもう一度、窓に掲げてみた。背後でマリアムが値段を尋ねている。自分の分も欲しいのかと思ったら、脇に積んだ白い布を両腕で測り始めた。あの幕の代わりを買えば、南まで何人分の足代が飛ぶのだろう。彼女が手帳の隅で計算するのを待つうちに、レンの腕がだるくなった。
 >マリアム|How far can you stretch your arms out, fingertip to fingertip?|両手を広げたら、指の先から先までどれくらい？
 >レン|About a meter eighty. Do I have to be a certain size to get the part?|一メートル八十くらいかな。役を決めるのに寸法が要るの？
@@ -60,11 +60,11 @@
 >ユースフ|It was here after the last performance.|前の公演が終わったあと、ここに置いたんだ。
 >マリアム|Who moved it? Do you know?|誰が動かしたの？ 分かる？
 ユースフは足台を押さえたまま、棚に挟まった紙の端を引いた。ルクソールと書いた搬出控えだ。巡業に先立って、舞台監督がかさばる荷を現地の業者に預ける手はずになっていたという。
->レン|Can we get in touch with the people who stored it?|預かった人たちに連絡できるかな？
+>レン|Do we have a number for the people storing it in Luxor?|ルクソールの預け先、電話番号は分かる？
 >ユースフ|I'll call our stage manager. She should have the receipt.|舞台監督に電話するよ。受取証を持ってるはずだ。
 ユースフが棚の下から使いかけの紙束を引き出した。幕を包んだ布の色と持ち上げる人数は書いてあったが、持ち主の署名欄は空いている。レンは紙の端を指でなぞり、裏を見た。ネパールの紙のようなV字の切れ目も、トルコの荷札の星もない。もう一度裏返しかけたところで、ユースフが手帳を隣に置いた。手元の控えで確かめられるのは幕の寸法だ。ユースフの手帳と一桁ずつ見比べた。
 >レン|Does this tell us who actually took the curtain?|これで実際に幕を持っていった人が分かる？
->ユースフ|All we've got here are the packing instructions.|ここにあるのは荷造りの指示だけだな。
+>ユースフ|No. It says how many people it takes to lift it, but it doesn't say who took it.|いや。運ぶのに何人いるかは書いてあるのに、誰が運んだかは書いてない。
 マリアムが棚板を手のひらで叩いた。埃がユースフの髪に降った。十八回も鳴らしたこっちの身にもなって。ユースフは髪を払わず、彼女が下りるまで待った。足台から離した手のひらに木のささくれが何本も刺さっていた。
 >ユースフ|I took that job because you still owe me part of last month's pay.|あの仕事を引き受けたのは、先月の給料をまだ全部もらってないからだよ。
 >マリアム|I should've paid you the minute we got back.|前の巡業から戻ってすぐ払うべきだったね。
@@ -73,7 +73,7 @@
 >ユースフ|You forgot a line and made up a much better one.|台詞を忘れて、ずっといい台詞を作ってたよ。
 ユースフはようやく両手が空いて、舞台監督に電話した。留守番電話に折り返しを頼む。マリアムが封筒を二つ膝に置く。今朝入った前売りの代金から、まず先月の大工仕事の残りを払った。ユースフは枚数を数え、手帳の一行を消した。レンが財布を開くと、彼女は役者の名を書いた封筒の口を糊で貼り、ユースフに預けた。
 >マリアム|I can pay for the train, but I need to keep the actors' wages separate.|列車代は払える。でも役者のギャラには手をつけたくないの。
->レン|All right. Let's work out the rest before we leave.|分かった。出発前に残りの費用を計算しよう。
+>レン|Then how many extra nights can we afford?|じゃあ、あと何泊なら予算に収まる？
 二晩余計に泊まれる。そこまでで見つからなければ一旦捜索を打ち切る。マリアムが財布から出した写真は、食堂で見た集合写真の原版だった。ユースフは右裾の色の違う四角を爪で囲み、自分の携帯を出した。
 >ユースフ|Mind if I get a photo of that patch? It'll help me pick out our curtain.|その継ぎ、撮っていい？　僕らの幕を見分ける目印になる。
 >マリアム|Go ahead. Mind the corners. It's the only print I've got from that tour.|いいよ。角を折らないでね。あの巡業の写真、紙で残ってるのはそれ一枚なの。
@@ -94,7 +94,7 @@
 >マリアム|What made you start traveling in the first place?|そもそも、何がきっかけで旅を始めたの？
 >レン|I botched a repair in Tokyo. I wanted to see how other people would do it.|東京で修理をしくじってさ。ほかの人ならどう直すか見てみたかったんだ。
 一駅止まるたびに、知らない駅名を読む。ここで降りて、誰かの仕事場を見つけて、晩飯を食べて、明日の列車で追いつく。頭の中でそれを三度やった。四度目には荷棚からザックを下ろしていた。マリアムが両膝を横にずらして、通路へ出られるようにしてくれた。
->マリアム|Should I let the hotel know you'll be a day late?|宿に一日遅れるって伝えとこうか？
+>マリアム|Want me to call the hotel and tell them you'll be arriving a day late?|宿に電話して、着くのが一日遅れるって伝えとこうか？
 >レン|I was hoping you'd talk me out of it.|引き止めてくれると思ったのに。
 笛が鳴った。引き止めるどころか、宿の名前と行き方まで書いて渡してくれた。窓の外で、パンを脇に抱えた男が誰かを見つけて走り出した。走る男と並んで列車が動いた。レンはザックを膝に抱えたまま、降りそびれてほっとした。ほっとしたのが、ちょっと悔しかった。向かいの青年があくびをした。
 >大学生|Wake me if we're getting close, will you?|そろそろ着きそうになったら、起こしてくれませんか？
@@ -106,8 +106,8 @@
 >レン|Tell me when the next stop's safely behind us, will you?|次の駅を無事に通り過ぎたら、教えてくれる？
 >マリアム|I'll let you know when it's too late to get off.|もう降りられなくなったら教えてあげる。
 日が傾き、青年は母が足を痛めてからずいぶん芝居に行っていないとこぼした。会場の入口まで車を寄せられるか、マリアムが現地で調べてくれるという。青年は弁当の蓋を拭き、膝に載せてその上で連絡先を書いた。
->大学生|Is it a long walk from the station to the theater?|駅から劇場まで、かなり歩きますか？
->マリアム|I'll send you the address once we've checked the venue.|会場を確認できたら住所を送るね。
+>大学生|Could we drop my mother off right outside the theater?|劇場の入口のすぐ前で母を車から降ろせますか？
+>マリアム|I'll check when we get there and send you the address and a photo of the entrance.|着いたら確かめて、住所と入口の写真を送るね。
 窓に映ったマリアムの顔が二重にぶれて、その先の記憶がない。レンが肩をたたかれて目を開けると、青年はもう弁当箱をしまい、通路で二人の顔を交互に見ていた。駅の明かりが窓いっぱいに広がった。
 >大学生|We're in Luxor. How did I end up on wake-up duty?|ルクソールですよ。いつの間に僕が起こす係になったんですか？
 >レン|Next time, breakfast is on me. Best alarm clock I've ever had.|次は朝ごはんをおごるよ。こんなに頼れる目覚ましは初めてだ。
@@ -117,16 +117,16 @@
 >サルマ|Tell him he still owes me a visit.|彼に、まだうちに来てくれてないわよって伝えてね。
 茶を飲みながら、サルマが荷の受け渡しに立ち会った日のことを話した。受取人の車の扉には、作業場の名前と妙な印があった。台所の紙袋の裏にそれを描くと、彼女は卓上のカメラに目をやった。
 >サルマ|I'd rather you didn't take pictures in my home.|家の中では写真を撮らないでもらえる？
->レン|Of course. Is it okay if I write down the workshop name?|もちろんです。作業場の名前だけ書いてもいい？
+>レン|Of course. May I write down the name of the workshop instead?|もちろんです。代わりに、作業場の名前をメモしてもいいですか？
 レンはカメラを鞄の底にしまった。作業場の名を見たマリアムは、展示業者の通称を口にした。幕屋。以前、あの幕を買いたいと劇団に何度も電話してきた男だ。彼に渡ったのなら、もう誰かに売られたかもしれない。
 >マリアム|I'll ask whoever's in charge of that warehouse.|あの倉庫の責任者に聞いてみる。
 >サルマ|Tell them about the curtain, not about me.|幕のことは話していい。私のことは言わないでね。
 一緒に幕を運んできた仲間が今もあそこで働いている。名前を出したら、あの人が私にしゃべったと思われる。サルマが言い終わる前に、マリアムは携帯の文から名前を消した。それでも、送ろうとする親指をサルマの指が押さえた。「元舞台係の方から」。それで誰だか分かる。この一行も消す。今度はサルマが紙袋の線を一本消した。
 >サルマ|I'm certain about this mark, but not the one above it.|この印は確かだけど、上の印は自信がないの。
->レン|Then I'll only write down the part you're sure of.|じゃあ確かなところだけ書き留めるね。
+>レン|Could you draw just the part you're sure of for me?|確かに覚えているところだけ、描いていただけますか？
 窓の下で荷下ろしをする人の声がした。マリアムが戸口へ戻って二度たたく。サルマは膝を一度打った。幕の向こうの父親が娘をうちに入れる合図。初舞台の夜、台詞を忘れたマリアムが戸をたたくたびに、袖のサルマがこうして一つ返してくれた。
 >サルマ|I thought we'd be knocking on that door all night.|あの晩は朝まで戸をたたき合うかと思ったわ。
->マリアム|By the third knock I'd made up a new line.|三度目のお返事をもらう頃には、新しい台詞を思いついたのよ。
+>マリアム|By the third time you knocked back, I'd made up a new line.|三度目の返事が来る頃には、新しい台詞を思いついたのよ。
 戸棚から古い菓子の缶が出てきた。サルマは中の紙を一束つかんで卓に広げた。何枚か、色鉛筆で余白いっぱいに花が咲き乱れている。日付を探そうとレンが身を乗り出すと、サルマは手のひらを載せた。
 >サルマ|This one is about the play. The others are just family letters.|芝居のことが書いてあるのはこれ。あとは家族の手紙よ。
 >レン|I'll move the tea so you've got room to sort them.|お茶をどけますね。ここで広げてください。
@@ -148,9 +148,9 @@
 >マリアム|Yes. A friend of mine lives over there.|そう。向こう岸に友達が住んでるの。
 ナイルを渡る船に乗って、西岸の赤い灯りを指さした。帰りはあそこに集合。言い終わらないうちに赤い灯りが岸を離れた。向こうも船だ。マリアムが吹き出した。レンは舷から身を引いた。隣の男が膝の紙箱を真っすぐに保とうと、揺れに合わせて右へ左へ体を傾けている。箱の小窓から赤い実が一つ、転がっていくのが見えた。男とレンは同時に左へ傾いた。
 >レン|Where should we meet if we get separated?|はぐれたら、どこで待ち合わせようか？
->マリアム|Right where we get off. Pick something that stays put this time.|降りた所よ。今度は動かないものを目印にしてね。
+>マリアム|Right where we get off. How about that streetlight? I don't think it'll sail away.|降りた所よ。あの街灯はどう？　あれなら船出しないでしょ。
 西岸に着くと、宿で会った旅行者二人が先に降りていた。レンが声をかけたら、夕食の店を探しているという。迎えに来たマリアムの友人に挨拶もそこそこに、レンは二人を引き合わせた。
->レン|Would there be space for two more friends at the table?|あと二人、友達が一緒に座れそう？
+>レン|Do you think the restaurant could fit two more in?|お店、あと二人入れそうかな？
 >友人|Let me call the place. I'm sure we can work something out.|店に電話してみるね。きっと何とかなるよ。
 店の奥で五人が膝をぶつけ合ってパンをちぎっていると、ユースフから連絡が入った。受取証で確認した預け先が、サルマの教えてくれた作業場と一致した。明朝にはユースフもルクソールに着く。
 >旅行者|Can you get the curtain back in time?|幕は間に合いそうなの？
@@ -166,29 +166,29 @@
 >レン|Give me a couple of days. I'm still tempted.|二、三日待って。まだぐらついてるんだ。
 マリアムが戻るころ、もう一人が席を外していた。先に乗り場へ行ったと聞いて三人で追ったが、街灯の下には誰もいない。出ようとする船を横目に、本人に電話をかける。相手の声に、すぐ近くで鳴るのと同じ汽笛が重なった。
 >旅仲間|I'm at the other landing. Go ahead if you need to.|別の船着き場に来ちゃった。急ぐなら先に行ってて。
->マリアム|Stay where you are. Can you see me waving?|そこにいて。私が手を振ってるの、見える？
+>マリアム|Stay where you are. I'm waving under the streetlight. Can you see me?|そこにいて。街灯の下で手を振ってるんだけど、見える？
 西岸に住む友人に見送られ、四人そろって次の船に乗った。東岸の灯りが水の上で細かくちぎれる。レンがアスワンの検索画面を閉じたとき、隣でマリアムがそっと腕をつついた。
 >マリアム|How far south did you get while I was talking?|私が話してる間にどこまで南に行ったの？
 >レン|Aswan and back. How many months did you catch up on?|アスワンまで往復。そっちは何か月分話せた？
 >マリアム|Two. She'll have to come and see me for the rest.|二か月分。続きはあの子に会いに来てもらうわ。
 @eg-07|光の透ける布|eg06
 朝、保管の受取証と借用書の控えを持ったユースフが着いた。三人で舞台資材の倉庫へ入る。壁際に立てた展示台には青い幕。客に値段を告げて振り返った男の灰紫の長いベストから、一拍遅れて薄い外布が浮いた。
->幕屋|This cloth is more valuable as a display piece than on a stage.|この布は舞台で使うより、展示品として価値がある。
+>幕屋|I can get you a better price for this as a work of art than as a stage curtain.|舞台の幕として売るより、絵として売るほうが高く買ってもらえるぞ。
 >マリアム|We paid you to store it. You can't sell it.|預かり賃を払ってるのよ。勝手に売らないで。
 幕屋の左肩から背へ大きく弧を描く外布が、灯りを通して床に薄い影を落とした。彼は幕の絵の下の方、雨で家の輪郭がにじんだところを示した。額に収めればこれ以上傷まずに済む。展示先も決まりかけているという。天井灯の下を横切るたび、ベストの細い背中が布の向こうで濃くなったり薄くなったりした。
 >幕屋|How many people see it on tour? In a gallery they could see it every day.|巡業で何人に見せられる？　展示室に掛ければ毎日だぞ。
 >マリアム|Bring your buyer to the show. Let them see what it does.|そのお客さんを芝居に連れてきてよ。この幕が何をするか、見てもらおうよ。
 机に伏せた紙を幕屋が裏返した。マリアムが金額を読む。何か月分、と唇が動いた。ユースフも同じ計算をしたらしい。木のささくれを抜いた掌を開き、指を折っている。二人が同時にこちらを見た。レンはただ黙っていた。自分はここで、ひと月だって給料を待ったことがない。
 >マリアム|Would you sell it for that much, Youssef?|ユースフ、この額なら売る？
->ユースフ|I'd ask the rest of the company first. He never asked any of us.|僕ならまず劇団のみんなに聞く。この人は誰にも聞かなかった。
+>ユースフ|I'd ask the others first. Did he ask you? He didn't ask me.|まず、みんなに聞くよ。この人、君に聞いたかい？　僕は聞かれてない。
 幕屋は右の白い袖をまくり、額の見本を二つ並べた。その腕の動きだけで、肩から流れる薄布の折り目に幾つも濃淡がつく。マリアムは見本を脇に置いた。ずっと彼の服を見ていたらしい。
->マリアム|Would you let me hang that vest on a wall and tell you not to wear it again?|その服を壁に掛けて、もう着てはいけないって私が言ったら、どうする？
+>マリアム|What if I framed that vest of yours? You'd never get to wear it again.|じゃあ、そのベスト、私が額に入れようか？　もう二度と着られないけど。
 >幕屋|That's different. I made it to be worn.|それは別だ。着るために仕立てたんだから。
 その言葉が終わるか終わらないかのうちに、マリアムが青い幕に向かって両手を広げた。幕屋は一瞬、口をつぐんだ。右の袖口に一本、青い糸が絡んでいた。レンが指さすと、脇にいた作業員が、今朝二人で幕を掛けたと証言した。
 >マリアム|Who gave you permission to put it up for sale?|売りに出していいって、誰が言ったの？
 >幕屋|I had a buyer lined up. I was going to call you today.|買い手がついた。今日そっちに電話するつもりだった。
 倉庫の責任者が取引を止めた。ユースフが借用書の寸法を読み上げ、マリアムが右裾の古い補修を指す。幕屋が展示台を壁へ戻そうと片側を引いた。裾が荷箱に引っ掛かり、反対側の支柱が跳ね上がった。レンが展示台の陰へ走り込んだ。青い幕がひときわ大きく膨らみ、向こう側から伸びた夜渡りの両手が傾く支柱を受け止めた。
->夜渡り|Hold on. We'll bring it down together.|待って。みんなで下ろそう。
+>夜渡り|Hold it steady. We'll lower it together.|そのまま支えて。一緒に下ろそう。
 >ユースフ|I've got this end. Don't pull the fabric.|こっちは持った。布は引っ張らないで。
 荷箱との隙間が指二本分まで縮まった。透ける灰紫の向こうで、作業員が口を開けている。幕屋が左肩の外布を胸に抱き込むと、支柱の下に白くなった指が見えた。
 >マリアム|Don't lower it! His hand's under there!|下ろさないで！　その下に手がある！
@@ -209,17 +209,17 @@
 >ユースフ|We can repair it, but it will take a few hours.|直せる。でも数時間はかかるよ。
 >マリアム|Let's give it the time it needs.|うん。急がずにやろう。
 昼からかかって布をより分け、夕方、レンは道具箱を取りに宿へ走った。台所では昨夜の旅仲間と宿主が夕飯の支度をしている。代金を払い、三人分を包んでもらう間に皿を洗った。翻訳アプリが汁物の名前を拾う前に、レンが教えたみそ汁の発音を宿主がすっかり覚えてしまった。
->レン|What do you call this soup again?|このスープ、もう一度名前を教えてください。
+>レン|Sorry, could you say the name of the soup again?|すみません、このスープの名前、もう一度言ってもらえますか？
 >宿主|I'll say it slowly. One syllable for every plate you wash.|ゆっくり言うね。お皿を一枚洗うごとに一音ずつ。
 劇場へ戻ると、ユースフとマリアムは作業室の両端に座っていた。二人の間に白い布が広がっている。給料の何か月分か。レンが宿に行っている間に、あの話の続きをしたらしい。手に提げた袋の持ち手が指に食い込む。スープが冷める。
 >レン|I brought dinner. Where can we eat?|夕飯を持ってきたよ。どこで食べられる？
 >マリアム|Out in the hall. I nearly spilled my tea on the curtain once.|廊下にしましょ。前に幕にお茶をこぼしかけたの。
 汁の容器の蓋がぽんと鳴ると、ユースフの腹が鳴った。レンは道具箱から小さなライトを出し、縫い目を照らそうとした。ユースフがその手に匙をねじ込む。三人で廊下に腰を下ろし、レンは皿洗いの間じゅう練習した料理の名前を言おうとして、みそ汁、と口走った。
->ユースフ|Put those tools down for a minute. You're eating with us.|道具はちょっと置いてよ。一緒に食べるんだから。
+>ユースフ|That spoon's the only tool you need right now. Eat up.|今はその匙一本で間に合うよ。さ、食べて。
 >レン|Half an hour practicing the name of this soup, and all I can think of is miso.|このスープの名前、三十分も練習したのに。出てくるのはみそ汁だ。
 器の底を匙でさらっていると、ユースフが、自分の役にも一度でいいから衣装を仕立ててほしいと言った。大工に何の役があるのか。出迎える父親の、戸をたたく右手だという。マリアムが小さく笑ってから、匙を置いた。
 >マリアム|I was afraid you'd say we should sell it.|売ろうって言われるのが怖かった。
->ユースフ|I might have. I'd like a say in what we do with it.|そう言ったかもね。幕をどうするか、僕にも意見を言わせてほしいんだ。
+>ユースフ|I might have. But I want you to ask me even if you don't like my answer.|そう言ったかもね。でも、答えが気に入らなくても、僕の意見は聞いてほしいんだ。
 次の稽古の頭にみんなで話そうと決めた。二人で廊下の床を拭き、作業室へ戻る。ユースフが新しい布二枚を交互にライトの前にかざした。厚い方は絵の具の青に近い。薄い方は光が抜けて、床に細い水色の筋ができた。マリアムの靴のつま先に、戸口から明かりが漏れているように見えた。
 >マリアム|Will that patch show when the light comes through?|光を透かすと、当て布が目立つかな？
 >ユースフ|A little. We can work with that instead of hiding it.|少しね。隠さず演出に使うこともできるよ。
@@ -238,7 +238,7 @@
 >マリアム|I'll bring the books. We should all see where the money goes.|帳簿を持っていくわ。何にいくら使ってるか、みんなで見よう。
 幕を持ち上げる手が両端から真ん中へと増えた。誰かが下から頭を出す。ギザの食堂で見た写真そっくりだ。照明を合わせ、役者全員で戸口の場面を通した。昼過ぎ、マリアムがレンを散歩に誘った。劇場を出た途端、さっきまで何度も扉をたたいていた指を一本ずつ伸ばして振った。
 >マリアム|You told me about the repair that went wrong. What's a good day at the shop like?|修理に失敗した話は列車で聞いたね。じゃあ、工房でいい日だったなって思うのはどんな日？
->レン|When Haru calls me over to hear a little click. That's how I know he's fixed something.|ハルが、ちょっとこの音聞いてくれって僕を呼ぶ日。カチッと小さく鳴ったら、直ったってこと。
+>レン|When Haru says, 'Come listen to this.' One little click and I know he's fixed it.|ハルが「ちょっとこれ、聞いてみろよ」って呼ぶ日。カチッて鳴れば、直ったって分かる。
 東岸のルクソール神殿の大きな石柱が見えた。あの柱の間を、自分の足で端まで歩いてみたい。レンは入口へ向かう人波に一歩乗りかけた。マリアムはもう川の方へ歩いていく。追いつくと、彼女はそのまま黙って歩き続けた。
 >レン|Do you come here before every show in Luxor?|ルクソールで芝居をするときは毎回ここに来るの？
 >マリアム|Only when I need a little peace and quiet.|静かなところで気持ちを落ち着けたいときだけ。
@@ -246,8 +246,8 @@
 >マリアム|Do you like being alone on the road?|一人で旅するの、好き？
 >レン|I do. And sometimes I wish someone were next to me.|好きだよ。それでも隣に誰かいてほしいときがある。
 劇場に戻る時刻を決め、レンが携帯にアラームを入れた。予定表に明日の空欄が見えた。明日も二人で歩こう。口に出す前に、荷を積む日だと聞いたのを思い出し、今晩のことを聞いた。
->レン|Will you have time for dinner after the performance?|芝居が終わったあと、夕食を取る時間はある？
->マリアム|If I remember all my lines, certainly.|全部台詞を覚えていられたら、もちろんね。
+>レン|Do you have time for dinner with me after the show?|芝居が終わったら、僕と二人でごはん、どう？
+>マリアム|I'd love to. Just let me get through the show without forgetting my lines.|ぜひ。まずは台詞を飛ばさずに、芝居を終えなきゃね。
 河岸で茶を二杯買った。レンは熱いうちに飲み干した。今からならまだ神殿も回れる。隣ではマリアムが茶を両手で包んでいる。川を横切る船が対岸に着くころ、ようやく彼女の肩が下がった。
 >マリアム|Can we stay here until I've finished my tea?|お茶を飲み終えるまで、ここにいていい？
 >レン|Take your time. I think I'll have another cup.|ゆっくりどうぞ。僕はもう一杯もらおうかな。
@@ -275,7 +275,7 @@
 >レン|For the audience, too. Try getting to the door from the middle seat.|お客さんも通るよ。真ん中の席から入口まで行ってみて。
 劇場の係が通路を点検し、開場の合図を出した。最初に入ってきた二人連れの旅人を並びの席へ案内していると、入口から懐かしい顔がのぞいた。南へ下る列車で眠り込んだレンを起こしてくれた大学生だ。
 >大学生|My sister couldn't make it, but Mum's coming. She's just outside.|妹は来られなかったけど、母が来てます。すぐそこに。
->レン|Did you manage to get the car close enough?|車、入口のそばまで来られた？
+>レン|Were you able to drop her off by the entrance?|お母さん、入口のそばで車を降りられた？
 青年はうなずいた。舞台の袖からマリアムが手を振る。彼が手を振り返すと、指で二度、扉をたたく真似をして引っ込んだ。ユースフが右裾の具合を確かめて出てくる。後ろの隅に椅子が一脚、こちらを向いていた。
 >ユースフ|Mariam saved you that one. She said you like to see the whole room.|あれ、マリアムが君に取っといたよ。客席まで見渡せるのが好きだって。
 >レン|She remembered what I said in Giza?|ギザで言ったこと、覚えててくれたんだ。
@@ -288,10 +288,10 @@
 >大学生|Two. And I can see the loose lace on your shoe.|二本。靴ひもがほどけてるのまで見えますよ。
 青年が母を迎えに出た。レンが靴ひもを結び終えるころには、戸口で待っていた客が最後の一人になっていた。入口脇に母と息子の二席。後ろの隅に、もう一脚。あそこへどうぞ、と伸ばしかけた腕を引っ込めた。自分が立てば通路を塞ぐ。外へ出たら、あの一打が聞けない。係に明後日の会場を確かめ、紙に書いた。
 >客|Can I still come in, or is it full?|まだ入れますか？　もう満席ですか？
->レン|We're full. Here's where they're playing the day after tomorrow.|満席なんです。明後日はこちらの会場でやります。
+>レン|I'm sorry, we're full. Here's the address for the show the day after tomorrow.|すみません、満席なんです。明後日の会場の住所、ここに書きました。
 客が街灯の下へ戻っていった。歩くたびに紙が手の中で小さくなる。レンは一歩踏み出し、ちょっと待ってと口を動かした。声は出なかった。脇を通り過ぎる青年の母に慌てて道を空けた。
 >旅仲間|Want me to take over at the door?|入口、代わろうか？
->レン|Thanks. I think I'll go sit down before I give my seat away.|ありがとう。自分の席まで人にあげちゃいそうだから、もう座るよ。
+>レン|Thanks. I almost gave away the seat Mariam saved for me.|ありがとう。マリアムが取ってくれた席、さっき譲りかけたんだ。
 母は息子の手を離し、入口脇の椅子に腰を下ろした。足を少し伸ばしてみてから、息子の膝に小包を置いた。紙の上までレモンの匂いがする。青年が立ち去りかけたレンを呼び止め、それを差し出した。
 >大学生|My mother wanted you to have this after the show.|母が、芝居のあとにこれを食べてって。
 >レン|Will you two stay and share it with me?|二人とも、あとで一緒に食べていかない？
@@ -301,14 +301,14 @@
 >旅人|Do you know what she said just now?|今なんて言ったか分かる？
 >レン|I missed the line, but I've met that father.|台詞は聞き取れなかったけど、あのお父さんに会ったことがあるんだ。
 父親の姿が消えた。出迎えてくれるところを娘が想像していたらしい。マリアムはたった一人で戸口に立つ。二度たたく。補修した右裾から細い青い光が靴の先に届く。彼女は片足を上げた。返事がない。客席で小さな手が椅子の縁を一度打った。
->旅人|Was that the effect you worked on yesterday?|あれが昨日準備していた演出なの？
+>旅人|That light under the door. Is that what you were working on yesterday?|戸の下のあの光、昨日仕込んでたのはあれ？
 >レン|We didn't rehearse the bit with the kid.|子どもがたたくところは稽古になかったよ。
 その一打で娘は片足を下ろした。入口脇で、さっきまで固く組まれていた腕がほどけた。娘が客席を向いて、ただいま、とでも言うように頭を下げる。今度こそ父親が飛び出して、娘を袋ごと抱きしめた。幕が閉じても拍手は続いた。二度打って一度返す音があちこちで混じり始めた。
 >旅人|How can I tell them I loved the show?|芝居がすごくよかったと伝えるには、どう言えばいい？
 >レン|Try knocking twice. I bet they'll know what you mean.|二回たたいてみようか。きっと伝わるよ。
 終演後、舞台の端に椅子をたたいた子がいた。ユースフは板を手に、僕の出番を取られたよと笑っていた。マリアムは今度はユースフを娘役に指名し、子どもに板を差し出した。
 >子ども|Can you do it again?|もう一回やってくれる？
->マリアム|Only if you help us with the sound this time.|今度は音を手伝ってくれるならね。
+>マリアム|Only if you'll do that knock again for us.|じゃあ、さっきのコツン、もう一度やってくれる？
 ところがユースフは戸口を二度たたくと、客席にお尻を向けたままちっとも振り返らない。子どもが力任せに板を打った。ようやく振り向いた娘は、片手で見えないスカートの裾をつまみ上げていた。右手首に、西岸でもらった刺繍糸を編んだ細いリボン。マリアムがこの人のために間に合わせた衣装だ。
 >マリアム|Give Youssef a hand. He just made his debut as the daughter!|ユースフに拍手を。たった今、娘役で初舞台を踏みました！
 >ユースフ|Next time I'll ask for a speaking part.|次は台詞のある役をもらうかな。
@@ -317,19 +317,19 @@
 >マリアム|It wasn't part of the original plan, but it's part of the play now.|初めの演出にはなかったけれど、今は芝居の一部なんです。
 外に卓を出し、青年の母が包みを開けた。レモンを利かせたフールだ。レンが旅人たちにパンの折り方を教えていたら、自分の分だけ底が抜けた。マリアムが笑いながら、昼に書いた手帳を開く。そこにはたった一行、「父の足音を待つ」。
 >マリアム|I waited so long I forgot what I was supposed to say.|待ってるうちに、次の台詞が飛んじゃった。
->レン|I thought you were waiting for that kid to knock.|あの子がたたくのを待ってるんだと思ったよ。
+>レン|Last time you forgot a line, you made up a better one. This time you got the whole audience to join in.|前はもっといい台詞を作ったんだろ。今度は客席じゅうを芝居に引っ張り込んだね。
 食卓の端で大学生の母が頬杖をついていた。彼女が若い頃に見た芝居の話を、青年が少しずつ訳してくれた。とてもきれいな女優がいて、その人を真似て髪を伸ばした。最初に切ったのは息子が生まれた日。青年は通訳を忘れ、母の耳の下辺りに手をかざした。ここまで切ったのかと聞いているらしい。早く続きを、とレンが彼をつついた。
 >大学生|She says this is the first time we've ever been to a play together. She's right.|母と僕、一緒に芝居を観るのは今日が初めてだって。ほんとだ。
 >マリアム|Then I hope you come together next time, too. I'll save you those two seats.|じゃあ次もお二人でぜひ。あの席を二つ、取っておきますね。
 片づけを終えると、マリアムが二人分の茶を持ってきた。二人で夕飯を食べるつもりが、ずいぶんにぎやかな食卓になった。客のいなくなった後ろの隅で並んで飲んだ。隣で彼女が足を組み、靴を片方脱いだ。もう片方も脱いだ。
 >マリアム|I kept looking for you in the dark. I could hear you laughing.|暗い中で、ずっとあなたを探してた。笑い声は聞こえるのに。
->レン|I almost gave that seat away. I'm glad I stayed.|危うくあの席を人に譲るところだった。残ってよかったよ。
+>レン|I'm glad I kept that seat. I could see you and the student's mother at the same time.|あの席、譲らなくてよかった。君とあの大学生のお母さんが一緒に見えたんだ。
 レンは彼女の背中に腕を回しかけ、椅子の背に手を置いた。マリアムが裸足で立ち上がり、戸口で卓を畳むユースフを呼んだ。明朝のサルマ宅での出番を伝えるためだ。宿へ戻っても、背もたれの丸みが手のひらに残っていた。メキシコ行きの便を調べるつもりが、つい卓を二度たたいた。壁の向こうから一度返った。
 @eg-12|いつか、同じ川へ
 朝のルクソール。ナイルの水面に細い波が立つ。荷を積む車の前で、マリアムが明日の公演のあとで回る町を指折り数えてくれた。レンが最初の町までの運賃を調べている間に、ユースフは補修した裾に折り目がつかないよう幕を巻き、箱に収めた。
 >レン|I'll come and see another play of yours someday.|いつかまた君の芝居を見に行くよ。
 >マリアム|Someday's fine. You don't have to follow the truck.|いつかでいいよ。今からトラックを追いかけなくても。
-サルマの家で、ユースフが手首のリボンを結び直して娘を演じた。マリアムが父の声を出すより早く、サルマが砂糖の匙で重ねた茶碗を一度たたく。昨日の子と同じところだ。倉庫の取引調査は責任者に任せたと伝え、三人は家を出た。ユースフは荷を追い、マリアムは明晩の会場に向かう前に、カイロの事務所で帳簿を預かるという。駅まで二人で歩いた。
+サルマの家で、ユースフが手首のリボンを結び直して娘を演じた。マリアムが父の声を出すより早く、サルマが砂糖の匙で重ねた茶碗を一度たたく。昨日の子と同じところだ。マリアムがサルマに、倉庫の責任者が取引の記録を調べていると伝え、三人は家を出た。ユースフは荷を追い、マリアムは明晩の会場に向かう前に、カイロの事務所で帳簿を預かるという。駅まで二人で歩いた。
 >マリアム|What's next for you?|次はどこへ？
 >レン|Mexico. There's someone I'd really like to see there.|メキシコ。どうしても会いたい人がいるんだ。
 北へ走る列車で、レンは手帳の頁を繰った。トルコの荷札の星と、別の紙にあったV字の切れ目。フェズの陶器の札。カイロの搬出控えにどちらの印も見当たらなかったことを書き足した。次の頁にオアハカと書きかけると、マリアムが指を挟んだ。
@@ -338,15 +338,15 @@
 リナからオアハカの市場で録った音が届いた。車の走る音に続いて、遠くで誰かが笑う。笑い声をもう一度聞こうと携帯を耳に当て直すと、マリアムが、私の隣はもうメキシコだね、とからかった。
 >マリアム|Have you told her you're coming to see her?|会いに行くって、もう彼女に言ったの？
 >レン|We've talked about meeting in Oaxaca. I haven't told her she's the reason I'm going.|オアハカで会おうって話はしてる。彼女に会いたくて行くんだってことは、まだ。
-マリアムが窓に額をつけた。行きの列車では、もう寝息を立てていた。今は窓に映った目がこちらを見ている。レンは宿への道順を書いた紙を取り出した。角が汗で柔らかくなっている。あの駅で自分が降りていたら、どうするつもりだったのか。
+マリアムが窓に額をつけた。行きの列車では、もう寝息を立てていた。今は窓に映った目がこちらを見ている。レンは宿への道順を書いた紙を取り出した。角が汗で柔らかくなっている。あの駅で僕が降りてたら、どうしてた？　紙をひらひらさせて聞いてみた。
 >マリアム|I was going to get off with you. There's a bakery there I love.|一緒に降りるつもりだったよ。あそこに大好きなパン屋があるの。
 >レン|You could've told me before we passed it again.|帰りにあの駅を通る前に教えてよ。
 二人で振り向いた。さっきの駅の灯はもう見えない。紙の裏にパン屋の名前を書いてもらい、リナ宛ての封筒に入れかけてやめた。これは次にマリアムと来るときのために、自分で持っていよう。
 翌朝、カイロの事務所で帳簿を受け取ってから、二人は職人の店へ寄った。マリアムが次の芝居の稽古で針の音を使いたいという。レンが残しておいた六秒を職人に聞かせると、終わり際に手が上がった。最後にほんの少しだけ、隣の客の声が入っていた。
->レン|If I cut that voice out, could I give Mariam a copy for rehearsals?|声を切ったら、稽古用にマリアムに渡してもいいですか？
+>レン|If I trim off the part with the voice, may I send Mariam the rest for rehearsals?|声が入る手前で切って、残りを稽古用にマリアムに送ってもいいですか？
 >職人|For rehearsals, yes. Ask me again before you play it to an audience.|稽古ならいいよ。客に聞かせるときはまた相談してくれ。
 声の入る手前で切り、職人にもう一度聞いてもらってから、マリアムに送った。代わりにマリアムが選んだ舞台写真を一枚もらった。ナイル沿いで腰を下ろし、帰国用の金を残して買える航空券を探した。リナにオアハカで会える日を尋ねると、買い出しが済んだら電話する、と返ってきた。
->レン|I'll send you a note once I reach Mexico.|メキシコに着いたら便りを送るね。
+>レン|I'll write as soon as I get to Mexico.|メキシコに着いたらすぐ便りを送るね。
 >マリアム|Tell me something I couldn't find on a map.|地図を見ても分からないことを一つ教えてね。
 川べりの階段に二人の影が長く伸びた。マリアムが衣装袋を肩に掛け直した。もう一度あの子が来てくれるかとレンが聞くと、彼女は首を振った。次の町には次の町の子がいる。誰もたたかなければ、今度こそユースフの出番だ。
 >マリアム|The next time you see that curtain, the show might be completely different.|次にあの幕を見る頃には、芝居が全然変わってるかもしれないよ。

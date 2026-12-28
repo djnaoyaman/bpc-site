@@ -1075,7 +1075,7 @@
       "auditionCues": [
         {
           "episode": "eg-01",
-          "scriptSha256": "54286f7c1c39c11bf605ca19b98cce613bb0f4eb269050fca3e7962d3627c47d",
+          "scriptSha256": "c1eada9504eed30e1fca621c18a8adf016a5ea273b820f3720c5cb29778b8dd0",
           "lineId": "eg-01-l02",
           "sceneId": "eg-01-s01",
           "speaker": "マリアム",
@@ -1643,7 +1643,7 @@
         },
         {
           "episode": "ma-12",
-          "scriptSha256": "db8d78378dfe64e8b82a9307f6f70ba2c564662a994967ef7843904c289ce0d0",
+          "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
           "lineId": "ma-12-l02",
           "sceneId": "ma-12-s01",
           "speaker": "イドリス",
@@ -1995,7 +1995,7 @@
         },
         {
           "episode": "ma-12",
-          "scriptSha256": "db8d78378dfe64e8b82a9307f6f70ba2c564662a994967ef7843904c289ce0d0",
+          "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
           "lineId": "ma-12-l19",
           "sceneId": "ma-12-s09",
           "speaker": "ヤスミン",
@@ -3636,7 +3636,7 @@
       "auditionCues": [
         {
           "episode": "eg-03",
-          "scriptSha256": "a89286833fb791a6a65014089ed973d93157aeba77c26fe672210569561269db",
+          "scriptSha256": "a79acbb62ea16fd8d81233a57e0a20f764c975adaa3768ac0e43f442c4b70be1",
           "lineId": "eg-03-l01",
           "sceneId": "eg-03-s01",
           "speaker": "ユースフ",
@@ -3647,7 +3647,7 @@
         },
         {
           "episode": "eg-11",
-          "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+          "scriptSha256": "2b34a8559d2b6765c90f90791cf4580344777454600a7d84501f32f5cec4956f",
           "lineId": "eg-11-l10",
           "sceneId": "eg-11-s05",
           "speaker": "ユースフ",
@@ -3845,7 +3845,7 @@
         },
         {
           "episode": "ma-12",
-          "scriptSha256": "db8d78378dfe64e8b82a9307f6f70ba2c564662a994967ef7843904c289ce0d0",
+          "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
           "lineId": "ma-12-l03",
           "sceneId": "ma-12-s02",
           "speaker": "サミア",
@@ -4425,7 +4425,7 @@
         },
         {
           "episode": "ma-10",
-          "scriptSha256": "f81c1b2fdac584d9bfe8d1a2b465e28e344b3308d32d8516fa0d82889f7692a5",
+          "scriptSha256": "eac3a406c8fe217394e0ad9e451ead019c9f3c939190b9daebb10d03e6698e46",
           "lineId": "ma-10-l18",
           "sceneId": "ma-10-s08",
           "speaker": "ラシード",
@@ -4642,7 +4642,7 @@
       "auditionCues": [
         {
           "episode": "eg-04",
-          "scriptSha256": "af93dc4ae8be657fd27318b209cdbd256f2e4123d87fa2220b03bb45ee22ac6c",
+          "scriptSha256": "6cea48bff7b79cf986ecd3fd97ba8e4f743c62af976e15aaa2851e3a2ed46147",
           "lineId": "eg-04-l01",
           "sceneId": "eg-04-s01",
           "speaker": "大学生",
@@ -4653,7 +4653,7 @@
         },
         {
           "episode": "eg-11",
-          "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+          "scriptSha256": "2b34a8559d2b6765c90f90791cf4580344777454600a7d84501f32f5cec4956f",
           "lineId": "eg-11-l15",
           "sceneId": "eg-11-s08",
           "speaker": "大学生",
@@ -5167,7 +5167,7 @@
       "auditionCues": [
         {
           "episode": "eg-05",
-          "scriptSha256": "7a892d7e94f5c68a290b36867c179922936839158cfab6ce91c2dda137b7b572",
+          "scriptSha256": "2e65a6c6c4841a8c63e5233afd9175602942c0d798ec972493b2b6d6d1bf411a",
           "lineId": "eg-05-l02",
           "sceneId": "eg-05-s01",
           "speaker": "サルマ",
@@ -5178,7 +5178,7 @@
         },
         {
           "episode": "eg-05",
-          "scriptSha256": "7a892d7e94f5c68a290b36867c179922936839158cfab6ce91c2dda137b7b572",
+          "scriptSha256": "2e65a6c6c4841a8c63e5233afd9175602942c0d798ec972493b2b6d6d1bf411a",
           "lineId": "eg-05-l18",
           "sceneId": "eg-05-s09",
           "speaker": "サルマ",
@@ -5742,7 +5742,7 @@
         },
         {
           "episode": "ma-10",
-          "scriptSha256": "f81c1b2fdac584d9bfe8d1a2b465e28e344b3308d32d8516fa0d82889f7692a5",
+          "scriptSha256": "eac3a406c8fe217394e0ad9e451ead019c9f3c939190b9daebb10d03e6698e46",
           "lineId": "ma-10-l04",
           "sceneId": "ma-10-s02",
           "speaker": "若者",
@@ -5843,7 +5843,7 @@
       "auditionCues": [
         {
           "episode": "eg-02",
-          "scriptSha256": "edd87c414bde4cbcdb648887dc38be1db8282badfa1fdfd3261acd6b06da6c52",
+          "scriptSha256": "89d79f5c3d5503987e5934014c4b3a1ad27ca7c9b75696e473aa533413f9397d",
           "lineId": "eg-02-l02",
           "sceneId": "eg-02-s01",
           "speaker": "職人",
@@ -5854,7 +5854,7 @@
         },
         {
           "episode": "eg-12",
-          "scriptSha256": "096a543e73fa12d1746476252bfe958116689527d2c37a1a7f83b27258868d24",
+          "scriptSha256": "887d24c8157c496f91fbb8aab80449a08467ff94e7c0687608bd436457d52a76",
           "lineId": "eg-12-l12",
           "sceneId": "eg-12-s07",
           "speaker": "職人",
@@ -6210,7 +6210,7 @@
       "auditionCues": [
         {
           "episode": "ma-10",
-          "scriptSha256": "f81c1b2fdac584d9bfe8d1a2b465e28e344b3308d32d8516fa0d82889f7692a5",
+          "scriptSha256": "eac3a406c8fe217394e0ad9e451ead019c9f3c939190b9daebb10d03e6698e46",
           "lineId": "ma-10-l01",
           "sceneId": "ma-10-s01",
           "speaker": "旅行者",
@@ -6221,7 +6221,7 @@
         },
         {
           "episode": "ma-10",
-          "scriptSha256": "f81c1b2fdac584d9bfe8d1a2b465e28e344b3308d32d8516fa0d82889f7692a5",
+          "scriptSha256": "eac3a406c8fe217394e0ad9e451ead019c9f3c939190b9daebb10d03e6698e46",
           "lineId": "ma-10-l16",
           "sceneId": "ma-10-s07",
           "speaker": "旅行者",
@@ -6248,7 +6248,7 @@
       "auditionCues": [
         {
           "episode": "eg-06",
-          "scriptSha256": "05ec0537425c68caf44f5d5d63b4188548dd458404abc4a07f3746337e36f8e3",
+          "scriptSha256": "6ed6399c1fc6975f0f82bf3f6e2ac63d14d491e7da452268c2bf07b211ef7f97",
           "lineId": "eg-06-l15",
           "sceneId": "eg-06-s08",
           "speaker": "旅仲間",
@@ -6259,7 +6259,7 @@
         },
         {
           "episode": "eg-10",
-          "scriptSha256": "8f503c104a36f9798f1487f2164775e7871f6a2dc1ca9646a394eb4ddb398708",
+          "scriptSha256": "76eaaaabf510d07e58b451ce9b2c9108bcb117549334defa031dda493b0e8c96",
           "lineId": "eg-10-l18",
           "sceneId": "eg-10-s09",
           "speaker": "旅仲間",
@@ -6284,18 +6284,18 @@
       "auditionCues": [
         {
           "episode": "eg-07",
-          "scriptSha256": "dab06be0370d006d116b9d5beb0762c79033f045f500dfc12016b244403bd2e8",
+          "scriptSha256": "c4bfae08d98de154cea526b8a19de3c4fbc356789f0b79eae0517fcd3dd472ae",
           "lineId": "eg-07-l01",
           "sceneId": "eg-07-s01",
           "speaker": "幕屋",
           "sourceIdentity": "幕屋",
           "delivery": "direct",
-          "en": "This cloth is more valuable as a display piece than on a stage.",
-          "ja": "この布は舞台で使うより、展示品として価値がある。"
+          "en": "I can get you a better price for this as a work of art than as a stage curtain.",
+          "ja": "舞台の幕として売るより、絵として売るほうが高く買ってもらえるぞ。"
         },
         {
           "episode": "eg-07",
-          "scriptSha256": "dab06be0370d006d116b9d5beb0762c79033f045f500dfc12016b244403bd2e8",
+          "scriptSha256": "c4bfae08d98de154cea526b8a19de3c4fbc356789f0b79eae0517fcd3dd472ae",
           "lineId": "eg-07-l17",
           "sceneId": "eg-07-s10",
           "speaker": "幕屋",
@@ -6590,7 +6590,7 @@
         },
         {
           "episode": "ma-12",
-          "scriptSha256": "db8d78378dfe64e8b82a9307f6f70ba2c564662a994967ef7843904c289ce0d0",
+          "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
           "lineId": "ma-12-l07",
           "sceneId": "ma-12-s04",
           "speaker": "主人",
@@ -7326,7 +7326,7 @@
         },
         {
           "episode": "ma-12",
-          "scriptSha256": "db8d78378dfe64e8b82a9307f6f70ba2c564662a994967ef7843904c289ce0d0",
+          "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
           "lineId": "ma-12-l11",
           "sceneId": "ma-12-s05",
           "speaker": "少年",
@@ -7901,7 +7901,7 @@
       "auditionCues": [
         {
           "episode": "eg-06",
-          "scriptSha256": "05ec0537425c68caf44f5d5d63b4188548dd458404abc4a07f3746337e36f8e3",
+          "scriptSha256": "6ed6399c1fc6975f0f82bf3f6e2ac63d14d491e7da452268c2bf07b211ef7f97",
           "lineId": "eg-06-l07",
           "sceneId": "eg-06-s04",
           "speaker": "旅行者",
@@ -7912,7 +7912,7 @@
         },
         {
           "episode": "eg-06",
-          "scriptSha256": "05ec0537425c68caf44f5d5d63b4188548dd458404abc4a07f3746337e36f8e3",
+          "scriptSha256": "6ed6399c1fc6975f0f82bf3f6e2ac63d14d491e7da452268c2bf07b211ef7f97",
           "lineId": "eg-06-l13",
           "sceneId": "eg-06-s07",
           "speaker": "旅行者",
@@ -9209,7 +9209,7 @@
       "auditionCues": [
         {
           "episode": "eg-11",
-          "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+          "scriptSha256": "2b34a8559d2b6765c90f90791cf4580344777454600a7d84501f32f5cec4956f",
           "lineId": "eg-11-l01",
           "sceneId": "eg-11-s01",
           "speaker": "旅人",
@@ -9220,7 +9220,7 @@
         },
         {
           "episode": "eg-11",
-          "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+          "scriptSha256": "2b34a8559d2b6765c90f90791cf4580344777454600a7d84501f32f5cec4956f",
           "lineId": "eg-11-l05",
           "sceneId": "eg-11-s03",
           "speaker": "旅人",
@@ -9414,7 +9414,7 @@
       "listeningStatus": "pending"
     },
     {
-      "identity": "ギザの宿の主人",
+      "identity": "ギザの食堂の主人",
       "lines": 2,
       "episodes": [
         "eg-01"
@@ -9425,22 +9425,22 @@
       "auditionCues": [
         {
           "episode": "eg-01",
-          "scriptSha256": "54286f7c1c39c11bf605ca19b98cce613bb0f4eb269050fca3e7962d3627c47d",
+          "scriptSha256": "c1eada9504eed30e1fca621c18a8adf016a5ea273b820f3720c5cb29778b8dd0",
           "lineId": "eg-01-l04",
           "sceneId": "eg-01-s02",
           "speaker": "主人",
-          "sourceIdentity": "ギザの宿の主人",
+          "sourceIdentity": "ギザの食堂の主人",
           "delivery": "direct",
           "en": "You can. I go up there for the sunsets, though.",
           "ja": "見えるよ。僕が上がるのは夕日が目当てだけどね。"
         },
         {
           "episode": "eg-01",
-          "scriptSha256": "54286f7c1c39c11bf605ca19b98cce613bb0f4eb269050fca3e7962d3627c47d",
+          "scriptSha256": "c1eada9504eed30e1fca621c18a8adf016a5ea273b820f3720c5cb29778b8dd0",
           "lineId": "eg-01-l07",
           "sceneId": "eg-01-s04",
           "speaker": "主人",
-          "sourceIdentity": "ギザの宿の主人",
+          "sourceIdentity": "ギザの食堂の主人",
           "delivery": "direct",
           "en": "Do I get paid for the audition too?",
           "ja": "今のオーディションにもギャラは出るかい？"
@@ -11778,7 +11778,7 @@
       "auditionCues": [
         {
           "episode": "eg-07",
-          "scriptSha256": "dab06be0370d006d116b9d5beb0762c79033f045f500dfc12016b244403bd2e8",
+          "scriptSha256": "c4bfae08d98de154cea526b8a19de3c4fbc356789f0b79eae0517fcd3dd472ae",
           "lineId": "eg-07-l16",
           "sceneId": "eg-07-s09",
           "speaker": "作業員",
@@ -11789,7 +11789,7 @@
         },
         {
           "episode": "eg-07",
-          "scriptSha256": "dab06be0370d006d116b9d5beb0762c79033f045f500dfc12016b244403bd2e8",
+          "scriptSha256": "c4bfae08d98de154cea526b8a19de3c4fbc356789f0b79eae0517fcd3dd472ae",
           "lineId": "eg-07-l14",
           "sceneId": "eg-07-s08",
           "speaker": "作業員",
@@ -13320,7 +13320,7 @@
       "auditionCues": [
         {
           "episode": "eg-08",
-          "scriptSha256": "e2858c616592ed70f01fa312f4e682d1c322d69cbfc41c8073d1ae87735f5c75",
+          "scriptSha256": "85917552ee1a7697210a9b9c70c3c62e2313418e1a247269340407ee23f79d3b",
           "lineId": "eg-08-l04",
           "sceneId": "eg-08-s02",
           "speaker": "宿主",
@@ -13370,7 +13370,7 @@
       "auditionCues": [
         {
           "episode": "eg-11",
-          "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+          "scriptSha256": "2b34a8559d2b6765c90f90791cf4580344777454600a7d84501f32f5cec4956f",
           "lineId": "eg-11-l07",
           "sceneId": "eg-11-s04",
           "speaker": "子ども",
@@ -14270,7 +14270,7 @@
       "auditionCues": [
         {
           "episode": "eg-11",
-          "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+          "scriptSha256": "2b34a8559d2b6765c90f90791cf4580344777454600a7d84501f32f5cec4956f",
           "lineId": "eg-11-l11",
           "sceneId": "eg-11-s06",
           "speaker": "客",
@@ -14745,7 +14745,7 @@
       "auditionCues": [
         {
           "episode": "eg-06",
-          "scriptSha256": "05ec0537425c68caf44f5d5d63b4188548dd458404abc4a07f3746337e36f8e3",
+          "scriptSha256": "6ed6399c1fc6975f0f82bf3f6e2ac63d14d491e7da452268c2bf07b211ef7f97",
           "lineId": "eg-06-l06",
           "sceneId": "eg-06-s03",
           "speaker": "友人",
@@ -15670,7 +15670,7 @@
       "auditionCues": [
         {
           "episode": "eg-07",
-          "scriptSha256": "dab06be0370d006d116b9d5beb0762c79033f045f500dfc12016b244403bd2e8",
+          "scriptSha256": "c4bfae08d98de154cea526b8a19de3c4fbc356789f0b79eae0517fcd3dd472ae",
           "lineId": "eg-07-l19",
           "sceneId": "eg-07-s11",
           "speaker": "責任者",
@@ -15695,7 +15695,7 @@
       "auditionCues": [
         {
           "episode": "eg-10",
-          "scriptSha256": "8f503c104a36f9798f1487f2164775e7871f6a2dc1ca9646a394eb4ddb398708",
+          "scriptSha256": "76eaaaabf510d07e58b451ce9b2c9108bcb117549334defa031dda493b0e8c96",
           "lineId": "eg-10-l16",
           "sceneId": "eg-10-s08",
           "speaker": "客",

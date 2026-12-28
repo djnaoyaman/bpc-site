@@ -539,7 +539,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'tr-01','tr-02','tr-03','tr-04','tr-05',
+ 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;

@@ -1019,9 +1019,12 @@
   "zf04": {
     "title": "Zimbabwe / A Taste of Zimbabwe’s Gastronomy, UN Tourism掲載資料",
     "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-11/a-tour-of-african-gastronomy-zimbabwe.pdf#page=3",
-    "reported": "トウモロコシ等を使ったサザ（sadza）と、たんぱく源や野菜を添える食文化を紹介。",
+    "reported": "トウモロコシ等を使ったサザ（sadza）と、たんぱく源や野菜を添える食文化を紹介。 2026年12月28日の再取得では旧PDFを直接確認できず、サザの材料は関連資料zf07で確認した。",
     "adapted": "テンダイとレンの食卓・具体的な食堂、好み、会話は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "zf07"
+    ]
   },
   "za05": {
     "title": "Cape Town Tourism / V&A Waterfront",
@@ -1528,11 +1531,12 @@
   "zf06": {
     "title": "Zimbabwe Parks and Wildlife Management Authority / Victoria Falls National Park",
     "url": "https://www.zimparks.org.zw/victoria-falls-national-park/",
-    "reported": "滝の水煙により湿潤な森林が維持される環境。",
+    "reported": "滝の水煙により湿潤な森林が維持される環境。 2026年12月28日の再取得では旧ページを直接確認できず、水煙と森林の記述は関連資料zf01で再確認した。",
     "adapted": "人物が散策する際の会話・行程・案内は創作。現地の安全状況や入域条件を保証しない。",
     "kind": "context",
     "related": [
-      "zf02"
+      "zf02",
+      "zf01"
     ]
   },
   "za07": {
@@ -1693,5 +1697,12 @@
       "tr04",
       "tr06"
     ]
+  },
+  "zf07": {
+    "title": "UNICEF Zimbabwe / Dietary intake in Zimbabwe",
+    "url": "https://www.unicef.org/zimbabwe/media/12961/file/Zimbabwe%20PFR%20V2%20%284%29.pdf.pdf#page=23",
+    "reported": "食事調査の例にトウモロコシ粉のサザがある。",
+    "adapted": "劇中の食堂の献立、二人の食事と会話は創作。実際の食事の推奨ではない。",
+    "kind": "context"
   }
 }

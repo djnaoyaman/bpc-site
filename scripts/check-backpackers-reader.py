@@ -23,7 +23,7 @@ studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 root = os.environ.get("BPC_READER_URL", "http://127.0.0.1:8803/rewrite/")
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
-dedicated_panel_ids = {f"np-{number:02}" for number in range(1, 13)} | {"tr-01", "tr-02", "tr-03", "tr-04", "tr-05"}
+dedicated_panel_ids = {f"np-{number:02}" for number in range(1, 13)} | {"tr-01", "tr-02", "tr-03", "tr-04", "tr-05", "tr-06", "tr-07"}
 expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo", "we", "ee", "us") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]

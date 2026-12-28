@@ -18801,6 +18801,408 @@
         }
       },
       "published": false
+    },
+    "tr-06": {
+      "scriptSha256": "1f96cdf95ae661223c601e32975581c8d39d0a87c5738debff819de90081864a",
+      "manga": {
+        "version": "tr-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T21:06:31+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "昼の茶店と海辺。第78〜79話の顔・髪・服・ペン線を参照し、夜景に寄った案を昼光へ再制作。全9コマ独立照合。細かな包み・封筒の枚数、魚の大きさは本文と併読。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-01.webp",
+            "sha256": "c9da3b485f455fdeb917012a180dc8a3298af5f09ce09136ecbc5b7b4c73c7bb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-02.webp",
+            "sha256": "7d2e87806625c872a66a602707e56101a5fb596f45f3f24e0ed28e2977040c6f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-03.webp",
+            "sha256": "4c6e42c697dc0fd534153d9b07954964db9a52db0e7e4b8af70af7095d2cb27f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-04.webp",
+            "sha256": "78768626606f2b8dc49576c5cd75a44797ba405ffb9fcebdf6ab2f0fdf389d74",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-05.webp",
+            "sha256": "42c5568290e2bbd6b3b8ec5eba843ff56734a89c33f9c88a229eb432f1c171e1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-06.webp",
+            "sha256": "9bc17ce20f70c7cb4724d2060c1a0ae64bf48db21b0b20ef72604b26d5dc924e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-07.webp",
+            "sha256": "e35b97e7ff31550a54a0afa87aa313b4d5dc119b1fcbb71ae5f6db7e9758c81a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-08.webp",
+            "sha256": "5fb2e5a1007ef5ef8343945292a6b3e7090772705d2aad65211ad74cec09f2a8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-06-manga-v1/panel-09.webp",
+            "sha256": "a483c10df02bd063f49c9ca1d55025e83e35e90f95589c967fbf9b739deca397",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "四人掛けの卓を三人で囲み、空いた一席を残す"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "店主の盆の茶三杯と椅子を寄せる律"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "二人で海峡沿いの街を行くレンと律"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "文具店の封筒の束に目を向ける律とレン"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "魚の屋台で値段を聞く二人"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "魚サンドを分けて小骨を取るレン"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "封筒にペンを走らせるレンと話す律"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "封筒を渡して袋を畳む律とレン"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "セリンの連絡を端末で確認して笑う二人"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T21:06:31+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "昼の茶店と海辺。第78〜79話の顔・髪・服・ペン線を参照し、夜景に寄った案を昼光へ再制作。全9コマ独立照合。細かな包み・封筒の枚数、魚の大きさは本文と併読。",
+          "references": [
+            "tr-04-manga-v1",
+            "tr-05-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "セリン、律、レン、空席と注文前の卓。昼の自然光と元の顔を保持。視線には差がある。"
+            },
+            {
+              "panel": 2,
+              "notes": "店主と三人、盆の三杯と空席。右手の指と引く椅子の形を確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "セリンは帰った後。二人の荷物と上着、日光と影。架空の街角。"
+            },
+            {
+              "panel": 4,
+              "notes": "見知らぬ人との手渡しを除外した再制作。レンの小さな束、離れて行く通行人。"
+            },
+            {
+              "panel": 5,
+              "notes": "屋台の魚、売り手の指、財布。紙幣や店の実在は断定しない。"
+            },
+            {
+              "panel": 6,
+              "notes": "二人のサンドと小骨、手と焼いた魚。パン断面の大きさは本文併読。"
+            },
+            {
+              "panel": 7,
+              "notes": "海辺で封筒とペン、残ったパン、二人の座り方。文字は判読不要。"
+            },
+            {
+              "panel": 8,
+              "notes": "前景の袋と封筒、二人の表情。封筒内の値段は本文で読ませる。"
+            },
+            {
+              "panel": 9,
+              "notes": "端末を見て笑う二人、封筒。日中の同じ港、顔と衣服。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-07": {
+      "scriptSha256": "912fc9b989976e4de0f68ef238eb7dad0c05c488240916b2cc969dea5ee18498",
+      "manga": {
+        "version": "tr-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T21:06:32+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "翌朝から午後。第80話・第78〜79話と人物を照合し、茶店の夜景、端末、手帳、食卓を朝の自然光に再制作。記録は判読不能な線で保持、私的頁の内容は見せない。全9コマ確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-01.webp",
+            "sha256": "410f63bcb5dc102ae0424fc3a28a69051360c8db97dc46215bef973fd88d91da",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-02.webp",
+            "sha256": "0f253c31aa99f183c8eb29e4185352e940104709770ad145aee8a9c547a0c8ad",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-03.webp",
+            "sha256": "8b46e481bb517a7a22a06ce9bf5c2187d46fb83b61199bffbbced82aaf45506a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-04.webp",
+            "sha256": "379220da066f486067db00b23a2318b977f6927abcb95ab679099db9f4a877bc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-05.webp",
+            "sha256": "3b17e6ac0a2edfcfcab810dfd546a48fb36a638cbaf82e1775be704c79f2ee40",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-06.webp",
+            "sha256": "04865fa76294cedaf9f139a6fefed136ad5a4088fdeaa9be57767f69e738b9fd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-07.webp",
+            "sha256": "7feb223910295a4d81573813ecda1c5797fb983626003cb0edc4737fa37fe354",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-08.webp",
+            "sha256": "97f87fe4a0852c04e0d73449056af88f9e91f76cb85d170802e654a49b49bb11",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-07-manga-v1/panel-09.webp",
+            "sha256": "5ac21efe085d8acf65c9a21aaf8585299208fedcae173b9d93a6228dd061c936",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ケマルの鞄を置いた椅子と、椅子を運ぶレン"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レモンを搾りながら四人で食べるスープ"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "セリンが笑ってシャツにスープの滴をつける"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ケマルが律の端末をのぞく"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ケマルが手帳の頁を親指で押さえる"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "手帳と小さな魚の絵を四人で見る"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "セリンがケマルとパンを分ける"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "セリンが染みを拭う横でケマルが小銭を出す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ケマルが手帳と端末の写しを照合する"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T21:06:32+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "翌朝から午後。第80話・第78〜79話と人物を照合し、茶店の夜景、端末、手帳、食卓を朝の自然光に再制作。記録は判読不能な線で保持、私的頁の内容は見せない。全9コマ確認。",
+          "references": [
+            "tr-04-manga-v1",
+            "tr-05-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "入口の席、四人と余分の椅子、注文前の卓。窓に面する外観は架空。"
+            },
+            {
+              "panel": 2,
+              "notes": "四皿とレモン、茶店の朝、四人の表情と衣服。"
+            },
+            {
+              "panel": 3,
+              "notes": "青緑の作業着の滴、笑うセリン、ケマルの顔、四人の構図。"
+            },
+            {
+              "panel": 4,
+              "notes": "四人で確認。ケマルの手が画面の上を覆う。読める勤務表は描かない。"
+            },
+            {
+              "panel": 5,
+              "notes": "丸印、頁を押さえる指、律が端末を下げる。私的記録は判読できない。"
+            },
+            {
+              "panel": 6,
+              "notes": "小さな描写で記録を指す。内容と時刻は本文を併読。"
+            },
+            {
+              "panel": 7,
+              "notes": "四人、パン、表情、四皿と食事終盤。パンの量は本文と併読。"
+            },
+            {
+              "panel": 8,
+              "notes": "会計、店主、レモン、全員の服と手の動作。"
+            },
+            {
+              "panel": 9,
+              "notes": "午後の四人、端末の写真と手帳。時刻と署名の微細な印字は本文で読む。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

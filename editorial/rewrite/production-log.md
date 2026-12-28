@@ -1283,3 +1283,54 @@ FFmpeg libflite を使い、tr-01〜03、mx、pe、bo の39話879組、24 kHz・
 - 第78話までの段階でChromium 320・390・1280px 全332話の見出し・話者・日英台詞・前後リンク・横幅照合を完走。390・1280pxの詳細検査は78話652コマのデコード、332話、現行衣装29点と旧33点、絞り込み、翻訳、進捗、拡大、キーボード・履歴操作を確認。2話確定後は最終ビルドと全ID、対訳重複、旧443話、旧台詞3188件・2062フレーズ・対象外111話および生成差分を再検査。改稿版の noindex,follow を維持。
 - 次回は実 main と組み込み Pages の dynamic を照合し、第80話から未完成の漫画を再制作。第183話からの地域章改稿、全332話の本収録・試聴・同期、衣装残6人・四面と連続動作、初期漫画等倍再検品を継続。外部費用なし、他サイト・素材に書き込みなし。今回も完成公開0話のため専用予定を停止しない。
 - 最終79話661コマを全ファイルのSHA-256・寸法・デコードで再確認。全332話の検査を320・390・1280pxで再実行して差異0。第78・79話のそれぞれ9コマ、日英切替、前後、拡大ボタンと横幅を、390・1280pxで追加確認し、390pxの第79話を目視（ローカルの既刊ロゴファイルは未取得のため、実URLで確認する）。
+
+## 第48制作実行　2026-12-28　待っている人のための席
+
+起点 main c812a74a5761cc5572f95a7cc7ea462bd42fa524（tree 84f787a1f3322ac2b442fe05e6e215fd37270e4b）。前回の組み込み Pages dynamic 52282554302 成功。開始と本番書込直前に重複実行・起点を照合。実公開結果は実行報告と次回の冒頭で照合する。公開サイトを直接開く環境の対象範囲制限があり、今回も実URLの目視・動作について合格とはしない。
+
+第183〜218話を連続改稿。36話422場面945対訳。総計3,222→3,331場面、6,619→6,927対訳。脚本332、構成稿0。GPT-6.3 Astra 3章並列執筆、GPT-6.2 Sol が独立推敲。主資料ID維持。次章のリビングストンの回想とつながるようテンダイの弟が送る経路を第218話に記し、紙の耳・朝食・シャツの白糸・鉛筆・電話の照応を確認した。各場面2組以上の対訳、36話内に同文の重複なし。
+### セネガル編・第183〜194話
+12話143場面313対訳。各11〜12場面、25〜27対訳。各場面2組以上。題名・話ID・主資料IDを維持。各話の引継ぎは sn.rows に記載。
+- 第182話の紙の耳とシャツ二枚から、ダカールで主役の手に靴がついていく。アワと夜勤の妹が張ってきた糸、ビンタが一人で動かす手、正面屋が最初に払った枠の材料代をそれぞれの視点で追う。透明札に二つの案内を収めるまで衣装はv2。第195話へイドリサと朝食を報告し合う約束を渡す。
+- sn01 は島の街路・河岸・バルコニー・フェデルブ橋・交易と奴隷貿易の歴史。個別の家の来歴は不明のまま。sn02 は旅行者がサンティアバ側で見た荷車と船の仕事から着想。劇中の大陸側の部屋は同地の再現ではない。sn03 は島の漁業コミュニティに由来するチェブジェン、魚と砕き米、野菜を確認。店の取り分けや献立は作中固有。
+- sn04 は劇場名、sn05 は島の建築・公共空間の保全事業の背景のみ。人物、劇団、影絵、台詞、会場、補修現場、雨と延期、個人の移動時間・費用・献立は創作。実在する催しや交通案内ではない。sn02、sn03 は検索で取得した本文抜粋でも照合。
+- [sn01 UNESCO World Heritage Centre, Island of Saint-Louis](https://whc.unesco.org/en/list/956)
+- [sn02 Team Hazard Rides Again, First Look at Saint Louis from Santhiaba – Senegal Travel Diary #12](https://www.teamhazardridesagain.com/saint-louis-santhiaba-fishing-village-senegal-travel-diary/)
+- [sn03 UNESCO Intangible Cultural Heritage, Ceebu Jën, a culinary art of Senegal](https://ich.unesco.org/en/RL/ceebu-jn-the-culinary-art-of-senegal-01748)
+- [sn04 Secrétariat d’État à la Culture, Grand Théâtre national Doudou Ndiaye Coumba Rose](https://www.culture.gouv.sn/index.php/grand-theatre-national-doudou-ndiaye-coumba-rose/)
+- [sn05 UNESCO World Heritage Centre, Promoting local development through heritage conservation and enhancement and tourism on the island of Saint-Louis](https://whc.unesco.org/en/canopy/saint-louis)
+### ケニア編・第195〜206話
+12話135場面311対訳。各11〜12場面、24〜28対訳。各場面2組以上。題名と資料IDを維持。
+- 第194話の朝食の約束にイドリサが音で応じる。魚の切り絵はダカールで返却済み。リナには声と指の影。第207話で白糸がシャツのものと分かるまで、サムと確かめた薄茶の縫い目とは区別。
+- 手伝う旅人に依存しない厨房をムワナイディ自身が選ぶ。鍵括りの右肩の折布と左腰の二重円盤、仲介案から紹介だけを採る経緯を照合。帰り道の実測と小皿、夕食を一緒に食べながら聞くバイク話で朝の問いに答える。
+- 既存9資料の本文を確認。ke01・04・07はマジェンゴの朝食、豆、三角のマハムリの風味、ピラウと市場。ke08は感謝の語。ke02の本人の散策記からトゥクトゥクをよける動作。ke05は木彫りの扉。ke03・06は砦の築造目的、五つの稜堡とインド洋交易路、ke09は奴隷貿易を含む港の来歴。海洋公園への訪問なし。人物、家族史、船、経路、商い、貸し厨房、煙、返金と日程は創作。実在の店やツアーの出来事を示さない。
+- [ke01 Kenya Tourism Board, 48 Hours in Mombasa p.35](https://magicalkenya.com/wp-content/uploads/2024/10/48-hours-in-Mombasa-brochure.pdf#page=35)
+- [ke02 Wendy Watta, Lasting charm of Mombasa Old Town](https://www.businessdailyafrica.com/bd/lifestyle/travel/lasting-charm-of-mombasa-old-town--2185134)
+- [ke03 UNESCO, Fort Jesus](https://whc.unesco.org/en/list/1295/)
+- [ke04 Kenya Tourism Board, Mombasa Street Food Tour](https://magicalkenya.com/signature-experience/mombasa-street-food-tour/)
+- [ke05 Kenya Tourism Board, Old Town](https://magicalkenya.com/experience/old-town/)
+- [ke06 National Museums of Kenya, Fort Jesus National Monument](https://museums.or.ke/fort-jesus-mombasa/)
+- [ke07 Kenya Coast Tourists Association, Best Street Foods in Mombasa](https://kcta.co.ke/best-street-foods-in-mombasa-you-must-try/)
+- [ke08 University of Kansas, Hujambo Book 1 p.21](https://olrc.ku.edu/sites/olrc/files/documents/projects/kiswahili/Hujambo%20Book%201.pdf#page=21)
+- [ke09 Kenya Tourism Board, Mombasa Marine National Park & Reserve](https://tic.magicalkenya.com/listing/mombasa-marine-national-park-reserve/)
+### ザンビア・ジンバブエ編　第207〜218話
+12話144場面321対訳。各11〜13場面、24〜28対訳。各場面2組以上。題名と主資料IDを維持。各話の引継ぎは zf.rows。
+- 第206話の白い糸とケニア編の「いつものパン」、駅でリナの肩越しに見ていた出発案内を受けた。レンとドーラの橋、帽子をかぶる犬、青い染みの手袋、テンダイの似顔絵を別れまで追う。テンダイの弟の車でリビングストンへ戻り、第219話のケープタウン到着へ。弟と電球、紙を飛ばす風をつないだ。
+- 地理・展示・橋の工法と旅行記の両岸訪問を確認。レンたちの出来事、宿、商取引、広告、親族、会場、見学路の設備、当日の天候と行程は創作。入域・越境条件、開館、交通について現在の利用可否は示さない。
+- [zf01 UNESCO World Heritage Centre](https://whc.unesco.org/en/list/509/)　ザンベジ川、両国にまたがる遺産、玄武岩の峡谷、水煙と森林。zf06 の公園ページは直接取得できず、森林もこの本文で照合。
+- [zf02 Katie Barber, 2014](https://www.nonbillablehours.com/2014/07/11/victoria-falls/)　両岸を訪れた本人の記録。会話や旅程は独自に構成。
+- [zf03 ASCE, Victoria Falls Bridge](https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/victoria-falls-bridge/)　滝の下流の鋼製アーチ。両岸から中央に向けて架設した点を二人の腕の動作に応用。
+- [zf05 Zambia Tourism, Railway Museum](https://www.zambiatourism.com/museums/)　リビングストンの蒸気機関車と客車。レンは案内を見るだけ。
+- [UNICEF Zimbabwe, Dietary intake in Zimbabwe](https://www.unicef.org/zimbabwe/media/12961/file/Zimbabwe%20PFR%20V2%20%284%29.pdf.pdf#page=23)　zf04 の旧PDFを直接取得できず、サザのトウモロコシ粉の例を代替確認。煮込みと青菜の組み合わせは作中の食堂の献立。本実行で関連資料zf07として追加。
+
+編集検品では資料を別途照合。旧資料zf04の材料はUNICEF資料zf07を台帳に追記、zf06の水煙と森林はzf01で代替照合。旧資料2件の直接再取得は未了。関連資料として関連付け、主資料IDは変更しない。資料198→199。
+
+### 漫画・衣装・音声
+
+- 第80・81話の全18コマを固定参照付きimage_genで作成し、GPT-6.1 Terraで独立照合。夜景に寄った初稿18枚と修正途中4枚、合計22候補を不採用。再制作22回。第82話の12候補は照合途上につき保留。新漫画79→81話、661→679コマ。既刊を一切差し替えない。両話の微細な絵と本文の差は美術ガイドに記録した。
+- 29人の四面研究は保全。動作研究を6枚増やし23→29人。白帆侯、無地屋、バオ、二針、スイッチ、空席卿。四面・動作を独立照合するが、無地屋の前板・二針の袖口・空席卿の正面矩形は再確認。研究稿を確定衣装や漫画に算入しない。既刊フェルメール編と前回までのKPP閲覧記録から造形原理を抽出。今回KPP再閲覧なし、元ショー・提示6枚のショー名未特定。外部有料生成なし。
+- 改稿確定後の39話、日英1,011組をFFmpeg libfliteの役別仮読み（24 kHz、総尺3,012.546秒）で再生成。入力・役・台詞境界・サンプル数・レベルを確認、要レベル確認0。聴取は行えず、発音・演技・配役・同期の合格には数えない。既刊音声候補8件は話者・日英一意一致で位置と原稿ハッシュを再照合。未採用。新音声0、完成公開0。
+
+### 回帰確認
+- 全332 ID、日英、重複、リンク・生成の再現性、旧443話・対象外111話・旧台詞3,188件とフレーズ2,062件の保全をNode.jsで検査。320・390・1280pxのローカルChromiumで332話の見出し・前後リンク・全台詞・横幅の差異0。最終2話の各9コマ、拡大・日英・前後ナビを390・1280pxで追加確認、第81話390pxを目視。ローカル既刊ロゴ未取得。改稿版noindex,followを維持。
+- 次回は実mainおよびPages dynamicを読み、第219話以降の章を改稿し、第82話の全コマ照合と再制作を優先。衣装の動作復帰、既刊の原寸再審、全332話の役別本録音・聴取・同期、本番読書検証を継続。外部費用なし、対象外への書込みなし。専用予定は継続。

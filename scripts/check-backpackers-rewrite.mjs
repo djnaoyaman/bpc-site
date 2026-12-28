@@ -489,7 +489,9 @@ const ledgerEpisodeIds=new Set(continuity.split(/\r?\n/).flatMap(line=>{
  const [,id,note]=line.split('|');
  return id&&note?.trim()?[id]:[];
 }));
-for(const [countryId,revision] of [['np','R37'],['tr','R37'],['ma','R38'],['eg','R38'],['mx','R39'],['pe','R39']]){
+for(const [countryId,revision] of [
+ ['np','R37'],['tr','R37'],['ma','R38'],['eg','R38'],['mx','R39'],['pe','R39'],['bo','R40'],['we','R40']
+]){
  const chapter=scripts.filter(e=>e.countryId===countryId);
  const expected=original.filter(e=>e.countryId===countryId).map(e=>e.id);
  assert.equal(expected.length,12,revision+' canonical chapter coverage '+countryId);
@@ -501,7 +503,10 @@ for(const [countryId,revision] of [['np','R37'],['tr','R37'],['ma','R38'],['eg',
   assert.ok(ledgerEpisodeIds.has(e.id),'Missing '+revision+' continuity note '+e.id);
  }
 }
-for(const id of ['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05','vn-06']){
+for(const id of [
+ 'in-12','in-13','in-14',
+ 'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09'
+]){
  const manga=releaseRecord.episodes[id]?.manga;
  if(!manga)continue;
  const ep=scripts.find(e=>e.id===id);

@@ -36,7 +36,7 @@ assert len(expanded_ids) == len(set(expanded_ids)) == 201
 expanded_set = set(expanded_ids)
 assert expanded_set <= episodes_by_id.keys()
 assert len(episodes_by_id) == len(episodes) == 332
-chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (7, 12), "sg": (5, 8), "we": (8, 14), "ee": (8, 14), "us": (8, 14)}
+chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8), "we": (8, 16), "ee": (8, 14), "us": (8, 14)}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
 assert len(latest_studies) == 29
@@ -414,7 +414,16 @@ with sync_playwright() as playwright:
         check_filters(page)
         check_layout(page, "contents")
         # A fresh browser context keeps production bookmarks out of this local check.
-        panels = sum(check_manga(page, episode_id) for episode_id in manga_ids)
+        # Close the decoded bitmaps between groups. A single reader tab retaining
+        # every full-size panel can exhaust the renderer on small CI machines.
+        panels = 0
+        for offset in range(0, len(manga_ids), 5):
+            batch = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
+            batch.on("pageerror", lambda error: errors.append(str(error)))
+            try:
+                panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+5])
+            finally:
+                batch.close()
         # All 31 regions, including the shorter scripts that predate expansion.
         for episode_id in episodes_by_id:
             open_episode(page, episode_id)

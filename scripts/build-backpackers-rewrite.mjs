@@ -12,7 +12,10 @@ if(proofManifest.schema!==1||!proofManifest.episodes||Array.isArray(proofManifes
 if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseManifest.episodes))throw Error('Invalid release manifest');
 const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
-const dedicatedPanelEpisodes=new Set(['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05','vn-06']);
+const dedicatedPanelEpisodes=new Set([
+ 'in-12','in-13','in-14',
+ 'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09'
+]);
 const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');
 // Keep every R38 manga panel in the current edition or its archive, including during recheck.
 for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',3]]){
@@ -122,12 +125,17 @@ if(targets.length!==332)throw Error('Canonical target count '+targets.length);
 for(const id of rows.keys())if(!targetById.has(id))throw Error('Unexpected episode '+id);
 const comparisonKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
 function readThroughRevision({id,countryId}){
+ if(['bo','we'].includes(countryId))return 'R40';
  if(['mx','pe'].includes(countryId))return 'R39';
  if(['ma','eg'].includes(countryId))return 'R38';
  if(['np','tr'].includes(countryId))return 'R37';
  if(countryId==='vn'||['sg-11','sg-12','in-08','in-09','in-10','in-11','in-12','in-13','in-14'].includes(id))return 'R36';
 }
 const readThroughRevisions=new Map(targets.map(e=>[e.id,readThroughRevision(e)]));
+const ledgerEpisodeIds=new Set(fs.readFileSync(path.join(dir,'continuity-ledger.md'),'utf8').split(/\r?\n/).flatMap(line=>{
+ const [,id,note]=line.split('|');
+ return id&&note?.trim()?[id]:[];
+}));
 const dialogueOwners={en:new Map(),ja:new Map()};
 const sceneOwners=new Map();
 for(const e of targets){
@@ -170,6 +178,7 @@ for(const [id,revision] of readThroughRevisions){
  if(row.status!=='script'||row.scenes.length<8||lines.length<minimumPairs||narration<minimumNarration){
   throw Error(revision+' coverage '+id+' ('+row.scenes.length+' scenes, '+lines.length+' pairs, '+narration+' narration characters)');
  }
+ if(revision==='R40'&&!ledgerEpisodeIds.has(id))throw Error('Missing '+revision+' continuity note '+id);
  if(row.scenes.filter(scene=>scene.lines.length>0).length<Math.ceil(row.scenes.length/2))throw Error(revision+' dialogue missing from scenes '+id);
  if(new Set(lines.map(line=>line.speaker.replace(/[（(][^）)]*[）)]$/u,''))).size<2)throw Error(revision+' missing distinct speakers '+id);
  for(const [sceneIndex,scene] of row.scenes.entries())for(const [lineIndex,line] of scene.lines.entries()){

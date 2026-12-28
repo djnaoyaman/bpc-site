@@ -14232,6 +14232,591 @@
         }
       },
       "published": false
+    },
+    "vn-07": {
+      "scriptSha256": "a725848a68016c2b844f66545cd8e3164278bd35d7dae5d939bc2e5928158250",
+      "manga": {
+        "version": "vn-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T12:49:58+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "VN06の宿から田を抜けて海へ。卵の黄と壁の黄を通し、家の狭さを浜で二人の背がぶつかる動きに置き換える。三つ編みとまとめ髪を分け、掌の間取りを翌話に渡す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-01.webp",
+            "sha256": "b60388fa16be1b6d170f9939887c22190971e4eadcee2bb96fcd0a549f45c0a2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-02.webp",
+            "sha256": "f7cc2214da40aa470e080be725643f2e6988adf26d1d7ab3dade3260db48a780",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-03.webp",
+            "sha256": "b1301040f4beda5d2b4d7f4e7c147e12a2320445a80d2d6c1cfcac6d8a98e829",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-04.webp",
+            "sha256": "2eddc510d08f2c779f8443bee9f0856ad118eb95432a2537098294d3d7496639",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-05.webp",
+            "sha256": "a3694bf7316bce26a4d000c3f9ddbbb6d3371e869e55efbb9142065c22f5e2cd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-06.webp",
+            "sha256": "5a69cf7627640c4bf24777dc875e25e95405a0483a4e5d18d9ce3588bcbebeaa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-07.webp",
+            "sha256": "37fa0d7b6c72c392cf6f6686f967191aa6adf8f581f01f60866773edaa7fbae5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-07-manga-v1/panel-08.webp",
+            "sha256": "966ede4817ba70910e525d88b838cff0ffaf93155259a8bd7cdb5abe2b68df62",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "宿の母がレンの皿に目玉焼きを移す。レンは胸に手を当てる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "リンが子どもの雨合羽の袖に針を入れる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "食卓と足踏み台の間で子どもが体をよじって母の背を通る。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "田の中の道でリンが先頭を走り、ズエンとレンが自転車で追う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ズエンが砂に描く四角をリンとレンがのぞき込む。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "リンが砂の店先に貝を置き、客役のレンが走ってくる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "腰を落とした二人の背がぶつかり、レンが身をかがめて笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "電話を受けるリンのそばで、ズエンが掌に残った線を見つめる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T12:49:58+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "VN06の宿から田を抜けて海へ。卵の黄と壁の黄を通し、家の狭さを浜で二人の背がぶつかる動きに置き換える。三つ編みとまとめ髪を分け、掌の間取りを翌話に渡す。",
+          "references": [
+            "vn-06-manga-v1",
+            "vn-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "湯気と黄身を逆光から拾い、レンの左肩に荷の重みを残す。"
+            },
+            {
+              "panel": 2,
+              "notes": "子の肘から袖口へ斜めに下りる線と母の目線が交わる。"
+            },
+            {
+              "panel": 3,
+              "notes": "機械本体はまだ載せない。足の位置と食卓の脚で通り幅を示す。"
+            },
+            {
+              "panel": 4,
+              "notes": "三台の前後差を車輪と腰の高さで読む。風に流れる髪と花の向きを対照。"
+            },
+            {
+              "panel": 5,
+              "notes": "指先を図の端に落とす。手前の水から沖まで距離を取る。"
+            },
+            {
+              "panel": 6,
+              "notes": "浜の白い余白を走る足の影で切り、口を閉じたリンを手前に置く。"
+            },
+            {
+              "panel": 7,
+              "notes": "砂の線の内側に二人の足を収め、室内の窮屈さを反復。"
+            },
+            {
+              "panel": 8,
+              "notes": "砂から肌へ同じ線を弱く移す。指の付け根と消えかけの壁を描き分ける。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-08": {
+      "scriptSha256": "39df27ab1b9ea9934a5557592bea17498a0ffc73788346f6ddeb0adf1ce0fc33",
+      "manga": {
+        "version": "vn-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T12:49:59+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "バオの四面図v2と正面・背面の斜布、短い肩、留め具を照合。受け渡す紙から署名を見送る鞄まで、交渉の主導権を手元の切り返しで追う。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-01.webp",
+            "sha256": "01d300da396a7162de32227179c62b0a9f9fe7fd49c0fa4b1fedc533ec98cf00",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-02.webp",
+            "sha256": "7e9b27d5333bea3297dd6a2ca8d0ea056539be7e73d56086591a4a0d690fbbe2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-03.webp",
+            "sha256": "1f91d57ad8c58d5d87cda1874ca2cf98667cd0d6e21e368f33c062a5267baa4d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-04.webp",
+            "sha256": "d850ea3d9a29c5e925687fce18538e91eeec94fa502dd048482c1674b877e3da",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-05.webp",
+            "sha256": "f666ae2d19c15e0e72428a5ea4d6c9e26d37b198fdee92b0373e1ee2a98ce4c2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-06.webp",
+            "sha256": "ff9ac5c6526e62f5a3e8243f00c5cc8830f82f6d71f9d4255e7cac5f2b182879",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-07.webp",
+            "sha256": "9de41e3fedd5ee3d8cdf79646345052c484f6e27a3c307bbbc030b1102fd52fc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-08.webp",
+            "sha256": "0f84df1babf595089ddd2d5254652f5843e6548999478a174eaf35e27e5a3fa6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-08-manga-v1/panel-09.webp",
+            "sha256": "f247fca43fc1f2e1d48324548f5961c6c36fd066c273381af3a94150392a58a7",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "リンが椅子を引く前でバオが一枚の見本を机越しに差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "書類ばさみを右脇に抱えたバオが左腕を伸ばし、窓辺を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "木の札を持つリンの横でバオが曇りガラスを拭う。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "リンが身を乗り出して話し、バオは眼鏡越しに見返す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "窓のそばでリンが条件の紙を持ち直して目を落とす。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "バオが書き足す紙の横にリンの指が伸びる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "窓に残る眼鏡の像に、荷物を背負ったレンが目を向ける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "ズエンが開いた掌にリンの指が四角を描き足す。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "耳元で話を聞きながらリンが鞄の中の紙に木札を重ねる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T12:49:59+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "バオの四面図v2と正面・背面の斜布、短い肩、留め具を照合。受け渡す紙から署名を見送る鞄まで、交渉の主導権を手元の切り返しで追う。",
+          "references": [
+            "vn-06-manga-v1",
+            "vn-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "帳票面を修正。椅子の後ろの余白を前話の食卓と対比。"
+            },
+            {
+              "panel": 2,
+              "notes": "低い視点で靴から指先まで収める。左肩の銀と右腰の金具を固定。"
+            },
+            {
+              "panel": 3,
+              "notes": "修正した背面で短い黒の裾、細い縞、左肩から右腰へ引かれる布を確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "向き合う横顔と正面の間に指の動きを通し、黒い衿を明るい壁に抜く。"
+            },
+            {
+              "panel": 5,
+              "notes": "伏せた目と指先を照らし、三つ編みを肩の後ろへ逃がす。"
+            },
+            {
+              "panel": 6,
+              "notes": "ペンを握る手の袖と金具で書き手を識別。リンの署名に見せない。"
+            },
+            {
+              "panel": 7,
+              "notes": "修正後の横顔は眼鏡なし、跳ねた黒髪。窓の奥と手前を窓枠で切る。"
+            },
+            {
+              "panel": 8,
+              "notes": "前話末から角度を変え、線のかすれと指の圧を残す。"
+            },
+            {
+              "panel": 9,
+              "notes": "紙が下、札が上。開いた鞄に視線を集め、袖の錆色を翌話へつなぐ。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-09": {
+      "scriptSha256": "f4fba3e3d1cdb5e50ab1afaae949d809e882e0503ba3285ccef13dc3b1c41cef",
+      "manga": {
+        "version": "vn-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T12:50:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "机の二つの場所から傘の下の二人へ。トゥイの短髪とリンの三つ編み、ズエンの襟足の髪、レンの荷を区別。雨の路面にランタンの反射を引く。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-01.webp",
+            "sha256": "ab1666a3e970c55808fbfd1bee71e4ca2f144ffdb679f31cc667d18496f1784d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-02.webp",
+            "sha256": "ace2854c178811c8e89bdc6dbeab3d997840edbc7872c7657542c4e6a55a428c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-03.webp",
+            "sha256": "fe5d6fb82380a4055b6479a9353eacd691bff90996e9c0c546b55daba42cae0a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-04.webp",
+            "sha256": "a4d35e968dae9ebd3aebc9de1220262d86e8eef43e00fc5941a664e1e57c8748",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-05.webp",
+            "sha256": "6f976dc3ed7f108399e680615c07e39ec21f12f179f7051352bb080c46c044b9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-06.webp",
+            "sha256": "88b0e28e65036b21509083cf2af30d201a77374f6a20d59ddb29f9bdf95b714a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-07.webp",
+            "sha256": "04342c5a381ffef3721c40504ccc55a1680a25c2a77927c6f4168a65bbcc72a8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-08.webp",
+            "sha256": "dcc105ecc72623bbc17e60f040bf9ca63eede31dee7bcb495cdb80d9afde360d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-09-manga-v1/panel-09.webp",
+            "sha256": "85a723b8a7aaa537ed6d9b63d74021f0c0453ab85083dc7f9ccac70f928be214",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "トゥイが布を積んだ裁縫机の空いた半分を三人に示す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "机を挟んで肘をつき、トゥイとリンが手の幅を測って笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "黒いミシンの向こうでレンは藍の布を抱え、リンが椅子をずらす。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "黒と金のミシンの針が、子どもの雨合羽の袖口を縫う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "トゥイの隣にいるリンへズエンがシャツを差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "軒先で二人の黒い傘の縁がぶつかり、レンとズエンが笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "レンが左手に閉じた傘を持ち、ズエンが右手で差す傘の下で二人は手をつなぐ。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "川辺の卓でズエンがカオラウの器をレンの方へ差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "川面の明かりを背に、携帯を持つレンの手にズエンの手が重なる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T12:50:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "机の二つの場所から傘の下の二人へ。トゥイの短髪とリンの三つ編み、ズエンの襟足の髪、レンの荷を区別。雨の路面にランタンの反射を引く。",
+          "references": [
+            "vn-06-manga-v1",
+            "vn-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "手前の広い木目を残し、短髪のトゥイと入ってくる三人の目線をそろえる。"
+            },
+            {
+              "panel": 2,
+              "notes": "指の開きと机の端を平行に見せ、肘の置き場で昼寝の冗談を伝える。"
+            },
+            {
+              "panel": 3,
+              "notes": "台と本体が重なる位置、足元に残した空きと椅子の向きを確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "針と押さえを中心に手の位置を確認。第57話の青灰の袖が戻る。"
+            },
+            {
+              "panel": 5,
+              "notes": "襟と袖を受ける指の位置を分け、二人目の客に光を寄せる。"
+            },
+            {
+              "panel": 6,
+              "notes": "円弧の交点を二人の間に置く。雨筋と軒の線で狭さを残す。"
+            },
+            {
+              "panel": 7,
+              "notes": "修正後は二人だけ。背中から見て左にレン、右にズエン。中央で手を重ねる。"
+            },
+            {
+              "panel": 8,
+              "notes": "器の下の両手と二人の視線が三角を作る。濡れた背景に麺の黄を拾う。"
+            },
+            {
+              "panel": 9,
+              "notes": "雨の反射を遠景に落とし、上の手の指先に輪郭光。掌の線から触れる手へ。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

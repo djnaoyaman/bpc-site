@@ -8,8 +8,8 @@
 >イネス|Long enough to do your laundry. If I'd had it.|あんたの分も洗濯できたね。着替えさえあれば。
 イネスが手の甲に時計を描く真似をした。もう少し。レンはネパールでパサンがよくしたように、腕時計をくるりと内側に回した。
 >レン|You go ahead. I'll catch up when I get my breath back.|先に行ってて。息が整ったら追いつくよ。
->イネス|I've got the bottom bunk. You can have it if you want.|私、下の段なんだ。よかったら替わるよ。
-上の寝台に横になれば、あの窓と同じ高さで街が見えそうだった。今は梯子を上がるところまで考えたくない。ありがたく替わってもらうことにした。イネスが坂を上っていく。半分行ったところで振り向いた。レンがまだ座っていると見て、安心したように手を振った。
+>イネス|Want to swap bunks? I've got the bottom one.|寝台、替わろうか？　私、下の段だよ。
+上の寝台に横になれば、あの窓と同じ高さで街が見えそうだった。坂を上がって、靴を脱いで、そこからもうひとつ梯子か。下の段なら、靴を脱ぎながら横になれる。ありがたく替わってもらうことにした。イネスが坂を上っていく。半分行ったところで振り向いた。レンがまだ座っていると見て、安心したように手を振った。
 宿でひと眠りしたら、窓の外の洗濯物がすっかり入れ替わっていた。オアハカでリナがくれた菓子の最後のひとかけを機内で食べたこと、宿の看板一字分の写真。ペルーからの第一報を送ると、扉が細く開いてイネスが顔を出した。
 >レン|How much of my grand tour can we do sitting down?|僕の壮大な観光計画、座ったままでどれだけ回れる？
 >イネス|The best part. That bakery I told you about has chairs.|いちばんいいとこ。例のパン屋、椅子があるよ。
@@ -36,8 +36,8 @@
 >レン|How many blue doors come with that exact same dog?|あの犬までそっくりな青い扉、いくつあるの？
 >イネス|All right, I missed a turn. You lead.|はいはい、曲がり損ねたよ。先に行って。
 先頭を譲られても、行き先を知らない。仕方なく青い扉を目指すと、犬はレンの横を素通りして、壁のくぼみに立っていた人の足元で尻尾を振った。かすかに木屑の匂いがした。
->レン|I thought you knew this neighborhood.|この辺、詳しいんじゃなかったの？
->イネス|I know how to get here from the square. That's why I wanted to start there.|広場からならね。だから広場から行こうって言ったのよ。
+>レン|Didn't you say you knew your way around here?|この辺なら道は分かるって言ってなかった？
+>イネス|From the square, yes. Why do you think I wanted to start there?|広場からならね。だから広場から行こうって言ったでしょ。
 坂を一本省ける近道を地図で見つけて、イネスの袖を引いたのは自分だった。手帳を出し、三度通った道を馬鹿に太い線でなぞった。のぞき込んだイネスがそこに仔犬を三匹描いた。広場の方から三脚を担いだ女がやって来た。首に巻いた布の端がひと結びしてある。イネスはその結び目を見ただけで、今度は何を忘れないようにしてるの、と聞いた。
 >エレナ|Dad's birthday. I nearly missed it last year.|父の誕生日よ。去年は危うく忘れるところだった。
 >イネス|Elena, this is Ren. Can we come along?|エレナ、こちらレン。一緒に行っていい？
@@ -60,7 +60,7 @@
 >エレナ|Just the brim. I thought I'd framed it badly.|つばだけ。撮り方がまずかったのかと思った。
 バッタンバンで映写の具合を確かめた日のことを話したら、職場の倉庫で一緒に試してほしいと頼まれた。会社の仕事で撮った原版はそこに保管している。今の映画は自分で撮って、自分の家で仕上げたものだという。
 >エレナ|I can bring a test clip from my own film.|自分の映画から、テスト用に短く切り出して持っていけるよ。
->レン|Let's try the bit with the two hands.|両手が映ってるところで試そうよ。
+>レン|Let's use the shot with a hand on each side.|左右から手が出てくる、あのカットで試そう。
 リナから電話だ。二日後の朝にクスコに着く。サン・ペドロ市場で落ち合うことにして、エレナとはその日の昼過ぎに約束をした。エレナは椅子の下に目をやった。首の結び目をほどき、新しく二つ作った。レンが指を二本立てて二日後を示すと首を横に振った。
 >エレナ|One's for the test. The other's for your chair.|一つは試写。もう一つは、あなたの椅子。
 >レン|What's wrong with my chair now?|椅子がまたどうかした？
@@ -70,7 +70,7 @@
 >イネス|Tell her we're buying potatoes.|芋を買ってるって送ってよ。
 >レン|Which stall should I say we're at?|どの店って言えばいいのさ。
 イネスが野菜の店で、裂けた袋の底を片手で押さえている。レンが新しい袋を広げ、芋を移してやった。色も形もさまざまで、店主が大きいのを一つ割ると、黄色い断面にじわっと水が浮いた。
->レン|Which potatoes would you put in a soup?|スープにするなら、どの芋がいいですか？
+>レン|Which of these would you use for soup?|この中で、スープにするならどれがいいですか？
 >店主|Do you like to find a whole potato at the bottom of your bowl?|器の底から芋が丸ごと出てきたら、うれしいかい？
 背中のすぐ後ろで「うれしい」と声がした。振り向いた勢いで芋が一つ飛び出した。イネスがエプロン姿の店主と両側から袋を支えたおかげで、レンは両腕を使って、やっとリナを抱きしめることができた。
 >リナ|You said to look for the most obvious thing here.|いちばん目立つものを探せって言ったでしょ。
@@ -82,7 +82,7 @@
 落とした芋を拾って買い物袋に戻し、器の底に沈める小さいのを三つ選んでもらった。リナが荷を下ろす。糸巻きの芯から針まで出てきた。そのままザックごと彼女の方へ背を向けて、レンはようやく、彼女がさっきから立ちっぱなしなのに気づいた。
 >レン|Hang on. How long have you been carrying that bag?|ちょっと待って。いつからその鞄、提げてたの？
 >リナ|Since the airport. I came straight here.|空港から。まっすぐここへ来たから。
-針を芯にしまってもらい、彼女の撮影鞄を引き受けた。肩に食い込む紐。自分は坂を上がるのにあんなに手こずったくせに、昨夜はリナに「市場は宿から歩いてすぐだよ」と送った。宿に寄る時間があるか、聞きもしなかった。
+針を芯にしまってもらい、彼女の撮影鞄を引き受けた。肩に食い込む紐。自分は坂を上がるのにあんなに手こずったくせに、昨夜はリナに「市場は宿から歩いてすぐだよ」と送った。送ったあと、五分でも早く会える、と喜んで寝た。リナが宿に寄って荷物を置く時間まで、こっちで勝手に縮めていた。
 ジュースの店でリナはパパイアを指した。ひと口で眉間に皺が寄る。酸っぱいものに目のないレンは同じものを注文した。
 >レン|That's the sweetest thing I've ever tasted.|こんな甘いの、初めて飲んだよ。
 >リナ|See? You made the same face I did.|ほら、私と同じ顔になった。
@@ -127,8 +127,8 @@
 >エレナ|I'm going ahead with it. I just need a way to get my recorder back.|上映はやります。録音機を返してもらう段取りだけ決めたいんです。
 駆けつけた会社の担当者が絵の下に受け取りの時刻を記し、明日、自分が持っていくと署名した。エレナは預かり証と上映の挨拶の原稿を、鞄の別々のポケットにしまった。今から山向こうの自宅に帰って朝またここへ来るのは難しい。カストディアンが宿の鍵を出した。会社の車で送る、朝は迎えに行く。エレナは受け取らなかった。レンが携帯で近くの宿を探し始めると、イネスが肘を引いた。
 >イネス|That's twice she's tried to tell you something.|ねえ、エレナがさっきから二度も話しかけてるよ。
-携帯を下ろした。エレナが胸の前で固く握っていた手を開いた。手のひらに番地が書いてある。汗で消えかけて、最後の数字はもう読めなかった。
->エレナ|I'd like to stay with a friend tonight. Can you walk me over?|今夜は友達の家に泊まりたい。そこまで一緒に歩いてくれる？
+レンは宿の検索画面を閉じた。どこへ、と聞きかけて、今度は黙って待った。エレナが胸の前で固く握っていた手を開いた。手のひらに番地が書いてある。汗で消えかけて、最後の数字はもう読めなかった。
+>エレナ|I'd like to stay at a friend's tonight. Will you walk me there?|今夜は友達の家に泊まりたいの。一緒に歩いて行ってくれる？
 >イネス|Sure. Do you want us at the meeting tomorrow, too?|もちろん。明日の話し合いにも私たちがいた方がいい？
 うん、三人で行こう。答えを聞いてからレンは手袋を外した。家を見つけたのはエレナだった。角を曲がっただけで台所のラジオが聞こえた。友人が出てくると、二人は同じ節を同時に口ずさんだ。
 帰り道でようやくリナに電話を入れた。夕飯は残してある。皿は全部洗った。写真の謎は明日までお預けか、とレンは思った。
@@ -151,12 +151,12 @@
 >カストディアン|Someone once brought back a broken camera. By the time I opened the case, he was gone.|前に壊れたカメラが戻ってきてね。箱を開けた時には借りた人はもういなかった。
 >エレナ|Did you have to answer for it?|あなたが責任を問われたの？
 >カストディアン|For six months. I still don't know who dropped it.|半年もね。いまだに誰が落としたか分かりません。
-レンも工房で、預かった時計の風防に細い傷を見つけたことがある。前からあった。きっとあった。朝から晩まで同じ傷を見て過ごした。あれ以来、持ち主の目の前で、預かる時計の絵を描いている。
+レンも工房で、預かった時計の風防に細い傷を見つけたことがある。前からあった。きっとあった。光の加減で見えたり消えたりする。朝の窓辺へ戻ってみたら、もう向かいの店が看板をしまっていた。あれ以来、持ち主の目の前で、預かる時計の絵を描いている。
 >レン|Did you have anyone to back you up?|その時、誰か味方になってくれましたか。
 >カストディアン|The boy you met yesterday. He'd only been with us a week.|昨日のあの子ですよ。入ってまだ一週間だったのにね。
 助手は廊下で帰る借り主とすれ違い、倉庫に入ったところで、カストディアンが箱を開けるのを見た。カストディアンが乱暴に扱ったか、借り主が落としたか、何度聞かれても「僕が見たのはそこからです」と通した。
 >カストディアン|I wanted him to say he'd heard it hit the floor.|床に落ちた音を聞いたと、ひと言、言ってほしかった。
->エレナ|And if he'd said that, would you trust his numbers today?|もしそう言ってくれてたら、今日、あの子が書いた番号を信用できた？
+>エレナ|If he'd told you what you wanted to hear, would you trust those numbers now?|あの子があなたの望みどおりに答えてたら、今ここにある番号を信用できた？
 カストディアンの親指が鍵から離れた。金具の形にへこんだ指の腹を、残りの四本で包み込んだ。
 >担当者|All three numbers match. I'll write down who took them back and when.|三つとも番号が合いました。受取人と返却日を記入しますね。
 >エレナ|Please add that to my copy as well.|私の控えにも書いてください。
@@ -190,8 +190,8 @@
 >レン|By the time his head pops through, I am.|あの人の頭がぬっと出てくる頃にはね。
 リナはシンガポールに帰ったらしばらく編集室へ通うという。電話をもらっても、丸一日出られないこともある。匙の背で大きな芋を崩しながら、東京へ行けたら、ぜひ見てみたいものがあると言った。早じまいした日の二人の行き先だ。
 >レン|There's a little place where Haru and I go for dinner.|ハルと夕飯を食べに行く小さな店があるよ。
->リナ|If I walked in, how would I know which table was yours?|そこへ私が入っていったら、どの席にいると思えばいい？
-奥から二番目。冬は引き戸が開くたびに膝が冷えるので、ハルもレンも壁側に並んで座る。リナがそこへやって来たら誰が寒い方に座るのか。匙を握ったまま相当真剣に悩んでいるうちに鍋が吹いた。
+>リナ|If I came looking for you, where would I find you sitting?|私が二人を探しに行ったら、どの席をのぞけばいい？
+奥から二番目。冬は引き戸が開くたびに膝が冷えるので、ハルもレンも壁側に並んで座る。リナがそこへやって来たら誰が寒い方に座るのか。ハルに少し詰めてもらって、自分も壁にくっつけば。レンが匙を握ったまま両肘を脇へ引きつけてみたところで、鍋が吹いた。
 >リナ|Turn it down! I'll clear a space for the pot.|火を弱めて！　鍋を置くところを空けるから。
 >レン|Can you pass me that spoon? The long one.|そこの匙、取ってくれる？　長い方。
 火を止めて鍋敷きへ移した。窓を開けると手の甲がひやりとした。リナがレンの古い傷に指を当てた。彼女の肩にも撮影鞄の紐の跡が赤く残っている。糸巻きを持ってこようとするリナに、レンは今のうちに、と椅子を引いた。
@@ -238,8 +238,8 @@
 >レン|I'm usually trying to fit a whole blanket into a bag this big.|いつもこのくらいの袋に毛布を丸ごと詰め込んでるもので。
 食堂の冷蔵庫に包みを預け、川へ下りる途中、エレナから会場が決まったと知らせが来た。今夜の下見はレンが手伝うことにした。橋の向こうで道が山の陰へ消える。あの先で川はどちらへ曲がるだろう。走れば、曲がり角まで行っても帰りの車に間に合いそうだ。リナは左の腕時計を見た。今夜は編集用の素材を整理する前に、明日の撮影の支度もある。
 >リナ|You can catch a later ride if you want. I'll let Ines know.|遅い車で帰ってもいいよ。イネスには私から言っとく。
->レン|I'd rather have five minutes on this bridge with you.|それより、ここで五分、君と一緒にいたい。
-五分は案外長かった。いったん手を離してリナが鼻をかんだ。レンが視線を川に戻すと、また彼女の指が絡んできた。あの二人はどうして同じ方の足から歩き出せたのだろう。橋を戻るとき、隣の靴のつま先を盗み見た。向こうもこっちの靴を見ていた。
+>レン|I'd rather spend those five minutes here with you.|その五分、君とここにいる方がいい。
+五分は案外長かった。向こう岸の道を目で二往復した。三度目は途中でやめた。いったん手を離してリナが鼻をかんだ。レンが視線を川に戻すと、また彼女の指が絡んできた。あの二人はどうして同じ方の足から歩き出せたのだろう。橋を戻るとき、隣の靴のつま先を盗み見た。向こうもこっちの靴を見ていた。
 戻ると、食堂の窓から見覚えのある手が伸びてきて、レンの袖をつかんだ。イネスだ。窓の下には、三人分の椅子と、温め直してもらった彼女の包みが一つ。まだ開けていない。
 >レン|You could have told us you wanted company.|一緒に食べたかったんなら、言ってよ。
 >イネス|I ordered three lunches. How much clearer could I be?|三人分頼んだんだよ。これ以上どう言えっての。
@@ -262,13 +262,13 @@
 >レン|Sorry. In my head I'd already bought the tickets.|ごめん。頭の中じゃもう切符まで買ってた。
 手帳を閉じても手は離れなかった。リナは砂糖の袋を立てた。オアハカの時と同じだ。もう一本立ててやったが、今日は倒さず、その間にパン屑で行列を作った。
 >リナ|What if you get itchy feet before I make it to Tokyo?|私が東京に行ける頃、また旅に出たくなってたら？
->レン|I will. I was looking at flights this morning.|出たくなるよ。今朝も飛行機、調べてた。
+>レン|Too late. I was looking up flights this morning.|もうなってる。今朝、飛行機を調べてた。
 >リナ|Where to this time?|今度はどこまで？
->レン|Anywhere. I just wanted to know what it would cost to stay away another month.|どこでも。あとひと月、帰らずに済ませるにはいくら要るかって。
+>レン|I didn't have a place in mind. I just wanted to see how much another month away would cost.|行き先は決めてないよ。あとひと月、帰らずにいたらいくらかかるか知りたくて。
 二人の指に汗がたまっていた。リナがそっと手を抜いた。あの薄い鉛筆の文字を、リナはいつから読んでいたんだろう。東京行きの話の前まで戻って、もう一度やり直したかった。
 >リナ|I'm glad you told me. I nearly turned down a job this morning.|言ってくれてよかった。私、今朝、仕事を一つ断りかけたの。
 >レン|To come and see me?|僕に会いに来るために？
->リナ|Partly. I'm also scared I won't be any good at it.|それもある。私に務まるかどうか、怖いのもあるよ。
+>リナ|Partly. And to be honest, I'm scared I won't be any good at it.|それもある。私にあの仕事ができるかどうか、怖いのもある。
 今度の編集で、リナは取材の一部を自分の好きにつないでいいと言われた。さっきの行列を二山に分けて、二人が向かい合って座る場面を説明する。片方の声で笑いが起きた。笑う人の顔をいつ見せよう。聞き手に先に笑われたら話す方はどんな顔に見えるだろう。
 >リナ|Tell me that bit about the restaurant again.|さっきの食堂のとこ、もう一回言って。
 >レン|We'd have to stand in line with everybody else.|僕らもほかの人と並んで待つんだよ。
@@ -284,7 +284,7 @@
 店を出た。レンは帰りの便を変える前には必ず話すと言った。リナも、休みが取れたらまず自分の家で一日寝ると宣言した。二日目には、と言いかけたレンの口を焦げたパンの端が塞いだ。
 雨の残った細い石畳を一列で歩き、通りが広がるとレンから手をつないだ。宿まで歩いてほんの少し。二人とも角を一つ通り過ぎた。二つ目で足を止めると、リナがまだつないだままの手で三つ目を指した。
 @pe-09|足止めの一泊|pe02
-上映前日の朝、あさって乗るはずのラパス行きの便が欠航になった。宿の廊下で知らせを読んで、胸の奥でぱっと小さな灯がともった。もう何日か、ここにいられる。半分詰めてあったザックをひっくり返した。
+上映前日の朝、あさって乗るはずのラパス行きの便が欠航になった。宿の廊下で知らせを読んで、真っ先に浮かんだのは、橋の向こうの曲がり角だった。あそこまで歩ける。もう何日か、ここにいられる。半分詰めてあったザックをひっくり返した。
 靴下が一足、肩に引っかかったところで、工房で待っているハルの顔と、ラパスから東京へ帰る日付が頭に戻ってきた。何度かけても電話がつながらず、車代を奮発して空港へ行った。窓口で差し出された紙を手帳に重ねる。書いてある日付は明日。早まるのか。今夜のうちに荷造りを、と考えてから、出発時刻がどこにもないのに気づいた。
 >レン|Just to be clear, am I booked on another flight yet?|念のために伺いますが、振替便の予約はもう取れていますか？
 >係員|Not yet. We'll be in touch tomorrow about your options.|まだです。どの便に振り替えられるか、明日ご連絡します。
@@ -303,11 +303,11 @@
 >宿主|I'll put it behind the desk while you make your calls.|電話してる間、受付の奥で預かるよ。
 午後の電話でも代わりの便は決まらなかった。トマスは今夜一泊だけ取っていたラパスの部屋を手放した。手帳には湖へ行くバスを調べる時間から夕飯の候補までびっしり書いてある。今夜の予定を消しゴムで何度もこすったら、小さな穴が開いた。
 >トマス|I can't remember the last time I had an evening with nothing planned.|夜の予定が何もないなんて、いつ以来だろう。
->レン|How about soup at seven? Does that fit in the hole?|七時にスープはどう？　その穴に書き込める？
+>レン|Can you fit soup at seven into that little hole?|その穴に、七時にスープって書き込める？
 >トマス|Were you smiling when you got the news?|欠航だって分かった時、ひょっとして笑ってた？
 >レン|Was it that obvious? I thought I hid it pretty well.|そんなに顔に出てた？　隠したつもりだったのに。
 >トマス|You were whistling in line. I could've punched you.|列で口笛吹いてたよ。ぶん殴ってやろうかと思った。
-あの時、地図の端を持たせたまま、どうもペンを抜くまでが長かった。まずかったな、とレンが言うと、トマスは口をすぼめて聞き覚えのある節を吹いた。エレナの友達の家で聞いた、あのラジオの曲だ。
+あの時、地図の端を持たせたまま、どうもペンを抜くまでが長かった。「ごめん。僕はもう一日ほしかったんだ」と言うと、トマスは口をすぼめて聞き覚えのある節を吹いた。エレナの友達の家で聞いた、あのラジオの曲だ。
 >トマス|You kept getting stuck there. How does it end?|君、毎回そこで止まるんだもん。続きはどうなるの？
 >レン|I know someone who can finish it for us. She's bringing the soup.|知ってる子が来るよ。今夜、スープを持って。
 七時、エレナが続きを歌った。あと一音だった。笑い出した彼女の手からレンが両手で鍋を受け取った。棚で見つけた古い地図を鍋敷き代わりにしようとしたトマスが声を上げた。知らない誰かが赤鉛筆で川沿いに線を引き、匙を一つ描き込んでいた。食堂だ、と彼が言う。落とし物でしょう、とエレナが返す。
@@ -332,7 +332,7 @@
 >リナ|I've got a few minutes before my next interview. Have you eaten?|次の取材まで少し時間があるよ。もう食べた？
 >レン|A roll and a half. I was hoping to see you this morning.|パンを一つ半。今朝、君に会いたかったんだ。
 >レン|Couldn't you have sent me a quick text?|ひと言くらい、返事をくれてもよかったんじゃない？
-消したはずの文が口から出た。しばらく返事がなかった。手のひらにケーブルがきつく巻きついている。ほどくと指の付け根まで何本も線が走っていた。レンは今朝調べた時刻を口に出した。
+消したはずの文が口から出た。しばらく返事がなかった。手のひらにケーブルがきつく巻きついている。ほどくと指の付け根まで何本も線が走っていた。リナの返事が来るまで何時間。そこまで勘定しておいて、肝心の、自分が誘いを送った時刻をようやく口に出した。
 >レン|I texted you at eleven fifty-two last night. You were probably asleep.|誘ったの、夜の十一時五十二分だ。もう寝てたよね。
 >リナ|I'd been asleep for hours. I had to be in the editing room at six.|とっくに寝てたよ。六時に編集室に入る予定だったから。
 >レン|I'm sorry. I missed you, and I took it out on you.|ごめん。会えなくて寂しいのを、君にぶつけた。
@@ -344,8 +344,8 @@
 >リナ|Right after I got the first cut to work. I wanted you to hear it.|最初のつなぎがうまくいった直後。あなたに聞いてほしかったの。
 知らないうちにレンはまた、片手にケーブルを巻いていた。廊下で靴下を一足しか見つけられないトマスに、もう一足のありかを指で教えた。耳元で小さく息をつく音がした。リナが何時何分に携帯を見たかなんて、いったいどうするつもりで聞いたんだろう。
 >レン|I keep asking about the time, don't I?|僕、さっきから時間のことばっかり聞いてるね。
->リナ|You could ask me when I'm free. I like that one.|「いつなら空いてる？」って聞いてよ。それなら好き。
->レン|All right. When can I hear your voice again?|じゃあ、次はいつ声が聞ける？
+>リナ|Try asking me when I'm free. I like that question.|いつなら空いてるって聞いてみて。私、その質問が好き。
+>レン|When are you free for another call, then?|じゃあ、今度はいつなら電話で話せる？
 >リナ|Can we talk tomorrow morning before you leave for the airport?|明日の朝、空港に出る前に話せる？
 >レン|Yes. I'll send you my flight time as soon as I have it.|うん。便の時刻は分かり次第送るね。
 廊下からリナを呼ぶ声がした。リナは今夜の上映には来られそうにない。終わったらひと言知らせることにして、電話を切ろうとした。そこでやっと、彼女が真っ先にしてくれた話を、まだ聞いていないことに気がついた。
@@ -381,13 +381,13 @@
 >イネス|Sit down, Ren. Watch Elena's hand.|座って、レン。エレナの手を見て。
 エレナが人さし指で耳をちょんと叩いた。暗いまま、こと、こと。少し待って、木を削る音。最後列で職人が膝の上の手をそっと傾けた。ことん。今度は一度きり。小さな声が漏れた。
 >職人|That's me at the bench.|今の、俺が作業台でやってる音だ。
->観客|I knew it was your shop. How did you know it was you?|あんたの工房だとは分かったよ。どうして自分だって分かるの？
->職人|I'm the only one who rocks them twice like that. Once from each side.|あんなふうに左右から二度揺するのは俺だけさ。
+>観客|I recognized your workshop. How could you tell it was you?|あんたの工房だとは分かったけど、どうして自分だって分かるの？
+>職人|Nobody else rocks them twice. Once from each side.|二度揺すってみるのは俺だけだよ。こっちから一度、反対からもう一度。
 画面に光が戻り、左からお辞儀をする木の男が現れた。右から来た手が帽子をつまみ、少しだけ持ち上げた。つばの裏に鉛筆で小さな数字が書いてあった。職人が吹き出した。値段を消すのを忘れた、と隣へ囁いた。
 >職人|Sorry, love. I thought I'd rubbed that out.|ごめんな。あれ、消しといたつもりだったよ。
 >娘|Dad, that's my phone number.|お父さん、あれ、私の電話番号よ。
 最後列でレンの隣にいる人だ。右の親指の爪に赤い塗料がついている。エレナが映写機の脇で青くなった。
->娘|The last two digits. That's how we tell our work apart.|下二桁だけね。誰が塗ったか、それで分かるようにしてるの。
+>娘|Just the last two digits. That's how we tell who painted each hat.|下二桁だけね。どの帽子を誰が塗ったか、それで分かるの。
 >職人|Well, that explains why I thought we were charging too much.|どうりで、うちにしちゃえらく高いと思ったよ。
 爪の赤と帽子の赤が、暗い客席で一瞬、そっくり同じ色に見えた。誰かが後ろを向いて手を叩いた。娘は両手を膝の間に挟んだ。明かりがついても、なかなか出さなかった。
 上映が終わり、拍手が途切れたところで、また、こと、こと。職人が腰を上げた拍子に、今度は座っていた椅子が鳴った。レンはポケットの中を探った。
@@ -437,10 +437,10 @@
 >エレナ|You missed the title last night. You were still looking at the cables.|昨日、題名を見逃したでしょ。まだケーブルを見てたから。
 >レン|And here I thought nobody had noticed.|誰にも気づかれてないつもりだったんだけど。
 『二度、鳴る』。紙の角を折らないように、橋の絵の隣へ挟んだ。イネスとエレナに両側から抱きしめられて、ザックの上で二人の手がぶつかった。離れたあとも、上着の左右の肩に白い粉の跡が残った。
-空港で手帳を開いた。鉛筆で書いたもう一つの帰国日が、消しゴムを掛けるといっぺんで消えた。紙を傾けたら、へこみがしっかり残っていた。橋の絵の続きを描こうとして鉛筆を置いた。あの道を歩いて、実際に川が曲がる先を見てからにしよう。携帯が震えた。トマスからだ。昨日、充電器を返して宿を移るときには、まだ振替便の知らせを待っていた。
+空港で手帳を開いた。鉛筆で書いたもう一つの帰国日が、消しゴムを掛けるといっぺんで消えた。紙を傾けたら、へこみがしっかり残っていた。鉛筆の先を溝に当てたら、最初の一画がもう書けていた。そこをもう一度消した。橋の絵の続きを描こうとして鉛筆を置いた。あの道を歩いて、実際に川が曲がる先を見てからにしよう。携帯が震えた。トマスからだ。昨日、充電器を返して宿を移るときには、まだ振替便の知らせを待っていた。
 >トマス|I'm on a different flight. How about dinner in La Paz?|別の便になったよ。ラパスで夕飯、一緒にどう？
 >レン|Count me in. Where should we meet if we miss each other at the airport?|ぜひ。空港ですれ違ったら、どこで落ち合う？
 >トマス|The bus terminal in town. I want to check the buses to the lake.|街のバスターミナルで。湖へ行くバスを調べたいんだ。
->トマス|I'll wait by the ticket windows. Look for the guy wrestling with a map.|切符売り場で待つよ。地図と格闘してる男を探して。
+>トマス|I'll wait by the ticket windows. Just look for a guy losing a fight with a map.|切符売り場で待ってるよ。地図と格闘して負けてる男がいたら、僕だ。
 >レン|I'll bring a pen. You can keep yours out of your mouth this time.|ペンを持ってくよ。今度は口にくわえずに済むね。
 搭乗前に三人の写真をイネスに送った。開いた扉の奥に、背の違う椅子が二脚向かい合っている。リナにもあとで見せよう。イネスへ「そういえば、オアハカのあの人、自転車にドアを載せられたの？」と打った。返事が来る前に搭乗の列が動き始めた。袋を開けて尖った端を噛んだ。まだクスコにいるのに、もうあのパン屋に帰りたかった。

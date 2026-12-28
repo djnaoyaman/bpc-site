@@ -19203,6 +19203,207 @@
         }
       },
       "published": false
+    },
+    "tr-09": {
+      "scriptSha256": "35fab7fa8390d99135f7f0d5e670fa83e4401c3b5625380b8dd38a0f5dd4b527",
+      "manga": {
+        "version": "tr-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T22:06:50+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "第83話、全9コマ。夜行バスの窓側レンと通路側律、別の二人の旅人、動画によるセリンとケマルの別れを原稿・前話と照合。第5〜6コマは消灯と夜の反射を維持。第6コマは暗いので小画面で顔の可読性を確認。紙の青い句点・動画の留め金・地図の細部は本文併読。第9コマの車内手すりはやや路線バス風。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-01.webp",
+            "sha256": "064cbdb6ca78faaf42ea780f4f8aa25975262dcc4da35e3fccd57edf11c04500",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-02.webp",
+            "sha256": "058bd7d81e79727389ecc39d43762853acce8957b3a2eb6a495e1caf0bfa9dde",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-03.webp",
+            "sha256": "535a44ded2156ca77a1386c5362fc95c5ce8debc3a2c6e3d1d39c4e6346dae13",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-04.webp",
+            "sha256": "20fd45b69967690722dad9ce7c5c8b2b3e9be9a1020dfaefc81108871a1f6c94",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-05.webp",
+            "sha256": "02c086ca0061f7c6279a392e73307251ddd5200e96c2fec1cee90c2d31a82010",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-06.webp",
+            "sha256": "5f8b167215782687ece458055f2d83c8c514d97e214263bae96987471f2f09da",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-07.webp",
+            "sha256": "307f3f2828a453bf7dd678d1a891b6f6132a31b74cd90cdcb289d2cf4c353a0c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-08.webp",
+            "sha256": "04ed8b1df06a4c685e370a9d84c80bb96534562e5f56be7099f3a4750b1c3612",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-09.webp",
+            "sha256": "209d2e994bbffb8f3bcc60f9d36cbd51e56b0655ed7c99562055172a7f5dd5c4",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "売店の前で乗り場を指す帽子の旅人"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが小鞄の紙を確かめ係員と律が荷札を持つ"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "二人がセリンからの動画を見る"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "窓側で流れる街を見るレンと律"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "暗いバスで律が水の瓶を置く"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "律が眠りレンが見守る"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "夜の駐車場でレンが年配の旅人に話しかける"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが旅人へ案内を渡し律が茶を持って帰る"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "眠る律がビスケットの包みを握りレンが話しかける"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T22:06:50+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "第83話、全9コマ。夜行バスの窓側レンと通路側律、別の二人の旅人、動画によるセリンとケマルの別れを原稿・前話と照合。第5〜6コマは消灯と夜の反射を維持。第6コマは暗いので小画面で顔の可読性を確認。紙の青い句点・動画の留め金・地図の細部は本文併読。第9コマの車内手すりはやや路線バス風。",
+          "references": [
+            "tr-06-manga-v1",
+            "tr-07-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "端末、売店、窓口。帽子の旅人はセリンとは別人。"
+            },
+            {
+              "panel": 2,
+              "notes": "積み込み前の二枚の紙と荷札、青い句点は大きめ。"
+            },
+            {
+              "panel": 3,
+              "notes": "動画内だけにセリンとケマル、赤い台車。人物本人は同乗しない。"
+            },
+            {
+              "panel": 4,
+              "notes": "座席の配置と発車後の高揚、車窓の反射。"
+            },
+            {
+              "panel": 5,
+              "notes": "室内の消灯と窓の二人の反射、膝の水瓶。"
+            },
+            {
+              "panel": 6,
+              "notes": "セリンとケマルを描かない。消灯中の人物の輪郭。"
+            },
+            {
+              "panel": 7,
+              "notes": "レン一人で休憩へ。冒頭の帽子の人とは別人。"
+            },
+            {
+              "panel": 8,
+              "notes": "三人のみ。地図と二杯の茶、別れ。"
+            },
+            {
+              "panel": 9,
+              "notes": "車内へ戻り、握った菓子と二人。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

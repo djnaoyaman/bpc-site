@@ -464,7 +464,10 @@
     "url": "https://www.districtsix.co.za/project/streets-retracing-district-six/",
     "reported": "1994年の開館展示で旧通りの地図・街路標識75枚と住民の記憶を扱った。",
     "adapted": "展示の背景。架空人物の家族の具体的な家の位置や記憶を展示に実在するものとは扱わない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "za08"
+    ]
   },
   "mg01": {
     "title": "FAPBM / Protection des forêts de baobabs de l’Ouest de Madagascar（2023）",
@@ -517,7 +520,8 @@
     "reported": "サルヴァドールの上町と下町、移動、カポエイラや食の本人の旅行記。",
     "adapted": "レンの市場での食事・稽古仲間との会話と催しは創作。",
     "related": [
-      "br04"
+      "br04",
+      "br09"
     ]
   },
   "ar01": {
@@ -1031,7 +1035,11 @@
     "url": "https://www.capetown.travel/listing/e_va-waterfront/",
     "reported": "テーブルマウンテンを背景にするケープタウンの現役の港、その周辺の飲食店・歩行者空間を紹介。",
     "adapted": "港での食事・旅行者との会話は創作で、特定の店や実際の見学経路を再現しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "za09",
+      "za10"
+    ]
   },
   "mg04": {
     "title": "Office National du Tourisme de Madagascar / Catalogue des circuits, juin 2024 p.14",
@@ -1228,7 +1236,10 @@
     "url": "https://www.madagasikara-voakajy.org/field-news/community-livelihoods/baobab-valorization-in-menabe-a-source-of-income-and-motivation-for-local-communities",
     "reported": "メナベでバオバブの果肉を加工する取り組みと地域コミュニティの収入、地域主体の活動の報告。",
     "adapted": "苗床の家族と買い物は架空。本編の苗床を実在の事業や製品の売り手と関連づけない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "mg10"
+    ]
   },
   "ar04": {
     "title": "Buenos Aires Turismo / Caminito",
@@ -1572,7 +1583,8 @@
     "kind": "context",
     "related": [
       "br03",
-      "br04"
+      "br04",
+      "br09"
     ]
   },
   "ar05": {
@@ -1704,5 +1716,39 @@
     "reported": "食事調査の例にトウモロコシ粉のサザがある。",
     "adapted": "劇中の食堂の献立、二人の食事と会話は創作。実際の食事の推奨ではない。",
     "kind": "context"
+  },
+  "za08": {
+    "kind": "context",
+    "title": "District Six Museum / Huis Kombuis",
+    "url": "https://www.districtsix.co.za/project/huis-kombuis/",
+    "reported": "2016年のホームカミング・センターでの料理の刺繍と肖像についての記録。",
+    "adapted": "ナディアが携帯で過去の展示を見て刺繍を試す場面を創作。"
+  },
+  "za09": {
+    "kind": "context",
+    "title": "V&A Waterfront / Pierhead swing bridge",
+    "url": "https://www.waterfront.co.za/articles/cape-town-executive-mayor-dan-plato-officially-opens-the-new-r20-million-swing-bridge-at-va-waterfront",
+    "reported": "時計塔とピアヘッド地区を結び、船が通るとき旋回する歩道橋の紹介。",
+    "adapted": "登場人物が橋を待つ場面と時間は創作。運行情報ではない。"
+  },
+  "za10": {
+    "kind": "context",
+    "title": "Cape Town Tourism / Pocket-friendly Hout Bay",
+    "url": "https://www.capetown.travel/pocket-friendly-hout-bay/",
+    "reported": "ケープタウンのヘイクのフライとポテトを扱う食事紹介。",
+    "adapted": "作中の店、献立の細部、会話は創作。実在店を移設しない。"
+  },
+  "mg10": {
+    "kind": "context",
+    "title": "CIRAD / Bois et Forêts des Tropiques 306, p.12",
+    "url": "https://revues.cirad.fr/index.php/BFT/article/download/20433/20192#page=6",
+    "reported": "バオバブ果肉の甘み、酸味を扱う資料。",
+    "adapted": "購入と味の感想は創作。実在の製品を同定しない。"
+  },
+  "br09": {
+    "title": "Migrationology / One Day in Salvador, Brazil",
+    "url": "https://www.migrationology.com/one-day-in-salvador-brazil/",
+    "reported": "訪問者本人の実食記。唐辛子、エビ、アカラジェと蒸したアバラの違い、エレベーター入口の眺めを記述。",
+    "adapted": "レンとアンドレの会話、店、旅程、献立は創作。"
   }
 }

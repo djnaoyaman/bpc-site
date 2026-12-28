@@ -1334,3 +1334,60 @@ FFmpeg libflite を使い、tr-01〜03、mx、pe、bo の39話879組、24 kHz・
 ### 回帰確認
 - 全332 ID、日英、重複、リンク・生成の再現性、旧443話・対象外111話・旧台詞3,188件とフレーズ2,062件の保全をNode.jsで検査。320・390・1280pxのローカルChromiumで332話の見出し・前後リンク・全台詞・横幅の差異0。最終2話の各9コマ、拡大・日英・前後ナビを390・1280pxで追加確認、第81話390pxを目視。ローカル既刊ロゴ未取得。改稿版noindex,followを維持。
 - 次回は実mainおよびPages dynamicを読み、第219話以降の章を改稿し、第82話の全コマ照合と再制作を優先。衣装の動作復帰、既刊の原寸再審、全332話の役別本録音・聴取・同期、本番読書検証を継続。外部費用なし、対象外への書込みなし。専用予定は継続。
+
+
+## 第49制作実行　2026-12-28　旅を続ける理由
+
+起点 main a1d34c54115e1ac942eba610c6860815d5f23411（tree 76016229c272e787c170a38c9fcced5406dafb80）。前回の組み込み Pages dynamic 52291823460 成功。実行開始時に他の実行が進行していないことを照合。
+
+第219〜254話の3章36話を並列で通読改稿（GPT-6.3 Astra、独立校閲 GPT-6.2 Sol）。36話442場面・981対訳、全巻3,331→3,454場面、6,927→7,248対訳。全332脚本、構成稿0。各11〜14場面、24〜32対訳、各場面2対訳以上。題名・主資料欄・既刊の話IDを維持。資料199→204、資料付き220話。
+### 南アフリカ編　第219〜230話
+
+12話108場面212対訳から144場面310対訳へ。各話12場面、24〜28対訳。全場面に2対訳以上。題名・話ID・主資料IDは維持。plot.tsv は見出しのみ。前稿と台帳を基準に、各話の引き継ぎを continuity-ledger.md に記載。
+
+- 第218話の迎えはテンダイの弟。風に飛びかけた広告から封筒とシーツへ。母の旧居、兄妹が育った町、今の家を分けた。ユスフが帰りたいのはブランコのある町。レンは再訪先をすり替え、ナディアが仕事を一件手放した後に訂正する。第231話のモロンダバの写真の枝、後の青唐辛子とザックの糸へつなぐ。サムが替えたスライダーはそのまま。
+- 宛名師の私設展、住所と写真の扱い、家族の記憶、宿・店・食事・当日の天候と移動は創作。博物館の活動や実在する人の証言とは区別した。衣装研究v2と動作研究に合わせ、右手で椅子を引き、左手で左胸の留め具を開く。顔や本編作画の確定はしていない。
+- 既登録の7件は全て本文を再確認。追加確認3件をza08〜za10として源泉台帳へ登録。今回取得できなかった参照先はなし。
+- [za01 Table Mountain Fund](https://www.thetablemountainfund.org.za/our-famous-life-giving-tablecloth/)　山頂から流れ落ちる雲。[za03 2017年の個人旅行記](https://vakantio.de/en/blog/rocking-cuxi-on-tour/traumhaftes-kapstadt)　晴天に見えた山の輪郭。天候の頻度や標高は採らず。
+- 第六地区博物館の [za02 2月11日の記念日](https://www.districtsix.co.za/commemorations-11-february/) で1966年の区域指定、[za04 Streets](https://www.districtsix.co.za/project/streets-retracing-district-six/) で1994年開館時の標識75枚と地図、[za06 来館案内](https://www.districtsix.co.za/museum-information/) で所在地、[za07 財団](https://www.districtsix.co.za/affiliations/) で強制移住の記憶と教育活動を照合。
+- [同館のHuis Kombuis](https://www.districtsix.co.za/project/huis-kombuis/)　2016年にホームカミング・センターで料理の刺繍と肖像を展示。作中では携帯で過去の企画を読む。玉ねぎを試し刺しするナディアは架空。
+- [za05 Cape Town Tourism](https://www.capetown.travel/listing/e_va-waterfront/)　山を背景に船が行き交う港。[V&A Waterfront](https://www.waterfront.co.za/articles/cape-town-executive-mayor-dan-plato-officially-opens-the-new-r20-million-swing-bridge-at-va-waterfront)　時計塔とピアヘッド地区を結び船の通過時に旋回する歩道橋。[ハウト湾の食事例](https://www.capetown.travel/pocket-friendly-hout-bay/)　ケープタウンのヘイクのフライとポテトの組み合わせ。実在店を別の場所に移さず、作中の店と酢漬けの唐辛子は創作。
+
+### マダガスカル編　第231〜242話
+12話147場面340対訳（従来102場面228対訳）。各12〜13場面、26〜32対訳。全場面に2組以上。題名・ID・主資料欄を維持。plot.tsv は見出しのみのため従来脚本、連続性台帳と衣装ガイドを照合。各話の引継ぎは continuity-ledger.md。
+- 第230話の夕景の右から三本目、サムが直したスライダー、ナディアの煮込みを受けた。秒針師の四秒、マヤの止まった時計、伝言が遅れた三分、朝の散歩の三十分から第243話のサルヴァドールに届く九秒へ。到着連絡は第243話。リナとの東京の雨は想像。
+- 登場人物、撮影講座、宿と店、苗床の位置・仕事、配達、裁縫、旅費、道の水と車の判断、食卓、会話は創作。実在の保全事業・団体や体験記の人物との関係はない。料金や交通の可否を案内するものではない。
+- [mg03 nasutabi](<https://note.com/liberty_living/n/n557ac595f117>)　早朝のタクシー、予想より緑の多い木々、朝日、水たまりの体験記を再読。第231話は夕方、第240話で朝の散歩に展開。
+- [mg08 マダガスカル政府観光局](<https://madagascar-tourisme.com/fr/destination/morondava/>)　モザンビーク海峡、並木からベロ・シュル・ツィリビヒナへ続く道と、南のベロ・シュル・メールの帆舟・造船。mg04 の旧カタログPDFは今回開けず、地理はこちらで照合。
+- [mg01 FAPBM](<https://www.fapbm.org/projets_programmes/protection-des-forets-de-baobabs-de-louest-de-madagascar/>)　西部の森林と並木を含む保全事業。[mg09 Kew POWO](<https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A558630-1/general-information>)　学名と西部の分布。mg07 の旧紹介ページは今回開けず。
+- [mg05 Madagasikara Voakajy](<https://www.madagasikara-voakajy.org/field-news/species-conservation/sustainable-management-of-the-grandidier-s-baobab>)　西部固有の種と保全状況、果実の食用・樹皮の縄。直接表示は検証画面だったが、検索結果から同じ記事の本文を確認。[mg06 同団体](<https://www.madagasikara-voakajy.org/field-news/community-livelihoods/baobab-valorization-in-menabe-a-source-of-income-and-motivation-for-local-communities>)　メナベでの果肉の粉末加工。[Bois et Forêts des Tropiques 306, p.12](https://revues.cirad.fr/index.php/BFT/article/download/20433/20192#page=6)　果肉の甘みと酸味の参考。CIRADの資料をmg10として登録。
+
+### ブラジル編・第243〜254話
+全12話151場面331対訳。各11〜14場面、25〜31対訳。全場面2対訳以上。題名と主資料IDを維持。
+- 第242話の九秒をヴォラに報告。サルヴァドールで上町から見た要塞と、出立の朝に下町から見上げる広場を対にした。二泊延長し、朝の足運びと夕方の輪を分けた。変更前の出発日の夜に拍取りが舞台へ、変更後の出発日の夜にはルシアたちが演奏する計画。レンは後者を見届けない。第255話に青い机を諦めた相部屋、ラ・ボカ、自作の拍子を渡す。旅行者の実食記をbr09として登録。
+- アンドレが左手を壁につく場面とレンが左手で床を支える場面を分け、掌を開く合図を二人で決めた。拍取りの右胸の銀札、右の短い折り返し、左腰への珊瑚の面は研究版に沿う。最後列から弟へ作った馬の物語を自分の出番に使う。夜渡りの正体を老人が見抜いたかは保留。リナへの音は稽古を録らず自作。返事は鍵と引き出し。
+- br01・06は上町と下町、両広場、市場と湾、沖の要塞。br02は直接表示が制限されたためUNESCO公式の検索抜粋とbr08の本文で輪の二人と歌や手拍子を確認。br07の記録から棒と弦、硬貨、共鳴するひょうたん。br04・05は黒目豆とデンデ油、職業と信仰の関係。公式資料のアバラの葉包みと下記の実食記を参照。br03は取得できず今回の根拠から除外。宿、道順、店、家族、人物、台詞、訓練の手順や合図、演目と事故、旅程・予約は創作。特定団体や実在の店の体験談ではない。
+- [br01 UNESCO, Historic Centre of Salvador de Bahia](https://whc.unesco.org/en/list/309/)
+- [br02 UNESCO, Capoeira circle](https://ich.unesco.org/en/RL/roda-of-capoeira-00892)
+- [br04 IPHAN / Ofício das Baianas de Acarajé](https://sicg.iphan.gov.br/sicg/bemImaterial/rel/106/)
+- [br05 IPHAN / Ofício das baianas de acarajé (Dossiê Iphan 6, 2007)](https://bibliotecadigital.iphan.gov.br/items/313f670e-2258-4a43-9104-71c52f6c00d7)
+- [br06 Salvador da Bahia / Uma pitada de história](https://www.salvadordabahia.com/uma-pitada-de-historia/)
+- [br07 University of New Mexico / Brazil Slides 995](https://digitalrepository.unm.edu/brazil_slides/995/)
+- [br08 Ministério da Cultura do Brasil / Roda de Capoeira](https://www.gov.br/cultura/pt-br/assuntos/noticias/roda-de-capoeira-patrimonio-cultural-do-brasil-une-luta-danca-e-musica/)
+- [IPHAN Dossiê, p.47 アバラのバナナの葉](https://portal.iphan.gov.br/uploads/ckfinder/arquivos/Dossie_oficio_baianas_acaraje.pdf#page=47)
+- [Migrationology, Salvador 実食記。エビ、唐辛子、蒸したアバラとの違い。エレベーターは入口側の眺望](https://www.migrationology.com/one-day-in-salvador-brazil/)
+
+### 独立校閲と録音
+
+- 章境界の連続性、時系列、衣装の左右、人物の選択を照合。ZA08の電話を日英で整え、昨日という時系列を明確化。MG03の写真を送る人物とMG04の連絡期限、BR04のタオルで壁を拭く動作とBR07の帽子・挙手を明確化。既存の資料IDと旧話数・本文・音声は保全。
+- 旧資料mg04・mg07・br03は直接取得できず、確認できた既存・新規資料と区別。地区指定の日付・展示標識、モロンダバ周辺の地理・保全、黒目豆の食文化・輪の構成を独立に公的資料で確認。特定の店・公演・人の体験とは区別。
+- 第82〜84話の収録計画で、旅人ジョーとイスタンブールへ戻る別の旅人を区別。表示上の話者名を維持したまま収録用の役IDを分け、ジョーの仮声を女性用に統一。新稿36話と第82〜84話の39話、英語1,050台詞、24kHz、総尺3,160.536秒の仮読みをFFmpeg libfliteで再生成。台詞・役・音声サンプルと境界、レベルを自動照合（要再確認0）。実聴・発音・演技・同期は未検品。新録音・完成公開には加算しない。既存音声候補8件の原稿・位置・日英対応は自動検査で照合、未公開。
+
+### 漫画・衣装と品質
+- image_genで固定参照付きの原画を制作し、GPT-6.1 Terraが第82・83話の場面と人物の原画像を独立照合。第83話9コマの採用品（各1536×1024）を登録。採用しなかった第83話の7候補は人物・席・照明の不一致。第82話は衣装左右、台車の接点、人物の重複が残り未合格。第84話も未合格。作画済み・美術合格81→82話、679→688コマ。第82話の作画途中案・84話の原画候補は合格コマ数に入れない。原画保存容量の逼迫で初期の複数生成出力を取得できず、既存の非公開仮音声を別の一時領域へ移し復旧した。取得不能分を制作数に入れない。旧版素材・既刊には書き込まない。
+- 初期13話を縮小一覧で比較。全点の原寸再審査は未了。四面・動作の衣装研究29人を維持。フェルメール編の既存記録と固定参照を継承し、今回はKPP・元ショー・フェルメール編原画の再閲覧なし。新しい確定衣装に加算なし。
+- 第83話の第6コマは暗く、青点・留め金・地図の細部やバス車内の手すりには小差あり。本文を併置し、美術ガイド・台帳に記録。外部有料生成を実行していない。
+
+### 回帰と次回
+- 全332 ID・日英対訳・原稿の重複/連続性・旧443話・3188台詞・2062フレーズ・対象外111話の保全を検査。ローカルChromiumの320・390・1280pxで全332話の見出し・前後ナビ・話者と日英全台詞・横幅の不一致0（第83話漫画追加前の確定脚本）。公開URLの直接閲覧は接続範囲の制約で未確認。実mainとPages dynamicの成功を次回冒頭で照合する。
+- 次回第255話からアルゼンチン以降の地域章を再改稿。第82話の05・07・08、第84話以降の全コマを再制作し、初期既刊の原寸再審査、全332話の本録音・発音・演技・同期検品、既存URLの公開画面確認を継続。完成公開0話につき専用予定は停止しない。

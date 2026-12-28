@@ -19404,6 +19404,627 @@
         }
       },
       "published": false
+    },
+    "tr-08": {
+      "scriptSha256": "44c826547c111bbe7e5b247f027d5e7c9d1cac95657441064cf7786683a0faa8",
+      "manga": {
+        "version": "tr-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T23:09:26+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全10場面を一対一で照合。右だけ白い袖、左胸の封筒、二重の前身頃と背の襟、台車・自転車の接点、食堂から翌日へ移る光を確認。第4・5・7・8コマは差し戻し後の別原画。第4コマの紙端は破れの描写で穴が小さく、第7コマの台車の赤い車輪の接地は静止画の表現。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-01.webp",
+            "sha256": "0de09cb6cd4fed5e407eaea8ebab9bb34d7acadfac0fe473e719daf1f4d6bbe4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-02.webp",
+            "sha256": "2ebe98de2c815ad546f689f261ede5e956851f8fb83aa60aa0947dc85222c001",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-03.webp",
+            "sha256": "44b1bcd7f6904a76e5f8a4bbcc9147352a1e828c58aa789a498600209f634eda",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-04.webp",
+            "sha256": "d083ad668ab5dffc0a2b373a87ff79a44093f4313faa26b55d7aa84a2a093e37",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-05.webp",
+            "sha256": "81c7ef81a54ecfd70a95006d37de1ae2aa5bf4e730222ee7dfc5d4b756967621",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-06.webp",
+            "sha256": "1f58a3734fc14b330488e74861bec6ad793298a64f946fa92513a9b8e7576eed",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-07.webp",
+            "sha256": "8b6df9b9cd01e8c7726d2e325fe5b4e038cad1198b27883d0c71f958554c1e0f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-08.webp",
+            "sha256": "90280e0fcbd244d39466f8d34f650dc30193ef21ce4a9b5475099daa5694f87c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-09.webp",
+            "sha256": "17f5a8a6a5f13e6440aeaace41eae4247df7f75cd412db0b98111bd5646b50c6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/tr-08-manga-v1/panel-10.webp",
+            "sha256": "ed453201d0dcdf690b7b00689a188390998c874a19cacc80bc01ef0f93309c9e",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "港の作業台でケマルが引き札屋に紙を示す"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "引き札屋が証明書の提案をしケマルが控えを見る"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "引き札屋が封筒を開き新しい用紙を示す"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ケマルが紙の端を押さえ引き札屋の手が迫る"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "セリンが店主に手を振り引き札屋が道を塞ぐ"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ケマルが胸の財布に手をやり引き札屋が手を差し出す"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "夜渡りが自転車と接触した台車を受け止める"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "食堂でケマルが電話し律が紙を確認する"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "食事を終えた一行にケマルが新しい勤務先を話す"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "翌日、魚屋でケマルが包み紙を用意する"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T23:09:26+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "全10場面を一対一で照合。右だけ白い袖、左胸の封筒、二重の前身頃と背の襟、台車・自転車の接点、食堂から翌日へ移る光を確認。第4・5・7・8コマは差し戻し後の別原画。第4コマの紙端は破れの描写で穴が小さく、第7コマの台車の赤い車輪の接地は静止画の表現。",
+          "references": [
+            "tr-07-manga-v1",
+            "tr-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "人物5人、紺と黄褐色、庇の奥行き"
+            },
+            {
+              "panel": 2,
+              "notes": "表情と視線、紙の中心"
+            },
+            {
+              "panel": 3,
+              "notes": "右白袖・左黒袖、封筒の形"
+            },
+            {
+              "panel": 4,
+              "notes": "右白袖、左黒袖、指と紙の緊張"
+            },
+            {
+              "panel": 5,
+              "notes": "片袖、長い前身頃、黒の外形"
+            },
+            {
+              "panel": 6,
+              "notes": "袖口とケマルの迷い"
+            },
+            {
+              "panel": 7,
+              "notes": "持ち手の接点、車輪と手袋、第二台車、引き札屋の背"
+            },
+            {
+              "panel": 8,
+              "notes": "濡れた外景、電話、控え、人物4人"
+            },
+            {
+              "panel": 9,
+              "notes": "同じ食卓、空皿、表情と距離"
+            },
+            {
+              "panel": 10,
+              "notes": "昼の反射、仕事着、魚と台"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-10": {
+      "scriptSha256": "d7a679f0eb417ce17f64e1b94351fa784cfb9d0e9b35f014e886879c550fc8e6",
+      "manga": {
+        "version": "tr-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T23:09:27+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全9場面一対一。ジョーの黄土色ニット帽・オリーブの上着、律のえんじ・眼鏡を固定。第5は律を除き、第8は宿の娘の直毛・低い結び髪を明確化、第9は律との写真比較に再制作。第8の透ける鳥は本文併読。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-01.webp",
+            "sha256": "3a55437fbcac77b73aed0c394639ebb12523f3ec489551c26ebe71422f519415",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-02.webp",
+            "sha256": "bd4464d864e011dbbe43a8d3c032d41cf3b99d60b919e73c602ac5b06a323ef2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-03.webp",
+            "sha256": "e24bd53f64b4250bd405857dcf8df4887ff87cd8342e8f321152b61206cfd733",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-04.webp",
+            "sha256": "cdf359a9eaea8f2a72fe6fdff5815d4b5546abf7c3941e63f0cb2f457f1599d7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-05.webp",
+            "sha256": "374979900fa0786fcd0a105c76f658218ef55b5fa62d2c42828a9e7ab619c2b0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-06.webp",
+            "sha256": "e9019523724d73d3c490679bcaf1ba014717ea7ce400baeaed1822849acfc3d3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-07.webp",
+            "sha256": "65bde7571dda0e96b727879d68cb2ba3b1664b0ef81dd023715dfeca17d225e7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-08.webp",
+            "sha256": "efa90df525bb34cf59ab20d1367126dbb0ed20640e77a4820486d2f6599027e7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-10-manga-v1/panel-09.webp",
+            "sha256": "623e9273a828e01b980681332f869e843ee3bd9f56d7321d1f077e168aabea4d",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "宿の朝食でジョーのビスケット袋が裂ける"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが石の壁を叩き宿主が説明する"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "窓辺の律が干しあんずを出す"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ジョーが古い地図の裏の絵を見せる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ジョーとレンが地図の靴底の絵をたどる"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "宿主と二人が明日の谷の地図を見る"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "通りのパン屋でレンが道を尋ねる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "物干しでレンがシャツを干し宿の娘が笑う"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "夕食で律とレンが鳥を撮った写真を比べる"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T23:09:27+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "全9場面一対一。ジョーの黄土色ニット帽・オリーブの上着、律のえんじ・眼鏡を固定。第5は律を除き、第8は宿の娘の直毛・低い結び髪を明確化、第9は律との写真比較に再制作。第8の透ける鳥は本文併読。",
+          "references": [
+            "tr-07-manga-v1",
+            "tr-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "朝の光、三人、ヨーグルトと茶"
+            },
+            {
+              "panel": 2,
+              "notes": "岩の窓と石壁、宿主、ジョー"
+            },
+            {
+              "panel": 3,
+              "notes": "二人の顔、果物、石造の部屋"
+            },
+            {
+              "panel": 4,
+              "notes": "二人、踊る人物の線画"
+            },
+            {
+              "panel": 5,
+              "notes": "律を除去、足跡と紙の質感"
+            },
+            {
+              "panel": 6,
+              "notes": "三人と古地図、屋外の日の光"
+            },
+            {
+              "panel": 7,
+              "notes": "石畳、店頭、昼の地形"
+            },
+            {
+              "panel": 8,
+              "notes": "直毛・低い結び髪・えんじ、透ける岩と水"
+            },
+            {
+              "panel": 9,
+              "notes": "律の眼鏡、二台の端末、夕暮れ"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-11": {
+      "scriptSha256": "b7565c4f03f868dd280582806e8cdc2cf872379cd311716cfa0afd9442c0cf38",
+      "manga": {
+        "version": "tr-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T23:09:28+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全9場面を一対一で照合。三人の谷歩きと宿の夕方を区別。ジョーの帽子・上着、レンと律の顔・衣装を固定。第2コマは岩に乗る姿を地上へ、第9コマは机上の写真と二組の指、椅子を動かすジョーに再制作。ガイドの髪の白さ、写真の手元と青い点の細部は本文併読。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-01.webp",
+            "sha256": "a6413c77f661afa9eb8277572bca3317d09b6da1585c9eaa38c92a44dfe75c2b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-02.webp",
+            "sha256": "1312fa77225f47c7d1df37a15c56893eab26e54d24261ea74b8e49bcc4a06dd5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-03.webp",
+            "sha256": "b3aaacb851980a8ba09e717690b0dd1ee18b23375050908a99be8bcd6ae640fc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-04.webp",
+            "sha256": "9f1d806be96a7af5d4399256674ef7bb3b82c9458e2c94682a78f1963a08d5b1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-05.webp",
+            "sha256": "40e0713692589ca3e540d62b09b365caa757f42e8e0f6e8c1ab80ba7a8b63f36",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-06.webp",
+            "sha256": "0e2b6307a88fa3a4e768cd2fadd7e62fa185e94617e0560851d696f236f081e2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-07.webp",
+            "sha256": "a1e51598c60b87b576667d64f6ae70c2214f70a774a6b0b1ac7b27bc6cdb2967",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-08.webp",
+            "sha256": "e639d43e5eab1eba74f4c08b65742fa7cda40680dba35b49791f32f444aea5d4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-11-manga-v1/panel-09.webp",
+            "sha256": "f5f4cc76735e4aaeaad5b2b5b6b93d8f126dd8714888cd90245c5cd0390ba395",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "案内人が谷の帽子のような岩を示す"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "三人が風雨に削られた斜面を見渡す"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "休憩でジョーが写真の白い形を見つける"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "谷の曲がり角で影と岩の形を比べる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンがジョーの手をそっと取る"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "宿に戻り律がケマルの通話を見せる"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "律がレンの写真を指して選ぶ"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "食堂でレンが端末の写真を思い返す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ジョーが椅子を動かし両親の指の踊りを見せる"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T23:09:28+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "全9場面を一対一で照合。三人の谷歩きと宿の夕方を区別。ジョーの帽子・上着、レンと律の顔・衣装を固定。第2コマは岩に乗る姿を地上へ、第9コマは机上の写真と二組の指、椅子を動かすジョーに再制作。ガイドの髪の白さ、写真の手元と青い点の細部は本文併読。",
+          "references": [
+            "tr-07-manga-v1",
+            "tr-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "岩の高さ、家族写真と三人"
+            },
+            {
+              "panel": 2,
+              "notes": "地上の立ち位置、白い尾根と帽子状の岩"
+            },
+            {
+              "panel": 3,
+              "notes": "ビスケット、古い写真、稜線"
+            },
+            {
+              "panel": 4,
+              "notes": "人物の足、三つの長い影、岩の層"
+            },
+            {
+              "panel": 5,
+              "notes": "自然な手の位置、二人の距離、足の動き"
+            },
+            {
+              "panel": 6,
+              "notes": "夕方の宿、端末の顔、律の眼鏡"
+            },
+            {
+              "panel": 7,
+              "notes": "手の指示と岩の写真、二人の姿"
+            },
+            {
+              "panel": 8,
+              "notes": "端末を持つレン、離れたジョー"
+            },
+            {
+              "panel": 9,
+              "notes": "椅子、二組の指、成人ジョーの写真、三人"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

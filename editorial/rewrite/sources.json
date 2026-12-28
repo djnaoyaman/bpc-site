@@ -532,7 +532,9 @@
     "kind": "context",
     "related": [
       "ar02",
-      "ar04"
+      "ar04",
+      "ar06",
+      "ar07"
     ]
   },
   "ar02": {
@@ -565,7 +567,9 @@
     "reported": "丘の階段や街路、坂を上る経路、街の絵に触れた本人の旅行記。",
     "adapted": "斜度屋、道順選び、地図づくりと競技は創作。現在の交通・運行情報には用いない。",
     "related": [
-      "cl04"
+      "cl04",
+      "cl08",
+      "cl09"
     ]
   },
   "cl03": {
@@ -573,7 +577,10 @@
     "url": "https://chile.travel/atractivos/cerro-alegre-y-concepcion/",
     "reported": "二つの丘の街並みや散策路。",
     "adapted": "登場人物、坂道の催しや道順の描き方は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "cl08"
+    ]
   },
   "nz01": {
     "title": "Thurids Kea Adventure, Stargazing in Tekapo（2019年）",
@@ -1595,7 +1602,9 @@
     "kind": "context",
     "related": [
       "ar02",
-      "ar04"
+      "ar04",
+      "ar07",
+      "ar08"
     ]
   },
   "cl06": {
@@ -1750,5 +1759,39 @@
     "url": "https://www.migrationology.com/one-day-in-salvador-brazil/",
     "reported": "訪問者本人の実食記。唐辛子、エビ、アカラジェと蒸したアバラの違い、エレベーター入口の眺めを記述。",
     "adapted": "レンとアンドレの会話、店、旅程、献立は創作。"
+  },
+  "ar06": {
+    "title": "Buenos Aires Turismo / Vuelta de Rocha",
+    "url": "https://turismo.buenosaires.gob.ar/es/otros-establecimientos/vuelta-de-rocha",
+    "reported": "甲板を模した広場の形。",
+    "adapted": "広場の写真とバン、登場人物の会話は創作。",
+    "kind": "context"
+  },
+  "ar07": {
+    "title": "Buenos Aires Ciudad / El filete porteño es patrimonio cultural inmaterial de la humanidad",
+    "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/el-filete-porteno-es-patrimonio-cultural-inmaterial-de-la-humanidad",
+    "reported": "市資料にある下図の転写技法。",
+    "adapted": "看板の頭文字と色、食堂の発注は創作。",
+    "kind": "context"
+  },
+  "ar08": {
+    "title": "Universitat de Barcelona / Recetario, p. 5",
+    "url": "https://www.ub.edu/procol/sites/default/files/entrada%20arxius/recetario.pdf#page=5",
+    "reported": "エンパナーダの具を折り目で区別する例。",
+    "adapted": "母親と食堂固有のひだの対応は創作。",
+    "kind": "context"
+  },
+  "cl08": {
+    "title": "Chile Travel / Arte urbano de Santiago y Valparaíso",
+    "url": "https://chile.travel/blog/empapate-del-arte-urbano-de-santiago-y-valparaiso-seis-paradas-imperdibles/",
+    "reported": "ベートーベン小路の鍵盤を描いた階段。",
+    "adapted": "階段での競技や会話、道を選ぶ場面は創作。",
+    "kind": "context"
+  },
+  "cl09": {
+    "title": "David Whitley / The unexpected story of street art of Valparaíso, Chile",
+    "url": "https://planetwhitley.com/the-unexpected-story-of-street-art-of-valparaiso-chile/",
+    "reported": "下から振り返ると白黒の鍵盤に見える階段を記した紀行。",
+    "adapted": "足で弾くピアノ、登場人物と競技は創作。"
   }
 }

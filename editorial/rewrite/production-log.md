@@ -1391,3 +1391,42 @@ FFmpeg libflite を使い、tr-01〜03、mx、pe、bo の39話879組、24 kHz・
 ### 回帰と次回
 - 全332 ID・日英対訳・原稿の重複/連続性・旧443話・3188台詞・2062フレーズ・対象外111話の保全を検査。ローカルChromiumの320・390・1280pxで全332話の見出し・前後ナビ・話者と日英全台詞・横幅の不一致0（第83話漫画追加前の確定脚本）。公開URLの直接閲覧は接続範囲の制約で未確認。実mainとPages dynamicの成功を次回冒頭で照合する。
 - 次回第255話からアルゼンチン以降の地域章を再改稿。第82話の05・07・08、第84話以降の全コマを再制作し、初期既刊の原寸再審査、全332話の本録音・発音・演技・同期検品、既存URLの公開画面確認を継続。完成公開0話につき専用予定は停止しない。
+
+
+## 第50制作実行　2026-12-28　旅の小さな記憶
+
+起点 main c705ed5166a4ee9d8f5cdba8d8f53c19b2dce698（tree 8baecdfb4ac66ba95b3a136648250b7ef3c7acab）。前回の組み込み Pages dynamic 52305595137 成功。既存の別実行による計測変更は保全し、本制作範囲のファイルのみ変更。
+
+第255〜290話の3章36話を並列通読改稿（GPT-6.3 Astra、章間独立照合）。36話463場面・1,068対訳、全巻3,454→3,581場面、7,248→7,612対訳。全332脚本、構成稿0。各12〜14場面、26〜32対訳、全場面2対訳以上。資料204→209、資料付き220話。主資料・題名・IDを維持し、5資料を追加。本人の体験記と公的資料・創作を区別。
+### アルゼンチン編・第255〜266話
+全12話162場面372対訳。各13〜14場面、29〜32対訳。全場面2対訳以上。題名・ID・主資料を維持。
+- 相部屋、自作の拍子、手紙とアンドレの住所を引き継ぐ。水曜に出会い、土曜に三日後の予約、日曜に特急発注を見送り月曜に本看板と営業時間の小札を別々に頼む。火曜に再開。水曜発のバスでチリ編へ、赤い試し紙と港の約束、パンくずとフォークの音を渡す。
+- 白抜きはv2の揃った肩、左胸の透明枠、右手の名刺、左腰の白布を保持。窓の糊、焦げ跡の椅子、遠回りに閉店の経緯を分けた。人物、食堂と取引、旅程、曲、図柄、ひだと具の対応は創作。
+- [ar01 ラ・ボカの歩行者専用道路](https://turismo.buenosaires.gob.ar/es/circuitos-buenos-aires-sur/la-boca-cultural)、[ar04 旧線路と波板](https://turismo.buenosaires.gob.ar/en/otros-establecimientos/caminito)、[甲板を模した広場](https://turismo.buenosaires.gob.ar/es/otros-establecimientos/vuelta-de-rocha)。車の通る食堂は別の道。
+- [ar03 SandeepaChetan旅行記](https://sandeepachetan.com/buenos-aires-neighbourhoods/)でカフェの家具の色、食事前にも店内に招かれた体験、絵と音楽。窓をのぞく人の着想。
+- [ar05 荷車の頭文字](https://turismo.buenosaires.gob.ar/es/article/el-fileteado-un-genuino-arte-porte%C3%B1o)、[市の転写技法](https://buenosaires.gob.ar/gcaba_historico/noticias/el-filete-porteno-es-patrimonio-cultural-inmaterial-de-la-humanidad)、[レプルゲで具を区別する例](https://www.ub.edu/procol/sites/default/files/entrada%20arxius/recetario.pdf#page=5)を本文確認。[ar02 UNESCO](https://ich.unesco.org/en/RL/filete-porteo-in-buenos-aires-a-traditional-painting-technique-01069)と[写真解説](https://ich.unesco.org/es/10b-lista-representativa-00779?call=slideshow&id=01069&include=slideshow_inc.php&mode=scroll&width=620)の直接閲覧は認証画面。公式検索抜粋で長い穂と小指の支えを確認。
+### チリ編・第267〜278話
+
+全12話154場面350対訳。各12〜14場面、26〜32対訳。全場面2対訳以上。ID、題名、主資料欄を維持。
+- 第266話の口元とピラールへの約束から始め、港で送り先の違う写真を二枚撮る。金曜のパン屋への競争、親友が角で待ってもらった思い出、追いつく前に歩きだす斜度屋、足音が一人分になって三歩戻るレンをつないだ。第279話の九本のフォークと笑い声、第282話の疑問符に接続。東京での再会は未定。
+- 斜度屋v2の左肩甲骨から膝裏へ落ちる炭色の厚い布、柿色の右肘、左腰から左手に出す三角定規一つを維持。初めに地図を隠した布を第275話で自分で押さえ、相方のいる通りを示す。第277話の着席と返却までを脚本に反映。絵の確定判定は行っていない。
+- [cl01 UNESCO](https://whc.unesco.org/en/list/959/) で丘に沿う街路と平地の幾何学的な区画、[cl03 Chile Travel](https://chile.travel/atractivos/cerro-alegre-y-concepcion/) で下町の呼称 Plan とパセオ・ヘルバソニからの湾の眺めを確認。[cl04 昇降機](https://chile.travel/en/attractions/elevator-route/) と [cl05 沿革](https://chile.travel/en/blog/magic-elevators-of-valparaiso-heritage-treasures-2/) は丘と下町を結ぶ仕組みの参考。[cl06 チリ国立文化財評議会の教材 p.9](https://www.monumentos.gob.cl/sites/default/files/2024-12/Apuntes%20y%20Actividades%20Patrimonio%20Mundial.pdf#page=9) は検索結果経由でPDF本文の広場、小路、階段、昇降機の駅を確認。
+- [cl02 Wanderfullivin の旅行記](https://www.wanderfullivin.com/2019/08/17/chile-part-1/) は直接開けず、検索抜粋で本人が丘へ上るときに気に入った鍵盤の階段を確認。[Chile Travel の街路美術紹介 第5項](https://chile.travel/blog/empapate-del-arte-urbano-de-santiago-y-valparaiso-seis-paradas-imperdibles/) の本文でベートーベン小路、[David Whitley の紀行](https://planetwhitley.com/the-unexpected-story-of-street-art-of-valparaiso-chile/) で下から振り返って見える白黒の鍵盤を照合。第268・278話の道探しと足で弾くピアノに生かした。
+- [cl07 チリ教育省掲載の教材 Marraqueta](https://aprendoenlinea.mineduc.gob.cl/node/1408) 第1・3段落。第V州の呼び名パン・バティード、四つに分かれる形、サッカーで勝った翌朝はパンがよりパリッとするという言い回しを第267・276・278話へ。競技、道順と所要時間、魚の壁の絵、店と出入口、家族や参加者の逸話、試合と録音、会話は創作。現地の交通の運行状況や旅程の案内には使わない。
+### ニュージーランド編・第279〜290話
+全12話147場面346対訳。各12〜13場面、27〜31対訳。全場面2対訳以上。題名・主資料ID・主資料のない話の区分を維持。
+- 行きのバスでは撮影のために顔を引っ込める。帰りはエヴァが見える窓際を譲らない。リナから届いた笑いで二段ベッドが揺れ、同じ部屋の客と食費を分けて延泊する。ノアが桟橋で送れなかったひと言を第2話につないだ。帰国は仮の予定。リナとは塩の瓶のそばに画面を置いて昼食を取る約束。次の町からエヴァへ送る空と、星図の余白は第291・298話へ。
+- 予報師の青灰の後ろ裾、着用者の右だけの淡黄、襟の透明な円盤と留め具を維持。レンの鉛筆を押した力を修理で思い出す。保証と払い戻しの事情を観客には話さない。最初に雲間から見た十字を同定せず、予行で初めて二つのポインターと照合。本番には雲が残る。会場、人物、天気、写真、宿代・商品価格と旅程、観察日時・会話・実演は創作。実在の店や保護区の催しではない。
+- [nz01 Thurids Kea Adventure, Stargazing in Tekapo](https://vakantio.de/en/blog/thurids_keadventure/stargazing-in-tekapo)　英語版・[ドイツ語版](https://vakantio.de/thurids_keadventure/stargazing-in-tekapo)とも今回の本文取得は不可。検索抜粋で湖、マウント・ジョン、晴れ間に少数の星を見て屋内向けの代替案を提案された体験を確認。全文を再読した資料の数には入れない。
+- [nz04 Sho Adventure テカポ湖](https://note.com/cyu2kun/n/nc03e472868b0)　本文で車窓に向けるカメラ、自炊、同室者の星空写真、帽子を押さえた強風、寒さで数分で戻った夜を確認。写真を撮る同室者と三脚、エヴァの帽子の行方は創作。
+- [nz05 Tourism New Zealand](https://www.newzealand.com/nz/feature/new-zealands-10-blue-wonders/)　湖水中に漂う氷河由来の細かな岩粉と湖の色。
+- [nz02 DarkSky International](https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/)　南島テカポ湖とアオラキ・マッケンジー保護区、マウント・ジョン天文台と屋外照明の管理。通路や窓の配置は架空。
+- [nz03 Te Ara, Southern Cross](https://teara.govt.nz/en/southern-cross/print)　タイヌイに伝わる空のカヌーの錨 Te Punga と、ワイララパに伝わる天の川の穴を区別。暗い五つ目の星が常に見えるとは限らない。
+- [nz06 Te Ara, Southern stars](https://teara.govt.nz/en/night-sky/page-3)　ケンタウルス座のアルファ星とベータ星、南十字に近いのはベータ星。特定の日の空の向きは指定していない。
+
+### 校閲・録音・美術
+- 章境界の水曜出発・木曜到着・土曜の競技・日曜の笑い声を照合し、衣装左右と既存の回帰条件を確認。原稿36話は全場面に2組以上の対訳。仮読みを39話（新稿36話と第84〜86話）、英語1,138台詞、24kHz、3,393.997秒でFFmpeg libfliteにより生成。音量とサンプル境界の要再確認0。聴取、発音、演技・実音同期は未検品。本録音0・完成公開0を維持。
+- フェルメール編のマルジュ設定画と第1話第1・2コマを実画像で確認。第82・84・85話の28コマを追加し、合格漫画82→85話、688→716コマ。新規衣装確定数0。第82話は以前残った4・5・7・8コマを再制作、第84話は5・8・9、第85話は2・9を修正。28採用コマは本実行で照合し、別モデルによる全原寸検品は次回実施。元ショーは未特定、KPP再閲覧は未実施。候補・旧稿は保全。 
+- 実行環境一時停止と保存容量の逼迫により中断したが復旧。原稿3章はリポジトリの未参照blobに退避して原稿・記録の同一性を確認。別ブランチ・サイトを作らず、既存公開素材に書き込まない。外部有料生成なし。
+- 次回は第291話以降を再改稿し、第86話から漫画を続ける。第82・84・85話の別モデル独立原寸照合、初期13話の原寸再審査、29人の衣装と前後左右、全332話の本録音・発音・演技・同期および本番実画面の確認を残す。完成公開0のため専用予定は継続。
+- 最終回帰検査は全332 ID、日英対訳・重複・リンク・再生成ハッシュ一致、既存443話のうち対象外111話・旧3,188台詞・2,062フレーズの保全を確認。ローカルChromiumの320・390・1280pxで各332話の見出し・前後リンク・全台詞・横幅差異0。第82・84・85話の28コマを390・1280pxで実際にデコードし、拡大・前後ナビと表示を確認。第82話390pxのスクリーンショットを目視。既存ロゴはローカル配信で未取得。改稿版のnoindex,followを維持。Pagesの実行結果は公開後に別途照合する。公開URLの直接アクセスは今回の接続範囲では未確認。

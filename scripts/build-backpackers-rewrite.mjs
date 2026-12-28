@@ -47,19 +47,23 @@ if(readme.match(progressLine)?.length!==1)throw Error('Expected one rewrite READ
 const ART_DIRECTION='noir-r16';
 const ART_AXES=['linework','palette','anatomy','identity','composition','continuity'];
 const rows=new Map();
+const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
+const targetById=new Map(targets.map(e=>[e.id,e]));
 for(const [id,s] of Object.entries(sourceNotes)){if(!s.title||!/^https:\/\//.test(s.url)||!s.reported||!s.adapted||(s.kind&&s.kind!=='context'))throw Error('Invalid source '+id);if(s.related&&(!Array.isArray(s.related)||s.related.some(k=>k===id||!sourceNotes[k])))throw Error('Invalid related source '+id);}
 function add(row){if(rows.has(row.id))throw Error('Duplicate '+row.id); if(!row.title.trim())throw Error('No title '+row.id);rows.set(row.id,row);}
 for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.txt')).sort()){
  let row, scene;
- for(const l of fs.readFileSync(path.join(dir,f),'utf8').split(/\r?\n/)){
+ const chapters=f.replace(/^\d+(?:-\d+)?-/,'').slice(0,-4).split('-');
+ for(const [index,l] of fs.readFileSync(path.join(dir,f),'utf8').split(/\r?\n/).entries()){
   if(!l.trim())continue;
   if(l.startsWith('@')){
    const [id,title,source]=l.slice(1).split('|');
    if(l.split('|').length>3||!id||!title||id.trim()!==id||title.trim()!==title)throw Error(f+': malformed heading '+l);
+   if(!chapters.includes(targetById.get(id)?.countryId))throw Error(f+': episode belongs to another chapter '+id);
    row={id,title,status:'script',source:source||null,scenes:[]};add(row);scene=null;
   }else if(l.startsWith('>')){
    const fields=l.slice(1).split('|');
-   if(fields.length!==3||!scene||fields.some(x=>!x.trim()||x.trim()!==x)||!/[A-Za-z]/.test(fields[1])||/[ぁ-んァ-ヶ一-龯]/.test(fields[1])||!/[ぁ-んァ-ヶ一-龯]/.test(fields[2]))throw Error(f+': malformed dialogue '+l);
+   if(fields.length!==3||!scene||fields.some(x=>!x.trim()||x.trim()!==x)||!/[A-Za-z]/.test(fields[1])||/[ぁ-んァ-ヶ一-龯]/.test(fields[1])||!/[ぁ-んァ-ヶ一-龯]/.test(fields[2]))throw Error(f+':'+(index+1)+' malformed dialogue '+(row?.id||''));
    scene.lines.push({speaker:fields[0],en:fields[1],ja:fields[2]});
   }else{
    if(!row)throw Error('No episode '+f);
@@ -73,8 +77,13 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
  if(rest.length||![id,title,opening,middle,ending].every(Boolean))throw Error('Bad plot '+l);
  add({id,title,status:'outline',source:null,scenes:[opening,middle,ending].map(text=>({text,lines:[]}))});
 }
-const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
+const comparisonKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
+// Singapore's existing v2 editions mapped six and four scenes, respectively.
+const r36MinimumScenes=new Map([['sg-11',8],['sg-12',8],['in-08',8],['in-09',8]]);
+for(let i=10;i<=14;i++)r36MinimumScenes.set('in-'+i,8);
+for(const e of targets.filter(e=>e.countryId==='vn'))r36MinimumScenes.set(e.id,8);
+const dialogueOwners={en:new Map(),ja:new Map()};
 const sceneOwners=new Map();
 for(const e of targets){
  const row=rows.get(e.id);
@@ -87,13 +96,48 @@ for(const e of targets){
   }
  }
  for(const {text} of row.scenes){
-  if(sceneOwners.has(text))throw Error('Duplicate scene narration '+sceneOwners.get(text)+' / '+e.id);
-  sceneOwners.set(text,e.id);
+  if(text.length<10)throw Error('Short scene '+e.id);
+  const key=comparisonKey(text);
+  if(sceneOwners.has(key))throw Error('Duplicate scene narration '+sceneOwners.get(key)+' / '+e.id);
+  sceneOwners.set(key,e.id);
  }
+ for(const [sceneIndex,scene] of row.scenes.entries())for(const [lineIndex,line] of scene.lines.entries()){
+  const location=e.id+' scene '+(sceneIndex+1)+' line '+(lineIndex+1);
+  for(const language of ['en','ja']){
+   const key=comparisonKey(line[language]);
+   const owner=dialogueOwners[language].get(key);
+   if(owner&&(r36MinimumScenes.has(e.id)||r36MinimumScenes.has(owner.id))){
+    throw Error('R36 repeated '+language+' dialogue '+owner.location+' / '+location);
+   }
+   if(!owner)dialogueOwners[language].set(key,{id:e.id,location});
+  }
+ }
+}
+const scriptDigest=row=>createHash('sha256').update(JSON.stringify({id:row.id,title:row.title,scenes:row.scenes})).digest('hex');
+for(const [id,minimumScenes] of r36MinimumScenes){
+ const row=rows.get(id);
+ const lines=row.scenes.flatMap(scene=>scene.lines);
+ const narration=row.scenes.reduce((n,scene)=>n+scene.text.length,0);
+ if(row.status!=='script'||row.scenes.length<minimumScenes||lines.length<15||narration<700){
+  throw Error('R36 coverage '+id+' ('+row.scenes.length+' scenes, '+lines.length+' pairs, '+narration+' narration characters)');
+ }
+ if(row.scenes.filter(scene=>scene.lines.length>0).length<Math.ceil(row.scenes.length/2))throw Error('R36 dialogue missing from scenes '+id);
+ if(new Set(lines.map(line=>line.speaker.replace(/[（(][^）)]*[）)]$/u,''))).size<2)throw Error('R36 missing distinct speakers '+id);
+ for(const [sceneIndex,scene] of row.scenes.entries())for(const [lineIndex,line] of scene.lines.entries()){
+  const location=id+' scene '+(sceneIndex+1)+' line '+(lineIndex+1);
+  if(!/^[\p{L}\p{N}・.（）()\- ]+$/u.test(line.speaker))throw Error('R36 invalid speaker '+location);
+  if(line.ja.length>45&&line.ja.length>line.en.length*1.3)throw Error('R36 probable narrative inside dialogue '+location);
+ }
+}
+if(process.argv[2]==='--check-manuscript'){
+ console.log(JSON.stringify(targets.map(({id})=>{
+  const row=rows.get(id);
+  return {id,status:row.status,source:row.source,scriptSha256:scriptDigest(row)};
+ })));
+ process.exit(0);
 }
 const reviewedDescriptions=new Map();
 const reviewedNotes=new Map();
-const reviewKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
@@ -101,8 +145,7 @@ const clean=targets.map(e=>{
   const deepened=new Set(['th','kh','mx','in','vn','np','tr','ma','eg','pe','bo','we','ee','us','sn','ke','zf','za','mg','br','ar','cl','nz','au','tw','uz','neva','oman','fr','es']).has(e.countryId);
   if(row.scenes.length<(deepened?5:4)||row.scenes.reduce((n,s)=>n+s.lines.length,0)<(deepened?8:6))throw Error('Script insufficient '+e.id);
  }
- if(row.scenes.some(s=>s.text.length<10))throw Error('Short scene '+e.id);
- const scriptSha256=createHash('sha256').update(JSON.stringify({id:row.id,title:row.title,scenes:row.scenes})).digest('hex');
+ const scriptSha256=scriptDigest(row);
  // Art evidence is tied to a script digest, with real versioned file checks.
  const validateAsset=(a,pattern)=>{
   if(!a||typeof a.path!=='string'||!pattern.test(a.path)||!/^[a-f0-9]{64}$/.test(a.sha256||''))throw Error('Invalid asset path/hash '+e.id);
@@ -165,8 +208,8 @@ const clean=targets.map(e=>{
      for(const {panel,alt} of a.scenes.flat()){
       const label=e.id+' #'+panel;
       for(const [items,key,kind] of [
-       [reviewedDescriptions,reviewKey(alt),'accessible panel description'],
-       [reviewedNotes,reviewKey(qa.panelNotes[panel-1].notes),'panel review note']
+       [reviewedDescriptions,comparisonKey(alt),'accessible panel description'],
+       [reviewedNotes,comparisonKey(qa.panelNotes[panel-1].notes),'panel review note']
       ]){
        if(!key)throw Error('Empty '+kind+' '+label);
        const prior=items.get(key);

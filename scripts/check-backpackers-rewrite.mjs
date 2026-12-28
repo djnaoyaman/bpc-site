@@ -98,7 +98,11 @@ for(const [id,name,details] of [
 const hashFile=a=>assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+a.path,import.meta.url))).digest('hex'),a.sha256,a.path);
 const proofRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/media-proofs.json',import.meta.url),'utf8'));
 const releaseRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/release-manifest.json',import.meta.url),'utf8'));
-execFileSync(process.execPath,[fileURLToPath(new URL('./build-backpackers-rewrite.mjs',import.meta.url)),'--check-panel-manifest']);
+const manuscript=JSON.parse(execFileSync(process.execPath,[
+ fileURLToPath(new URL('./build-backpackers-rewrite.mjs',import.meta.url)),'--check-manuscript'
+],{encoding:'utf8'}));
+assert.deepEqual(manuscript,data.episodes.map(({id,status,source,scriptSha256})=>({id,status,source,scriptSha256})),
+ 'Generated reader scripts match the editorial manuscripts');
 for(const [id,proof] of Object.entries(proofRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.ok(ep&&proof.verified===false,id);
@@ -439,4 +443,38 @@ for(const [id,words] of [
  ['ar-09',['透明枠','端材']],['ar-12',['ナプキン','ピラール']],
  ['cl-12',['試し紙','主催者に返した','カミラ']],['nz-10',['払い戻し','星図円盤']],['nz-12',['豆腐屋','手帳','ブロークンヒル']]
 ])assert.ok(words.every(w=>get(id).includes(w)),'R34 continuity '+id);
+
+// Keep the edited episodes and the Vietnam chapter bound to the continuity ledger.
+const r36=scripts.filter(e=>e.countryId==='vn'||['sg-11','sg-12','in-08','in-09','in-10','in-11','in-12','in-13','in-14'].includes(e.id));
+assert.deepEqual(r36.map(e=>e.id),[
+ 'sg-11','sg-12','in-08','in-09','in-10','in-11','in-12','in-13','in-14',...Array.from({length:12},(_,i)=>'vn-'+String(i+1).padStart(2,'0'))
+],'R36 episode coverage');
+for(const e of r36)assert.ok(continuity.includes('|'+e.id+'|'),'Missing R36 continuity note '+e.id);
+for(const [id,speakers,words] of [
+ ['sg-11',['ファリド','夜渡り'],['サム','ニザム','事務所']],
+ ['sg-12',['リナ','マヤ'],['夕食','旅先だから','東京','絵葉書']],
+ ['in-08',['ナイナ','マルワーン'],['椅子','拍','バッタンバン']],
+ ['in-09',['ラヴィ','夜渡り'],['左腰','右胸','赤いケース','楽器','中庭']],
+ ['in-10',['ラヴィ','レン','ナイナ'],['青いテープ','四時','電池']],
+ ['in-11',['スイッチ','マルワーン','歌い手'],['カルタール','赤いケース','返金']],
+ ['in-12',['ナイナ','レン'],['眼鏡','口笛','ミーラ']],
+ ['in-13',['サヴィタ','レン'],['弁当箱','親指','リナ']],
+ ['in-14',['サヴィタ','レン'],['菩提樹','ハー','ミシン']],
+ ['vn-08',['リン','バオ'],['細い縦縞','角張った眼鏡']],
+ ['vn-10',['リン','トゥイ'],['切り欠']]
+]){
+ const ep=r36.find(e=>e.id===id);
+ const voices=new Set(ep.scenes.flatMap(s=>s.lines.map(l=>l.speaker)));
+ assert.ok(speakers.every(speaker=>voices.has(speaker)),'R36 missing speaker '+id);
+ assert.ok(words.every(word=>get(id).includes(word)),'R36 scene continuity '+id);
+}
+for(const [id,narration,speaker,en,ja] of [
+ ['sg-11','事務所のサム','配達員',"It's Nizam",'ニザムだよ'],
+ ['sg-12','リナが携帯','リナ','Check your phone','携帯、見て']
+]){
+ const ep=r36.find(e=>e.id===id);
+ assert.ok(ep.scenes.some(s=>s.text.includes(narration)&&s.lines.some(line=>
+  line.speaker===speaker&&line.en.includes(en)&&line.ja.includes(ja)
+ )),'R36 dialogue attribution and scene '+id+' '+speaker);
+}
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

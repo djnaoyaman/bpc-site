@@ -12,6 +12,7 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
+ 'サヴィタ':'slt','係の人':'awb','ラヴィ':'kal16','演奏家':'slt','運転手':'awb','バオ':'kal16','ハー':'slt','クアン':'awb','トゥイ':'slt','ズエン':'slt','係の男':'awb','係員':'kal16','宿主':'awb','子ども':'slt','歌い手':'awb','男':'awb','旅行者':'kal16','青年':'kal16',
  'ナディア':'slt','アミーナ':'slt','ヴォラ':'slt','トヴォ':'awb','アンドレ':'awb','デーヴィ':'slt',
  '客':'awb','店主':'kal16','拍取り':'kal16','秒針師':'kal16','宛名師':'kal16',
  'マルワーン':'awb','スイッチ':'slt','店員':'kal16','ミーラ':'slt','住人':'awb','参加者':'kal16','店の仲間':'rms','相方':'awb','宿の人':'awb','宿の客':'kal16','旅人':'awb','ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',

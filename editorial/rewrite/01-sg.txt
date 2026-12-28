@@ -245,32 +245,59 @@
 >レン|Sam, where do we meet if we get separated?|サム、はぐれたらどこで落ち合うんだっけ？
 >サム|Back at the office. I'll wait there till everyone's out.|事務所に戻ってくれ。全員出てくるまで、そこで待つよ。
 @sg-11|夜渡り、港の灯を守る
-配送所で職員を交え話をすることになった。スプールは朝のカフェの時と同じ葡萄色のコートを着て、琥珀色の駒を手のひらに収めた。自分が全部取り仕切る方が配送は早く進むと主張する。ファリドは仲間の報酬を自分の名前と一緒に残すよう求めた。
->スプール|One name is all we need to keep things moving.|仕事を進めるのに名前は一つあれば十分でしょう。
->ファリド|We're the ones doing the work. Our names need to be there.|仕事をしてるのは僕たちです。僕たちの名前を残してください。
-突然、場内の照明が一部消え、騒ぎになる。スプールの仲間がケースを持って職員から離れ、積み荷の陰に配達員がいるとファリドが気づいた。夜渡りの姿になっていたレンはケースを追うか、助けを求める声に応じるか一瞬迷う。
->ファリド|Leave the case! My friend is still inside.|ケースはいい！仲間がまだ中にいる！
->夜渡り|We'll get him out. Stay with me.|助け出す。一緒に来い。
-夜渡りは職員と安全を確かめ、配達員の仲間を外へ導いた。サムとファリドが人数を確認し、リナは必要な連絡を取り、戻ってこない人がいないか知らせる。スプールたちの行為への対応は職員と関係機関に任せた。
->リナ|Is everyone accounted for?|全員、無事にそろった？
->ファリド|Everyone's here. We made it.|みんないる。やったんだ。
-それぞれの記録はファリドたち自身が保管し、関係者の確認に委ねる。支払いの問題はその夜にすべて解決したわけではない。それでも名前を消されないよう、皆で話を続けることになった。
->ファリド|Will you be staying until it's all sorted out?|全部解決するまでここにいる？
->レン|I'll stay in touch, but you and the others can speak for yourselves.|連絡は取るよ。でも自分たちのことを話すのは、君たち自身だ。
-朝になってファリドは仲間に礼を言い、朝食を食べようと誘う。レンの袖口は泥だらけだ。
->レン|You buy the first coffee. I'll buy the second.|一杯目は君がおごってよ。二杯目は僕が持つ。
->ファリド|Deal. But you need a shower first.|決まり。でも先にシャワーだな。
-レンとリナは顔を見合わせて笑う。今夜の夕食は、もう誰の事件にも奪わせない。
+港の積み込み場で、職員が三人分の名前を書くあいだ、スプールは琥珀色の駒をつまんで待った。天井の灯が一つ、駒の切り欠きにすっぽり収まる。ファリドの隣でレンが顎を引くと、灯はまた、ちょっと傾いで現れた。
+>スプール|Do you know how many orders I could've filled in that time?|今の間に、私なら何件さばけたと思います？
+>ファリド|You've got all night. I'm still waiting for my first one.|今夜はたっぷり時間がありますよ。僕にはまだ一件も来てませんから。
+一同が立つと、葡萄色のコートの右肩で、青い欠け輪がひときわ高く立った。スプールが積み込み場を見渡す。話しながらも、出ていく車が一台あるごとに、彼の指が一本ずつ折れていく。
+>スプール|I pay you in one lump sum. How you split it is up to you.|私があなたにまとめて払う。あとは好きに分ければいい。
+>ファリド|And when you don't pay me, who do you think they come looking for?|じゃあ、あなたが払ってくれなかったら、みんな誰のところへ取りに来ます？
+奥の列から灯が消えた。荷の向こうで短く笛が鳴る。銀色のケースを提げた灰色の背中が遠ざかる。追えば、次の角でつかまえられる。黒い手袋をはめた夜渡りの目の前で、ファリドが暗がりを指した。もう一度、笛。今度はすぐ足もとだ。
+>ファリド|There's a guy down behind those boxes!|あの箱の陰に人が倒れてる！
+>夜渡り|Can you get the guard over here? I'll keep talking to him.|警備の人を呼んでくれるか。俺が声をかけ続ける。
+職員が車を止めて通路を空けた。黄色い仕事着の男が夜渡りの腕につかまる。片足をかばいながら、靴を一歩ずつ滑らせた。出口のファリドが片手を広げる。男は息の切れ目に、妙なことを頼んだ。
+>作業員|Could you slow down a bit? I'm trying to count.|もう少しゆっくり頼むよ。数えてるんだ。
+>夜渡り|How many more steps do you reckon?|あと何歩で着きそうだい？
+>作業員|I'm counting the people who came in with me.|一緒に入った連中を数えてるんだよ。
+手袋を脱いで卓に置いた。職員が一人ずつ名を読み上げる。リナの電話の向こうで、事務所のサムが、そっちにいない二人ならここにいる、と言った。緑と赤のシャツだ。レンは電話を代わってもらった。
+>レン|Could you put the guy in the red shirt on? I never caught his name.|赤いシャツの人に代わってくれる？　名前、聞きそびれたんだ。
+>配達員|It's Nizam. Who's this?|ニザムだよ。そっちは誰？
+>レン|Ren. Thanks for the coffee, Nizam. Both cups.|レンだよ。ニザム、コーヒー、ごちそうさま。二杯とも。
+全員の居場所が分かった。けが人を送り出し、奥で見たケースのことを職員に話してから、レンも事務所へ戻った。ファリドが用紙を一枚持ち上げる。最初の行にニザム。品物の欄に、誕生日のろうそく、十二本。
+>レン|You even know how many candles there were?|ろうそくの数まで分かるの？
+>ファリド|He had to go up twice. The kid was turning thirteen.|あいつ、二度も階段を上がったんだ。その子、十三になるんだって。
+>ファリド|He bought the extra one himself. Put that down too, he says.|足りない一本は自腹だってさ。それも書いとけって。
+三人が一便ずつ書き出して、それぞれ控えを受け取るころには、港の灯が白んでいた。支払いの返事は後日。店の前を素通りしかけた二人に、ファリドが大げさに腕を広げた。さっき出口で見た仕草だ。今度は、焼きたてのパンの匂いがする。
+>ファリド|First round of coffee's on me. Who's in?|コーヒー、一杯目は僕が出すぞ。飲む人は？
+>レン|I'll get the next round. Think they do refills by the bucket?|おかわりは僕が持つよ。バケツで頼めるかな。
+店先の丸い卓で、リナが両手に顎をのせた。レンもまねをした。袖口で乾いた泥がぱらぱら落ちた。夕飯までに洗って乾かすのに何時間あるか、指を折っていると、二人が同時に吹き出した。
+>リナ|What time should I come and wake you up for our date?|デートの前に、何時に起こしに行けばいい？
+>レン|Give me an hour to get ready. I've got a whole sleeve to wash.|支度に一時間ちょうだい。袖を片っぽ、丸洗いするから。
 @sg-12|あの席に、また座りたい|sg07
-最後の朝。旅の予算を考え直し、次の国へは日程に合う別の便を取った。空港でマヤの前に立つと、初日には手間取った朝食をすっかり慣れた言葉で注文できた。見送りに来てくれたファリドと、出発ロビーまで付き合ってくれたリナも一緒だ。マヤは日本の冬について訊き、レンは自分の町の写真を見せる。
->マヤ|What should I do if I ever visit Japan?|いつか日本に行ったら、何をしたらいいかな？
->レン|Come to my place. I'll show you around.|僕のところに来て。案内しますよ。
-昨晩、リナと二人で遅くまで食べた。次の国では別行動になる。空港へ向かう前、彼女は一緒に撮った写真を送ってくれる。
->レン|I wish I could stay a little longer.|もう少しここにいられたらな。
->リナ|Me too. But I have somewhere I need to go.|私も。でも、私にも行かなきゃいけない場所がある。
->レン|Can we keep in touch?|連絡、取り合ってもいい？
->リナ|We'd better. I still owe you dinner.|もちろん。まだ夕食のお返しがあるんだから。
-ファリドはレンに言った。支払いのことは仲間と相談しているし、次にシンガポールへ来たらあの店にも行こう。レンはお互い時間のある日に連絡すると約束する。
->ファリド|Don't disappear on us, will you?|このまま音信不通にならないでよ。
->レン|I won't. You've got a friend in Tokyo now, too.|ならないよ。君には東京にも友達ができたんだから。
-レンは修理したザックを背負い、出発口の近くで二人にもう一度手を振った。搭乗を待つ席に一人で座って、リナのことを好きになったのは旅先だからだろうか、と考えた。答えは分からない。ただ次の町にも、こんな朝がある気がした。ノックから届いたバンコクの絵葉書を開く。自分から迎えた新しい人たちを、次はいつか自分の街で迎えたい。
+チャンギ空港で、マヤがメニューを閉じるより先に言えた。初めてここに来た朝から、ひそかに練習していたのだ。カヤトーストと半熟卵。コピは甘さ控えめ。ザックを椅子に預けて、今朝はもう一つ、頼んでみた。
+>レン|The same as last time, Maya. Could we sit by the window again?|マヤ、この前と同じのを。席もまた窓際でいいですか？
+>マヤ|You had two different coffees last time. Which one did you like?|この前はコーヒーを二種類飲んだでしょ。どっちがよかった？
+>レン|The second one. And we'll need three chairs this time.|二杯目のほう。今日は椅子が三つ要るんです。
+ファリドがパンをひと切れ取った。日本で雪が降った朝の写真を見たいというマヤに、レンは東京の工房の前を見せた。シャッターの下に細く残った雪と、そこへ続く自分の足跡。画面をのぞいたリナが、工房の隣に何があるか訊いた。
+>マヤ|Is that as much snow as you get in Tokyo?|東京って、雪はそれくらいしか積もらないの？
+>レン|There was more. I took this after I'd cleared the pavement.|もっとあったんですよ。歩道の雪かきを済ませてから撮ったんです。
+>リナ|What's that little place next door? Is that a restaurant?|隣の小さいお店は何？　ごはん食べられるところ？
+昨夜、二人で夕食をとったときにも、その店の話が出た。東京で私がおごるんだから、あなたがいつも行くところを教えて。真っ先に浮かんだのは、昼休みに作業着のままで飛び込んで、黙っていても大盛りが出てくる隣の店だった。
+>レン|They'd know something was up if I came in with you.|君と行ったら、ただごとじゃないって思われるな。
+>リナ|Do you always eat there alone?|いつも一人で食べてるの？
+>レン|No, but they've never seen me in a clean shirt.|いや。きれいなシャツを着ていったことがないんだ。
+今朝、空港へ発つ前に、もう一度その夕飯の店の前を通った。リナが携帯をこちらへ向けた。カメラから移したあの一枚だ。二人とも目を閉じている。頬と頬のあいだを泳ぐ葉の影が、朝の光の中でやっと魚に見えた。
+>リナ|Check your phone. I sent you the one you asked for.|携帯、見て。欲しがってたの、送ったよ。
+>レン|Did you know I closed my eyes on purpose?|僕、わざと目を閉じたんだよ。気づいてた？
+リナの頭が肩に触れた瞬間、シャッターが下りるまでの何秒かを、少しでも長くしたかった。そこまで話すと、彼女は携帯を鞄にしまった。歩道の端から車道をのぞいて、またレンの前に戻ってきた。
+>リナ|I was going to say I blinked.|私は、まばたきしたって言うつもりだった。
+>レン|So why didn’t you tell me that?|じゃあ、どうしてそう言わなかったの？
+>リナ|I thought you might ask me to take it again.|撮り直そうって言われたら困るから。
+空港のカフェでファリドと握手したとき、カップの底にはまだひと口ぶん残っていた。三人の配達料はまだ振り込まれていない。次の話し合いにはニザムが仲間を集めるそうだ。ファリドの手を離し、最後のひと口を飲むために、レンはまた腰を下ろした。
+>ファリド|Next time you come over, let's go back to that café with the boats.|今度来たら、また舟の絵の店に行こうよ。
+>レン|Will you send me the name? I only know how to get there from the hostel.|店の名前、送ってくれる？　宿からの行き方しか分からないんだ。
+予算を組み直して取ったバンコク行きの便。出発口へ向かい、肩紐を引き上げて振り返る。ファリドの隣でリナが手帳を抱えている。旅先だから、リナを好きになったんだろうか。自分の町で彼女と歩いてみたくて、たまらなくなった。
+>レン|Lina, can I call you when I get there?|リナ、着いたら電話してもいい？
+>リナ|I'll be out on a job. Leave me a message so I can hear your voice.|取材に出てるから、留守電に入れてね。声が聞きたいから。
+搭乗を待つ椅子に一人で座り、ノックから届いた絵葉書を取り出した。バンコクの川。遠くに尖塔がひとつ。裏には船着き場の名前と、その下に小さな字でひと言。レンは声に出して読んだ。隣の椅子からザックをどけたのは、誰かが来たような気がしたからだ。
+>ノック|Save me a seat if you get there first.|先に着いたら、僕の席も取っといて。
+>レン|I'd better find out which side of the river you're on.|まず、君が川のどっち側にいるか、確かめなきゃな。

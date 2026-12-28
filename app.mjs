@@ -577,7 +577,7 @@ function renderRoute({focus = false} = {}) {
   if (location.hash.startsWith('#/')) {
     const plainArc = currentRoute === 'explore' && knownArc(exploreState.countryId) && [...params.keys()].every(key => key === 'country' || (key === 'status' && params.get(key) === 'published'));
     const exact = currentRoute === 'read' && knownEpisode(currentEpisode) && !params.size ? routeFor(currentEpisode) : plainArc ? arcPath(exploreState.countryId) : '';
-    if (exact) history.replaceState(null, '', exact);
+    if (exact) replaceRoadUrl(null, '', exact);
   }
   normalizeOldLinks(document);
   refreshShareTarget();
@@ -755,7 +755,7 @@ function syncExploreUrl() {
   const suffix = params.toString();
   const id = exploreState.countryId;
   const plainArc = knownArc(id) && [...params.keys()].every(key => key === 'country' || (key === 'status' && params.get(key) === 'published'));
-  history.replaceState(null, '', plainArc ? arcPath(id) : oldPath('#/explore' + (suffix ? '?' + suffix : '')));
+  replaceRoadUrl(null, '', plainArc ? arcPath(id) : oldPath('#/explore' + (suffix ? '?' + suffix : '')));
   refreshShareTarget();
   normalizeOldLinks(document);
 }
@@ -885,3 +885,9 @@ window.addEventListener('pagehide', () => {
 renderRoute();
 
 
+
+function replaceRoadUrl(...args) {
+  window.dispatchEvent(new Event('road:before-url'));
+  history.replaceState(...args);
+  window.dispatchEvent(new Event('road:after-url'));
+}

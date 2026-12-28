@@ -1,0 +1,24 @@
+name: Road Talk analytics QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node tests/mina-generated.mjs
+      - run: node tests/mina-tag.cjs
+      - run: python -m pip install playwright==1.62.0
+      - run: python -m playwright install --with-deps chromium webkit
+      - run: MINA_BROWSER=chromium python tests/mina-browser.py
+      - run: MINA_BROWSER=webkit python tests/mina-browser.py

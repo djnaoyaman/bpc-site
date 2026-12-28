@@ -2,9 +2,9 @@
 木曜の午後、南アフリカのケープタウンに着いて一時間。レンはまだテーブルマウンテンのてっぺんに見当をつけかねていた。灰色の岩の端だと思っていたところが、見る間に下へ垂れてくる。雲だ。風がシャツの背を膨らませ、くるぶしに何かちくりと当たった。白い封筒がズボンの裾に刺さっていた。
 >レン|Excuse me, did you drop this?|すみません、これ、落としませんでしたか？
 >ナディア|Oh, thank goodness. I thought it had gone down the drain.|ああ、よかった。側溝に落ちたかと思った。
-女の人が手にしているのは地図だった。両手をふさいでいるその地図も風に持っていかれそうで、初対面の二人はしばらく肩をくっつけて紙を畳んだ。ナディアと名乗るのに、彼女は一度、口から鉛筆を外した。
+女の人が手にしているのは地図だった。両手をふさいでいるその地図も風に持っていかれそうで、初対面の二人はしばらく肩をくっつけて紙を畳んだ。ナディアと名乗るのに、彼女は一度、口から鉛筆を外した。二人で畳んだ地図の端が、またレンの頬をはたいた。
 >レン|Shall I tuck the envelope in here?|封筒、ここに挟みましょうか？
->ナディア|The other way up, please. There's writing along the fold.|上下を逆にしてくれる？　折り目のところに字があるの。
+>ナディア|Turn it round, would you? I don't want to rub off the writing on the fold.|反対向きにしてくれる？　折り目の字がこすれて消えそうなの。
 日の当たる側にまわすと、封筒の裏に、横に寝かせたような小さい字が見えた。表の宛先は母が昔暮らした家で、裏はそこまでの道順だという。長いこと、二つ折りのまま裁縫箱の底に敷いてあった。
 >レン|Are you looking for the house?|その家を探してるんですか？
 >ナディア|I'm looking for where it stood. My brother and I can't agree on the corner.|家が建ってた場所をね。どの角だったかで兄と意見が割れてるの。
@@ -40,9 +40,9 @@
 金曜の朝、手帳の訂正の跡を見せて、しっかり笑われた。バイテンカント通りの第六地区博物館で、ナディアは真っ先に上を見た。幾つもの古い通りの名が重なっている。地図に目を落としたかと思うと、また顔を上げる。丸めた唇が、声を出さずに名前を読んでいた。
 >ナディア|My family used to talk about this street as if it were still there.|うちではこの通りのこと、今もあるみたいに話してたの。
 >レン|How did your mum say it?|お母さんはどう発音してたの？
-二度目は速かった。前後に買い物のおつかいを頼む言葉がついた。レンにも二度言わせ、母なら今ので通じたと笑った。展示の説明にあった一九六六年二月十一日という日付を境に、彼女の声が途切れた。
->レン|Was that the day your family had to leave?|ご家族が家を出させられたのは、その日？
->ナディア|No. Mum was still living there after that.|ううん。母はそのあともしばらくあそこで暮らしてた。
+ナディアはひとつひとつの音を区切ってみせた。二度目は速かった。前後に買い物のおつかいを頼む言葉がついた。レンにも二度言わせ、母なら今ので通じたと笑った。展示の説明にあった一九六六年二月十一日という日付を境に、彼女の声が途切れた。
+>レン|Is that when your family had to move out?|ご家族が立ち退かされたのも、その日？
+>ナディア|No, that came later. Mum was still going to the shops on this street.|ううん、それはもっとあと。母はまだこの通りで買い物をしてたよ。
 アパルトヘイト下のその日、政府は第六地区を白人専用の居住地区に指定した。やがて大勢の人が家を追われた。母が自分の家を出た日のことを話すときは、いつも朝から借りに行った荷造りの紐の話が長かったという。
 >ナディア|Would you give me a few minutes here on my own?|ここで少し一人にしてもらえる？
 >レン|Of course. I'll be just over there when you're ready.|もちろん。向こうにいるね。
@@ -87,9 +87,9 @@
 カートの片輪が歩道の継ぎ目に落ちた。鍋を抱えたままのアミーナが、脇に挟んだ小さな包みを顎で押さえる。レンは手を出しかけた。彼女の目が道の向こうにいる人を捕まえた。合図をすると、向こうが片手を上げた。
 >アミーナ|Would you take this across for me? The woman in the green coat.|これ、向こうへ届けてくれる？　緑のコートの人に。
 >レン|I can do that. What's her name?|いいですよ。何ていう方ですか？
-信号を待つうちに、緑のコートが二人になった。教わった名前を通りで大声で呼ぶのはひどく照れくさかった。呼んだとたん一人がぱっと歯を見せた。道を渡って手渡すと、女の人は包みからすぐに櫛を抜き出し、結んでいた髪をほどいた。
->レン|She asked me to tell you she's sorry it took so long.|お待たせして悪かったって伝えてくれと言われました。
->女性|Three weeks! Tell her I'm keeping the pot next time.|三週間よ！　今度はこっちが鍋を返さないからって言っといて。
+信号を待つうちに、緑のコートが二人になった。教わった名前を通りで大声で呼ぶのはひどく照れくさかった。呼んだとたん一人がぱっと歯を見せた。道を渡って手渡すと、女の人は包みからすぐに櫛を抜き出し、結んでいた髪をほどいた。櫛をひと通しして、ようやくこちらを見た。
+>レン|She says she's sorry she kept your comb so long.|櫛をこんなに長く借りててごめん、って。
+>女性|Three weeks! You tell her next time I borrow that pot, it's mine.|三週間よ！　今度あの鍋を借りたら、そのままうちのにするって言っといて。
 伝言を聞いて笑い転げたアミーナが連れていってくれた食堂には、カートの取っ手にぴったりの高さの、なめらかに擦れた柱があった。アミーナはそこに車を預け、鍋を椅子に座らせた。三人が席に着く前に、小皿に入った唐辛子の酢漬けが来た。
 >レン|What's your favourite thing on the menu?|ここの一番のお気に入りは？
 >アミーナ|You're looking at it. I order the fish just to go with these.|目の前にあるでしょ。これを食べたくて魚を頼むの。
@@ -132,9 +132,9 @@
 雲だ。山の上から端っこが、あのシーツそっくりに垂れ下がる。話の続きにとカメラを構えたとたん、階段の上で店の看板が傾いた。看板から白い紙が一枚飛び、階段を駆け上がっていく。上の踊り場を過ぎれば車道だった。カメラをしまって追いかけた。
 >レン|I can catch it before it gets to the road!|車道に出る前に追いつけるよ！
 >ナディア|Leave it, Ren! Look what's coming down!|紙はもういいよ、レン！　上から何か来る！
-黒い車輪が一つ、段を飛ばして弾んできた。レンが壁にへばりつくと、下でナディアが脱いだ靴をさっと差し出した。かかとにぶつかった車輪を、もう片方の靴との間で挟んだ。階段の上から、店の人が看板を抱えて下りてきた。
+黒い車輪が一つ、段を飛ばして弾んできた。レンが壁にへばりつくと、下の段に腰を落としたナディアが片方の靴を脱ぎ、さっと差し出した。かかとにぶつかった車輪を、もう片方の靴との間で挟んだ。階段の上から、店の人が看板を抱えて下りてきた。
 >店員|Did you see a little black wheel go past?|小さい黒い車輪、こっちに来ませんでした？
->ナディア|It tried to. Could you give me a hand up?|来かけましたよ。ちょっと手を貸してもらえる？
+>ナディア|Got it. Now, if I let go of my shoe, will you pull me up?|ここよ。靴から手を離すから、引っ張り起こしてもらえる？
 レンが看板を支え、店員が外れた車輪を受け取った。飛んだ紙は踊り場の手すりに引っかかっていた。紅茶を一杯頼むと、二杯目は半額だそうだ。三人で看板を店の奥まで運んだ。窓辺の椅子が二脚空いていたので、そこで紅茶を頼んだ。
 >ナディア|When you go home, where do you go first?|帰ったら、真っ先にどこへ行くの？
 >レン|My friend Haru's workshop. There's always something to fix and someone to talk to.|友達のハルの工房。直すものも話す相手もいつもいるんだ。
@@ -164,9 +164,9 @@
 返事は水音に消えた。蛇口を閉めて、もう一度言ってもらった。会いたいよ、と兄は言った。電話が終わるころには皿の上のバターがすっかり固まり、ナイフで剝がすとパンが真ん中から裂けた。
 >ナディア|Could I borrow your charger? Mine's back at home.|充電器借りてもいい？　家に置いてきちゃった。
 >レン|Of course. It's in the front pocket of my bag.|もちろん。鞄の前のポケットに入ってるよ。
-コードが短くて二人とも壁際に移った。ナディアが、充電が済んだらもう一度電話をするから付き合ってほしいと言った。自分があの角の話を始めたら、足を軽く蹴ってくれればいい。テーブルの下で長い脚が伸びてきて、レンの爪先をこつんとたたいた。練習まであるらしい。
->レン|How about I just tap the table?|テーブルを軽くたたくのはどう？
->ナディア|I might need something stronger.|それじゃ効かないかも。
+コードが短くて二人とも壁際に移った。ナディアが、充電が済んだらもう一度電話をするから付き合ってほしいと言った。自分があの角の話を始めたら、足を軽く蹴ってくれればいい。テーブルの下で長い脚が伸びてきて、レンの爪先をこつんとたたいた。レンも蹴り返した。柔らかい。テーブルの下で鳴ったのは、自分のザックの留め具だった。
+>レン|Could I tap the table instead? I just kicked my bag.|テーブルをたたくんじゃ駄目？　今、鞄を蹴っちゃったよ。
+>ナディア|Better make it loud. Once I get going, I can't stop.|思いっきりやってね。私、しゃべり出すと止まらないから。
 待つあいだ、レンは、足を洗うたびにズボンの右の裾だけが妙なところで引っかかる、とこぼした。ナディアはすぐにテーブルの下をのぞき込んだ。上がってきた手には、小さな安全ピンが一つある。
 >ナディア|Who did this to a perfectly good pair of trousers?|こんないいズボンに、誰がこんなことしたの？
 >レン|I had a train to catch. That was all I had on me.|電車に乗り遅れそうでさ。手元にそれしかなくって。
@@ -205,9 +205,9 @@
 パン屋を出ると、男が黒い角靴の先で敷石の継ぎ目を探った。薄灰色の長衣が二重の肩から斜めに折れて、細い腰をくるんでいる。艶のある白い球のような袖から手首だけを出し、右手で椅子を引いた。左胸には封筒形の銀色ブローチ。宛名師と名乗る男が一人で企画する展覧会だった。
 >レン|Is this part of the museum's programme?|博物館の催しですか？
 >宛名師|No, it's my own show. I photograph families where they used to live.|いえ、私個人の展覧会です。ご家族を昔お住まいだった場所で撮るんです。
-宛名師が背を向けた。短く刈った髪の下で、肩の布が大きな逆三角を作っている。交差した裾の間から炭色の細いズボンがのぞいた。椅子の背とぴたり重なったところで身を引くと、敷石の線をまたいで立っていたレンの姿が、画廊のガラスの中で額に収まった。
+宛名師が背を向けた。短く刈った髪の下で、肩の布が大きな逆三角を作っている。交差した裾の間から炭色の細いズボンがのぞいた。椅子の背とぴたり重なったところで身を引くと、敷石の線をまたいで立っていたレンの姿が、画廊のガラスの中で額に収まった。手を振ってみた。額の下で指先が切れ、ガラスの中のレンはちっとも嬉しそうに見えない。
 >宛名師|There. Now you can see what you'd look like.|ほら。どんなふうに写るか、ご覧になれますよ。
->レン|I look as if I've been waiting for somebody for years.|僕、何年も誰かを待ってるみたいだ。
+>レン|Funny. I was waving hello. I look like I've been waiting for years.|変だな。やあって手を振ったのに、何年も待ちぼうけを食ってる顔だ。
 その横にもう一人いた。椅子に腰かけた小さな男の子だ。身をかがめて顔を並べると、男の子の白いシャツ越しに、パン屋の店先がぼうっと浮いた。ガラスの内側に透ける紙が貼ってある。男の子の膝には青い帽子が二つ。
 >ユスフ|Where's the other boy?|もう一人の子はどこにいるの？
 >宛名師|He went to fetch his father. This is the one they chose.|お父さんを呼びに行きました。ご家族が選んだのはこの一枚です。
@@ -245,9 +245,9 @@
 ガラス越しに白い袖が動いた。宛名師が隣の画廊から案内状を持ってきて、店の許しを得て窓際に積んだ。一番上の紙に、知らない家族が肩を寄せた写真があった。ナディアの指がその一枚を引き出した。
 >宛名師|A reunion at the old address would make a wonderful photograph.|昔のご住所で再会なさったら、いい写真になりますよ。
 >ナディア|Could we have a print without putting it in the show?|展示に出さずに、私たちだけで一枚もらうことはできますか？
-男は案内状を裏返した。無料撮影の条件に、展示とその宣伝に使う旨が小さく刷ってある。ナディアはもう一度、表の写真を見た。二人並んだうちの片方が笑い出す直前の、頰のふくらみまでよく写った写真だった。
->宛名師|It's only free if you agree to be in the exhibition.|無料でお撮りするのは出展なさる方だけです。
->ナディア|Then I'll pass. It's a lovely picture, though.|じゃあ遠慮します。でも、いい写真ですね。
+男は案内状を裏返した。無料撮影の条件に、展示とその宣伝に使う旨が小さく刷ってある。ナディアはもう一度、表の写真を見た。二人並んだうちの片方が笑い出す直前の、頰のふくらみまでよく写った写真だった。兄なら反対の頰が先にふくらむ、とナディアは言った。
+>宛名師|The free sitting includes permission to use the photo in the show and the ads.|無料撮影の条件は、展示と宣伝の両方にお写真を使わせていただくことです。
+>ナディア|No, thanks. I'd want that look on my brother's face all to myself.|じゃあ、やめておきます。兄のあんな顔、私だけで楽しみたいから。
 宛名師が一枚、案内状を窓にかざした。裏の活字が表へ透けて、笑いだす寸前の二人の顔に重なった。窓ガラスに紙が触れる。ガラスに映った左胸の銀の封筒が、ちょうど二人の口を塞いだ。
 >宛名師|Whose idea was it to go back? That's the person I'd like to talk to.|戻ろうとおっしゃったのはどなたです？　その方とお話ししたい。
 >ナディア|Mine, for years. I thought he'd never ask.|ずっと私です。兄の方から誘ってくれるなんて、思いもしなかった。
@@ -288,10 +288,10 @@
 宛名師が外の椅子を布で拭いていた。写真の件で妹さんの気が変わったら、と名刺を出され、レンは受け取らなかった。男は名刺の白い裏をこちらへ向けて、ペンを添えた。写真が手元にあるならそれを使えるという。
 >宛名師|Without the address, how will people know the family's story is real?|住所がなければ、実在する家族の話だとどう分かるんです？
 >レン|I won't give you anyone's address or photos. Please stop asking me.|人の住所も写真も渡しません。僕に頼むのはもうやめてください。
-雨垂れが軒を伝って、端から太い一本になって落ちた。レンは靴のつま先でその流れを二つに分けた。とうに十分は過ぎていた。ナディアが戻ってきたとき、右の靴だけが色を変えていた。
+雨垂れが軒を伝って、端から太い一本になって落ちた。レンは靴のつま先でその流れを二つに分けた。とうに十分は過ぎていた。ナディアが戻ってきたとき、右の靴だけが色を変えていた。レンが靴の水を切ろうと片足を振るたび、ナディアは話の続きを待った。
 >ナディア|He's coming over for dinner tomorrow. I finally told him I've got a table now.|明日うちに夕飯を食べに来るって。やっとうちにテーブルを買ったって話ができた。
->レン|I should get going. I've taken up enough of your day.|僕はもう帰るね。ずいぶん時間を取らせたし。
->ナディア|Wait. There are three chairs, you know.|待って。椅子は三つあるんだよ。
+>レン|Well, I'll let you two catch up. I'd better go and dry this shoe.|じゃあ、あとは兄妹でごゆっくり。僕はこの靴を乾かしに帰るよ。
+>ナディア|Hang on. Who do you think the third chair's for?|ちょっと。三つ目の椅子には誰が座ると思ってるの？
 兄もいいと言った。来るなら飲み物を持ってきて。そう言ったあと彼女は、さっきのことはまだ腹が立つと、同じ調子で付け加えた。レンは返事に詰まった。行きたいと答えるだけでいいのに、ごめん、ともう一度言ってしまいそうだった。
 >レン|I'd love to come. How about some apple juice?|ぜひ行きたい。りんごジュースはどう？
 >ナディア|Fine by me. I'll ask him what he'd like.|私はそれでいいよ。兄の分は聞いてみる。
@@ -325,9 +325,9 @@
 Ｖ＆Ａウォーターフロントで時計塔の方へ渡ろうとしたら、前を行く人がぴたりと止まった。人がいなくなった橋の先が、岸からゆっくり離れていく。船のために横へ回る橋だ。たちまち目の前に青黒い水路が開けた。
 >旅行者|Have you seen one of these swing open before?|こうやって回って開く橋、見たことある？
 >レン|I've been trying to get two ends to meet for days. Now look at that.|ここんとこずっと、両端をくっつけようと苦労してたのに。見てよ、あれ。
-船が通っても、少しのあいだ海だけが動いた。対岸に立つ何人かがこちらへ手を振っていた。誰に振っているんだろう。振り返してから、これが自分の家族だったら、と思った。岸がもう一度つながったときには、向こうの人たちを見失っていた。
+船が通っても、少しのあいだ海だけが動いた。対岸に立つ何人かがこちらへ手を振っていた。誰に振っているんだろう。振り返してから、これが自分の家族だったら、と思った。橋が元に戻ると、行き交う人波に、さっきの手が紛れた。
 >旅行者|You were waving with both hands. Who was it?|両手で振ってたね。知り合い？
->レン|No idea. I was hoping they'd recognise me.|さあね。向こうが僕を知ってたらいいなと思ってさ。
+>レン|No idea. For a second there I thought someone had come to meet me.|知らない人だよ。一瞬、誰かが僕を迎えに来てくれた気がしてさ。
 橋を渡った先の水辺で、二人は揚げた魚をナイフで分けた。船の出入りする港の向こうに山がある。仲間がその両方を一枚に収めようと立ち上がるたびに、鴎が一歩、ポテトの山へ近づいた。
 >旅行者|Could you keep an eye on my food for a second?|ちょっと僕の皿、見ててくれる？
 >レン|You've got about three seconds.|三秒くらいなら持ちそうだよ。
@@ -363,9 +363,9 @@
 鍋の中で玉ねぎがもう形を失いかけていた。ナディアは火を落とし、ふたをずらした。兄のために出しておいた皿をもういちど熱い湯に浸す。道順の絵に描いた店まで迎えに出ようかとレンが電話を代わると、ユスフはひとつ条件をつけた。
 >ユスフ（電話）|Stay on the same side of the road as the shop, will you?|店と同じ側の歩道にいてくれるかい？
 >レン|I'll be right under the awning, by the light.|庇の下で待ってます。明かりのそばにいますよ。
-レンは店で熱いミルクティーを買った。紙のカップを交互に持ち替えていると、雨に光る仕事鞄が見えた。顔よりも先に、片方の肩が上がった歩き方で分かった。
+レンは店で熱いミルクティーを二つ買った。ひと口すすって、舌の先を出したまま、しばらく引っ込められなかった。紙のカップを交互に持ち替えていると、雨に光る仕事鞄が見えた。顔よりも先に、片方の肩が上がった歩き方で分かった。
 >ユスフ|How long have you been out here in the rain?|こんな雨の中、どのくらい待った？
->レン|Long enough for this to be just about right.|これがちょうど飲みごろになるくらいです。
+>レン|Yours should be cool enough by now. I burnt my tongue on mine.|今なら飲めますよ。僕は着いて早々、舌をやけどしました。
 ユスフは店の人に椅子を借りて座った。最初のひと口で、目がすっと閉じた。道のくぼみに溜まった水が車のたびに扇形にはねる。靴下の先がとうとう濡れたので、レンも諦めて隣に腰を下ろした。
 >ユスフ|Let's wait until it eases off a little.|もう少し雨が弱まるまで待とう。
 >レン|Why not? We've got a roof over our heads and a chair each.|いいですね。屋根も椅子も二人分あるし。
@@ -400,9 +400,9 @@
 残りのパンをつまみながら、ユスフが口元を隠した。レンにだけ、目で合図をよこした。あれだ。レンはパンを飲み込むのも忘れてナディアを見た。
 >ユスフ|Do you ever wonder what happened to our swing?|あのブランコ、どうなったか気にならないか？
 >ナディア|The one you pushed me off?|お兄ちゃんが私を突き落としたやつ？
-ユスフが目を丸くした。自分で飛び降りたんだろう。手を離せって言ったのは誰よ。両手を離して、戻ってきた板にお尻を載せてみせるはずだったらしい。レンが飲み込んだパンが喉の奥でつかえた。
+ユスフが目を丸くした。自分で飛び降りたんだろう。手を離せって言ったのは誰よ。両手を離して、戻ってきた板にお尻を載せてみせるはずだったらしい。二人が同時に腰を浮かせたので、レンは笑ってパンを喉に詰まらせかけた。
 >ナディア|I've still got the scar. Do you want to see it?|まだ傷があるよ。見たい？
->ユスフ|I know where it is. I had to carry you all the way home.|どこにあるか知ってるよ。家までずっとおぶって帰ったんだ。
+>ユスフ|I know exactly where it is. My back still remembers carrying you home.|場所ならよく知ってるよ。おぶって帰ったときの重さだって、まだ背中が覚えてる。
 ナディアが足首の白い線を見せた。椅子を傾けて片足を兄の膝に乗せる。日曜に繕ってもらった裾の、あの細い針目を思い出した。兄の指が傷の少し先で止まった。母に叱られるのが怖くて、その日はずいぶん遠回りをしたらしい。
 >レン|Was that the day you made up the story about the man with two heads?|頭が二つある男の話って、その日に作ったんですか？
 >ユスフ|I made up the first head. She did the rest.|僕が考えたのは最初の頭だけだよ。あとは妹さ。
@@ -448,8 +448,8 @@
 >ナディア|Where are you heading next?|次はどこへ向かうの？
 >レン|Madagascar. I've wanted to see the baobab trees for ages.|マダガスカル。ずっとバオバブの木を見たかったんだ。
 >ナディア|Take the long way round for me.|私の分も遠回りしてきてね。
-別れ際、レンはこの町が好きになったと伝えた。ナディアは昨日の煮込みに入れたものを順番に言い、最後に青い唐辛子は種を抜いてもいいと笑った。レンは材料をモンバサの料理名の次の頁に書いた。
->レン|I'm so glad I got to know you, Nadia.|ナディア、君と知り合えて本当によかった。
+別れ際、レンはこの町が好きになったと伝えた。ナディアは昨日の煮込みに入れたものを順番に言い、最後に青い唐辛子は種を抜いてもいいと笑った。レンは材料をモンバサの料理名の次の頁に書いた。玉ねぎの数だけは、念のため聞き直した。
+>レン|I'm going to miss you, Nadia. Who'll check my notes now?|寂しくなるな、ナディア。これから誰にメモを直してもらおう。
 >ナディア|I'm glad you were wearing long trousers. That envelope had sharp corners.|長いズボンをはいててくれてよかったよ。あの封筒、角が尖ってるでしょ。
 マダガスカル西部のモロンダバから先の道を、携帯で見せた。乗り継ぎを一つ調べるたびに、つい開いてしまう夕景の写真がある。右から三本目の、枝が二股に分かれた一本を二人で見ていたら、ナディアの爪が画面に触れ、次の写真になった。青いマグと車輪。
 >ナディア|Are you looking forward to that stop as well?|そっちに寄るのも楽しみなの？

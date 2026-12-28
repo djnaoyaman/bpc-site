@@ -4617,68 +4617,68 @@
       ]
     },
     "sg-09": {
-      "scriptSha256": "5585f1a9ebca66a34d35ea2a0bffffe93f51d2c51a3daab820acd281575ca234",
+      "scriptSha256": "b4b493a6873fd365d59bcba774e094ce6d904f0796f0d2cd16291f73b34a4deb",
       "manga": {
-        "version": "sg-09-manga-v3",
+        "version": "sg-09-manga-v4",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-28T07:55:39+09:00",
+        "checkedAt": "2026-12-29T04:54:03+09:00",
         "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-        "review": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。\nR56 全8コマと再作画5点を独立原寸比較。候補で落とし物、床の探索、携帯表裏、バスと肩を改善したが#01・07の時計形と#02の空き缶／箱の不一致が残る。",
+        "review": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。\nR56 全8コマと再作画5点を独立原寸比較。候補で落とし物、床の探索、携帯表裏、バスと肩を改善したが#01・07の時計形と#02の空き缶／箱の不一致が残る。\nR57: Terraによる8コマ原寸検品とSolの全8コマ原寸再審、既刊sg08 v4-02・フェルメール参考との並列比較。01,02,03,05,07,08を採用し、04,06は同一バイト。左腕の丸い銀時計、金属箱（本文修正）と落とし物、携帯、白いコード、ベンとアミルの服・人物を確認。次話sg10は再検品中のまま。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-01.webp",
-            "sha256": "849ae47f2383508e32d54cd4b04ac13feb383d2319e196f3c9e2f4d0c3fc5032",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-01.webp",
+            "sha256": "29e4502a55ea2c7fb92e123951fa2996a5d86c2689bc4d72e40a04eed4a19255",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-02.webp",
-            "sha256": "36903db08ca2b380d846014b2c42d3dd588ad19775c95448922e44eb04440249",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-02.webp",
+            "sha256": "5f69b3d41a0bb5b7b59fbd5dd80964c9c63b0d1a9987f5753c00d7a133167a30",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-03.webp",
-            "sha256": "e5162cc068edbc38f495f63234d94329c9ac2add6a8fef248e8a7d24df73cdcf",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-03.webp",
+            "sha256": "3caefafc48cd90e92a856b8ccb3be15c595d210fb3041e7b527bec54e0618ebf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-04.webp",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-04.webp",
             "sha256": "216d1d671b7fdad937b3dbcf93aa8b785f851858dc0c76462dc313f014fa07ec",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-05.webp",
-            "sha256": "6c16326f5ce12c1fc68e1e15a89d9f93eff9b53fc7bdb9f501be76e549669780",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-05.webp",
+            "sha256": "4062255315e05989c4424b867b7cc19aa2580ca6317cba5a95158c192670adde",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-06.webp",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-06.webp",
             "sha256": "b7369f54ead978d2c5148df8a5fbde4d2da041718d2b962fc0693279d5c3c446",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-07.webp",
-            "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-07.webp",
+            "sha256": "7c61d808520e7af71d051361162be2a84be6da8d1eec08a6775ad86a053d0f9c",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-09-manga-v3/panel-08.webp",
-            "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
+            "path": "rewrite/versions/sg-09-manga-v4/panel-08.webp",
+            "sha256": "ab1a2409f4b35fe8e35098a1f12bb18ced073ff52f28003b9aeb4e5c48510849",
             "width": 1536,
             "height": 1024
           }
@@ -4687,57 +4687,57 @@
           [
             {
               "panel": 1,
-              "alt": "リナが通りを振り向く横で、レンがパーカのポケットを裏返す。"
+              "alt": "店先でレンがパーカのポケットを裏返し、リナがそばで見守る。"
             }
           ],
           [
             {
               "panel": 2,
-              "alt": "店員に落とし物が届いたか尋ねる。"
+              "alt": "店員が金属箱の中の髪留め、鍵、小さな銀の靴を二人に見せる。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "宿の緑の窓の前でリナが番号を押す。レンは両手を卓につく。"
+              "alt": "レンがソファの脇から白いコードを引き、リナが携帯を操作する。"
             }
           ],
           [
             {
               "panel": 4,
-              "alt": "アミルが受付の向こうから黒い携帯を差し出す。隣には昨夜のカード仲間。"
+              "alt": "受付でアミルがレンに携帯を渡し、リナとベンが見守る。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "卓には地図。携帯を見つめるレンの横からリナがのぞき込む。"
+              "alt": "地図を広げた卓で、レンが携帯を見てリナが横からのぞき込む。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "出発前のベンと、携帯を左手に持ったレンが握手する。"
+              "alt": "携帯を持つレンがベンと握手し、リナとアミルが見守る。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "宿の外で電話を受けるレンをリナが見守る。"
+              "alt": "レンが電話をしながら走り去るバスに手を振り、リナが見守る。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "通りを歩くリナの右手がレンの肩に触れる。"
+              "alt": "リナが輪にした白いコードを掲げ、レンが振り返る。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-09-manga-v3",
-          "status": "recheck",
-          "checkedAt": "2026-12-29T04:00:03+09:00",
+          "version": "sg-09-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-29T04:54:03+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -4748,11 +4748,14 @@
             7,
             8
           ],
-          "notes": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。\nR56 全8コマと再作画5点を独立原寸比較。候補で落とし物、床の探索、携帯表裏、バスと肩を改善したが#01・07の時計形と#02の空き缶／箱の不一致が残る。 既公開素材・版・URLを維持。",
+          "notes": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。\nR56 全8コマと再作画5点を独立原寸比較。候補で落とし物、床の探索、携帯表裏、バスと肩を改善したが#01・07の時計形と#02の空き缶／箱の不一致が残る。 既公開素材・版・URLを維持。\nR57: Terraによる8コマ原寸検品とSolの全8コマ原寸再審、既刊sg08 v4-02・フェルメール参考との並列比較。01,02,03,05,07,08を採用し、04,06は同一バイト。左腕の丸い銀時計、金属箱（本文修正）と落とし物、携帯、白いコード、ベンとアミルの服・人物を確認。次話sg10は再検品中のまま。",
           "references": [
             "sg-08-manga-v3/panel-07",
             "sg-09-manga-v2 全8枚",
-            "sg-10-manga-v3/panel-01"
+            "sg-10-manga-v3/panel-01",
+            "sg-08-manga-v4/panel-02",
+            "R57候補全8コマ",
+            "Vermeer-01"
           ],
           "axes": {
             "linework": "pass",
@@ -4760,40 +4763,40 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "左手首を下げたリナ。右手の素肌とポケットを引く両手を区別。"
+              "notes": "丸卓と裏返した両ポケット。左腕に丸い銀時計。"
             },
             {
               "panel": 2,
-              "notes": "カウンターの明暗をまたいで二人の開いた手のひらが応答。"
+              "notes": "蓋付き金属箱の中の三つの落とし物を描く。本文も一致。"
             },
             {
               "panel": 3,
-              "notes": "番号を押す右手、電話を支える左手にだけ銀時計。"
+              "notes": "白いコードを床から引くレンと、左時計のリナが携帯で発信。"
             },
             {
               "panel": 4,
-              "notes": "手前の裸の右腕と受付の細い明部の間に端末が渡る。"
+              "notes": "受付でアミルが端末をレンに渡す。ベンは前コマの顏・服を継続。"
             },
             {
               "panel": 5,
-              "notes": "卓に体重を預ける裸の右腕と地図を手前、画面を二人の視線の先に置く。"
+              "notes": "携帯画面を二人の視線で共有、卓に地図、左腕の丸時計。"
             },
             {
               "panel": 6,
-              "notes": "握手は右手同士。奥でカウンターに置いたリナの右腕は素肌。"
+              "notes": "右手同士で握手。携帯とザックを混同しない。"
             },
             {
               "panel": 7,
-              "notes": "黒い髪の上に葉の光。電話と背後で腕を組むリナの左時計が別れる。"
+              "notes": "片手で電話、反対の手でバスを見送る。リナの左腕の丸い銀時計。"
             },
             {
               "panel": 8,
-              "notes": "後ろから左手首を見せて右手で肩へ。歩道の消失点を進行方向に残す。"
+              "notes": "歩道の消失点と店先の窓を保ち、左腕に丸時計、白いコードを掲げる。"
             }
           ]
         }
@@ -5106,6 +5109,198 @@
             ]
           },
           "scriptSha256": "0ddd6ee81dde36f43264d979c80a16b35a77f3a296cffd739bff50e750f9053d"
+        },
+        {
+          "version": "sg-09-manga-v3",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-28T07:55:39+09:00",
+          "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+          "review": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。\nR56 全8コマと再作画5点を独立原寸比較。候補で落とし物、床の探索、携帯表裏、バスと肩を改善したが#01・07の時計形と#02の空き缶／箱の不一致が残る。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-01.webp",
+              "sha256": "849ae47f2383508e32d54cd4b04ac13feb383d2319e196f3c9e2f4d0c3fc5032",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-02.webp",
+              "sha256": "36903db08ca2b380d846014b2c42d3dd588ad19775c95448922e44eb04440249",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-03.webp",
+              "sha256": "e5162cc068edbc38f495f63234d94329c9ac2add6a8fef248e8a7d24df73cdcf",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-04.webp",
+              "sha256": "216d1d671b7fdad937b3dbcf93aa8b785f851858dc0c76462dc313f014fa07ec",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-05.webp",
+              "sha256": "6c16326f5ce12c1fc68e1e15a89d9f93eff9b53fc7bdb9f501be76e549669780",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-06.webp",
+              "sha256": "b7369f54ead978d2c5148df8a5fbde4d2da041718d2b962fc0693279d5c3c446",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-07.webp",
+              "sha256": "122006c153c42d5f3d1dfe636dbe92ad42fafdac93f2bea3cbcbc1cfcf565832",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-09-manga-v3/panel-08.webp",
+              "sha256": "9d42fb35fe976c4b39f7335f397b1e13fcd6350b2aa26c68b312d32819e178ce",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "リナが通りを振り向く横で、レンがパーカのポケットを裏返す。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "店員に落とし物が届いたか尋ねる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "宿の緑の窓の前でリナが番号を押す。レンは両手を卓につく。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "アミルが受付の向こうから黒い携帯を差し出す。隣には昨夜のカード仲間。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "卓には地図。携帯を見つめるレンの横からリナがのぞき込む。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "出発前のベンと、携帯を左手に持ったレンが握手する。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "宿の外で電話を受けるレンをリナが見守る。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "通りを歩くリナの右手がレンの肩に触れる。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-09-manga-v3",
+            "status": "recheck",
+            "checkedAt": "2026-12-29T04:00:03+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "店、共用室、受付、歩道の八場面。右腕の時計を五枚で修正。コードを示す前で切り、次話の待ち合わせへ。\nR56 全8コマと再作画5点を独立原寸比較。候補で落とし物、床の探索、携帯表裏、バスと肩を改善したが#01・07の時計形と#02の空き缶／箱の不一致が残る。 既公開素材・版・URLを維持。",
+            "references": [
+              "sg-08-manga-v3/panel-07",
+              "sg-09-manga-v2 全8枚",
+              "sg-10-manga-v3/panel-01"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "左手首を下げたリナ。右手の素肌とポケットを引く両手を区別。"
+              },
+              {
+                "panel": 2,
+                "notes": "カウンターの明暗をまたいで二人の開いた手のひらが応答。"
+              },
+              {
+                "panel": 3,
+                "notes": "番号を押す右手、電話を支える左手にだけ銀時計。"
+              },
+              {
+                "panel": 4,
+                "notes": "手前の裸の右腕と受付の細い明部の間に端末が渡る。"
+              },
+              {
+                "panel": 5,
+                "notes": "卓に体重を預ける裸の右腕と地図を手前、画面を二人の視線の先に置く。"
+              },
+              {
+                "panel": 6,
+                "notes": "握手は右手同士。奥でカウンターに置いたリナの右腕は素肌。"
+              },
+              {
+                "panel": 7,
+                "notes": "黒い髪の上に葉の光。電話と背後で腕を組むリナの左時計が別れる。"
+              },
+              {
+                "panel": 8,
+                "notes": "後ろから左手首を見せて右手で肩へ。歩道の消失点を進行方向に残す。"
+              }
+            ]
+          },
+          "scriptSha256": "5585f1a9ebca66a34d35ea2a0bffffe93f51d2c51a3daab820acd281575ca234"
+        }
+      ],
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "5585f1a9ebca66a34d35ea2a0bffffe93f51d2c51a3daab820acd281575ca234",
+          "scriptSha256": "b4b493a6873fd365d59bcba774e094ce6d904f0796f0d2cd16291f73b34a4deb",
+          "checkedAt": "2026-12-29T04:54:03+09:00",
+          "panels": [
+            2
+          ],
+          "review": "R57独立原寸照合で蓋付き金属箱の中の髪留め、鍵、銀の片靴を確認。空き缶を金属の箱に改稿、日英対訳は変更なし。"
         }
       ]
     },
@@ -6293,7 +6488,7 @@
         "verified": true,
         "checkedAt": "2026-12-28T09:00:43+09:00",
         "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-        "review": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。",
+        "review": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。",
         "assets": [
           {
             "panel": 1,
@@ -6405,8 +6600,8 @@
         "artDirection": {
           "revision": "noir-r16",
           "version": "sg-11-manga-v3",
-          "status": "pass",
-          "checkedAt": "2026-12-28T09:00:43+09:00",
+          "status": "recheck",
+          "checkedAt": "2026-12-29T04:56:50+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -6417,7 +6612,7 @@
             7,
             8
           ],
-          "notes": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。",
+          "notes": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。",
           "references": [
             "sg-01-manga-v6",
             "sg-10-manga-v3",
@@ -6430,7 +6625,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "pass"
+            "continuity": "recheck"
           },
           "panelNotes": [
             {
@@ -6791,7 +6986,7 @@
         "verified": true,
         "checkedAt": "2026-12-28T09:00:43+09:00",
         "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-        "review": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。",
+        "review": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。",
         "assets": [
           {
             "panel": 1,
@@ -6903,8 +7098,8 @@
         "artDirection": {
           "revision": "noir-r16",
           "version": "sg-12-manga-v3",
-          "status": "pass",
-          "checkedAt": "2026-12-28T09:00:43+09:00",
+          "status": "recheck",
+          "checkedAt": "2026-12-29T04:56:50+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -6915,7 +7110,7 @@
             7,
             8
           ],
-          "notes": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。",
+          "notes": "空港のガラスの青、夕食の琥珀、朝の街路、空港と時間の往復を光で識別。写真と絵葉書は紙幅も受け手も異なる。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。\nR57独立原寸再審: 01の配膳順序、時計の左右・形、ザック側面の赤茶補強布の位置・色が不一致。候補再制作後に再審。",
           "references": [
             "sg-01-manga-v6",
             "sg-10-manga-v3",
@@ -6928,7 +7123,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "pass"
+            "continuity": "recheck"
           },
           "panelNotes": [
             {
@@ -23448,6 +23643,227 @@
             {
               "panel": 10,
               "notes": "装飾脚を同じ四角い木脚に修正。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "ma-07": {
+      "scriptSha256": "395171d4c7f074f77f78c8d90f84d4ce81c869e2977e9bd48e5051638b7ef8ad",
+      "manga": {
+        "version": "ma-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T04:55:46+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R57 GPT-6.1 Terraによる10コマ個別原寸独立照合、GPT-6.2 Solの全話連続比較と原稿照合。丘の屋根、家族の父とイドリスの顔・服を区別。青布は柄、緑は無地。雨の窓布と携帯、布屋と長方形の緑の包み、分かれる路地、干し靴下、指先のインクを確認。携帯通知の名前は本文を併読。旧版・衣装研究を保全。未確認の本録音・全巻最終校了は含まない。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-01.webp",
+            "sha256": "aae3615f674ca0fffced3356269dd4542774b502a7e3a75bcdea0870a28d7b72",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-02.webp",
+            "sha256": "3ed4081f905fd755beb16f1cd481c3e8999ce6beac4e284b00fc0e18d3a14dc3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-03.webp",
+            "sha256": "53115e935cb39d2a39ad6cf2da3cc2efe1a2acc8201bc5b21fdbed6e52db10e7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-04.webp",
+            "sha256": "c3c2dbdb377891cdabd83a7da2ef7e2fb4590950f216a55eb82501276e23ca96",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-05.webp",
+            "sha256": "5a02ab7c3a48bfdd2550a6d0d2788dfc8c1d7271735115a8984b871c1ba481f4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-06.webp",
+            "sha256": "f6d16abd7dd38e7b93a4f563f7261273328c9e4d21d27034419fbe1984430f7a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-07.webp",
+            "sha256": "7d84073f127542a942dffaf466c4ec99c9c686ae9f405b1ec52d18b890b6ebe8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-08.webp",
+            "sha256": "c59698674a8b7e47ff516740d7fd4b73bf4c930345311040ae75eb3b5b2c24a0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-09.webp",
+            "sha256": "b3da1e50b3b74c53f52c620587f18f2d483f1de7d7beebdefa807179866e7dd5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-07-manga-v1/panel-10.webp",
+            "sha256": "997b6cc4bf6a8512527c86a75c625f0ef4919efb5b71808b821285e161240381",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "丘で息を切らしながらフェズの屋根を眺めるレンとヤスミン"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "丘でヤスミンが風に飛んだ包み紙をつかむ"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "布屋で緑と青の布を選ぶレンとヤスミン"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "雨宿りしながら石畳に映る布を撮るレン"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "雨の軒下で薄緑の布を二人で持つ"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "薄緑の布を持って話すレンとヤスミン"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "布屋から緑の包みを受け取るヤスミン"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "雨上がりに別々の路地へ向かう二人"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "宿の裏で干した靴下を見上げるレン"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "レンがイドリスに緑の布の写真を見せる"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-29T04:55:46+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "R57 GPT-6.1 Terraによる10コマ個別原寸独立照合、GPT-6.2 Solの全話連続比較と原稿照合。丘の屋根、家族の父とイドリスの顔・服を区別。青布は柄、緑は無地。雨の窓布と携帯、布屋と長方形の緑の包み、分かれる路地、干し靴下、指先のインクを確認。携帯通知の名前は本文を併読。旧版・衣装研究を保全。未確認の本録音・全巻最終校了は含まない。",
+          "references": [
+            "ma-01-manga-v1",
+            "ma-04-manga-v1",
+            "ma-06-manga-v1",
+            "Vermeer-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "土色の家と緑の屋根。"
+            },
+            {
+              "panel": 2,
+              "notes": "家族の父をイドリスと区別。"
+            },
+            {
+              "panel": 3,
+              "notes": "無地の薄緑と青、別人の店主。"
+            },
+            {
+              "panel": 4,
+              "notes": "肩が触れ、画面に無文字の通知。"
+            },
+            {
+              "panel": 5,
+              "notes": "半透明の無地布。"
+            },
+            {
+              "panel": 6,
+              "notes": "同じ布、雨と衣装を維持。"
+            },
+            {
+              "panel": 7,
+              "notes": "店主、インクのついた指、無地の緑布の包み。"
+            },
+            {
+              "panel": 8,
+              "notes": "人物混入を除き、紐付きの緑の包みを維持。"
+            },
+            {
+              "panel": 9,
+              "notes": "携帯とザック、濡れた路地。"
+            },
+            {
+              "panel": 10,
+              "notes": "画面内の手の指先にインク。"
             }
           ]
         }

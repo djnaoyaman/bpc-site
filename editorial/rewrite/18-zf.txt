@@ -15,9 +15,9 @@
 午後に来た案内人のタンディは、広告の折り目に爪を立てた。左にザンビア、右にジンバブエ。めくると写真の境目に小さく二人の名前があった。片方はタンディ、もう一人は向こう岸を案内するテンダイ。
 >タンディ|You can fit a lot into one day. That doesn't mean you have to.|一日にいろんなものを詰め込めるけど、そうしなきゃいけないわけじゃないわ。
 >ドーラ|Start with the side you're on. You've got time, haven't you?|今いる側から始めたら？　時間はあるんでしょう？
-ベンチに腰を下ろしたドーラが、地図の道筋に一本の糸を沿わせた。曲がり角を爪で押さえ、端を縮尺に当てて長さを測る。何キロまでなら歩けるかとレンが聞くと、ドーラは糸を真ん中で切った。そこで腰を下ろせれば、同じ長さの道が二本になる。途中で休めるなら行ってみたい所があるそうだ。
->ドーラ|I don't mind seeing less if I can actually enjoy it.|ちゃんと楽しめるなら、見る場所が少なくても構わないわ。
->レン|Then we don't have to follow the same itinerary.|だったら同じ旅程で回らなくてもいいね。
+ベンチに腰を下ろしたドーラが、地図の道筋に一本の糸を沿わせた。曲がり角を爪で押さえ、端を縮尺に当てて長さを測る。何キロまでなら歩けるかとレンが聞くと、ドーラは糸を真ん中で切った。そこで腰を下ろせれば、同じ長さの道が二本になる。ドーラの爪の先に、地図にはない小さな三日月がついた。
+>ドーラ|I'd happily skip the last stop for half an hour here.|ここで三十分過ごせるなら、最後の一か所はいいわ。
+>レン|Mind if I go on ahead when you stop?|休んでる間に、僕は先まで行ってみてもいい？
 >タンディ|Let's make a plan that suits each of you.|二人それぞれに合う予定を立てましょう。
 庭を歩いて足をほぐしていると、軒下に左右逆に並んだ靴があった。指先で押してみたくなるほど甲がへこんでいる。ドーラによれば、今朝、滝へ出かけた人の靴だそうだ。レンは自分の足元を見た。歩ける靴はこの一足しかない。
 >レン|Is there somewhere I can dry my shoes afterwards?|帰ってから靴を乾かせる場所はありますか？
@@ -41,10 +41,10 @@
 ドーラは大きな滝の写真の端を折り返した。できた三角をもう一度折って、小さな腰掛けを一つ作る。地図の上のどこに置ける？　タンディは今日の散策路の案内を調べ、紙の腰掛けを指先で三か所に移した。
 >ドーラ|Which of those spots would let me sit and watch for a while?|座ってゆっくり眺められるのは、どの場所？
 >タンディ|We'll check what's open and choose from there.|利用できる場所を確認して、そこから選びましょう。
-レンは半券屋の広告をカメラの前に立てた。テンダイが裏に印刷された二人の名前を指している。どうやら自分の方が小さいと言っているらしい。タンディは物差しまで出して測った。同じ大きさだ。どちらを先に載せるかは、まだ揉めているという。
+レンは半券屋の広告をカメラの前に立てた。テンダイが裏に印刷された二人の名前を指している。どうやら自分の方が小さいと言っているらしい。タンディは物差しまで出して測った。同じ大きさだ。タンディの名を指で隠すと、画面の向こうでテンダイが満足そうにうなずいた。
 >レン|Do you two ever disagree about which side is better?|二人でどっちの岸がいいか意見が割れることは？
->テンダイ|All the time. That's why we need two walks, not one.|いつもさ。だから一つじゃなくて二つの散策が必要なんだ。
->タンディ|And we can still be friends afterwards.|それでいて、ちゃんと仲良しでいられるしね。
+>テンダイ|Of course. Come on both walks and settle it for us.|そりゃね。両方歩いて、君が決着をつけてくれよ。
+>タンディ|We're still arguing over whose name goes first.|名前をどっちから載せるかでも、まだ揉めてるのよ。
 ドーラが切った糸を二本、地図に並べた。タンディが一本目の端を少し戻す。この辺りは坂だから、先に休んだ方がいいかもしれない。ドーラは昨日、町を歩いた靴を持ってきて、靴底を見せながら杖の先が滑った時の話をした。
 >ドーラ|I'm not interested in rushing from one stop to the next.|次から次へ急いで回るのは気が進まないな。
 >タンディ|Then we'll make time to sit down and enjoy the view.|じゃあ、座って景色を楽しむ時間を作りましょう。
@@ -88,9 +88,9 @@
 見晴らしのいい所に出た。目の前に白い壁が立ち上がる。風が一度やんで、黒く濡れた岩肌がちらりとのぞいた。ドーラの頼みを思い出したのに、目を閉じたら次のひと呼吸を見逃しそうで、ちっともまぶたが下りない。
 >レン|Could we stay a little longer before we turn back?|引き返す前に、もう少しだけここにいられる？
 >タンディ|Of course. Just keep clear of the other visitors.|もちろん。ほかの見学客の邪魔にならないようにね。
-案内板の二つの名前を指して、レンはどちらがこちら側の呼び名かと聞いた。タンディは国境で二つに分けると、ここで話されてきたいろんな言葉が抜け落ちると言った。自分もすべての名の由来までは知らないそうだ。ザンベジ川が峡谷に落ちる音が、そこでまた一段高くなった。
+案内板の二つの名前を指して、レンはどちらがこちら側の呼び名かと聞いた。タンディは国境で二つに分けると、ここで話されてきたいろんな言葉が抜け落ちると言った。自分もすべての名の由来までは知らないそうだ。ザンベジ川が峡谷に落ちる音が、そこでまた一段高くなった。レンの耳には、古い冷蔵庫が唸り出すときの低い音が、足もとから響いてきた。
 >レン|The sound changes every time we stop, doesn't it?|立ち止まる場所ごとに音が変わるね。
->タンディ|Yes. We're hearing the same river from different places.|ええ。同じ川をいろんな場所から聴いてるのよ。
+>タンディ|Hear that low rumble? I could barely hear it a few steps back.|あの低い音、聞こえる？　ほんの数歩手前じゃ、ほとんど聞こえなかったのよ。
 >レン|I wonder which bit Dora would pick.|ドーラならどの辺を選ぶかな。
 水しぶきから少し離れた所で、タンディの口が動いた。レンが大きくうなずくと、彼女は腰に両手を当てた。うなずいたくせに歩き続けるのが不思議らしい。二人して脇へ寄った。
 >レン|Could you say that again? I couldn't hear you over the water.|もう一度言ってくれる？　水の音で聞こえなかった。
@@ -136,9 +136,9 @@
 空いていたのは別室の上の段だった。シーツを抱えて移動する途中、ドーラが本を閉じた。しおりを挟んでいる。レンはようやく、その晩、宿の近くの店で一緒に食べないかと誘った。
 >ドーラ|You know, I was hoping you'd ask me to dinner.|ほんとはね、あなたが夕飯に誘ってくれるのを待ってたの。
 >レン|And I kept asking you to cross a border.|それなのに僕は、国境を越えようって何度も誘ってたね。
-夕飯までの間に橋の建て方を調べた。峡谷の両側から中央へ向かって組んでいったという。レンが卓の端から片腕を突き出すと、向かいのドーラも本を脇に置いて腕を伸ばした。手の先がほんの少し届かない。
->レン|They must have been nervous about the last bit.|最後のところは、さぞどきどきしただろうな。
->ドーラ|You're the engineer. Do something.|技師さん、何とかしてちょうだい。
+夕飯までの間に橋の建て方を調べた。峡谷の両側から中央へ向かって組んでいったという。レンが卓の端から片腕を突き出すと、向かいのドーラも本を脇に置いて腕を伸ばした。手の先がほんの少し届かない。レンは指先を精いっぱい伸ばした。ドーラの爪に触れる前に、肘が卓から落ちた。
+>レン|What if they got to the middle and came up an inch short?|真ん中まで来て、あとちょっと足りなかったらどうするんだろう。
+>ドーラ|Well, you're the engineer. I'm out of arm.|そこは技師さんの腕の見せどころよ。私の腕はもう伸びないわ。
 レンが椅子ごと前に出たら、ドーラの肘も同じだけ前に動いた。橋は真ん中で行き違った。しょうがないので握手をした。向こう側の手のひらに、長いこと挟んでいた本の角の跡がついていた。
 >ドーラ|There. Now we can go to dinner.|はい、これで夕飯を食べに行けるわ。
 >レン|Do you mind if we go the long way round?|ちょっと遠回りして行ってもいい？
@@ -162,9 +162,9 @@
 ジンバブエ側の宿に荷物を預け、食堂に入った。赤い縁の皿が二枚。画面越しに見たあの皿だ。とうもろこしの粉を練った白いサザの横に、青菜と肉の煮込みが添えてある。今度はテンダイがひと口食べるのを待ってから、レンは質問を始めた。
 >レン|Do you ever take the falls for granted, living so close?|滝の近くで暮らしてると、いつか当たり前になる？
 >テンダイ|The town is my home. The falls still surprise me.|町は僕の暮らす場所。でも滝には今でも驚かされるよ。
-レンはモンバサで書き留めた香辛料の名前を見せた。テンダイが知っていたのは一つだけで、その一つが大の苦手らしい。案内人として紹介するなら苦手なものまで書いていいかと軽口をたたくと、テンダイは真顔で匙を置いた。
->テンダイ|Tell me what you think after you've been there.|行ってからどう思ったか聞かせてよ。
->レン|Fair enough. I haven't even seen the falls from this side yet.|そうだね。こっちの岸ではまだ滝を見てないものね。
+レンはモンバサで書き留めた香辛料の名前を見せた。テンダイが知っていたのは一つだけで、その一つが大の苦手らしい。案内人として紹介するなら苦手なものまで書いていいかと軽口をたたくと、テンダイは真顔で匙を置き、レンの手帳をくるりと自分に向けた。
+>テンダイ|What would you tell people about my walk? You haven't been on it yet.|僕の案内のことはどう書く？　まだ一緒に歩いてないだろ。
+>レン|So far I can recommend the lunch.|今のところ、おすすめできるのはここの昼飯か。
 >テンダイ|Exactly. Today you're just here for lunch.|そういうこと。今日はただ昼ごはんを食べに来たんだ。
 店の入口から半券屋が白い手袋を振った。今度はレンに広告の表紙へ名前を出さないかと誘う。写真を撮って、滝の両岸を知る旅人として文章を添えれば旅費も助かるという。
 >半券屋|A traveller like you would make the perfect ambassador.|あなたのような旅行者なら、申し分のない宣伝役になりますよ。
@@ -209,9 +209,9 @@
 半券屋の電話が鳴った。次の町へ行く車を何時に頼めばいいか。一件切るとまた鳴った。昼までに戻れるか。この町で一日しか使えない人がこんなにいる。半券屋は毎度、見本を裏返して細かい字を読み上げた。
 >レン|Do you get more calls about the views or the ride back?|景色の問い合わせと帰りの車の問い合わせ、どちらが多いんですか？
 >半券屋|Take a look. I keep a tally on the back.|ご覧なさい。裏に数をつけてあるんです。
-半券屋は白い手袋で紙の窓を少しずらした。滝の水が紙を破って流れ出すように見えた。思わず買ってしまいそうなほどきれいだった。その見本の裏には一か月分の電話の記録がびっしり書かれていた。縦の線が四本、斜めに一本。五本ずつの束がいくつもある。いちばん長い列にテンダイが指を置いた。
->半券屋|People keep asking whether we can guarantee both views.|本当に両方の景色を見られるかって、何度も聞かれるんだ。
->テンダイ|We can explain the options, but we can't promise the weather.|選択肢なら説明できる。でも天気までは約束できない。
+半券屋は白い手袋で紙の窓を少しずらした。滝の水が紙を破って流れ出すように見えた。思わず買ってしまいそうなほどきれいだった。その見本の裏には一か月分の電話の記録がびっしり書かれていた。縦の線が四本、斜めに一本。五本ずつの束がいくつもある。いちばん長い列にテンダイが指を置き、急に黙った。紙の端に近づくほど、線の束が細くなっていた。
+>半券屋|Every one of those callers wanted to know if they'd definitely get both views.|この人たち、みんな両岸から必ず滝が見えるかって聞いてきたんだ。
+>テンダイ|I can tell them where I'll take them. I can't tell them how far they'll see.|どこへ案内するかは言えるよ。そこからどこまで見えるかは分からない。
 >レン|Then that's what the brochure should say.|だったら案内にもそう書こう。
 二つの写真の継ぎ目を隠すように、推薦文の白い欄がかぶさっていた。靴が左右で違う音を立てたことなら三行は書ける。ドーラに頼まれて目を閉じたことも。けれど、どれを書いても向こう側の話にしかならない。
 >レン|Could I sign something that says exactly where I've been?|実際に行った場所だけを記した文章に署名できませんか？
@@ -253,9 +253,9 @@
 係の人が立入禁止の綱を張ると、半券屋はようやく両腕を下ろした。右手の紙は濡れてへなへなだ。夜渡りが片端を持つ。二人が左右へ引くと、破れかけの紙の窓から、向こうで小さな子が口を開けて見上げていた。
 >子ども|Are you two in the show?|二人で何かやるの？
 >半券屋|I believe we've just finished.|どうやら、たった今終わったところです。
-普段の服に戻ったレンが客席に出ると、窓際にいた人が濡れた案内をひらひら振っていた。テンダイが乾いた一枚を差し出す。その人は受け取った紙を半分に折り、明日の予定に入れていた長い道のりを隠した。
+普段の服に戻ったレンが客席に出ると、窓際にいた人が濡れた案内をひらひら振っていた。テンダイが乾いた一枚を差し出す。その人は受け取った紙を半分に折り、明日の予定に入れていた長い道のりを隠した。折り目から、帰りの道だけがはみ出している。
 >客|Can I pick a shorter walk if it rains again?|また雨が降ったら、短い散策を選んでもいい？
->テンダイ|Absolutely. We'll see what the conditions are like first.|もちろん。まず状況を確認しましょう。
+>テンダイ|Let's check in the morning. We'll need to see which paths are open.|朝、一緒に確かめましょう。どの道が通れるか、見てからですね。
 風が収まっても、濡れた客の服がまだ体に貼りついていた。小さな子の手を握る父親が、滝へ出かける時も同じ風が吹くのかとテンダイに尋ねた。テンダイは明日になってから状況を確かめると答え、半券屋に貸し雨具の案内を掲示する場所を空けてくれと頼んだ。
 >父親|Can we decide in the morning instead of booking now?|今予約せず、明日の朝決めてもいいですか？
 >テンダイ|Yes. Ask us again when you've seen the weather.|ええ。朝の天気を見てまた相談してください。
@@ -291,9 +291,9 @@
 >旅行者|I've already paid for my next hotel. I can't extend my stay.|次の宿はもう払ってあるんです。滞在は延ばせません。
 >タンディ|You can still choose something that fits the time you have.|それでも今ある時間に合う見学を選べますよ。
 >半券屋|I'll make that clearer on the new version.|新しい案内ではそのことをもっと分かりやすくします。
-タンディの説明に合わせて、レンは机の上で鉛筆を動かした。戻る時刻から順に、移動、休憩、見学と時間を引いていく。娘を連れてきた別の客が、休憩のところで鉛筆を止めた。半券屋が白手袋を外して短い鉛筆を取った。
->父親|Can we take a break whenever we need one?|必要なときに休憩してもいいですか？
->タンディ（通話）|Certainly. Just tell me before we set off what works for you.|もちろん。出発前に、ご希望を聞かせてください。
+タンディの説明に合わせて、レンは机の上で鉛筆を動かした。戻る時刻から順に、移動、休憩、見学と時間を引いていく。娘を連れてきた別の客が、休憩のところで鉛筆を止めた。娘が父親の鉛筆を押し戻した。休憩の枠が倍になった。半券屋が白手袋を外して短い鉛筆を取った。
+>父親|What if she needs a rest before we get that far?|そこまで行く前に、この子が休みたくなったら？
+>タンディ（通話）|Let's pick out a few places to stop closer to the start, then.|それなら、出発してすぐに休める所もいくつか選んでおきましょう。
 画面のタンディが、このあいだレンの靴が水びたしになった話をして会場が笑った。半券屋まで笑いかけて、すぐ紙へ視線を戻す。彼がもともと望んでいたのは、遠くから来た客が何も見られず帰ることのない案内だった。レンはその望みと「一日で全部」の文句は別にできると提案する。
 >レン|What if you let people choose how much they want to see?|どのくらい見たいか、客自身に決めてもらうのは？
 >半券屋|I'd have to print a completely different leaflet.|チラシをまるごと作り直さないといけないな。
@@ -338,10 +338,10 @@
 流しの端に飲みかけの瓶があった。名前の札が水で剥がれている。二人で宿の人に聞きに行くと、当の持ち主がちょうど受付に来ていた。階段を上がりかけて、旅人が足を止めた。
 >旅行者|Fancy a walk before breakfast?|朝食前にちょっと散歩しない？
 >レン|I'd love to, but I've got an early start with Tendai.|行きたいけど、テンダイと朝早く出かけるんだ。
-残りの果物を明朝のために切り分けていると、リナから着信があった。話し足りないのは自分の方だと思っていた。さっきずっと聞き役だったリナに、今度は何があったのかと聞いてみた。
+残りの果物を明朝のために切り分けていると、リナから着信があった。話し足りないのは自分の方だと思っていた。レンは包丁を置いた。さっきの電話で、リナが話し始めるたびに「あ、それでさ」と割り込んだのは自分だ。
 >リナ|Do you remember what you said we'd do when you got back?|帰ってきたら二人で何するって言ったか、覚えてる？
 >レン|Which time? I've made you an awful lot of promises.|いつの話？　僕、ずいぶんいろんな約束をしたよね。
->リナ|I want a whole day with you. No photos, just stories.|一日、二人で過ごしたいの。写真はいいから、二人でいろんな話をしようよ。
+>リナ|I want a whole day with you. Leave the photos at home. I've got stories too.|丸一日、二人で過ごしたいの。写真は置いてきてよ。私にも話したいこと、あるんだから。
 家に着いて最初の電話を切ったあと、リナはいつものパンを二つに割ったという。半分は明日の朝。もう半分を食べながら、レンと過ごした最後の朝に何を食べたか、考えている。レンは思い出した。駅だ。発車まで時間がなくて、二人で一つ。
 >レン|We split a sandwich at the station.|駅でサンドイッチを半分こしたよね。
 >リナ|I had both halves. You kept looking up at the departures board.|私が両方食べたよ。レンはずっと出発案内を見上げてた。
@@ -368,10 +368,10 @@
 しぶきが途切れた木陰で、上着の内側から折り畳んだ紙を出した。三行とも白い欄へ、本当に書いてみたくなった。滝の水が下から上へ降って来た。たったそれだけで一行余る。半券屋ならどんな写真を添えるだろう。
 >レン|Would you believe this if you read it in an ad?|これ、広告で読んだら信じる？
 >テンダイ|I might. I'd want to try it for myself.|信じるかもね。自分の手で試してみたくなる。
-水煙が森を湿らせ、道のすぐ脇まで濃い緑が続いていた。手帳を濡らさずに済む所まで来て、レンはさっきの葉を描いた。先のとがり方は思い出せる。縁にぎざぎざがあったかどうか、もう怪しい。木の名前は資料を確かめてからにして、輪郭の途切れた所に小さな水の玉を添えた。
+水煙が森を湿らせ、道のすぐ脇まで濃い緑が続いていた。手帳を濡らさずに済む所まで来て、レンはさっきの葉を描いた。先のとがり方は思い出せる。縁にぎざぎざがあったかどうか、もう怪しい。木の名前は資料を確かめてからにして、輪郭の途切れた所に小さな水の玉を添えた。一滴が本物の水ににじんで、どちらが描いた方か分からなくなった。
 >レン|Is the spray from the falls what keeps this forest so green?|滝の水しぶきがこの森を青々とさせてるの？
 >テンダイ|It keeps the air and the plants damp here, even away from the water.|水から少し離れていても、ここの空気や植物は湿っているんだ。
->レン|That part doesn't come across in a photo of the falls.|滝の写真だけじゃ、そこまでは伝わらないね。
+>レン|I took a dozen pictures of the falls. There's hardly a leaf in any of them.|滝は何枚も撮ったのに、葉っぱなんてほとんど写ってないや。
 木陰のベンチに腰を下ろした。滝が視界から消えると、向こう岸でドーラのために探した場所とそっくりの音がした。胸の奥まで震えているのに、テンダイが袖で鼻をこする音がはっきり聞こえるのが不思議だった。
 >レン|Let's sit here for a moment. I don't want to rush past this.|ここで少し座ろう。急いで通り過ぎたくないんだ。
 >テンダイ|Good idea. The next view will still be there.|いいね。次の景色は逃げないよ。
@@ -421,9 +421,9 @@
 返事の最後に、あれは糸じゃなくて杖の傷よ、とあった。笑った拍子に、もう一通届いた。録音をしたのか、と思うほど細かく水音の変わり目が書いてある。レンは一度で読み切れず、頭に戻った。たった数日前に渡ったばかりの橋を、もう引き返したくなっていた。
 >ドーラ（メッセージ）|I heard the water rise and fall between two taps of my stick.|杖を二度つく間に、水の音が大きくなって、小さくなったの。
 >レン（メッセージ）|Now I wish I'd stayed to hear it with you.|やっぱり残って、一緒に聴きたかったな。
-二枚の見本のうち、ジンバブエ側の案内に余白が一行あった。レンは報酬なしで、今日の自分の感想を寄せることにした。「葉っぱ一枚描くあいだ、僕の横に案内人が座って絵を描いていた」。テンダイが吹き出した。
+二枚の見本のうち、ジンバブエ側の案内に余白が一行あった。レンは報酬なしで、今日の自分の感想を寄せることにした。「葉っぱ一枚描くあいだ、僕の横に案内人が座って絵を描いていた」。テンダイが吹き出した。半券屋が一行の下に鉛筆を寝かせ、名前を入れる幅を測った。
 >半券屋|Can I put your name below that sentence?|その文章の下にお名前を載せても？
->レン|Only on the version we've just agreed on.|今一緒に確認した版だけなら。
+>レン|On this one, yes. If you change a word, show me again.|この版なら。ひと言でも変えたら、もう一度見せてください。
 半券屋は利き手の手袋を外し、いま確認した版に鉛筆で日付を入れた。テンダイの手帳をのぞき込んだときだけ、声が一段高くなった。まさか似顔絵まで載せたいのかと、レンは鼻を押さえた。
 >半券屋|Could you draw me wearing this coat?|この上着を着た私も描いてもらえるかな？
 >テンダイ|Sit still for as long as it takes him to draw a leaf.|彼が葉っぱを描き終わるまで、じっとしててくださいよ。
@@ -462,9 +462,9 @@
 >テンダイ|How long have you been carrying that bag?|そのザック、どれくらい使ってるの？
 >レン|Long enough that the repairs have stories of their own.|修理したところ一つひとつに話があるくらい長いよ。
 >テンダイ|Then it's got a few more trips in it, I'd say.|じゃあ、まだ何回か旅に出られそうだね。
-宿の玄関で荷物を閉じると、ハルから写真が届いた。東京の工房で車輪を前にしゃがむ本人の後ろ姿だ。結局、リビングストンで古い蒸気機関車や客車を展示する鉄道博物館には寄れなかった。
+宿の玄関で荷物を閉じると、ハルから写真が届いた。東京の工房で車輪を前にしゃがむ本人の後ろ姿だ。結局、リビングストンで古い蒸気機関車や客車を展示する鉄道博物館には寄れなかった。掲示板の写真の子とハル。膝が顎のすぐ下に来るところまで同じだ。
 >テンダイ|Still something on your list, then?|まだやり残したことがあるのかい？
->レン|That's the best part. I've got a reason to come back.|それがいいんだよ。戻ってくる理由ができたから。
+>レン|Next time I'm bringing Haru. He'll spend all day at the museum.|今度はハルを連れて来るよ。博物館から一日出てこないだろうな。
 工房の写真を逆さにすると、床の隅に携帯を立てるのに使ったらしい木片が見えた。こんな写真一枚のために、わざわざ一人で何度もしゃがみ直したのだろうか。ハルが次に寄越した一枚では、木片が転がり、天井を背景に鼻の穴が二つ並んだ。
 >ハル（メッセージ）|It's harder than it looks. The timer only gives me ten seconds.|案外難しいぞ。タイマーで十秒しかないんだ。
 >レン（メッセージ）|Keep that second one. I've got a drawing to go with it.|二枚目も取っといてよ。それと並べたい絵があるんだ。

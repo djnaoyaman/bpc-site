@@ -6,9 +6,9 @@
 笑った拍子に隣の男がよろけて、レンの荷物に腰を下ろしかけた。男とその連れも港へ下りるところだという。紙袋を抱えた女がカミラ。男の方がトマス。土曜日に仲間を集めて、丘を巡る徒歩競技をする。トマスが腕時計を見ながらザックの取っ手に手をかけた。
 >トマス|We've timed it with groceries. Mind if we try it with a full backpack?|買い物帰りの時間は計ったんだ。大荷物を背負った人でも計らせてくれない？
 >レン|Start the clock. Just give me a hand with this, will you?|計っていいよ。ちょっとこれ、背負うのを手伝ってくれる？
-ザックを背負い直して二人の先に立った。下の町をプランと呼ぶ、とカミラが教えてくれた。そこまで来れば道が平らになるらしい。坂の先に見える海を目がけて歩くと、いくらも行かないうちによその家の門に突き当たった。
->レン|Are you counting the time I spend getting lost?|道に迷ってる時間も入れるの？
->トマス|That's the bit we're interested in.|そこが知りたいんだよ。
+ザックを背負い直して二人の先に立った。下の町をプランと呼ぶ、とカミラが教えてくれた。そこまで来れば道が平らになるらしい。坂の先に見える海を目がけて歩くと、いくらも行かないうちによその家の門に突き当たった。すき間から港がよく見えた。見えている分、引き返すのが惜しい。
+>レン|Do you stop the clock when I get lost?|僕が道に迷ったら、時計は止めてくれる？
+>トマス|Are you kidding? That's the part we need to time.|冗談だろ？　そこを計りたいんだよ。
 トマスが時計をこちらへ向けた。たっぷり五分の損だ。カミラが歩きながら土曜日の話を始めた。丘で三色の札を集め、午後三時までに二人そろって港近くの広場へ戻る。札の多い順、同数なら早い組が勝ち。走らない。私有地に入らない。信号を守る。一枚も取れなくたって必ず報告に帰ってくること。発案者のカミラも、札の置き場所だけはトマスたちに教えてもらえない。
 >カミラ|I still need a partner. Are you free on Saturday?|私、まだ組む相手がいないの。土曜、空いてる？
 >レン|I am now. What time do we start?|たった今、空いたよ。何時から？
@@ -49,10 +49,10 @@
 >斜度屋|How much of a head start do you think that gives us?|これでどれくらい先に出られると思います？
 >レン|Enough to see the look on their faces when they catch up.|みんなが追いついたときの顔を、ゆっくり拝めるくらいかな。
 >相方|You two should have entered together.|あなたたち二人で組めばよかったのに。
-十一時。トマスが靴の箱から取り出した小さな鐘を一度鳴らした。別の組の笑い声にたちまち消える。あれなら帰りも、広場まで来なければ聞こえそうにない。斜度屋の相方は靴ひもを結び直しながら、彼の引いた線の上に指を置いた。曲がり角の一つに、地図の折り目が重なっている。
+十一時。トマスが靴の箱から取り出した小さな鐘を一度鳴らした。別の組の笑い声にたちまち消える。あれなら帰りも、広場まで来なければ聞こえそうにない。斜度屋の相方は靴ひもを結び直しながら、彼の引いた線の上に指を置いた。相方が指を離すと、地図がひと折り分だけ戻った。曲がり角が一つ、紙の谷間に消えた。
 >相方|Wait, which way do we turn here?|待って、ここはどっちに曲がるの？
 >斜度屋|Left. Keep the harbour on your right.|左だ。港を右手に見て進めばいい。
->相方|Then I'd better have a map too.|じゃあ私も地図を持っておこうかな。
+>相方|I'll take a map too. You've already folded away one of our turns.|私も一枚もらうよ。もう曲がり角を一つ畳んじゃってるもの。
 背を向けた斜度屋の左の肩甲骨から膝裏まで、黒い折り布が長く垂れていた。相方がもう一枚地図を受け取る。待ちきれずに左肘を上げると、膝の上で波が開き、薄底の黒い靴が先へ出た。右肘には柿色の編み地がくしゃっとたまる。布が重たく脚の後ろへ戻ったときには、もう相方と三歩の差がついている。レンも自分で線を引いた方へカミラを誘った。
 >レン|It should be just around the corner.|角を曲がったらすぐのはずだよ。
 >カミラ|Look up. That's the corner you're looking for, above us.|上を見て。探してる角は私たちの頭の上よ。
@@ -94,8 +94,8 @@
 引き出しの一つには、まだ靴下がきちんと収まっていた。箪笥の番を終えたレンが、二軒の玄関の距離を目で測る。隣同士なのに階段をもう一度上がるのだ。
 >レン|How many trips have you got left?|あと何往復ですか？
 >住人|Don't ask. We've still got the bed upstairs.|聞かないでくれ。まだ上にベッドがあるんだ。
-鏡が行ってしまうと、また庇しか見えない。レンは左耳の上に人差し指を立てたまま、いったん坂を戻った。向かいの歩道からなら、さっきの鏡と同じ角度で見上げられる。
->レン|Is the flag above the red roof or below it?|旗は赤い屋根より上？　下？
+鏡が行ってしまうと、また庇しか見えない。レンは左耳の上に人差し指を立てたまま、いったん坂を戻った。向かいの歩道からなら、さっきの鏡と同じ角度で見上げられる。左耳の上に残した指のすぐ先に、赤い屋根の端が来た。
+>レン|Tell me when to stop. Above the roof or below it?|ちょうどいい所で止めて。屋根の上？　下？
 >カミラ|Below. Look, they're packing up already!|下。あっ、もうあの二人、荷物をまとめてる！
 もう一度階段に戻ると、買い物袋を抱えた男性がゆっくり下りてきた。部屋の鍵を探すために片手を空けた途端、傾いた袋の口からオレンジが一つ飛び出した。レンの靴に当たって跳ね、さらに下の段へ転がっていく。
 >レン|I'll get it!|僕が拾います！
@@ -140,9 +140,9 @@
 >主人|You two still here? I thought you were in a race.|まだいたのかい。競争の最中だろ？
 >レン|How long have we been sitting here?|僕たち、ここに何分いました？
 >主人|Long enough to finish that egg, I'd have thought.|とっくにその卵を食べ終わってもいい頃だよ。
-カミラがゆっくり腕まくりを始めた。さっきまで袖に隠れていた腕時計が、レンの方へ文字盤を向けている。秒針の先に、パンの粉が一粒ついているように見えた。レンが指でそっと払うと、黄色い点はそのまま次の目盛りへ移った。
->レン|So you want to beat him too?|君もあいつを負かしたいの？
->カミラ|I've been timing him since he walked past the window.|窓の下を通ったときから、あの人との時間差を計ってるの。
+カミラがゆっくり腕まくりを始めた。さっきまで袖に隠れていた腕時計が、レンの方へ文字盤を向けている。秒針の先に、パンの粉が一粒ついているように見えた。レンが指でそっと払うと、黄色い点はそのまま次の目盛りへ移った。レンは指をそのままにして、黄色い点をもう五目盛り追った。
+>レン|Hang on. How long have you been timing him?|ちょっと待って。いつからあいつの時間を計ってるの？
+>カミラ|Since he went past the window. You didn't think I'd let him win, did you?|窓の下を通ったときから。私がおとなしく負けると思った？
 レンはパンをかじった。もう一方の足で、カミラも靴のかかとを上げ下げしていた。昨日の朝も最初の角で、レンが違う坂へ行くのを見ていたという。追いかけずに店に行ったわけを聞くと、携帯で一枚の写真を見せてくれた。頬に粉をつけた少女が二人、店の前に並んでいる。
 >カミラ|I used to race my best friend to that bakery. I never once beat her.|あのパン屋まで親友と競争してたの。一度も勝てなかった。
 >レン|So I'm your first win?|じゃあ僕が初勝利の相手？
@@ -179,9 +179,9 @@
 船が屋根に隠れるまでに肺をいっぱいにしようと、レンは鼻から息を吸った。すぐそばで誰かがむいた蜜柑の匂いがした。カミラが両手で四角い枠を作り、船を追いかけている。右の親指に小さな火傷の痕があった。
 >レン|Did you burn yourself frying that fish the other night?|一昨日、魚を揚げたときにやけどしたの？
 >カミラ|No, I picked up a soldering iron by the wrong end.|ううん。はんだごてを逆さに持っちゃったの。
-カミラが目の前で親指と人差し指のあいだを広げた。はんだごての先をつまんだ格好をすると、手首のあたりで急に力が抜けた。
+カミラがレンの目の前で、右の親指と人差し指のあいだを広げた。はんだごての先をつまんだ格好をすると、手首のあたりで急に力が抜けた。
 >レン|What were you trying to fix?|何を直そうとしたの？
->カミラ|A boy's radio. All it needed was new batteries.|男の子のラジオ。電池を替えれば済む話だったんだけど。
+>カミラ|A boy's radio. You know what fixed it in the end? Two fresh batteries.|男の子のラジオ。結局どうやって直ったと思う？　電池を二本替えたの。
 大見得を切ってラジオを預かった手前、その子に会うのが気まずくて、遠回りして学校から帰った。そのうち遠回りの方に好きな店ができた。
 >レン|What happened to the boy?|その子、どうしたの？
 >カミラ|He's down in the square with a little bell.|今、下の広場で小さい鐘を持ってるよ。
@@ -225,9 +225,9 @@
 角を起こして指でしごいても、また元通り内側へ折れてしまう。レンは交換しようか迷った。カミラは折れ目を見て、今日の余分な坂のぶんだと笑った。二人の最初の戦利品は新品には見えなかった。
 >レン|Is this one still valid if it's a little bent?|少し曲がってても、この札は有効ですか？
 >係|Of course. The number's still there.|もちろん。番号はちゃんと残ってますよ。
-ところがカミラが自分の組の番号を読み上げると、札の数字と一つ違った。机の端にある封筒は番号順に並び、一つ前の組が置いていった水筒が端の封筒を隠していた。係が名簿をたどり直す。レンにはもう一度この丘へ戻ってくる自信がなかった。二人がそろって身を乗り出したせいで、係は名簿に落ちた二つの影を手で追い払うはめになった。
+ところがカミラが自分の組の番号を読み上げると、札の数字と一つ違った。机の端にある封筒は番号順に並び、一つ前の組が置いていった水筒が端の封筒を隠していた。係が名簿をたどり直す。レンにはもう一度この丘へ戻ってくる自信がなかった。二人がそろって身を乗り出したせいで、係は名簿に落ちた二つの影を手で追い払うはめになった。日が戻ると、同じ行に二つの数字が並んでいた。
 >カミラ|We're number sixteen. Does this say fifteen?|私たち十六番よね。これ、十五って書いてある？
->係|Yes. That's the card number. Your team number goes here in the book.|ええ、それは札の番号です。組の番号はこっちの帳面に書きます。
+>係|Right. Card fifteen, team sixteen. Run your finger across the page.|そう。札が十五、組が十六。指で横にたどってみてください。
 >レン|So it's our card after all. Sorry about the shadows.|じゃあやっぱり僕らの札だ。手元を暗くしてすみません。
 帳面をのぞくと、十五番の組の欄はまだ真っ白だった。二人の次にここへ来た組は、十六の札を持っていく。机の脇で足が止まった。
 >レン|How many teams got all three last time?|前は何組くらいが三枚そろえたんですか？
@@ -259,8 +259,8 @@
 >レン|Which one of you made the stairs?|階段を作ったのはどっち？
 >相方|I did. He kept trying to take them out.|私よ。この人は片っ端から取りたがって。
 >斜度屋|We had to fit the whole town in a shoebox.|靴の箱に町を丸ごと入れなきゃならなかったんですよ。
-何段も積むと、屋根の高さまで階段が来てしまう。かといって厚紙を薄い紙に替えると、靴箱を振るたびに町がへたる。相方が今も覚えているのは、何度目かでようやくできた模型を二人で家へ運んだ日のことだった。
->相方|We had to carry it like a birthday cake.|誕生日のケーキみたいに運んだの。
+何段も積むと、屋根の高さまで階段が来てしまう。かといって厚紙を薄い紙に替えると、靴箱を振るたびに町がへたる。相方が今も覚えているのは、何度目かでようやくできた模型を二人で家へ運んだ日のことだった。手のひらを二枚、上に向けると、斜度屋がそっと向かいに両手を出した。
+>相方|We carried it like a birthday cake. Even the hills had to stay level.|誕生日のケーキみたいに運んだの。坂まで水平にしてね。
 >斜度屋|We took the bus. She wanted to pay an extra fare so the town could have a seat.|バスに乗ってね。こいつ、もう一人分払うから町にも席をくれって言ったんですよ。
 一度だけその箱を店の飾り窓に出した。店に来た子供の一人が屋根を外して、自分の家の中をのぞこうとした。翌日には家中に窓が開いた。そこまでは相方が話した。先を引き取った斜度屋が、左手で定規をたたむ。短い金属音がした。
 >斜度屋|I made little beds out of matchboxes. She even cut up a scarf for blankets.|私はマッチ箱でベッドを作ったんです。こいつなんて、毛布を作るのにマフラーまで切って。
@@ -305,8 +305,8 @@
 「ああっ」とカミラが膝に両手をついた。ほとんど同時に青い戸口の奥で、ラジオの実況に合わせて何人もが深いため息をついた。男たちが椅子を寄せ、膝を抱えている。いちばん奥で卓上のラジオに手を伸ばしている男の、白い髪がアンテナに引っかかった。隣の男が、目を閉じたまま手を伸ばして外してやる。いつもその席で、同じ厄介を引き受けているらしかった。
 >レン|Did somebody miss a penalty?|誰かがＰＫを外したのかな？
 >カミラ|They've been listening to the same match every Saturday for years.|あの人たち、もう何年も毎週土曜に同じ試合を聞いてるの。
-二人が立ち止まるのを見て、白髪の男がちょっと待てと片手を上げた。ラジオの下のボタンを一つ押す。巻き戻しの甲高い音がした。
->レン|And they still think it's going in?|それでも今度こそ入ると思ってるの？
+二人が立ち止まるのを見て、白髪の男がちょっと待てと片手を上げた。ラジオの下のボタンを一つ押す。巻き戻しの甲高い音がした。音が止まると、さっき笑っていた男たちがまた同じ角度に身を乗り出した。
+>レン|Does anyone here still think he's going to score?|今でも入ると思ってる人、いるの？
 >カミラ|I do, every time.|私は毎回そう思うよ。
 戸の脇の写真で、今の男たちによく似た若者十一人が肩を組んでいた。ラジカセの蓋が開き、カチンと閉じる。カミラが白髪の男に声をかけた。
 >カミラ|Did you get the tape working again?|またテープが聴けるようになったんだね。
@@ -355,9 +355,9 @@
 斜度屋が壁際の段に腰を下ろした。立っているのは電話をかけているカミラと、両手の空いた自分だけだ。夜渡りの装いなら、迷わず人前に飛び出せる。今は目の前の一人に聞くのに、こんなに時間がかかった。
 >レン|What do you need me to do?|僕、何をしたらいい？
 >相方|Tell them where we are. Last time I ordered a taxi here, it went to the wrong door.|場所を伝えて。前にここでタクシー呼んだら違う入口へ行っちゃったの。
-二人がかりで地図を押さえ、朝、相方が自分で印をつけた上の駅をカミラの地図の上の駅に合わせた。パン屋の丸が半分、表通りにはみ出す。斜度屋が左腰の定規に手をかけた。
+二人がかりで地図を押さえ、朝、相方が自分で印をつけた上の駅をカミラの地図の上の駅に合わせた。パン屋の丸が半分、表通りにはみ出す。丸一つに入口が二つ。レンは鉛筆の先で上と下を行き来した。斜度屋が左腰の定規に手をかけた。
 >レン|Which door did the taxi go to last time?|前のタクシーはどっちに行ったの？
->相方|Down by the till. The driver was looking straight up at me.|下のレジの方。運転手さん、真下から私を見上げてた。
+>相方|The one by the till. I could see the top of the cab. He could see the soles of my shoes.|下のレジの方。私には車の屋根が見えて、向こうには私の靴の裏が見えたよ。
 電話の向こうでトマスが配達口の位置を聞き返した。店の正面なら階段の下だ。斜度屋が左手で定規を抜く。炭色の布が一度、通りをまるごと隠した。今度は自分で右の肘に掛けて、柿色の編み地で押さえ込んだ。子供の頃に二人で名前を刻んだ辺を、地図の上で裏口に面した通りにぴたりと当てた。レンは彼の指先の字を拾って、一文字ずつカミラに伝えた。赤い札のところから、もう一人の係が手を振っている。
 >カミラ|We're by the back door, one street up from the shop.|店から一本上の通り、裏口のところよ。
 >トマス|I see it on the map now. Can you see someone waving?|今、地図で分かった。誰かが手を振ってるのが見える？
@@ -400,9 +400,9 @@
 >レン|Excuse me. Did you come up from the square?|すみません、広場から上がってきたんですか？
 >客|Yes. See that blue door? The detour starts just past it.|ええ。あの青い戸が見える？　少し先から迂回路に入れるよ。
 >カミラ|I know where that comes out. Come on, Ren.|どこに出るか分かった。行こう、レン。
-青い戸口でまた歓声が上がりかけた。今度はレンも一緒に息を詰めた。ラジオの声がひときわ高くなり、長く尾を引いて途切れた。さっき道を教えてくれた客が椅子を一脚担ぎ上げ、照れくさそうに笑った。
+青い戸口でまた歓声が上がりかけた。今度はレンも一緒に息を詰めた。ラジオの声がひときわ高くなり、長く尾を引いて途切れた。さっき道を教えてくれた客の片脚が、空を蹴っていた。男は照れくさそうに笑って、椅子を一脚担ぎ上げた。
 >レン|Did they play the penalty again?|またあのＰＫを流したんですか？
->客|Third time today. I hit the post all three times.|今日三度目だよ。三度とも、俺の蹴った球がポストに当たった。
+>客|Third time today. You'd think by now I'd know how to miss that post.|今日三度目だ。俺もそろそろポストをよけて蹴れそうなもんだけどな。
 >カミラ|You should try the other corner next Saturday.|来週の土曜は逆の隅を狙ってみたら？
 男はちょっと考えて椅子を担ぎ直し、左足でひょいと蹴るまねをした。迂回路の角で振り返ると、椅子を下ろした男がもう一度、今度は大きく助走をつけていた。
 >レン|Was that your dad?|今の人、お父さん？
@@ -447,9 +447,9 @@
 二人はとうとう三度もゴールをやり直した。今度は笑い声が大きすぎて鐘が聞こえない。トマスが机の下からラジカセを出し、赤いボタンの上にひとさし指を置いてみせた。
 >トマス|I'd like to record one for the friend who couldn't make it. All right with you two?|来られなかった友達に一回分、録ってやりたいんだ。二人ともいいかい？
 >参加者|Fine by me. Can I have a go at ringing it?|いいとも。今度は僕が鳴らしてみていいかい？
-石を取った男に鐘を渡した。きれいに二度鳴った。少し間を置いて、ラジカセからもう二度。トマスがカミラにラジカセを渡した。くすんだスピーカーの網に小さな穴があいている。
+石を取った男に鐘を渡した。きれいに二度鳴った。少し間を置いて、ラジカセからもう二度。トマスがカミラにラジカセを渡した。くすんだスピーカーの網に小さな穴があいている。カミラが右の親指を当て、今も熱いかのように、すぐに引っ込めた。
 >カミラ|Is this the one I tried to fix?|これ、私が直そうとしたやつ？
->トマス|See that little hole? That's where the hot end went.|その小さい穴、見える？　そこにこての熱い方が当たったんだ。
+>トマス|See that hole? You left your mark on my radio too.|その穴、見える？　僕のラジオにもこての跡を残してくれたんだよ。
 >カミラ|I always wondered where I'd put it down.|どこに置いたのか、ずっと気になってたの。
 親友に聞かせるなら、走りたがるレンの足音も欲しかったとカミラが言った。カミラがラジカセを巻き戻して鐘の音を携帯に録り始めたので、鐘に続いてつま先を二度、鳴らしてみた。靴からめくれたテープが石畳に貼りついて、ぺり、ぺり、となんとも間の抜けた音がした。
 >カミラ|Can I send her that bit too?|今のも一緒に送っていい？
@@ -490,9 +490,9 @@
 >カミラ|Would it help if I held one end for you?|こっちの端、持ってようか？
 >レン|Thanks. Can you move it up a bit? There, right along the ridge.|ありがとう。もう少し上げてくれる？　そこ、ちょうど尾根に沿うところ。
 >カミラ|You'll have to hurry. I'm on tiptoe here.|急いでね。私、さっきからつま先立ちよ。
-画面の隅にカミラの親指のやけどの痕が小さく写った。この指の話をピラールにして笑わせたかった。いつ会える、と聞いてみたかった。指が入らないように寄ってもう一枚撮った。港からピラールへ、赤い試し紙の線と丘の稜線を重ねた二枚目を送る。添えたのは港の名だけだ。
+画面の隅にカミラの親指のやけどの痕が小さく写った。この指の話をピラールにして笑わせたかった。いつ会える、と聞いてみたかった。指が入らないように寄ってもう一枚撮った。港からピラールに送るのは、赤い試し紙の線と丘の稜線を重ねた二枚目だ。「いつ会える？」と打ってみた。返事を待ちながら次の町へ行く自分が目に浮かんだ。問いを消し、港の名だけ添えて送った。
 >カミラ|Do you want me to hold it up again?|もう一度、持とうか？
->レン|Thanks. I got the one I wanted.|ありがとう。撮りたかったのが撮れたよ。
+>レン|No, thanks. The red line meets the hill exactly where I wanted it to.|ううん、ありがとう。思ったところで赤い線と丘がぴったり重なったよ。
 最初の一枚を二人で見た。右の親指と、その向こうに小さく白い手すり。昨日、斜度屋の黒い靴が通っていったところだ。こちらを一枚、カミラにもらってほしかった。
 >レン|Would you like the one with your thumb in it?|親指が入った方、もらってくれる？
 >カミラ|Yes, please. I want to show you something.|うん、ちょうだい。見せたいものがあるの。

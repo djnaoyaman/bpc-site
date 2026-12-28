@@ -1,4 +1,4 @@
-import data from './data.mjs?v=c49926feb224e67c';
+import data from './data.mjs?v=6e4ab8abcc6d3960';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -185,7 +185,11 @@ function renderEpisode(r){
   ev.currentTarget.querySelector('span').textContent=readIds.has(r.id)?'済み · 取り消す':'にする';
   document.querySelector('#read-message').textContent='読了 '+readIds.size+' / '+full+' 話'+(saved?'':'（このブラウザでは保存できません）');
  });
- document.querySelector('#translation')?.addEventListener('click',ev=>{translate=!translate;saveProgress();ev.currentTarget.setAttribute('aria-pressed',translate);ev.currentTarget.querySelector('span').textContent=translate?' ON':' OFF';document.querySelectorAll('.translation').forEach(el=>el.hidden=!translate)});
+ document.querySelector('#translation')?.addEventListener('click',ev=>{translate=!translate;
+  const saved=saveProgress();
+  const message=document.querySelector('#read-message');
+  if(message)message.textContent='読了 '+readIds.size+' / '+full+' 話'+(saved?'':'（和訳の設定はこのブラウザでは保存できません）');
+  ev.currentTarget.setAttribute('aria-pressed',translate);ev.currentTarget.querySelector('span').textContent=translate?' ON':' OFF';document.querySelectorAll('.translation').forEach(el=>el.hidden=!translate)});
 }
 let renderedUrl;
 function route(focus=false){

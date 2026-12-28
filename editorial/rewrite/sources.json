@@ -1655,5 +1655,27 @@
     "reported": "サマルカンド地方などの縦型の窯と、内壁に生地を貼り付けて焼く工程、焼き上がりの香り。",
     "adapted": "市場の店、焦げ目で選ぶ一枚、工房へ持っていくパンの注文は創作。",
     "kind": "context"
+  },
+  "np07": {
+    "kind": "context",
+    "title": "Alpine Ascents International / Everest Base Camp Trek",
+    "url": "https://www.alpineascents.com/treks/everest-base-camp-trek/",
+    "reported": "ベースキャンプから見るヌプツェの壁と、エベレストの西肩に遮られる山頂。",
+    "adapted": "別の見晴らしから見た頂を、氷河のそばで探す。雲、手帳と人物は創作。日程を推奨するものではない。",
+    "related": [
+      "np03",
+      "np06"
+    ]
+  },
+  "np08": {
+    "kind": "context",
+    "title": "Mountain Photography / Kala Patthar Panorama",
+    "url": "https://www.mountainphotography.com/photo/kala-patthar-panorama/",
+    "reported": "カラパタール側の写真で遠いエベレストと手前の稜線の位置関係を参照。",
+    "adapted": "写真の転載、模写なし。作中の観察位置と見え方、絵帳の描線は創作。",
+    "related": [
+      "np03",
+      "np07"
+    ]
   }
 }

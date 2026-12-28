@@ -23,7 +23,7 @@ studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 root = os.environ.get("BPC_READER_URL", "http://127.0.0.1:8803/rewrite/")
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
-dedicated_nepal_ids = {f"np-{number:02}" for number in range(1, 10)}
+dedicated_nepal_ids = {f"np-{number:02}" for number in range(1, 13)}
 expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo", "we", "ee", "us") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
@@ -114,13 +114,17 @@ def check_dialogue_and_navigation(page, episode_id):
 
 
 def check_translation_toggle(page):
+    page.evaluate("""() => {window.originalSave = Storage.prototype.setItem; Storage.prototype.setItem=()=>{throw new Error("blocked")}}""")
     toggle = page.locator("#translation")
     toggle.click()
     expect(toggle).to_have_attribute("aria-pressed", "false")
+    expect(page.locator("#read-message")).to_contain_text("和訳の設定はこのブラウザでは保存できません")
+    page.evaluate("() => { Storage.prototype.setItem=window.originalSave;delete window.originalSave }")
     expect(page.locator(".translation:visible")).to_have_count(0)
     expect(page.locator('.dialogue p[lang="en"]').first).to_be_visible()
     toggle.click()
     expect(toggle).to_have_attribute("aria-pressed", "true")
+    expect(page.locator("#read-message")).not_to_contain_text("保存できません")
     expect(page.locator(".translation").first).to_be_visible()
 
 
@@ -450,12 +454,12 @@ with sync_playwright() as playwright:
         # Close the decoded bitmaps between groups. A single reader tab retaining
         # every full-size panel can exhaust the renderer on small CI machines.
         panels = 0
-        for offset in range(0, len(manga_ids), 3):
+        for offset in range(0, len(manga_ids), 2):
             batch = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
             batch.set_default_timeout(90000)
             batch.on("pageerror", lambda error: errors.append(str(error)))
             try:
-                panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+3])
+                panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+2])
             finally:
                 batch.close()
         assert panels == sum(len(releases[episode_id]["manga"]["assets"]) for episode_id in manga_ids)

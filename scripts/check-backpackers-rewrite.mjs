@@ -531,7 +531,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- ...Array.from({length:9},(_,index)=>'np-0'+(index+1))
+ ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;
  if(!manga)continue;
@@ -541,5 +541,6 @@ for(const id of [
   assert.deepEqual(scene.map(p=>p.panel),[index+1],'Reviewed panel order '+id+' scene '+(index+1));
  }
  assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'Distinct reviewed panels '+id);
+ assert.equal(new Set(manga.scenes.flat().map(p=>p.alt.normalize("NFKC").trim())).size,ep.scenes.length,"Distinct panel descriptions "+id);
 }
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,drawnManga:stats.drawnManga,drawnPanels,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

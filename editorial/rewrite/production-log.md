@@ -1149,3 +1149,44 @@ SG02のニュージーランド出身ノアを同一人物と解釈し、留め�
 - GPT-6.1 Terra による別検品で指摘のあった袋のＶ字と靴先は再作画後に改善。湯気と台紙は受け渡し時の画像に疑義が残ったため、最終WebPを拡大して編集側で再判定。鉛筆は卓の上、紙に触れるのは指。台紙の下辺には親指から続く細字の跡がある。画面から撮影者名を判読させる意図はない。日付・名義の意味は日英の本文を併読。終盤の差し替えに独立検品済みの印は付けていない。旧13話は縮小比較、全コマの再精査は継続。
 - 写真売りの四面と動作は衣装ガイドへ追記。既存の研究29人を縮小比較し、秒針師と拍取りの動作研究を別パスへ追加。フェルメール編・KPPの資料は読むだけに留めた。
 - 今回の脚本55話は600場面1,180対訳。Node検査で全ID、原稿と台詞、既存443話・3,188台詞・2,062フレーズ・対象外111話、再生成一致を確認。Chromiumで320/390/1280px各332話の見出し、話者・英日、前後リンク、横幅の差異0。390pxでNP08、NZ01、AU08の実画面も確認。改稿版は制作中のため noindex,follow を維持。
+
+## 第45制作実行　2026-12-28
+
+起点 323973c5c6e675ff5238a3d1485a1ddfc69d7522。前回の Pages 組み込み dynamic は [52251298964](https://github.com/djnaoyaman/bpc-site/actions/runs/52251298964) 成功。専用実行の重複と main を照合。今回のデプロイは反映後にコミット単位で照合する。
+
+4章39話を383場面・805対訳に改稿。全31章332脚本、構成稿0。2,957→3,016場面、6,023→6,155対訳、資料195→197件。漫画71→74話、589→616コマ。公開用音声と完成版はともに0。
+
+### ネパール 第72〜74話
+
+卓の木目を地図に見立て、今いる宿と一つ手前の宿を指でたどる。左折する洗濯機はまた来る口実。絵帳で最初に描いた遠い頂とレンが初めて目にした手前の線を区別。カラパタール側の眺望とキャンプからの西肩を np08・np07 に分けた。気候、会話、行程は創作。トビーの借りを三つの指で精算し、宿のパンの穴で再会の話題ができる。隣の絵帳を探すレンが、船の往復を調べる。
+
+### トルコ 第75〜86話
+
+全12話を98場面・日英230組から110場面・265組に改稿。各話9〜10場面、20〜25組、地の文955〜1097字。見出しと資料IDは維持。セリンが百枚目を刷り直す手と、誘いを断る自由を自分で選ぶ声を描いた。東京で見送れなかった律の弁当袋とギョレメでの見送りをつなぎ、レンは次の行き先を聞かずにいられないのに、リナに会いたい日付を書けない。ケマルは仲間に電話し、訂正の成否は保留。引き札屋の衣装v2を四方向から確認。右の白い袖口と左胸の封筒、折り跡・V字・星を区別。
+
+- [Şehir Hatları](https://sehirhatlari.istanbul/en/seferler/domestic-trips/inner-istanbul-ferry-lines/kadikoy-karakoy-eminonu-163/) の両岸の航路、GoTürkiyeの[カドゥキョイ市場](https://goturkiye.com/gastronomy/blog/istanbul-is-the-new-cool-shopping-at-its-best)と[シミット、茶、チーズ](https://goturkiye.com/branding/press-releases/iconic-street-food-from-istanbul)、UNESCOの[コーヒーと読書、粉占い](https://ich.unesco.org/en/rl/turkish-coffee-culture-and-tradition-00645)を照合。個別の店、台車、手紙、勤務記録と相談は創作。
+- [Ali’s Adventures](https://aliadventures.com/westbound-from-cappadocia-thinking-on-our-feet/) はコニャで職員が窓口に案内した本人の記録。[Gail’s Tales](https://ggailstales.substack.com/p/six-weeks-backpacking-turkiye-the) はギョレメの宿で朝の茶を囲んで歩き仲間が集まる記録。脚本の出発地・便・同行者・迷う理由は創作。別経路のtr01本文は今回取得できず、照合根拠には含めていない。
+- [UNESCO](https://whc.unesco.org/en/list/357) の浸食地形・岩を掘った住居と礼拝の場、[GoTürkiye](https://goturkiye.com/cappadocia) の妖精の煙突を確認。家族写真の場所、通行状況、宿の間取りとワルツは創作。
+
+### モロッコ 第87〜98話
+
+全12話を99場面・日英194組から127場面・250組に改稿。各話10〜12場面、19〜24組、地の文1025〜1243字。見出しと資料IDは維持。律に送る靴の写真から、わざと迷って少年を待つ朝へ。椀五十個と部屋代で仲違いした二人は受注前の相談を約束する。レンはヤスミンと海へ行く金があっても、リナへの返事を先延ばしにしたくなくて出発を選ぶ。型取り屋の衣装研究v2を四方向から確認。橙の裏が見える右腰の箱と斜めの裾を分け、荷紐に絡む角と椅子をこする動きに反映した。
+
+- [UNESCO](https://whc.unesco.org/en/list/170/)の旧市街の構成、モロッコ政府観光局の[門の装飾](https://www.visitmorocco.com/en/travel/fez/medina)と[工芸の案内27頁](https://www.visitmorocco.com/sites/default/files/atoms/files/maroc-ang.pdf#page=27)、[Archnet](https://www.archnet.org/sites/6356)の外側の青と内側の緑を照合。路地の道順、音を目印にする地図は創作。
+- [My Moroccan Tileのフェズ工房](https://mymoroccantile.com/pages/our-production-process)で陶片を伏せて組む工程を確認。夜の教室で表を上にして貼る練習、工房の人物、価格、札、契約と事件は創作。
+- [iluv2xploreの旅行記](https://iluv2xplore.com/2015/04/07/its-all-about-the-food-and-family/)はエッサウィラの料理教室でタジンを作り、夕食に人が増えた本人の記録。フェズの母の台所、料理の呼び名と宿のスープは創作。
+
+### エジプト 第99〜110話
+
+全12話を100場面・日英195組から119場面・226組に改稿。各話9〜12場面、18〜21組、地の文954〜1233字。見出しと資料IDを維持。南行でレンが降りかけた駅を帰りにも通り過ぎ、マリアムも一緒に降りるつもりだったと知る。客席に残った手の感触から、リナに会いたいと伝える電話へ。ユースフの給料の遅れが青幕の値段に重みを持たせ、劇団は巡業後に帳簿を開く。幕屋v2の四方向を確認し、左肩から背の透過布、右白袖、作業員の手の順に視線を誘導した。
+
+- 観光考古省の[ギザ台地](https://egymonuments.gov.eg/archaeological-sites/giza-plateau/)と[ルクソール神殿の七本二列の大列柱](https://egymonuments.gov.eg/monuments/luxor-temple)、[UNESCOの古代テーベ](https://whc.unesco.org/en/list/87)を照合。食堂の窓、散歩道、劇団、公演と売却話は創作。
+- [TRCの天幕職人の通り](https://www.trc-leiden.nl/trc-needles/regional-traditions/middle-east-and-north-africa/pre-modern-middle-east-and-north-africa/street-of-the-tentmakers-cairo-egypt)と[ANU Press掲載の研究](https://press-files.anu.edu.au/downloads/press/p288791/html/ch03.xhtml?page=5&referer=)でカイロの通りと木綿のアップリケを確認。舞台幕と衣装は独自設定。[chiara dorsiのダハブ滞在記](https://chiaradorsi.substack.com/p/my-time-in-dahab-egypt)の皿洗いと翻訳を介した会話を架空のルクソールの宿へ移した。
+- eg05とeg10のPDF本文は今回取得できず、公式観光サイトの[ルクソール](https://www.experienceegypt.eg/en/City/22/luxor-)で東西岸・渡船・炒り落花生を、[食文化](https://www.experienceegypt.eg/en/home/culture)でそら豆のフールとパンを照合した。乗り場、弁当の味、旅程は創作。
+
+### 作画・音声・検査と次回
+
+- GPT-6.3 Astra でトルコ・モロッコ・エジプトを分担。image_gen で作画、GPT-6.1 Terra が人物、重複構図、四面研究との対応、選び直したコマを別途照合。採用画像は画像変換後に寸法とハッシュを記録。漫画35案から27採用、8案を不採用。うち高所の花2案と重複構図1案を再制作、ほか5案は描線、写真、氷、手袋、靴の別案。皿を原寸で数え、三切れ目を置くタイミングを本文に追加した。第72〜74話に差し戻し残0。初期13話の全コマ原寸再審査は継続。衣装は別集計で5案から2点を研究保存、3案不採用。新作画は残258話。
+- FFmpeg libflite を非公開の尺確認に使用。仮読み39話805組、24 kHz、計2,513.496秒。Python で入力、話者、サンプル境界とレベルを検証。np-11、tr-01、ma-02、eg-02 の各2番を試聴。Nuptse の原綴りを保持し、仮読みだけ Noop tsay とした。現地語の最終発音、全編の演技と同期は要再審査。既存音声を転用せず、費用・配役の確認できない音声生成は行わなかった。
+- Node.js で332ID、構成稿との区別、台詞・和訳・重複・画像・再生成、既存443話、対象外111話、既存3,188台詞と2,062フレーズを検査。Chromium で320、390、1280pxの全332話の見出し・日英と話者・前後リンク・横幅に差異なし。390pxの第73・75・94話を目視。和訳切替が保存できない場合の通知を追加。画像全件デコードと全話巡回を同時に行うとブラウザが終了したため、以後は順に実行。改稿版は noindex,follow 維持。
+- 次回はこの記録を含む main の dynamic と公開画面を照合し、第75話カドゥキョイの積み荷から作画。第111話メキシコ以降の再推敲、初期13話の等倍検品、未確認の衣装・配役・全話音声を継続。デプロイ後の結果は実行報告と次回の起点に記す。

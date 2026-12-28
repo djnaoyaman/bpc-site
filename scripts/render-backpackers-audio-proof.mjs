@@ -17,6 +17,9 @@ const voiceMap={
  '乗客':'awb','撮影担当':'rms','通行人':'kal16','映写技師':'awb','友人':'rms','記録担当':'awb','管理人':'rms','知人':'slt',
  '老人':'awb','家族':'slt','窓口係':'kal16',
  'カストディアン':'awb','会場管理者':'awb','助手':'kal16','花屋':'slt','作業員':'kal16','観客':'awb','売り手':'awb','店の人':'slt','受付係':'slt','修理屋':'kal16',
+ 'ブロークンヒルの上段の旅人':'kal16','八つの鍋の女性':'slt','ネルの父':'awb','ネルの叔母':'slt','鍋の女性の息子':'rms',
+ '父':'awb','叔母':'slt','新入り':'kal16','同室の青年':'kal16','朝の店の人':'slt','通りの客':'rms','来場者':'awb','パン屋':'awb','野菜売り':'awb','仲間':'kal16','見学者':'awb','案内の人':'slt','女の子':'slt','母親':'slt',
+ 'フェズの茶屋の主人':'awb','椀を持った女性客':'slt','フェズの陶器店主':'awb','フェズの陶器店の売り子':'rms','少年':'slt',
  'イドリス':'awb','ラシード':'kal16','型取り屋':'kal16','ヤスミン':'slt','ヤスミンの母':'slt','サミア':'slt','マリアム':'slt','ユースフ':'awb','幕屋':'kal16','大学生':'kal16','旅仲間':'awb','主人':'awb','職人':'awb','責任者':'awb',
  '湖畔の客':'awb','扇風機の客':'slt','湖畔の店主':'slt',
  'トビー':'awb','ジョー':'slt','イスタンブール行きの旅人':'slt','宿の娘':'slt','パサンの友人':'kal16','自転車の人':'kal16',
@@ -33,7 +36,7 @@ const voiceMap={
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
  'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb','ベン':'awb','配達員':'kal16'};
 // Local timing proxy only. Keep canonical spellings in the manuscript and report.
-const report={schema:1,cueVersion:5,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
+const report={schema:1,cueVersion:6,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
  if(!ep||ep.status!=='script')throw Error('Unknown script '+id);

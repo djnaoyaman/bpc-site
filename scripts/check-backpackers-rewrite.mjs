@@ -231,7 +231,10 @@ for(const e of data.episodes){
  const roles=e.id==='vn-01'?{2:'湖畔の客',4:'湖畔の店主',6:'湖畔の店主',12:'扇風機の客'}:
   e.id==='tr-09'?{3:'ジョー',17:'イスタンブール行きの旅人'}:e.id==='tr-10'?{1:'ジョー'}:
   e.id==='np-07'?{6:'ディンボチェの女主人',9:'ディンボチェの女主人'}:{};
- recorded.forEach((line,i)=>assert.equal(line.castRole,roles[i+1]??line.speaker,line.lineId+' casting'));
+ const roleMap=e.countryId==='au'?{'カメラの男':'二針','旅人':'ブロークンヒルの上段の旅人','客':'八つの鍋の女性','父':'ネルの父','叔母':'ネルの叔母','青年':'鍋の女性の息子'}:
+ e.id==='ma-01'?{'主人':'フェズの茶屋の主人'}:
+ e.id==='ma-03'?{'客':'椀を持った女性客','店主':'フェズの陶器店主','売り子':'フェズの陶器店の売り子'}:{};
+ recorded.forEach((line,i)=>assert.equal(line.castRole,roles[i+1]??roleMap[line.speaker]??line.speaker,line.lineId+' casting'));
 }
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
@@ -313,6 +316,15 @@ for(const e of data.episodes.filter(e=>['sn','ke','zf'].includes(e.countryId))){
  for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R26 probable narrative inside dialogue '+e.id+' '+l.speaker);
 }
 for(const [id,markers] of [['sn-02',['奴隷貿易','祖父','空白']],['sn-03',['胸札','切り欠き','整理番号','立て替え']],['sn-06',['窓','補修材','管理人']],['sn-08',['濡れた紙','返す代金']],['sn-09',['胸札','待っていた人数']],['ke-01',['屋台','asante']],['ke-07',['木の円盤','見積書','利用範囲']],['ke-08',['帳面','代金','夜渡り']],['zf-03',['峡谷','ザンベジ川']],['zf-07',['白手袋','手帳','開かなかった']],['zf-10',['水煙','森','資料']],['zf-11',['ドーラ','宣伝用','写真']]])assert.ok(markers.every(k=>get(id).includes(k)),'R26 scene/continuity '+id);
+// R51: Australia, Taiwan and Uzbekistan read-through; preserve chapter boundaries.
+const r51Regions=['au','tw','uz'];
+const r51=data.episodes.filter(e=>r51Regions.includes(e.countryId));
+assert.equal(r51.length,24,'R51 coverage');
+for(const countryId of r51Regions)assert.equal(r51.filter(e=>e.countryId===countryId).length,8,'R51 chapter '+countryId);
+for(const e of r51){
+ assert.ok(e.scenes.length>=12&&e.scenes.every(scene=>scene.lines.length>=2)&&e.scenes.flatMap(scene=>scene.lines).length>=26&&e.scenes.reduce((n,scene)=>n+scene.text.length,0)>=1000,'R51 read-through regression '+e.id);
+ assert.ok(continuity.includes('|'+e.id+'|'),'Missing R51 continuity ledger '+e.id);
+}
 // R50: Argentina, Chile, New Zealand read-through and scene-level dialogue.
 for(const e of data.episodes.filter(e=>['ar','cl','nz'].includes(e.countryId))){
  assert.ok(e.scenes.length>=12&&e.scenes.every(scene=>scene.lines.length>=2)&&e.scenes.flatMap(scene=>scene.lines).length>=26&&e.scenes.reduce((n,scene)=>n+scene.text.length,0)>=1000,'R50 read-through regression '+e.id);
@@ -550,7 +562,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11',
+ 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-02',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;

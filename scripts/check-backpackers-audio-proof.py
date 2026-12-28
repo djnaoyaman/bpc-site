@@ -74,7 +74,7 @@ def check_pcm(path, row, start):
 
 
 def check_episode(folder, proof, script, voices, cue_version=1):
-    require(cue_version in (1, 2, 3, 4, 5), "Unsupported pronunciation cues")
+    require(cue_version in (1, 2, 3, 4, 5, 6), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -145,6 +145,32 @@ def check_episode(folder, proof, script, voices, cue_version=1):
             if episode_id == "tr-10" and role == "旅人":
                 require(scene_number == 1, f"{line_id}: unresolved Göreme role")
                 speaker = role = "ジョー"
+            if cue_version >= 6:
+                if episode_id.startswith("au-"):
+                    au_roles = {
+                        "カメラの男": ("二針", "awb"),
+                        "旅人": ("ブロークンヒルの上段の旅人", "kal16"),
+                        "客": ("八つの鍋の女性", "slt"),
+                        "父": ("ネルの父", "awb"),
+                        "叔母": ("ネルの叔母", "slt"),
+                        "青年": ("鍋の女性の息子", "rms"),
+                    }
+                    if role in au_roles:
+                        role, expected_voice = au_roles[role]
+                        require(row["voice"] == expected_voice, f"{line_id}: Broken Hill casting")
+                        speaker = role
+                fes_roles = {
+                    ("ma-01", "主人", 4): ("フェズの茶屋の主人", "awb"),
+                    ("ma-01", "主人", 5): ("フェズの茶屋の主人", "awb"),
+                    ("ma-03", "客", 4): ("椀を持った女性客", "slt"),
+                    ("ma-03", "店主", 7): ("フェズの陶器店主", "awb"),
+                    ("ma-03", "売り子", 6): ("フェズの陶器店の売り子", "rms"),
+                }
+                if any((episode_id, role) == key[:2] for key in fes_roles):
+                    require((episode_id, role, scene_number) in fes_roles, f"{line_id}: unresolved Fes role")
+                    role, expected_voice = fes_roles[(episode_id, role, scene_number)]
+                    require(row["voice"] == expected_voice, f"{line_id}: Fes casting")
+                    speaker = role
             require(row["castRole"] == role, f"{line_id}: wrong cast role")
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")

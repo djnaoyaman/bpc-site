@@ -628,7 +628,10 @@
     "url": "https://www.brokenhill.nsw.gov.au/Community/About-the-city/Outback-Museum-Stories/Sulphide-Street-Railway-and-Historical-Museum",
     "reported": "鉄道博物館の歴史と展示。",
     "adapted": "博物館の実物資料と架空のホール・二つの時刻の記録を区別する。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "au06"
+    ]
   },
   "au03": {
     "title": "Broken Hill City Council, Executive Manager Place Activation（2023年）",
@@ -651,7 +654,11 @@
     "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=51978EF7-EC4B-4823-A161-0FDD0B9BDBEE&id=371&l=EN",
     "reported": "歴史的な港と旧市街、古い通りと荷物を出し入れする側の構造。",
     "adapted": "二枚の地図、具体的な荷の入口の来歴、家族の仕事、公開許諾は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "tw05",
+      "tw06"
+    ]
   },
   "tw03": {
     "title": "Taiwan Tourism Administration, Lukang",
@@ -679,7 +686,10 @@
     "url": "https://uzbekistan.travel/en/o/konigil-village-and-meros-paper-mill/",
     "reported": "コニギルの手すき紙工房と伝統的な製紙技術の復興、紙の色や製造工程。",
     "adapted": "実在するコニギルの工房と架空のナヴォの工房は別。古い紙・保管・試し紙の治具と説明は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "uz10"
+    ]
   },
   "uz03": {
     "title": "David’s Been Here, Uzbekistan’s Ultimate Street Food – Rice Plov + Paper & Silk Workshop Tour（2019年）",
@@ -687,7 +697,8 @@
     "reported": "サマルカンドで現地の製紙工房と絹の工場を訪ね、食事をした旅行者本人の映像説明。",
     "adapted": "市場の店の会話、無地屋の額、材料・展示の条件は創作であり、動画内容を再現したものではない。",
     "related": [
-      "uz06"
+      "uz06",
+      "uz08"
     ]
   },
   "uz04": {
@@ -1281,7 +1292,8 @@
     "reported": "米・肉・香辛料・野菜などで作られるパロフを普段の食事やもてなし・行事で分け合う文化を記録。2016年代表一覧表記載。",
     "adapted": "宿の三人の食事、店、旅程と会話は創作。",
     "related": [
-      "uz03"
+      "uz03",
+      "uz09"
     ]
   },
   "kh06": {
@@ -1793,5 +1805,45 @@
     "url": "https://planetwhitley.com/the-unexpected-story-of-street-art-of-valparaiso-chile/",
     "reported": "下から振り返ると白黒の鍵盤に見える階段を記した紀行。",
     "adapted": "足で弾くピアノ、登場人物と競技は創作。"
+  },
+  "au06": {
+    "kind": "context",
+    "title": "NSW Government / Sulphide Street Railway and Historical Museum",
+    "url": "https://www.nsw.gov.au/visiting-and-exploring-nsw/locations-and-attractions/sulphide-street-railway-and-historical-museum",
+    "reported": "展示車両に乗れること、シルバートン・トラムウェイが鉱山から南オーストラリア州との境まで鉱石を運んだこと、銀・鉛・亜鉛を紹介。",
+    "adapted": "窓を挟んで見送りを交代する二人、そこから歩くホールや取材は創作。"
+  },
+  "tw05": {
+    "kind": "context",
+    "title": "彰化縣政府観光資訊網, 甕牆",
+    "url": "https://tourism.chcg.gov.tw/AttractionsContent.aspx?chk=9f8f9f15-8af1-4817-a389-8b1ddd72086d&id=148&l=TW",
+    "reported": "鹿港の中山路に残る甕牆と、酒甕を塀や窓に再利用したこと。",
+    "adapted": "二人の買い物、模型のコートのボタンと六つのビーズ、工房の照明は創作。"
+  },
+  "tw06": {
+    "kind": "context",
+    "title": "彰化縣政府観光資訊網, 吳益興蚵仔煎",
+    "url": "https://tourism.chcg.gov.tw/FoodContent.aspx?chk=7c6be187-1624-425e-bd42-c949cbc2eeb4&id=219&l=TW",
+    "reported": "鹿港で提供される蚵仔煎の一例。牡蠣と旬の青菜にたれを合わせる。",
+    "adapted": "作中は架空の屋台。箸袋の舟、食べ方、注文、客の会話も創作。"
+  },
+  "uz08": {
+    "title": "旅するぱんこ「シルクロードを辿る旅⑤ サマルカンド市民の台所シヨブバザールへ」",
+    "url": "https://note.com/nonp0125/n/nd5f5ff19be5f",
+    "reported": "本人の旅行記。市場の吊り籠、黄色いにんじん、プロフ、パンをひよこ豆のスープに浸して食べる様子。",
+    "adapted": "籠の売買、道案内、干し杏の量り売り、旅人の会話は創作。"
+  },
+  "uz09": {
+    "kind": "context",
+    "title": "Uzbekistan Travel, Samarkand",
+    "url": "https://uzbekistan.travel/en/i/samarkand/",
+    "reported": "ビビハニム・モスク脇の市場、干し果物、桑の樹皮、調理中に混ぜないプロフの地域例。",
+    "adapted": "注文の手違いや店、食卓の会話は創作。"
+  },
+  "uz10": {
+    "title": "旅する贈り物探検家 TERRA「Vol.9 シルクロードの町で出会った手仕事」",
+    "url": "https://note.com/_terra_gift/n/n73ac8d087c12",
+    "reported": "コニギルを訪れた本人の旅行記。手すき紙の厚み・凹凸、葉書。",
+    "adapted": "鞄の修理や工房での展示、人物と会話は創作。耐用年数は採用しない。"
   }
 }

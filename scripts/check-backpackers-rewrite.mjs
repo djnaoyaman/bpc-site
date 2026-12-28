@@ -150,11 +150,13 @@ for(const ep of data.episodes){
  assert.equal(Boolean(ep.artReview),Boolean(manga),'Generated review matches manifest '+ep.id);
  assert.equal(ep.media.manga,manga?.artDirection?.status==='pass','Only a full panel review counts '+ep.id);
 }
+let drawnPanels=0;
 for(const [id,release] of Object.entries(releaseRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.equal(ep.scriptSha256,release.scriptSha256,id);
  for(const old of release.previousManga||[])old.assets.forEach(checkPanelFile);
  if(release.manga){
+  drawnPanels+=release.manga.assets.length;
   assert.ok(ep.art&&release.manga.verified===true,id);
   const qa=release.manga.artDirection;
   assert.ok(qa&&qa.revision==='noir-r16'&&qa.version===release.manga.version,id);
@@ -226,7 +228,8 @@ for(const e of data.episodes){
  const recorded=batches.flatMap(b=>b.lines);
  assert.deepEqual(recorded.map(({castRole,...line})=>line),expected,e.id+' recording plan');
  for(const batch of batches)assert.deepEqual(batch.speakers,[...new Set(batch.lines.map(l=>l.castRole))]);
- const roles=e.id==='vn-01'?{2:'湖畔の客',4:'湖畔の店主',6:'湖畔の店主',12:'扇風機の客'}:{};
+ const roles=e.id==='vn-01'?{2:'湖畔の客',4:'湖畔の店主',6:'湖畔の店主',12:'扇風機の客'}:
+  e.id==='np-07'?{6:'ディンボチェの女主人',9:'ディンボチェの女主人'}:{};
  recorded.forEach((line,i)=>assert.equal(line.castRole,roles[i+1]??line.speaker,line.lineId+' casting'));
 }
 assert.equal(stats.script,332);
@@ -528,7 +531,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'np-01','np-02','np-03','np-04','np-05','np-06'
+ ...Array.from({length:9},(_,index)=>'np-0'+(index+1))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;
  if(!manga)continue;
@@ -539,4 +542,4 @@ for(const id of [
  }
  assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'Distinct reviewed panels '+id);
 }
-console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));
+console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,drawnManga:stats.drawnManga,drawnPanels,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

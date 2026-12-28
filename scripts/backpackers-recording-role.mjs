@@ -1,5 +1,9 @@
 // Scene indices are zero-based. Printed dialogue labels do not identify every role.
 export function recordingRole(id,sceneIndex,speaker){
+ if(id==='np-07' && speaker==='宿主'){
+  if(sceneIndex===2 || sceneIndex===3)return 'ディンボチェの女主人';
+  throw Error('Review Dingboche casting in scene '+(sceneIndex+1));
+ }
  if(id!=='vn-01')return speaker;
  if(speaker==='客'){
   if(sceneIndex===0)return '湖畔の客';

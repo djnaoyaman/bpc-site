@@ -15,11 +15,11 @@ const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'np-01','np-02','np-03','np-04','np-05','np-06'
+ ...Array.from({length:9},(_,index)=>'np-0'+(index+1))
 ]);
 const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');
-// Keep the R42 manga lineup and every baseline panel, including during recheck.
-for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12],['np',3]]){
+// Keep the R43 manga lineup and every baseline edition, including during recheck.
+for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12],['np',6]]){
  for(let number=1;number<=count;number++){
   const id=episodeId(countryId,number);
   const release=releaseManifest.episodes[id];
@@ -31,7 +31,7 @@ for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12
    versions=[firstVersion,firstVersion+1,firstVersion+2];
   }else if(id==='th-01')versions=[1,2];
   let panelCount=8;
-  if((countryId==='vn'&&number!==7)||countryId==='np'||(countryId==='in'&&number<=5))panelCount=9;
+  if((countryId==='vn'&&number!==7)||(countryId==='np'&&![4,5].includes(number))||(countryId==='in'&&number<=5))panelCount=9;
   if(id==='vn-12')panelCount=10;
   if(['kh-06','kh-07'].includes(id))panelCount=7;
   for(const version of versions){
@@ -43,6 +43,7 @@ for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12
     const filename='rewrite/versions/'+edition+'/panel-'+String(panel).padStart(2,'0')+'.webp';
     if(assets?.[panel-1]?.path!==filename)throw Error('Missing retained manga panel '+id+' '+filename);
    }
+   if(assets.length!==panelCount)throw Error('Unexpected panel in retained manga edition '+edition);
   }
  }
 }

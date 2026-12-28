@@ -1,4 +1,4 @@
-import data from './data.mjs?v=a912fe8c5f0f9761';
+import data from './data.mjs?v=c49926feb224e67c';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -71,7 +71,7 @@ function bindPanelViewer(){
  dialog.setAttribute('aria-describedby','panel-viewer-status');
  dialog.innerHTML=`<header><h2 id="panel-viewer-title">漫画のコマ</h2><button type="button" class="panel-close" autofocus>閉じる</button></header>
  <div class="panel-viewport" role="region" aria-label="コマの画像" tabindex="0"><div class="panel-feedback"><p role="status"></p><button type="button" class="panel-retry" hidden>再試行</button></div></div>
- <div class="panel-controls"><button type="button" class="panel-prev">前のコマ</button><button type="button" class="panel-zoom" aria-pressed="false">拡大</button><button type="button" class="panel-next">次のコマ</button><p id="panel-viewer-status" role="status"></p></div>`;
+ <div class="panel-controls"><button type="button" class="panel-prev">前のコマ</button><button type="button" class="panel-zoom" aria-pressed="false">拡大</button><button type="button" class="panel-next">次のコマ</button><p id="panel-viewer-status" role="status" aria-atomic="true"><span class="panel-position"></span><span class="panel-description"></span></p></div>`;
  main.append(dialog);
 
  const viewport=dialog.querySelector('.panel-viewport');
@@ -79,7 +79,8 @@ function bindPanelViewer(){
  const previous=dialog.querySelector('.panel-prev');
  const next=dialog.querySelector('.panel-next');
  const zoom=dialog.querySelector('.panel-zoom');
- const status=dialog.querySelector('#panel-viewer-status');
+ const positionLabel=dialog.querySelector('.panel-position');
+ const description=dialog.querySelector('.panel-description');
  const feedback=dialog.querySelector('.panel-feedback');
  const message=feedback.querySelector('[role=status]');
  const retry=feedback.querySelector('.panel-retry');
@@ -101,10 +102,10 @@ function bindPanelViewer(){
   setZoom(false);
   previous.setAttribute('aria-disabled',String(index===0));
   next.setAttribute('aria-disabled',String(index===panels.length-1));
-  status.textContent=(index+1)+' / '+panels.length+' コマ';
-
   const figure=panels[index].parentElement.cloneNode(false);
   const image=panels[index].querySelector('img').cloneNode();
+  positionLabel.textContent=(index+1)+' / '+panels.length+' コマ';
+  description.textContent=' '+image.alt;
   image.loading='eager';
   image.removeAttribute('fetchpriority');
   try{

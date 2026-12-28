@@ -74,7 +74,7 @@ def check_pcm(path, row, start):
 
 
 def check_episode(folder, proof, script, voices, cue_version=1):
-    require(cue_version in (1, 2), "Unsupported pronunciation cues")
+    require(cue_version in (1, 2, 3), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -111,11 +111,11 @@ def check_episode(folder, proof, script, voices, cue_version=1):
         expected = re.sub(r"\bOaxaca\b", "Wahaka", raw) if "spokenText" in row else raw
         if "spokenText" in row:
             expected = re.sub(r"\bJaipur\b", "Jai poor", expected)
-        if cue_version == 2:
+        if cue_version >= 2:
             require("spokenText" in row, f"{line_id}: missing voice cue")
             expected = re.sub(r"\bAma Dablam\b", "Ah mah Dah blam", expected)
             expected = re.sub(r"\bPraça Cairu\b", "Prah sah Kye roo", expected)
-            expected = re.sub(r"^R, E, N\. ", "Are. Eee. En. ", expected)
+            expected = re.sub(r"^R, E, N\. ", "Are. Eee. En. " if cue_version == 2 else "Are. E. En. ", expected)
         require(
             row.get("spokenText", raw) == expected
             and (folder / f"{line_id}.txt").read_text(encoding="utf-8") == expected,
@@ -131,6 +131,9 @@ def check_episode(folder, proof, script, voices, cue_version=1):
                 require(role is not None, f"{line_id}: unresolved Hanoi role")
                 require(row["voice"] == ("awb" if role == "湖畔の客" else "slt"), f"{line_id}: Hanoi voice")
                 speaker = role
+            if cue_version >= 3 and episode_id == "np-07" and role == "宿主":
+                require(scene_number in (3, 4) and row["voice"] == "slt", f"{line_id}: Dingboche casting")
+                speaker = role = "ディンボチェの女主人"
             require(row["castRole"] == role, f"{line_id}: wrong cast role")
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")

@@ -23,6 +23,7 @@ studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 root = os.environ.get("BPC_READER_URL", "http://127.0.0.1:8803/rewrite/")
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
+dedicated_nepal_ids = {f"np-{number:02}" for number in range(1, 10)}
 expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo", "we", "ee", "us") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
@@ -126,26 +127,26 @@ def check_translation_toggle(page):
 def check_filters(page):
     page.goto(root, wait_until="domcontentloaded")
     expect(page.locator("#search")).to_be_visible()
-    scripts_only = sum(
-        episode["status"] == "script" and "art" not in episode and not episode["media"]["audio"]
-        for episode in episodes
+    filters = {
+        "script": {e["id"] for e in episodes if e["status"] == "script" and "art" not in e and not e["media"]["audio"]},
+        "manga": {e["id"] for e in episodes if e["media"]["manga"]},
+        "recheck": {e["id"] for e in episodes if e.get("artReview", {}).get("status") == "recheck"},
+        "audio": {e["id"] for e in episodes if e["media"]["audio"]},
+        "complete": {e["id"] for e in episodes if e["media"]["published"]},
+        "outline": {e["id"] for e in episodes if e["status"] == "outline"},
+        "all": set(episodes_by_id),
+    }
+    assert page.locator('[name="stage"]').count() == sum(
+        bool(ids) or stage == "script" for stage, ids in filters.items()
     )
-    filters = {"script": scripts_only}
-    for stage, stat in [
-        ("manga", "newManga"), ("recheck", "mangaRecheck"), ("audio", "newAudio"),
-        ("complete", "completePublished"), ("outline", "outline"),
-    ]:
-        radio = page.locator(f'[name="stage"][value="{stage}"]')
-        if stats[stat]:
-            filters[stage] = stats[stat]
-        else:
-            expect(radio).to_have_count(0)
-    filters["all"] = stats["episodes"]
-    assert page.locator('[name="stage"]').count() == len(filters)
-    for stage, count in filters.items():
+    for stage, ids in filters.items():
+        if not ids and stage != "script":
+            continue
         page.locator(f'[name="stage"][value="{stage}"]').check()
-        expect(page.locator("#matches")).to_have_text(f"{count}話")
-        expect(page.locator(".episodes a")).to_have_count(count)
+        expect(page.get_by_role("status")).to_have_text(f"{len(ids)}話")
+        links = page.locator(".episodes a")
+        expect(links).to_have_count(len(ids))
+        assert set(links.evaluate_all("links => links.map(link => link.hash.slice(1))")) == ids, stage
     page.locator("#search").fill("nz-12")
     expect(page.locator("#matches")).to_have_text("1話")
     expect(page.locator(".episodes a")).to_have_attribute("href", "#nz-12")
@@ -162,11 +163,15 @@ def check_manga(page, episode_id):
         (scene) => scene.querySelectorAll('.art-panel img').length
     )""")
     assert scenes == [len(scene) for scene in manga["scenes"]], episode_id
-    if episode_id in {"np-01", "np-02", "np-03", "np-04", "np-05", "np-06"}:
+    if episode_id in dedicated_nepal_ids:
         assert scenes == [1] * len(episodes_by_id[episode_id]["scenes"]), episode_id
     alts = [panel["alt"] for scene in manga["scenes"] for panel in scene]
     expected = [asset_details(asset) + [alt] for asset, alt in zip(manga["assets"], alts, strict=True)]
     assert decode_images(page.locator(".art-panel img")) == expected, f"Panel mismatch: {episode_id}"
+    buttons = page.get_by_role("button", name="コマを拡大。", exact=False)
+    assert buttons.evaluate_all("""buttons => buttons.map(button => [
+        button.getAttribute('aria-haspopup'), button.getAttribute('aria-label')
+    ])""") == [["dialog", f"第{index}コマを拡大。{alt}"] for index, alt in enumerate(alts, start=1)], episode_id
     expect(page.locator("audio")).to_have_count(len(release.get("audio", {}).get("assets", [])))
 
     toggle = page.locator("#proof-toggle")
@@ -185,6 +190,9 @@ def check_manga(page, episode_id):
 def check_reading_progress(page):
     episode_id = "nz-12"
     open_episode(page, episode_id)
+    public_records = {"bpc:v1:read-episodes": '["nz-12"]', "bpc:v1:saved-phrases": '["example-phrase"]'}
+    page.evaluate("(records) => Object.entries(records).forEach(([key, value]) => localStorage.setItem(key, value))", public_records)
+    page.reload(wait_until="domcontentloaded")
     toggle = page.locator("#read-toggle")
     expect(toggle).to_have_attribute("aria-pressed", "false")
     toggle.click()
@@ -206,6 +214,7 @@ def check_reading_progress(page):
     toggle.click()
     expect(toggle).to_have_attribute("aria-pressed", "false")
     expect(page.get_by_role("status")).to_have_text(f"読了 0 / {stats['script']} 話")
+    assert page.evaluate("(keys) => keys.map(key => localStorage.getItem(key))", list(public_records)) == list(public_records.values())
 
 
 def check_panel_viewer(page, touch):
@@ -220,7 +229,8 @@ def check_panel_viewer(page, touch):
     close = dialog.get_by_role("button", name="閉じる")
     zoom = dialog.get_by_role("button", name="拡大")
     viewport = dialog.get_by_role("region", name="コマの画像")
-    status = dialog.locator("#panel-viewer-status")
+    announcement = dialog.locator("#panel-viewer-status")
+    status = announcement.locator(".panel-position")
     progress = page.evaluate("localStorage.getItem('bpc.rewrite.reader.v1')")
 
     panels.first.scroll_into_view_if_needed()
@@ -233,6 +243,8 @@ def check_panel_viewer(page, touch):
     expect(close).to_be_focused()
     expect(previous).to_have_attribute("aria-disabled", "true")
     expect(status).to_have_text(f"1 / {panel_count} コマ")
+    expect(announcement).to_have_attribute("role", "status")
+    expect(announcement).to_have_attribute("aria-atomic", "true")
     if touch:
         following.tap()
     else:
@@ -240,6 +252,11 @@ def check_panel_viewer(page, touch):
         expect(status).to_have_text(f"1 / {panel_count} コマ")
         page.keyboard.press("ArrowRight")
     expect(status).to_have_text(f"2 / {panel_count} コマ")
+    second_description = panels.nth(1).locator("img").get_attribute("alt")
+    expect(announcement).to_have_text(f"2 / {panel_count} コマ {second_description}")
+    expect(dialog).to_have_accessible_description(f"2 / {panel_count} コマ {second_description}")
+    if not touch:
+        expect(close).to_be_focused()
     for attribute in ("src", "alt"):
         expect(viewport.locator("img")).to_have_attribute(attribute, panels.nth(1).locator("img").get_attribute(attribute))
     if touch:
@@ -441,6 +458,7 @@ with sync_playwright() as playwright:
                 panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+3])
             finally:
                 batch.close()
+        assert panels == sum(len(releases[episode_id]["manga"]["assets"]) for episode_id in manga_ids)
         # All 31 regions, including the shorter scripts that predate expansion.
         # Release decoded images retained by Chromium during the full sequential pass.
         # Keep the final tab alive for the progress and browser history tests.

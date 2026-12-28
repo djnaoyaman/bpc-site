@@ -16608,6 +16608,591 @@
         }
       },
       "published": false
+    },
+    "np-07": {
+      "scriptSha256": "019442c1c55033d21682f2b18f80f7d8cf7e8b343d44ee21a94f8bc0a0472545",
+      "manga": {
+        "version": "np-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T16:47:32+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "石垣の角で腰をゆるめてから、空席に招かれるまで。卓下の背の低い腰掛けと、最後にレンが座る別の椅子を区別する。宿の青緑の前掛けと朱の上着、手帳と絵帳を離し、昼色の残る空から手元の明かりへ移す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-07-manga-v1/panel-01.webp",
+            "sha256": "abb96015d410756ff496d3dd2e4a9a520fa11879d7e49ae411c5d76ff4c17cd5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-07-manga-v1/panel-02.webp",
+            "sha256": "357be42ec04bf2546cbd013fa943245aeda307f2c378f2b9014b73de6a84b4cc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-07-manga-v1/panel-03.webp",
+            "sha256": "f597dd8d6e0d86a9fe9f4fe9ff5210db2d595c94d21a8b644e138340d08d66c8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-07-manga-v1/panel-04.webp",
+            "sha256": "6b12cabb5e1dd6a52db5543bb5c0f64838a8f4512478aca27bcd1bd91343f56b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-07-manga-v1/panel-05.webp",
+            "sha256": "95d6ce1f57c8079aecfb9c19776e21cafa801aeec490ca32cec2ca5ac35b0432",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-07-manga-v1/panel-06.webp",
+            "sha256": "0c8dd4de2033197d5a931c981f10d740218a16709c63e14deaa9c10cdf7b8b06",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-07-manga-v1/panel-07.webp",
+            "sha256": "1050b4d3cf4c86be90e45e6ee2827583e6b63cdec6173f492b771354b51f6725",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-07-manga-v1/panel-08.webp",
+            "sha256": "97107f33791af4e35857866c159ff2c8369385c1c290ca7192cbe169597846cb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/np-07-manga-v1/panel-09.webp",
+            "sha256": "e1c169dc8dda4e733586ae1901774a1d0de86bc70d85537f07266267b4831b0a",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "石垣の前でレンが腰のベルトをゆるめる。隣に座ったテンジンとパサンが待つ"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "卓の下にかがんだ灰色の帽子の男が、奥から小さな木の腰掛けを引き出す"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "空の器の前で、女主人が腰掛けから抜けた脚を手にすると皆が笑う"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "宿帳に書き込む女主人と帳場にいるパサン。レンは手をポケットに戻す"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "女主人が差し出す新しい角材の先に、四角く削り出した突起。レンは頬杖をついて見入る"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "携帯に見入るレンへ、卓の向かいからテンジンが鉛筆を差し出す"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "鉛筆画の茶碗から白い湯気が流れる。テンジンの指の先で湯気が横に寝る。奥でレンが手帳に書き込む"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "客の肩越しに、閉じた絵帳を抱き込むテンジン。レンが身をかがめて隣に座る"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "パサンとテンジンの間に背もたれのある椅子が一脚。レンが携帯を下げ、テンジンが空いた座面を叩く"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T16:47:32+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "石垣の角で腰をゆるめてから、空席に招かれるまで。卓下の背の低い腰掛けと、最後にレンが座る別の椅子を区別する。宿の青緑の前掛けと朱の上着、手帳と絵帳を離し、昼色の残る空から手元の明かりへ移す。",
+          "references": [
+            "np-04-manga-v1",
+            "np-06-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "ザックは石の上。雪の稜線とバックルを離し、革に掛かる指へ光を落とす。"
+            },
+            {
+              "panel": 2,
+              "notes": "足元から見上げると卓板の下の暗がりに手が届き、レンの膝の手前に空間が残る。"
+            },
+            {
+              "panel": 3,
+              "notes": "座面と短い脚の間に紫の遠景を挟む。前のコマの帽子と灰色のひげで荷運びの人を追える。"
+            },
+            {
+              "panel": 4,
+              "notes": "右の黒い袖を室内に溶かし、鍵の並ぶ壁を挟んで帳面の白と手の明度を分けた。"
+            },
+            {
+              "panel": 5,
+              "notes": "削りくずと鉋の上でほぞ先を左に向ける。金属の留め具で修理する図にはしない。"
+            },
+            {
+              "panel": 6,
+              "notes": "黒い画面の冷光と差し出す鉛筆の黄を分ける。文字を直接出さずに次の手帳へ渡す。"
+            },
+            {
+              "panel": 7,
+              "notes": "手前の白い跡と実際の青花の茶碗を縦に置き、紙と空間で同じ動きを繰り返す。"
+            },
+            {
+              "panel": 8,
+              "notes": "丸めた肩と床に向いた目線。卓の花と手前の荷物で二人を囲む。"
+            },
+            {
+              "panel": 9,
+              "notes": "手前に残る黒い袖口と椅子の面をつないだ。卓下にしまえる腰掛けとは高さも背もたれも違う。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "np-08": {
+      "scriptSha256": "7eb6f38518c66092c740db387114d5715e835791b831aebd1a030e4ad4852293",
+      "manga": {
+        "version": "np-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T16:47:33+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "窓の灰色と手の中の青を別の明るさに保つ。写真売りの右手から客の手へ移った台紙と、テンジンの側へ戻る視線を追う。炭色の厚い襟に錆赤が巻き、腰で絞り、脚の細さを見せる。名義も仲介屋の話も確認の途中に置く。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-08-manga-v1/panel-01.webp",
+            "sha256": "f4af3cfd56ed4e2e098c91920811e041b0549c79467817f16baa2ad690ca17cb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-08-manga-v1/panel-02.webp",
+            "sha256": "c9d48d818cfbf191bb1f45217541479ddca6568ff129062800cb5cf544924dd2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-08-manga-v1/panel-03.webp",
+            "sha256": "915996b5ae5ee5a38bc2e5bcac334d29438b54214e27112746ad1f4a39282f84",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-08-manga-v1/panel-04.webp",
+            "sha256": "cb33f0ddd4224beebd202721e965e537637318bb5499949ec52694996ad0c867",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-08-manga-v1/panel-05.webp",
+            "sha256": "03e9c1c3813d714e6bed8d297fc286c58cecc9449026f7707394fa5df44bbe87",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-08-manga-v1/panel-06.webp",
+            "sha256": "362895912e519a7e7f63ce073f9fb8b219bdafe30faebbbe0fba9304a45d076b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-08-manga-v1/panel-07.webp",
+            "sha256": "3ae989bd67e29033d890a8af0087b2907b04111e536513408b5cf9b92ecede27",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-08-manga-v1/panel-08.webp",
+            "sha256": "5898a14f8087eca72fae53a0c5f7cfb105eeac0378b4d111150a83fffddd9812",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/np-08-manga-v1/panel-09.webp",
+            "sha256": "e315fc0c329bd8e665c04155a4e3300cc335e41cdfd19775571036f4552dbf61",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "雲に閉ざされた窓を背に、錆赤の編み地を左肩に巻いた男が、右手で青空と雪山の写真を掲げる"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "写真売りが脚を組み、大きなＶ字の切り欠きがある白い袋から雪山の写真を取り出す。茶の折り返しが靴の上に見える"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "差し出された小さな写真の明るい雪の斜面に、レンとテンジンが身を寄せる"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "台紙の裏の隅を押さえる写真売りの大きな親指。端に細い印刷の跡。奥でレンが頬に手を当てている"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "丸眼鏡の客が台紙を裏返して顔を近づける。写真売りの手が紙から離れた"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "テンジンが胸を張って絵帳を開く。雲の下、女主人が腰掛けに金槌を当てている"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "左襟をつまむ写真売りの前で、絵帳を抱えたテンジンが叔母を見上げる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "客が財布に手を戻すと、写真売りは卓に置いた雪山の写真の縁に指を当てる"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "テンジンが立って腰掛けの絵を差し出す。束を腰に抱えた写真売りが肩越しに振り返る"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T16:47:33+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "窓の灰色と手の中の青を別の明るさに保つ。写真売りの右手から客の手へ移った台紙と、テンジンの側へ戻る視線を追う。炭色の厚い襟に錆赤が巻き、腰で絞り、脚の細さを見せる。名義も仲介屋の話も確認の途中に置く。",
+          "references": [
+            "np-04-manga-v1",
+            "np-06-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窓の稜線を描き直して白い縁の中だけに山を残す。本人左の襟と右の台紙が二つの頂になる。"
+            },
+            {
+              "panel": 2,
+              "notes": "低い位置から爪先と腰のくびれを結ぶ。右の写真、左の袋、背後の灰色を分け、窓には頂を出さない。"
+            },
+            {
+              "panel": 3,
+              "notes": "光の筋を右手で傾けた一枚に集めた。手前の卓と雲の間でパサンも写真を見る。"
+            },
+            {
+              "panel": 4,
+              "notes": "黒い袖から右の親指までを手前に大きく出す。指先まで巻き上がる紙の縁を切らない。"
+            },
+            {
+              "panel": 5,
+              "notes": "人物の間を横切る右腕を宙で止め、裏面に当たる光と右端の額の線をつないだ。"
+            },
+            {
+              "panel": 6,
+              "notes": "鉛筆画の中にも髷と前掛けを描き、雲の曲線と窓を対比。パサンが少年の絵に笑う。"
+            },
+            {
+              "panel": 7,
+              "notes": "右手に下ろした白い台紙と絵帳が別の物と分かる。少年と叔母の目線の間へレンが割り込まない。"
+            },
+            {
+              "panel": 8,
+              "notes": "丸眼鏡と財布は画面右、左からレンたちの目線が集まる。窓一面を影の濃い雲で閉じた。"
+            },
+            {
+              "panel": 9,
+              "notes": "背の錆色の重なりと白い紙束を離す。絵帳は少年自身が両手で開く絵に直した。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "np-09": {
+      "scriptSha256": "bf7b8995dc44679cf5823f5175f2c04986d81881f51bd8054ed2e0626b7e184b",
+      "manga": {
+        "version": "np-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T16:47:33+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "灰色の石と遠景の氷を横長の画面で対照し、点と豆、紅茶と控え、勝ち星と未払いの丸の読み間違いを重ねる。黄色い胴着と赤い上着で位置をつなぐ。帳面に夢中の二人と、次の宿まで気にするパサンを同時に追う。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-09-manga-v1/panel-01.webp",
+            "sha256": "36fc091cf5cef4c7631b44c08d1a00c9011fb730250c0d2720d7026f5fce5d8f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-09-manga-v1/panel-02.webp",
+            "sha256": "a3178137e602cba414dd29fe151a06159111553cbd77dbeb88d3cf941183417c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-09-manga-v1/panel-03.webp",
+            "sha256": "369a8fa31a6ba7fc6dff8666564f77d5bca11dc2a2612e3e524a7b16c040e169",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-09-manga-v1/panel-04.webp",
+            "sha256": "6f7dd99baba670b4c614cff354f89693046076d6aa85c6ab7b39dc30726d9bee",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-09-manga-v1/panel-05.webp",
+            "sha256": "272b2d250a132e8847dd4090a8ac341ca0992042e93bcc23dc28855fa88a7332",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-09-manga-v1/panel-06.webp",
+            "sha256": "29379b5dfe2efca04a09cd0c8cb706cbf802a13d68edbe6458c5de3d6e68207b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-09-manga-v1/panel-07.webp",
+            "sha256": "42cfb6515c4d57538c65747c978a08fe178a71d62bdfab64a886f32850a1c22c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-09-manga-v1/panel-08.webp",
+            "sha256": "b946b322beeed0a6ea6b845fa0a32d90be4f6b90646364810ab6f7f37458c62e",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "パサンが氷河の方を指す。三人の足元から遠くの小さな人影まで灰色の石の道が続く"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "手袋をしたテンジンが山の絵に大きな点を二つ打ち、レンが岩に肘をついてのぞく"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "絵の中に並ぶ人たちの間を、テンジンが片方の手袋で覆う。下に小さな靴が一足。隣でレンが身を乗り出す"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "卓上の細い勘定書を追うレンとテンジン。背後の窓際でパサンは電話をかけ直している"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "輪染みの残る紙を前に、レンが水筒を耳に当てる。テンジンは口に手を当てて笑っている"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "石造りの宿の外で、パサンが手袋を外し、肩に電話を挟んで書き取る。二人がのぞき込む"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "古い紙に耳がついた三つの丸。紙に見入るレンを、テンジンとパサンがにやにやしながら見ている"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夕日が石を照らす窓辺で、パサンが携帯を見て笑い、テンジンが絵帳の石を塗る。レンは頭を手で支えている"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T16:47:33+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "灰色の石と遠景の氷を横長の画面で対照し、点と豆、紅茶と控え、勝ち星と未払いの丸の読み間違いを重ねる。黄色い胴着と赤い上着で位置をつなぐ。帳面に夢中の二人と、次の宿まで気にするパサンを同時に追う。",
+          "references": [
+            "np-04-manga-v1",
+            "np-06-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "画面下の大きな礫を奥の粒まで小さくし、ザックの向こうの人影に距離の目盛りを置く。"
+            },
+            {
+              "panel": 2,
+              "notes": "芯先から離れた二点を黒く太らせ、細い稜線との筆圧の違いで豆に見せた。"
+            },
+            {
+              "panel": 3,
+              "notes": "顔の見えない群れと覆い切れない白い紙面。背中越しの腕と岩に置かれた手を分離する。"
+            },
+            {
+              "panel": 4,
+              "notes": "湯気のない三つの茶碗から紙の端へ斜光が続き、指でたどる勘定と通話中の人を分ける。"
+            },
+            {
+              "panel": 5,
+              "notes": "紙の輪から水筒の底に形をつないだ。耳と肩の間をあけ、目を見開いたレンに笑いを受けさせる。"
+            },
+            {
+              "panel": 6,
+              "notes": "朝の冷たい稜線と赤い袖の光を分けた。灰色の手袋は手前のザックに残す。"
+            },
+            {
+              "panel": 7,
+              "notes": "第66話のつけの印。罫線を取り、丸を三つだけ残した。数え違えたレンを同じ卓の二人が見守る。"
+            },
+            {
+              "panel": 8,
+              "notes": "三人を結ぶ窓枠の影は卓に斜めに落ちる。二軒目の返事が来た瞬間を選び、水筒が転がる動きは文章で続ける。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

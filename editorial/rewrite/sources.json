@@ -659,7 +659,8 @@
     "adapted": "市内散策、ナヴォと工房、紹介状、六つの穴の紙は創作。",
     "kind": "context",
     "related": [
-      "uz06"
+      "uz06",
+      "uz07"
     ]
   },
   "uz02": {
@@ -1647,5 +1648,12 @@
     "url": "https://aprendoenlinea.mineduc.gob.cl/node/1408",
     "reported": "第V州での呼び名パン・バティードと四つに分かれる形。",
     "adapted": "店の入口、分け方と会話は創作。"
+  },
+  "uz07": {
+    "title": "Uzbekistan Travel, The Uzbek flatbread",
+    "url": "https://uzbekistan.travel/en/o/uzbek-flatbread/",
+    "reported": "サマルカンド地方などの縦型の窯と、内壁に生地を貼り付けて焼く工程、焼き上がりの香り。",
+    "adapted": "市場の店、焦げ目で選ぶ一枚、工房へ持っていくパンの注文は創作。",
+    "kind": "context"
   }
 }

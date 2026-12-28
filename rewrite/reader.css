@@ -52,6 +52,7 @@ html:has(.panel-dialog[open]){overflow:hidden}
 .panel-viewport.is-zoomed figure{width:200%;align-self:flex-start;margin-left:0}
 .panel-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .panel-controls p{grid-column:1/-1;margin:0;text-align:center;color:var(--muted);font-size:13px}
+.panel-description{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 .dialogue audio{display:block;width:100%;max-width:100%;margin-top:10px;height:42px}.filter fieldset label{display:inline-flex;align-items:center;gap:5px;min-height:44px;cursor:pointer}.filter fieldset input{accent-color:#4c5b48}
 @media print{.dialogue audio,.panel-dialog,.panel-open span{display:none!important}}

@@ -14817,6 +14817,627 @@
         }
       },
       "published": false
+    },
+    "vn-10": {
+      "scriptSha256": "303a19294e383eb212cebc6da0dead3fcbf0ff398377025f4f07a977d2e86862",
+      "manga": {
+        "version": "vn-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T13:54:15+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "濡れた路地から机の高さまで視線を落とす。バオの右腰の留め具、紙の右端の欠け、手の震えを追い、ミシン越しの笑いに戻す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-01.webp",
+            "sha256": "65149cafd24c548ed77d6944a5ef2356683a8dd1d8927467026a5944feb972b5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-02.webp",
+            "sha256": "58a5be2f5a29e3458e543d2fc8f140043578bfac614176c305c28368ce8a5b1b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-03.webp",
+            "sha256": "d0e14271451dbd1c9c26cb1bab59238b75187444830d5b5515a8c075ff1e83de",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-04.webp",
+            "sha256": "2ffd348ca65c3c5cc8dc549e33b1af35b7547f87e46b025a8c922e36d84d0476",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-05.webp",
+            "sha256": "da6802fb221510bac9fae8c662f1c874e6b7a93dbeed7fb6e4aff37712ed8aed",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-06.webp",
+            "sha256": "2e388c637bfbde842473f0d8417e95b3d1259133ebbe8207877e5b04f8796a2f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-07.webp",
+            "sha256": "d700f0ef56fdf105732b6add8482d437750fb0a8d6ff7f8eedc89e6b230e3b6a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-08.webp",
+            "sha256": "a0c48d7db0cf981c331e986a84279ad5a38e7c149b27f8e502e8f36c6cd6eadf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-10-manga-v1/panel-09.webp",
+            "sha256": "bc384d838059e3b7b700bc97656a773c06292f9cd87cb17fc9267a430f5ea03d",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "母親のそばで、雨合羽の両袖を羽のように広げる子ども"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "バオが黒いミシンに手をかけ、リンが手元を見る"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが椅子を引き、母子が店の外へ急ぐ。手前の針のそばにはリンの手が残る"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "親指で押さえた用紙の右端が小さな三角形に欠けている"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "リンがバオから目を離さず机を叩く"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンが急須を傾け、リンの指が茶碗を支える"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "リンが母親に直した服を渡すそばで、トゥイと子どもが腕を広げる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "畳んだシャツを抱えたズエンの隣でレンが手帳に書き込む"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ミシンを挟んで笑うトゥイとリン"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T13:54:15+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "濡れた路地から机の高さまで視線を落とす。バオの右腰の留め具、紙の右端の欠け、手の震えを追い、ミシン越しの笑いに戻す。",
+          "references": [
+            "vn-09-manga-v1",
+            "vn-08-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "水を含んだ石畳の反射と袖口の黄糸で入口を示す。"
+            },
+            {
+              "panel": 2,
+              "notes": "バオの左肩から右腰への青灰銀の面と真鍮の留め具を対面で照合。"
+            },
+            {
+              "panel": 3,
+              "notes": "戸口への線を椅子が開け、残る左手で踏み込めない理由を示す。"
+            },
+            {
+              "panel": 4,
+              "notes": "空白を広く取り、鞄の留め具と紙の欠けを区別する。"
+            },
+            {
+              "panel": 5,
+              "notes": "相手の肩越しに瞳と指先の両方を見せる。"
+            },
+            {
+              "panel": 6,
+              "notes": "青い磁器の縁が触れる距離と二人の手首を確認。"
+            },
+            {
+              "panel": 7,
+              "notes": "冒頭の羽ばたきを反復。店の奥の二人と手前の受け渡しを分けた。"
+            },
+            {
+              "panel": 8,
+              "notes": "まとめ髪の位置と左手の支点、紙の明るさを確認。"
+            },
+            {
+              "panel": 9,
+              "notes": "金の装飾を暗い輪郭内に抑え、二人の笑顔に光を残した。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-11": {
+      "scriptSha256": "d5ea523c61e8551911c998d4db6b16341dffe770d0bd9eaca97e5840ac734ef7",
+      "manga": {
+        "version": "vn-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T13:54:16+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "卵をかばう手から、店を撮る両手、携帯を伏せずに画面を消す指へ。撮影のコマは札二枚と石を見せる構図に再制作。最後は二つの器の間を空けた。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-01.webp",
+            "sha256": "5614804068a7b0bea5b7fb4d11178bd2f6bbb411b7b434a26c4fff3c10934da5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-02.webp",
+            "sha256": "41627f814f24aa6123af95ff1287e931475ade03276f8bd51cb30359c178f082",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-03.webp",
+            "sha256": "cf4fd2968aafc11cc6f57babd4477d67d8c9ca9bb73ba61a1fca9cadd9c546b4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-04.webp",
+            "sha256": "0a293fc6f688fe16b58b1c00737d363580d8bac6f8ca2b4ac4b35fa72dbf6497",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-05.webp",
+            "sha256": "538cfbbdf3e8c1f07e915b559ed530355389736bac9b47e2c576a6afca56d724",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-06.webp",
+            "sha256": "b9b2ff263d1e5b3f28fe96f25340946291953ed1422fc1ad87f2ac419725db97",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-07.webp",
+            "sha256": "85c37e6dab5c2576f25327d0e2e71a560883369854b094fd223a3decb4abce1a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-08.webp",
+            "sha256": "4d57909376d841c24515f9ed7eb82c90654f3bee424d39c994440bf9dbb637a7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-11-manga-v1/panel-09.webp",
+            "sha256": "12d483f7fa647968dbc88d80a810e9deb8a1c7a5cd2e943d5ccde09c55dfbf82",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "卵をもう一つ運ぼうとする女性の前で、レンが二つの目玉焼きの皿をかばう"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "携帯を構えるレンの踵を、ズエンが足先でそっと止める"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "店先のリンとトゥイを撮るレン。二人の名札の間には石、ザックには黄色い糸飾り"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "窓口の男が申込用紙の欄を指し、レンは人差し指を一本立てる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "格子の影を顔に落とした男が、店の写真を映す携帯をのぞき込む"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "黒くなった携帯を手にレンが立ち去る。ズエンが扉を開けて待つ"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ズエンが絵本を開いて笑い、後ろでレンが本棚を見上げる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "宿でハルの電話を聞き、窓辺で笑うレン"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "川のそばで二杯のカオラウを前に、ズエンが真顔でレンを見る"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T13:54:16+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "卵をかばう手から、店を撮る両手、携帯を伏せずに画面を消す指へ。撮影のコマは札二枚と石を見せる構図に再制作。最後は二つの器の間を空けた。",
+          "references": [
+            "vn-09-manga-v1",
+            "vn-08-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "皿と手の間に暗部を作り、三つ目の卵を奥に分離。"
+            },
+            {
+              "panel": 2,
+              "notes": "後退する足と溝の位置を路面の高さから確認した。"
+            },
+            {
+              "panel": 3,
+              "notes": "再作画後に二つの札と重し、撮影側の糸飾りを再照合。"
+            },
+            {
+              "panel": 4,
+              "notes": "縦に並ぶ複数の欄と一人分の指を対置。"
+            },
+            {
+              "panel": 5,
+              "notes": "視線の先に先ほどの黄壁を小さく置き、男の接近を示す。"
+            },
+            {
+              "panel": 6,
+              "notes": "画面の黒を保ち、扉を支える手と通りをつないだ。"
+            },
+            {
+              "panel": 7,
+              "notes": "頁の鳥と二人の視線が別方向へ向く。"
+            },
+            {
+              "panel": 8,
+              "notes": "顔の電話側を影に沈め、頬と受話する指を抜く。"
+            },
+            {
+              "panel": 9,
+              "notes": "腕を組む二人の間に川の反射を入れ、書店での笑顔と区別。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-12": {
+      "scriptSha256": "69619aed04c9d01b0ece8e40f93ae26a31c42b3cab83e2801e15ec50622b4e53",
+      "manga": {
+        "version": "vn-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T13:54:17+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "朝食を一人でとる朝から、窓の外へ両手を挙げる別れまで。補修布を指す子どもと通学鞄の位置を直し、最後は車内の指に音を託す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-01.webp",
+            "sha256": "c7d111a16028cf56dc85cef2fbf2491b51240cd7ecce631f1a5ba9e4a53f244d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-02.webp",
+            "sha256": "19ca4d526f79fbdf249c1f6422af013f16d7b6047cffb8181f415ade64010455",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-03.webp",
+            "sha256": "499d059301bff81bd4e53d50a10e8a19e921067fa681ca56cccf2fa3f5c41e44",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-04.webp",
+            "sha256": "e8fdfe7106fe74add052792619ee32852147c0f2bfb2fc26b7308a215735a33b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-05.webp",
+            "sha256": "6d114d28b332382bd9a87394fd466e0cf018783d0476e9d693cce6031a30a4df",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-06.webp",
+            "sha256": "18ea2b43981d052a08c5aa1f32233933265956a886378da35404969816d1649f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-07.webp",
+            "sha256": "c2c016a4ab539969deed9b7940ca1ba1a0e37cf762a0f95c134d856ec5071853",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-08.webp",
+            "sha256": "4299fda9c5713ef960a7c368820b1a289a57c9624121f4d9c7bf2d3550e4ad47",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-09.webp",
+            "sha256": "6caf30b462e1e3e2e42c42679cb87c6003ef794e4a035b4b36207efb25d3cfbb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/vn-12-manga-v1/panel-10.webp",
+            "sha256": "18de39ef38a957c8ea204ef4c11e918f32b8839f6c138e7533994f84864fc37b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "朝の川べりでレンと店の主人が互いに指を一本立てる"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "丼の底に残った豚肉の一切れを箸でつまむレン"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "通学鞄を肩にかけた子どもが、褐色のザックの紺の当て布を指さす"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンが黄色い糸で紺の当て布の隅を縫い戻す"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "寝袋や靴下を順にザックに詰めるレン"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "海辺の椅子で、レンが山のてっぺんを宙に描き、ズエンが頬杖をつく"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ズエンが細い紙切れの文字を指し、レンが顔を近づける"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "ズエンが両腕を広げ、二人で運んだ箱の幅を示す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "手帳を膝に置いたレンが車の窓から両手を挙げ、ズエンが手を振り返す"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "流れる街並みが窓に映る車の中で、レンの指が膝を打つ"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T13:54:17+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "朝食を一人でとる朝から、窓の外へ両手を挙げる別れまで。補修布を指す子どもと通学鞄の位置を直し、最後は車内の指に音を託す。",
+          "references": [
+            "vn-09-manga-v1",
+            "vn-08-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "川の青と店内の黄を分け、対になる合図を読める高さに置く。"
+            },
+            {
+              "panel": 2,
+              "notes": "前夜の二つの器を一つに絞り、視線を丼に落とす。"
+            },
+            {
+              "panel": 3,
+              "notes": "奥のレンから肩紐を除き、トゥイの髪と服を直す。手前にリンとミシンを残す。"
+            },
+            {
+              "panel": 4,
+              "notes": "布を押さえる指と針を引く指を分け、黄色い糸を追える。"
+            },
+            {
+              "panel": 5,
+              "notes": "朝の斜光を寝具から床へ落とし、丸めた荷物を上から見せる。"
+            },
+            {
+              "panel": 6,
+              "notes": "グラス一つを二人の間に置き、空の青を保つ。"
+            },
+            {
+              "panel": 7,
+              "notes": "口と指を近づけ、紙面の細部を二人の目線で補う。"
+            },
+            {
+              "panel": 8,
+              "notes": "両掌の間の空間を海に重ね、もののないところに寸法を残す。"
+            },
+            {
+              "panel": 9,
+              "notes": "窓枠で内と外を分け、二本の腕が重ならない角度にした。"
+            },
+            {
+              "panel": 10,
+              "notes": "手前の指を大きく取り、反射した顔と進行方向を照合。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

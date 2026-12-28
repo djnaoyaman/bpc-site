@@ -490,7 +490,8 @@ const ledgerEpisodeIds=new Set(continuity.split(/\r?\n/).flatMap(line=>{
  return id&&note?.trim()?[id]:[];
 }));
 for(const [countryId,revision] of [
- ['np','R37'],['tr','R37'],['ma','R38'],['eg','R38'],['mx','R39'],['pe','R39'],['bo','R40'],['we','R40']
+ ['np','R37'],['tr','R37'],['ma','R38'],['eg','R38'],['mx','R39'],['pe','R39'],['bo','R40'],['we','R40'],
+ ['ee','R41'],['us','R41']
 ]){
  const chapter=scripts.filter(e=>e.countryId===countryId);
  const expected=original.filter(e=>e.countryId===countryId).map(e=>e.id);
@@ -505,7 +506,7 @@ for(const [countryId,revision] of [
 }
 for(const id of [
  'in-12','in-13','in-14',
- 'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09'
+ 'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12'
 ]){
  const manga=releaseRecord.episodes[id]?.manga;
  if(!manga)continue;

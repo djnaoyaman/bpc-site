@@ -36,7 +36,7 @@ assert len(expanded_ids) == len(set(expanded_ids)) == 201
 expanded_set = set(expanded_ids)
 assert expanded_set <= episodes_by_id.keys()
 assert len(episodes_by_id) == len(episodes) == 332
-chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8), "we": (8, 16), "ee": (8, 14), "us": (8, 14)}
+chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8), "we": (8, 16), "ee": (8, 16), "us": (8, 16)}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
 assert len(latest_studies) == 29
@@ -406,9 +406,14 @@ def check_costumes(page):
 
 
 with sync_playwright() as playwright:
-    browser = playwright.chromium.launch(headless=True, executable_path=chrome, args=["--disable-dev-shm-usage"])
+    browser = playwright.chromium.launch(
+        headless=True,
+        executable_path=chrome,
+        args=["--disable-dev-shm-usage", "--disable-gpu", "--renderer-process-limit=2"],
+    )
     for width in (390, 1280):
         page = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
+        page.set_default_timeout(90000)
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
         check_filters(page)
@@ -417,15 +422,23 @@ with sync_playwright() as playwright:
         # Close the decoded bitmaps between groups. A single reader tab retaining
         # every full-size panel can exhaust the renderer on small CI machines.
         panels = 0
-        for offset in range(0, len(manga_ids), 5):
+        for offset in range(0, len(manga_ids), 3):
             batch = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
+            batch.set_default_timeout(90000)
             batch.on("pageerror", lambda error: errors.append(str(error)))
             try:
-                panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+5])
+                panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+3])
             finally:
                 batch.close()
         # All 31 regions, including the shorter scripts that predate expansion.
-        for episode_id in episodes_by_id:
+        # Release decoded images retained by Chromium during the full sequential pass.
+        # Keep the final tab alive for the progress and browser history tests.
+        for index, episode_id in enumerate(episodes_by_id):
+            if index and (index % 48 == 0 or (episode_id in manga_ids and index % 8 == 0)):
+                page.close()
+                page = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
+                page.set_default_timeout(90000)
+                page.on("pageerror", lambda error: errors.append(str(error)))
             open_episode(page, episode_id)
             region = episodes_by_id[episode_id]["countryId"]
             min_scenes, min_dialogue = chapter_minimums.get(region, (7, 12)) if episode_id in expanded_set else (1, 1)

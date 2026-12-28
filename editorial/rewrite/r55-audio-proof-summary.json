@@ -1,0 +1,587 @@
+{
+  "schema": 1,
+  "status": "unverified-timing-proof",
+  "cueVersion": 10,
+  "verified": false,
+  "date": "2026-12-29",
+  "engine": "FFmpeg libflite, synthetic timing test only",
+  "warning": "Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.",
+  "episodes": [
+    {
+      "id": "vn-01",
+      "scriptSha256": "4707af2df0ef0ecff8e3beaa517f93d38185541c410c0f77d8005648f5fe08a7",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1392590,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-02",
+      "scriptSha256": "16c668fcfdff993efc73b890a27f3a0678871542e6cd0a37aaee73599b75b02c",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1469915,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-03",
+      "scriptSha256": "f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1305179,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-04",
+      "scriptSha256": "e69f263a57e9a32c578c34b3348fd783061ab74fcc969734fc4febad5a056c4b",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1363511,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-05",
+      "scriptSha256": "43f8153200ab81acdee9b7bbd1119c946df9ec90e13e2ff7f874bd33944eb8ca",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1416592,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-06",
+      "scriptSha256": "31ccd5cf576876c55ce0db193571c2d4f434e3649a64e1b7db43cdd78acb888d",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1373687,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-07",
+      "scriptSha256": "5fbd306e746a115ebc214bf89a22acdb4be64a51037d147e257e99ce3a13c12c",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1424443,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-08",
+      "scriptSha256": "3989ddf5101e8338e5a4deb2a9981c7b3c18b8ae3da5b826e1a94b88ac7646fc",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1259286,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-09",
+      "scriptSha256": "bb4a2dbacde2d34d37f82fca090f6a0c43187e8684bd3582af0ab84706f64653",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1290155,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-10",
+      "scriptSha256": "99d211a1ddfaed7f055129bc719cba7bdd4b8320de1ba5853a191547433181d3",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1361699,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-11",
+      "scriptSha256": "c34e6646f22c41a4cca68f531960bb004bec73d05f31523d554046bcd9f176aa",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1348314,
+      "checkLevel": []
+    },
+    {
+      "id": "vn-12",
+      "scriptSha256": "69619aed04c9d01b0ece8e40f93ae26a31c42b3cab83e2801e15ec50622b4e53",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1354738,
+      "checkLevel": []
+    },
+    {
+      "id": "np-01",
+      "scriptSha256": "4248d5c03d3c2a5b8807ee26cf8f4d0dc14ada30a35090dafc6fd45fae569f93",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1214642,
+      "checkLevel": []
+    },
+    {
+      "id": "np-02",
+      "scriptSha256": "34f470082fcc5fa766a2ba0baf4bf45b681095ce6d5c5710142885c5e740c80d",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1211325,
+      "checkLevel": []
+    },
+    {
+      "id": "np-03",
+      "scriptSha256": "fd00e87a3de7136e962ddb55db6979f1173797b3e62c3e13f6242eb4f2b91a67",
+      "lines": 16,
+      "sampleRate": 24000,
+      "totalSamples": 1282516,
+      "checkLevel": []
+    },
+    {
+      "id": "np-04",
+      "scriptSha256": "0cfbda57b91b2e4208493152835c421d4ad3c1b0d67d95a6a8ea06afc6dfe3e2",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1158100,
+      "checkLevel": []
+    },
+    {
+      "id": "np-05",
+      "scriptSha256": "5a57ed7e6b3a4be232841882a452a28035aa341170d8de0ee5b904446ddf0b15",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1342305,
+      "checkLevel": []
+    },
+    {
+      "id": "np-06",
+      "scriptSha256": "ad707fd1da3868f669c240208ae78afbc4eb3014921bd3ab8544c954b3e0bc7f",
+      "lines": 17,
+      "sampleRate": 24000,
+      "totalSamples": 1294352,
+      "checkLevel": []
+    },
+    {
+      "id": "np-07",
+      "scriptSha256": "019442c1c55033d21682f2b18f80f7d8cf7e8b343d44ee21a94f8bc0a0472545",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1596691,
+      "checkLevel": []
+    },
+    {
+      "id": "np-08",
+      "scriptSha256": "7eb6f38518c66092c740db387114d5715e835791b831aebd1a030e4ad4852293",
+      "lines": 24,
+      "sampleRate": 24000,
+      "totalSamples": 1949814,
+      "checkLevel": []
+    },
+    {
+      "id": "np-09",
+      "scriptSha256": "bf7b8995dc44679cf5823f5175f2c04986d81881f51bd8054ed2e0626b7e184b",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1630929,
+      "checkLevel": []
+    },
+    {
+      "id": "np-10",
+      "scriptSha256": "a0de5a1aa54c8dc414c3aeee13c43bb884332fb3efa5cf0eb9d265acf8c22fa3",
+      "lines": 22,
+      "sampleRate": 24000,
+      "totalSamples": 1808595,
+      "checkLevel": []
+    },
+    {
+      "id": "np-11",
+      "scriptSha256": "801ef050c001bcaff4725e3856dacd9f498385c4e1f5db3a407178280e57985f",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1572302,
+      "checkLevel": []
+    },
+    {
+      "id": "np-12",
+      "scriptSha256": "73296c226512847da613c70d7dbaa8366c898d6a5cf006926951bc67b3e47fb2",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1642576,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-01",
+      "scriptSha256": "177f4e3f30d2f5b875960e0164c135625e9d0e4a621961632273d7edede01235",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1622219,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-02",
+      "scriptSha256": "29c189ec1cc954a605226b8d49e47081116acddc8b41e09c2fc8791160a05a72",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1700146,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-03",
+      "scriptSha256": "61213a675baba9e8aab2337559679d7683b7114ce1834e43b4255ae95a3785ac",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1809864,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-04",
+      "scriptSha256": "2db973621b652b8879f2001f2702d57a1ed6cacb3b0a8a167e315f4abf0eccb2",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1607939,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-05",
+      "scriptSha256": "0f65858296862ad433133208eacd6b618c68fe53eba013063427803175d797c0",
+      "lines": 22,
+      "sampleRate": 24000,
+      "totalSamples": 1856772,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-06",
+      "scriptSha256": "1f96cdf95ae661223c601e32975581c8d39d0a87c5738debff819de90081864a",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1561323,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-07",
+      "scriptSha256": "912fc9b989976e4de0f68ef238eb7dad0c05c488240916b2cc969dea5ee18498",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1665162,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-08",
+      "scriptSha256": "44c826547c111bbe7e5b247f027d5e7c9d1cac95657441064cf7786683a0faa8",
+      "lines": 22,
+      "sampleRate": 24000,
+      "totalSamples": 1797119,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-09",
+      "scriptSha256": "35fab7fa8390d99135f7f0d5e670fa83e4401c3b5625380b8dd38a0f5dd4b527",
+      "lines": 22,
+      "sampleRate": 24000,
+      "totalSamples": 1588518,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-10",
+      "scriptSha256": "d7a679f0eb417ce17f64e1b94351fa784cfb9d0e9b35f014e886879c550fc8e6",
+      "lines": 25,
+      "sampleRate": 24000,
+      "totalSamples": 1932662,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-11",
+      "scriptSha256": "b7565c4f03f868dd280582806e8cdc2cf872379cd311716cfa0afd9442c0cf38",
+      "lines": 22,
+      "sampleRate": 24000,
+      "totalSamples": 1744955,
+      "checkLevel": []
+    },
+    {
+      "id": "tr-12",
+      "scriptSha256": "4c6c6f48db31b17cabd8a2647b27be1745e78baa075643822bccb8ef2653ceb7",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1684577,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-01",
+      "scriptSha256": "f8c11e444e8207b5c48571e1a11f449c94d0641dc0479f0998653cdca1377933",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1298886,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-02",
+      "scriptSha256": "ac329fc5403083b598db2f05c4e709a2ad0bc8623932dfd0c05e0397f635dcfb",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1324691,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-03",
+      "scriptSha256": "c5e6aa300437450ff6ce51478edc86866ac2627ea32d47d95b17b71a78952d0c",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1374145,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-04",
+      "scriptSha256": "5adf15f24d01d06a679e5e008aed2fe7b0021b7539f2fe932b70a757bae29d44",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1477750,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-05",
+      "scriptSha256": "1fa8f58f3ab5ded98fce0a05a733daa905c158649fa49990d3b2e80980c53882",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1481656,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-06",
+      "scriptSha256": "51abdcd52e5d9a0c58a76d151eb5a4eee94a7eeed6ebd149e21bc534b8857d41",
+      "lines": 22,
+      "sampleRate": 24000,
+      "totalSamples": 1608169,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-07",
+      "scriptSha256": "395171d4c7f074f77f78c8d90f84d4ce81c869e2977e9bd48e5051638b7ef8ad",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1559956,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-08",
+      "scriptSha256": "6d9f0b360d20feb4923a987359718776492df96b8b49c8fe68f957fd1e9d7013",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1445160,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-09",
+      "scriptSha256": "6d205d2cc224609900fed08f5a6adc715f8ba25f0fc48d2f19e873517688f3e5",
+      "lines": 24,
+      "sampleRate": 24000,
+      "totalSamples": 1905595,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-10",
+      "scriptSha256": "f81c1b2fdac584d9bfe8d1a2b465e28e344b3308d32d8516fa0d82889f7692a5",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1683780,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-11",
+      "scriptSha256": "87ed0ae75c1db7a68c69fe6ac7ce9c42d94592032aafaa771288c321d8a8793e",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1619226,
+      "checkLevel": []
+    },
+    {
+      "id": "ma-12",
+      "scriptSha256": "db8d78378dfe64e8b82a9307f6f70ba2c564662a994967ef7843904c289ce0d0",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1432166,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-01",
+      "scriptSha256": "54286f7c1c39c11bf605ca19b98cce613bb0f4eb269050fca3e7962d3627c47d",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1206965,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-02",
+      "scriptSha256": "edd87c414bde4cbcdb648887dc38be1db8282badfa1fdfd3261acd6b06da6c52",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1360228,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-03",
+      "scriptSha256": "a89286833fb791a6a65014089ed973d93157aeba77c26fe672210569561269db",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1378843,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-04",
+      "scriptSha256": "af93dc4ae8be657fd27318b209cdbd256f2e4123d87fa2220b03bb45ee22ac6c",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1378360,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-05",
+      "scriptSha256": "7a892d7e94f5c68a290b36867c179922936839158cfab6ce91c2dda137b7b572",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1413452,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-06",
+      "scriptSha256": "05ec0537425c68caf44f5d5d63b4188548dd458404abc4a07f3746337e36f8e3",
+      "lines": 19,
+      "sampleRate": 24000,
+      "totalSamples": 1388943,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-07",
+      "scriptSha256": "dab06be0370d006d116b9d5beb0762c79033f045f500dfc12016b244403bd2e8",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1541389,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-08",
+      "scriptSha256": "e2858c616592ed70f01fa312f4e682d1c322d69cbfc41c8073d1ae87735f5c75",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1418621,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-09",
+      "scriptSha256": "8c5c306624dd56b72e1c3c0e38ef84689632b4047cd1760db8a854a1961b14f2",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1662580,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-10",
+      "scriptSha256": "8f503c104a36f9798f1487f2164775e7871f6a2dc1ca9646a394eb4ddb398708",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1672543,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-11",
+      "scriptSha256": "5ab18ffd6c19ebce7d6b3006ce5587808815e0cd43222d3813a36ca67866bf03",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1329768,
+      "checkLevel": []
+    },
+    {
+      "id": "eg-12",
+      "scriptSha256": "096a543e73fa12d1746476252bfe958116689527d2c37a1a7f83b27258868d24",
+      "lines": 18,
+      "sampleRate": 24000,
+      "totalSamples": 1431850,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-01",
+      "scriptSha256": "a1cd2ad2a3f923b396fab2d216a954abaef7b72523b5c54913051cb1018b758a",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1263216,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-02",
+      "scriptSha256": "907258d3ea9e1ad255c7b375d6286ea7becf9cdc3c4b747d4bd9b3fc07701e9a",
+      "lines": 21,
+      "sampleRate": 24000,
+      "totalSamples": 1445271,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-03",
+      "scriptSha256": "aa864c0dd66fde68ceecc81627b35b61682823515bbbb4607fe80fc1ba156220",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1478084,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-04",
+      "scriptSha256": "b0095ae6dede17e71a1c807dfb2622b2963ea7852ec1ec2f777a34bc0f499bb8",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1861559,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-05",
+      "scriptSha256": "0f68e96913eec75772e8db05b922cdd7fcb69b783cd991672468f07d61c03d68",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1660752,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-06",
+      "scriptSha256": "d7caff68bc0de9eb68fd51a927a46323bbe6a684ace2795a0cdbf9d54f81c672",
+      "lines": 20,
+      "sampleRate": 24000,
+      "totalSamples": 1507475,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-07",
+      "scriptSha256": "9890ea6c5c6d3e1327753a85cb263258b9c0775ecc1c4b91c8e68b803b8dec59",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1912680,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-08",
+      "scriptSha256": "76c7e4cf41261c05b623a9a204bc8778edc04f46884872e445307c78d3b1268a",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1767506,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-09",
+      "scriptSha256": "1fa9c0037d0ef07bfbabf6b9e09d9bd9144f849b37b8b6abf7df407e7a263b87",
+      "lines": 23,
+      "sampleRate": 24000,
+      "totalSamples": 1731487,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-10",
+      "scriptSha256": "1daf018932cee97c23bffa469b1ab8886351faafae20fbfa6455a76f040e16d6",
+      "lines": 25,
+      "sampleRate": 24000,
+      "totalSamples": 1964527,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-11",
+      "scriptSha256": "1823a3d5de3730345e6cc1d74e63016813147aa85c2e46cbb4eae0fa9fe12736",
+      "lines": 28,
+      "sampleRate": 24000,
+      "totalSamples": 2228995,
+      "checkLevel": []
+    },
+    {
+      "id": "mx-12",
+      "scriptSha256": "17b15436e050718fea73dfbf99a14bdbf5753769a72a01c7a18df1ee704908f8",
+      "lines": 24,
+      "sampleRate": 24000,
+      "totalSamples": 2004490,
+      "checkLevel": []
+    }
+  ]
+}

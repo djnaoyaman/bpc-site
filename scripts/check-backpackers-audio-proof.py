@@ -74,7 +74,7 @@ def check_pcm(path, row, start):
 
 
 def check_episode(folder, proof, script, voices, cue_version=1):
-    require(cue_version in (1, 2, 3, 4, 5, 6, 7, 8, 9), "Unsupported pronunciation cues")
+    require(cue_version in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -218,10 +218,27 @@ def check_episode(folder, proof, script, voices, cue_version=1):
                     role = resolved + suffix
                     require(row["voice"] == expected_voice, f"{line_id}: chapter casting")
                     speaker = resolved
+            if cue_version >= 10:
+                regional_cast = {'vn-03': {'宿主': 'ハノイの宿の受付'}, 'vn-04': {'係員': 'ハノイの列車窓口係'}, 'vn-06': {'子ども': 'リンの子ども'}, 'vn-07': {'宿主': 'ホイアンの宿の母'}, 'vn-10': {'客': '雨合羽の母親'}, 'vn-11': {'宿主': 'ホイアンの宿の母', '係の男': 'ダナン行き仲介窓口の男'}, 'vn-12': {'店主': 'カオラウの店主'}, 'np-02': {'荷運びの人': '谷の茶屋の荷運びの男', '旅行者': '靴下をなくした旅人', 'おかみ': '谷の茶屋のおかみ'}, 'np-03': {'旅行者': '村の友人を訪ねる旅人'}, 'np-04': {'宿主': 'ナムチェの宿主', '店員': 'ヤクのチーズの店員'}, 'np-05': {'宿主': 'ナムチェの宿主'}, 'np-06': {'旅行者': '鳥の絵を撮る旅行者'}, 'np-07': {'荷運びの人': 'ディンボチェの食堂の荷運びの人'}, 'np-08': {'旅行者': '写真家の夫'}, 'np-11': {'旅行者': '山の写真を頼んだ旅人'}, 'np-12': {'宿主': 'ナムチェの宿主', 'おかみ': '谷の茶屋のおかみ'}, 'tr-01': {'係員': 'カラキョイの搬入口係'}, 'tr-02': {'店主': 'カドゥキョイの喫茶店主'}, 'tr-04': {'近所の人': 'カラキョイの隣店の人', '旅行者': 'カッパドキアの写真の旅人', '受付': 'イスタンブールの宿の受付'}, 'tr-06': {'店主': '四人卓の喫茶店主'}, 'tr-08': {'自転車の人': '通りの自転車の人'}, 'tr-09': {'店員': 'バスターミナルの売店員', '係員': 'バスの荷物係'}, 'tr-10': {'宿の人': 'ギョレメの宿主', '店主': 'ギョレメの通りの店主', '宿の娘': 'ギョレメの宿の娘'}, 'tr-11': {'案内人': '谷を歩く案内人'}, 'tr-12': {'宿の人': 'ギョレメの宿主'}, 'ma-01': {'少年': 'フェズのパン屋の少年'}, 'ma-05': {'少年': 'フェズのパン屋の少年'}, 'ma-09': {'店主': '星の板を仕入れた店主', '売り子': 'フェズの陶器店の売り子', '客': '金曜に帰る器の客'}, 'ma-10': {'旅行者': '宿のフランス人旅行者'}, 'ma-11': {'主人': 'フェズの茶屋の主人'}, 'ma-12': {'主人': 'フェズの茶屋の主人', '少年': 'フェズのパン屋の少年'}, 'eg-01': {'主人': 'ギザの宿の主人'}, 'eg-05': {'サルマ': 'ルクソールのサルマ'}, 'eg-06': {'友人': '西岸のマリアムの友人', '旅行者': 'アスワンへ向かう旅行者', '旅仲間': '船着き場を間違えた旅仲間'}, 'eg-07': {'作業員': '幕の支柱に手を挟まれた作業員', '責任者': '幕を保管した倉庫責任者'}, 'eg-08': {'宿主': 'ルクソールの宿主', '旅仲間': '船着き場を間違えた旅仲間'}, 'eg-10': {'旅仲間': '船着き場を間違えた旅仲間', '客': '満席の劇場の最後の客'}, 'eg-11': {'旅人': '隣席で芝居を見る旅人', '子ども': '椅子をたたいた子ども', '客': '子どもの隣で見ていた観客'}, 'mx-01': {'店員': 'メキシコシティの売店員', '楽器店員': '楽器店の店員', '青年': '夜行バスの娘を持つ青年'}, 'mx-02': {'旅人': '中庭で日程を教えた旅人', '店員': '宿近くの店の店員'}, 'mx-03': {'配達員': '隣の店に豆を届けた別の配達員'}, 'mx-04': {'案内人': 'エトラの料理教室の案内人'}, 'mx-05': {'配達員': 'ルペのいつもの配達員', '運転手': '待機していた代車の運転手'}, 'mx-06': {'係員': 'バス予約の取消窓口係', '旅人': 'モンテ・アルバンのみかんの旅人', '同室の客': '宿の上段の客'}, 'mx-08': {'客': '織物博物館で出会った客', '係員': '織物博物館係員', '隣の客': '昼食の隣の客'}, 'mx-09': {'配達員': 'ルペのいつもの配達員', '帰宅中の配達員': '帰宅バスの別の配達員'}, 'mx-10': {'配達員': 'ルペのいつもの配達員'}, 'mx-11': {'配達員': 'ルペのいつもの配達員', '作業員': '荷物置き場で救助された作業員'}}
+                regional_voices = {'ハノイの宿の受付': 'awb', 'ハノイの列車窓口係': 'kal16', 'リンの子ども': 'slt', 'ホイアンの宿の母': 'slt', '雨合羽の母親': 'slt', 'ダナン行き仲介窓口の男': 'awb', 'カオラウの店主': 'kal16', '谷の茶屋の荷運びの男': 'awb', '靴下をなくした旅人': 'kal16', '谷の茶屋のおかみ': 'slt', '村の友人を訪ねる旅人': 'kal16', 'ナムチェの宿主': 'awb', 'ヤクのチーズの店員': 'awb', '鳥の絵を撮る旅行者': 'awb', 'ディンボチェの食堂の荷運びの人': 'awb', '写真家の夫': 'awb', '山の写真を頼んだ旅人': 'awb', 'カラキョイの搬入口係': 'kal16', 'カドゥキョイの喫茶店主': 'awb', 'カラキョイの隣店の人': 'slt', 'カッパドキアの写真の旅人': 'awb', 'イスタンブールの宿の受付': 'awb', '四人卓の喫茶店主': 'awb', '通りの自転車の人': 'kal16', 'バスターミナルの売店員': 'kal16', 'バスの荷物係': 'kal16', 'ギョレメの宿主': 'awb', 'ギョレメの通りの店主': 'kal16', 'ギョレメの宿の娘': 'slt', '谷を歩く案内人': 'kal16', 'フェズのパン屋の少年': 'slt', '星の板を仕入れた店主': 'awb', '金曜に帰る器の客': 'kal16', '宿のフランス人旅行者': 'awb', 'ルクソールのサルマ': 'slt', 'ギザの宿の主人': 'awb', '西岸のマリアムの友人': 'slt', 'アスワンへ向かう旅行者': 'kal16', '船着き場を間違えた旅仲間': 'slt', '幕の支柱に手を挟まれた作業員': 'awb', '幕を保管した倉庫責任者': 'kal16', 'ルクソールの宿主': 'awb', '満席の劇場の最後の客': 'awb', '隣席で芝居を見る旅人': 'awb', '椅子をたたいた子ども': 'slt', '子どもの隣で見ていた観客': 'kal16', 'メキシコシティの売店員': 'kal16', '楽器店の店員': 'awb', '夜行バスの娘を持つ青年': 'kal16', '中庭で日程を教えた旅人': 'awb', '宿近くの店の店員': 'kal16', '隣の店に豆を届けた別の配達員': 'kal16', 'エトラの料理教室の案内人': 'slt', 'ルペのいつもの配達員': 'awb', '待機していた代車の運転手': 'kal16', 'バス予約の取消窓口係': 'kal16', 'モンテ・アルバンのみかんの旅人': 'awb', '宿の上段の客': 'awb', '織物博物館で出会った客': 'awb', '織物博物館係員': 'kal16', '昼食の隣の客': 'kal16', '帰宅バスの別の配達員': 'kal16', '荷物置き場で救助された作業員': 'awb', 'ドリフト': 'slt'}
+                suffix_match = re.search(r"（(?:メッセージ|通話|電話|音声|小声)）$", line["speaker"])
+                suffix = suffix_match.group(0) if suffix_match else ""
+                root = line["speaker"][:-len(suffix)] if suffix else line["speaker"]
+                resolved = regional_cast.get(episode_id, {}).get(root)
+                if resolved:
+                    role, speaker = resolved + suffix, resolved
+                    expected_voice = regional_voices.get(resolved)
+                    if expected_voice:
+                        require(row["voice"] == expected_voice, f"{line_id}: regional role voice")
+                if episode_id.startswith("mx-") and root == "ドリフト":
+                    require(row["voice"] == "slt", f"{line_id}: Drift placeholder voice")
             require(row["castRole"] == role, f"{line_id}: wrong cast role")
         if cue_version >= 9:
             rates = {'チェンダ': 16640, 'リライト': 14880, 'シェムリアップの宿の受付': 15520, '上映会の中庭の家主': 15040, 'バッタンバンの食堂の店主': 15200, 'ミーラ': 15040, 'スイッチ': 14720, 'リハーサルの弦奏者': 16800}
             expected_rate = rates.get(speaker, 16000) if episode_id.startswith(('kh-', 'in-')) else 16000
+            if cue_version >= 10 and episode_id.startswith(('vn-', 'np-', 'tr-', 'ma-', 'eg-', 'mx-')):
+                regional_rates = {'ハー': 15360, 'ズエン': 15040, 'リン': 16000, 'リンの子ども': 17600, 'トゥイ': 16800, 'ディンボチェの女主人': 14960, 'セリン': 15440, 'カラキョイの隣店の人': 16800, '引き札屋': 14960, 'フェズの見習い': 16720, 'ラシード': 16480, 'ヤスミン': 16640, '椀を持った女性客': 15360, 'フェズの陶器店主': 15200, '星の板を仕入れた店主': 15200, 'フェズのパン屋の少年': 17600, 'ルクソールのサルマ': 15040, 'マリアム': 16400, '椅子をたたいた子ども': 17600, 'ユースフ': 15360, '船着き場を間違えた旅仲間': 16800, 'ルペ': 14960, 'イネス': 16800, 'ホイアンの宿の母': 14560, '雨合羽の母親': 16800, 'ヤクのチーズの店員': 15360, '写真家の夫': 14720, 'エトラの料理教室の案内人': 15200, 'ドリフト': 14800, 'ルペのいつもの配達員': 16640}
+                expected_rate = regional_rates.get(speaker, 16000)
             require(row.get('cueRate') == expected_rate, f'{line_id}: placeholder rate')
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")
@@ -229,6 +246,13 @@ def check_episode(folder, proof, script, voices, cue_version=1):
             voices.setdefault(speaker, voice) == voice,
             f"{line_id}: inconsistent placeholder voice for {speaker}",
         )
+        if cue_version >= 10 and episode_id.startswith(('vn-', 'np-', 'tr-', 'ma-', 'eg-', 'mx-')):
+            identity = 'レン' if speaker == '夜渡り' else speaker
+            signature = (voice, row.get('cueRate'))
+            if index > 1:
+                require(previous_identity == identity or previous_signature != signature,
+                        f"{line_id}: indistinguishable adjacent placeholder roles {previous_identity} / {identity}")
+            previous_identity, previous_signature = identity, signature
         end = check_pcm(folder / file_name, row, end)
         if row["checkLevel"]:
             level_flags.append(line_id)

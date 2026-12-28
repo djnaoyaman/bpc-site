@@ -245,11 +245,12 @@ for(const e of data.episodes){
  e.id==='ma-03'?{'客':'椀を持った女性客','店主':'フェズの陶器店主','売り子':'フェズの陶器店の売り子'}:{});
  const chapterRoles={"sg":{"配達員":"ニザム","店主":"リナが撮影を頼んだ店主","旅人":"上段に移った旅人","店員":"宿近くの店員","作業員":"港の黄色い仕事着の作業員","隣の客":"チャンギの眼鏡の客","通りすがり":"シンガポールの通行人"},"th":{"係員":"ター・ティアンの係員","駅員":"北行き列車の窓口係","店主":"皿を貸す店主","担当者":"対岸の倉庫担当者","主人":"チェンマイの宿主","旅人":"ワローロット市場の旅仲間"},"neva":{"案内係":"ネヴァの案内係","客":"ネヴァの傘の客","観客":"赤ん坊を抱く観客","子ども":"ネヴァの男の子","店員":"ネヴァのパン屋","宿の人":"ネヴァの宿の人","果物売り":"ネヴァの果物売り"},"oman":{"店主":"スールの店主","客":"スールの鉛筆の男","隣の客":"スールの隣室の客","食堂の男":"スールの食堂の男","父親":"娘をもつ見学者","来訪者":"スールの中央の見学者","サルマ":"スールのサルマ","ラシド":"スールのラシド"},"fr":{"店員":"ドールの店員","常連客":"ドールの常連客","連れの男":"ドールの監督"},"es":{"客":"東京の鞄の客","オリオル":"オリオル"},"ma":{"若者":"フェズの見習い"}};
  if(e.countryId==='es')chapterRoles.es['ラシド']='スールのラシド';
+ const r55RegionalCast={"vn-03":{"宿主":"ハノイの宿の受付"},"vn-04":{"係員":"ハノイの列車窓口係"},"vn-06":{"子ども":"リンの子ども"},"vn-07":{"宿主":"ホイアンの宿の母"},"vn-10":{"客":"雨合羽の母親"},"vn-11":{"宿主":"ホイアンの宿の母","係の男":"ダナン行き仲介窓口の男"},"vn-12":{"店主":"カオラウの店主"},"np-02":{"荷運びの人":"谷の茶屋の荷運びの男","旅行者":"靴下をなくした旅人","おかみ":"谷の茶屋のおかみ"},"np-03":{"旅行者":"村の友人を訪ねる旅人"},"np-04":{"宿主":"ナムチェの宿主","店員":"ヤクのチーズの店員"},"np-05":{"宿主":"ナムチェの宿主"},"np-06":{"旅行者":"鳥の絵を撮る旅行者"},"np-07":{"荷運びの人":"ディンボチェの食堂の荷運びの人"},"np-08":{"旅行者":"写真家の夫"},"np-11":{"旅行者":"山の写真を頼んだ旅人"},"np-12":{"宿主":"ナムチェの宿主","おかみ":"谷の茶屋のおかみ"},"tr-01":{"係員":"カラキョイの搬入口係"},"tr-02":{"店主":"カドゥキョイの喫茶店主"},"tr-04":{"近所の人":"カラキョイの隣店の人","旅行者":"カッパドキアの写真の旅人","受付":"イスタンブールの宿の受付"},"tr-06":{"店主":"四人卓の喫茶店主"},"tr-08":{"自転車の人":"通りの自転車の人"},"tr-09":{"店員":"バスターミナルの売店員","係員":"バスの荷物係"},"tr-10":{"宿の人":"ギョレメの宿主","店主":"ギョレメの通りの店主","宿の娘":"ギョレメの宿の娘"},"tr-11":{"案内人":"谷を歩く案内人"},"tr-12":{"宿の人":"ギョレメの宿主"},"ma-01":{"少年":"フェズのパン屋の少年"},"ma-05":{"少年":"フェズのパン屋の少年"},"ma-09":{"店主":"星の板を仕入れた店主","売り子":"フェズの陶器店の売り子","客":"金曜に帰る器の客"},"ma-10":{"旅行者":"宿のフランス人旅行者"},"ma-11":{"主人":"フェズの茶屋の主人"},"ma-12":{"主人":"フェズの茶屋の主人","少年":"フェズのパン屋の少年"},"eg-01":{"主人":"ギザの宿の主人"},"eg-05":{"サルマ":"ルクソールのサルマ"},"eg-06":{"友人":"西岸のマリアムの友人","旅行者":"アスワンへ向かう旅行者","旅仲間":"船着き場を間違えた旅仲間"},"eg-07":{"作業員":"幕の支柱に手を挟まれた作業員","責任者":"幕を保管した倉庫責任者"},"eg-08":{"宿主":"ルクソールの宿主","旅仲間":"船着き場を間違えた旅仲間"},"eg-10":{"旅仲間":"船着き場を間違えた旅仲間","客":"満席の劇場の最後の客"},"eg-11":{"旅人":"隣席で芝居を見る旅人","子ども":"椅子をたたいた子ども","客":"子どもの隣で見ていた観客"},"mx-01":{"店員":"メキシコシティの売店員","楽器店員":"楽器店の店員","青年":"夜行バスの娘を持つ青年"},"mx-02":{"旅人":"中庭で日程を教えた旅人","店員":"宿近くの店の店員"},"mx-03":{"配達員":"隣の店に豆を届けた別の配達員"},"mx-04":{"案内人":"エトラの料理教室の案内人"},"mx-05":{"配達員":"ルペのいつもの配達員","運転手":"待機していた代車の運転手"},"mx-06":{"係員":"バス予約の取消窓口係","旅人":"モンテ・アルバンのみかんの旅人","同室の客":"宿の上段の客"},"mx-08":{"客":"織物博物館で出会った客","係員":"織物博物館係員","隣の客":"昼食の隣の客"},"mx-09":{"配達員":"ルペのいつもの配達員","帰宅中の配達員":"帰宅バスの別の配達員"},"mx-10":{"配達員":"ルペのいつもの配達員"},"mx-11":{"配達員":"ルペのいつもの配達員","作業員":"荷物置き場で救助された作業員"}};
  recorded.forEach((line,i)=>{
   const suffix=line.speaker.match(/（(?:メッセージ|通話|電話|音声|小声)）$/u)?.[0]??'';
   const root=suffix?line.speaker.slice(0,-suffix.length):line.speaker;
   const cast=root==="船員"&&e.id==="th-10"?"もう片方の箱を待つ船員":chapterRoles[e.countryId]?.[root];
-  assert.equal(line.castRole,roles[i+1]??roleMap[line.speaker]??(cast?cast+suffix:line.speaker),line.lineId+' casting');
+  assert.equal(line.castRole,roles[i+1]??(r55RegionalCast[e.id]?.[root]?r55RegionalCast[e.id][root]+suffix:undefined)??roleMap[line.speaker]??(cast?cast+suffix:line.speaker),line.lineId+' casting');
  });
 }
 assert.equal(stats.script,332);
@@ -485,7 +486,7 @@ for(const [id,words] of [
 ])assert.ok(words.every(w=>get(id).includes(w)),'R32 continuity '+id);
 for(const id of ['sg-03','sg-06']){
  const release=releaseRecord.episodes[id], previous=release.previousManga.at(-1);
- assert.ok(previous.scriptSha256&&previous.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
+ assert.ok(release.previousManga.some(ed=>ed.scriptSha256&&ed.scriptSha256!==release.scriptSha256),'Keep prior script binding '+id);
  assert.ok(release.manga.scenes.every(s=>s.length===1),'Dedicated scene panels '+id);
 }
 
@@ -507,7 +508,7 @@ for(const id of ['sg-04','sg-05','in-02','in-03']){
  assert.ok(release.manga.scenes.every((s,i)=>s.length===1&&s[0].panel===i+1),'Scene order '+id);
  if(id.startsWith('sg-')){
   const prior=release.previousManga.at(-1);
-  assert.ok(prior.scriptSha256&&prior.scriptSha256!==release.scriptSha256,'Keep prior script binding '+id);
+  assert.ok(release.previousManga.some(ed=>ed.scriptSha256&&ed.scriptSha256!==release.scriptSha256),'Keep prior script binding '+id);
  }
 }
 
@@ -589,7 +590,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04',
+ 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;

@@ -4,8 +4,8 @@
 >店主|Yes. Keep going along the waterfront.|ええ。そのまま水辺に沿っていけばいいですよ。
 座ったとたん、膝の裏でまたバスのエンジンが回り出した。濃紺の上着を脱いで丸め、首の後ろに挟む。主人が褐色のザックにまで椅子を出してくれた。そこへ鉛筆を一本買った客が出てきたので、ザックを膝に移した。
 >レン|Sorry, were you sitting here?|すみません、ここに座ってらしたんですか？
->客|No, but I'd like to try it out.|いや、ちょっと座り心地を試したくてね。
-男は尻を左右に揺すった。ひじを膝についた。立って、座面の縁に沿って鉛筆を何度か置き直し、手の甲に数字を二つ書いた。何をしているのか聞こうとしたら、鉛筆の先で向かいの屋根を指した。
+>客|No, but I'd like to see how it feels to sit in it.|いや、ちょいと座り心地を確かめたくてね。
+男は尻を左右に揺すった。ひじを膝についた。立ち上がると、買ったばかりの鉛筆を座面の縁に寝かせ、端から端まで何度か置き直した。左手の甲に数字を二つ書いた。何をしているのか聞こうとしたら、鉛筆の先で向かいの屋根を指した。
 >客|See that strip of blue under the roof?|あの屋根の下の、青い筋が見えるかい？
 >レン|There's a boat coming through it!|あ、舟が出てきた！
 男のいた椅子に移ってみた。白い壁の陰へ舳先が消える。元の椅子へ急ぐと、さっきの舟がぐんと大きくなって現れた。男を呼び戻して教えてやりたかった。通りにはもう鉛筆の男の姿はなかった。
@@ -60,9 +60,9 @@
 笑った拍子にラシドが自分の尻を押さえた。鉛筆が一本出てきた。二人で床の木くずを集めた。隅にひと筋残った木くずに、ラシドはちりとりの縁をぴたりと合わせて、手を止めた。
 >レン|Something in the shavings?|木くずの中に何かある？
 >ラシド|I can't tell if she's keeping that little offcut. I hate having to ask.|あの小さい端材、先生が取っとくのか分からなくて。いちいち聞くの、嫌なんだよな。
-二人で端材を見ていた。やがてラシドが手を上げた。サルマは立ったままコーヒーを飲み干し、端材を裏返し、考えに考えた末、ラシドに聞いた。
+ラシドが端材を見た。レンも見た。二人でサルマの方を見た。とうとうラシドがおずおずと手を上げた。サルマは立ったままコーヒーを飲み干し、端材を裏返し、考えに考えた末、ラシドに聞いた。
 >サルマ|Didn't you want it for something?|あんた、何かに使うんじゃなかった？
->ラシド|Oh, right. I was going to make a luggage tag.|そうだ。荷札を作るんだった。
+>ラシド|Oh, right. I was going to make a tag for my bag.|そうだ。自分の鞄につける荷札を作るんだった。
 >レン|Which bag is it for?|どの鞄につけるの？
 >ラシド|I haven't got a bag yet. I'm starting with the tag.|鞄はまだ持ってないよ。荷札から始めるんだ。
 端材をポケットにしまうと、ラシドはちりとりの縁を鳴らした。コン、コン、コン。外からも同じ音がした。窓の下に食堂の男がいた。空の鍋の縁におたまを当てたまま、今晩は何人かと指で聞いている。ラシドが二本、サルマが一本、レンも一本立てた。
@@ -109,8 +109,8 @@
 ラシドが客を迎えに出た。ナヴォが持ち主に話を通してくれた舞台写真の複製を、袋のままサルマにだけ見せた。サルマは窓と反対の側へ椅子を移した。黒い舟のような影と、その横の空席。どこで撮られたかは、まだ分からない。
 >サルマ|What makes you think it's a boat?|どこを見て舟だと思ったの？
 >レン|I was hoping you'd tell me. I've been calling it a boat for so long I can't see anything else.|それを聞きたかったんです。ずっと舟って呼んでたら、もう舟にしか見えなくて。
-写真をしまい、別の袋から説明図を出した。ミハイルが今の舞台の仕掛けを描いた図の写しだ。ネヴァの小劇場で、二枚の板が一艘の舟になるのを見た。最初の晩の席、二度目の席。図の上に指を二本立てて話した。
->レン|Do you ever use supports like these in a boat?|舟にも、こんな支えを使うことがあるんですか？
+写真をしまい、別の袋から説明図を出した。ミハイルが今の舞台の仕掛けを描いた図の写しだ。ネヴァの小劇場で、二枚の板が一艘の舟になるのを見た。一度目は真ん中、二度目は右の端。図の上に人差し指を置き、そこから小指を右の端までうんと伸ばした。
+>レン|When you're building a boat, do you use supports like these?|舟を造るときも、こういう支えを使うんですか？
 >サルマ|Ours have to move with the boat. These stay on the stage, don't they?|うちのは舟と一緒に動くのよ。こっちは舞台に残るんでしょう？
 図を封筒に戻して袋にしまった。サルマが両手で模型を持ち上げる。卓に残ったのは、最後の板が一枚入った木箱だけだった。ラシドが戸を開けた。連れは港で白帆侯と呼ばれる展示の世話役だ。靴についた削りくずを敷居で払っている。
 >白帆侯|Am I interrupting anything?|お邪魔でしたか？
@@ -162,8 +162,8 @@
 レンは工房の戸口に立って、ラシドが見せる試し台がどこまで見えるか確かめた。台の上の照明が眩しくて、手の動きが見えない。もうちょっと下げて、と言うたびに、ラシドは台を下に動かした。レンが言ったのは明かりの方だった。
 >レン|Sorry, I meant the light. Can you turn it down a bit?|ごめん、明かりのこと。少し暗くできる？
 >ラシド|Good. I was running out of room down here.|よかった。もう下げるところがなかったよ。
-ラシドが試し台を腰の高さに戻した。戸口でうんと腰を落とすと、上の溝はまるで見えず、ラシドの両膝と台の裏だけが見えた。膝に顎を載せ、じっと目を凝らす。台の裏は一面、鉛筆で塗り込めた海だ。
->レン|How many boats have you got down there?|そこ、何艘浮かんでるの？
+ラシドが試し台を腰の高さに戻した。レンが戸口でうんと腰を落とすと、上の溝はまるで見えず、ラシドの両膝と台の裏だけが見えた。膝に顎を載せ、じっと目を凝らす。台の裏は一面、鉛筆で塗り込めた海だ。
+>レン|How many boats have you drawn under there?|台の裏に、舟を何艘描いたの？
 >ラシド|Six. I drew one every time I had to start over.|六艘。作り直しになるたびに一艘描いたんだ。
 >レン|How come there's nobody on board?|どうして誰も乗ってないの？
 >ラシド|I was saving the people for my seventh mistake.|七回目にしくじったら人を描くつもりだったから。
@@ -208,8 +208,8 @@
 缶とふたが消えると板の端に光が戻った。サルマはシャッターを切る前に、カメラの画面をラシドに向けた。彼は爪の間をふと気にして、ズボンで指を拭いた。二度目に手を伸ばしたときは、もういつもの仕事の速さだった。
 >レン|Is that all right? Just your hands and the plank?|これでどう？　手と板だけ。
 >ラシド|Yes, that's fine. Could you show me the picture afterwards?|うん、大丈夫。あとで見せてもらえる？
-板を引く直前に一度。引き出してから、もう一度。ラシドの指が止まるたび、シャッターが鳴った。撮った二枚を交互に見せていたサルマが、次にここへ仕事を覚えに来る人に、二枚のあいだに何があったか当ててもらうと言った。ラシドがサルマの親指を止めた。
->ラシド|Could we keep these here? I'd rather my dad didn't see them yet.|これ、ここの中だけで使ってくれますか。まだ父さんには見せたくないんです。
+板を引く直前に一度。引き出してから、もう一度。ラシドの指が止まるたび、シャッターが鳴った。撮った二枚を交互に見せていたサルマが、次にここへ仕事を覚えに来る人に、二枚のあいだに何があったか当ててもらうと言った。長い板が写った一枚に戻ったところで、ラシドがサルマの親指にそっと指を重ねた。
+>ラシド|Can we keep both photos here in the workshop? I'd rather Dad didn't see them yet.|二枚とも、工房の中だけで使ってくれますか。まだ父さんには見せたくないんです。
 >サルマ|Just for lessons here, then. What would you like him to see first?|じゃあ、工房で教えるときだけね。お父さんには最初に何を見せたいの？
 >ラシド|I'd like him to see me row a boat over to his window.|僕が舟をこいで、父さんの窓の下まで来るところ。
 >レン|In a boat you've built yourself?|自分で造った舟で？
@@ -285,8 +285,8 @@
 窓の下に生成りの大きな左袖が来た。父親の目が動いた。あとの二人も、とうとうレンまでが男を見た。男は涼しい顔で指を四本立てていた。ふっと、袖の頂が上がった。後ろで何かが転がった。戸を押さえていた木のくさびだ。
 >レン|Rashid, look out for the door!|ラシド、戸が来るぞ！
 >ラシド|Everyone back, please!|みんな、下がって！
-戸が試し台の角に当たって跳ねた。転がる木片を追って、真ん中の客の手が敷居に伸びた。そこへ戸が戻る。レンは横から右の平手で押し返した。手首までびりっとしびれた。
->レン|Step back, please. I've got the door.|下がってください。戸は僕が押さえてます。
+戸が試し台の角に当たって跳ねた。転がる木片を追って、真ん中の客の手が敷居に伸びた。戸がまた閉まりかけた。客の指のすぐ上で、レンは戸に右の手のひらを当て、横から押し返した。手首までびりっとしびれた。
+>レン|I've got the door. Take a step back, please.|戸は僕が押さえてます。一歩下がってください。
 >白帆侯|Over here, all three of you. There's room by the window.|三人ともこちらへ。窓の下なら空いています。
 左袖が風をはらんだ。男は細い右腕を上げ、最後の一人が自分の脇を通るのを待った。ラシドは床を転がる木片に一歩踏み出して、やめた。ふたを台に重ねて抱え、客の方を向いた。
 >ラシド|That's all for today. Thank you for coming all this way.|今日はここまでです。遠くから来てくださって、ありがとうございました。
@@ -312,8 +312,8 @@
 細い右袖から鉛筆の先がのぞいた。もう一人。ラシド、と言いかけた。今朝もあんなに早くから働いていた。父親が迎えに来る。そのラシドを、今夜十二時まで働かせるつもりだった。レンは紙の時刻を親指で隠した。
 >レン|I'm sorry. I won't be doing the talk. And I won't ask them for the plank or the model.|すみません。旅の話はお断りします。板も模型も、二人に貸してくれとは頼めません。
 >白帆侯|Are you sure? How will you get to that little harbour?|いいんですか。あの小さな港へはどうやって？
->レン|I don't think I'll make it this time.|今回は行けそうにありません。
-一泊でいい。魚なんか一匹も見られなくたっていい。きっとあとで後悔する。そう思ったまま紙を返した。男は一度それを受け取り損ね、二人の手が重なった。あれほどきれいに折り目をつける人の指先は思いがけず荒れていた。
+>レン|I'll have to leave that harbour for another trip.|あの港は、次の旅に取っときます。
+一泊でいい。魚なんか一匹も見られなくたっていい。きっとあとで後悔する。紙を差し出したのに、時刻の上の親指が離れなかった。男が受け取り損ね、二人の手が重なった。あれほどきれいに折り目をつける人の指先は思いがけず荒れていた。
 >レン|Did you ever build boats yourself?|ご自分でも舟を造っていたんですか？
 >白帆侯|No. I used to build the stands they sit on.|いいえ。舟を載せる台を作っていました。
 立ち去りかけた白帆侯が戻ってきた。腰の高い位置で絞ったズボンの裾が足首で波を打っている。そのひだの間から拾った木くずを、右の親指の腹でくるくる丸めている。
@@ -390,10 +390,10 @@
 >サルマ|He came and asked me before I even had my tea.|お茶を飲む暇もなかったわ。もう頼みに来てるんだもの。
 >レン|But you were going to put it on your own bag.|でも、自分の鞄につけるんじゃなかったの？
 >ラシド|Yours is leaving first. Mine's still in the shop.|君のが先に出発するだろ。僕のはまだ店にあるんだ。
-木札の端に穴が一つ。指の腹でなぞると片側だけ少しざらついた。帰ったらハルに見せよう。どっちの面を表にするかでひとしきり揉めるだろう。
+木札の端に穴が一つ。親指の腹でなぞり、裏返してもう一度なぞった。こっちの縁だけ少しざらつく。帰ったらハルに見せよう。どっちの面を表にするかでひとしきり揉めるだろう。
 >サルマ|There's room for a name on that. Perhaps the name of your next port?|名前くらいなら書けるわよ。次に寄る港の名前とか。
 >レン|Could I put the name of the place I'm coming back to instead?|帰ってくる場所の名前でもいいですか？
->ラシド|Tell us what you end up doing with that tag, will you?|その木札、どう使ったか教えてくれよ。
+>ラシド|Let us know what you use it for in the end, will you?|結局何に使ったか、僕らにも教えてくれよ。
 >レン|I'll send you a picture when I've decided.|決めたら写真を送るよ。
 今は何も書かず、布で包んでザックのいちばん上に入れた。帰りがけにサルマが棚から木箱を下ろし、細い板を一枚持ち上げた。反対の端を持ちたい。たった一日、出発を延ばしたら。先を歩いていたラシドが気づいて待っている。
 >サルマ|We're trying the last plank on tomorrow. The two of us.|最後の板、明日合わせてみるの。二人でね。

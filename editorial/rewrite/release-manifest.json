@@ -6483,66 +6483,66 @@
     "sg-11": {
       "scriptSha256": "1f4825a6c2d3c1a35e2c41a6c447a223dd047e3697e4c24df7f3113478df78ab",
       "manga": {
-        "version": "sg-11-manga-v3",
+        "version": "sg-11-manga-v4",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-28T09:00:43+09:00",
+        "checkedAt": "2026-12-29T05:47:53+09:00",
         "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-        "review": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。",
+        "review": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。\nR58: GPT-6.1 Terraによる8コマ個別原寸・脚本・通し順独立検品、GPT-6.2 Solによる8コマ原寸再審と既刊画風比較。7コマ新規（内3点今回修正）、04は同一バイト。左腕の丸い銀時計、葡萄色の襞と右肩の青い弧、琥珀の駒、港の職員、黄色の服の作業員と救助、卓の黒手袋、事務所から夜明けの食卓までの連続を確認。帳簿の名前・本数は本文併読。全方向の確定衣装・本録音・全巻最終校了とは別。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-01.webp",
-            "sha256": "6470b2ee6d85549cd3d56e0dd5af8661ece915a59ee23f9df58abca32e1a1d2a",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-01.webp",
+            "sha256": "c262f857d96753ae5aa061a042b373a6b7007d44268a62addeda6ab55d289947",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-02.webp",
-            "sha256": "d63cd9d8e7b8e456931f9179b44a2d64d98c4c01eef5bd1c29bb1502c70f9053",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-02.webp",
+            "sha256": "8472b475dbd372844d92823e81e387da3425aafbeeb648a789bb6f9a5b98a1f9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-03.webp",
-            "sha256": "ae4baec7c704be6811c1ba9fc59637377f1c408e6bb56251a5503c7198bd2177",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-03.webp",
+            "sha256": "f60e5726c63d60a59b41cbc150a11585b8205cbd8fd14ade73b7c79877ea0736",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-04.webp",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-04.webp",
             "sha256": "3c7e40cdb180d88129a7d04986ed279e8f82657ed921005e1e8035baa13bc3d9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-05.webp",
-            "sha256": "2cd3c021af1beefa712bae2b3fbbfd6d134cca16165d0878a9edba84e2cf8558",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-05.webp",
+            "sha256": "399c3e35411cca9baed60edce799cd0cd8bf46149cc3ab9927f7c94072604094",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-06.webp",
-            "sha256": "323c430136aeaca2254aac7a4057de96e008a428175c004648d3881b9932b2da",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-06.webp",
+            "sha256": "c7712418c188260ab004a6994ab8019331c7beca1dd2c8181e09006aab71f049",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-07.webp",
-            "sha256": "31029d716183cbe0a04a244fe4c90911837f94e6a272a6a9e115a1f01bcd4308",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-07.webp",
+            "sha256": "d7b57c71e1a2d49ccbd5e55a1fdc320661d7bbedf7029bbcd8f5a70311c8b5e0",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-11-manga-v3/panel-08.webp",
-            "sha256": "7522b513c1b2339edc7afaf3018b23b7dfe54aab201fe674830ee5feeecc9e94",
+            "path": "rewrite/versions/sg-11-manga-v4/panel-08.webp",
+            "sha256": "03e465ff7b41e1df72facdae81bbd3edcca9e5ebb4e0e47a4f926689b1ccc3e3",
             "width": 1536,
             "height": 1024
           }
@@ -6551,57 +6551,57 @@
           [
             {
               "panel": 1,
-              "alt": "職員が三人の名を記す卓で、琥珀色の駒を掲げるスプール"
+              "alt": "港の積み込み場で記録係が書き、スプールが琥珀色の駒を掲げる。レン、リナ、ファリドが向き合う。"
             }
           ],
           [
             {
               "panel": 2,
-              "alt": "腕を組むファリドの前で立ち上がったスプール。右肩の青い欠け輪が照明を受ける"
+              "alt": "立ち上がったスプールが駒を持ち、ファリドと向き合う。"
             }
           ],
           [
             {
               "panel": 3,
-              "alt": "奥へ消える灰色の人影を背にファリドが荷の陰を指す"
+              "alt": "暗い積み込み場でファリドが倒れた作業員を指し、黒い手袋の夜渡りが振り向く。"
             }
           ],
           [
             {
               "panel": 4,
-              "alt": "夜渡りと職員の肩を借りて歩く黄色い仕事着の男"
+              "alt": "夜渡りが黄色い仕事着の作業員を支え、職員が出口を案内する。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "作業員の点呼の脇で携帯を耳に当てるリナ"
+              "alt": "リナが電話し、港の職員が集まった人々の名前を記録する。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "事務所でファリドがニザムの便の用紙をレンに見せる"
+              "alt": "事務所でファリドが記録用紙を持ち、レンに説明する。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "朝の店へ二人を誘うファリド"
+              "alt": "夜明けの店先でファリドが腕を広げ、レンとリナを誘う。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "店先の丸卓で頬杖をつくリナとレン"
+              "alt": "店先の丸い卓でリナとレンが頬杖をつき、ファリドが隣に座る。"
             }
           ]
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-11-manga-v3",
-          "status": "recheck",
-          "checkedAt": "2026-12-29T04:56:50+09:00",
+          "version": "sg-11-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-29T05:47:53+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -6612,12 +6612,15 @@
             7,
             8
           ],
-          "notes": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。",
+          "notes": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。\nR58: GPT-6.1 Terraによる8コマ個別原寸・脚本・通し順独立検品、GPT-6.2 Solによる8コマ原寸再審と既刊画風比較。7コマ新規（内3点今回修正）、04は同一バイト。左腕の丸い銀時計、葡萄色の襞と右肩の青い弧、琥珀の駒、港の職員、黄色の服の作業員と救助、卓の黒手袋、事務所から夜明けの食卓までの連続を確認。帳簿の名前・本数は本文併読。全方向の確定衣装・本録音・全巻最終校了とは別。",
           "references": [
             "sg-01-manga-v6",
             "sg-10-manga-v3",
             "sg-11-manga-v2",
-            "sg-01-costume-study-v3"
+            "sg-01-costume-study-v3",
+            "sg-08-manga-v4/panel-02",
+            "R58選定8コマ",
+            "Vermeer-01"
           ],
           "axes": {
             "linework": "pass",
@@ -6625,40 +6628,40 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "三人の肩越しに琥珀の駒を挟む右手。青い欠け輪と葡萄の襞は同じ肩。"
+              "notes": "会合と記録係、右肩の青い弧、リナ左腕の丸銀時計を確認。"
             },
             {
               "panel": 2,
-              "notes": "立位で駒を体側に戻す。高窓の夜色と卓の灯りをつないだ。"
+              "notes": "葡萄色の服と右肩の青弧、リナ左腕の丸銀時計を確認。"
             },
             {
               "panel": 3,
-              "notes": "奥の逃走方向と手前の救助位置を分離。荷の陰を示す指を追える。"
+              "notes": "遠ざかる灰色の人物と銀ケース、黄色い服、左腕の時計を確認。"
             },
             {
               "panel": 4,
-              "notes": "黄色い服の男の重みが救助者二人の内肩にかかる。手袋の時点を点検。"
+              "notes": "遠景にファリドとリナ。片足をかばう詳細は本文併読。"
             },
             {
               "panel": 5,
-              "notes": "名簿を囲む背中の外側でリナが受話。電話のサムを現場に描かない。"
+              "notes": "卓の黒手袋、左腕の時計。反射ベストの職員は電話先のサムと別人に見える。"
             },
             {
               "panel": 6,
-              "notes": "机越しの用紙はファリドの手にあり、レンは自分の控えをまだ受け取らない。"
+              "notes": "書棚と机のある事務所。窓外は薄明の色で次の夜明けと接続。記録の名前と本数は本文併読。"
             },
             {
               "panel": 7,
-              "notes": "腕を伸ばす先を通りの軒へ切り替え、二人の視線を明部へ返す。"
+              "notes": "左手首の丸銀時計、レンの泥の袖、パンの店を確認。"
             },
             {
               "panel": 8,
-              "notes": "籐椅子の線を抑えて丸い卓に三人を収め、頬杖の似た姿勢で締める。"
+              "notes": "リナの左腕の丸銀時計とレンの泥袖を確認。ファリドの同席は本文に反しない。"
             }
           ]
         }
@@ -6975,6 +6978,188 @@
             ]
           },
           "scriptSha256": "f26ea64814e2b0298d896051cdb3066265b193e6dcdf048c88689d20e719d19e"
+        },
+        {
+          "version": "sg-11-manga-v3",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-28T09:00:43+09:00",
+          "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+          "review": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-01.webp",
+              "sha256": "6470b2ee6d85549cd3d56e0dd5af8661ece915a59ee23f9df58abca32e1a1d2a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-02.webp",
+              "sha256": "d63cd9d8e7b8e456931f9179b44a2d64d98c4c01eef5bd1c29bb1502c70f9053",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-03.webp",
+              "sha256": "ae4baec7c704be6811c1ba9fc59637377f1c408e6bb56251a5503c7198bd2177",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-04.webp",
+              "sha256": "3c7e40cdb180d88129a7d04986ed279e8f82657ed921005e1e8035baa13bc3d9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-05.webp",
+              "sha256": "2cd3c021af1beefa712bae2b3fbbfd6d134cca16165d0878a9edba84e2cf8558",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-06.webp",
+              "sha256": "323c430136aeaca2254aac7a4057de96e008a428175c004648d3881b9932b2da",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-07.webp",
+              "sha256": "31029d716183cbe0a04a244fe4c90911837f94e6a272a6a9e115a1f01bcd4308",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-11-manga-v3/panel-08.webp",
+              "sha256": "7522b513c1b2339edc7afaf3018b23b7dfe54aab201fe674830ee5feeecc9e94",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "職員が三人の名を記す卓で、琥珀色の駒を掲げるスプール"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "腕を組むファリドの前で立ち上がったスプール。右肩の青い欠け輪が照明を受ける"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "奥へ消える灰色の人影を背にファリドが荷の陰を指す"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "夜渡りと職員の肩を借りて歩く黄色い仕事着の男"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "作業員の点呼の脇で携帯を耳に当てるリナ"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "事務所でファリドがニザムの便の用紙をレンに見せる"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "朝の店へ二人を誘うファリド"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "店先の丸卓で頬杖をつくリナとレン"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-11-manga-v3",
+            "status": "recheck",
+            "checkedAt": "2026-12-29T04:56:50+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "一括払いを拒むファリドの腕から救出時の指差しへ。夜の倉庫と朝の食堂を同じ細い斜線でつなぐ。\nR57独立原寸再審: 左腕丸銀時計の左右・形、05のサムに似た職員、06の事務所内装が不一致。候補再制作後に再審。",
+            "references": [
+              "sg-01-manga-v6",
+              "sg-10-manga-v3",
+              "sg-11-manga-v2",
+              "sg-01-costume-study-v3"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "三人の肩越しに琥珀の駒を挟む右手。青い欠け輪と葡萄の襞は同じ肩。"
+              },
+              {
+                "panel": 2,
+                "notes": "立位で駒を体側に戻す。高窓の夜色と卓の灯りをつないだ。"
+              },
+              {
+                "panel": 3,
+                "notes": "奥の逃走方向と手前の救助位置を分離。荷の陰を示す指を追える。"
+              },
+              {
+                "panel": 4,
+                "notes": "黄色い服の男の重みが救助者二人の内肩にかかる。手袋の時点を点検。"
+              },
+              {
+                "panel": 5,
+                "notes": "名簿を囲む背中の外側でリナが受話。電話のサムを現場に描かない。"
+              },
+              {
+                "panel": 6,
+                "notes": "机越しの用紙はファリドの手にあり、レンは自分の控えをまだ受け取らない。"
+              },
+              {
+                "panel": 7,
+                "notes": "腕を伸ばす先を通りの軒へ切り替え、二人の視線を明部へ返す。"
+              },
+              {
+                "panel": 8,
+                "notes": "籐椅子の線を抑えて丸い卓に三人を収め、頬杖の似た姿勢で締める。"
+              }
+            ]
+          },
+          "scriptSha256": "1f4825a6c2d3c1a35e2c41a6c447a223dd047e3697e4c24df7f3113478df78ab"
         }
       ]
     },

@@ -2,9 +2,9 @@
 台湾の彰化県鹿港。バスを降りたときから聞こえていた太鼓がふっとやむと、背後で、こつ、こつ、と片方の踵だけで歩くような音がした。雨上がりの瑤林街。レンが立ち止まると、音もやむ。格子窓のガラスに、角を曲がりかけて引っ込む茶色いものが映った。三度目にようやく、大きな段ボール箱の腹が角を回ってきた。向こう側で女の人が台車の柄にぶら下がっている。
 >レン|Would you like a hand with that?|手伝いましょうか？
 >リン|Thanks. Could you steady the box while I turn the cart?|ありがとう。台車を曲げる間、箱を支えてくれる？
-箱を両手で押さえて後ずさりした。こつ。足を止めると、箱の向こうから、まただ、という声がした。
+箱の両脇に手をかけて後ずさりした。こつ。音のする方へ首を伸ばした拍子に、また足が止まった。箱の向こうから、まただ、という声がした。
 >リン|Every time I get round this corner, you stop right in front of me.|ここまで来ると、決まってあなたが目の前で止まるのよ。
->レン|I've been trying to get a look at you.|どんな人がついてくるのか、ひと目見たくて。
+>レン|I kept turning round to see who was following me.|誰がついてくるのかと思って、何度も振り向いちゃって。
 >リン|Well, here I am. I'm Lin. And you are…?|お待ちどうさま。私はリン。そっちは？
 >レン|Ren. Hang on, Lin. I think I know what that noise is.|レン。リン、ちょっと待って。音の正体、分かったかも。
 車輪がひと回りするたび、溝に噛んだ小石が鳴った。工房の軒下でリンが鍵を探す間に、レンは硬貨の縁で小石をほじり出した。箱から出てきたのは屋根の外れる家と、同じ家を上から描いた紙。荷車の絵から赤い矢印が一本、店の正面へ延びていた。
@@ -64,8 +64,8 @@
 中へ戻り、レンは模型の低い戸口に目を合わせた。通りから椅子が見える。裏へ回ると、同じ椅子の脚が二本。こちらには荷を置けそうな板が一段ついている。リンが古い間取りの写しを取り出すと、そこにも板の幅だけ短い平行線があった。
 >レン|Which side would the delivery people have used?|荷物を運ぶ人はどちらを使ったんだろう？
 >リン|I wish I knew what that little ledge was for.|この出っ張りが何に使われてたのか、分かるといいんだけど。
-ピンセットを借りて、板の上に丸椅子を置いた。脚が一本はみ出す。どうやったって座れない。リンが眼鏡を外し、片目を細めて笑った。
->リン|I wouldn't go by the size of that stool.|その椅子の大きさは当てにしないで。
+ピンセットを借りて、板の上に丸椅子を置いた。脚が一本はみ出す。向きを変えると、今度は反対の脚が宙に浮いた。リンが眼鏡を外し、片目を細めて笑った。
+>リン|I wouldn't use that stool to measure anything.|その椅子、物差し代わりにはならないよ。
 >レン|Why? Did it come with a different house?|どうして？　ほかの家についてたの？
 >リン|It's a button off my coat. I glued the legs on.|私のコートのボタン。脚をくっつけたのよ。
 机の下に、町の人から寄せられた資料の写しが箱ごと積んであった。一番上の箱には「受取控え」。リンは借りた原本を送り返す封筒に宛名を書き始めた。外では雲の切れ間から射す日が、向かいの家の壁をもう半分も上っていた。
@@ -121,8 +121,8 @@
 >リン|That was last spring. I really ought to finish dusting that roof.|あれ、去年の春ですよ。いいかげん屋根の掃除ぐらい終えなきゃ。
 >レン|What about a picture of the model outside and both maps in here?|外には模型の写真を出して、中に図を二枚っていうのは？
 >表紙屋|That's three pictures. My readers come looking for the one they saw online.|それでは三枚だ。うちの読者はネットで見たあの一枚を探しに来るんです。
-表紙屋は左手で見本を引き取り、白い反射が消えた。出てきた旧図の下隅、リンの署名の上に汗が一滴落ちた。リンは吸い取り紙を当てたまま顔を上げない。レンが代わりに印刷の期限を尋ねた。
->レン|What if we miss the deadline for that big print?|その大きなパネル、印刷の締め切りに間に合わなかったら？
+表紙屋は左手で見本を引き取り、白い反射が消えた。出てきた旧図の下隅、リンの署名の上に汗が一滴落ちた。リンは吸い取り紙を当てた。指の間で、丸い染みがじわじわ広がる。顔を上げそうにない。レンが代わりに口を開いた。
+>レン|What happens if we're too late to get the panel printed?|パネルの印刷に間に合わなかったら、どうなります？
 >表紙屋|You'd have to wait for another opportunity.|別の機会を待つことになるね。
 返事はあさっての朝。記事はその日の夜に出る。印刷屋は翌朝、開場前にパネルを届ける。男が帰ると、リンは赤鉛筆を握り、手の中に隠した。間違えたなら、いちばん見られたくないのは私なんだよ。そう言ってから、市場で働いているメイに電話した。昼の店じまいのあとなら時間があるという。
 >リン|Will you come along? Give me a nudge if I start answering my own questions.|一緒に来てくれる？　私が自分で聞いて自分で答え始めたら、肘でつついて。
@@ -135,9 +135,9 @@
 野菜を積んだ箱が引っ込み、海産物の店の床に水が流れた。市場で長く商いをしてきたメイが片手で招く。もう片方の手は、腰の後ろで前掛けの結び目と格闘中だった。リンがそれをほどくと、メイはようやく息ができると言って丸椅子に腰を下ろした。
 >リン|Could we talk about the old shop? Just whatever you're comfortable sharing.|昔のお店のこと、少し聞いてもいいですか？　話してもいいことだけで。
 >メイ|I'll tell you what I remember. Some things I only heard from my parents.|覚えてることならね。両親から聞いただけのこともあるよ。
-話す前に、片づけを手伝うことになった。たたんだ箱をリンからメイへ、メイからレンへ。レンがそのまま積むと、三枚目で山がぐらりと傾いた。メイはまた腰を上げて、二枚目だけをぐるっと半回転させた。厚い端と薄い端が重なってぴたりと収まる。
+話す前に、片づけを手伝うことになった。たたんだ箱をリンからメイへ、メイからレンへ。レンがそのまま積むと、三枚目で山がぐらりと傾いた。メイが腰を上げた。レンに一番上の箱を持たせ、二枚目だけをぐるっと半回転させてから、もう一度載せさせた。厚い端と薄い端が重なってぴたりと収まる。
 >メイ|Here, try stacking them with your eyes closed.|ほら、目をつぶって積んでごらん。
->レン|I can tell by the staples. This end, right?|留め金に触ると分かる。こっちですよね？
+>レン|I can feel the staples. This end goes over here, right?|留め金が指に当たる。こっちの端を、こう重ねるんですね？
 >メイ|I used to do that in the dark before we opened.|私も店を開ける前は暗がりでそれをやってたんだ。
 三人で丸椅子に座り直した。ところが、机に広げた間取りを見るや、メイはまた立ち上がった。通りから入って何歩、そこから横へ何歩。目を閉じて歩き、何もないところで裾をつまんだ。子供のころに足の小指を何度もぶつけた段差がある。リンが、そこから荷物を、と言いかけた。約束どおり左に座ったレンが肘を浮かせたときには、もうリンの肘が脇腹に来ていた。
 >メイ|Did I say anything about carrying boxes?|私、箱を運んだなんて言ったかい？
@@ -176,8 +176,8 @@
 >レン|I was hoping you'd be able to tell me.|君に見てもらえば分かるかと思って。
 >リン|All I can tell you is it's getting heavier.|分かるのは、だんだん重くなってるってことぐらい。
 @tw-05|川だった場所|tw02
-瑤林廣場の端に立ち、レンは手を腰の高さにそろえた。昨日のメイの両手だ。そこへ通りがかりの子が、ごく自然に、遊んでいたボールを預けて靴ひもを結び直した。リンが肩を震わせている。靴ひもを結び終わるまで、レンはじっとしていた。探していた水辺は、たぶんこの子の靴の下あたりまで来ていた。
->レン|It's hard to imagine boats where people are walking now.|今人が歩いてる所に舟があったって、想像しづらいね。
+瑤林廣場の端に立ち、レンは手を腰の高さにそろえた。昨日のメイの両手だ。そこへ通りがかりの子が、ごく自然に、遊んでいたボールを預けて靴ひもを結び直した。リンが肩を震わせている。靴ひもを結び終わるまで、レンはじっとしていた。結び直した靴ひもの先が、石の継ぎ目に触れた。昔はそのあたりまで水が来ていたんだろうか。
+>レン|Can you picture a boat pulling up right where that kid's standing?|あの子が立ってるところに舟が横づけになるって、想像つく？
 >リン|Remember the back of the model? Which way would it face?|模型の裏、覚えてる？　どっち向きになると思う？
 ボールを抱いた子が駆けていって、広場に人影が途切れた。自分も写れというネルとの約束がある。リンに頼んで広場を背に一枚撮ってもらった。日なたへ出てと頼まれたのに、石の継ぎ目一本分しか動けなかった。そこを離れたら、舟が着くところを見逃しそうな気がした。「水差しは置いてきたよ」と添えてネルに送った。返事を待つ間、遠くの家の屋根に親指を当て、模型の大きさに見えるところまで片目をつぶって腕を伸ばした。
 >リン|Can you hold this for a second?|ちょっとこれ持ってくれる？
@@ -230,8 +230,8 @@
 表紙屋が来た朝、レンは工房の机に宿代の領収書を広げていた。提示された原稿料であと何晩泊まれるか。今の宿なら四晩。洗濯機のある宿の上段でよければ五晩。領収書の余白に、四晩、五晩。昨夜、宿の便箋に何度も書いた数字だ。寝不足の目には、見本紙に刷られた自分の名よりずっと大きく見えた。
 >表紙屋|If you give me the go-ahead now, I can run your story tonight.|今ここでお返事をいただければ、今夜、記事を出せますよ。
 >レン|Can you hold my spot while Lin and I talk it over?|リンと相談する間、枠を空けておいてもらえますか？
-男が大きな封筒から別の町の写真を左手で一枚出した。海へ向かって下りていく坂道の途中に靴が片方、転がっている。坂の下まで目で追って、もう片方を探した。
->レン|Did you find out what happened to the other shoe?|もう片方、どこへ行ったか分かりました？
+男が大きな封筒から別の町の写真を左手で一枚出した。海へ向かって下りていく坂道の途中に靴が片方、転がっている。レンは写真を自分の方へ引き寄せ、坂の下まで目で追った。もう片方がない。
+>レン|Hang on. Did you ever find the other shoe?|ちょっと待って。もう片方、結局見つかったんですか？
 >表紙屋|See? You'd read the story.|ほら、もう記事を読みたくなったでしょう。
 男は電話を一本かけた。耳を澄ますと、受話口の向こうで、甲高い声が今度こそ自分の番かと尋ねている。レンは自分の売り込みの手紙を思い出した。
 >表紙屋|Can I call you back in five minutes?|五分後にこちらからかけ直してもいいですか？
@@ -294,11 +294,11 @@
 >メイ|I used to be able to reach across and shut their window.|昔はうちから手を伸ばせば、隣の窓が閉められたんだよ。
 >来場者|You had to stand on something, though.|でも何かに乗らなきゃ届かなかったろう。
 >メイ|Yes. Your shoulders.|そう、あんたの肩にね。
-レンは紙袋から、糸に通した六つの茶色いビーズを取り出した。昨夜、店に案内を配って歩いたときに見つけた。塀を作るなら横に三つずつ二段、とリンに見せたら、メイに糸の端をつまみ上げられた。指輪のように巻きつけた指で大きな字をたどっている。
+レンは紙袋から、糸に通した六つの茶色いビーズを取り出した。昨夜、店に案内を配って歩いたときに見つけた。塀を作るなら横に三つずつ二段、とリンに見せたら、メイに糸の端をつまみ上げられた。メイは自分の人差し指に糸を巻き、その指で大きな字をたどった。ビーズが一つ、指の腹に回った。
 >メイ|Put one of these on the end of that cord for me.|これ、あの紐の先に一つつけてよ。
 >レン|The one for the light?|明かりをつける紐ですか？
 >メイ|I can reach it if I stand on something.|何かに乗れば手が届くんだけどね。
->来場者|Don't even think about it. I've got a bad back.|よしてくれよ。こっちはもう腰が悪いんだ。
+>来場者|Don't look at me. My back's had it.|こっちを見るなよ。もう腰がもたんよ。
 六つ全部つないでやった。メイが引っぱる。明かりがついて、窓に表紙屋の顔が映った。いつの間にかレンの後ろにいる。男が左手に持った光沢紙の角で、はみ出した出典札を奥へ押しやろうとする。そこへ買い物客の指が伸びた。控えの年を確かめている。見本紙が音もなく男の体の脇に下りた。
 >表紙屋|Has anyone asked which map is right yet?|どっちが正しいか、もう誰かに聞かれましたか？
 >リン|So far, they want a window put in next door.|今のところ、隣の家に窓をつけてくれって。
@@ -358,8 +358,8 @@
 リナに、少し歩くから楽な靴で来て、と送った。すぐに電話が鳴った。リンは空の台車を押して先に外へ出た。
 >リナ|When you say “a little walk,” how many kilometers is that in your shoes?|少しって、あなたの靴で何キロ？
 >レン|It's ten minutes to the place. I just haven't worked out the walk back.|店までは十分だよ。帰り道はまだ考えてないけど。
->リナ|Leave that part to me. I want to get us lost for a change.|そこは私に任せて。たまには私のせいで道に迷ってみようよ。
-店を出て、リンと並んで台車の柄を握った。宿への近道はもう知っていた。二人は遠回りして、瑤林街から初めて一緒に歩いた道をたどった。
+>リナ|I'll pick the way back. It's my turn to get us lost.|帰り道は私が決める。今度は私が道に迷う番ね。
+店を出て、リンと並んで台車の柄を握った。宿への近道に差しかかって、いつもの癖で柄をそっちへ切りかけた。リンの手はまっすぐ押していた。二人は遠回りして、瑤林街から初めて一緒に歩いた道をたどった。
 >レン|Would there be room for two upstairs next time?|今度来るとき、二階に二人、泊まれるかな？
 >リン|I'll borrow another quilt. Tell Lina she gets the spot by the window.|布団をもう一組借りとく。窓際はリナの場所だって伝えて。
 宿の角でリンが両手を離した。台車の柄がレンの手の内に残った。持って帰りそうになったよ、と渡す。リンはもう角を曲がった。こつ、と一度だけ鳴った。

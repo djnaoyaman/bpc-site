@@ -138,6 +138,13 @@ def check_episode(folder, proof, script, voices, cue_version=1):
             if cue_version >= 3 and episode_id == "np-07" and role == "宿主":
                 require(scene_number in (3, 4) and row["voice"] == "slt", f"{line_id}: Dingboche casting")
                 speaker = role = "ディンボチェの女主人"
+            if episode_id == "tr-09" and role == "旅人":
+                role = {1: "ジョー", 7: "イスタンブール行きの旅人"}.get(scene_number)
+                require(role is not None, f"{line_id}: unresolved coach role")
+                speaker = role
+            if episode_id == "tr-10" and role == "旅人":
+                require(scene_number == 1, f"{line_id}: unresolved Göreme role")
+                speaker = role = "ジョー"
             require(row["castRole"] == role, f"{line_id}: wrong cast role")
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")

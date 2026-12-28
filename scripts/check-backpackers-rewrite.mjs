@@ -194,7 +194,11 @@ for(const e of data.episodes){
  const expected=e.scenes.flatMap((sc,j)=>sc.lines.map(l=>({sceneId:e.id+'-s'+String(j+1).padStart(2,'0'),lineId:e.id+'-l'+String(++seq).padStart(2,'0'),...l})));
  const batches=recordingPlan.batches.filter(b=>b.episode===e.id);
  assert.ok(batches.length&&batches.every(b=>b.scriptSha256===e.scriptSha256));
- assert.deepEqual(batches.flatMap(b=>b.lines),expected,e.id+' recording plan');
+ const recorded=batches.flatMap(b=>b.lines);
+ assert.deepEqual(recorded.map(({castRole,...line})=>line),expected,e.id+' recording plan');
+ for(const batch of batches)assert.deepEqual(batch.speakers,[...new Set(batch.lines.map(l=>l.castRole))]);
+ const roles=e.id==='vn-01'?{2:'湖畔の客',4:'湖畔の店主',6:'湖畔の店主',12:'扇風機の客'}:{};
+ recorded.forEach((line,i)=>assert.equal(line.castRole,roles[i+1]??line.speaker,line.lineId+' casting'));
 }
 assert.equal(stats.script,332);
 assert.equal(stats.outline,0);
@@ -476,5 +480,26 @@ for(const [id,narration,speaker,en,ja] of [
  assert.ok(ep.scenes.some(s=>s.text.includes(narration)&&s.lines.some(line=>
   line.speaker===speaker&&line.en.includes(en)&&line.ja.includes(ja)
  )),'R36 dialogue attribution and scene '+id+' '+speaker);
+}
+
+// R37 chapters keep their full script coverage and production continuity.
+for(const countryId of ['np','tr']){
+ const chapter=scripts.filter(e=>e.countryId===countryId);
+ const expected=original.filter(e=>e.countryId===countryId).map(e=>e.id);
+ assert.deepEqual(chapter.map(e=>e.id),expected,'R37 chapter coverage '+countryId);
+ for(const e of chapter){
+  const pairs=e.scenes.reduce((n,s)=>n+s.lines.length,0);
+  const narration=e.scenes.reduce((n,s)=>n+s.text.length,0);
+  assert.ok(e.scenes.length>=8&&pairs>=16&&narration>=740,'R37 read-through regression '+e.id);
+  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R37 continuity note '+e.id);
+ }
+}
+for(const id of ['in-12','in-13','in-14','vn-01']){
+ const manga=releaseRecord.episodes[id]?.manga;
+ if(!manga)continue;
+ const ep=scripts.find(e=>e.id===id);
+ const expected=ep.scenes.map((_,i)=>[i+1]);
+ assert.deepEqual(manga.scenes.map(scene=>scene.map(p=>p.panel)),expected,'R37 reviewed panel order '+id);
+ assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'R37 distinct panels '+id);
 }
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

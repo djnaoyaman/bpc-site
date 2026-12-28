@@ -116,6 +116,16 @@ def check_episode(folder, proof, script, voices):
             f"{line_id}: synthesis input mismatch",
         )
         speaker = re.sub(r"（(?:メッセージ|通話|電話|音声|小声)）$", "", line["speaker"])
+        # Preserve earlier private proofs. A split role must match the script scene.
+        if "castRole" in row:
+            role = line["speaker"]
+            if episode_id == "vn-01" and role in ("客", "店主"):
+                role = {("客", 1): "湖畔の客", ("客", 6): "扇風機の客",
+                        ("店主", 2): "湖畔の店主", ("店主", 3): "湖畔の店主"}.get((role, scene_number))
+                require(role is not None, f"{line_id}: unresolved Hanoi role")
+                require(row["voice"] == ("awb" if role == "湖畔の客" else "slt"), f"{line_id}: Hanoi voice")
+                speaker = role
+            require(row["castRole"] == role, f"{line_id}: wrong cast role")
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")
         require(

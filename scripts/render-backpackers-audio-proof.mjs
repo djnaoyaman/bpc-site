@@ -6,13 +6,17 @@ import os from 'node:os';
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import data from '../rewrite/data.mjs';
+import {recordingRole} from './backpackers-recording-role.mjs';
 const [out,...ids]=process.argv.slice(2);
 if(!out||!ids.length||new Set(ids).size!==ids.length||!ids.every(x=>/^[a-z]+-\d+$/.test(x)))throw Error('Specify a new private temporary folder and valid episode IDs.');
 const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
- 'サヴィタ':'slt','係の人':'awb','ラヴィ':'kal16','演奏家':'slt','運転手':'awb','バオ':'kal16','ハー':'slt','クアン':'awb','トゥイ':'slt','ズエン':'slt','係の男':'awb','係員':'kal16','宿主':'awb','子ども':'slt','歌い手':'awb','男':'awb','旅行者':'kal16','青年':'kal16',
+ '湖畔の客':'awb','扇風機の客':'slt','湖畔の店主':'slt',
+ 'トビー':'awb','ジョー':'awb','パサンの友人':'kal16','自転車の人':'kal16',
+ 'セリン':'slt','ケマル':'awb','引き札屋':'kal16','写真売り':'awb','テンジン':'kal16','パサン':'slt','おかみ':'slt','荷運びの人':'awb','案内人':'kal16','近所の人':'slt','受付':'awb','律':'kal16',
+ 'サヴィタ':'slt','係の人':'awb','ラヴィ':'kal16','演奏家':'slt','運転手':'awb','バオ':'kal16','ハー':'awb','クアン':'awb','トゥイ':'slt','ズエン':'slt','係の男':'awb','係員':'kal16','宿主':'awb','子ども':'slt','歌い手':'awb','男':'awb','旅行者':'kal16','青年':'kal16',
  'ナディア':'slt','アミーナ':'slt','ヴォラ':'slt','トヴォ':'awb','アンドレ':'awb','デーヴィ':'slt',
  '客':'awb','店主':'kal16','拍取り':'kal16','秒針師':'kal16','宛名師':'kal16',
  'マルワーン':'awb','スイッチ':'slt','店員':'kal16','ミーラ':'slt','住人':'awb','参加者':'kal16','店の仲間':'rms','相方':'awb','宿の人':'awb','宿の客':'kal16','旅人':'awb','ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
@@ -40,7 +44,8 @@ for(const id of ids){
   const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka').replace(/\bJaipur\b/g,'Jai poor');
   fs.writeFileSync(txt,spokenText,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
-  const voice=voiceMap[l.speaker.replace(/（(?:メッセージ|通話|電話|音声|小声)）$/u,'')]||'kal16';
+  const castRole=recordingRole(id,sceneIndex,l.speaker);
+  const voice=voiceMap[castRole.replace(/（(?:メッセージ|通話|電話|音声|小声)）$/u,'')]||'kal16';
   // Produce WAV and analysis PCM in one pass. The independent Python checker
   // reopens the WAV and compares samples, peaks and boundaries with this report.
   // Leave headroom for resampling overshoot in both WAV and analysis PCM.
@@ -54,7 +59,7 @@ for(const id of ids){
   const startSample=endSample;
   endSample+=pcm.stdout.length/2;
   if(peak===0)throw Error('Silent '+lineId);
-  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,en:l.en,ja:l.ja,spokenText,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
+  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,castRole,en:l.en,ja:l.ja,spokenText,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
  }
  report.episodes.push({id,scriptSha256:sha,sampleRate:24000,totalSamples:endSample,lines:rows});
 }

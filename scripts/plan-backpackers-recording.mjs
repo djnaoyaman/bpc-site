@@ -1,6 +1,7 @@
 // Read-only exact-script batches for budget and later voice assignment/line alignment.
 // Does not submit any external service calls, generate audio or modify release status.
 import data from '../rewrite/data.mjs';
+import {recordingRole} from './backpackers-recording-role.mjs';
 const requested=process.argv.slice(2);
 const summaryOnly=requested.includes('--summary');
 const ids=requested.filter(a=>a!=='--summary');
@@ -17,10 +18,11 @@ for(const e of episodes){
  };
  for(const [i,s] of e.scenes.entries())for(const l of s.lines){
   if(l.en.length>3500)throw Error('Line too long: '+e.id);
-  if((speakers.size===2&&!speakers.has(l.speaker))||chars+l.en.length>3500)flush();
+  const castRole=recordingRole(e.id,i,l.speaker);
+  if((speakers.size===2&&!speakers.has(castRole))||chars+l.en.length>3500)flush();
   const lineId=e.id+'-l'+String(++n).padStart(2,'0');
-  batch.push({sceneId:e.id+'-s'+String(i+1).padStart(2,'0'),lineId,speaker:l.speaker,en:l.en,ja:l.ja});
-  speakers.add(l.speaker);chars+=l.en.length;
+  batch.push({sceneId:e.id+'-s'+String(i+1).padStart(2,'0'),lineId,speaker:l.speaker,castRole,en:l.en,ja:l.ja});
+  speakers.add(castRole);chars+=l.en.length;
   totalWords+=l.en.trim().split(/\s+/).length;totalCharacters+=l.en.length;totalLines++;
  }
  flush();

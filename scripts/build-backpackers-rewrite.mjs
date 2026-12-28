@@ -79,10 +79,11 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
 }
 if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
 const comparisonKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
-// Singapore's existing v2 editions mapped six and four scenes, respectively.
-const r36MinimumScenes=new Map([['sg-11',8],['sg-12',8],['in-08',8],['in-09',8]]);
-for(let i=10;i<=14;i++)r36MinimumScenes.set('in-'+i,8);
-for(const e of targets.filter(e=>e.countryId==='vn'))r36MinimumScenes.set(e.id,8);
+function readThroughRevision({id,countryId}){
+ if(['np','tr'].includes(countryId))return 'R37';
+ if(countryId==='vn'||['sg-11','sg-12','in-08','in-09','in-10','in-11','in-12','in-13','in-14'].includes(id))return 'R36';
+}
+const readThroughRevisions=new Map(targets.map(e=>[e.id,readThroughRevision(e)]));
 const dialogueOwners={en:new Map(),ja:new Map()};
 const sceneOwners=new Map();
 for(const e of targets){
@@ -106,27 +107,30 @@ for(const e of targets){
   for(const language of ['en','ja']){
    const key=comparisonKey(line[language]);
    const owner=dialogueOwners[language].get(key);
-   if(owner&&(r36MinimumScenes.has(e.id)||r36MinimumScenes.has(owner.id))){
-    throw Error('R36 repeated '+language+' dialogue '+owner.location+' / '+location);
+   const revision=readThroughRevisions.get(e.id)||readThroughRevisions.get(owner?.id);
+   if(owner&&revision){
+    throw Error(revision+' repeated '+language+' dialogue '+owner.location+' / '+location);
    }
    if(!owner)dialogueOwners[language].set(key,{id:e.id,location});
   }
  }
 }
 const scriptDigest=row=>createHash('sha256').update(JSON.stringify({id:row.id,title:row.title,scenes:row.scenes})).digest('hex');
-for(const [id,minimumScenes] of r36MinimumScenes){
+for(const [id,revision] of readThroughRevisions){
+ if(!revision)continue;
  const row=rows.get(id);
  const lines=row.scenes.flatMap(scene=>scene.lines);
  const narration=row.scenes.reduce((n,scene)=>n+scene.text.length,0);
- if(row.status!=='script'||row.scenes.length<minimumScenes||lines.length<15||narration<700){
-  throw Error('R36 coverage '+id+' ('+row.scenes.length+' scenes, '+lines.length+' pairs, '+narration+' narration characters)');
+ const [minimumPairs,minimumNarration]=revision==='R37'?[16,740]:[15,700];
+ if(row.status!=='script'||row.scenes.length<8||lines.length<minimumPairs||narration<minimumNarration){
+  throw Error(revision+' coverage '+id+' ('+row.scenes.length+' scenes, '+lines.length+' pairs, '+narration+' narration characters)');
  }
- if(row.scenes.filter(scene=>scene.lines.length>0).length<Math.ceil(row.scenes.length/2))throw Error('R36 dialogue missing from scenes '+id);
- if(new Set(lines.map(line=>line.speaker.replace(/[（(][^）)]*[）)]$/u,''))).size<2)throw Error('R36 missing distinct speakers '+id);
+ if(row.scenes.filter(scene=>scene.lines.length>0).length<Math.ceil(row.scenes.length/2))throw Error(revision+' dialogue missing from scenes '+id);
+ if(new Set(lines.map(line=>line.speaker.replace(/[（(][^）)]*[）)]$/u,''))).size<2)throw Error(revision+' missing distinct speakers '+id);
  for(const [sceneIndex,scene] of row.scenes.entries())for(const [lineIndex,line] of scene.lines.entries()){
   const location=id+' scene '+(sceneIndex+1)+' line '+(lineIndex+1);
-  if(!/^[\p{L}\p{N}・.（）()\- ]+$/u.test(line.speaker))throw Error('R36 invalid speaker '+location);
-  if(line.ja.length>45&&line.ja.length>line.en.length*1.3)throw Error('R36 probable narrative inside dialogue '+location);
+  if(!/^[\p{L}\p{N}・.（）()\- ]+$/u.test(line.speaker))throw Error(revision+' invalid speaker '+location);
+  if(line.ja.length>45&&line.ja.length>line.en.length*1.3)throw Error(revision+' probable narrative inside dialogue '+location);
  }
 }
 if(process.argv[2]==='--check-manuscript'){
@@ -199,6 +203,9 @@ const clean=targets.map(e=>{
    if(kind==='manga'){
     if(!a.review||a.format!=='panels')throw Error('Missing reviewed panel mapping '+e.id);
     art={format:'panels',scenes:panelMapping(a.scenes,a.assets,true)};
+    if(['in-12','in-13','in-14','vn-01'].includes(e.id)&&art.scenes.some(scene=>scene.length!==1)){
+     throw Error('Expected one reviewed panel per scene '+e.id);
+    }
     const qa=a.artDirection;
     if(!qa||qa.revision!==ART_DIRECTION||qa.version!==a.version||!['pass','recheck'].includes(qa.status)||!qa.checkedAt||!qa.notes?.trim()||!Array.isArray(qa.references)||!qa.references.length||
       !Array.isArray(qa.panelsReviewed)||JSON.stringify(qa.panelsReviewed)!==JSON.stringify(a.assets.map(x=>x.panel)))throw Error('Missing art direction review '+e.id);

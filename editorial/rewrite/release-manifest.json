@@ -12477,6 +12477,756 @@
         }
       },
       "published": false
+    },
+    "in-12": {
+      "scriptSha256": "7eb2374afdd222ea54b2406b8968a72626deee7a22dab3c95ee10dd5745dc9f0",
+      "manga": {
+        "version": "in-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T09:59:28+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "砂岩からホームへ落日の方向を継ぐ。口笛の主の交代を口元で追い、録音機を出すのは冒頭だけ。最後の二人の写真は前話末の茶席。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/in-12-manga-v1/panel-01.webp",
+            "sha256": "438df09b8872e44ba3031df8b815105312d85a352b717715414a2389f3a43f88",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/in-12-manga-v1/panel-02.webp",
+            "sha256": "12be110c6744e56e71c9ab0dc901c444ded769aaa737d4e3616556ed56905ddd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/in-12-manga-v1/panel-03.webp",
+            "sha256": "60b28382489599de0c5b242b8c8f8433321f1a5853121a171291e7264802e9b1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/in-12-manga-v1/panel-04.webp",
+            "sha256": "9722f3f2be5ed5d2992790d88d640137a545246153d4cb45a26a72e4387991a6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/in-12-manga-v1/panel-05.webp",
+            "sha256": "f94a31fcfe209561268217592d43d1fd461a80ade8edff0a813f1dd20dc0e02f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/in-12-manga-v1/panel-06.webp",
+            "sha256": "394106119971eba6c25b29a501018747b07805a5f4fbdb719f17bb3fea8b1d0a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/in-12-manga-v1/panel-07.webp",
+            "sha256": "a3ab4dc9f6b48f3ae4ea47491e3594ef7bfdf016b34ef110741a805961a3249c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/in-12-manga-v1/panel-08.webp",
+            "sha256": "5596fb047d9e396c6f66457356976885027f35cedcedab62822f8f244a800d4f",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "砂岩の壁を車輪の影が上り、録音機を持つレンの横でナイナが口笛を吹く"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "荷車の男と笑い合う二人。麻袋の下に木の車輪がのぞく"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "男が路地の先を指し、レンは腕時計に目を落とす"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ナイナが藍の布を結ぶ。脇の携帯には緑の鞄を開いた写真"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ナイナが携帯を胸に寄せ、今度はレンが口笛で答える"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夕日のホームで二本の水のうち一本をレンへ差し出すナイナ"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "青い列車が背後を流れ、ナイナとレンが目を閉じて抱き合う"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "窓の外で手を振るナイナと、席で二人の写真を見るレン"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "in-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T09:59:28+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "砂岩からホームへ落日の方向を継ぐ。口笛の主の交代を口元で追い、録音機を出すのは冒頭だけ。最後の二人の写真は前話末の茶席。",
+          "references": [
+            "in-11-manga-v1",
+            "sg-12-manga-v3"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "スポークの影を大きくし、口笛の指と小さな録音機を同じ高さへ。"
+            },
+            {
+              "panel": 2,
+              "notes": "麻袋の荷と人の位置を分け、男の動きと二人の反応が読める。"
+            },
+            {
+              "panel": 3,
+              "notes": "伸ばした腕の先の奥行きと、手前に傾く時計を対置。"
+            },
+            {
+              "panel": 4,
+              "notes": "藍の擦れと指の重なりを確認。格子の光を緑の鞄にかぶせない。"
+            },
+            {
+              "panel": 5,
+              "notes": "眼鏡と錆色の布を残し、すぼめる口を左へ移す。"
+            },
+            {
+              "panel": 6,
+              "notes": "二本の飲み口に蓋なし。肩紐に手をかけたまま受け取る直前を切り取る。"
+            },
+            {
+              "panel": 7,
+              "notes": "肩に回る袖と背負い紐を区別。眼鏡の線が頬に寄る。"
+            },
+            {
+              "panel": 8,
+              "notes": "駅の柵の外に手を上げる本人、手元には二人で笑う過去が映る。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "in-13": {
+      "scriptSha256": "5b4541c9d0cbb764ed5fbe5ebbcc34c5e99b315252d7aebef4b84d4799666d9b",
+      "manga": {
+        "version": "in-13-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T09:59:28+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "青い寝台と小さな電灯を定点に、初対面の距離が手を伸ばせば届く距離になる。写真、財布、紙の切り欠きを別々に見せた。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/in-13-manga-v1/panel-01.webp",
+            "sha256": "76662e4d5e0f838608a79bf40d17b1499645cec3b4df319b4ff879d0490ba175",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/in-13-manga-v1/panel-02.webp",
+            "sha256": "f0e83a4967246f3b03773f465b9bdd86f674023f499ab719fee820db4e6a6da9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/in-13-manga-v1/panel-03.webp",
+            "sha256": "5fa19e03b383d6a5469ce8ec0475ac4bb6de5b2824c64a10f2895c042a03638b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/in-13-manga-v1/panel-04.webp",
+            "sha256": "90bde152c59f8ed333e5336288fed8accd43ec1ef7cb7a7f8fc5c32a554facd0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/in-13-manga-v1/panel-05.webp",
+            "sha256": "f0d6bfa4ef964bc9a80c2072dc022fced4a14c36db418301b8a6b39408791f07",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/in-13-manga-v1/panel-06.webp",
+            "sha256": "84a3e491f794741d50d67afe892e88b8d7a3fec742a0d968e732d6d46e0ecd9c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/in-13-manga-v1/panel-07.webp",
+            "sha256": "f40a6132d1740b55ba38c02ce3a0587b807fe5dca296c343411fffe2e006d9dc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/in-13-manga-v1/panel-08.webp",
+            "sha256": "bbe3e2c630c21e7cffe8fbedcb978a927dd79d22609364a8509c5a375328852d",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜行列車で向かい合うレンと、膝に三段の弁当箱を抱えたサヴィタ"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "寝台の下、片方のサンダルにだけ小さな靴下の足が入っている"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "開いた弁当箱の上で薄いパンとビスケットが行き交う"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンの携帯に映る茶席の写真をサヴィタが指さす"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "折れたばねとねじの大きさがわかるよう親指を並べた写真"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "小銭と財布を脇に置き、レンが両手で携帯を持つ"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "手帳を開くと右の縁に三角の切り欠きが見える"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "窓の向こうに売り子。サヴィタが揚げ菓子を一つ差し出す"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "in-13-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T09:59:28+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "青い寝台と小さな電灯を定点に、初対面の距離が手を伸ばせば届く距離になる。写真、財布、紙の切り欠きを別々に見せた。",
+          "references": [
+            "in-12-manga-v1",
+            "in-08-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "三段の金属の縁、白髪の分け目、青緑と金のサリーを固定。"
+            },
+            {
+              "panel": 2,
+              "notes": "左右で逆を向く履物。布と床の隙間にある足の大きさが手掛かり。"
+            },
+            {
+              "panel": 3,
+              "notes": "薄いパンと小さな丸い菓子を左右で対比。真ん中の器は空。"
+            },
+            {
+              "panel": 4,
+              "notes": "前話の駅の写真と同じ錆色と眼鏡。指は画面を遮らない。"
+            },
+            {
+              "panel": 5,
+              "notes": "部品と爪を同一面に置き、ねじとばねの大きさを見せる。"
+            },
+            {
+              "panel": 6,
+              "notes": "硬貨を窓側に離し、携帯を持つ指と暗い横顔を抜く。"
+            },
+            {
+              "panel": 7,
+              "notes": "外縁の小さな欠けを右に確認。めくる指で隠さない。"
+            },
+            {
+              "panel": 8,
+              "notes": "窓の灯に売り子を重ね、車内では二つの手を伸ばす。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "in-14": {
+      "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592",
+      "manga": {
+        "version": "in-14-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T09:59:29+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "寺院の内と外で靴と荷物の有無を切り替える。夜の列車の青緑をサヴィタの服に残し、葉の光と靴の砂から前日までの旅が戻ってくる。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/in-14-manga-v1/panel-01.webp",
+            "sha256": "d47a80a4972253ba6422b9dd2d3e210511d94e904c43b1bd91db78ad2ffda99d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/in-14-manga-v1/panel-02.webp",
+            "sha256": "780459b9686ca09357c5b280e1a24bab8a8430c6e79182e4c72e35dc44325b7e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/in-14-manga-v1/panel-03.webp",
+            "sha256": "735460502890d64d0487b284e05f5c40cd325c0dd91c0ff454c9f038f579a2b9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/in-14-manga-v1/panel-04.webp",
+            "sha256": "2e846a5b26f1e24737707d6a257ba195fe6a691243943f0ee22605cc9a6366be",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/in-14-manga-v1/panel-05.webp",
+            "sha256": "87098656c4c568729463bc69e223161f45f0ba7a2d6dd95a55d31637717fe4fc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/in-14-manga-v1/panel-06.webp",
+            "sha256": "11ba2ca69f60754c1f52cf642c8760a157cfcae03e9450b2d71a92d58c792155",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/in-14-manga-v1/panel-07.webp",
+            "sha256": "3c412d69fb1021fca3a2ff2a3acc0b4b33cecf46bbfdf935c02ee3e0808e492e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/in-14-manga-v1/panel-08.webp",
+            "sha256": "2807a95487618a8e39ec5b79d7704e5892cbd170d1d57cdc479380b8ca060d42",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンは靴を手に裸足で敷石に踏み出す。背中には何もない"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "菩提樹の葉の向こうにマハーボーディ寺院の塔がそびえる"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "手を開いたレンに、サヴィタが片手を上げる"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "木漏れ日のなか、レンは片足を浮かせて立とうとする"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "逆さに持った靴から細い砂が落ち、向こうの茶屋にはサヴィタの姿"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "葉書に青いペンで親指の絵を描くレンと、茶を飲むサヴィタ"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ザックが戻った茶屋の席。缶の写真を横に手帳を調べるレン"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "かがんで靴ひもを結ぶレンの傍らでサヴィタが待つ"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "in-14-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T09:59:29+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "寺院の内と外で靴と荷物の有無を切り替える。夜の列車の青緑をサヴィタの服に残し、葉の光と靴の砂から前日までの旅が戻ってくる。",
+          "references": [
+            "in-13-manga-v1",
+            "sg-12-manga-v3"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "靴を手で持つ段階。背負い紐も携帯も見せず、足の傾きで荷の軽さを描く。"
+            },
+            {
+              "panel": 2,
+              "notes": "葉先を見上げる目の高さに置き、塔の細部は距離に合わせて刻む。"
+            },
+            {
+              "panel": 3,
+              "notes": "弁当箱とザックなしで互いを見つける。開いた手が重ならない。"
+            },
+            {
+              "panel": 4,
+              "notes": "本人の左足をわずかに浮かせる。石に置く手と軸足で支える。"
+            },
+            {
+              "panel": 5,
+              "notes": "靴底の溝は途切れず、砂は下向きの履き口から出る。"
+            },
+            {
+              "panel": 6,
+              "notes": "缶の写真に先立ち絵の親指を確認。青い筆記具を使う。"
+            },
+            {
+              "panel": 7,
+              "notes": "卓上の携帯と手帳は別。補修布のある鞄が宿から戻ったあとの時点。"
+            },
+            {
+              "panel": 8,
+              "notes": "履物を戻した二人の高低差。出発を急がせない立ち姿で結ぶ。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-01": {
+      "scriptSha256": "d1e05cec53e2ca03add8ab5053335b81f61a2646feb51b35e92e2bdb79784dc7",
+      "manga": {
+        "version": "vn-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T09:59:29+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "湖のそばで隣の人が空けた一席を、夜の工房でレンが自分でしまう。金属の光をねじ、扇風機、ミシンに分け、古い道具と人の暮らしを同じ高さで描く。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-01.webp",
+            "sha256": "629f8f9e1a2646ac6160f8617b3558627ddc0ffda7707362ddce4e3c67a4d558",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-02.webp",
+            "sha256": "0f2ab716487513a12a56d05a86ebd29c9133fc17f74241868e1e92fec0b2b182",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-03.webp",
+            "sha256": "91d4539bde4902fc12e32845bd621207f85c53d52c5cbb1c6ce6d5e993afda6d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-04.webp",
+            "sha256": "2bcd952a5fe06850a644c61a0d9a4f0ddce34fe8f77cee4a0bac12dfe694531a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-05.webp",
+            "sha256": "fee62f3394e047e15b69d839cfd06ce42febc2604db4c0e117da93bd5379a489",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-06.webp",
+            "sha256": "b862785b4c1d97f2ecaf8ecfabea3ac150aa82d151054dbeb4a89dbb3a758115",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-07.webp",
+            "sha256": "e6fa01f2c5dfec50034942a8105efa627686ee4aec261d379a6fe11dfb0502ec",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-08.webp",
+            "sha256": "d3ed60fa9e9093d915ee723f5b2f09c4b677ad9e52b5c386034fd3267bcbf205",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-01-manga-v1/panel-09.webp",
+            "sha256": "95318288080eba7c7f64d501abc579595cb9b41573bb94cfb2482ae8b11db451",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "湖畔の低い椅子で、ザックを背負ったまま膝を抱えるように丼を持つレン"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "花を積んだ自転車が通る。隣の老人の前でレンがライムを搾る"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "店主が紙ナプキンの四角の中に丸を二つ描き、レンがのぞき込む"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "路地に面した工房で金槌を持つハーの後ろに黒いミシンが見える"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ハーが手のひらに二つの金具を並べ、レンは手を膝に戻す"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "扇風機を持ってきた女性のそばでレンがグラスのコーヒーを混ぜる"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "修理の控えが菓子缶から出てくる。向こうには金網の扇風機"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "扇風機を手前に、笑って話す客とグラスのストローに口をつけるレン"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "路地に明かりがともる頃、レンは木の椅子を作業台の下にしまう"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T09:59:29+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "湖のそばで隣の人が空けた一席を、夜の工房でレンが自分でしまう。金属の光をねじ、扇風機、ミシンに分け、古い道具と人の暮らしを同じ高さで描く。",
+          "references": [
+            "in-14-manga-v1",
+            "sg-12-manga-v3"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窮屈な膝と視線が向き合う高さ。小さな赤い腰掛けの接地を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "ライムの滴と自転車の花を一つの斜線でつなぐ。隣は白いシャツの老人。"
+            },
+            {
+              "panel": 3,
+              "notes": "丸は二つとも枠の内側。ペン先が描き終える時点を確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "細い間口の内側に黒いミシン本体。背後の路地は二輪車の列。"
+            },
+            {
+              "panel": 5,
+              "notes": "掌の欠けた部品と削る前の材を分離。レンは工具を出さない。"
+            },
+            {
+              "panel": 6,
+              "notes": "椅子と台を区別。濃いコーヒーと底の練乳が混ざる直前。"
+            },
+            {
+              "panel": 7,
+              "notes": "修理票の端と容器の縁が別々に見える。文字で説明しない。"
+            },
+            {
+              "panel": 8,
+              "notes": "扇風機を左下に退け、笑う客の顔とレンの横顔を分ける。"
+            },
+            {
+              "panel": 9,
+              "notes": "低い椅子を両手で押し込む。背中の四角い補修布と奥の琥珀の光を確認。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

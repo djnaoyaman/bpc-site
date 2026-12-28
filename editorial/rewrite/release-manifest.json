@@ -17796,6 +17796,609 @@
         }
       },
       "published": false
+    },
+    "tr-01": {
+      "scriptSha256": "177f4e3f30d2f5b875960e0164c135625e9d0e4a621961632273d7edede01235",
+      "manga": {
+        "version": "tr-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T19:14:20+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "ネパールの氷河から海峡の反射へ。最初の船はごまパンの中に小さく、乗ってからは客席の暗部を広く取る。青い台車、木の箱、セリンのまとめ髪と腰袋で二つの岸を継ぐ。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-01.webp",
+            "sha256": "30b05497bda79eae2113d410bdfe0f8d299d4e971aa2b6dbb04ae288e61eda1a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-02.webp",
+            "sha256": "a5dd53f266500a1d2ba37a9064ef48109f305c7552ff3f9f40cc663979d79bbc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-03.webp",
+            "sha256": "d426fcc3d4451a2847e37bcad807ec94c905f380f5cece8d8af798beb7f66e43",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-04.webp",
+            "sha256": "ca782f6fb65498060444bbc8fad8c40162acc9f4a5500636766073b494281673",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-05.webp",
+            "sha256": "4bc901b5fb24bc0eef8d9a60dccd566688af9a66604986c089839c2b78be0c1a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-06.webp",
+            "sha256": "cb691be6b3b4fba014c8d9b23651faa5148e044cf94b5ffbdd7b39e4e140a576",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-07.webp",
+            "sha256": "3ebf09eaa5069dd6e1f5d024e8787e1d3c14a1d71474f518744b593b0cee9b9d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-08.webp",
+            "sha256": "48be0c16dd68f75e6ec3fa4f659542ba54e190b74dd0d1180459c3abc8167d00",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-01-manga-v1/panel-09.webp",
+            "sha256": "3702612100dbbb986947a726c13da5094671f206d5020f7c92800341e6d371f2",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンが片目の前にシミットを掲げる。輪の中に白い船。足元で木箱が台車から滑る"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "青い台車を挟んでしゃがむ二人。レンとセリンの工具の先が留め金に向く"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "木箱を載せた台車が段差を越える。セリンがベンチのそばで包み紙を拾い、船が離れていく"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "店番が手を上げ、レンが本棚をずらした脇をセリンが台車で通る"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "木箱の上の宛名を指すレンと、細くくびれたグラスから茶を飲むセリン"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "セリンが白いチーズをレンの口元へ運び、レンはちぎったシミットを持って笑う"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "船室の長椅子からセリンが明るい階段を指す。奥では乗客が居眠りしている"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "船室の床でレンとセリンが膝を寄せ、木箱の中の音に耳を澄ます。窓には白い船と遠い岸"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "セリンが木箱を載せた台車を引いて坂を上る。レンが岸に残り、右に白い船が見える"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T19:14:20+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "ネパールの氷河から海峡の反射へ。最初の船はごまパンの中に小さく、乗ってからは客席の暗部を広く取る。青い台車、木の箱、セリンのまとめ髪と腰袋で二つの岸を継ぐ。",
+          "references": [
+            "np-11-manga-v1",
+            "np-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "ごまの縁を船の白に重ねず、右下に箱の重心を落とした。レンの頬の黒が手前の距離を作る。"
+            },
+            {
+              "panel": 2,
+              "notes": "左右の袖口を分け、木箱を手前に置く。セリンの巻き毛の輪郭を背後の船から抜いた。"
+            },
+            {
+              "panel": 3,
+              "notes": "前輪と縁石を大きく置き、青い側板の金具を低い視線から見る。踏み込む脚と背後の船は逆へ進む。"
+            },
+            {
+              "panel": 4,
+              "notes": "店の中から見て、棚の奥行きと台車の横幅の差が小さい。店番は視線を本から外さない。"
+            },
+            {
+              "panel": 5,
+              "notes": "胴のくびれに海面の明るさが透ける。古い紙の端に寄る指と、茶を持つ指の大きさを分けた。"
+            },
+            {
+              "panel": 6,
+              "notes": "桟橋の待ち列に背を向けた二人を同じ高さに置く。チーズをつまむ指とパンの切り口に白を残す。"
+            },
+            {
+              "panel": 7,
+              "notes": "天井灯を階段まで逓減させる。レンの上向きの目と指先が同じ踊り場に向く。荷は膝のそば。"
+            },
+            {
+              "panel": 8,
+              "notes": "膝と肩で箱を囲んだ。一方の手は床へ、もう一方は木の蓋へ荷重をかけ、二人の耳が傾く角度を変えた。"
+            },
+            {
+              "panel": 9,
+              "notes": "坂の照り返しで影を足元から手前へ引く。荷を引く背中と、見送る背中で大きさと前傾を変えた。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-02": {
+      "scriptSha256": "29c189ec1cc954a605226b8d49e47081116acddc8b41e09c2fc8791160a05a72",
+      "manga": {
+        "version": "tr-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T19:14:21+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "同じ岸にもう一度来る楽しみを、本屋と窓の反射で見せる。封を押さえる手と、開いて書き直す手。ケマルの記憶だけ光を戸口に集め、現在の卓に戻るときは街路を抜く。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-01.webp",
+            "sha256": "746817d4a0f2b7759edef525a1e84740b7aa37507ea3e76b35f1c69232bdabad",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-02.webp",
+            "sha256": "06f48cc8080e4c91d398a7139ca633ae9114776e6da9ceb47fdc0c3c3bd2b6a9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-03.webp",
+            "sha256": "d3c32addd85b560d1efa0db3c8ab2384c8215bd8391ad480c1d36c921b0ab48e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-04.webp",
+            "sha256": "8bff807c3b129e60758bd614225d35b0665f3805c9a32befc38bf96c5d87cec6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-05.webp",
+            "sha256": "c6e251778e3e59d62e6d2a80a45f96e375aecde9793e80cdad0c8fe8bfe187c8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-06.webp",
+            "sha256": "584349a22b75e8d105a573d59b967b6bc8fd58c02b4ddba3b7ef74431093f141",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-07.webp",
+            "sha256": "d1fb1f04761122998ac3ab973b3e6be92c28162d5f8a0cb264010be50cf4a15e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-08.webp",
+            "sha256": "23bd4ea886afbdf379c16758b61edba331b4b1ec320fb47ae37066ec5d748d00",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-02-manga-v1/panel-09.webp",
+            "sha256": "49378f2fa72bf64775df37c6d1f508df84865d1e946bc59ae83b8af69d9efd51",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "朝の窓辺で、セリンが紙に刷った小さな青い点を指す。レンが顎に手を当ててのぞき込む"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "目をつぶってコーヒーを飲むレン。水のグラスを挟んでセリンがカップの底の粉を見せる"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "セリンが本棚の前で、水色の封筒のふたを指で押さえる"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "窓際の卓でセリンが二つに割ったパンの大きな方を差し出し、レンが笑って受けようとする"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "セリンが封筒を持ち上げると木目の上に古い輪染みが見える。もう一方の手で皿のチーズを拾う"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夜の戸口でケマルが一度だけ振り返る。吊り灯の下で、セリンを含む八人が彼を見ている"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "本棚を動かす帽子の店主に、窓の内側からレンが笑って手を上げる。セリンは便箋に鉛筆を当てたまま顔を上げる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが本棚の上段の一冊に手をかける。カップを拭く店主は顎を上げ、セリンは窓際で鉛筆を走らせる"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "セリンが便箋を封筒に入れる。レンは赤い背表紙の本を棚に戻しながら振り向く"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T19:14:21+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "同じ岸にもう一度来る楽しみを、本屋と窓の反射で見せる。封を押さえる手と、開いて書き直す手。ケマルの記憶だけ光を戸口に集め、現在の卓に戻るときは街路を抜く。",
+          "references": [
+            "np-11-manga-v1",
+            "np-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "注文前の卓から飲み物を除き、青い印を縮小。紙の角から人さし指へ目を送る。欠けの形は地の文で補う。"
+            },
+            {
+              "panel": 2,
+              "notes": "器の模様を青灰色の小枝に統一。窓外の船の白、水に透ける木の色、底に寄った粉の黒が順に並ぶ。目を閉じた顔と笑い出した横顔を寄せた。"
+            },
+            {
+              "panel": 3,
+              "notes": "無地の器を次の卓の小枝柄に変更。目を伏せた横顔の前に紙の三角を置く。後ろの本は暗く、ほつれた封の端には黄の細線を残す。"
+            },
+            {
+              "panel": 4,
+              "notes": "初稿の屋外と茶を修正。二つの小さなカップと本棚の前で、割れ目の白いチーズが主役になる。"
+            },
+            {
+              "panel": 5,
+              "notes": "真上に近い角度でレンの止まった手まで入れる。茶を小さなコーヒーカップに換え、染みは卓の上に戻した。"
+            },
+            {
+              "panel": 6,
+              "notes": "室内八人、外に一人。昼の戸外を描き直した。雨に濡れた石畳に明かりが続き、出口に向けた足の先と視線が逆になる。"
+            },
+            {
+              "panel": 7,
+              "notes": "ガラスの反射を頬と指から外し、書店の主人の肩を手前に入れた。手を振り返す側の喜びを描く。"
+            },
+            {
+              "panel": 8,
+              "notes": "手と視線が棚の同じ段で出会う。レンの肩から奥に抜ける三角に、手紙を書くセリンの姿を小さく収めた。"
+            },
+            {
+              "panel": 9,
+              "notes": "棚と封筒を左右に開き、目だけを相手へ向ける。床に伸びる窓の影が二人の間を渡る。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-03": {
+      "scriptSha256": "61213a675baba9e8aab2337559679d7683b7114ce1834e43b4255ae95a3785ac",
+      "manga": {
+        "version": "tr-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T19:14:22+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "甲板でザックの結び目から律の顔へ。短い刈り上げと直線の眼鏡、えんじの襟をレンの乱れた前髪と対置。記録の空欄から私信を隠した掌まで寄って、鵜の着水で水平線を開き直す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-01.webp",
+            "sha256": "5049f304ad785d82b93e62f884954ad571f3d1806b7d6c67c32eb04bc8382135",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-02.webp",
+            "sha256": "6aa712c8b0d028e1f51ed9f01904eca4118bf0563ab2ef988133efbec2d146c5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-03.webp",
+            "sha256": "fc2dddd20bbfb471356a0de4375e0f150c110e2bf20231805e3a68bf0485ed7d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-04.webp",
+            "sha256": "532b5d0baac2b9cae446df452d0d928722334a47f5dd8c0cde629d2c7d799ea8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-05.webp",
+            "sha256": "89f8fb0fe69b2fff0b44b980455f9cb3887bf89b2ff4dfcd9530f1334ea736de",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-06.webp",
+            "sha256": "e5b13a586d3cfb6944d13e1833bbcce040f4e06fffee7b1459a296202575d327",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-07.webp",
+            "sha256": "d0c1a867314a7187de7e4580233002afb166417e6efe7218229a82739f8d84b9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-08.webp",
+            "sha256": "d49273900631ca7103f7cef65185d95debd5a6b31ddcfaa9d96ac43494f2ec9b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-03-manga-v1/panel-09.webp",
+            "sha256": "a50fa019ef256878a982f43c29a76a06bc41cfb08e87770f867e7de81edcb6a4",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンが振り向いたとき、眼鏡の男がザックの脇紐を結び直している"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "律が二人に携帯の画面を見せる。セリンが目を見開く"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "傾いて茶がこぼれそうな紙コップの底に、レンの掌が滑り込む"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンが拳を口元に当て、律が差し出した、薄い行の並ぶ画面を見つめる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "セリンが片手で制し、律が端末を下げる。レンの頬が緩む"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "手帳には縁の切り欠きを描いた図。横で律が指を開き勤務表の画像を拡大する"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "律が手帳の小さな鳥を指す。脇に太い一本の線。レンの手が下を覆っている"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "欄干にもたれた律が笑う。レンは手帳を閉じ、水面には一羽の鵜が翼を広げて降りる"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "坂の角を通り過ぎたレンと律が振り返る。セリンが後ろで坂道を指す"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T19:14:22+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "甲板でザックの結び目から律の顔へ。短い刈り上げと直線の眼鏡、えんじの襟をレンの乱れた前髪と対置。記録の空欄から私信を隠した掌まで寄って、鵜の着水で水平線を開き直す。",
+          "references": [
+            "np-11-manga-v1",
+            "np-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "冷えた両手を見せた。ザックの穴から傾いた紐が結び目に戻る。指先をレンの肩から離し、驚いた目だけを照らす。"
+            },
+            {
+              "panel": 2,
+              "notes": "眼鏡のつると刈り上げに細い光を残し、三人の目線を手前の小さな端末に合わせた。"
+            },
+            {
+              "panel": 3,
+              "notes": "カップの傾きと茶の水平に差があり、律が支え切れない瞬間が分かる。黒とえんじの袖を交差させない。"
+            },
+            {
+              "panel": 4,
+              "notes": "画面を読者の方へ傾けた。無記名の紙面に色を足さず、眉と口元の食い違いを見せた。"
+            },
+            {
+              "panel": 5,
+              "notes": "手のひらの向きを律へ。黒い端末を伏せる面と、後ろの白い船の大きさをずらした。"
+            },
+            {
+              "panel": 6,
+              "notes": "左に鉛筆の頂点、右に切れた罫線。手帳の持ち手と画面の二指を区別し、氏名や金額は読ませない。"
+            },
+            {
+              "panel": 7,
+              "notes": "山を描きすぎた初稿を修正。鳥と曲がった線の距離を取り、黒い袖から伸びる掌で私信を隠す。"
+            },
+            {
+              "panel": 8,
+              "notes": "風に逆らう髪と動かない眼鏡を対比。二人の前に水面を広く取り、鳥の足から飛沫を引く。"
+            },
+            {
+              "panel": 9,
+              "notes": "二人の靴を大きくせり出し、奥のセリンの足は小さく。上り坂は彼女の向こうで細く折れる。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

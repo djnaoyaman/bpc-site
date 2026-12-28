@@ -1190,3 +1190,46 @@ SG02のニュージーランド出身ノアを同一人物と解釈し、留め�
 - FFmpeg libflite を非公開の尺確認に使用。仮読み39話805組、24 kHz、計2,513.496秒。Python で入力、話者、サンプル境界とレベルを検証。np-11、tr-01、ma-02、eg-02 の各2番を試聴。Nuptse の原綴りを保持し、仮読みだけ Noop tsay とした。現地語の最終発音、全編の演技と同期は要再審査。既存音声を転用せず、費用・配役の確認できない音声生成は行わなかった。
 - Node.js で332ID、構成稿との区別、台詞・和訳・重複・画像・再生成、既存443話、対象外111話、既存3,188台詞と2,062フレーズを検査。Chromium で320、390、1280pxの全332話の見出し・日英と話者・前後リンク・横幅に差異なし。390pxの第73・75・94話を目視。和訳切替が保存できない場合の通知を追加。画像全件デコードと全話巡回を同時に行うとブラウザが終了したため、以後は順に実行。改稿版は noindex,follow 維持。
 - 次回はこの記録を含む main の dynamic と公開画面を照合し、第75話カドゥキョイの積み荷から作画。第111話メキシコ以降の再推敲、初期13話の等倍検品、未確認の衣装・配役・全話音声を継続。デプロイ後の結果は実行報告と次回の起点に記す。
+
+## 第46制作実行　2026-12-28　船の中で指先を見る
+
+開始時の main は d43f4765888c29dfc246b6b194b78c3bc69f2eb3。組み込み Pages の dynamic 52263476279 は成功。実際の第74話に10コマ、第75話へのリンクを確認。並行する別の書き込みなし。既刊・旧版のパスは維持。実際の反映先と照合するため今回のコミットと公開結果は実行報告、次回の冒頭に残す。
+
+トルコ編の第77話を再編集。船で律が紐を両手で結ぶ変化にレンが気づき、熱い茶を受け損ねた手に触れて理由を知る。第86話の片手三秒に戻す。弁当の袋の日付の回収先も台帳で明示。第75話の市場の魚店と書店はtr08、第76話の小さなカップと会話の場はtr04を参照。台車の故障、手紙、職場の事件、波止場と店の具体的な配置は創作。
+
+第111〜146話を再改稿。3章の332場面・652対訳から403場面・814対訳へ。全巻3,016→3,087場面、6,155→6,317対訳。資料台帳は197件を維持。下記の補足資料は裏取りの範囲を記し、体験記とは区別する。
+### メキシコ　第111〜122話
+
+12話を107場面・日英216組から136場面・274組へ改稿。各話10〜14場面、20〜28組、地の文1,126〜1,573字、計15,131字。見出し・資料IDを維持。レンは見栄を張ったことを相部屋の客に、一人旅の楽しさをリナに打ち明けた。真夜中に声だけ聞いて切ったイネスと、別れ際に長電話をする。配達員は延滞料を自分で計算し、ドリフトも電話口で断られる。ザックの薄茶の糸とナムチェの継ぎ、エジプトで動画を見たハルの傘修理、クスコのパンと菓子を前後で照合。
+
+- [INBALの宮殿](https://inba.gob.mx/prensa/22803/efiartes2023)、[UNESCOの街路と段丘](https://whc.unesco.org/en/list/415)、[INAHの大広場](https://lugares.inah.gob.mx/es/node/4351)で大理石と丸屋根、格子状の街路、広場の長辺三百メートルを確認。みかんを食べるのは往復の車内。
+- オアハカ州の[市場の脇の入口](https://www.oaxaca.gob.mx/comunicacion/vivira-oaxaca-guelaguetza-2023-historica-se-recupera-su-origen-popular-e-indigena/)、[ハラトラコの教会](https://www.oaxaca.gob.mx/comunicacion/por-su-arte-tradicion-y-arquitectura-jalatlaco-se-convierte-en-barrio-magico-de-mexico/)、[トラユーダの豆とケシージョ](https://www.oaxaca.gob.mx/comunicacion/a-votar-por-la-tlayuda-en-el-concurso-de-la-mejor-comida-mexicana-de-la-secretaria-de-turismo-de-mexico/)を照合。mx05は本文を取得できず州資料で補完。[Lesley Tellezの体験記](https://www.themijachronicles.com/2012/07/making-mole-and-touring-the-etla-market-with-seasons-of-my-heart-in-oaxaca/)でごまのパン、チチロとまき火を確認。mx01の再読は検索抜粋まで。店・恋愛・配送トラブルは創作。
+- 博物館の[見学案内](https://museotextildeoaxaca.org/visitanos/)と[保存部門](https://museotextildeoaxaca.org/conservacion/)で接触禁止、古い布の洗浄・縫いの違いを確認。mx04の紹介ページは再取得できず。ドリフトはv2設定と立ち上がりの演出指定を反映。既刊との実画照合、動作と台詞の同期、Oaxaca・Etla・Monte Albán・Inesの発音は別途確認。mx-08の博物館の客と食堂の隣の客、mx-09の二人の配達員を役名でも区別。
+### ペルー 第123–134話
+- 12話を再推敲。114場面・235組・地の文11,124字から142場面・292組・14,977字へ。最小10場面・21組・1,072字。見出し・出典一致、台詞形式と全巻の正規化重複を検査。既存音声候補に本章なし。
+- 宿の下段、イネスの花瓶輸送、リナが教えた縫い目、鉛筆で延ばした帰国日。欠航に安堵するレンの口笛をトマスが覚え、エレナが最後の一音を歌う。映写で切れる右手を帽子に色を塗る娘の手にし、助手の証言とカストディアンの恐れ、最後列での再映まで描いた。
+- [UNESCO市街](https://whc.unesco.org/en/list/273/)・[工芸と地域活動](https://whc.unesco.org/en/canopy/cuzco/)、PROMPERÚの[サン・ブラス](https://www.peru.travel/attractions/san-blas-neighborhood)・[市場](https://www.peru.travel/attractions/san-pedro-market)・[谷](https://www.peru.travel/attractions/sacred-valley)・[大粒のとうもろこしと織り](https://www.peru.travel/experiences/visit-the-communities-of-the-sacred-valley)、[Indecopiのオロペサのパン・チュタ](https://www.gob.pe/institucion/indecopi/noticias/677879-indecopi-entrega-marca-colectiva-pan-chuta-oropesa-tradicion-de-mi-pueblo-cusco-peru-a-panificadores-del-cusco)を確認。[Ride With Dreamsの欠航体験](https://ridewithdreams.com/peru-cusco/travel/)を着想に、便の日時、店、配達、映画、人物と会話は創作。作画時は胸の銀鍵三つと門鍵、膝の割れ裾、映像左右と座席、録音時は固有名と暗転の二音を要照合。
+### ボリビア編と帰国（第135〜146話）
+
+全12話を111場面・日英201組から125場面・248組に改稿。各話10〜11場面、19〜22組、地の文978〜1,293字。原稿見出し・資料IDを照合し、他章を含む同一の英文・和訳と既存音声候補の該当なし。地図の片端を持たせたトマスが別れ際に片手で畳む。レンはルシアに謝り、帰国直前にも別の宿を探す。工房ではハルの休みを先に押さえる。マーチャントの茶帽、大襟、右胸の札と後ろの襞を動作に反映。
+
+- bo05〜07の既存公的ページは今回再取得できず。[NASAのラパス](https://science.nasa.gov/photojournal/la-paz-bolivia/)と[Mi Teleféricoの事業資料](https://adminweb.miteleferico.bo/uploads/Presentacion_Final_RPC_25_feb_compressed_6a57f041fc.pdf#page=16)で地形と都市交通、[Tickets Bolivia](https://www.ticketsbolivia.com/how-to-get/to-copacabana.php)でティキーナ海峡の分乗、[ボリビア公共事業省](https://www.oopp.gob.bo/wp-content/uploads/2022/07/EAS-PGAS-UYUNI.pdf#page=123)で旧蒸気機関車を照合。[NASAの観測](https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/)と[塩殻の研究](https://journals.agh.edu.pl/geol/article/view/223)で雨後の反射と多角形を別々に確認。
+- bo02の[宿のペルード](https://myportablelife.com/2018/06/21/salar-de-uyuni-tour/)、bo03の[欠航後の到着](https://ridewithdreams.com/bolivia-lapaz/travel/)、bo04の[湖畔のマス](https://boliviatravelexperience.com/copacabana-relaxing-gateway-to-lake-titicaca/)を再読。人物、便・日程、宿、札、ゲームの細則、写真は創作。札差しと着座の作画照合は未了。収録時に「旅人」は第139・143話の支払い済み女性と第141・142話のカードを配る女性を区別する。
+
+### 仮読み・読書環境
+
+FFmpeg libflite を使い、tr-01〜03、mx、pe、bo の39話879組、24 kHz・2,745.670秒の非公開の仮読みを作成。制作中のメキシコ本文と初回仮読みに差が出たため、確定後に再出力し、トルコも地の文変更後に再生成。Pythonで現行の原稿ハッシュ、役、合成入力、境界、レベルを検査し、ピーク再確認0件。tr-01の2、mx-01の1、pe-01の2、bo-01の2を試聴。bo-01の2は La Paz の仮読みを調整して聴き直したが地名とその前の単語の切れが弱く、mx-02の2も平板。cueVersion 5 は尺取り用。役の声・発音・演技・コマ同期は未承認。既存音源を流用せず、新音声・完成公開とも0話。
+
+組み込みの読書検査を一話ごとのタブ、順次デコードに変更。既刊74話616コマ、332話、現行29人と旧33点を390・1280pxで完走。前回の中断を解消。拡大画面にHomeとEndを追加し、画像自体にフォーカスして拡大中はスクロールを妨げない。読書用の保存キーと既刊リンクはそのまま。
+
+### 東京で三本、ロンドンで一枚
+
+第147話も改稿。第146話で磨かずにおいた時計の裏を、持ち主が横にして見せる。線路を描いた女の子の話を聞いて、工房の外の踏切に足を止める。ハルが旅へ送り出すひと言に、レンは見当違いの返事をする。シャツを着替えた順も整理。ロンドンの絵は[所蔵館の作品記録](https://www.nationalgallery.org.uk/paintings/carlo-crivelli-the-annunciation-with-saint-emidius)を参照。工房の客と絵を見た老人は創作。全巻は3,091場面、6,323組（前回から75場面、168組増）。第147話を加えた仮読みは40話901組、2,807.446秒。旧仮読みを含めると第77話で不一致を検出し、現行の仮読みだけで再検査した。
+
+### 美術・検証・引き継ぎ
+
+- 脚本整理と推敲をGPT-6.3 Astra、読書画面と仮読みの検査をGPT-6.2 Sol、独立した画像比較をGPT-6.1 Terraで分担。image_genで固定参照をつけて新規作画。既刊と対照して全27コマを確認し、カップの修正版も再照合。第76話は注文前の飲み物、器の柄、店の内外、染みの位置、回想の遠景と時刻、第77話は手帳の描き込みを修正。7コマを延べ8回描き直し、旧候補8枚は不採用。新規27コマに要再制作の持ち越しなし。第1話から第77話まで74→77話、616→643コマ。未作画255話。初期13話の等倍での再比較を継続。
+- 白抜きと斜度屋の動作研究を加え20人、残り9人。29人の四面と動作、脚本、前後のコマの最終照合は継続。フェルメール編の元公演、提示写真の公演は未特定。研究稿を本編に転用せず、外部有料生成は使っていない。
+- Node.jsで全ID、対訳、重複、章間の時計、各話の掲載漏れ、既存443話の範囲と旧台詞3,188件、対象外111話、フレーズ2,062件、再生成差分を検査。Chromiumで320・390・1280pxの332話の前後移動先、見出し、全話者・日英台詞、横幅に差異なし。改稿版は noindex,follow を維持。
+- 次は main の組み込み Pages（event=dynamic）と公開した第75〜77話を再確認し、第78話「夜行バスまで」から作画。第147話の線路を起点に西欧・東欧・米国を通読改稿。役別の本録音、英語発音と演技、同期は全332話残る。予定は継続し、更新直前に別実行と起点SHAを照合する。
+- 390pxの第75、111、142話を画面で目視。新規3話の全コマと拡大・絞り込み・進捗・キーボード操作を390、1280pxで検査。全643コマのファイルをデコードし寸法とSHA-256を照合。次回は公開済みの重複作業を避けるため、実際のmainを起点にする。

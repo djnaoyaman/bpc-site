@@ -23,7 +23,7 @@ studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 root = os.environ.get("BPC_READER_URL", "http://127.0.0.1:8803/rewrite/")
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
-dedicated_nepal_ids = {f"np-{number:02}" for number in range(1, 13)}
+dedicated_panel_ids = {f"np-{number:02}" for number in range(1, 13)} | {"tr-01", "tr-02", "tr-03"}
 expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo", "we", "ee", "us") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
@@ -40,7 +40,7 @@ expanded_set = set(expanded_ids)
 assert expanded_set <= episodes_by_id.keys()
 assert len(episodes_by_id) == len(episodes) == 332
 chapter_minimums = {
-    "mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8),
+    "mx": (9, 19), "pe": (9, 19), "bo": (9, 19), "sg": (5, 8),
     "we": (8, 16), "ee": (8, 16), "us": (8, 16), "sn": (8, 16), "ke": (8, 16), "zf": (8, 16), "za": (8, 16),
     "mg": (8, 16), "br": (8, 16), "ar": (8, 16), "cl": (8, 16),
 }
@@ -73,16 +73,20 @@ def follow_episode_link(page, link, target):
 
 
 def decode_images(images):
-    return images.evaluate_all(r"""async (images) => Promise.all(images.map(async (image) => {
+    return images.evaluate_all(r"""async (images) => {
+      const results = [];
+      for (const image of images) {
         image.loading = 'eager';
         await image.decode();
-        return [
+        results.push([
             'rewrite/' + image.getAttribute('src').replace(/^\.\//, ''),
             image.naturalWidth,
             image.naturalHeight,
             image.alt,
-        ];
-    }))""")
+        ]);
+      }
+      return results;
+    }""")
 
 
 def asset_details(asset):
@@ -167,7 +171,7 @@ def check_manga(page, episode_id):
         (scene) => scene.querySelectorAll('.art-panel img').length
     )""")
     assert scenes == [len(scene) for scene in manga["scenes"]], episode_id
-    if episode_id in dedicated_nepal_ids:
+    if episode_id in dedicated_panel_ids:
         assert scenes == [1] * len(episodes_by_id[episode_id]["scenes"]), episode_id
     alts = [panel["alt"] for scene in manga["scenes"] for panel in scene]
     expected = [asset_details(asset) + [alt] for asset, alt in zip(manga["assets"], alts, strict=True)]
@@ -270,6 +274,17 @@ def check_panel_viewer(page, touch):
     expect(zoom).to_have_attribute("aria-pressed", "true")
     assert viewport.evaluate("area => area.scrollWidth > area.clientWidth")
     check_layout(page, "zoomed panel")
+    viewport.focus()
+    for key in ("End", "Home"):
+        page.keyboard.press(key)
+        expect(status).to_have_text(f"2 / {panel_count} コマ")
+        expect(zoom).to_have_attribute("aria-pressed", "true")
+        if viewport.evaluate("area => area.scrollHeight > area.clientHeight"):
+            page.wait_for_function(
+                """end => {const a=document.querySelector('.panel-viewport');
+                return end ? a.scrollTop + a.clientHeight >= a.scrollHeight - 1 : a.scrollTop <= 1}""",
+                arg=key == "End", timeout=5000
+            )
     if touch:
         close.tap()
     else:
@@ -295,6 +310,10 @@ def check_panel_viewer(page, touch):
     expect(status).to_have_text(f"{panel_count} / {panel_count} コマ")
     page.keyboard.press("ArrowLeft")
     expect(status).to_have_text(f"{panel_count - 1} / {panel_count} コマ")
+    page.keyboard.press("Home")
+    expect(status).to_have_text(f"1 / {panel_count} コマ")
+    page.keyboard.press("End")
+    expect(status).to_have_text(f"{panel_count} / {panel_count} コマ")
     page.evaluate("location.hash = 'mx-05'")
     expect(dialog).to_have_count(0)
     expect(page.get_by_role("heading", level=1)).to_be_focused()
@@ -454,12 +473,12 @@ with sync_playwright() as playwright:
         # Close the decoded bitmaps between groups. A single reader tab retaining
         # every full-size panel can exhaust the renderer on small CI machines.
         panels = 0
-        for offset in range(0, len(manga_ids), 2):
+        for episode_id in manga_ids:
             batch = browser.new_page(viewport={"width": width, "height": 844}, has_touch=width == 390)
             batch.set_default_timeout(90000)
             batch.on("pageerror", lambda error: errors.append(str(error)))
             try:
-                panels += sum(check_manga(batch, episode_id) for episode_id in manga_ids[offset:offset+2])
+                panels += check_manga(batch, episode_id)
             finally:
                 batch.close()
         assert panels == sum(len(releases[episode_id]["manga"]["assets"]) for episode_id in manga_ids)

@@ -74,7 +74,7 @@ def check_pcm(path, row, start):
 
 
 def check_episode(folder, proof, script, voices, cue_version=1):
-    require(cue_version in (1, 2, 3, 4), "Unsupported pronunciation cues")
+    require(cue_version in (1, 2, 3, 4, 5), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -111,6 +111,8 @@ def check_episode(folder, proof, script, voices, cue_version=1):
         expected = re.sub(r"\bOaxaca\b", "Wahaka", raw) if "spokenText" in row else raw
         if "spokenText" in row:
             expected = re.sub(r"\bJaipur\b", "Jai poor", expected)
+        if cue_version >= 5:
+            expected = re.sub(r"\bLa Paz\b", "Lah Pahs", expected)
         if cue_version >= 4:
             expected = re.sub(r"\bNuptse\b", "Noop tsay", expected)
         if cue_version >= 2:

@@ -279,16 +279,17 @@ for(const [id,markers] of [['tr-08',['封筒','右袖口','折り跡','V字']],[
  assert.ok(markers.every(k=>get(id).includes(k)),'R23 clue/continuity '+id);
 }
 // Verify all Mexico, Peru and Bolivia episodes and their bilingual dialogue.
-for(const [countryId,minScenes,minDialogue,minNarration] of [['mx',8,14,650],['pe',8,14,700],['bo',7,12,650]]){
+for(const [countryId,minScenes,minDialogue,minNarration] of [['mx',9,19,950],['pe',9,19,950],['bo',9,19,950]]){
  const chapter=data.episodes.filter(e=>e.countryId===countryId);
  assert.deepEqual(chapter.map(e=>e.id),Array.from({length:12},(_,i)=>countryId+'-'+String(i+1).padStart(2,'0')));
  for(const e of chapter){
   const dialogue=e.scenes.flatMap(s=>s.lines);
-  assert.ok(e.scenes.length>=minScenes&&dialogue.length>=minDialogue&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=minNarration,'R30 read-through regression '+e.id);
+  assert.ok(e.scenes.length>=minScenes&&dialogue.length>=minDialogue&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=minNarration,'R46 read-through regression '+e.id);
   assert.ok(continuity.includes('|'+e.id+'|'),'Missing R30 continuity ledger '+e.id);
   for(const l of dialogue)assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R30 probable narrative inside dialogue '+e.id+' '+l.speaker);
  }
 }
+for(const [id,markers] of [['bo-12',['置き時計','背比べ','三本']],['we-01',['裏板','線路','踏切','替えのシャツ','裏返し']]])assert.ok(markers.every(k=>get(id).includes(k)),'R46 clock continuity '+id);
 for(const [id,markers] of [['mx-05',['青灰色','黄褐色','鍵の輪','パンツ']],['mx-08',['保存','補修']],['mx-11',['荷','ドリフト','イネス']],['pe-03',['市場','リナ','カストディアン']],['pe-11',['黒い画面','エレナ','音']],['bo-04',['黄土色','赤茶','ベスト']],['bo-09',['席番号','旅券']],['bo-12',['ハル','陶片','時計','リナ']]])assert.ok(markers.every(k=>get(id).includes(k)),'R24 clue/continuity '+id);
 // R25: West Europe, East Europe and USA: living travel, provenance and explicit consent.
 for(const e of data.episodes.filter(e=>['we','ee','us'].includes(e.countryId))){
@@ -531,10 +532,11 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
+ 'tr-01','tr-02','tr-03',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;
- if(!manga)continue;
+ assert.ok(manga,'Missing reviewed manga '+id);
  const ep=scripts.find(e=>e.id===id);
  assert.equal(manga.scenes.length,ep.scenes.length,'Reviewed scene count '+id);
  for(const [index,scene] of manga.scenes.entries()){

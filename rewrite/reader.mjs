@@ -1,4 +1,4 @@
-import data from './data.mjs?v=6e4ab8abcc6d3960';
+import data from './data.mjs?v=4c521df2890360d2';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -150,11 +150,18 @@ function bindPanelViewer(){
    return;
   }
   if(ev.altKey||ev.ctrlKey||ev.metaKey||ev.shiftKey)return;
-  if(ev.key!=='ArrowLeft'&&ev.key!=='ArrowRight')return;
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(ev.key))return;
   // Magnified artwork can be panned with the arrow keys when the image area has focus.
-  if(ev.target===viewport&&feedback.hidden&&viewport.classList.contains('is-zoomed'))return;
+  if(ev.target===viewport&&feedback.hidden&&viewport.classList.contains('is-zoomed')){
+   if(ev.key==='Home'||ev.key==='End'){
+    ev.preventDefault();
+    viewport.scrollTop=ev.key==='End'?viewport.scrollHeight:0;
+   }
+   return;
+  }
   ev.preventDefault();
-  showPanel(index+(ev.key==='ArrowLeft'?-1:1));
+  const target=ev.key==='Home'?0:ev.key==='End'?panels.length-1:index+(ev.key==='ArrowLeft'?-1:1);
+  if(target!==index)showPanel(target);
  });
 }
 function renderEpisode(r){

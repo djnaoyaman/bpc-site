@@ -15,11 +15,12 @@ const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
+ 'tr-01','tr-02','tr-03',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]);
 const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');
-// Keep the R44 manga lineup and every baseline edition, including during recheck.
-for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12],['np',9]]){
+// Keep the R45 manga lineup and every baseline edition, including during recheck.
+for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12],['np',12]]){
  for(let number=1;number<=count;number++){
   const id=episodeId(countryId,number);
   const release=releaseManifest.episodes[id];
@@ -31,8 +32,8 @@ for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12
    versions=[firstVersion,firstVersion+1,firstVersion+2];
   }else if(id==='th-01')versions=[1,2];
   let panelCount=8;
-  if((countryId==='vn'&&number!==7)||(countryId==='np'&&![4,5,9].includes(number))||(countryId==='in'&&number<=5))panelCount=9;
-  if(id==='vn-12')panelCount=10;
+  if((countryId==='vn'&&number!==7)||(countryId==='np'&&![4,5,9,10].includes(number))||(countryId==='in'&&number<=5))panelCount=9;
+  if(id==='vn-12'||id==='np-12')panelCount=10;
   if(['kh-06','kh-07'].includes(id))panelCount=7;
   for(const version of versions){
    const edition=id+'-manga-v'+version;

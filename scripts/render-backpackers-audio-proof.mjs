@@ -33,7 +33,7 @@ const voiceMap={
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
  'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb','ベン':'awb','配達員':'kal16'};
 // Local timing proxy only. Keep canonical spellings in the manuscript and report.
-const report={schema:1,cueVersion:4,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
+const report={schema:1,cueVersion:5,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
  if(!ep||ep.status!=='script')throw Error('Unknown script '+id);
@@ -47,6 +47,7 @@ for(const id of ids){
   const lineId=id+'-l'+String(++n).padStart(2,'0'),speech=l.en.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[“”]/g,'"');
   const txt=path.join(dir,lineId+'.txt'),audio=path.join(dir,lineId+'.wav');
   const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka').replace(/\bJaipur\b/g,'Jai poor')
+    .replace(/\bLa Paz\b/g,'Lah Pahs')
     .replace(/\bNuptse\b/g,'Noop tsay')
     .replace(/\bAma Dablam\b/g,'Ah mah Dah blam')
     .replace(/\bPraça Cairu\b/g,'Prah sah Kye roo')

@@ -18399,6 +18399,408 @@
         }
       },
       "published": false
+    },
+    "tr-04": {
+      "scriptSha256": "2db973621b652b8879f2001f2702d57a1ed6cacb3b0a8a167e315f4abf0eccb2",
+      "manga": {
+        "version": "tr-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T20:08:52+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "固定参照の第76・77話と照合。9コマ全点の脚本・人物・時系列を独立検品し、誤りのある初稿を除外。爪先の青い汚れ、留め金の薄板、詩の小さな印は原寸でも細部が判然としないため、本文を併読。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-01.webp",
+            "sha256": "fbe3084e6dc0fa4bf31dd9c74def600ccfe53b6eb47822e6d66ac8e62bd73a18",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-02.webp",
+            "sha256": "e7594a4c392c90b19ab108aaeec94e4463123df2c5456fd5532a1be557f33ac3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-03.webp",
+            "sha256": "8fccc7ad7f58bf1f708e046295bcfebc2780f4ca65de72fb4541645b9c1c3220",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-04.webp",
+            "sha256": "fd0600fcbdedb86cae6d971b03a4ed1dcb2cb7e5653d8745fefd04a404a17430",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-05.webp",
+            "sha256": "373da1ba59a9760c226a6f642b30af3170b46e70f3597b966f936ad7253a7720",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-06.webp",
+            "sha256": "df0e0dfaaf4fd648433454f8bd349c903f2045a3c5338069a2212254914fe11d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-07.webp",
+            "sha256": "7cbb72aa4018c7da104ba48fdccaa15902c50f8777cbedf87d167e8b1b9826a0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-08.webp",
+            "sha256": "1b93543cb1ad6b2a53a94ef7eb7587def87bfbf27b920f6d790ce1c31ec060a9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-04-manga-v1/panel-09.webp",
+            "sha256": "2e15623f6924b38bf1506cfcd50470f137611d44479c65a9ead935f481a307f2",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "閉じた作業所の引き戸から出た紙に目を向けるセリン"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "腕時計の竜頭に指を添えるセリンとレン、律"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "セリンが青く汚れた爪をレンと律に見せる"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "庇の下の二台の台車と赤い車輪、留め金を示すセリン"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "紙に光を当て、一行の印字を確かめるセリンとレン"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "宿の卓で谷の写真の両端を押さえるレンと律"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "宿で端末をのぞくレンと律に旅行者が声をかける"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "宿の受付で延泊について尋ねるレン"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "手帳と端末を広げたレンと律、画面に映るレンの顔"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T20:08:52+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "固定参照の第76・77話と照合。9コマ全点の脚本・人物・時系列を独立検品し、誤りのある初稿を除外。爪先の青い汚れ、留め金の薄板、詩の小さな印は原寸でも細部が判然としないため、本文を併読。",
+          "references": [
+            "tr-02-manga-v1",
+            "tr-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "閉じた戸と紙のはためき、人物と衣服を確認。印刷作業の初稿を除外。"
+            },
+            {
+              "panel": 2,
+              "notes": "腕時計と3人の顔・髪・眼鏡を確認。懐中時計案を除外。"
+            },
+            {
+              "panel": 3,
+              "notes": "青いインクが判別でき、背景も連続。三日月の細部は本文で補完。"
+            },
+            {
+              "panel": 4,
+              "notes": "留め金の台座へ指を向ける。板の厚みは小さく本文で補完。車止め案を除外。"
+            },
+            {
+              "panel": 5,
+              "notes": "一行の束と透かす動作を確認。印字は微細。風景版画案を除外。"
+            },
+            {
+              "panel": 6,
+              "notes": "写真の二岩と小さな人影、手の位置を確認。"
+            },
+            {
+              "panel": 7,
+              "notes": "同行を尋ねる旅行者。セリンが同席する案を除外。"
+            },
+            {
+              "panel": 8,
+              "notes": "レンと受付係だけ。セリンを除いて時間順を保持。"
+            },
+            {
+              "panel": 9,
+              "notes": "暗い端末の正面の反射と二人の服を確認。端末表裏を修正。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-05": {
+      "scriptSha256": "0f65858296862ad433133208eacd6b618c68fe53eba013063427803175d797c0",
+      "manga": {
+        "version": "tr-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T20:08:52+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "第78話のセリンとレンの顔・服装を固定し、全9コマを独立検品。茶店では実物の茶、砂糖、紙を使った見立てを描き、模型が混じった案は除外。句点の大きさと袖の砂糖の形状は本文で読む。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-01.webp",
+            "sha256": "7f453ed75fa6b403d0ecdd853bb06ed3c12a346012e4f44c571e0ff23d1ae43a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-02.webp",
+            "sha256": "4d797618ae21765980cc9e194605582e914e45686167252f1f06f8a2cf7c8f49",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-03.webp",
+            "sha256": "d06b70d16c77eac06a78929683c0c1e5cb9266a7d6fc5e6d3c19ad52ecb816ec",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-04.webp",
+            "sha256": "7c2ee84a8adba86f40eeaa9109ef08d379fdb604dc265cde80a0fb146450b08f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-05.webp",
+            "sha256": "ed17309fda5c9bdd3f87cd2c56b1f714bdd3d923a81f0295e433967bb3af27d1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-06.webp",
+            "sha256": "92962397e1e6d3798c842ee6bc59f2c35e728a26167d6246c924aeaf7c3529fd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-07.webp",
+            "sha256": "e5d4ffbd385d9b9a907af9a7a84287f4be9d4130a2c2d9dea3edd7ce854df5f0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-08.webp",
+            "sha256": "c9a35a85f88ccfe7141dd4f323fe970becaa2995f578888061d996c9f2e37268",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-05-manga-v1/panel-09.webp",
+            "sha256": "82537a732a4e875e2ba96ce46bed98403b8a2d4c81e3178dbc2e65827aea6d4d",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "霧の海辺を歩くレンとセリン"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "茶店で一行の詩を手渡すセリンとレン"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "卓の茶と角砂糖を動かし工房の話をするレンとセリン"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "霧で見えない窓辺で端末を確かめるセリンとレン"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "窓際に同じ角度で肘を置いた二人と霧の海の船"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンの袖の白い粒を払うセリン"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "茶のグラスと角砂糖を寄せる二人"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "船が二隻現れ、レンが立つセリンに端末を示す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "一人で茶店に戻ったレンと、卓を拭く店員"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T20:08:52+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "第78話のセリンとレンの顔・服装を固定し、全9コマを独立検品。茶店では実物の茶、砂糖、紙を使った見立てを描き、模型が混じった案は除外。句点の大きさと袖の砂糖の形状は本文で読む。",
+          "references": [
+            "tr-02-manga-v1",
+            "tr-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "対岸が霧に消える構図。二人の顔・髪・衣服を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "一行の末尾の青い欠けた印。句点より大きく見える細部は本文で補完。"
+            },
+            {
+              "panel": 3,
+              "notes": "実物の小さな角砂糖と茶。模型の初稿を除外。"
+            },
+            {
+              "panel": 4,
+              "notes": "窓と連絡を受ける場面、人物を確認。"
+            },
+            {
+              "panel": 5,
+              "notes": "二人の距離、船と窓を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "肩が触れそうな距離と手の動き。粒の形は本文で補完。"
+            },
+            {
+              "panel": 7,
+              "notes": "二つの店は実物の茶のグラスで表現。模型案を除外。"
+            },
+            {
+              "panel": 8,
+              "notes": "二隻、立つセリンと端末。人物・衣服を確認。"
+            },
+            {
+              "panel": 9,
+              "notes": "別離後はレンだけ。手元の端末と拭き取られる卓を確認。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

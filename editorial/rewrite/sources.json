@@ -895,7 +895,12 @@
     "title": "UNESCO / Turkish coffee culture and tradition",
     "url": "https://ich.unesco.org/en/rl/turkish-coffee-culture-and-tradition-00645",
     "reported": "小さなカップに供されるトルココーヒーと、人が交流し読書する喫茶店文化（2013年無形文化遺産記載）。",
-    "adapted": "セリンの行きつけの店、店主、ケマルの招待、台詞は創作。"
+    "adapted": "セリンの行きつけの店、店主、ケマルの招待、台詞は創作。",
+    "related": [
+      "tr06",
+      "tr07",
+      "tr10"
+    ]
   },
   "tr05": {
     "kind": "context",
@@ -1091,8 +1096,8 @@
     "kind": "context",
     "title": "GoTürkiye / Iconic Street Food from İstanbul",
     "url": "https://goturkiye.com/branding/press-releases/iconic-street-food-from-istanbul",
-    "reported": "イスタンブールでシミットが朝食や軽食として、街頭の屋台や渡船でも売られていることを確認（2026-12-27閲覧）。",
-    "adapted": "レンの朝食・セリンとの出会い、分け合ったチーズと会話は創作。"
+    "reported": "イスタンブールでシミットが朝食や軽食として、街頭の屋台や渡船でも売られていることを確認（2026-12-27閲覧）。 カラキョイなどの海辺では、焼き魚と野菜をパンに挟むバルック・エキメキも紹介（2026-12-28再確認）。",
+    "adapted": "レンの朝食・セリンとの出会い、分け合ったチーズと会話は創作。 屋台と値段、半分ずつ食べる二人の出来事は創作。"
   },
   "eg08": {
     "kind": "context",
@@ -1676,6 +1681,17 @@
     "related": [
       "np03",
       "np07"
+    ]
+  },
+  "tr10": {
+    "kind": "context",
+    "title": "GoTürkiye / Drinking Çay Here, There and Everywhere",
+    "url": "https://goturkiye.com/istanbul/drinking-cay-here-there-and-everywhere",
+    "reported": "イスタンブールの茶店、細くくびれた小さなグラス、角砂糖を使った紅茶の飲み方（2026-12-28確認）。",
+    "adapted": "窓の外の霧、茶のグラスと砂糖で工房をかたどる二人、店と会話は創作。",
+    "related": [
+      "tr04",
+      "tr06"
     ]
   }
 }

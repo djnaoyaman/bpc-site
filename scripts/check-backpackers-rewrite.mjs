@@ -298,6 +298,13 @@ for(const e of data.episodes.filter(e=>['we','ee','us'].includes(e.countryId))){
  for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R25 probable narrative inside dialogue '+e.id+' '+l.speaker);
 }
 for(const [id,markers] of [['we-06',['星','写真','確認','原稿料']],['we-08',['砂色','藍','定規','写真']],['we-10',['印刷','見積もり','部数']],['ee-05',['鼠色','藤色','半券']],['ee-09',['星','注文','改修']],['ee-11',['プリント','展示','旧駅舎']],['us-05',['本人','返事','アップロード']],['us-06',['藍','淡黄','タイマー','録音','許可']],['us-10',['三十秒','ダニ','交代']],['us-12',['セネガル','音を外へ配らない','予定']]])assert.ok(markers.every(k=>get(id).includes(k)),'R25 consent/clue/continuity '+id);
+// R47: the deep rereading of the European and US arcs.
+for(const e of data.episodes.filter(e=>['we','ee','us'].includes(e.countryId))){
+ assert.ok(e.scenes.length>=11&&e.scenes.every(scene=>scene.lines.length>=2)&&e.scenes.flatMap(scene=>scene.lines).length>=22&&e.scenes.reduce((n,scene)=>n+scene.text.length,0)>=1050,'R47 read-through regression '+e.id);
+}
+for(const [id,markers] of [['we-12',['三通りの片仮名','ポーランドのパン']],['ee-01',['三通りの片仮名','リスボン']],['us-09',['とそのときは思った','九十秒']],['us-10',['二分','ダニ','三十秒']]]){
+ assert.ok(markers.every(marker=>get(id).includes(marker)),'R47 handoff '+id);
+}
 // R26: Senegal, Kenya, Zambia/Zimbabwe. Verify continuity ledger, individual scenes and bilingual lines.
 for(const e of data.episodes.filter(e=>['sn','ke','zf'].includes(e.countryId))){
  assert.ok(e.scenes.length>=7&&e.scenes.flatMap(s=>s.lines).length>=12&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=650,'R26 read-through regression '+e.id);
@@ -532,7 +539,7 @@ for(const [countryId,revision] of [
 for(const id of [
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'tr-01','tr-02','tr-03',
+ 'tr-01','tr-02','tr-03','tr-04','tr-05',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]){
  const manga=releaseRecord.episodes[id]?.manga;

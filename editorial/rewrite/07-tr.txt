@@ -93,7 +93,7 @@
 >セリン|It's the street we just passed, gentlemen.|お二人さん、さっき通り過ぎた道よ。
 >律|You were supposed to be watching her.|お前がちゃんと見てるはずだろ。
 >レン|I was busy getting ahead of you.|お前を抜くので忙しくてさ。
-@tr-04|夜行バスまで
+@tr-04|夜行バスまで|tr09
 カラキョイの裏通り。作業所の引き戸に挟まった紙が、風をはらんでばたばた鳴る。休みの知らせかと思えば印刷見本の裏紙だった。セリンはわざわざ横に回って断面の色を見た。ケマルの得意な、乾くと緑が浮いてくる黒だという。
 >セリン|He could mix that ink by eye. I still have to weigh everything.|あの人、あのインクを目分量で作れたの。私はいまだに量りが要る。
 >レン|Do you know when the shop opens again?|今度いつ店が開くか、ご存じですか？

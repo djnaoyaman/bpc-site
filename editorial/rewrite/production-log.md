@@ -1233,3 +1233,53 @@ FFmpeg libflite を使い、tr-01〜03、mx、pe、bo の39話879組、24 kHz・
 - Node.jsで全ID、対訳、重複、章間の時計、各話の掲載漏れ、既存443話の範囲と旧台詞3,188件、対象外111話、フレーズ2,062件、再生成差分を検査。Chromiumで320・390・1280pxの332話の前後移動先、見出し、全話者・日英台詞、横幅に差異なし。改稿版は noindex,follow を維持。
 - 次は main の組み込み Pages（event=dynamic）と公開した第75〜77話を再確認し、第78話「夜行バスまで」から作画。第147話の線路を起点に西欧・東欧・米国を通読改稿。役別の本録音、英語発音と演技、同期は全332話残る。予定は継続し、更新直前に別実行と起点SHAを照合する。
 - 390pxの第75、111、142話を画面で目視。新規3話の全コマと拡大・絞り込み・進捗・キーボード操作を390、1280pxで検査。全643コマのファイルをデコードし寸法とSHA-256を照合。次回は公開済みの重複作業を避けるため、実際のmainを起点にする。
+
+## 第47制作実行　2026-12-28　霧の向こうの工房
+
+起点 main は 78ec54079491a1fd3fb0c4d9c329b2d640735701（tree 28d11e58189f5c744833b6b2b196c64fa146ac09）。直前の制作コミットは組み込み Pages dynamic 52274035034 の成功と公開の第77話（9コマ、前後移動）で確認。最新mainの既存正本・台帳・生成スクリプト・現行版を照合し、別実行の書き込みなしを確認して開始。最終公開結果は実行報告と次回の冒頭に記す。
+
+第147〜182話を連続で改稿し、36話436場面878対訳。全巻3,091→3,222場面、6,323→6,619対訳。脚本332話・構成稿0話を維持。現地描写の参考資料既存分を再確認、トルコの茶の資料1点を追加（197→198）。旅先の人物、事件、店、会話、私的記憶は創作と区別した。GPT-6.3 Astraの章別担当、GPT-6.2 Solの独立編集で前後の伏線・照応・日英を確認。封筒、パンの発音、印刷の指示、90秒と撮影合図、詩の口伝を校正。章入口から出口まで連続して読み、役の呼称・持ち物・約束・同意の状態を台帳へ記録。既刊の台詞・画像・しおりはそのまま。
+### 西欧編・第147〜158話
+12話150場面302対訳。各11〜14場面、22〜28対訳。各場面2組以上。既存の主資料ID、題名を維持。各話の引継ぎは we.rows に記載。
+- 第146話の工房の戸の開け方と三本の線路を受け、旅の地図に身近な店が現れる。第159話で地図から落ちるリスボンのパン屋の住所は第157話でジョアンから受け取る。グダニスクの店の番地は聞かない。
+- 写真と録音を公開しない。二行の訂正は残す。未承認の試し刷りは返却依頼まで。星の印は未同定。見出し屋の定規を着用者の右胸へ戻す。リナとの予定は仮、マルゴとは友人。帰国便の変更を試すが購入しない。
+- 既存8資料の本文を確認。ロンドンの絵の細部、シャルトルの窓・川沿い、マドリードの舗石、リスボンの広場と坂・電車が資料に基づく。we03 は旅行者個人が体験した路面電車と家並みの近さ、光を返すレール、洗濯物の陰、階段の多さを参照。人物、発言、職歴、出会い、家族、書店、工房、誌面、費用、旅程は創作。現在の運行・展示や店の案内には用いない。
+- [we01 National Gallery, Carlo Crivelli: The Annunciation, with Saint Emidius (1486)](https://www.nationalgallery.org.uk/paintings/carlo-crivelli-the-annunciation-with-saint-emidius/)
+- [we02 Cathédrale de Chartres, The cathedral](https://www.cathedrale-chartres.org/au-cours-des-siecles/)
+- [we03 Sheryl / Rolling Bear Travels, A travel diary: Alfama, Lisbon (2023-04-16)](https://www.rollingbeartravels.com/post/a-travel-diary-alfama-lisbon)
+- [we04 Visit Lisboa, Praça do Comércio (Terreiro do Paço)](https://www.visitlisboa.com/en/places/praca-do-comercio-terreiro-do-paco)
+- [we05 Visit Lisboa, No. 28 Tram](https://www.visitlisboa.com/en/places/no-28-tram)
+- [we06 Chartres en lumières, Gloriette quay and wash house](https://www.chartresenlumieres.com/en/illuminated-locations/gloriette-quay-and-wash-house)
+- [we07 esmadrid, ナイトライフ：ラス・レトラス地区](https://www.esmadrid.com/ja/bungei-chiku-de-tanoshimu-madrid-no-naitoraifu)
+- [we08 Visit Lisboa, Alfama](https://www.visitlisboa.com/en/places/alfama)
+東欧 第159〜170話。12話146場面292対訳。レンは一日余計に旅ができると喜び、アダは途中の宿の夕飯を断る。宿の庭に何を埋めて帰ったか、翌朝の台所で初めて聞く。ミラは額縁師の切り取り方を覚え、空き箱の厚紙で別れ際のレンの手まで入れる。写真の場所、駅と映画館の関係、欠け星の由来は未確定。展示に同意せず。空港の列、ペン、東京のミックスを米国編へ。
+
+既存資料9件の本文を再確認。体験記の相部屋で仲間を得ながら単独で観光した経験を発想の起点に、宿の誘いと川の対岸を組み合わせた。施設の案内、展示物、地域史、食文化、建物だけを参照。宿、映画会、古い写真、家族、額縁師、複製、調査と会話は創作。実在のルンバルディとは別の架空の会場と映画館跡。
+- [ee01 グダニスクの欧州連帯センター](https://ecs.gda.pl/en/ecs/)
+- [ee02 ルンバルディ財団](https://lumbardhi.org/about/lumbardhi-foundation/)
+- [ee03 Check In Out のバルカン一人旅](https://check-in-out.com/en/solo-backpacking-balkans/)
+- [ee04 スコピエ市の旧駅舎と博物館](https://skopje.gov.mk/en_us/skopje/kulturni-ustanovi/)
+- [ee05 サラエヴォ観光局のボスニア式コーヒー](https://www.visitsarajevo.ba/how-to-spend-a-weekend-in-sarajevo/?lang=en)
+- [ee06 常設展と第二門の要求板](https://ecs.gda.pl/en/permanent-exhibition/)
+- [ee07 ルンバルディの屋外上映史](https://lumbardhi.org/about/lumbardhi-cinema/)
+- [ee08 造船所第二門の案内](https://ecs.gda.pl/en/plan-your-visit/opening-hours/)
+- [ee09 プリズレンの石橋](https://dtk.rks-gov.net/Objekti?culture=en-US&heritageId=1550)
+### 米国 第171〜182話
+
+全12話を140場面・284対訳に改稿。各話11〜14場面、22〜28対訳。ニューヨークの車窓に重なる自分の顔からライマートパーク駅の写真へ。工房で失敗を笑いに変えてくれた友人、歌いそびれた女性、曲を二番から歌えたという伝言。残り二分を知らせる指をカウントからレンへ渡し、六分から六分半までの台詞を短くした。搭乗口でソルの詩を二度聞く。時間配分は脚本上。演技・録音尺は未検証。
+
+- us01 [VWMusicの店訪問記](https://vinylwritermusic.wordpress.com/2021/01/03/digging-in-paradise-moodies-records/)の入店前の高揚と狭い棚、us03 [NYC DOT](https://www.nyc.gov/html/dot/html/infrastructure/custom-signs.shtml)の1973年セジウィック・アベニューのパーティーと記念標識を再読。
+- us02 [Discover Los Angeles](https://www.discoverlosangeles.com/things-to-do/discover-leimert-park-in-los-angeles)の黒人文化、詩の集いと店、us05 [Metro Art](https://art.metro.net/event/k-line-grand-opening/)の広場の位置と駅の隣接を確認。us04 [LA市の旧ページ](https://sla.culture.lacity.gov/portfolio_page/leimert-park)は今回再取得できず。[Metro Artの作品解説](https://art.metro.net/artworks/untitled-de/)でDean Erdmannのホームの写真と車窓の着想を確認。追加の参考資料。主資料IDは従来通り。
+- 店と人物、盤、音楽会、詩、撮影と録音の取り決め、車窓からの見え方は創作。実在する店やイベントの再現ではない。収録時の「客」はニューヨークの店と音楽会、LAの壁際の女性を区別。「乗客」はニューヨークの電車とLAの搭乗口で別人。東京の友人の声と盤の中の笑い声、会場の笑い主を一人に決めない。
+
+### 録音と資料
+
+- 第79話の角砂糖と小さい茶のグラスは GoTürkiye の[茶文化の紹介](https://goturkiye.com/istanbul/drinking-cay-here-there-and-everywhere)（tr10）で確認。海峡の船、カッパドキアの地形、コーヒー、魚を挟んだパンの資料は既存索引を照合。茶店の卓上の工房や海峡の二人は創作。特定の店舗・運行時刻を紹介するものではない。
+- 現行確定台本で tr-04〜06 と西欧・東欧・米国の39話941組、24 kHz の非公開仮読み（2,836.354秒）を FFmpeg libflite で再生成。原稿・役・入力・台詞の境界とレベルを自動照合し、ピーク再確認0件。試聴用ファイルを作ったが今回の環境は音声入力非対応につき実聴できず。演技・発音・役の声・絵との同期は未承認。公開音声や完成公開に加算しない。音楽・既存音源の無断転用もなし。
+
+### 漫画と再検査
+
+- image_gen に既刊固定参照を渡し、GPT-6.1 Terra が別工程で第78・79話18コマすべての人物、服、動作、時系列を照合。初稿のうち閉じた戸、時計、台車、詩、宿の人物配置、端末、模型等が違う案を不採用とし、延べ14案を差戻しまたは採用外とし、再制作案と比較（未検品の追加候補は別）。最終採用品は各1536×1024、版別18点。青い爪・薄板・印字・句点・砂糖の粒に細部の課題を記録。第80話は保留。新規漫画は77→79話、643→661コマ。旧13話の各第4コマ13点を縮小比較。全点の原寸再検査は継続。衣装の動作研究3点（SG01、KH04、TH02）で20→23人、4面研究29人および旧33点を維持。研究稿は確定衣装に未算入。
+- 第78話までの段階でChromium 320・390・1280px 全332話の見出し・話者・日英台詞・前後リンク・横幅照合を完走。390・1280pxの詳細検査は78話652コマのデコード、332話、現行衣装29点と旧33点、絞り込み、翻訳、進捗、拡大、キーボード・履歴操作を確認。2話確定後は最終ビルドと全ID、対訳重複、旧443話、旧台詞3188件・2062フレーズ・対象外111話および生成差分を再検査。改稿版の noindex,follow を維持。
+- 次回は実 main と組み込み Pages の dynamic を照合し、第80話から未完成の漫画を再制作。第183話からの地域章改稿、全332話の本収録・試聴・同期、衣装残6人・四面と連続動作、初期漫画等倍再検品を継続。外部費用なし、他サイト・素材に書き込みなし。今回も完成公開0話のため専用予定を停止しない。
+- 最終79話661コマを全ファイルのSHA-256・寸法・デコードで再確認。全332話の検査を320・390・1280pxで再実行して差異0。第78・79話のそれぞれ9コマ、日英切替、前後、拡大ボタンと横幅を、390・1280pxで追加確認し、390pxの第79話を目視（ローカルの既刊ロゴファイルは未取得のため、実URLで確認する）。

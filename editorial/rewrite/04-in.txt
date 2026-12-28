@@ -138,7 +138,7 @@
 >ナイナ|The cable, yes. The recorder, no.|線ならいいよ。録音機はだめ。
 翌朝、ユスフの作業台で借りた線に替えると、ジャイプールの茶屋と同じく両方に音が入った。元の線で端子の根元を曲げる。左の表示が一瞬戻った。紙を細く巻いてそこに印をつけ、ユスフは新しいケーブルをレンに差し出した。
 >ユスフ|Try moving it around a bit. Any sound cutting out?|少し動かしてみて。音が途切れるかい？
->レン|No, I can even hear your clock ticking.|いいえ。お店の時計の針まで聞こえます。
+>レン|No, I can even hear your clock ticking.|途切れません。店の時計がカチカチいう音まで聞こえますよ。
 >ユスフ|That's my watch. The clock stopped years ago.|そりゃ私の腕時計だ。店の時計は何年も前に止まったよ。
 店先でナイナが電話に出た。すぐに眼鏡の奥から笑いが消えた。夜明けの演奏会の機材代を立て替えた仲間からだ。貸し手が、今朝になって別の条件を持ち出した。返事をする時間も短くなったらしい。
 >ナイナ|Hang on. Has anybody said yes yet?|待って。もう誰か、いいって返事したの？
@@ -162,7 +162,7 @@
 ミーラは明日から三日、家で縫い直しの品を引き渡す。届けて回りましょうか。レンの唇はそこまで動きかけた。ステンレスのコップの底に自分の鼻が丸く映っている。誰に何を届けるのか、一人も知らない。
 >ミーラ|They'll want to try things on. I may have to let a seam out.|みんな、ここで着てみるの。縫い代を少し出すかもしれないし。
 >レン|Oh. I was about to offer to make the deliveries.|ああ。僕、配って回ろうかって言いかけました。
->ミーラ|How are you with a needle?|針のほうは、腕はどう？
+>ミーラ|How are you with a needle?|で、お裁縫の腕前は？
 皿を下げに立ったミーラが、台所の掛け布から垂れた糸に小さな結び目を作った。指に巻いて、親指の腹でちょっとこする。ナイナが機材の袋の口をくくる時の、あの手だ。妹がいきなり吹き出した。
 >ナイナ|Remember the time I tried to record the rain?|私が雨の音を録ろうとしたの、覚えてる？
 >ミーラ|All you got was me yelling, “Bring the washing in!”|録れたの、私の「洗濯物入れて！」だけでしょ。
@@ -174,7 +174,7 @@
 帰りを一日早めようかと妹が言うと、姉は立って棚から緑の旅行鞄を下ろした。来週、友達と出かけるのだ。底にまだ値札の糸がついていた。レンは初めて、ミーラがこの家を出る朝のことを考えた。
 >ミーラ|Don't cut your trip short for me. I've got plans of my own.|私のために旅を切り上げないで。私にも予定があるのよ。
 >ナイナ|When were you going to tell me?|いつ教えてくれるつもりだったのよ。
->ミーラ|When you finally asked about the bag.|あんたがやっと鞄に気づいたらね。
+>ミーラ|When you finally asked about the bag.|あんたが「その鞄、どうしたの」って聞いてくれたらね。
 通りに腰を下ろすと、二階の窓に灯が入った。ナイナはどうしても姉に最初の一音を聴かせたかったのだと言った。レンはチェンダの発った朝の話をした。行く方にも、残る方にもなった。どっちも、あまり上手にはできない。
 >ナイナ|What do I do with her seat?|お姉ちゃんの席、どうしよう。
 >レン|I think she'd want a good story about whoever sat there.|そこに座った人の面白い話を、聞きたがるんじゃないかな。
@@ -293,7 +293,7 @@
 >客|Could we sit somewhere we can get out easily?|席、出入りしやすいところにしてもらえる？
 >レン|There are two by the door. Would those suit you?|戸口に二つありますよ。あそこはいかがです？
 戻ってみると、近所の青年がもう角に立っていた。手にした灯りが一度、二度、低いところで揺れた。通りのはずれまで人を迎えに出たラヴィが、同じ高さで振り返す。やがてラヴィが戻り、レンの隣にしゃがんだ。青い夜が屋根のすぐ上まで下りていた。
->青年|Ravi says you've got a seat to keep warm.|ラヴィが、君は席を温めてこいってさ。
+>青年|Ravi says your seat's waiting for you.|ラヴィが、君の席、取ってあるってさ。
 >レン|Can I leave you in charge of both lights?|灯りを二本とも任せていいかな。
 中庭に入ると、眼鏡を曇らせてナイナが茶をすすっていた。椅子の下に藍の包み。隣の小さな椅子には、まだ湯気の立つ茶がもう一杯。レンは受け取ってすぐに飲んだ。熱さで目の縁に涙が浮いた。
 >ナイナ|I've been saving that chair for you since four this morning.|朝の四時から、そこ、取っておいたんだよ。

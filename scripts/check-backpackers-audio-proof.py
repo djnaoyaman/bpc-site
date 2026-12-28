@@ -74,7 +74,7 @@ def check_pcm(path, row, start):
 
 
 def check_episode(folder, proof, script, voices, cue_version=1):
-    require(cue_version in (1, 2, 3, 4, 5, 6, 7), "Unsupported pronunciation cues")
+    require(cue_version in (1, 2, 3, 4, 5, 6, 7, 8, 9), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -177,12 +177,52 @@ def check_episode(folder, proof, script, voices, cue_version=1):
                 suffix_match = re.search(r"（(?:メッセージ|通話|電話|音声|小声)）$", role)
                 suffix = suffix_match.group(0) if suffix_match else ""
                 root = role[:-len(suffix)] if suffix else role
+                if cue_version >= 8:
+                    chapter_roles.update({'sg': {'配達員': ('ニザム', 'kal16'), '店主': ('リナが撮影を頼んだ店主', 'kal16'), '旅人': ('上段に移った旅人', 'awb'), '店員': ('宿近くの店員', 'kal16'), '作業員': ('港の黄色い仕事着の作業員', 'kal16'), '隣の客': ('チャンギの眼鏡の客', 'kal16'), '通りすがり': ('シンガポールの通行人', 'kal16')}, 'th': {'係員': ('ター・ティアンの係員', 'kal16'), '駅員': ('北行き列車の窓口係', 'kal16'), '店主': ('皿を貸す店主', 'kal16'), '担当者': ('対岸の倉庫担当者', 'kal16'), '主人': ('チェンマイの宿主', 'awb'), '旅人': ('ワローロット市場の旅仲間', 'awb')}})
+                    if episode_id in ("th-06", "th-10"):
+                        chapter_roles["th"]["船員"] = {'th-06': ('花市場の船員', 'kal16'), 'th-10': ('もう片方の箱を待つ船員', 'awb')}[episode_id]
+                    if chapter in ("sg", "th"):
+                        expected = {'アミル': 'awb', 'ベン': 'kal16', 'サム': 'kal16', 'ウェイク': 'kal16', 'マイ': 'slt', 'パット': 'kal16'}.get(root)
+                        if expected:
+                            require(row["voice"] == expected, f"{line_id}: early voice")
+                if cue_version >= 9:
+                    episode_cast = {
+                        'th-06': {'船員': {1: ('花市場の頭巾の船員', 'kal16'), 2: ('花市場で地図を指す男性', 'awb'), 3: ('花市場の帽子の船員', 'kal16')}},
+                        'kh-01': {'受付係': ('シェムリアップの宿の受付', 'slt'), '案内人': ('アンコールの案内人', 'kal16')},
+                        'kh-02': {'受付係': ('バッタンバンの宿の受付', 'kal16')},
+                        'kh-03': {'受付係': ('バッタンバンの宿の受付', 'kal16'), '店主': ('バッタンバンの食堂の店主', 'slt')},
+                        'kh-05': {'運転手': ('トゥクトゥクの運転手', 'awb')},
+                        'kh-06': {'家主': ('上映会の中庭の家主', 'slt')},
+                        'kh-07': {'家主': ('上映会の中庭の家主', 'slt'), '男性': ('門で雨宿りをした男性', 'awb')},
+                        'kh-09': {'店員': ('市場の果物の売り手', 'awb'), '撮影者': ('桟橋の写真の撮影者', 'awb')},
+                        'kh-10': {'家主': ('上映会の中庭の家主', 'slt'), '男性': ('門で雨宿りをした男性', 'awb'), '友人': ('きしむ椅子を気に入った友人', 'kal16')},
+                        'kh-11': {'客': {1: ('市場の場面で声を上げた父親', 'awb'), 3: ('上映会の最後列の男性', 'awb'), 7: ('市場の場面で声を上げた父親', 'awb')}, '子ども': ('市場の場面で父をたしなめる息子', 'slt'), '撮影者': ('桟橋の写真の撮影者', 'awb')},
+                        'kh-12': {'店主': ('バッタンバンの食堂の店主', 'slt')},
+                        'in-01': {'宿の人': ('デリーの予約先の宿の人', 'awb')},
+                        'in-02': {'店主': ('ジャイプールの茶屋の店主', 'kal16'), '客': ('ジャイプールの自転車屋', 'awb')},
+                        'in-08': {'演奏家': ('リハーサルの弦奏者', 'slt'), '宿の人': ('ジャイサルメールの宿の人', 'awb')},
+                        'in-09': {'運転手': ('機材搬送の運転手', 'kal16')},
+                        'in-10': {'男': ('鍵穴を照らしてもらう住人', 'awb'), '旅行者': ('古い案内を持つ旅行者', 'kal16'), '客': ('階段前の白髪の女性客', 'slt'), '青年': ('路地で交代する青年', 'kal16')},
+                        'in-11': {'歌い手': ('最後に駆けつけた歌い手', 'kal16')},
+                        'in-12': {'男': ('手押し車の男性', 'awb')},
+                    }
+                    assignment = episode_cast.get(episode_id, {}).get(root)
+                    if isinstance(assignment, dict):
+                        assignment = assignment[scene_number]
+                    if assignment:
+                        chapter_roles.setdefault(chapter, {})[root] = assignment
+                    if root == 'チェンダ' and chapter == 'kh':
+                        require(row['voice'] == 'slt', f'{line_id}: Chenda voice')
                 if root in chapter_roles.get(chapter, {}):
                     resolved, expected_voice = chapter_roles[chapter][root]
                     role = resolved + suffix
-                    require(row["voice"] == expected_voice, f"{line_id}: R52 casting")
+                    require(row["voice"] == expected_voice, f"{line_id}: chapter casting")
                     speaker = resolved
             require(row["castRole"] == role, f"{line_id}: wrong cast role")
+        if cue_version >= 9:
+            rates = {'チェンダ': 16640, 'リライト': 14880, 'シェムリアップの宿の受付': 15520, '上映会の中庭の家主': 15040, 'バッタンバンの食堂の店主': 15200, 'ミーラ': 15040, 'スイッチ': 14720, 'リハーサルの弦奏者': 16800}
+            expected_rate = rates.get(speaker, 16000) if episode_id.startswith(('kh-', 'in-')) else 16000
+            require(row.get('cueRate') == expected_rate, f'{line_id}: placeholder rate')
         voice = row["voice"]
         require(voice in VOICES, f"{line_id}: unknown placeholder voice {voice!r}")
         require(

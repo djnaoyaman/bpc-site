@@ -13,6 +13,8 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
+ "花市場の頭巾の船員":"kal16","花市場で地図を指す男性":"awb","花市場の帽子の船員":"kal16","シェムリアップの宿の受付":"slt","アンコールの案内人":"kal16","バッタンバンの宿の受付":"kal16","バッタンバンの食堂の店主":"slt","トゥクトゥクの運転手":"awb","上映会の中庭の家主":"slt","門で雨宿りをした男性":"awb","市場の果物の売り手":"awb","桟橋の写真の撮影者":"awb","きしむ椅子を気に入った友人":"kal16","市場の場面で声を上げた父親":"awb","上映会の最後列の男性":"awb","市場の場面で父をたしなめる息子":"slt","デリーの予約先の宿の人":"awb","ジャイプールの茶屋の店主":"kal16","ジャイプールの自転車屋":"awb","リハーサルの弦奏者":"slt","ジャイサルメールの宿の人":"awb","機材搬送の運転手":"kal16","鍵穴を照らしてもらう住人":"awb","古い案内を持つ旅行者":"kal16","階段前の白髪の女性客":"slt","路地で交代する青年":"kal16","最後に駆けつけた歌い手":"kal16","手押し車の男性":"awb",
+ "ニザム":"kal16","リナが撮影を頼んだ店主":"kal16","上段に移った旅人":"awb","宿近くの店員":"kal16","港の黄色い仕事着の作業員":"kal16","チャンギの眼鏡の客":"kal16","シンガポールの通行人":"kal16","ター・ティアンの係員":"kal16","北行き列車の窓口係":"kal16","皿を貸す店主":"kal16","対岸の倉庫担当者":"kal16","チェンマイの宿主":"awb","ワローロット市場の旅仲間":"awb","もう片方の箱を待つ船員":"awb","ウェイク":"kal16","マイ":"slt","パット":"kal16",
  "ネヴァの案内係":"slt","ネヴァの傘の客":"slt","赤ん坊を抱く観客":"slt","ネヴァの男の子":"slt","ネヴァのパン屋":"awb","ネヴァの宿の人":"awb","ネヴァの果物売り":"kal16","スールの店主":"awb","スールの鉛筆の男":"kal16","スールの隣室の客":"awb","スールの食堂の男":"awb","娘をもつ見学者":"awb","スールの中央の見学者":"kal16","スールのサルマ":"slt","スールのラシド":"rms","ドールの店員":"awb","ドールの常連客":"awb","ドールの監督":"kal16","東京の鞄の客":"slt","オリオル":"awb","フェズの見習い":"rms",
  'ディンボチェの女主人':'slt','椅子の作り手':'slt',
  '乗客':'awb','撮影担当':'rms','通行人':'kal16','映写技師':'awb','友人':'rms','記録担当':'awb','管理人':'rms','知人':'slt',
@@ -31,13 +33,13 @@ const voiceMap={
  'マルワーン':'awb','スイッチ':'slt','店員':'kal16','ミーラ':'slt','住人':'awb','参加者':'kal16','店の仲間':'rms','相方':'awb','宿の人':'awb','宿の客':'kal16','旅人':'awb','ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
  'ムワナイディ':'slt','ハミシ':'awb','ファリダ':'slt','鍵括り':'kal16','エリック':'awb',
  'ドーラ':'slt','タンディ':'slt','テンダイ':'awb','チャーリー':'kal16','半券屋':'kal16',
- 'リライト':'slt','家主':'slt','男性':'awb','エルヴァ':'slt','マルゴ':'slt','ジョアン':'awb','ノラ':'slt','見出し屋':'awb','額縁師':'awb','アダ':'slt','エディン':'awb','ミラ':'slt','イマニ':'slt','カウント':'kal16','ダニ':'slt','ソル':'awb','レイラ':'slt','レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'kal16','リナ':'slt','ファリド':'awb','サム':'rms','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
- '夜渡り':'rms','ノック':'awb','ラット':'slt','スレイ・レイ':'slt','チェンダ':'awb',
+ 'リライト':'slt','家主':'slt','男性':'awb','エルヴァ':'slt','マルゴ':'slt','ジョアン':'awb','ノラ':'slt','見出し屋':'awb','額縁師':'awb','アダ':'slt','エディン':'awb','ミラ':'slt','イマニ':'slt','カウント':'kal16','ダニ':'slt','ソル':'awb','レイラ':'slt','レン':'rms','マヤ':'slt','隣の客':'kal16','ノア':'awb','通りすがり':'kal16','アミル':'awb','リナ':'slt','ファリド':'awb','サム':'kal16','プリヤ':'slt','バラ':'kal16','スプール':'kal16',
+ '夜渡り':'rms','ノック':'awb','ラット':'slt','スレイ・レイ':'slt','チェンダ':'slt',
  'イネス':'slt','エレナ':'slt','ルシア':'slt','ルペ':'slt','ドリフト':'awb','マーチャント':'kal16','撮影者':'awb','ヴァンナック':'kal16',
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
- 'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb','ベン':'awb','配達員':'kal16'};
+ 'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb','ベン':'kal16','配達員':'kal16'};
 // Local timing proxy only. Keep canonical spellings in the manuscript and report.
-const report={schema:1,cueVersion:7,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
+const report={schema:1,cueVersion:9,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
  if(!ep||ep.status!=='script')throw Error('Unknown script '+id);
@@ -63,7 +65,11 @@ for(const id of ids){
   // Produce WAV and analysis PCM in one pass. The independent Python checker
   // reopens the WAV and compares samples, peaks and boundaries with this report.
   // Leave headroom for resampling overshoot in both WAV and analysis PCM.
-  const fmt=['-af','volume=-3dB','-ar','24000','-ac','1','-c:a','pcm_s16le'];
+  // Slight rate offsets distinguish placeholder parts sharing flite's one female voice.
+  const rateByRole={"チェンダ":16640,"リライト":14880,"シェムリアップの宿の受付":15520,"上映会の中庭の家主":15040,"バッタンバンの食堂の店主":15200,"ミーラ":15040,"スイッチ":14720,"リハーサルの弦奏者":16800};
+  const cueRate=/^(kh|in)-/.test(id)?rateByRole[castRole.split('（')[0]]??16000:16000;
+  const filter=cueRate===16000?'volume=-3dB':'aresample=16000,asetrate='+cueRate+',volume=-3dB';
+  const fmt=['-af',filter,'-ar','24000','-ac','1','-c:a','pcm_s16le'];
   const pcm=spawnSync('ffmpeg',['-nostdin','-v','error','-f','lavfi','-i','flite=textfile='+txt+':voice='+voice,...fmt,audio,...fmt,'-f','s16le','pipe:1'],{maxBuffer:8*1024*1024});
   if(pcm.status!==0||pcm.stdout.length%2||!fs.statSync(audio).size)throw Error('Cannot render '+lineId+' '+(pcm.stderr||pcm.error));
   const seconds=pcm.stdout.length/48000;
@@ -73,7 +79,7 @@ for(const id of ids){
   const startSample=endSample;
   endSample+=pcm.stdout.length/2;
   if(peak===0)throw Error('Silent '+lineId);
-  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,castRole,en:l.en,ja:l.ja,spokenText,voice,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
+  rows.push({lineId,startSample,endSample,peak,checkLevel:peak>=32767,sceneId:id+'-s'+String(sceneIndex+1).padStart(2,'0'),speaker:l.speaker,castRole,en:l.en,ja:l.ja,spokenText,voice,cueRate,seconds,file:lineId+'.wav',sha256:createHash('sha256').update(fs.readFileSync(audio)).digest('hex')});
  }
  report.episodes.push({id,scriptSha256:sha,sampleRate:24000,totalSamples:endSample,lines:rows});
 }

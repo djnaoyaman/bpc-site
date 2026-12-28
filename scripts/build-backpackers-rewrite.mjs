@@ -14,7 +14,8 @@ const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
  'in-12','in-13','in-14',
- 'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12'
+ 'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
+ 'np-01','np-02','np-03'
 ]);
 const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');
 // Keep every R38 manga panel in the current edition or its archive, including during recheck.
@@ -125,6 +126,7 @@ if(targets.length!==332)throw Error('Canonical target count '+targets.length);
 for(const id of rows.keys())if(!targetById.has(id))throw Error('Unexpected episode '+id);
 const comparisonKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
 function readThroughRevision({id,countryId}){
+ if(['sn','ke','zf','za'].includes(countryId))return 'R42';
  if(['ee','us'].includes(countryId))return 'R41';
  if(['bo','we'].includes(countryId))return 'R40';
  if(['mx','pe'].includes(countryId))return 'R39';
@@ -179,7 +181,7 @@ for(const [id,revision] of readThroughRevisions){
  if(row.status!=='script'||row.scenes.length<8||lines.length<minimumPairs||narration<minimumNarration){
   throw Error(revision+' coverage '+id+' ('+row.scenes.length+' scenes, '+lines.length+' pairs, '+narration+' narration characters)');
  }
- if(['R40','R41'].includes(revision)&&!ledgerEpisodeIds.has(id))throw Error('Missing '+revision+' continuity note '+id);
+ if(['R40','R41','R42'].includes(revision)&&!ledgerEpisodeIds.has(id))throw Error('Missing '+revision+' continuity note '+id);
  if(row.scenes.filter(scene=>scene.lines.length>0).length<Math.ceil(row.scenes.length/2))throw Error(revision+' dialogue missing from scenes '+id);
  if(new Set(lines.map(line=>line.speaker.replace(/[（(][^）)]*[）)]$/u,''))).size<2)throw Error(revision+' missing distinct speakers '+id);
  for(const [sceneIndex,scene] of row.scenes.entries())for(const [lineIndex,line] of scene.lines.entries()){

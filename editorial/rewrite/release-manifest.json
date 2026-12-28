@@ -15438,6 +15438,609 @@
         }
       },
       "published": false
+    },
+    "np-01": {
+      "scriptSha256": "4248d5c03d3c2a5b8807ee26cf8f4d0dc14ada30a35090dafc6fd45fae569f93",
+      "manga": {
+        "version": "np-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T14:57:55+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "ベトナムの車窓からルクラの窓へ。三角を見誤ったレンが自分の居場所を描きそびれる。少年の目線、折った余白、一脚から二脚への変化を九場面で追う。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-01-manga-v1/panel-01.webp",
+            "sha256": "420e1573e68bbecb59d2e10949bf185c28c806c3754ded22a6f70f57b5d46083",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-01-manga-v1/panel-02.webp",
+            "sha256": "a2b799e66718393b6e43968a7bbe2840563f2e5abdda6ce8c24a54ff3222c234",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-01-manga-v1/panel-03.webp",
+            "sha256": "5d1ab4ae213e476ef37f7532981d63b8977b3b329aff69402e1e4764d637cfd1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-01-manga-v1/panel-04.webp",
+            "sha256": "a569e5841c286561ddfb236803009852bd2e94011218587b7c05bbf3bc6840fd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-01-manga-v1/panel-05.webp",
+            "sha256": "548f31f044f1da608f5a0e04a8007abaa318f9baa2dff5d787f5a755b4bf3a90",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-01-manga-v1/panel-06.webp",
+            "sha256": "bf24689361f7020bab2a2b5b4a308ae25dacdb395eee00beafec5060ba9da684",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-01-manga-v1/panel-07.webp",
+            "sha256": "2b01923e9c2eda7a5a2e7e09f8e2869abd030a458e101a7bb903e896f9face0d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-01-manga-v1/panel-08.webp",
+            "sha256": "6a5b7ad476a696763f7bc2b899e5ec4af902e948ecc83640910171589878ee80",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/np-01-manga-v1/panel-09.webp",
+            "sha256": "3a252d38468ed9cdd2785bc11a2c162eb07641c496069407013d4d1fd67d0eb5",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ルクラの宿で少年の描く三角をのぞくレンと、窓辺のパサン"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "テンジンの絵帳に家が現れ、屋根の上に鳥が二羽並ぶ"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "霧の立ちこめる窓の前で紙の端を折るテンジンと笑うレン"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンが荷箱に耳を寄せるそばで、パサンが男に中身を尋ねる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "豆の汁をご飯にかけるレン。卓の手前に鉛筆、奥に少年の家の絵"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "鉛筆で描かれた工房の窓と、上着を掛けた一脚の椅子"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "パサンが勘定の紙を持つ横で、レンが隣の卓の蒸し餃子を指す"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "最後の一つを頰張るパサン。テンジンが腕で絵帳をかばう"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "山道で二人が広げた工房の絵。つぎ足した紙にはもう一脚の椅子と足元の小石"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T14:57:55+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "ベトナムの車窓からルクラの窓へ。三角を見誤ったレンが自分の居場所を描きそびれる。少年の目線、折った余白、一脚から二脚への変化を九場面で追う。",
+          "references": [
+            "vn-12-manga-v1",
+            "vn-11-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "傾いた黒い頭と直立した叔母を窓枠で分けた。屋根の先に小さな黒が二つ。"
+            },
+            {
+              "panel": 2,
+              "notes": "上から全体を見せて第一印象を崩す。鉛筆の濃淡と実物の卓上の影を分離。"
+            },
+            {
+              "panel": 3,
+              "notes": "折り返しに近い位置に指先を置き、雲で窓の先を消した。折る方向は本文で補う。"
+            },
+            {
+              "panel": 4,
+              "notes": "荷締めひもの線が耳に集まり、奥の二人のやりとりを遮らない。"
+            },
+            {
+              "panel": 5,
+              "notes": "手前の鉛筆を大きく置く。空中の汁と食器の反射を明部に残す。"
+            },
+            {
+              "panel": 6,
+              "notes": "窓を塗る黒袖の手と工房の作業台を分離。二脚目はまだ入れない。"
+            },
+            {
+              "panel": 7,
+              "notes": "空いた指先の向きを別卓の湯気に合わせて視線を渡す。"
+            },
+            {
+              "panel": 8,
+              "notes": "少年の腕の斜線と叔母の傾いた顎が逆向きになるよう二人に絞る。"
+            },
+            {
+              "panel": 9,
+              "notes": "第六場面と同じ上着を左に戻し、右の脚元に触れる石だけに厚みをつけた。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "np-02": {
+      "scriptSha256": "34f470082fcc5fa766a2ba0baf4bf45b681095ce6d5c5710142885c5e740c80d",
+      "manga": {
+        "version": "np-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T14:57:56+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "足の水音を低い視点で始め、靴の落書きで閉じる。雨の青と茶屋の灯を分け、荷を持つ人の背とザックの紺の補修布を追った。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-02-manga-v1/panel-01.webp",
+            "sha256": "5c6fae237526a8f133da84142754ee97d8c15b465681f3d6466a0ce0fc80c27e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-02-manga-v1/panel-02.webp",
+            "sha256": "ebcaa25bd25c45bcaee915c41d59f8b565b881b82071961fb789d60012ebc370",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-02-manga-v1/panel-03.webp",
+            "sha256": "c146be09eef23ccc310d86b597022f1212561a4a1d320f19ba443457f36b096f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-02-manga-v1/panel-04.webp",
+            "sha256": "5ec7991dc7fb1d113d414dfddd8e4bad05e932106637e8d275216c0e7035bfc4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-02-manga-v1/panel-05.webp",
+            "sha256": "38bc283b626e5aab94a9a1f95b90d71a28148b9f66115f5c7c9fb6ba70276e53",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-02-manga-v1/panel-06.webp",
+            "sha256": "9a2c645c9ed81a41f262544c40b67949ac8794f65143b066f7333bf003c1b6a5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-02-manga-v1/panel-07.webp",
+            "sha256": "107cbdbb391735f1c50236d950575b0fd92a31f6b2d2f2580fe1d1076e14cf83",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-02-manga-v1/panel-08.webp",
+            "sha256": "aaf5ee5686e6dbce60daefa51b15bb86a041a5d78ceef2e132d3080638add5d2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/np-02-manga-v1/panel-09.webp",
+            "sha256": "8e809098e6740b947a9dd04d3ed0d63e864c6d77c84d07ead86b89bd8f2ef5ad",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "土砂降りの山道でレンの足元に水が跳ね、雨具のパサンが振り向く"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "黒いサンダルをもう一足ぶら下げて笑うテンジンと、靴を脱いだレン"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "湯気の上がる茶を両手で包むレンの向こうで、男の背の布袋が傾く"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンとパサンが大袋の口で布を押さえ、男が結び目を見つめる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "椅子に袋を預けた男が腰に手を当てる。手前には脱いだサンダル"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ブーツがひしめく中、旅人が手ぬぐいを出し、レンがザックを探る"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "荷を背負い直した男が軒下を指し、レンが携帯をしまう。しずくの先にはザック"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "乾いた靴下を取り出すレンの後ろから、菓子を載せた盆を運ぶおかみ"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ランプの下の絵帳。椅子の下に並ぶ靴のうち一足だけにカエルの目がある"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T14:57:56+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "足の水音を低い視点で始め、靴の落書きで閉じる。雨の青と茶屋の灯を分け、荷を持つ人の背とザックの紺の補修布を追った。",
+          "references": [
+            "vn-12-manga-v1",
+            "vn-11-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "歩行中の両手を肩ひもへ。足を踏み出す動作と三日目の立ち止まる動作を分ける。"
+            },
+            {
+              "panel": 2,
+              "notes": "奥の少年用と差し出す大人用の大きさ、手前の濡れた靴を照合。"
+            },
+            {
+              "panel": 3,
+              "notes": "ガラスの縁と指先を明るく残し、戸口には濡れた麻の毛羽を置く。"
+            },
+            {
+              "panel": 4,
+              "notes": "三人の顔は暗く抑え、ねじれた布に光を通す。帽子と作業着を前場から継ぐ。"
+            },
+            {
+              "panel": 5,
+              "notes": "床すれすれからサンダルを前景に取り、靴下姿までの距離を板の反射で見せた。"
+            },
+            {
+              "panel": 6,
+              "notes": "棚の縦列と足元の靴が交差しない。旅人の手ぬぐいで重心を右へ。"
+            },
+            {
+              "panel": 7,
+              "notes": "紺布が見える側へ雨粒を落とし、口の中まで水が流れ込む初稿を退けた。"
+            },
+            {
+              "panel": 8,
+              "notes": "黄糸と濡れた地色を保つ。おかみは灰髪と眼鏡でパサンから分けた。"
+            },
+            {
+              "panel": 9,
+              "notes": "冒頭の足音を左右の靴先の丸い目で回収。室内のレンの背から荷を外す。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "np-03": {
+      "scriptSha256": "de6808cf035d66bdc0673f9d6849c616ab9ce3e4e0453461a6e3ee0ae2846c34",
+      "manga": {
+        "version": "np-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T14:57:57+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "峡谷の吊り橋を見上げ、渡る間は金網の内側へ移る。恐怖の残る指先、借りた鉛筆、古い地図、写真という順で他人との距離が縮まる。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-03-manga-v1/panel-01.webp",
+            "sha256": "6681ca928a6703e50fbc80e8786b51095e5f77b878b2bebd6366729f67396c2c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-03-manga-v1/panel-02.webp",
+            "sha256": "cb8733cc546266f608a927fc027362db84d36d47e5d8cd1a0cb8dbef9fdd9987",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-03-manga-v1/panel-03.webp",
+            "sha256": "9b82dc2ff050a48f5e3e33e341f7549bbf00dbcc3fa066f1d9b82288322e7b7d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-03-manga-v1/panel-04.webp",
+            "sha256": "814cfbf87a499868aa91c27199dca44d49ea8789312692a0619779e5f550eb22",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-03-manga-v1/panel-05.webp",
+            "sha256": "b3ebe2d816db98004b05c37aa8268e6f9b59b0e1230de8019efd107b9832b029",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-03-manga-v1/panel-06.webp",
+            "sha256": "58fbeb4e95246c84f4d694cf2fc4e0e51f3f99bc9c4be13ef5c28fa7078f72a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-03-manga-v1/panel-07.webp",
+            "sha256": "1fa35eb82732b49274742ea17eb2a7e50a78b1da57990252a2aed641a8866a0d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-03-manga-v1/panel-08.webp",
+            "sha256": "c5a48dde87d2793cf4773142ce5948cd389ef4bd65ad7befe0b74f8c74e8c388",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/np-03-manga-v1/panel-09.webp",
+            "sha256": "dbd5c9474b6e6bdd9f7a9a5b199c3ac247ce6161f3fd86b10f8dd9da1f523108",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "白い流れを見下ろす谷の上に細い吊り橋。パサンが行く先を指す"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "岩にのせた靴のひもを何度も結ぶレンを、テンジンがしゃがんで見ている"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "笑い出したパサンの隣で、レンは橋の先を見たまま肩ひもを握る"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "吊り橋の上で振り向くパサン。欄干をつかむレン、その後ろにテンジン"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "橋のたもとで座り込み、靴のそばの鉛筆に手を伸ばすレン"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "赤茶の帽子の旅人が広げた古地図の上に、レンが鉛筆を差し出す"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "旅人が地図を鉛筆で囲み、パサンが片手を上げて応じる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "膝の上で自分の地図に書き込むレン。山道の向こうからもう一人が来る"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "二人の旅人の間に橋を収め、レンが携帯を横に構える"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T14:57:57+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "峡谷の吊り橋を見上げ、渡る間は金網の内側へ移る。恐怖の残る指先、借りた鉛筆、古い地図、写真という順で他人との距離が縮まる。",
+          "references": [
+            "vn-12-manga-v1",
+            "vn-11-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "川の流れを縦に走らせ、橋を横切る小さな人影で高さを示した。"
+            },
+            {
+              "panel": 2,
+              "notes": "雨の道での歩幅をここで止める。膝の角度と両手の結び目を確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "二人の横顔に段差をつけ、橋のたわみを右の余白に残す。"
+            },
+            {
+              "panel": 4,
+              "notes": "手すりと網の消失点を後方に置く。先頭の話し手と足元を見るレンの視線を分けた。"
+            },
+            {
+              "panel": 5,
+              "notes": "指と鉛筆の間に光る小さな隙間を残し、震えを伝える。"
+            },
+            {
+              "panel": 6,
+              "notes": "鉛筆が二人の間を渡る。折れ線と川の青を別の太さで描いた。"
+            },
+            {
+              "panel": 7,
+              "notes": "前場の帽子を手前へ引き、パサンの指と鉛筆の先を同時に読ませた。"
+            },
+            {
+              "panel": 8,
+              "notes": "書く手の先に迫る青い上着を置き、次の二人の写真へつなぐ。"
+            },
+            {
+              "panel": 9,
+              "notes": "橋を左端から肩の間に移し、恐れていた距離を一枚の写真に収める結び。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

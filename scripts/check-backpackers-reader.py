@@ -30,13 +30,18 @@ final_arc_ids = [e["id"] for e in episodes if e["countryId"] in {"au","tw","uz",
 assert len(final_arc_ids) == 42
 expanded_ids += final_arc_ids + ["sg-01", "sg-02"]
 expanded_ids += ["sg-04", "sg-05", "in-02", "in-03"]
-expanded_ids += [f"{country}-{number:02}" for country in ("za", "mg", "br") for number in range(1, 13)]
+expanded_ids += [f"{country}-{number:02}" for country in ("mg", "br") for number in range(1, 13)]
 expanded_ids += ["sg-07", "sg-08", "in-04", "in-05"]
-assert len(expanded_ids) == len(set(expanded_ids)) == 201
+r42_countries = {"sn", "ke", "zf", "za"}
+expanded_ids += [f"{country}-{number:02}" for country in sorted(r42_countries) for number in range(1, 13)]
+assert len(expanded_ids) == len(set(expanded_ids)) == 237
 expanded_set = set(expanded_ids)
 assert expanded_set <= episodes_by_id.keys()
 assert len(episodes_by_id) == len(episodes) == 332
-chapter_minimums = {"mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8), "we": (8, 16), "ee": (8, 16), "us": (8, 16)}
+chapter_minimums = {
+    "mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8),
+    "we": (8, 16), "ee": (8, 16), "us": (8, 16), "sn": (8, 16), "ke": (8, 16), "zf": (8, 16), "za": (8, 16),
+}
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
 assert len(latest_studies) == 29
@@ -93,6 +98,9 @@ def check_dialogue_and_navigation(page, episode_id):
         })),
     }))""")
     assert actual == current["scenes"], f"Scene or bilingual dialogue mismatch: {episode_id}"
+    if current["countryId"] in r42_countries:
+        narration_length = sum(len(scene["text"].encode("utf-16-le")) // 2 for scene in actual)
+        assert narration_length >= 740, f"R42 narration length: {episode_id}"
     expect(page.locator(".translation").first).to_be_visible()
 
     index = current["number"] - 1
@@ -153,6 +161,8 @@ def check_manga(page, episode_id):
         (scene) => scene.querySelectorAll('.art-panel img').length
     )""")
     assert scenes == [len(scene) for scene in manga["scenes"]], episode_id
+    if episode_id in {"np-01", "np-02", "np-03"}:
+        assert scenes == [1] * len(episodes_by_id[episode_id]["scenes"]), episode_id
     alts = [panel["alt"] for scene in manga["scenes"] for panel in scene]
     expected = [asset_details(asset) + [alt] for asset, alt in zip(manga["assets"], alts, strict=True)]
     assert decode_images(page.locator(".art-panel img")) == expected, f"Panel mismatch: {episode_id}"

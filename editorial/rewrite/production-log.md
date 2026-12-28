@@ -908,3 +908,59 @@ we03は本人の旅行記、ほかは各施設・自治体・観光局の公開�
 - us-06-l07 と us-10-l10　同じカウントの声。仮音では数詞と語尾にざらつきが残る。前者は会場の奥まで声を通し、後者はレンだけに届けばいい。own に重さを置き、見返りを求める芝居にしない。
 
 次便はこの記録を含むmain先頭とGitHub Pagesのdynamic成功を照合し、VN09→10→11→12→NP01、WE12→EE01、EE12→US01、US12→SN01を確認。ネパール編第63話から作画、セネガル・ケニア第183〜206話の脚本深化を優先する。仮読みの声は公開不可。役別の声を維持でき、利用条件と費用が明確な本収録経路を確認し、専用タスクは維持する。
+
+## 第42便　2026-12-28　山だと思った二つの点
+
+親 ea4403d4928a62701e8e6bce564fc7f1ea92bd4d と組み込みPages dynamic 52228482929成功を照合。公開画面でVN12からNP01へ進むことを確認して着手。専用定期実行は維持。別の実行中ジョブがないことを確認し、mainだけに集約する。
+
+第63〜65話、ネパールの新漫画27コマ。三角を見間違えた瞬間と、茶を飲むうち家が描き上がる時間を分けた。紙の向き、鉛筆が転がる位置、脚と小石、濡れたザックも第63・64話の地の文で調整した。第183〜230話は全48話を421場面849対訳に改稿。セネガルは影絵の手と水音、ケニアは働く人の七分や十一分、滝の両岸は録音に入る足音、南アフリカは封筒の読めない字が出発時の約束とどう結びつくかを台帳で追う。
+
+全体は31章332脚本、構成稿0、2,826場面（+36）、5,684対訳（+105）。資料190件、紐付け218話。漫画62→65話、511→538コマ、残267話。新音声0、完成公開0。美術の初稿19点差戻し・19点再作画、最終の持ち越し0。動作研究は正面屋・鍵括りの2枚、既刊と四面研究29人・旧33点は保全。画像は既存の構図・人物・色調と新規作画の整合を確認。動作研究の未確定点は villain-design-guide.md、コマごとの所見は release-manifest.json。
+
+長編改稿にGPT-6.3 Astra、固定参照の漫画・衣装にimage_gen、初稿・修正稿と通読の独立照合にGPT-6.1 Terra、スクリプト拡張と不正データの拒否検証にGPT-6.2 Solを使用。NP03の橋と旅人の配置、NP02のサンダルの遠近を再確認。地理は[ネパール政府観光局](https://ntb.gov.np/everest-base-camp)のルクラからの行程を参照。宿、飛行機の時刻や窓からの角度、橋の具体的な構造、登場人物の暮らしは演出。
+
+### 仮読みと返し
+
+FFmpeg libfliteで51話899行8,553語、24kHzで2,756.14秒の非公開仮読み。Pythonで台詞・順序・波形、音量要確認0。NP01・02の地の文の再編集後に前半27話を再生成。474本の波形はすべて同一。旧音声候補全8件を原稿の話者・日英・位置と再照合し、ke-02のみ脚本のハッシュを更新。実音は仮読み10行と既刊1行を試聴した。未試聴889行。音源の流用、本収録合格、外部課金はなし。
+
+- np-01-l06、np-02-l03のテンジンに大人の低い機械声が当たる。霧の冗談と靴の鳴きまねを同じ抑揚にしない。np-03-l07のパサンは滝のような川音を越えて相手に届く距離で。
+- sn-01-l06 は bus と play の二択を聞かせる。sn-03-l13 は経費を見せる気まずさを残す。ke-07-l01 は売り込みの即答。後二者が同声なので配役を分ける。
+- ke-02-l01 の既刊版（2b5f9d4447a400c3195599e4845adaa0611be5c8）と仮音を比較。既刊は open が自然に下がるが仮音は単語の切れ目が硬い。ke-01-l07 の asante は仮音の語尾が英語寄りで要再確認。
+- zf-01-l03 は短い二文の間を詰め、半券屋が売り慣れた文句に。za-06-l12 は住所を一つだけ求める言い方が硬い。相手の返事を待ってから二文目へ。役別音声の利用条件と声の継続性が確かめられるまで公開しない。
+
+### セネガル 第183〜194話
+- sn01 [UNESCO 世界遺産センター](https://whc.unesco.org/en/list/956) 本文でセネガル川河口の島、街路、岸壁、フェデルブ橋、アラビアゴムや金の交易と奴隷貿易の歴史を照合。窓のある一軒の来歴は作中でも不明。
+- sn02 [Team Hazard Rides Again の旅日記](https://www.teamhazardridesagain.com/saint-louis-santhiaba-fishing-village-senegal-travel-diary/) 本人がサンティアバで見た船や荷車などの往来を確認。劇中の大陸側の会場を旅日記の地区と同一視しない。
+- sn03 [UNESCO 無形文化遺産](https://ich.unesco.org/en/RL/ceebu-jn-the-culinary-art-of-senegal-01748) 公式ページの検索抜粋で島の漁業共同体に由来するチェブジェン、魚・砕き米・にんじんなどを照合。直接表示は認証画面。おこげの分け方や夜食は劇中の食堂での創作。
+- sn04 [セネガル文化当局](https://www.culture.gouv.sn/index.php/grand-theatre-national-doudou-ndiaye-coumba-rose/) 公式検索抜粋で国立大劇場名を照合。直接表示はエラー。階段での出会い・影絵は劇場の実際の催しとは無関係。
+- sn05 [UNESCO 世界遺産センターの都市保全事例](https://whc.unesco.org/en/canopy/saint-louis) 本文で島の保全と建築の修復を確認。劇団、窓枠と補修材、上演と延期、写真の扱い、旅人の約束、衣装は創作。
+
+### ケニア 第195〜206話
+
+- ke08 [University of Kansas, Hujambo Book 1, PDF 21頁](https://olrc.ku.edu/sites/olrc/files/documents/projects/kiswahili/Hujambo%20Book%201.pdf#page=21) で、感謝を伝える asante を確認。
+- ke01 [Kenya Tourism Board, 48 Hours in Mombasa, PDF 35頁](https://magicalkenya.com/wp-content/uploads/2024/10/48-hours-in-Mombasa-brochure.pdf#page=35) でマハムリとカルダモン、ke04 [Mombasa Street Food Tour](https://magicalkenya.com/signature-experience/mombasa-street-food-tour/) でマジェンゴの朝食、豆料理、マッキノン市場の香辛料とピラウを確認。
+- ke05 [Kenya Tourism Board, Old Town](https://magicalkenya.com/experience/old-town/) で旧市街の狭い通り、木彫りの扉と商いを確認。
+- ke09 [Kenya Tourism Board, Mombasa Marine National Park & Reserve](https://tic.magicalkenya.com/listing/mombasa-marine-national-park-reserve/) は交易と奴隷貿易の港という歴史的背景。海洋公園への訪問は描かない。ke06 [National Museums of Kenya, Fort Jesus](https://museums.or.ke/fort-jesus-mombasa/) でポルトガルが港を守るため1593〜1596年に築いた砦と確認。
+- 登場人物、祖父の船名当て、店と働く人の時間、配達経路、食べ方、値決め、賃貸交渉、煙と避難、返金、恋人との通話、鍵括りの装いと木札は創作。特定の施設や事業者に起きた出来事ではない。衣装はv2と現行v3に共通する本人右肩から左腰の折布、木の二重円盤、足首を絞る下衣を維持。
+
+### ザンビア・ジンバブエ 第207〜218話
+- zf01 [UNESCO 世界遺産センター](https://whc.unesco.org/en/list/509/) ザンベジ川、玄武岩の峡谷、両国にまたがる滝、飛沫と湿潤な森林の関係を本文で確認。呼称を単純に二国へ割り振らない。
+- zf02 [Katie Barber の2014年の旅行記](https://www.nonbillablehours.com/2014/07/11/victoria-falls/) 両岸の体験としぶきの記述を本文で確認。靴音の録音、杖の音、二人の案内人は創作。
+- zf03 [米国土木学会](https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/victoria-falls-bridge/) 本文で滝の下流に架かる鋼のアーチ橋を確認。作中の移動は架空の日程。入国条件や費用は特定しない。
+- zf04 [UN Tourism 掲載のジンバブエ料理資料 3頁](https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-11/a-tour-of-african-gastronomy-zimbabwe.pdf?VersionId=J11AVybF.UFYYQLI3sU5wqGmYMatgCEB#page=3) PDFの検索抜粋でサザの材料にトウモロコシなど複数の選択肢があることを確認。食堂の皿は創作。
+- zf05 [Zambia Tourism](https://www.zambiatourism.com/museums/) リビングストンの鉄道博物館の蒸気機関車・客車を本文で確認。掲示板の写真は創作。レンは未訪。
+- zf06 [ZimParks](https://www.zimparks.org.zw/victoria-falls-national-park/) 公式の検索抜粋で飛沫が湿潤な森林を支えることを確認。zf01 本文でも確認。木の種名は保留。宿・散策企画・天候・広告・謝礼・配役・衣装・会話は創作。
+
+### 南アフリカ
+
+- za01 [Table Mountain Fund, Our famous life giving tablecloth](https://www.thetablemountainfund.org.za/our-famous-life-giving-tablecloth/) で山を越える湿った空気からできる雲を確認。za03 [旅行者本人の記録 Enchanting Cape Town](https://vakantio.de/en/blog/rocking-cuxi-on-tour/traumhaftes-kapstadt) は晴れた日の稜線に限って参照。標高、交通、頻度の数値は採用していない。
+- za02 [District Six Museum, 11 February](https://www.districtsix.co.za/commemorations-11-february/) で1966年2月11日の白人居住地区指定を確認。個々の世帯が家を失った時期とは区別した。
+- za04 [Streets: Retracing District Six](https://www.districtsix.co.za/project/streets-retracing-district-six/) で1994年の開館展示の通りの地図と75枚の街路標識、バイテンカント通りの所在地を確認。za07 [Affiliations](https://www.districtsix.co.za/affiliations/) で財団の設立と博物館の記憶継承活動を確認。
+- za05 [Cape Town Tourism, V&A Waterfront](https://www.capetown.travel/listing/e_va-waterfront/) で現役の港と背景のテーブルマウンテンを確認。
+- 兄妹と母の経験、転居時期、裁縫箱の封筒、待ち合わせ、食堂、鍋、仕事、宿、パン屋と画廊は創作。現地の証言や実際の展示記録の引用ではない。宛名師の写真企画は博物館と無関係。衣装はv2の二重肩、白い球状の袖、左胸の銀色の封筒を維持。三人の写真は私用に限り、リナへの手紙に同封しない。
+
+### 回帰と次便
+
+全332 IDの正本と生成結果、重複、日英、前後リンクを検査。再生成差分なし。既刊443話・3,188台詞・2,062フレーズと対象外111話を保持。地の文更新中の初回画面検査はNP01の旧データと食い違ったため、最終版で全件をやり直した。Chromium 390・1280pxで332話、漫画65話538コマ、衣装29人と旧33点、しおり・検索・拡大・日英表示・履歴を確認。冒頭13話の104コマを縮小で並べ、VN12からNP03への色の推移も比較。縮小比較のみで新たな合格や不合格は付けていない。
+
+次便はmainの先頭と組み込みPages dynamic成功を照合。VN12→NP01〜04、US12→SN01、SN12→KE01、KE12→ZF01、ZF12→ZA01、ZA12→MG01を確認。第66〜68話の作画、マダガスカルとブラジル第231〜254話の深化、半券屋・宛名師の動作検証、利用条件と費用を確かめた役別の本収録を優先。専用定期実行を維持。

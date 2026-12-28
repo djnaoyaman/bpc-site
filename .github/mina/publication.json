@@ -1,0 +1,98 @@
+{
+  "version": "2.3.0",
+  "public_root": ".",
+  "site_url": "https://djnaoyaman.github.io/bpc-site/",
+  "analytics_mode": "consent",
+  "source_mode": "generated",
+  "authority": "Editorial manuscripts under editorial/rewrite/ govern the revised 332 episodes. Original content modules under data/, index.html, curated journey pages and the reviewed public-page adjustments are the public sources. Never regenerate the image archive or publish new episodes from QA.",
+  "source": [
+    "data/content.mjs",
+    "data/public-page-adjustments.json",
+    "editorial/rewrite/release-manifest.json",
+    "scripts/build-public-pages.mjs",
+    "scripts/build-backpackers-rewrite.mjs",
+    "index.html"
+  ],
+  "loader": "mina-analytics.js",
+  "samples": [
+    "journeys/index.html",
+    "journeys/sg/sg-01/index.html",
+    "journeys/vermeer-light/gallery/index.html",
+    "journeys/vermeer-shadow/vermeer-shadow-24/index.html",
+    "rewrite/index.html",
+    "rewrite/costumes.html"
+  ],
+  "control": [
+    "index.html"
+  ],
+  "exclude": [
+    "tests",
+    "scripts",
+    "docs",
+    "editorial"
+  ],
+  "live_samples": [
+    "journeys/index.html",
+    "journeys/sg/sg-01/index.html",
+    "journeys/vermeer-light/gallery/index.html",
+    "journeys/vermeer-shadow/vermeer-shadow-24/index.html",
+    "rewrite/index.html",
+    "rewrite/costumes.html",
+    "app.mjs",
+    "data/public-pages.mjs",
+    "mina-analytics.js",
+    "mina-consent.css",
+    "rewrite/reader.mjs",
+    "rewrite/status.json",
+    "rewrite/data.mjs",
+    "lib/rewrite-link.mjs",
+    "favicon.ico"
+  ],
+  "build_commands": [
+    [
+      "node",
+      "scripts/build-backpackers-rewrite.mjs"
+    ],
+    [
+      "node",
+      "scripts/build-public-pages.mjs",
+      "--source",
+      ".",
+      "--output",
+      "."
+    ]
+  ],
+  "required_files": [
+    "index.html",
+    "sitemap.xml",
+    "404.html",
+    "journeys/index.html",
+    "journeys/sg/sg-01/index.html",
+    "journeys/vermeer-light/gallery/index.html",
+    "journeys/vermeer-shadow/vermeer-shadow-24/index.html",
+    "rewrite/index.html",
+    "rewrite/costumes.html",
+    "app.mjs",
+    "data/public-pages.mjs",
+    "mina-analytics.js",
+    "mina-consent.css",
+    "rewrite/reader.mjs",
+    "rewrite/status.json",
+    "rewrite/data.mjs",
+    "lib/rewrite-link.mjs",
+    "favicon.ico"
+  ],
+  "required_repo_files": [
+    "data/content.mjs",
+    "data/public-page-adjustments.json",
+    "editorial/rewrite/release-manifest.json",
+    "scripts/build-public-pages.mjs",
+    "scripts/build-backpackers-rewrite.mjs",
+    "index.html",
+    ".github/workflows/mina-analytics.yml",
+    "scripts/check-backpackers-rewrite.mjs",
+    "tests/mina-generated.mjs",
+    "tests/mina-browser.py",
+    "tests/mina-tag.cjs"
+  ]
+}

@@ -34,6 +34,24 @@ def match(p):
     except (OSError,ValueError) as e:
         print(p,str(e))
         return False
+def wait_for_pages():
+    sha=os.environ['GITHUB_SHA']
+    endpoint='https://api.github.com/repos/'+repo+'/actions/runs?event=dynamic&branch=main&per_page=20'
+    req=Request(endpoint,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+    for _ in range(24):
+        with urlopen(req,timeout=15) as result:
+            runs=json.load(result)['workflow_runs']
+        pages=[r for r in runs if r['name']=='pages build and deployment']
+        if any(r['head_sha']==sha for r in pages):
+            assert pages[0]['head_sha']==sha, 'Pages superseded this deployment'
+            release=pages[0]
+            if release['status']=='completed':
+                assert release['conclusion']=='success',release['html_url']
+                print('Pages published',sha,release['html_url'])
+                return
+        time.sleep(10)
+    raise SystemExit('Pages has not finished for '+sha)
+wait_for_pages()
 pending=set(paths)
 with cf.ThreadPoolExecutor(max_workers=4) as pool:
     for delay in [0,10,20,30,45,60,75]:

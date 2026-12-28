@@ -23,7 +23,7 @@ studies = read_json("editorial/rewrite/costume-studies.json")["studies"]
 root = os.environ.get("BPC_READER_URL", "http://127.0.0.1:8803/rewrite/")
 chrome = os.environ.get("BPC_CHROME")
 manga_ids = [episode["id"] for episode in episodes if releases.get(episode["id"], {}).get("manga")]
-dedicated_panel_ids = {f"np-{number:02}" for number in range(1, 13)} | {"tr-01", "tr-02", "tr-03", "tr-04", "tr-05", "tr-06", "tr-07", "tr-08", "tr-09", "tr-10", "tr-11", "tr-12", "ma-02"}
+dedicated_panel_ids = {f"np-{number:02}" for number in range(1, 13)} | {"tr-01", "tr-02", "tr-03", "tr-04", "tr-05", "tr-06", "tr-07", "tr-08", "tr-09", "tr-10", "tr-11", "tr-12", "ma-01", "ma-02", "ma-03"}
 expanded_ids = [f"{country}-{number:02}" for country in ("ar", "cl", "nz", "mx", "pe", "bo", "we", "ee", "us") for number in range(1, 13)]
 assert len(manga_ids) == stats["drawnManga"]
 expanded_ids += [f"kh-{number:02}" for number in range(8, 13)]
@@ -42,6 +42,7 @@ assert len(episodes_by_id) == len(episodes) == 332
 chapter_minimums = {
     "mx": (9, 19), "pe": (9, 19), "bo": (9, 19), "sg": (5, 8),
     "we": (11, 22), "ee": (11, 22), "us": (11, 22), "sn": (8, 16), "ke": (8, 16), "zf": (8, 16), "za": (8, 16),
+    "neva": (12, 26), "oman": (12, 26), "fr": (12, 26), "es": (12, 26),
     "mg": (8, 16), "br": (8, 16), "ar": (8, 16), "cl": (8, 16),
 }
 

@@ -13,6 +13,7 @@ const root=path.resolve(out);
 if(!root.startsWith(path.resolve(os.tmpdir())+path.sep)||fs.existsSync(root))throw Error('Output must be a new temporary folder outside the site.');
 fs.mkdirSync(root,{recursive:false,mode:0o700});
 const voiceMap={
+ "ネヴァの案内係":"slt","ネヴァの傘の客":"slt","赤ん坊を抱く観客":"slt","ネヴァの男の子":"slt","ネヴァのパン屋":"awb","ネヴァの宿の人":"awb","ネヴァの果物売り":"kal16","スールの店主":"awb","スールの鉛筆の男":"kal16","スールの隣室の客":"awb","スールの食堂の男":"awb","娘をもつ見学者":"awb","スールの中央の見学者":"kal16","スールのサルマ":"slt","スールのラシド":"rms","ドールの店員":"awb","ドールの常連客":"awb","ドールの監督":"kal16","東京の鞄の客":"slt","オリオル":"awb","フェズの見習い":"rms",
  'ディンボチェの女主人':'slt','椅子の作り手':'slt',
  '乗客':'awb','撮影担当':'rms','通行人':'kal16','映写技師':'awb','友人':'rms','記録担当':'awb','管理人':'rms','知人':'slt',
  '老人':'awb','家族':'slt','窓口係':'kal16',
@@ -36,7 +37,7 @@ const voiceMap={
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
  'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb','ベン':'awb','配達員':'kal16'};
 // Local timing proxy only. Keep canonical spellings in the manuscript and report.
-const report={schema:1,cueVersion:6,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
+const report={schema:1,cueVersion:7,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
  if(!ep||ep.status!=='script')throw Error('Unknown script '+id);

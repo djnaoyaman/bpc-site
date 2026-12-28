@@ -66,8 +66,8 @@
     },
     {
       "episode": "neva-01",
-      "scriptSha256": "92e852fbf5bbe32135efac8da0f431a2b230b3dd3345a0599926c0769df7d694",
-      "scene": 4,
+      "scriptSha256": "697f6b783350dd4f8c686ae40308594269be674cfcafeccf37dea5882ce1f8cb",
+      "scene": 6,
       "line": 1,
       "speaker": "レン",
       "en": "Where should I stand?",
@@ -81,7 +81,7 @@
     },
     {
       "episode": "neva-06",
-      "scriptSha256": "4380dcd12f04437a97c04027c4ce356f71c5393b5c3b9d18ffb4d4f5ca289141",
+      "scriptSha256": "f02314d8a0b19a6cf1b4d48abfe80bd6a21c5a293b8218c607434ba1a2b1f5ad",
       "scene": 1,
       "line": 1,
       "speaker": "レン",
@@ -93,7 +93,7 @@
     },
     {
       "episode": "fr-01",
-      "scriptSha256": "435a135101688ab94867454e6238ca0d9022f7096f6c665e9460f8d851e925af",
+      "scriptSha256": "b1ff57c8300d57dea52b5e61959fef7d32dba6c323f611ce8b3285431c38ea55",
       "scene": 6,
       "line": 1,
       "speaker": "レン",
@@ -108,7 +108,7 @@
     },
     {
       "episode": "es-01",
-      "scriptSha256": "91bf48276e20b48ad7ee363a5410fb33e273a3e9f48e97429936ed7d466dec87",
+      "scriptSha256": "66d0fa6b41cfc443b39ec47548baa60d31ed07d1a4674c31e3e97be9dc5bab1d",
       "scene": 2,
       "line": 1,
       "speaker": "レン",

@@ -52,6 +52,8 @@ jobs:
         env:
           LEVEL: ${{ steps.risk.outputs.level }}
         run: python3 .github/mina/check.py "$LEVEL"
+      - name: Verify Road Talk links and media against published galleries
+        run: python3 .github/mina/gallery.py
       - name: Check complete rewrite, generated routes and deliberate missing page
         if: steps.risk.outputs.level == '4'
         run: |
@@ -85,5 +87,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - run: python3 .github/mina/live.py
+      - name: Wait for this SHA to deploy and check the public URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/mina/live.py
 

@@ -722,7 +722,10 @@
     "url": "https://whc.unesco.org/en/list/540/",
     "reported": "ネヴァ川と水路、歴史ある街並みの背景。",
     "adapted": "架空の小劇場、空席卿、演目・観客、日程・会話は創作。訪問・入国の現行条件を述べる資料ではない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "neva07"
+    ]
   },
   "neva03": {
     "title": "Mariinsky Theatre, History",
@@ -735,14 +738,21 @@
     "title": "Prince of Travel, Around the Clock in St. Petersburg（2018年）",
     "url": "https://princeoftravel.com/guides/around-the-clock-in-st-petersburg/",
     "reported": "初夏の白夜の滞在、深夜も地平線の光が残った本人の記録。",
-    "adapted": "河岸での別れ、図面の来歴と具体的な移動は創作。渡航・橋の運行情報は断定しない。"
+    "adapted": "河岸での別れ、図面の来歴と具体的な移動は創作。渡航・橋の運行情報は断定しない。",
+    "related": [
+      "neva06"
+    ]
   },
   "om01": {
     "title": "Visit Oman, Sur",
     "url": "https://booking.visitoman.om/en/destination/sr3-1",
     "reported": "オマーン東南部の港町、ダウ船建造の仕事、海運の文化。",
     "adapted": "実在の景観と架空のサルマの工房・人物、模型と持ち出し条件を区別。現行の営業時間や渡航条件は保証しない。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "om05",
+      "om06"
+    ]
   },
   "om02": {
     "title": "The Eternal Traveller, Sinbad the Sailor（2012年5月）",
@@ -782,7 +792,10 @@
     "title": "Mark Richards, Jura: Dole and Kembs – Lots of Canals（2024年12月）",
     "url": "https://beatingthebounds.wordpress.com/2024/12/23/jura-dole-and-kembs-lots-of-canals/",
     "reported": "旅の途中でジュラのドールに立ち寄り、水辺の旧市街と昼の休憩を楽しんだ本人の記録。",
-    "adapted": "レンの雨の日・小さな映画会と上映係クレール・劇中短編映画・全会話は創作。"
+    "adapted": "レンの雨の日・小さな映画会と上映係クレール・劇中短編映画・全会話は創作。",
+    "related": [
+      "fr02"
+    ]
   },
   "es01": {
     "title": "Spain.info, El Born Quarter",
@@ -792,7 +805,8 @@
     "kind": "context",
     "related": [
       "es02",
-      "es03"
+      "es03",
+      "es04"
     ]
   },
   "es02": {
@@ -1845,5 +1859,46 @@
     "url": "https://note.com/_terra_gift/n/n73ac8d087c12",
     "reported": "コニギルを訪れた本人の旅行記。手すき紙の厚み・凹凸、葉書。",
     "adapted": "鞄の修理や工房での展示、人物と会話は創作。耐用年数は採用しない。"
+  },
+  "neva06": {
+    "kind": "context",
+    "title": "СПб ГБУ Мостотрест, Дворцовый мост",
+    "url": "https://www.mostotrest-spb.ru/bridges/dvorczovyj",
+    "reported": "市の橋梁管理機関が宮殿橋の五つの径間と両開きの可動部を解説。",
+    "adapted": "閉じた橋を眺める夕方の散歩と林檎は創作。橋の開閉時刻や現在の運行状況を述べない。"
+  },
+  "neva07": {
+    "kind": "context",
+    "title": "ITMO University, 5 Soviet-Style Cafes in St. Petersburg",
+    "url": "https://news.itmo.ru/en/features/experience_saint_petersburg/news/14257/",
+    "reported": "サンクトペテルブルクで焼いたり揚げたりしたピロシキを売る店を紹介。",
+    "adapted": "劇場近くのパン屋、切れ目で中身を見分ける工夫、三角に折る袋と差し入れは創作。"
+  },
+  "om05": {
+    "title": "Conrad Ottenfeld, An Innocent Abroad, Oman – Wadi Shab and the Turtles – August 2019",
+    "url": "https://aninnocentabroad.net/oman-wadi-shab-and-the-turtles/",
+    "reported": "スールの岸辺で午後に見た小型の漁船と、網から魚を一匹ずつ手で外す人々を記した旅行者本人の記録。",
+    "adapted": "網を両側からほぐす動きと、それを見て息を止めるレン、仕事上がりのラシドの会話は創作。後段の別の浜の投網とは区別。"
+  },
+  "om06": {
+    "kind": "context",
+    "title": "Erin Coyle, Resonate, Al Ayjah, the Catch of the Day, and Innate Hospitality in Sur, Oman",
+    "url": "https://resonate.travel/al-ayjah-the-catch-of-the-day-and-innate-hospitality-in-sur-oman/",
+    "reported": "現地の筆者がアル・アイジャの見張り塔から望む白い家や橋、ダウ船を紹介。海沿いの通りで友人と飲むカラクは練乳と砂糖入りの紅茶。",
+    "adapted": "舟を追う三人の道順、工房からの見え方、ラシドと飲む紅茶と旅の予行演習は創作。"
+  },
+  "fr02": {
+    "kind": "context",
+    "title": "Institut Pasteur, Le Jura, berceau de la famille Pasteur",
+    "url": "https://www.pasteur.fr/fr/file/37727/download#page=36",
+    "reported": "ジュラのドール、タンヌール運河沿いのルイ・パストゥールの生家。父は皮なめし職人。",
+    "adapted": "橋と路地をたどる経路、上映会、住居の中庭、クレールの案内や会話は創作。"
+  },
+  "es04": {
+    "kind": "context",
+    "title": "Museu d’Història de Barcelona, Park, porticos and market: a new urban centre",
+    "url": "https://www.barcelona.cat/museuhistoria/en/heritages/el-born/park-porticos-and-market-new-urban-centre",
+    "reported": "1876年に開場した鋳鉄造の旧ボルン市場。地区の市場から青果の卸売市場を経て文化施設になった。",
+    "adapted": "レンの道順と工房の位置、窓の糸巻き、帰国後に思い出す柱は創作。旅行記が紹介するサンタ・カテリーナ市場とは別。"
   }
 }

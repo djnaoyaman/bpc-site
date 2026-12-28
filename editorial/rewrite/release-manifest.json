@@ -16041,6 +16041,573 @@
         }
       },
       "published": false
+    },
+    "np-04": {
+      "scriptSha256": "7d42bf20e1f029380534cc20ca5906ebb957cc67b0e865e6d7c82cf0aa3fed00",
+      "manga": {
+        "version": "np-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T16:03:25+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "橋の足元から町の頭上に飛び出す靴へ。天秤と指で小分けにしたチーズが、三つの丸に化ける。トビーの緑の縄編みと巻き毛、白い紙袋の切り欠きを見比べた。終わりの笑いは母親に出すはがきの裏で受ける。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-04-manga-v1/panel-01.webp",
+            "sha256": "26f801a6660c7a8062d03d5e2174ed500e1cf645f1396ad79e4ce333f3be30ea",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-04-manga-v1/panel-02.webp",
+            "sha256": "2de7a4872a71d992d21c2fbc1d8188085242392c08bc0b42a2141c0dbdf9e590",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-04-manga-v1/panel-03.webp",
+            "sha256": "26169477eafcc224ea16aca94460b5a15118ad4b768f47aeb9de05041d714bfa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-04-manga-v1/panel-04.webp",
+            "sha256": "980441874d1f0717bce622d7551967fa52c82869520659088bd472b0b09cd8f3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-04-manga-v1/panel-05.webp",
+            "sha256": "2de5a8d431ca588a2279d9436d02f459cfa9dcd8ec0ede82852dceea107041c8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-04-manga-v1/panel-06.webp",
+            "sha256": "88f3d82e5ff3e146419259553723b33756cd1d6f835c1044de1727561f75a055",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-04-manga-v1/panel-07.webp",
+            "sha256": "97dee11776f20bd9ebe23756c559af5726c10a3e62b95fc2355cea4f31ede9ff",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-04-manga-v1/panel-08.webp",
+            "sha256": "6f832189e0fe37c522e539c9c38f8cdb704c84e7a9feffa830772c01f8b0d2cd",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "窓から見上げたレンの目の前に登山靴の底。その向こうに青い屋根が段々に続く"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "店先の量りに載ったチーズ。テンジンとレンが指で厚みを測る"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "窓際のカード卓で、くせ毛の男が空いた椅子を引く"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "トビーが笑って手札を下げる。向かいでレンが指を一本立てる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "パンを切るまねをするトビーとカップを抱えてのけぞる隣の客"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "テンジンが丸に耳を描き足す横で、トビーが雪山の絵はがきを見せる"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "卓の灯りに透ける紙袋。上辺の真ん中に小さなＶ字の切り欠きがある"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが切り欠きのある袋を手に笑い、トビーがはがきの裏にペンを走らせる"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T16:03:25+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "橋の足元から町の頭上に飛び出す靴へ。天秤と指で小分けにしたチーズが、三つの丸に化ける。トビーの緑の縄編みと巻き毛、白い紙袋の切り欠きを見比べた。終わりの笑いは母親に出すはがきの裏で受ける。",
+          "references": [
+            "np-01-manga-v1",
+            "np-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "室内の黒い肩の右縁と軒の影で坂を囲み、手の届きそうな距離に靴を下げる。"
+            },
+            {
+              "panel": 2,
+              "notes": "真鍮の皿と切り口の間に二人の視線を集め、奥にパサンを残す。"
+            },
+            {
+              "panel": 3,
+              "notes": "黒い窓枠と椅子の背を重ねず、差し出した腕と反対側にレンの顔が入る。"
+            },
+            {
+              "panel": 4,
+              "notes": "手前の札の表を見せ、視線の先に指を返す。トビーのひげと濃緑の編地を固定。"
+            },
+            {
+              "panel": 5,
+              "notes": "腕の間の空間でパンの大きさを伝え、卓上の小さいチーズとの落差を作る。"
+            },
+            {
+              "panel": 6,
+              "notes": "鉛筆から卓を斜めに渡って青い一枚へ。少年の黒い前髪を頬の明るさで抜いた。"
+            },
+            {
+              "panel": 7,
+              "notes": "上の三角から紙の重なりを透かし、印刷所の名を描かない。奥にトビーがぼける。"
+            },
+            {
+              "panel": 8,
+              "notes": "再作画で三角の封の線を消した。黒い胸を背景に袋の口が欠け、二人の笑いが左右から向き合う。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "np-05": {
+      "scriptSha256": "5a57ed7e6b3a4be232841882a452a28035aa341170d8de0ee5b904446ddf0b15",
+      "manga": {
+        "version": "np-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T16:03:26+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "背を丸めたレンの重さを、椅子へ、鉛筆の先へ、ついにはほつれた糸へ移す。戸口に立つトビーの往復と帽子の濡れ方、節と角の違い、食堂での手元を通読。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-05-manga-v1/panel-01.webp",
+            "sha256": "81b14e152f4dd2a3292459f71d9f48211f7b4e328867db8ccaa6f7c02c78668e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-05-manga-v1/panel-02.webp",
+            "sha256": "3ce94133f7154a482a3da665ae3eed70468d1cc4c33e03b1b27488df65a347ba",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-05-manga-v1/panel-03.webp",
+            "sha256": "3a127955f5a823232d75159059349d4f9fa6782e75c4c217a085a27f52ac3e66",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-05-manga-v1/panel-04.webp",
+            "sha256": "9488df9f587c4ee47e96934fc7ebe689b0f348ca512021eddbf857f764393f4a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-05-manga-v1/panel-05.webp",
+            "sha256": "e3775a1d35e9eb2662d007aff6bb57595fdd35e1f7c953088e8ce2ea1ee484ee",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-05-manga-v1/panel-06.webp",
+            "sha256": "ce4a958da053c2be82fb32e185d759959b7f9f5b80babe593cdd408a427ba1e1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-05-manga-v1/panel-07.webp",
+            "sha256": "02811dc81b93671749aecf9e29e2b408038b177977cdbfc1e505508699f0a1a9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-05-manga-v1/panel-08.webp",
+            "sha256": "030e8908a8c54fa7fde60b0e1e0d3d3cb3e88567ecdeda57e6faf98a7db3641f",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ベッドの端でうつむくレン。戸口からパサンが様子をうかがう"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "靴を履きかけたレンが、帽子をかぶって外へ誘うトビーを振り向く"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "穴のあいた靴下を脇に置き、窓の木の節を鉛筆で強くなぞるレン"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "宿主が開いた古い宿帳に、木の節から二本の角が生えた怪物がいる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "荷物を広げたレンがケーブルを持ち上げると靴下の糸までついてくる"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "紙の切り欠きばかり並んだ手帳。頬杖をつくレンにテンジンが話しかける"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "白く曇る窓の下、硬貨を三枚並べて手帳に計算をするレン"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "ずぶぬれのトビーから帽子を受け取り、レンが顔を上げて笑う"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T16:03:26+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "背を丸めたレンの重さを、椅子へ、鉛筆の先へ、ついにはほつれた糸へ移す。戸口に立つトビーの往復と帽子の濡れ方、節と角の違い、食堂での手元を通読。",
+          "references": [
+            "np-01-manga-v1",
+            "np-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "腰を深く落とし、両膝の間に視線を下げた。左の赤を小さく残す。"
+            },
+            {
+              "panel": 2,
+              "notes": "毛糸の袖から伸びる手の先を空け、ベッドの暗さと戸外の白をぶつける。"
+            },
+            {
+              "panel": 3,
+              "notes": "右の柱の渦から手前の写生へ目を戻す。テンジンの覗く方向と芯の向きが合う。"
+            },
+            {
+              "panel": 4,
+              "notes": "窓の怪物を除去し帳面を縮小。角があるのは紙の中だけで、宿主の指の下に収まる。"
+            },
+            {
+              "panel": 5,
+              "notes": "床に置いた靴下と左の荷を糸で結ぶ。黒い袖から指先までと、驚く少年の姿勢を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "少年の開いた掌とレンの握った手を対置。室内から山頂が見えてしまう背景は再作画。"
+            },
+            {
+              "panel": 7,
+              "notes": "窓の山と無関係な写真の束を再作画で除き、パサンと視線を合わせた瞬間を選ぶ。"
+            },
+            {
+              "panel": 8,
+              "notes": "二枚目と同じ戸口で雨脚を背負わせる。帽子の受け渡しで外と中の位置関係を守る。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "np-06": {
+      "scriptSha256": "ad707fd1da3868f669c240208ae78afbc4eb3014921bd3ab8544c954b3e0bc7f",
+      "manga": {
+        "version": "np-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T16:03:26+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "寺の屋根と山の間を、携帯、鳥のくちばし、はがき、白紙の順で見る。友人の青い袖とパサンの赤、レンの黒と少年の黄土色を前後のコマで照合。山は現地の眺望に着想を得た創作。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/np-06-manga-v1/panel-01.webp",
+            "sha256": "b11be0046471ddc097867a23f98bc67ba53c9843081e6a62aceebfd1a61ff9c0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/np-06-manga-v1/panel-02.webp",
+            "sha256": "72505b3ebc4df6911b38580bff7e5419ab51809ef200e515614a1ad64651d5a1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/np-06-manga-v1/panel-03.webp",
+            "sha256": "2c819877b19552325502077d13dfdfd0d1d3279a3b139aa4bee134c554faee05",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/np-06-manga-v1/panel-04.webp",
+            "sha256": "00618a03bb7982103492251fc14cf4867311275dc7a77c19b07597f01974bd86",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/np-06-manga-v1/panel-05.webp",
+            "sha256": "03bfc689e3c02dc7fa42e6e27d5e0ce337ea3495710cf019099085db3c608b1f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/np-06-manga-v1/panel-06.webp",
+            "sha256": "1acb44f0c2ca52cdc5f8e04e371ae9332a6b1955bef6bf8026be7626b5de7c30",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/np-06-manga-v1/panel-07.webp",
+            "sha256": "84d42a817c62888ea38108c9c3f9066d788d2fbce1c14326070a5161797fc9f0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/np-06-manga-v1/panel-08.webp",
+            "sha256": "b07b21923d23e80a1ce003b49dc5730d04ea8340f8cffe8a911b21e724305a6a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/np-06-manga-v1/panel-09.webp",
+            "sha256": "c72b31ad7c8dbddeb83e5748d883455ac57c944c402ad1d8d950e3eaf75d3dc4",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "木陰を抜けた三人の前に、テンボチェの僧院と雲間の雪山が広がる"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "赤いパサンと青い上着の友人が抱き合い、レンが携帯を構える"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "青い袖を示す友人の隣でパサンが笑い、レンが携帯を置く"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "石の上の絵帳をレンが押さえ、テンジンが紙の下から描き始める"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "屋根と雪の間に青空を残し、レンが手帳に鳥の輪郭を引く"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンが見せた鳥の絵に、パサンの友人が青い袖を折り返して鳥の刺繍で応える"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "僧院と雪山が写る絵はがきを持ち上げ、実際の屋根との隙間を比べる"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "山と鳥の絵を並べた卓を越えて、テンジンがレンへ白い消しゴムを差し出す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "山の絵と角を折った白いページを開くテンジン。レンは隣で書き込んでいる"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "np-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T16:03:26+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "寺の屋根と山の間を、携帯、鳥のくちばし、はがき、白紙の順で見る。友人の青い袖とパサンの赤、レンの黒と少年の黄土色を前後のコマで照合。山は現地の眺望に着想を得た創作。",
+          "references": [
+            "np-01-manga-v1",
+            "np-03-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "左端の樹木に近景の黒をまとめ、屋根の赤から稜線の白まで高さを取る。"
+            },
+            {
+              "panel": 2,
+              "notes": "まだシャッターを切らず声をかける手前。二色の腕の重なりと画面の暗さを確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "中庭で卓を挟み、右端の袖から左の手元までひと息に下げる。前のコマと上着が同じ。"
+            },
+            {
+              "panel": 4,
+              "notes": "左右の手の受け持ちを分け、二人の前傾姿勢から紙に風が当たる場所を見せる。"
+            },
+            {
+              "panel": 5,
+              "notes": "左上の軒と斜面の間に雲を入れず、鉛筆の先の鋭角と呼応させた。"
+            },
+            {
+              "panel": 6,
+              "notes": "借りた上着の青を三枚目から引き継ぎ、紙と袖の白を画面下の同じ高さに置いた。"
+            },
+            {
+              "panel": 7,
+              "notes": "近景の紙の縁と金色の屋根をずらし、山と屋根の距離が視点で変わることを見せる。"
+            },
+            {
+              "panel": 8,
+              "notes": "右手から左へ短い距離を渡す白を、卓の黒い隙間に置く。長い線は鳥の下に残る。"
+            },
+            {
+              "panel": 9,
+              "notes": "角折りを再修正し、上辺いっぱいにルクラから残る折り目。空白を塗りつぶさず、少年の視線をレンへ渡す。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

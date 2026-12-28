@@ -15,22 +15,24 @@ const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'np-01','np-02','np-03'
+ 'np-01','np-02','np-03','np-04','np-05','np-06'
 ]);
 const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');
-// Keep every R38 manga panel in the current edition or its archive, including during recheck.
-for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',3]]){
+// Keep the R42 manga lineup and every baseline panel, including during recheck.
+for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12],['np',3]]){
  for(let number=1;number<=count;number++){
   const id=episodeId(countryId,number);
   const release=releaseManifest.episodes[id];
-  const editions=[release?.manga,...(release?.previousManga||[])].filter(Boolean);
+  if(!release?.manga)throw Error('Missing current manga '+id);
+  const editions=[release.manga,...(release.previousManga||[])];
   let versions=[1];
   if(countryId==='sg'){
    const firstVersion=number===1?4:number<=3?3:1;
    versions=[firstVersion,firstVersion+1,firstVersion+2];
   }else if(id==='th-01')versions=[1,2];
   let panelCount=8;
-  if(countryId==='vn'||(countryId==='in'&&number<=5))panelCount=9;
+  if((countryId==='vn'&&number!==7)||countryId==='np'||(countryId==='in'&&number<=5))panelCount=9;
+  if(id==='vn-12')panelCount=10;
   if(['kh-06','kh-07'].includes(id))panelCount=7;
   for(const version of versions){
    const edition=id+'-manga-v'+version;
@@ -43,6 +45,19 @@ for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',3]
    }
   }
  }
+}
+const ART_DIRECTION='noir-r16';
+const ART_AXES=['linework','palette','anatomy','identity','composition','continuity'];
+const reviewedDescriptions=new Map();
+const reviewedNotes=new Map();
+const nonempty=value=>typeof value==='string'&&Boolean(value.trim());
+const reviewKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{Cf}]+/gu,'');
+function registerReviewText(items,value,kind,label){
+ const key=nonempty(value)?reviewKey(value):'';
+ if(!/[\p{L}\p{N}]/u.test(key))throw Error('Empty '+kind+' '+label);
+ const prior=items.get(key);
+ if(prior)throw Error('Repeated '+kind+' '+prior+' / '+label);
+ items.set(key,label);
 }
 function registerStoryArt(id,asset,panel,version){
  const file=asset?.path;
@@ -58,23 +73,50 @@ function registerPanels(id,art){
  if(!Array.isArray(art.assets)||!art.assets.length)throw Error('Missing panel assets '+id+' '+art.version);
  for(const [index,asset] of art.assets.entries()){
   if(asset?.panel!==index+1)throw Error('Invalid story panel number '+id+' '+art.version+' #'+(index+1));
+  if(!Number.isInteger(asset.width)||!Number.isInteger(asset.height)||asset.width<900||asset.height<600){
+   throw Error('Panel dimensions '+id+' '+asset.path);
+  }
   registerStoryArt(id,asset,asset.panel,art.version);
  }
 }
 for(const [id,release] of Object.entries(releaseManifest.episodes)){
- for(const art of release.previousManga||[])registerPanels(id,art);
- if(release.manga){
-  const {manga}=release;
-  registerPanels(id,manga);
-  if(dedicatedPanelEpisodes.has(id)){
-   if(!Array.isArray(manga.scenes)||manga.scenes.length!==manga.assets.length){
-    throw Error('Expected one reviewed panel per scene '+id+' '+manga.version);
-   }
-   for(const [index,scene] of manga.scenes.entries()){
-    if(!Array.isArray(scene)||scene.length!==1||scene[0]?.panel!==index+1){
-     throw Error('Expected one reviewed panel per scene '+id+' '+manga.version+' scene '+(index+1));
-    }
-   }
+ const versions=new Set();
+ for(const art of [release.manga,...(release.previousManga||[])].filter(Boolean)){
+  if(!nonempty(art.version)||versions.has(art.version)){
+   throw Error('Invalid or repeated manga version '+id+' '+art.version);
+  }
+  versions.add(art.version);
+  registerPanels(id,art);
+ }
+ const {manga}=release;
+ if(!manga)continue;
+ const {assets,scenes,artDirection:qa}=manga;
+ if(manga.verified!==true||manga.format!=='panels'||!nonempty(manga.review)){
+  throw Error('Missing reviewed panel mapping '+id);
+ }
+ if(!Array.isArray(scenes)||scenes.some(scene=>!Array.isArray(scene)||!scene.length)||
+    scenes.flat().length!==assets.length||
+    scenes.flat().some((panel,index)=>panel?.panel!==index+1||!nonempty(panel.alt))){
+  throw Error('Invalid reviewed panel mapping '+id+' '+manga.version);
+ }
+ if(dedicatedPanelEpisodes.has(id)&&scenes.some(scene=>scene.length!==1)){
+  throw Error('Expected one reviewed panel per scene '+id+' '+manga.version);
+ }
+ if(!qa||qa.revision!==ART_DIRECTION||qa.version!==manga.version||!['pass','recheck'].includes(qa.status)||
+    !nonempty(qa.checkedAt)||!nonempty(qa.notes)||!Array.isArray(qa.references)||!qa.references.length||
+    !Array.isArray(qa.panelsReviewed)||qa.panelsReviewed.length!==assets.length||
+    qa.panelsReviewed.some((panel,index)=>panel!==assets[index].panel)){
+  throw Error('Missing art direction review '+id);
+ }
+ if(qa.status==='pass'){
+  if(!qa.axes||ART_AXES.some(axis=>qa.axes[axis]!=='pass')||!Array.isArray(qa.panelNotes)||
+     qa.panelNotes.length!==assets.length||qa.panelNotes.some((entry,index)=>entry?.panel!==assets[index].panel)){
+   throw Error('Incomplete art direction pass '+id);
+  }
+  for(const {panel,alt} of scenes.flat()){
+   const label=id+' #'+panel;
+   registerReviewText(reviewedDescriptions,alt,'accessible panel description',label);
+   registerReviewText(reviewedNotes,qa.panelNotes[panel-1].notes,'panel review note',label);
   }
  }
 }
@@ -89,8 +131,6 @@ const readmePath=path.join(dir,'README.md');
 const readme=fs.readFileSync(readmePath,'utf8');
 const progressLine=/^- 構成稿のみの話は[^\r\n]+/gm;
 if(readme.match(progressLine)?.length!==1)throw Error('Expected one rewrite README progress line');
-const ART_DIRECTION='noir-r16';
-const ART_AXES=['linework','palette','anatomy','identity','composition','continuity'];
 const rows=new Map();
 const targets=episodes.filter(e=>e.number<=332).sort((a,b)=>a.number-b.number);
 const targetById=new Map(targets.map(e=>[e.id,e]));
@@ -197,8 +237,6 @@ if(process.argv[2]==='--check-manuscript'){
  })));
  process.exit(0);
 }
-const reviewedDescriptions=new Map();
-const reviewedNotes=new Map();
 const clean=targets.map(e=>{
  const row=rows.get(e.id);if(!row)throw Error('Missing '+e.id);
  if(row.source&&!sourceNotes[row.source])throw Error('Missing source '+row.source);
@@ -258,27 +296,8 @@ const clean=targets.map(e=>{
     if(!fs.existsSync(path.join(base,x.path))||createHash('sha256').update(fs.readFileSync(path.join(base,x.path))).digest('hex')!==x.sha256)throw Error('Missing or corrupt '+kind+' '+e.id);
    }
    if(kind==='manga'){
-    if(!a.review||a.format!=='panels')throw Error('Missing reviewed panel mapping '+e.id);
     art={format:'panels',scenes:panelMapping(a.scenes,a.assets,true)};
     const qa=a.artDirection;
-    if(!qa||qa.revision!==ART_DIRECTION||qa.version!==a.version||!['pass','recheck'].includes(qa.status)||!qa.checkedAt||!qa.notes?.trim()||!Array.isArray(qa.references)||!qa.references.length||
-      !Array.isArray(qa.panelsReviewed)||JSON.stringify(qa.panelsReviewed)!==JSON.stringify(a.assets.map(x=>x.panel)))throw Error('Missing art direction review '+e.id);
-    if(qa.status==='pass'&&(!qa.axes||ART_AXES.some(k=>qa.axes[k]!=='pass')||!Array.isArray(qa.panelNotes)||qa.panelNotes.length!==a.assets.length||qa.panelNotes.some((p,i)=>p.panel!==a.assets[i].panel||!p.notes?.trim())))throw Error('Incomplete art direction pass '+e.id);
-    if(qa.status==='pass'){
-     // Distinct descriptions and notes help identify each panel and its individual review.
-     for(const {panel,alt} of a.scenes.flat()){
-      const label=e.id+' #'+panel;
-      for(const [items,key,kind] of [
-       [reviewedDescriptions,comparisonKey(alt),'accessible panel description'],
-       [reviewedNotes,comparisonKey(qa.panelNotes[panel-1].notes),'panel review note']
-      ]){
-       if(!key)throw Error('Empty '+kind+' '+label);
-       const prior=items.get(key);
-       if(prior)throw Error('Repeated '+kind+' '+prior+' / '+label);
-       items.set(key,label);
-      }
-     }
-    }
     artReview={status:qa.status,revision:qa.revision};
     return qa.status==='pass';
 

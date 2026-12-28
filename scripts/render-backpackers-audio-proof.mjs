@@ -22,7 +22,7 @@ const voiceMap={
  'セリン':'slt','ケマル':'awb','引き札屋':'kal16','写真売り':'awb','テンジン':'kal16','パサン':'slt','おかみ':'slt','荷運びの人':'awb','案内人':'kal16','近所の人':'slt','受付':'awb','律':'kal16',
  'サヴィタ':'slt','係の人':'awb','ラヴィ':'kal16','演奏家':'slt','運転手':'awb','バオ':'kal16','ハー':'awb','クアン':'awb','トゥイ':'slt','ズエン':'slt','係の男':'awb','係員':'kal16','宿主':'awb','子ども':'slt','歌い手':'awb','男':'awb','旅行者':'kal16','青年':'kal16',
  'ナディア':'slt','アミーナ':'slt','ヴォラ':'slt','トヴォ':'awb','アンドレ':'awb','デーヴィ':'slt',
- '客':'awb','店主':'kal16','拍取り':'kal16','秒針師':'kal16','宛名師':'kal16',
+ '見学の子':'slt','見物客':'awb','客':'awb','店主':'kal16','拍取り':'kal16','秒針師':'kal16','宛名師':'kal16',
  'マルワーン':'awb','スイッチ':'slt','店員':'kal16','ミーラ':'slt','住人':'awb','参加者':'kal16','店の仲間':'rms','相方':'awb','宿の人':'awb','宿の客':'kal16','旅人':'awb','ナイナ':'slt','ユスフ':'awb','アワ':'slt','イドリサ':'awb','ビンタ':'slt','正面屋':'kal16',
  'ムワナイディ':'slt','ハミシ':'awb','ファリダ':'slt','鍵括り':'kal16','エリック':'awb',
  'ドーラ':'slt','タンディ':'slt','テンダイ':'awb','チャーリー':'kal16','半券屋':'kal16',
@@ -32,7 +32,7 @@ const voiceMap={
  'ピラール':'slt','ブルーノ':'awb','白抜き':'kal16','カミラ':'slt','トマス':'awb','斜度屋':'kal16','エヴァ':'slt','予報師':'kal16',
  'ネル':'slt','二針':'awb','リン':'slt','表紙屋':'awb','メイ':'kal16','ナヴォ':'awb','無地屋':'kal16','ミナ':'slt','アレックス':'awb','ヴェーラ':'slt','空席卿':'awb','ミハイル':'kal16','サルマ':'slt','白帆侯':'awb','マルタ':'slt','クレール':'slt','上映係':'slt','ハル':'awb','ベン':'awb','配達員':'kal16'};
 // Local timing proxy only. Keep canonical spellings in the manuscript and report.
-const report={schema:1,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
+const report={schema:1,cueVersion:2,verified:false,engine:'FFmpeg libflite, synthetic timing test only',warning:'Not reviewed for native pronunciation, character casting, emotional delivery, or production audio.',episodes:[]};
 for(const id of ids){
  const ep=data.episodes.find(x=>x.id===id);
  if(!ep||ep.status!=='script')throw Error('Unknown script '+id);
@@ -45,7 +45,10 @@ for(const id of ids){
  for(const [sceneIndex,scene] of ep.scenes.entries())for(const l of scene.lines){
   const lineId=id+'-l'+String(++n).padStart(2,'0'),speech=l.en.normalize('NFKC').replace(/[‘’]/g,"'").replace(/[“”]/g,'"');
   const txt=path.join(dir,lineId+'.txt'),audio=path.join(dir,lineId+'.wav');
-  const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka').replace(/\bJaipur\b/g,'Jai poor');
+  const spokenText=speech.replace(/\bOaxaca\b/g,'Wahaka').replace(/\bJaipur\b/g,'Jai poor')
+    .replace(/\bAma Dablam\b/g,'Ah mah Dah blam')
+    .replace(/\bPraça Cairu\b/g,'Prah sah Kye roo')
+    .replace(/^R, E, N\. /,'Are. Eee. En. ');
   fs.writeFileSync(txt,spokenText,{mode:0o600});
   // Voice assignments are only placeholders, NOT a claim of voice identity or accent.
   const castRole=recordingRole(id,sceneIndex,l.speaker);

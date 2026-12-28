@@ -73,7 +73,8 @@ def check_pcm(path, row, start):
     return end
 
 
-def check_episode(folder, proof, script, voices):
+def check_episode(folder, proof, script, voices, cue_version=1):
+    require(cue_version in (1, 2), "Unsupported pronunciation cues")
     episode_id = script["id"]
     manuscript = {field: script[field] for field in ("id", "title", "scenes")}
     encoded = json.dumps(manuscript, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
@@ -110,6 +111,11 @@ def check_episode(folder, proof, script, voices):
         expected = re.sub(r"\bOaxaca\b", "Wahaka", raw) if "spokenText" in row else raw
         if "spokenText" in row:
             expected = re.sub(r"\bJaipur\b", "Jai poor", expected)
+        if cue_version == 2:
+            require("spokenText" in row, f"{line_id}: missing voice cue")
+            expected = re.sub(r"\bAma Dablam\b", "Ah mah Dah blam", expected)
+            expected = re.sub(r"\bPraça Cairu\b", "Prah sah Kye roo", expected)
+            expected = re.sub(r"^R, E, N\. ", "Are. Eee. En. ", expected)
         require(
             row.get("spokenText", raw) == expected
             and (folder / f"{line_id}.txt").read_text(encoding="utf-8") == expected,
@@ -159,7 +165,7 @@ def check_folders(folders):
             require(episode_id in scripts, f"{folder}: unknown episode {episode_id!r}")
             require(episode_id not in seen, f"{folder}: duplicate episode {episode_id}")
             seen.add(episode_id)
-            results.append(check_episode(folder / episode_id, proof, scripts[episode_id], voices))
+            results.append(check_episode(folder / episode_id, proof, scripts[episode_id], voices, report.get("cueVersion", 1)))
     return {"verified": False, "sampleRate": SAMPLE_RATE, "episodes": results}
 
 

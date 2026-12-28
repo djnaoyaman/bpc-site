@@ -495,14 +495,21 @@
     "url": "https://whc.unesco.org/en/list/309/",
     "reported": "上町と下町、市街と湾、歴史地区の形成。",
     "adapted": "架空の中庭・稽古・出会いと会話は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "br06"
+    ]
   },
   "br02": {
     "title": "UNESCO, Capoeira circle",
     "url": "https://ich.unesco.org/en/RL/roda-of-capoeira-00892",
     "reported": "音楽と動きを伴うカポエイラの輪、共同体での伝承。",
     "adapted": "ルシアの指導や拍取りの興行、稽古の出来事は創作。",
-    "kind": "context"
+    "kind": "context",
+    "related": [
+      "br07",
+      "br08"
+    ]
   },
   "br03": {
     "title": "Traveling Thy, My First Week in Brazil（2013年2月）",
@@ -544,7 +551,8 @@
     "adapted": "町の人々、地図競技、架空の案内所・店・会話は創作。",
     "kind": "context",
     "related": [
-      "cl04"
+      "cl04",
+      "cl07"
     ]
   },
   "cl02": {
@@ -1300,7 +1308,9 @@
     "url": "https://www.incredibleindia.gov.in/en/rajasthan/jodhpur/ghanta-ghar",
     "reported": "ジョードプル旧市街の時計塔と周囲のサルダール市場の位置関係。",
     "adapted": "ユスフの店と営業時間、修理の経緯、演奏会は創作。",
-    "related": ["in06"]
+    "related": [
+      "in06"
+    ]
   },
   "vn06": {
     "kind": "context",
@@ -1609,5 +1619,33 @@
     "reported": "マダガスカル固有のグランディディエバオバブ。作中の木一本の同定には用いていない。",
     "adapted": "ヴォラの共同苗床は創作。保全団体の事業・栽培手法をそのまま再現したものではない。",
     "kind": "context"
+  },
+  "br08": {
+    "kind": "context",
+    "title": "Ministério da Cultura do Brasil / Roda de Capoeira",
+    "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/roda-de-capoeira-patrimonio-cultural-do-brasil-une-luta-danca-e-musica/",
+    "reported": "輪の中の二人、楽器、手拍子と歌。アフロ・ブラジルの文化継承。",
+    "adapted": "劇場での演目、練習方法、撮影の判断は創作。"
+  },
+  "br06": {
+    "kind": "context",
+    "title": "Salvador da Bahia / Uma pitada de história",
+    "url": "https://www.salvadordabahia.com/uma-pitada-de-historia/",
+    "reported": "ラセルダ・エレベーターが結ぶ上町と下町、広場と湾の位置関係。",
+    "adapted": "作中の中庭と店の位置、宿と移動時刻は架空。"
+  },
+  "br07": {
+    "kind": "context",
+    "title": "University of New Mexico / Brazil Slides 995",
+    "url": "https://digitalrepository.unm.edu/brazil_slides/995/",
+    "reported": "サルヴァドールの実演記録。ビリンバウの棒、弦とひょうたんの役割。",
+    "adapted": "中庭での出会い、椅子に座る順番、台詞は創作。"
+  },
+  "cl07": {
+    "kind": "context",
+    "title": "Ministerio de Educación de Chile / Marraqueta",
+    "url": "https://aprendoenlinea.mineduc.gob.cl/node/1408",
+    "reported": "第V州での呼び名パン・バティードと四つに分かれる形。",
+    "adapted": "店の入口、分け方と会話は創作。"
   }
 }

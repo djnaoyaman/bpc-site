@@ -41,6 +41,7 @@ assert len(episodes_by_id) == len(episodes) == 332
 chapter_minimums = {
     "mx": (8, 14), "pe": (8, 14), "bo": (8, 16), "sg": (5, 8),
     "we": (8, 16), "ee": (8, 16), "us": (8, 16), "sn": (8, 16), "ke": (8, 16), "zf": (8, 16), "za": (8, 16),
+    "mg": (8, 16), "br": (8, 16), "ar": (8, 16), "cl": (8, 16),
 }
 
 latest_studies = [studies[episode["id"]] for episode in episodes if episode["id"] in studies]
@@ -98,9 +99,9 @@ def check_dialogue_and_navigation(page, episode_id):
         })),
     }))""")
     assert actual == current["scenes"], f"Scene or bilingual dialogue mismatch: {episode_id}"
-    if current["countryId"] in r42_countries:
+    if current["countryId"] in r42_countries | {"mg", "br", "ar", "cl"}:
         narration_length = sum(len(scene["text"].encode("utf-16-le")) // 2 for scene in actual)
-        assert narration_length >= 740, f"R42 narration length: {episode_id}"
+        assert narration_length >= 740, f"Expanded narration length: {episode_id}"
     expect(page.locator(".translation").first).to_be_visible()
 
     index = current["number"] - 1
@@ -161,7 +162,7 @@ def check_manga(page, episode_id):
         (scene) => scene.querySelectorAll('.art-panel img').length
     )""")
     assert scenes == [len(scene) for scene in manga["scenes"]], episode_id
-    if episode_id in {"np-01", "np-02", "np-03"}:
+    if episode_id in {"np-01", "np-02", "np-03", "np-04", "np-05", "np-06"}:
         assert scenes == [1] * len(episodes_by_id[episode_id]["scenes"]), episode_id
     alts = [panel["alt"] for scene in manga["scenes"] for panel in scene]
     expected = [asset_details(asset) + [alt] for asset, alt in zip(manga["assets"], alts, strict=True)]
@@ -452,7 +453,7 @@ with sync_playwright() as playwright:
             open_episode(page, episode_id)
             region = episodes_by_id[episode_id]["countryId"]
             min_scenes, min_dialogue = chapter_minimums.get(region, (7, 12)) if episode_id in expanded_set else (1, 1)
-            if region in {"ar", "cl", "nz"} or episode_id in {"sg-07", "sg-08", "in-04", "in-05"}:
+            if region in {"nz"} or episode_id in {"sg-07", "sg-08", "in-04", "in-05"}:
                 min_scenes, min_dialogue = 8, 15
             assert page.locator(".scene").count() >= min_scenes, episode_id
             assert page.locator(".dialogue").count() >= min_dialogue, episode_id

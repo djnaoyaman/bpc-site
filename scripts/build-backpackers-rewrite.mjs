@@ -12,7 +12,34 @@ if(proofManifest.schema!==1||!proofManifest.episodes||Array.isArray(proofManifes
 if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseManifest.episodes))throw Error('Invalid release manifest');
 const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
-const dedicatedPanelEpisodes=new Set(['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05']);
+const dedicatedPanelEpisodes=new Set(['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05','vn-06']);
+const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');
+// Keep every R38 manga panel in the current edition or its archive, including during recheck.
+for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',3]]){
+ for(let number=1;number<=count;number++){
+  const id=episodeId(countryId,number);
+  const release=releaseManifest.episodes[id];
+  const editions=[release?.manga,...(release?.previousManga||[])].filter(Boolean);
+  let versions=[1];
+  if(countryId==='sg'){
+   const firstVersion=number===1?4:number<=3?3:1;
+   versions=[firstVersion,firstVersion+1,firstVersion+2];
+  }else if(id==='th-01')versions=[1,2];
+  let panelCount=8;
+  if(countryId==='vn'||(countryId==='in'&&number<=5))panelCount=9;
+  if(['kh-06','kh-07'].includes(id))panelCount=7;
+  for(const version of versions){
+   const edition=id+'-manga-v'+version;
+   const records=editions.filter(art=>art.version===edition);
+   if(records.length!==1)throw Error('Expected one retained manga edition '+id+' '+edition);
+   const assets=records[0].assets;
+   for(let panel=1;panel<=panelCount;panel++){
+    const filename='rewrite/versions/'+edition+'/panel-'+String(panel).padStart(2,'0')+'.webp';
+    if(assets?.[panel-1]?.path!==filename)throw Error('Missing retained manga panel '+id+' '+filename);
+   }
+  }
+ }
+}
 function registerStoryArt(id,asset,panel,version){
  const file=asset?.path;
  if(typeof file!=='string'||!assetPath.test(file)||!file.startsWith('rewrite/versions/'+id+'-')||
@@ -24,9 +51,9 @@ function registerStoryArt(id,asset,panel,version){
  artByHash.set(asset.sha256,{id,panel,file});
 }
 function registerPanels(id,art){
- if(!Array.isArray(art.assets)||!art.assets.length)throw Error('Missing panel assets '+id);
+ if(!Array.isArray(art.assets)||!art.assets.length)throw Error('Missing panel assets '+id+' '+art.version);
  for(const [index,asset] of art.assets.entries()){
-  if(asset?.panel!==index+1)throw Error('Invalid story panel number '+id);
+  if(asset?.panel!==index+1)throw Error('Invalid story panel number '+id+' '+art.version+' #'+(index+1));
   registerStoryArt(id,asset,asset.panel,art.version);
  }
 }
@@ -35,9 +62,15 @@ for(const [id,release] of Object.entries(releaseManifest.episodes)){
  if(release.manga){
   const {manga}=release;
   registerPanels(id,manga);
-  if(dedicatedPanelEpisodes.has(id)&&(!Array.isArray(manga.scenes)||manga.scenes.length!==manga.assets.length||
-     manga.scenes.some((scene,i)=>!Array.isArray(scene)||scene.length!==1||scene[0]?.panel!==i+1))){
-   throw Error('Expected one reviewed panel per scene '+id);
+  if(dedicatedPanelEpisodes.has(id)){
+   if(!Array.isArray(manga.scenes)||manga.scenes.length!==manga.assets.length){
+    throw Error('Expected one reviewed panel per scene '+id+' '+manga.version);
+   }
+   for(const [index,scene] of manga.scenes.entries()){
+    if(!Array.isArray(scene)||scene.length!==1||scene[0]?.panel!==index+1){
+     throw Error('Expected one reviewed panel per scene '+id+' '+manga.version+' scene '+(index+1));
+    }
+   }
   }
  }
 }
@@ -66,15 +99,15 @@ for(const f of fs.readdirSync(dir).filter(x=>x.endsWith('.txt')).sort()){
   if(!l.trim())continue;
   if(l.startsWith('@')){
    const [id,title,source]=l.slice(1).split('|');
-   if(l.split('|').length>3||!id||!title||id.trim()!==id||title.trim()!==title)throw Error(f+': malformed heading '+l);
-   if(!chapters.includes(targetById.get(id)?.countryId))throw Error(f+': episode belongs to another chapter '+id);
+   if(l.split('|').length>3||!id||!title||id.trim()!==id||title.trim()!==title)throw Error(f+':'+(index+1)+' malformed heading '+l);
+   if(!chapters.includes(targetById.get(id)?.countryId))throw Error(f+':'+(index+1)+' episode belongs to another chapter '+id);
    row={id,title,status:'script',source:source||null,scenes:[]};add(row);scene=null;
   }else if(l.startsWith('>')){
    const fields=l.slice(1).split('|');
    if(fields.length!==3||!scene||fields.some(x=>!x.trim()||x.trim()!==x)||!/[A-Za-z]/.test(fields[1])||/[ぁ-んァ-ヶ一-龯]/.test(fields[1])||!/[ぁ-んァ-ヶ一-龯]/.test(fields[2]))throw Error(f+':'+(index+1)+' malformed dialogue '+(row?.id||''));
    scene.lines.push({speaker:fields[0],en:fields[1],ja:fields[2]});
   }else{
-   if(!row)throw Error('No episode '+f);
+   if(!row)throw Error(f+':'+(index+1)+' scene before episode heading');
    scene={text:l.trim(),lines:[]};row.scenes.push(scene);
   }
  }
@@ -85,9 +118,11 @@ for(const l of fs.readFileSync(path.join(dir,'plot.tsv'),'utf8').trim().split(/\
  if(rest.length||![id,title,opening,middle,ending].every(Boolean))throw Error('Bad plot '+l);
  add({id,title,status:'outline',source:null,scenes:[opening,middle,ending].map(text=>({text,lines:[]}))});
 }
-if(targets.length!==332||rows.size!==332)throw Error('Target count mismatch');
+if(targets.length!==332)throw Error('Canonical target count '+targets.length);
+for(const id of rows.keys())if(!targetById.has(id))throw Error('Unexpected episode '+id);
 const comparisonKey=text=>text.normalize('NFKC').toLowerCase().replace(/[\s\p{P}]+/gu,'');
 function readThroughRevision({id,countryId}){
+ if(['mx','pe'].includes(countryId))return 'R39';
  if(['ma','eg'].includes(countryId))return 'R38';
  if(['np','tr'].includes(countryId))return 'R37';
  if(countryId==='vn'||['sg-11','sg-12','in-08','in-09','in-10','in-11','in-12','in-13','in-14'].includes(id))return 'R36';
@@ -105,11 +140,12 @@ for(const e of targets){
    throw Error('R35 coverage '+e.id+' ('+row.scenes.length+' scenes, '+pairs+' pairs, '+narration+' narration characters)');
   }
  }
- for(const {text} of row.scenes){
-  if(text.length<10)throw Error('Short scene '+e.id);
+ for(const [sceneIndex,{text}] of row.scenes.entries()){
+  const location=e.id+' scene '+(sceneIndex+1);
+  if(text.length<10)throw Error('Short scene '+location);
   const key=comparisonKey(text);
-  if(sceneOwners.has(key))throw Error('Duplicate scene narration '+sceneOwners.get(key)+' / '+e.id);
-  sceneOwners.set(key,e.id);
+  if(sceneOwners.has(key))throw Error('Duplicate scene narration '+sceneOwners.get(key)+' / '+location);
+  sceneOwners.set(key,location);
  }
  for(const [sceneIndex,scene] of row.scenes.entries())for(const [lineIndex,line] of scene.lines.entries()){
   const location=e.id+' scene '+(sceneIndex+1)+' line '+(lineIndex+1);

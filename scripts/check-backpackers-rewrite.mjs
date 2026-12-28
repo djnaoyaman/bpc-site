@@ -101,8 +101,10 @@ const releaseRecord=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/rel
 const manuscript=JSON.parse(execFileSync(process.execPath,[
  fileURLToPath(new URL('./build-backpackers-rewrite.mjs',import.meta.url)),'--check-manuscript'
 ],{encoding:'utf8'}));
-assert.deepEqual(manuscript,data.episodes.map(({id,status,source,scriptSha256})=>({id,status,source,scriptSha256})),
- 'Generated reader scripts match the editorial manuscripts');
+assert.equal(manuscript.length,data.episodes.length,'Generated reader script count');
+for(const [index,{id,status,source,scriptSha256}] of data.episodes.entries()){
+ assert.deepEqual(manuscript[index],{id,status,source,scriptSha256},'Generated reader script differs from manuscript '+id);
+}
 for(const [id,proof] of Object.entries(proofRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.ok(ep&&proof.verified===false,id);
@@ -124,6 +126,7 @@ for(const ep of data.episodes){
 for(const [id,release] of Object.entries(releaseRecord.episodes)){
  const ep=data.episodes.find(e=>e.id===id);
  assert.equal(ep.scriptSha256,release.scriptSha256,id);
+ for(const old of release.previousManga||[])old.assets.forEach(hashFile);
  if(release.manga){
   assert.ok(ep.art&&release.manga.verified===true,id);
   const qa=release.manga.artDirection;
@@ -137,7 +140,6 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(qa.panelNotes.map(a=>a.panel),qa.panelsReviewed,id);
    assert.ok(qa.panelNotes.every(a=>a.notes?.trim()),'Individual review notes '+id);
   }
-  for(const old of release.previousManga||[])old.assets.forEach(hashFile);
   release.manga.assets.forEach(hashFile);
   assert.equal(ep.art.scenes.length,ep.scenes.length,id);
   assert.deepEqual(ep.art.scenes,release.manga.scenes.map(scene=>scene.map(panel=>{
@@ -483,7 +485,11 @@ for(const [id,narration,speaker,en,ja] of [
 }
 
 // Keep the revised chapters bound to the continuity ledger.
-for(const [countryId,revision] of [['np','R37'],['tr','R37'],['ma','R38'],['eg','R38']]){
+const ledgerEpisodeIds=new Set(continuity.split(/\r?\n/).flatMap(line=>{
+ const [,id,note]=line.split('|');
+ return id&&note?.trim()?[id]:[];
+}));
+for(const [countryId,revision] of [['np','R37'],['tr','R37'],['ma','R38'],['eg','R38'],['mx','R39'],['pe','R39']]){
  const chapter=scripts.filter(e=>e.countryId===countryId);
  const expected=original.filter(e=>e.countryId===countryId).map(e=>e.id);
  assert.equal(expected.length,12,revision+' canonical chapter coverage '+countryId);
@@ -492,15 +498,17 @@ for(const [countryId,revision] of [['np','R37'],['tr','R37'],['ma','R38'],['eg',
   const pairs=e.scenes.reduce((n,s)=>n+s.lines.length,0);
   const narration=e.scenes.reduce((n,s)=>n+s.text.length,0);
   assert.ok(e.scenes.length>=8&&pairs>=16&&narration>=740,revision+' read-through regression '+e.id);
-  assert.ok(continuity.includes('|'+e.id+'|'),'Missing '+revision+' continuity note '+e.id);
+  assert.ok(ledgerEpisodeIds.has(e.id),'Missing '+revision+' continuity note '+e.id);
  }
 }
-for(const id of ['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05']){
+for(const id of ['in-12','in-13','in-14','vn-01','vn-02','vn-03','vn-04','vn-05','vn-06']){
  const manga=releaseRecord.episodes[id]?.manga;
  if(!manga)continue;
  const ep=scripts.find(e=>e.id===id);
- const expected=ep.scenes.map((_,i)=>[i+1]);
- assert.deepEqual(manga.scenes.map(scene=>scene.map(p=>p.panel)),expected,'Reviewed panel order '+id);
+ assert.equal(manga.scenes.length,ep.scenes.length,'Reviewed scene count '+id);
+ for(const [index,scene] of manga.scenes.entries()){
+  assert.deepEqual(scene.map(p=>p.panel),[index+1],'Reviewed panel order '+id+' scene '+(index+1));
+ }
  assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'Distinct reviewed panels '+id);
 }
 console.log(JSON.stringify({script:scripts.length,outline:332-scripts.length,scenes,lines,ids:332,originalEpisodes:443,originalDialogue:3188,originalPhrases:2062}));

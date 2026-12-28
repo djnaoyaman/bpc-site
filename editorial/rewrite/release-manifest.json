@@ -13629,6 +13629,609 @@
         }
       },
       "published": false
+    },
+    "vn-04": {
+      "scriptSha256": "d1007358d413405faf93d9515ba73f0ab133243fc0d6208b2fb03a13eb31411b",
+      "manga": {
+        "version": "vn-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T12:02:21+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "駅前から夜の客車へ。柱の影と窓の斜光で時間をつなぎ、紙の右端、紙を扱う手、持ち替えた箱の重さを視線の順に追う。クアンの斜め鞄とズエンの低い髷を区別。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-01.webp",
+            "sha256": "3199c147d4c1fee1266aa1d2915a862df0c301ef3b3edb13903f759df3a8e2ac",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-02.webp",
+            "sha256": "7929913532eca105f7e31c86fa11e0bd2a816c27bd611cdfa223dc9e3ca8f88a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-03.webp",
+            "sha256": "911cd98f7b99fab2436480cc501722a7e43d665fc55260bac23027287e8614d0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-04.webp",
+            "sha256": "ade72bf37410c32e5a47a66e451a58d8a742ab3b312c28de1c43e6c6c5ec4684",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-05.webp",
+            "sha256": "a30c6f2fce2a067cbc62eee035d09e5cf5281ef2c3a5447d924dab26e453112d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-06.webp",
+            "sha256": "8389c845efa55eb0f881a5a748c59840baf0f13a1e28295ef2d03a2f36c7222d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-07.webp",
+            "sha256": "7b7c3e158ccdbac10b0d2cd3faf2828a1e155faff1d4f2d47eb217b8b274563c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-08.webp",
+            "sha256": "5bf56f5f3d753a42b5b1845238973d0b8f2b796a2d1d4fc62861c4a09ccc5722",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-04-manga-v1/panel-09.webp",
+            "sha256": "2ea2a0896b0b2c9041ff6227e19138c6b00f148c38bafca38a0c78daa3c8910c",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "駅前で箱を下ろし、手のひらを見るレンにクアンが近づく。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "指先の間にある切符入れの右端に、三角の切り欠きがある。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "手帳から目を上げたレンに、クアンがもう一枚差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "隣の席を空けるズエン。ベンチには先に大きな箱が座っている。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンがバインミーを手にする横でズエンが水の蓋を開ける。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "四角いままの紙と切り欠きのある紙を並べてレンが撮影する。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "待合室の向こうから電話をかける仕草をするクアン。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "乗車口で箱を抱え直したレンに、小さな荷物を持つズエンが声をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "荷物を棚に上げて振り返るレンの後ろで、ズエンが重い箱を運ぶ真似をする。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T12:02:21+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "駅前から夜の客車へ。柱の影と窓の斜光で時間をつなぎ、紙の右端、紙を扱う手、持ち替えた箱の重さを視線の順に追う。クアンの斜め鞄とズエンの低い髷を区別。",
+          "references": [
+            "vn-03-manga-v1",
+            "vn-01-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "駅舎の消失点から掌と足元の荷へ。クアンの斜め掛けは明るい布。"
+            },
+            {
+              "panel": 2,
+              "notes": "初稿の指が隠した切り欠きを黒地から抜く。向きは右辺で維持。"
+            },
+            {
+              "panel": 3,
+              "notes": "紙を二人の目線の下に置き、静かな対立を立つ側と座る側で分けた。"
+            },
+            {
+              "panel": 4,
+              "notes": "ベンチの高さに合わせたカメラ。肩の荷は背に、箱は座面にある。"
+            },
+            {
+              "panel": 5,
+              "notes": "二本の水を間に置いた。小さな手助けに視線を向けている。"
+            },
+            {
+              "panel": 6,
+              "notes": "右の紙の右端にだけ欠け。画面と座面で並びの順をそろえた。"
+            },
+            {
+              "panel": 7,
+              "notes": "長い空間の奥の立ち姿を前景の携帯と組み合わせた。"
+            },
+            {
+              "panel": 8,
+              "notes": "夕空から車内灯へ。両腕をふさいだ荷に対してズエンの手元は軽い。"
+            },
+            {
+              "panel": 9,
+              "notes": "両腕の空間を前の箱と比較。棚の奥行きと膝の曲がりを確認。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-05": {
+      "scriptSha256": "43f8153200ab81acdee9b7bbd1119c946df9ec90e13e2ff7f874bd33944eb8ca",
+      "manga": {
+        "version": "vn-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T12:02:21+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "朝の車内で茶の湯気から海、暗い窓、掌の菓子まで距離を変える。低い髷と濃紺の襟を前話から維持し、最後に外光と荷物の重さを戻す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-01.webp",
+            "sha256": "557982ea9eaa1cce34674705e51e2f5de1de65973d87a84f304be60e562c9e5b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-02.webp",
+            "sha256": "5152fd506cbd695b72f80e814506989e2ad12f259cc28a12d991a501cfce2365",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-03.webp",
+            "sha256": "8d0cb177d2ebe5f79c8090f10f5d920d9c8f7e0c4193ddfc77caad14bf607a9c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-04.webp",
+            "sha256": "39f3f96b2b4ea9161a9ac5f64552a1df32b5370d6bd5ce2548e394ae4cbcac77",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-05.webp",
+            "sha256": "799cebc8ecc3ed6d46fc71bbbac9a6dedf9a8940275d5898dfe442a14cd95cc3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-06.webp",
+            "sha256": "a857d14d5a51efbb7753615e6c2ac5ba5ffa8caf28943258a959663e3faea74a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-07.webp",
+            "sha256": "a1a03d8a037b28cd1802674a8b2e2d9a56a78dae7c935599ef35c6e015360ff3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-08.webp",
+            "sha256": "30b67d378b9ec0cc91c4143424a7d1689f3640b25f1b31536580b1711150bcb2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-05-manga-v1/panel-09.webp",
+            "sha256": "750942b05b7b147a0d7ace401c1f80b3796c8c35cdd2f3fb00ef3e908d196e69",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜を越した列車でレンが二つのお茶を持つ。朝の田んぼが光る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "ズエンが指さす緑の斜面の下に、白い波が見えてきた。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "二人が向き合い、口元を見ながら挨拶の発音を試す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "トンネルの暗い窓に、肩を寄せた二人の顔が映る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "紙のカップが倒れ、二人が両側からお茶を拭き取る。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "祖母の話をするズエンの横でレンは窓の外を見ている。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "眠ったズエンを起こさずにレンがカップを片づける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "小さな袋の中の二つの菓子を前に、レンの指が止まる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ダナン駅のホーム。箱を両手で抱えたレンをズエンが振り返る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T12:02:21+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "朝の車内で茶の湯気から海、暗い窓、掌の菓子まで距離を変える。低い髷と濃紺の襟を前話から維持し、最後に外光と荷物の重さを戻す。",
+          "references": [
+            "vn-03-manga-v1",
+            "vn-01-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "車窓の水面とカップの縁を同じ朝の光で拾った。髪は崩したまま。"
+            },
+            {
+              "panel": 2,
+              "notes": "前景の二人の目線と伸ばした指が山腹の先の海へ集まる。"
+            },
+            {
+              "panel": 3,
+              "notes": "手と唇が重ならず、間のカップで座席の距離がわかる。"
+            },
+            {
+              "panel": 4,
+              "notes": "髪の外形と反射の明度を分け、窓の向こうに人がいるように見せない。"
+            },
+            {
+              "panel": 5,
+              "notes": "白い紙の動きと窓の青で、暗転後に時間が再び動く。"
+            },
+            {
+              "panel": 6,
+              "notes": "頬杖の手と背後の座席を分けた。二人の視線が初めて離れる。"
+            },
+            {
+              "panel": 7,
+              "notes": "座席に落ちる斜光が寝顔から離れ、静かに動く指先を照らす。"
+            },
+            {
+              "panel": 8,
+              "notes": "紐で包んだ二つが数えられ、差し出す側と取る側の袖も異なる。"
+            },
+            {
+              "panel": 9,
+              "notes": "箱の紐とザックを前話から継承。二人の間からホームの遠景へ抜く。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "vn-06": {
+      "scriptSha256": "f64e5aa2e50393fadbbf453590ed1ca029decc52a3da100da5dfaf7918c9c018",
+      "manga": {
+        "version": "vn-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T12:02:22+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "リンは錆色の袖と一本の編み髪。ズエンは藍色の襟と低い髷。傷に触れる指、赤い掌、黄色の糸、触れずに歩く手を別々の距離で追い、食卓の光を川面へ渡す。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-01.webp",
+            "sha256": "690b1f7f29629e4ecae31ab1db71f0a6f89b854f8ea5a2853c92de6f977f7f41",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-02.webp",
+            "sha256": "6e954adadce0ac186f43c010dc4e86f619420234beb2b7cbffcc7ea105ac02c9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-03.webp",
+            "sha256": "bc5b6b54e71097aaca0cc0d9840706cbce1ab56e1ddec55ad3d74f21d0dd8754",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-04.webp",
+            "sha256": "8b74f57877104292b476b297e49119f08e92056e4364dc1ed6a3502d57153c3a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-05.webp",
+            "sha256": "684f532ffdd0ec1191f1992c576c2d77bc672930fca773c956b404a7f85f20a3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-06.webp",
+            "sha256": "fb098cb7715d738aa2ebf739c901e98a67e93229a0ddd3cced5892a830079aa6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-07.webp",
+            "sha256": "9d7962c61d055a34a482658911d86fdef638141ec75cde8bbd43a25101f1ab90",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-08.webp",
+            "sha256": "c29f5cc18b6903ca2ca409153472817e2f54167401ccfd6bdd512ab04e528861",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/vn-06-manga-v1/panel-09.webp",
+            "sha256": "3a884076ac889a3fbbbf1643c4ec95e711bce9e3b53e0ca3d3c6deaa89728600",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ホイアンの市場のそばで、レンが携帯を構える間にリンが荷の藍布をほどく。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "箱のそばのリンが、空腹でお腹を押さえるレンに気づく。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "黒いミシンの塗装が剝げたところに小さな帆船の傷。リンが指でなぞる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "魚と青菜を囲み、箸を手にしたリンとレンをズエンが笑って見ている。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "荷紐の赤い跡が残るレンの掌をリンが指さす。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "子どもが見つめる中、リンが青灰色の雨合羽の袖口を手で縫う。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "レンがすすぎ、ズエンが拭いた皿を子どもが箱に積んでいく。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "黄色い糸を掲げる子ども。手前には紺の布で繕ったレンのザック。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "川沿いを並んで歩く帰り道。二人の手の間にわずかな隙間がある。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "vn-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T12:02:22+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "リンは錆色の袖と一本の編み髪。ズエンは藍色の襟と低い髷。傷に触れる指、赤い掌、黄色の糸、触れずに歩く手を別々の距離で追い、食卓の光を川面へ渡す。",
+          "references": [
+            "vn-03-manga-v1",
+            "vn-01-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "手帳の目印と荷解きの動きを照合。リンの袖をズエンと取り違えない。"
+            },
+            {
+              "panel": 2,
+              "notes": "リンの手を荷の側に戻し、初対面の二人の間に空間を残す。"
+            },
+            {
+              "panel": 3,
+              "notes": "金の装飾と子どもの線の色と太さを分け、機械の曲面に収めた。"
+            },
+            {
+              "panel": 4,
+              "notes": "皿と箸の先を重ねず、三人の目線が食卓を囲む。"
+            },
+            {
+              "panel": 5,
+              "notes": "駅前の赤い筋を掌の接写で受ける。逆側から錆色の袖が入る。"
+            },
+            {
+              "panel": 6,
+              "notes": "膝の折り目と細かい針仕事を描き、ミシンはまだ出さない。"
+            },
+            {
+              "panel": 7,
+              "notes": "奥の流しから手前の皿へ。荷紐が残り、臨時の棚だとわかる。"
+            },
+            {
+              "panel": 8,
+              "notes": "小さな黄色と補修布に明度差をつけ、子どもの目線をズエンへ返す。"
+            },
+            {
+              "panel": 9,
+              "notes": "箱が消えた手元に川面の明かりを通す。指が触れる手前で切った。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

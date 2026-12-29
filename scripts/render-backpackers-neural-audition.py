@@ -108,17 +108,29 @@ def main():
             signal, sr = k.create(line["en"], voice=voice, speed=1.0, lang=lang)
             signal = np.asarray(signal, dtype=np.float32)
             duration = len(signal) / sr
+            if sr != 24000 or signal.ndim != 1 or not np.all(np.isfinite(signal)) or not 0.25 <= duration <= 35:
+                raise ValueError("unusable signal shape/duration: "+line["lineId"])
+            raw_peak = float(np.max(np.abs(signal)))
+            # Apply one linear attenuation to the entire waveform if necessary.
+            # Never clip individual samples or amplify a weak/empty recording.
+            gain = min(1.0, 0.98 / raw_peak) if raw_peak > 0 else 1.0
+            if gain < 0.5:
+                raise ValueError("excessive raw amplitude: "+line["lineId"])
+            if gain < 1.0:
+                signal = signal * gain
+                print("attenuate", line["lineId"], raw_peak, gain, flush=True)
             peak = float(np.max(np.abs(signal)))
             rms = float(np.sqrt(np.mean(signal * signal)))
-            if sr != 24000 or signal.ndim != 1 or not np.all(np.isfinite(signal)) or not 0.25 <= duration <= 35 or not 0.015 <= rms or peak > 1:
-                raise ValueError("unusable signal: "+line["lineId"])
+            if not 0.015 <= rms or peak > 1:
+                raise ValueError("unusable signal amplitude: "+line["lineId"]+f" peak={peak} rms={rms}")
             pcm = np.rint(np.clip(signal, -1, 1) * 32767).astype(np.int16)
             out = root / (line["lineId"]+".wav")
             write_wav(out, pcm, sr)
             records.append({**line, "episode": batch["episode"], "scriptSha256":batch["scriptSha256"],
                             "candidateVoice":voice, "language":lang, "path":out.name,
                             "sha256":digest(out), "seconds":round(duration,6),
-                            "peak":round(peak,6), "rms":round(rms,6), "listening":"pending"})
+                            "peak":round(peak,6), "rms":round(rms,6),
+                            "rawPeak":round(raw_peak,6), "gain":round(gain,6), "listening":"pending"})
             clips.setdefault(batch["episode"],[]).append(pcm)
             print(line["lineId"], voice, round(duration,2), flush=True)
     for ep, audio in clips.items():

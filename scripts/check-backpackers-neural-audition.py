@@ -76,6 +76,12 @@ def check(folders):
             rms = math.sqrt(sum(x*x for x in samples) / len(samples)) / 32767
             require(0.015 - 0.0001 <= rms and peak <= 1 and abs(seconds-rec["seconds"]) <= 0.000001
                     and abs(peak-rec["peak"]) < 0.0001 and abs(rms-rec["rms"]) < 0.0001, f"signal/metric mismatch: {line}")
+            if "rawPeak" in rec or "gain" in rec:
+                raw_peak, gain = rec.get("rawPeak"), rec.get("gain")
+                require(isinstance(raw_peak, (int, float)) and isinstance(gain, (int, float))
+                        and math.isfinite(raw_peak) and math.isfinite(gain) and raw_peak > 0
+                        and 0.5 <= gain <= 1 and abs(gain-min(1, 0.98/raw_peak)) < 0.00001
+                        and abs(raw_peak*gain-peak) < 0.0001, f"attenuation mismatch: {line}")
             ep = rec["episode"]
             clips.setdefault(ep, []).append(raw)
             durations[ep] = durations.get(ep, 0) + len(samples)

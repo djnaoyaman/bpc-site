@@ -517,7 +517,7 @@
       "auditionCues": [
         {
           "episode": "cl-01",
-          "scriptSha256": "c4450ce74e46bce206333ceab2e39e18bbee4f29c2422dbf7fc0149bc67f068a",
+          "scriptSha256": "047a13e4d3f7f8239b28841409d0bfe21efc7b5098776b4a099aeea38c7e72f1",
           "lineId": "cl-01-l02",
           "sceneId": "cl-01-s01",
           "speaker": "カミラ",
@@ -528,7 +528,7 @@
         },
         {
           "episode": "cl-12",
-          "scriptSha256": "a6c25e2c49b45d7b9dd394451ac92c27c2a10a8f5771f0f6b38d663ef0409368",
+          "scriptSha256": "fce7557f8388a4f4b525a3330b84d3365b404ae374ea9b11f123a62cc7199849",
           "lineId": "cl-12-l25",
           "sceneId": "cl-12-s12",
           "speaker": "カミラ",
@@ -613,18 +613,18 @@
       "auditionCues": [
         {
           "episode": "ar-01",
-          "scriptSha256": "cf600d2c9fdcafcada397fc0e6cfd524799eab746662e668a0d18fadc64da824",
+          "scriptSha256": "000c456e6363b431606e407903a97d3cb8066fd8a0fbc1e87277261723ff519f",
           "lineId": "ar-01-l02",
           "sceneId": "ar-01-s01",
           "speaker": "ピラール",
           "sourceIdentity": "ピラール",
           "delivery": "direct",
-          "en": "A little. Come over here and you'll get a better look anyway.",
-          "ja": "ちょっとだけね。こっちに来た方がよく見えるわよ。"
+          "en": "A little. Come and see what you're doing to my red.",
+          "ja": "ちょっとね。こっち来て、私の赤がどうなってるか見てよ。"
         },
         {
           "episode": "ar-12",
-          "scriptSha256": "35eec6a6fcda17a5189c03acef84866d1b9215603ce49c5efd452f74f0cce4ec",
+          "scriptSha256": "1dcc6c310fee0cf0544c107bec81b0a1d98d8a3db37c31de05bb57d322dc1ce2",
           "lineId": "ar-12-l25",
           "sceneId": "ar-12-s11",
           "speaker": "ピラール",
@@ -750,7 +750,7 @@
       "auditionCues": [
         {
           "episode": "ar-01",
-          "scriptSha256": "cf600d2c9fdcafcada397fc0e6cfd524799eab746662e668a0d18fadc64da824",
+          "scriptSha256": "000c456e6363b431606e407903a97d3cb8066fd8a0fbc1e87277261723ff519f",
           "lineId": "ar-01-l06",
           "sceneId": "ar-01-s03",
           "speaker": "ブルーノ",
@@ -761,14 +761,14 @@
         },
         {
           "episode": "ar-12",
-          "scriptSha256": "35eec6a6fcda17a5189c03acef84866d1b9215603ce49c5efd452f74f0cce4ec",
+          "scriptSha256": "1dcc6c310fee0cf0544c107bec81b0a1d98d8a3db37c31de05bb57d322dc1ce2",
           "lineId": "ar-12-l07",
           "sceneId": "ar-12-s04",
           "speaker": "ブルーノ",
           "sourceIdentity": "ブルーノ",
           "delivery": "direct",
-          "en": "Will you take me somewhere ordinary, not just the tourist spots?",
-          "ja": "観光地だけじゃなく、普段の場所にも連れていってくれる？"
+          "en": "When I come to Tokyo, will you take me out for one of your usual lunches?",
+          "ja": "東京へ行ったら、君がいつも昼飯を食べる店に連れてってくれるかい？"
         }
       ],
       "voiceStatus": "unassigned",
@@ -2907,18 +2907,18 @@
       "auditionCues": [
         {
           "episode": "ar-03",
-          "scriptSha256": "eb9b153c653f934710b3ca5902dbb803085f230d691f688c83ea579b5d59cdba",
+          "scriptSha256": "6a121afee71fc7ef37ecd224b4b4405ab8e47ce7a6ab4344f0a76a30e2d03091",
           "lineId": "ar-03-l10",
           "sceneId": "ar-03-s05",
           "speaker": "白抜き",
           "sourceIdentity": "白抜き",
           "delivery": "direct",
-          "en": "Give me the name and I'll clear away the clutter.",
-          "ja": "お名前さえ頂ければ、ごちゃごちゃしたものは全部片づけます。"
+          "en": "All I need is the name of the business. I'll strip away the clutter.",
+          "ja": "屋号だけお聞かせください。余分なものは私が省きます。"
         },
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l32",
           "sceneId": "ar-11-s14",
           "speaker": "白抜き",
@@ -3155,25 +3155,25 @@
       "auditionCues": [
         {
           "episode": "cl-02",
-          "scriptSha256": "49310a86797d19ab6c76d1c1a0b312824ef6fb6a8239da9b070b6d8465592712",
+          "scriptSha256": "221e7cc585843dfe65197986c4e3f14bdfa04cc26b1ba8799420d4cf556f5f14",
           "lineId": "cl-02-l04",
           "sceneId": "cl-02-s02",
           "speaker": "相方",
           "sourceIdentity": "相方",
           "delivery": "direct",
-          "en": "They're painted on the risers. You can only see them from below.",
-          "ja": "段の立ち上がりに描いてあるでしょ。下からしか見えないのよ。"
+          "en": "The keys are on the front of each step. Try looking up from the bottom.",
+          "ja": "鍵盤は段の正面に描いてあるの。下から見上げてみて。"
         },
         {
           "episode": "cl-11",
-          "scriptSha256": "cc730cf5ef7085aec21bcce54076faba25fbefefd4b78cbeaae7b864d440a73b",
+          "scriptSha256": "5b766648ab3a9e381135ac9a196aa8a5b23c17a46c153958ef7e87e9a57e3a09",
           "lineId": "cl-11-l08",
           "sceneId": "cl-11-s03",
           "speaker": "相方",
           "sourceIdentity": "相方",
           "delivery": "direct",
-          "en": "I've got one of the two of you looking back at us.",
-          "ja": "二人がこっちを振り返ったところならあるよ。"
+          "en": "I got the moment you both turned round to look at us.",
+          "ja": "二人がいっぺんにこっちを振り向いたところ、撮れたよ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -4069,7 +4069,7 @@
       "auditionCues": [
         {
           "episode": "cl-02",
-          "scriptSha256": "49310a86797d19ab6c76d1c1a0b312824ef6fb6a8239da9b070b6d8465592712",
+          "scriptSha256": "221e7cc585843dfe65197986c4e3f14bdfa04cc26b1ba8799420d4cf556f5f14",
           "lineId": "cl-02-l01",
           "sceneId": "cl-02-s01",
           "speaker": "斜度屋",
@@ -4080,7 +4080,7 @@
         },
         {
           "episode": "cl-11",
-          "scriptSha256": "cc730cf5ef7085aec21bcce54076faba25fbefefd4b78cbeaae7b864d440a73b",
+          "scriptSha256": "5b766648ab3a9e381135ac9a196aa8a5b23c17a46c153958ef7e87e9a57e3a09",
           "lineId": "cl-11-l27",
           "sceneId": "cl-11-s11",
           "speaker": "斜度屋",
@@ -4258,25 +4258,25 @@
       "auditionCues": [
         {
           "episode": "cl-01",
-          "scriptSha256": "c4450ce74e46bce206333ceab2e39e18bbee4f29c2422dbf7fc0149bc67f068a",
+          "scriptSha256": "047a13e4d3f7f8239b28841409d0bfe21efc7b5098776b4a099aeea38c7e72f1",
           "lineId": "cl-01-l04",
           "sceneId": "cl-01-s02",
           "speaker": "トマス",
           "sourceIdentity": "バルパライソのトマス",
           "delivery": "direct",
-          "en": "We've timed it with groceries. Mind if we try it with a full backpack?",
-          "ja": "買い物帰りの時間は計ったんだ。大荷物を背負った人でも計らせてくれない？"
+          "en": "We've timed the walk with the shopping. Can we see how long it takes with that pack?",
+          "ja": "買い物袋を提げて歩く時間は計ったんだ。そのザックだと何分か、計ってもいい？"
         },
         {
           "episode": "cl-12",
-          "scriptSha256": "a6c25e2c49b45d7b9dd394451ac92c27c2a10a8f5771f0f6b38d663ef0409368",
+          "scriptSha256": "fce7557f8388a4f4b525a3330b84d3365b404ae374ea9b11f123a62cc7199849",
           "lineId": "cl-12-l22",
           "sceneId": "cl-12-s10",
           "speaker": "トマス",
           "sourceIdentity": "バルパライソのトマス",
           "delivery": "direct",
-          "en": "That's exactly the sort of tour I'd like.",
-          "ja": "まさにそういう案内をしてほしいよ。"
+          "en": "Can we sit where you usually sit?",
+          "ja": "いつも君が座るところに座れる？"
         }
       ],
       "voiceStatus": "unassigned",
@@ -5316,7 +5316,7 @@
       "auditionCues": [
         {
           "episode": "ar-08",
-          "scriptSha256": "b9472b05d32bec3c88dad720c50e4d9e921531be42f7d4636192d3836cff98ed",
+          "scriptSha256": "e4782daad126037f807f696fd2e64bf59b978e67046fa0e6972a5cd0fc2814d7",
           "lineId": "ar-08-l17",
           "sceneId": "ar-08-s08",
           "speaker": "男性",
@@ -5327,7 +5327,7 @@
         },
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l23",
           "sceneId": "ar-11-s11",
           "speaker": "男性",
@@ -6690,7 +6690,7 @@
       "auditionCues": [
         {
           "episode": "ar-04",
-          "scriptSha256": "cc172d852acc5c7a020d74bd9d61c2517ce160c8052668331d91aad22bcdd7bd",
+          "scriptSha256": "418e3c7453a891986754e887cdb3d9b1b2411587578e57fddc26d1a08d870375",
           "lineId": "ar-04-l18",
           "sceneId": "ar-04-s09",
           "speaker": "客",
@@ -6701,7 +6701,7 @@
         },
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l30",
           "sceneId": "ar-11-s13",
           "speaker": "客",
@@ -6800,7 +6800,7 @@
       "auditionCues": [
         {
           "episode": "cl-02",
-          "scriptSha256": "49310a86797d19ab6c76d1c1a0b312824ef6fb6a8239da9b070b6d8465592712",
+          "scriptSha256": "221e7cc585843dfe65197986c4e3f14bdfa04cc26b1ba8799420d4cf556f5f14",
           "lineId": "cl-02-l16",
           "sceneId": "cl-02-s07",
           "speaker": "住人",
@@ -6811,7 +6811,7 @@
         },
         {
           "episode": "cl-03",
-          "scriptSha256": "ef5df4e27840b7567332d98ab1fc6a720392df3db97f6f46d64cf00d3c61726f",
+          "scriptSha256": "e45ad08bcab0ff023b06980349601233c2bd2dc0d86b0c82ba688c5f013bfe4b",
           "lineId": "cl-03-l11",
           "sceneId": "cl-03-s05",
           "speaker": "住人",
@@ -7461,7 +7461,7 @@
       "auditionCues": [
         {
           "episode": "cl-03",
-          "scriptSha256": "ef5df4e27840b7567332d98ab1fc6a720392df3db97f6f46d64cf00d3c61726f",
+          "scriptSha256": "e45ad08bcab0ff023b06980349601233c2bd2dc0d86b0c82ba688c5f013bfe4b",
           "lineId": "cl-03-l16",
           "sceneId": "cl-03-s08",
           "speaker": "男性",
@@ -7472,14 +7472,14 @@
         },
         {
           "episode": "cl-03",
-          "scriptSha256": "ef5df4e27840b7567332d98ab1fc6a720392df3db97f6f46d64cf00d3c61726f",
+          "scriptSha256": "e45ad08bcab0ff023b06980349601233c2bd2dc0d86b0c82ba688c5f013bfe4b",
           "lineId": "cl-03-l22",
           "sceneId": "cl-03-s10",
           "speaker": "男性",
           "sourceIdentity": "荷物の連れを探す男性",
           "delivery": "direct",
-          "en": "You'd go right past it. Get off halfway up.",
-          "ja": "上まで行ったら通り過ぎるよ。途中で横にそれるんだ。"
+          "en": "Turn off halfway up. Go all the way to the top and you'll miss it.",
+          "ja": "途中で横に曲がって。上まで行くと通り過ぎるよ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -7865,7 +7865,7 @@
       "auditionCues": [
         {
           "episode": "ar-10",
-          "scriptSha256": "456234e8865711055c650fd4e45d9eefa67aa8fe57dae6c6220d9199fe47043c",
+          "scriptSha256": "f890709430c33088d3e64b535059d4e02e839a41e78b6b3c583483b603996a81",
           "lineId": "ar-10-l04",
           "sceneId": "ar-10-s02",
           "speaker": "通行人",
@@ -7876,7 +7876,7 @@
         },
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l06",
           "sceneId": "ar-11-s03",
           "speaker": "客",
@@ -8193,7 +8193,7 @@
       "auditionCues": [
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l11",
           "sceneId": "ar-11-s06",
           "speaker": "妹",
@@ -8204,7 +8204,7 @@
         },
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l29",
           "sceneId": "ar-11-s13",
           "speaker": "妹",
@@ -8413,7 +8413,7 @@
       "auditionCues": [
         {
           "episode": "cl-10",
-          "scriptSha256": "52f05fefa77d7bfb7749256d30565b21e0d66017d6031da0651783cdedde4f68",
+          "scriptSha256": "d0b90693f6cf81acbd29da3eab86a88f296d1b379a883bc264b9fc75c4685983",
           "lineId": "cl-10-l13",
           "sceneId": "cl-10-s06",
           "speaker": "客",
@@ -8424,7 +8424,7 @@
         },
         {
           "episode": "cl-10",
-          "scriptSha256": "52f05fefa77d7bfb7749256d30565b21e0d66017d6031da0651783cdedde4f68",
+          "scriptSha256": "d0b90693f6cf81acbd29da3eab86a88f296d1b379a883bc264b9fc75c4685983",
           "lineId": "cl-10-l20",
           "sceneId": "cl-10-s09",
           "speaker": "客",
@@ -8521,7 +8521,7 @@
       "auditionCues": [
         {
           "episode": "ar-08",
-          "scriptSha256": "b9472b05d32bec3c88dad720c50e4d9e921531be42f7d4636192d3836cff98ed",
+          "scriptSha256": "e4782daad126037f807f696fd2e64bf59b978e67046fa0e6972a5cd0fc2814d7",
           "lineId": "ar-08-l11",
           "sceneId": "ar-08-s05",
           "speaker": "女性",
@@ -8532,7 +8532,7 @@
         },
         {
           "episode": "ar-08",
-          "scriptSha256": "b9472b05d32bec3c88dad720c50e4d9e921531be42f7d4636192d3836cff98ed",
+          "scriptSha256": "e4782daad126037f807f696fd2e64bf59b978e67046fa0e6972a5cd0fc2814d7",
           "lineId": "ar-08-l14",
           "sceneId": "ar-08-s07",
           "speaker": "女性",
@@ -8557,7 +8557,7 @@
       "auditionCues": [
         {
           "episode": "ar-08",
-          "scriptSha256": "b9472b05d32bec3c88dad720c50e4d9e921531be42f7d4636192d3836cff98ed",
+          "scriptSha256": "e4782daad126037f807f696fd2e64bf59b978e67046fa0e6972a5cd0fc2814d7",
           "lineId": "ar-08-l04",
           "sceneId": "ar-08-s02",
           "speaker": "通行人",
@@ -8568,7 +8568,7 @@
         },
         {
           "episode": "ar-08",
-          "scriptSha256": "b9472b05d32bec3c88dad720c50e4d9e921531be42f7d4636192d3836cff98ed",
+          "scriptSha256": "e4782daad126037f807f696fd2e64bf59b978e67046fa0e6972a5cd0fc2814d7",
           "lineId": "ar-08-l07",
           "sceneId": "ar-08-s03",
           "speaker": "通行人",
@@ -8594,18 +8594,18 @@
       "auditionCues": [
         {
           "episode": "cl-10",
-          "scriptSha256": "52f05fefa77d7bfb7749256d30565b21e0d66017d6031da0651783cdedde4f68",
+          "scriptSha256": "d0b90693f6cf81acbd29da3eab86a88f296d1b379a883bc264b9fc75c4685983",
           "lineId": "cl-10-l22",
           "sceneId": "cl-10-s10",
           "speaker": "参加者",
           "sourceIdentity": "靴に石が入った組の参加者",
           "delivery": "direct",
-          "en": "Go on, you two. We've got a stone in a shoe here.",
-          "ja": "二人とも先にどうぞ。こっちは靴に石が入っちゃってね。"
+          "en": "You two go ahead. I've got a stone in my shoe.",
+          "ja": "二人とも先に行って。靴に石が入っちゃってね。"
         },
         {
           "episode": "cl-11",
-          "scriptSha256": "cc730cf5ef7085aec21bcce54076faba25fbefefd4b78cbeaae7b864d440a73b",
+          "scriptSha256": "5b766648ab3a9e381135ac9a196aa8a5b23c17a46c153958ef7e87e9a57e3a09",
           "lineId": "cl-11-l16",
           "sceneId": "cl-11-s07",
           "speaker": "参加者",
@@ -8738,7 +8738,7 @@
       "auditionCues": [
         {
           "episode": "cl-06",
-          "scriptSha256": "6c96388ae65a8c56a771830ab06dd37634e15941d0339319cb3a107afc140489",
+          "scriptSha256": "f814a611c4d78a74bde1a905668ca6697bd0345fe23ab2b76b22ec3e9a2f0cef",
           "lineId": "cl-06-l07",
           "sceneId": "cl-06-s04",
           "speaker": "参加者",
@@ -8749,14 +8749,14 @@
         },
         {
           "episode": "cl-06",
-          "scriptSha256": "6c96388ae65a8c56a771830ab06dd37634e15941d0339319cb3a107afc140489",
+          "scriptSha256": "f814a611c4d78a74bde1a905668ca6697bd0345fe23ab2b76b22ec3e9a2f0cef",
           "lineId": "cl-06-l11",
           "sceneId": "cl-06-s05",
           "speaker": "参加者",
           "sourceIdentity": "青い旗を撮った十四番の参加者",
           "delivery": "direct",
-          "en": "It did. I think yours got caught in the flap.",
-          "ja": "入ってたよ。君のは封筒のふたに引っかかったみたいだね。"
+          "en": "No. Look, the corner of yours got caught under the flap.",
+          "ja": "いや。ほら、君のは角が封筒のふたに引っかかってたんだ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -8774,7 +8774,7 @@
       "auditionCues": [
         {
           "episode": "cl-09",
-          "scriptSha256": "9e24cac3f364ecb74f733890d4d537f3f2f0124d416a4a362fb9f0722aee8c81",
+          "scriptSha256": "8690a1237f622926d6549c24e7e41ea9d0c74f2013b12ba4ccda2709e0b7e754",
           "lineId": "cl-09-l21",
           "sceneId": "cl-09-s09",
           "speaker": "係",
@@ -8785,7 +8785,7 @@
         },
         {
           "episode": "cl-09",
-          "scriptSha256": "9e24cac3f364ecb74f733890d4d537f3f2f0124d416a4a362fb9f0722aee8c81",
+          "scriptSha256": "8690a1237f622926d6549c24e7e41ea9d0c74f2013b12ba4ccda2709e0b7e754",
           "lineId": "cl-09-l31",
           "sceneId": "cl-09-s13",
           "speaker": "係",
@@ -8810,7 +8810,7 @@
       "auditionCues": [
         {
           "episode": "cl-06",
-          "scriptSha256": "6c96388ae65a8c56a771830ab06dd37634e15941d0339319cb3a107afc140489",
+          "scriptSha256": "f814a611c4d78a74bde1a905668ca6697bd0345fe23ab2b76b22ec3e9a2f0cef",
           "lineId": "cl-06-l13",
           "sceneId": "cl-06-s06",
           "speaker": "係",
@@ -8821,7 +8821,7 @@
         },
         {
           "episode": "cl-06",
-          "scriptSha256": "6c96388ae65a8c56a771830ab06dd37634e15941d0339319cb3a107afc140489",
+          "scriptSha256": "f814a611c4d78a74bde1a905668ca6697bd0345fe23ab2b76b22ec3e9a2f0cef",
           "lineId": "cl-06-l18",
           "sceneId": "cl-06-s08",
           "speaker": "係",
@@ -8882,7 +8882,7 @@
       "auditionCues": [
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l20",
           "sceneId": "ar-11-s09",
           "speaker": "退職する男性",
@@ -8893,7 +8893,7 @@
         },
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l27",
           "sceneId": "ar-11-s12",
           "speaker": "退職する男性",
@@ -9136,7 +9136,7 @@
       "auditionCues": [
         {
           "episode": "cl-04",
-          "scriptSha256": "487326bd4e18a7dd158a3e46903706ea15cc08462983501b95f02eb4a1c99689",
+          "scriptSha256": "3400cb160e711284f2154ea71bb9196f204b6952397cb95df550677aae587083",
           "lineId": "cl-04-l13",
           "sceneId": "cl-04-s05",
           "speaker": "主人",
@@ -9147,7 +9147,7 @@
         },
         {
           "episode": "cl-04",
-          "scriptSha256": "487326bd4e18a7dd158a3e46903706ea15cc08462983501b95f02eb4a1c99689",
+          "scriptSha256": "3400cb160e711284f2154ea71bb9196f204b6952397cb95df550677aae587083",
           "lineId": "cl-04-l30",
           "sceneId": "cl-04-s12",
           "speaker": "主人",
@@ -10404,7 +10404,7 @@
       "auditionCues": [
         {
           "episode": "cl-08",
-          "scriptSha256": "05d9e617a8e61fd68eb65faa04e54b960e5e14e90360b4d58b8e35e8ed6c7e09",
+          "scriptSha256": "6f9b31c474fedd576a3abfb0689ed527077ed9aaba92a4a7e05480ef6faa738a",
           "lineId": "cl-08-l14",
           "sceneId": "cl-08-s07",
           "speaker": "客",
@@ -10415,7 +10415,7 @@
         },
         {
           "episode": "cl-08",
-          "scriptSha256": "05d9e617a8e61fd68eb65faa04e54b960e5e14e90360b4d58b8e35e8ed6c7e09",
+          "scriptSha256": "6f9b31c474fedd576a3abfb0689ed527077ed9aaba92a4a7e05480ef6faa738a",
           "lineId": "cl-08-l15",
           "sceneId": "cl-08-s08",
           "speaker": "客",
@@ -11161,25 +11161,25 @@
       "auditionCues": [
         {
           "episode": "cl-09",
-          "scriptSha256": "9e24cac3f364ecb74f733890d4d537f3f2f0124d416a4a362fb9f0722aee8c81",
+          "scriptSha256": "8690a1237f622926d6549c24e7e41ea9d0c74f2013b12ba4ccda2709e0b7e754",
           "lineId": "cl-09-l03",
           "sceneId": "cl-09-s02",
           "speaker": "参加者",
           "sourceIdentity": "水筒を忘れた参加者",
           "delivery": "direct",
-          "en": "Are you with the fellow from the sports shop and his partner?",
-          "ja": "運動用品の店の人とその連れと一緒かい？"
+          "en": "Were you walking with the man from the sports shop and his partner?",
+          "ja": "運動用品の店の人とその連れと、一緒に歩いてたよね？"
         },
         {
           "episode": "cl-09",
-          "scriptSha256": "9e24cac3f364ecb74f733890d4d537f3f2f0124d416a4a362fb9f0722aee8c81",
+          "scriptSha256": "8690a1237f622926d6549c24e7e41ea9d0c74f2013b12ba4ccda2709e0b7e754",
           "lineId": "cl-09-l05",
           "sceneId": "cl-09-s02",
           "speaker": "参加者",
           "sourceIdentity": "水筒を忘れた参加者",
           "delivery": "direct",
-          "en": "I saw them stop at the bakery. She was asking for a chair.",
-          "ja": "パン屋で立ち止まるのを見たよ。女の人が椅子を借りようとしてた。"
+          "en": "They stopped at the bakery. She was asking if she could borrow a chair.",
+          "ja": "パン屋で足を止めてたよ。女の人が椅子を貸してくれないかって。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -11597,7 +11597,7 @@
       "auditionCues": [
         {
           "episode": "ar-02",
-          "scriptSha256": "bd8b181f2b79afcbf2d9e7ba085680ce2464af068f6a18c7a8017af87ae220bb",
+          "scriptSha256": "76dfe346315671571bb2c9c4eec3e0007580130353f4819dda798b603a151e07",
           "lineId": "ar-02-l10",
           "sceneId": "ar-02-s05",
           "speaker": "通行人",
@@ -11608,14 +11608,14 @@
         },
         {
           "episode": "ar-04",
-          "scriptSha256": "cc172d852acc5c7a020d74bd9d61c2517ce160c8052668331d91aad22bcdd7bd",
+          "scriptSha256": "418e3c7453a891986754e887cdb3d9b1b2411587578e57fddc26d1a08d870375",
           "lineId": "ar-04-l16",
           "sceneId": "ar-04-s08",
           "speaker": "客",
           "sourceIdentity": "店の再開を尋ねた女性",
           "delivery": "direct",
-          "en": "Are you opening again soon?",
-          "ja": "近いうちにまた開くんですか？"
+          "en": "Any news on when you're opening? I promised I'd bring him back for lunch.",
+          "ja": "開店の日、決まりました？　この人をお昼に連れてくるって約束したんです。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -11887,7 +11887,7 @@
       "auditionCues": [
         {
           "episode": "ar-02",
-          "scriptSha256": "bd8b181f2b79afcbf2d9e7ba085680ce2464af068f6a18c7a8017af87ae220bb",
+          "scriptSha256": "76dfe346315671571bb2c9c4eec3e0007580130353f4819dda798b603a151e07",
           "lineId": "ar-02-l22",
           "sceneId": "ar-02-s10",
           "speaker": "隣人",
@@ -11898,14 +11898,14 @@
         },
         {
           "episode": "ar-02",
-          "scriptSha256": "bd8b181f2b79afcbf2d9e7ba085680ce2464af068f6a18c7a8017af87ae220bb",
+          "scriptSha256": "76dfe346315671571bb2c9c4eec3e0007580130353f4819dda798b603a151e07",
           "lineId": "ar-02-l24",
           "sceneId": "ar-02-s10",
           "speaker": "隣人",
           "sourceIdentity": "卵の箱を運ぶ隣人",
           "delivery": "direct",
-          "en": "Both. Mind the eggs.",
-          "ja": "両方。卵に気をつけてね。"
+          "en": "Both, please. And mind the eggs when I squeeze past.",
+          "ja": "両方頼むよ。横を通るから卵に気をつけて。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -13020,7 +13020,7 @@
       "auditionCues": [
         {
           "episode": "cl-01",
-          "scriptSha256": "c4450ce74e46bce206333ceab2e39e18bbee4f29c2422dbf7fc0149bc67f068a",
+          "scriptSha256": "047a13e4d3f7f8239b28841409d0bfe21efc7b5098776b4a099aeea38c7e72f1",
           "lineId": "cl-01-l19",
           "sceneId": "cl-01-s09",
           "speaker": "宿の人",
@@ -14820,14 +14820,14 @@
       "auditionCues": [
         {
           "episode": "ar-04",
-          "scriptSha256": "cc172d852acc5c7a020d74bd9d61c2517ce160c8052668331d91aad22bcdd7bd",
+          "scriptSha256": "418e3c7453a891986754e887cdb3d9b1b2411587578e57fddc26d1a08d870375",
           "lineId": "ar-04-l22",
           "sceneId": "ar-04-s10",
           "speaker": "客",
           "sourceIdentity": "昔の店を知る客",
           "delivery": "direct",
-          "en": "You used to hide behind it. All I could see was your shoes.",
-          "ja": "昔はよくその陰に隠れてたでしょ。靴だけ見えてたよ。"
+          "en": "Just the shoes. You'd stand ever so still.",
+          "ja": "靴だけね。ぴくりとも動かずに立ってたよ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -14845,7 +14845,7 @@
       "auditionCues": [
         {
           "episode": "ar-11",
-          "scriptSha256": "78988807ad7f3ee650b42737336915b297646892c5fce78b9b0bd1bb70c7213e",
+          "scriptSha256": "9eab55254ea76ed8bf7adfd86029444e7653da3503bac148ed9b2f405ca49cc8",
           "lineId": "ar-11-l03",
           "sceneId": "ar-11-s02",
           "speaker": "客",
@@ -15020,14 +15020,14 @@
       "auditionCues": [
         {
           "episode": "ar-10",
-          "scriptSha256": "456234e8865711055c650fd4e45d9eefa67aa8fe57dae6c6220d9199fe47043c",
+          "scriptSha256": "f890709430c33088d3e64b535059d4e02e839a41e78b6b3c583483b603996a81",
           "lineId": "ar-10-l29",
           "sceneId": "ar-10-s13",
           "speaker": "旅人",
           "sourceIdentity": "知っている道まで待った旅人",
           "delivery": "direct",
-          "en": "I was waiting for you to get to the bit I know.",
-          "ja": "知ってるところまで来るのを待ってたんだよ。"
+          "en": "No, I was waiting for you to get to the bit I know.",
+          "ja": "ううん、知ってるところまで来るのを待ってたんだ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -15520,14 +15520,14 @@
       "auditionCues": [
         {
           "episode": "ar-04",
-          "scriptSha256": "cc172d852acc5c7a020d74bd9d61c2517ce160c8052668331d91aad22bcdd7bd",
+          "scriptSha256": "418e3c7453a891986754e887cdb3d9b1b2411587578e57fddc26d1a08d870375",
           "lineId": "ar-04-l07",
           "sceneId": "ar-04-s04",
           "speaker": "隣人",
           "sourceIdentity": "箱の絵を頼む隣人",
           "delivery": "direct",
-          "en": "How much to paint a dozen boxes?",
-          "ja": "箱ひとダースに描いてもらって、いくら？"
+          "en": "How much would you charge to do a dozen of these?",
+          "ja": "こいつをひとダース頼んだら、いくらになる？"
         }
       ],
       "voiceStatus": "unassigned",

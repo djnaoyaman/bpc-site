@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "status": "private-unconstrained-asr-triage-only",
+  "decoder": "PocketSphinx 5.0.4 US English bundled model",
+  "modelSha256": {
+    "cmudict-en-us.dict": "cb01cf8b6a47f5a97ed46b01e96ea8a924d07d1abfd770f787836013df8537da",
+    "en-us/README": "8b88de980568509c646d0527b8414beef136964391903b40996d32f737bf752e",
+    "en-us/feat.params": "c982c5f75e2a30c34d2c9ef1f6b129a5a00e67e3e927565076b58664cc2404c9",
+    "en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+    "en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+    "en-us/noisedict": "7295b07df2c204c4f87c6782b6be1a3859d7006d4e3864181c955d6dab105a33",
+    "en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+    "en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+    "en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+    "en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+    "en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+  },
+  "episodeCount": 12,
+  "lines": 201,
+  "exactLines": 80,
+  "flaggedLines": 121,
+  "referenceWords": 1767,
+  "editErrors": 280,
+  "wordErrorRate": 0.158461,
+  "listening": "pending",
+  "productionApproved": false,
+  "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
+  "privateReportSha256": "9b2e808e86adc9c88ee85c8bd148eefffbd0b9a10e5debcf368f8c921410132f",
+  "sampleFlags": [
+    {
+      "lineId": "sg-01-l02",
+      "episode": "sg-01",
+      "audioSha256": "392de976984614f0ea3a71c0822b06dd2d3a31ccf40101b37b4b11a5846ace3b",
+      "candidateVoice": "af_bella",
+      "expected": "Have you ever tried kaya toast?",
+      "decoded": "have you ever tried kayak toast",
+      "referenceWords": 6,
+      "editErrors": 1,
+      "flag": true
+    },
+    {
+      "lineId": "sg-01-l03",
+      "episode": "sg-01",
+      "audioSha256": "ab395b9088a4cc79092b60fd64b8ab323268b2ad37bc1ba961604e5e002bb97d",
+      "candidateVoice": "am_michael",
+      "expected": "Do I dip the toast in the eggs?",
+      "decoded": "do i get that whole scheme the eggs",
+      "referenceWords": 8,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "sg-01-l05",
+      "episode": "sg-01",
+      "audioSha256": "dcb63156c056e51d8412fb519a7cbe8a254633250219d1b02662a3f27f6733e2",
+      "candidateVoice": "am_michael",
+      "expected": "Could I have the same coffee as that gentleman, please?",
+      "decoded": "could i have the same coughing as bad gentlemen please",
+      "referenceWords": 10,
+      "editErrors": 3,
+      "flag": true
+    },
+    {
+      "lineId": "sg-03-l07",
+      "episode": "sg-03",
+      "audioSha256": "1be2804e8b07b52316bc203e6130cdee8b33d374ae8aaf30a3db35923e52051c",
+      "candidateVoice": "am_michael",
+      "expected": "I'm Ren. I walked past that shop three times today.",
+      "decoded": "i'm ram i will pass that shot three times today",
+      "referenceWords": 10,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "sg-11-l11",
+      "episode": "sg-11",
+      "audioSha256": "3b8b0469e36eb37ed46f344108006487ab3a40812fdaa622d97aa89ee5ed7060",
+      "candidateVoice": "am_liam",
+      "expected": "It's Nizam. Who's this?",
+      "decoded": "it's know someone was this",
+      "referenceWords": 4,
+      "editErrors": 3,
+      "flag": true
+    },
+    {
+      "lineId": "sg-11-l12",
+      "episode": "sg-11",
+      "audioSha256": "4df43c5088818d97eaf2a0081db258d80c70e713753457d24b134a451e4bad4f",
+      "candidateVoice": "am_michael",
+      "expected": "Ren. Thanks for the coffee, Nizam. Both cups.",
+      "decoded": "when things for the coffee newsom both cops",
+      "referenceWords": 8,
+      "editErrors": 4,
+      "flag": true
+    }
+  ]
+}

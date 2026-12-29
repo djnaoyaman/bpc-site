@@ -16,7 +16,7 @@ const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
- 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06','ma-07',
+ 'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06','ma-07','ma-10',
  ...Array.from({length:12},(_,index)=>'np-'+String(index+1).padStart(2,'0'))
 ]);
 const episodeId=(countryId,number)=>countryId+'-'+String(number).padStart(2,'0');

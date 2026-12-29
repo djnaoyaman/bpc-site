@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "engine": "FFmpeg libflite local 24kHz; timing proof only",
+  "episodeCount": 24,
+  "newEpisodeCount": 0,
+  "refreshedEpisodes": 24,
+  "currentDigestProofEpisodes": 332,
+  "lines": 631,
+  "totalSamples": 48022809,
+  "sampleRate": 24000,
+  "levelFlags": 0,
+  "verification": "6 groups; independent Python PCM verifies exact bilingual cues, manuscript digest, placeholder roles, continuous samples, WAV SHA256 and peak. No native pronunciation, acting, listening or production approval.",
+  "newAudio": 0,
+  "episodes": [
+    {
+      "id": "zf-01",
+      "scriptSha256": "c1025efc6ec021b771afa54a5941e536fcc1ac0091181561ce4354163a068fbb",
+      "lines": 24,
+      "totalSamples": 1828637,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-02",
+      "scriptSha256": "12fa3a7d572bbcbc8a1414e58b4da601f775a8cfbf2c0aba57329e0775975da4",
+      "lines": 27,
+      "totalSamples": 2037293,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-03",
+      "scriptSha256": "336a482d0aac32a6877f693e3138e1f371bef3bbfdf8a1779c3331e8dd43526d",
+      "lines": 26,
+      "totalSamples": 1849952,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-04",
+      "scriptSha256": "15eeb9eab88ab038644596bc1c492eab5396403393ae15a582cb787a77954a3f",
+      "lines": 26,
+      "totalSamples": 1869928,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-05",
+      "scriptSha256": "fd7c0abb970c78aa33b485ad40a3847329149f3fdf754eaceb889101f42849ef",
+      "lines": 27,
+      "totalSamples": 2030160,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-06",
+      "scriptSha256": "b27b2a54a07c895ed89942c9822dd889127cc66fcabe5d5ef0afa3ecfd3417de",
+      "lines": 28,
+      "totalSamples": 2142576,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-07",
+      "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+      "lines": 26,
+      "totalSamples": 2008821,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-08",
+      "scriptSha256": "c8d4f8b9f0f977f3508885d2a5e985cc2c017efa0412bb6794fa7036b8894b4c",
+      "lines": 28,
+      "totalSamples": 1950501,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-09",
+      "scriptSha256": "8090756436cf8940c15015a7c5722672a4a6505eaaefa42f9771614cc4e5333e",
+      "lines": 28,
+      "totalSamples": 2188680,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-10",
+      "scriptSha256": "df13cbeb9eefe20abb761edb9a7065b36ab2249a48406ca0e3e8346e1d13ee82",
+      "lines": 27,
+      "totalSamples": 2043480,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-11",
+      "scriptSha256": "da895a57855308d08afe0deef41b0f07dcdf44c868709cac1d0b67cdf5403b27",
+      "lines": 28,
+      "totalSamples": 2106547,
+      "levelFlags": []
+    },
+    {
+      "id": "zf-12",
+      "scriptSha256": "899e7b28b16a4d0b51b64272f27e02fe2f9b7ee9d37112ee2d15d08ab40cde0b",
+      "lines": 26,
+      "totalSamples": 1912387,
+      "levelFlags": []
+    },
+    {
+      "id": "za-01",
+      "scriptSha256": "4152ece0df7cb90e404108421367517cbeb5b6bf6da3cc9cf6cae7834efdf259",
+      "lines": 25,
+      "totalSamples": 1870502,
+      "levelFlags": []
+    },
+    {
+      "id": "za-02",
+      "scriptSha256": "7431c20e4b745dee0bae97d13e909c175beb0d1240ef4c5d9253d61023209307",
+      "lines": 24,
+      "totalSamples": 1799640,
+      "levelFlags": []
+    },
+    {
+      "id": "za-03",
+      "scriptSha256": "38a6d1f9286d3620ced3a18441e232feaed12f3e21780350efc22b02e671f06b",
+      "lines": 26,
+      "totalSamples": 2036589,
+      "levelFlags": []
+    },
+    {
+      "id": "za-04",
+      "scriptSha256": "fe4ccc8f4646502f1414feec95bcbacdf78eba51020ad857e9f7a3e0641b3d3c",
+      "lines": 25,
+      "totalSamples": 1860852,
+      "levelFlags": []
+    },
+    {
+      "id": "za-05",
+      "scriptSha256": "4b60ce2acf5c61a2ddef18160fccb595a709a71aadf9bc02da16eb1ba2e04b72",
+      "lines": 25,
+      "totalSamples": 1937160,
+      "levelFlags": []
+    },
+    {
+      "id": "za-06",
+      "scriptSha256": "c1123d466c448464fccd364aed85b0abcd1c70f611ec4476582018dd88c82d52",
+      "lines": 27,
+      "totalSamples": 2031087,
+      "levelFlags": []
+    },
+    {
+      "id": "za-07",
+      "scriptSha256": "e1a8e355ab89453284d360c56535a296318efebd5bcc58ee9e28baf568883a2f",
+      "lines": 26,
+      "totalSamples": 2102583,
+      "levelFlags": []
+    },
+    {
+      "id": "za-08",
+      "scriptSha256": "418d4b38281ed88eb45baf07f7bcf9923df2f7d8fe613eafd5b7ef5a4cbaa3a3",
+      "lines": 28,
+      "totalSamples": 2428035,
+      "levelFlags": []
+    },
+    {
+      "id": "za-09",
+      "scriptSha256": "01e6e0865ca294579b3cdd99ea179685dea7e7900bcd0110321224774d4f56ab",
+      "lines": 26,
+      "totalSamples": 2171880,
+      "levelFlags": []
+    },
+    {
+      "id": "za-10",
+      "scriptSha256": "39766b0e93a7f32082606899c285f60d83ddc9a025bd619f7e94434d11384fcf",
+      "lines": 26,
+      "totalSamples": 1993082,
+      "levelFlags": []
+    },
+    {
+      "id": "za-11",
+      "scriptSha256": "155f07e8c10ef8b090fdbd07c178621c48f59bdb6605dbbab4d0f93610943cc1",
+      "lines": 26,
+      "totalSamples": 1865880,
+      "levelFlags": []
+    },
+    {
+      "id": "za-12",
+      "scriptSha256": "fe4e42e4964a33d730057c21498361b92a6175ce89151c468e44331b1190a2ba",
+      "lines": 26,
+      "totalSamples": 1956557,
+      "levelFlags": []
+    }
+  ]
+}

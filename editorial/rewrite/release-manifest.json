@@ -24606,6 +24606,245 @@
         }
       },
       "published": false
+    },
+    "ma-10": {
+      "scriptSha256": "eac3a406c8fe217394e0ad9e451ead019c9f3c939190b9daebb10d03e6698e46",
+      "manga": {
+        "version": "ma-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T12:49:12+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "R64・R65のGPT-6.1 Terraによる個別原寸検品と、GPT-6.2 Solの11枚原寸・全話通読・既刊比較。レンの黒いパーカ、旅行者のえんじの布、ヤスミンの藍色頭巾、ラシード・イドリスの区別、夜の黄土と陶器、椅子、パン包み、携帯の画面、罫線手帳を照合。10は食事終了と画面消灯、11は半分のパンのちぎり口と両手を修正確認。7・11の閉店した木戸は画角が異なる。1の若者の登場と6の色紙を回す一瞬、送信内容は本文と併読。全巻校了・本録音は別工程。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-01.webp",
+            "sha256": "ded7d446ded0a993c74d8c289ca85d459a5b4d7aab7fc4e5580e2d230acd885d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-02.webp",
+            "sha256": "7dd4495cb04b3fa90137b6bbc380fdc86f8a5dff8492353b19fab630d8f83867",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-03.webp",
+            "sha256": "e59adba548f43451e3c43c8195e687ff3758d34322a87e7eeff1d36ef6d64f4b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-04.webp",
+            "sha256": "7e42d0dcb9652d303915d14ae8abb9df20546bb3601a99990bf1a17d20957ca3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-05.webp",
+            "sha256": "d8018ca9f979cb563da68430ed07651d4aaf7ede2cfcbd32e8b248e15ebefe28",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-06.webp",
+            "sha256": "e6efa576cbdf69a80f67b5ea3025035ff86ace3e55b817ad5797457f9fee9ee7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-07.webp",
+            "sha256": "97e473d359b1a48918715ba4f4ab6e0d4d82be31a6b5c2c167ea1b2c2fb02f8f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-08.webp",
+            "sha256": "c5a755cd3fa855266a7820fe03851242368fff3569c59e357160fdceb0366149",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-09.webp",
+            "sha256": "d895e85030cf2ef7e4f8311e100c4eff6c318242a664052606eff35358505cf1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-10.webp",
+            "sha256": "be9ffb8db8390ac79122ef37a66107cffe1ca95854d7a6fe4009ea77c061ae9d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/ma-10-manga-v1/panel-11.webp",
+            "sha256": "2bcc6be48c67d47575509237c5504707345fa65ed6b1fd425d12101aa83aa0f8",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜の店先にラシードが椅子を運び、レンと旅行者、若者が食卓へ集まる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "母がにんじんの皿を差し出し、旅行者と若者が椅子を分ける。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ヤスミンがレンに話し、奥の食卓では旅行者たちが会話を続ける。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "サミアが朝のパンを旅行者へ渡し、レンは携帯で宿の画面を見る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ヤスミンが携帯を持ち、レンに休日の予定を尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "イドリスの作業場で、旅行者が星の色紙を見てサミアが椅子を引く。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "旅行者とレンが藁座の椅子を運び、閉じたパン屋のそばで路地を確かめる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンとラシードが陶器棚を動かし、奥の教室が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "レンは旅費の手帳を開き、ヤスミンは皿を布で拭いて返事を待つ。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "夜の窓辺でヤスミンが便りを書き、レンが携帯の画面を閉じる。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "再び閉じたパン屋に戻り、旅行者がレンへ半分のパンを渡す。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-29T12:49:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "R64・R65のGPT-6.1 Terraによる個別原寸検品と、GPT-6.2 Solの11枚原寸・全話通読・既刊比較。レンの黒いパーカ、旅行者のえんじの布、ヤスミンの藍色頭巾、ラシード・イドリスの区別、夜の黄土と陶器、椅子、パン包み、携帯の画面、罫線手帳を照合。10は食事終了と画面消灯、11は半分のパンのちぎり口と両手を修正確認。7・11の閉店した木戸は画角が異なる。1の若者の登場と6の色紙を回す一瞬、送信内容は本文と併読。全巻校了・本録音は別工程。",
+          "references": [
+            "ma-04-manga-v1",
+            "ma-06-manga-v1",
+            "ma-07-manga-v1",
+            "Vermeer-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "店先の夜、ラシードの二脚と集まる人々を示す。若者の登場は着席より一拍早い。"
+            },
+            {
+              "panel": 2,
+              "notes": "若者と旅行者が藁座の一脚を分け、母が野菜皿を出す。"
+            },
+            {
+              "panel": 3,
+              "notes": "ヤスミンが話し、レンが聞く。奥の旅行者と食卓で会話が続く。"
+            },
+            {
+              "panel": 4,
+              "notes": "サミアが朝の包みを旅行者へ渡し、レンは別の携帯を持つ。"
+            },
+            {
+              "panel": 5,
+              "notes": "ヤスミンが自分の携帯を持ち、レンと向き合う。"
+            },
+            {
+              "panel": 6,
+              "notes": "イドリスの作業場で旅行者が星の紙を持ち、サミアが椅子に手を添える。"
+            },
+            {
+              "panel": 7,
+              "notes": "二人が藁座の椅子を運び、閉じた店を背景に道を確かめる。"
+            },
+            {
+              "panel": 8,
+              "notes": "帰店後ラシードとレンが棚を動かす。食卓と作業場を分ける。"
+            },
+            {
+              "panel": 9,
+              "notes": "旅費の罫線頁と鉛筆、皿を拭きながら待つヤスミン。奥の卓は無人。"
+            },
+            {
+              "panel": 10,
+              "notes": "窓辺のヤスミンとレンが別々の携帯を持つ。レンの画面は消え、会食は終わっている。"
+            },
+            {
+              "panel": 11,
+              "notes": "閉じたパン屋の前で旅行者からレンへ、切り口の見える半分のパンを渡す。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

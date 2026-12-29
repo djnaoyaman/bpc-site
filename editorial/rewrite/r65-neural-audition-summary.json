@@ -1,0 +1,70 @@
+{
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0",
+  "modelLicense": "Apache-2.0",
+  "wrapperLicense": "MIT",
+  "networkGuard": "seccomp denied socket/connect/sendto/sendmsg/sendmmsg; IPv4/IPv6 socket probes denied; runtime telemetry disabled",
+  "artifactSha256": {
+    "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "cast": {
+    "レン": "am_michael",
+    "シンガポールのマヤ": "af_bella",
+    "チャンギの眼鏡の客": "am_onyx",
+    "ノア": "bm_george",
+    "シンガポールの通行人": "am_eric",
+    "アミル": "am_echo",
+    "リナ": "af_heart",
+    "プリヤ": "af_nicole",
+    "バラ": "am_fenrir",
+    "リナが撮影を頼んだ店主": "af_sarah",
+    "ファリド": "am_adam"
+  },
+  "schema": 1,
+  "status": "private-candidate-not-for-release",
+  "episodeCount": 5,
+  "lines": 67,
+  "seconds": 175.609501,
+  "episodes": [
+    {
+      "id": "sg-01",
+      "scriptSha256": "16b430553d9dffaec81377989b8fc3f3f2564bbad27d91e0942462f49cd8dbbc",
+      "lines": 8,
+      "seconds": 19.355875
+    },
+    {
+      "id": "sg-02",
+      "scriptSha256": "bec5f6b6a80b82e04cf8789b4c5759b0d95c80c659f6893c62bf4c23a7e46f81",
+      "lines": 8,
+      "seconds": 20.431292
+    },
+    {
+      "id": "sg-03",
+      "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
+      "lines": 16,
+      "seconds": 40.285833
+    },
+    {
+      "id": "sg-04",
+      "scriptSha256": "ad4c6bac01d00d7f563d47bd6356ca51200f5c6ee2b1299c1b1e5d852f9f9740",
+      "lines": 16,
+      "seconds": 44.897251
+    },
+    {
+      "id": "sg-05",
+      "scriptSha256": "39342ba0cb6a901f84160b00b7b45e4db5fe3228dab10436317a3930e46ff549",
+      "lines": 19,
+      "seconds": 50.63925
+    }
+  ],
+  "productionAudio": 0,
+  "listening": "unverified: audio attachment store rejected clip; actual audition unavailable",
+  "verification": "Independent wave decoding, SHA256, duration, peak and RMS checks; all original English/Japanese lines, scene IDs, voice identities and script digests match recording plan. No approval of pronunciation, delivery, accent or consistency with old recording.",
+  "references": [
+    "https://huggingface.co/hexgrad/Kokoro-82M",
+    "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
+    "https://github.com/thewh1teagle/kokoro-onnx",
+    "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1"
+  ],
+  "note": "First session paused due to possible ONNX Runtime telemetry; discarded its 3 output lines from candidate count. Subsequent network-denied run verified IPv4 and IPv6 socket probes denied and used explicit telemetry disable. No paid API or uploaded script. Candidate voices use stock English voices; no voice imitation or demographic accent claim. No final cast assignment. Private WAVs kept outside site."
+}

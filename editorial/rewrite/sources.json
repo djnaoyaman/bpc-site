@@ -1055,11 +1055,12 @@
   "zf04": {
     "title": "Zimbabwe / A Taste of Zimbabwe’s Gastronomy, UN Tourism掲載資料",
     "url": "https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-11/a-tour-of-african-gastronomy-zimbabwe.pdf#page=3",
-    "reported": "トウモロコシ等を使ったサザ（sadza）と、たんぱく源や野菜を添える食文化を紹介。 2026年12月28日の再取得では旧PDFを直接確認できず、サザの材料は関連資料zf07で確認した。",
+    "reported": "トウモロコシ等を使ったサザ（sadza）と、たんぱく源や野菜を添える食文化を紹介。 2026年12月28日の再取得では旧PDFを直接確認できず、サザの材料は関連資料zf07で確認したが、2026年12月29日にはzf07旧PDFの該当頁を再取得できなかったためzf08で再確認。",
     "adapted": "テンダイとレンの食卓・具体的な食堂、好み、会話は創作。",
     "kind": "context",
     "related": [
-      "zf07"
+      "zf07",
+      "zf08"
     ]
   },
   "za05": {
@@ -1745,10 +1746,17 @@
       "tr06"
     ]
   },
+  "zf08": {
+    "title": "UNICEF Zimbabwe / Wei Jia, Visiting a village to see the real Zimbabwe! (2019)",
+    "url": "https://www.unicef.org/zimbabwe/stories/visiting-village-see-real-zimbabwe",
+    "reported": "2019年の本人による現地訪問記に、白トウモロコシ粉で作るサザの説明がある。",
+    "adapted": "テンダイの食べ方の実演、献立、食堂と会話は劇中の創作。別地域の体験記を滝の周辺での実話と扱わない。",
+    "kind": "context"
+  },
   "zf07": {
     "title": "UNICEF Zimbabwe / Dietary intake in Zimbabwe",
     "url": "https://www.unicef.org/zimbabwe/media/12961/file/Zimbabwe%20PFR%20V2%20%284%29.pdf.pdf#page=23",
-    "reported": "食事調査の例にトウモロコシ粉のサザがある。",
+    "reported": "食事調査の旧参照。2026年12月29日の再取得では別の9頁のPDFに転送され、該当記述は確認できなかった。サザの材料はzf08で確認。",
     "adapted": "劇中の食堂の献立、二人の食事と会話は創作。実際の食事の推奨ではない。",
     "kind": "context"
   },

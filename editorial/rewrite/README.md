@@ -232,3 +232,6 @@ python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof-r29
 
 ## R63　東欧と米国再読
 第159〜182話24話・286場面・576対訳を通読。地の文82か所、対訳111組を深化。脚本の初稿数、構成稿数、場面・台詞・資料数は維持。新版の24話を仮読み同期・PCM検査したが、本録音ではない。詳細 r63-review.md / r63-audio-proof-summary.json。
+
+## R64　セネガル・ケニア再読
+第183〜206話24話・278場面・624対訳を通読。地の文66か所、対訳82組を深化。話ID、場面・話者順、資料IDを維持。24話の新版仮読みを独立PCM検査、旧音声は8候補を同一対訳の位置で再照合し採否は保留。新しい集計コマンドは `python3 scripts/summarize-backpackers-audio-proof.py --round 64 .r64/audio/*.check.json`（実行時の私的ログ・原稿・WAV・過去集計を再検証し、標準出力のみ。以降は回数と入力を変更）。本録音・完成公開とは区別。詳細 r64-review.md / r64-audio-proof-summary.json。

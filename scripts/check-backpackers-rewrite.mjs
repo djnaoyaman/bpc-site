@@ -371,7 +371,8 @@ for(const e of data.episodes.filter(e=>['sn','ke','zf'].includes(e.countryId))){
  assert.ok(continuity.includes('|'+e.id+'|'),'Missing R26 continuity ledger '+e.id);
  for(const l of e.scenes.flatMap(s=>s.lines))assert.ok(!(l.ja.length>45&&l.ja.length>l.en.length*1.3),'R26 probable narrative inside dialogue '+e.id+' '+l.speaker);
 }
-for(const [id,markers] of [['sn-02',['奴隷貿易','祖父','空白']],['sn-03',['胸札','切り欠き','整理番号','立て替え']],['sn-06',['窓','補修材','管理人']],['sn-08',['濡れた紙','返す代金']],['sn-09',['胸札','待っていた人数']],['ke-01',['屋台','asante']],['ke-07',['木の円盤','見積書','利用範囲']],['ke-08',['帳面','代金','夜渡り']],['zf-03',['峡谷','ザンベジ川']],['zf-07',['白手袋','手帳','開かなかった']],['zf-10',['水煙','森','資料']],['zf-11',['ドーラ','宣伝用','写真']]])assert.ok(markers.every(k=>get(id).includes(k)),'R26 scene/continuity '+id);
+for(const [id,markers] of [['sn-02',['奴隷貿易','祖父','写真の番号だけ','会えなかった人には丸']],['sn-03',['胸札','切り欠き','整理番号','立て替え']],['sn-06',['窓','補修材','管理人']],['sn-08',['濡れた紙','払い戻し','問い合わせ先']],['sn-09',['胸札','待っていた人数']],['ke-01',['屋台','asante']],['ke-07',['木の円盤','見積書','利用範囲']],['ke-08',['帳面','代金','夜渡り']],['zf-03',['峡谷','ザンベジ川']],['zf-07',['白手袋','手帳','開かなかった']],['zf-10',['水煙','森','資料']],['zf-11',['ドーラ','宣伝用','写真']]])assert.ok(markers.every(k=>get(id).includes(k)),'R26 scene/continuity '+id);
+assert.ok(['祖父に聞けていない','写真の番号の横は空白','会えなかった人の名前につけたのと同じ丸'].every(k=>get('sn-12').includes(k)),'R64 sn-02 to sn-12 incomplete testimony');
 // R51: Australia, Taiwan and Uzbekistan read-through; preserve chapter boundaries.
 const r51Regions=['au','tw','uz'];
 const r51=data.episodes.filter(e=>r51Regions.includes(e.countryId));

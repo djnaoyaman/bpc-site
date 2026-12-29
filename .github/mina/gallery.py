@@ -10,9 +10,31 @@ from risk import tree, Page
 origin='https://djnaoyaman.github.io/'
 archive=origin+'bpc-images/'
 work=origin+'bpc-site/'
+def rate_wait(url, exc, attempt):
+    if urlsplit(url).netloc != 'api.github.com' or exc.code not in (403, 429):
+        return None
+    retry = exc.headers.get('Retry-After')
+    reset = exc.headers.get('X-RateLimit-Reset')
+    remaining = exc.headers.get('X-RateLimit-Remaining')
+    if retry is not None:
+        if not re.fullmatch(r'[0-9]{1,6}', retry):
+            return None
+        wait = max(1, int(retry))
+    elif exc.code == 429:
+        wait = 60 * (2 ** attempt)
+    elif remaining == '0':
+        wait = 1
+    else:
+        return None
+    if remaining == '0':
+        if not reset or not re.fullmatch(r'[0-9]{1,12}', reset):
+            return None
+        wait = max(wait, int(reset) - int(time.time()) + 1)
+    return wait
+
 def get(url):
-    for delay in (0,3,9):
-        time.sleep(delay)
+    budget = 180
+    for attempt in range(3):
         try:
             with urlopen(Request(url,headers={'User-Agent':'Road-Talk-release-audit','Cache-Control':'no-cache'}),timeout=24) as r:
                 assert r.status==200 and r.url==url,url
@@ -20,9 +42,24 @@ def get(url):
                 assert len(data)<=12000000
                 return data
         except HTTPError as exc:
-            if exc.code<500 or delay==9:raise
+            if attempt == 2:
+                raise
+            wait = rate_wait(url, exc, attempt)
+            if wait is not None:
+                if wait > budget:
+                    raise
+                budget -= wait
+                exc.close()
+                print(f'GitHub API rate limit {exc.code}, waiting {wait}s before retry', flush=True)
+                time.sleep(wait)
+                continue
+            if exc.code < 500:
+                raise
+            exc.close()
         except OSError:
-            if delay==9:raise
+            if attempt == 2:
+                raise
+        time.sleep((3, 9)[attempt])
 def published(name):
     api='https://api.github.com/repos/djnaoyaman/'+name+'/'
     runs=json.loads(get(api+'actions/runs?event=dynamic&branch=main&per_page=5'))['workflow_runs']

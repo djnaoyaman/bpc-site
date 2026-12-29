@@ -18,13 +18,13 @@
   "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
   "listening": "pending",
   "productionApproved": false,
-  "episodeCount": 9,
-  "lines": 195,
-  "exactLines": 74,
-  "flaggedLines": 121,
-  "referenceWords": 1951,
-  "editErrors": 288,
-  "wordErrorRate": 0.147617,
+  "episodeCount": 12,
+  "lines": 265,
+  "exactLines": 99,
+  "flaggedLines": 166,
+  "referenceWords": 2641,
+  "editErrors": 384,
+  "wordErrorRate": 0.145399,
   "privateReports": [
     {
       "file": "tr-asr-01-02.json",
@@ -113,6 +113,39 @@
       "referenceWords": 187,
       "editErrors": 32,
       "wordErrorRate": 0.171123
+    },
+    {
+      "file": "tr-asr-10.json",
+      "sha256": "77f2d7ec4ea0d8585f600e57f15b1374ab96e6029293306b8a4cb9e2e042d087",
+      "episodeCount": 1,
+      "lines": 25,
+      "exactLines": 9,
+      "flaggedLines": 16,
+      "referenceWords": 244,
+      "editErrors": 38,
+      "wordErrorRate": 0.155738
+    },
+    {
+      "file": "tr-asr-11.json",
+      "sha256": "8035dbeea787d6de2819a233c453557ecaaa4776a02460efbcbb830d47cadf55",
+      "episodeCount": 1,
+      "lines": 22,
+      "exactLines": 7,
+      "flaggedLines": 15,
+      "referenceWords": 231,
+      "editErrors": 37,
+      "wordErrorRate": 0.160173
+    },
+    {
+      "file": "tr-asr-12.json",
+      "sha256": "31078940c2e3899677994085999eb4d17530770e58568b34038388d5211c802c",
+      "episodeCount": 1,
+      "lines": 23,
+      "exactLines": 9,
+      "flaggedLines": 14,
+      "referenceWords": 215,
+      "editErrors": 21,
+      "wordErrorRate": 0.097674
     }
   ],
   "episodes": [
@@ -124,6 +157,9 @@
     "tr-06",
     "tr-07",
     "tr-08",
-    "tr-09"
+    "tr-09",
+    "tr-10",
+    "tr-11",
+    "tr-12"
   ]
 }

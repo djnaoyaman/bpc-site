@@ -6,9 +6,9 @@
     "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
     "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
   },
-  "episodeCount": 82,
-  "lines": 1437,
-  "seconds": 4147.041249,
+  "episodeCount": 84,
+  "lines": 1482,
+  "seconds": 4281.453041,
   "episodes": [
     {
       "id": "sg-01",
@@ -501,6 +501,18 @@
       "scriptSha256": "d7a679f0eb417ce17f64e1b94351fa784cfb9d0e9b35f014e886879c550fc8e6",
       "lines": 25,
       "seconds": 76.450458
+    },
+    {
+      "id": "tr-11",
+      "scriptSha256": "b7565c4f03f868dd280582806e8cdc2cf872379cd311716cfa0afd9442c0cf38",
+      "lines": 22,
+      "seconds": 71.247167
+    },
+    {
+      "id": "tr-12",
+      "scriptSha256": "4c6c6f48db31b17cabd8a2647b27be1745e78baa075643822bccb8ef2653ceb7",
+      "lines": 23,
+      "seconds": 63.164625
     }
   ],
   "cast": {
@@ -625,7 +637,8 @@
     "イスタンブール行きの旅人": "bm_fable",
     "ギョレメの宿主": "am_fenrir",
     "ギョレメの通りの店主": "bf_isabella",
-    "ギョレメの宿の娘": "af_aoede"
+    "ギョレメの宿の娘": "af_aoede",
+    "谷を歩く案内人": "af_kore"
   },
   "crossBatchVoiceReuse": {
     "af_bella": [
@@ -770,6 +783,10 @@
       "マイ",
       "ジャイサルメールの宿の人",
       "扇風機の客"
+    ],
+    "af_kore": [
+      "チェンマイの宿主",
+      "谷を歩く案内人"
     ],
     "af_aoede": [
       "ワローロット市場の旅仲間",

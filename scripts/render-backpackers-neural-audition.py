@@ -67,6 +67,8 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ("model", "voices", "cast", "output"):
         p.add_argument("--"+name, required=True, type=Path)
+    p.add_argument("--checkpoint-episodes", action="store_true",
+                   help="Commit each completed private episode to its own folder with a manifest; unfinished folders remain unverified.")
     p.add_argument("episode", nargs="+")
     a = p.parse_args()
     root = a.output.resolve()
@@ -100,46 +102,64 @@ def main():
     options.inter_op_num_threads = 1
     session = ort.InferenceSession(str(a.model), sess_options=options, providers=["CPUExecutionProvider"])
     k = Kokoro.from_session(session, str(a.voices))
-    records, clips = [], {}
-    for batch in plan["batches"]:
-        for line in batch["lines"]:
-            voice = cast[line["voiceIdentity"]]
-            lang = "en-us" if voice.startswith("a") else "en-gb"
-            signal, sr = k.create(line["en"], voice=voice, speed=1.0, lang=lang)
-            signal = np.asarray(signal, dtype=np.float32)
-            duration = len(signal) / sr
-            if sr != 24000 or signal.ndim != 1 or not np.all(np.isfinite(signal)) or not 0.25 <= duration <= 35:
-                raise ValueError("unusable signal shape/duration: "+line["lineId"])
-            raw_peak = float(np.max(np.abs(signal)))
-            # Apply one linear attenuation to the entire waveform if necessary.
-            # Never clip individual samples or amplify a weak/empty recording.
-            gain = min(1.0, 0.98 / raw_peak) if raw_peak > 0 else 1.0
-            if gain < 0.5:
-                raise ValueError("excessive raw amplitude: "+line["lineId"])
-            if gain < 1.0:
-                signal = signal * gain
-                print("attenuate", line["lineId"], raw_peak, gain, flush=True)
-            peak = float(np.max(np.abs(signal)))
-            rms = float(np.sqrt(np.mean(signal * signal)))
-            if not 0.015 <= rms or peak > 1:
-                raise ValueError("unusable signal amplitude: "+line["lineId"]+f" peak={peak} rms={rms}")
-            pcm = np.rint(np.clip(signal, -1, 1) * 32767).astype(np.int16)
-            out = root / (line["lineId"]+".wav")
-            write_wav(out, pcm, sr)
-            records.append({**line, "episode": batch["episode"], "scriptSha256":batch["scriptSha256"],
-                            "candidateVoice":voice, "language":lang, "path":out.name,
-                            "sha256":digest(out), "seconds":round(duration,6),
-                            "peak":round(peak,6), "rms":round(rms,6),
-                            "rawPeak":round(raw_peak,6), "gain":round(gain,6), "listening":"pending"})
-            clips.setdefault(batch["episode"],[]).append(pcm)
-            print(line["lineId"], voice, round(duration,2), flush=True)
-    for ep, audio in clips.items():
-        combined = np.concatenate([item for clip in audio for item in (clip, np.zeros(9600,dtype=np.int16))])
-        write_wav(root/(ep+"-audition.wav"), combined, 24000)
-    (root/"manifest.json").write_text(json.dumps({"schema":1,"status":"private-candidate-not-for-release",
-        "engine":"kokoro-onnx 0.6.1 / Kokoro-82M v1.0","modelLicense":"Apache-2.0",
-        "wrapperLicense":"MIT","networkGuard":"seccomp denied socket/connect/sendto/sendmsg/sendmmsg; IPv4/IPv6 socket probes denied; runtime telemetry disabled","artifactSha256":PINS,"cast":cast,"episodes":a.episode,
-        "lines":records,"notes":"Signal/identity/line mapping is checked, pronunciation/performance/voice continuity are not approved."}, ensure_ascii=False, indent=2)+"\n")
+    def write_manifest(folder, episodes, records, clips):
+        # Publish the private manifest only after all WAVs for this batch exist.
+        # A crash during synthesis leaves no manifest for the unfinished batch.
+        for ep, audio in clips.items():
+            combined = np.concatenate([item for clip in audio for item in (clip, np.zeros(9600,dtype=np.int16))])
+            write_wav(folder/(ep+"-audition.wav"), combined, 24000)
+        roles = {line["voiceIdentity"] for line in records}
+        manifest = {"schema":1,"status":"private-candidate-not-for-release",
+            "engine":"kokoro-onnx 0.6.1 / Kokoro-82M v1.0","modelLicense":"Apache-2.0",
+            "wrapperLicense":"MIT","networkGuard":"seccomp denied socket/connect/sendto/sendmsg/sendmmsg; IPv4/IPv6 socket probes denied; runtime telemetry disabled","artifactSha256":PINS,
+            "cast":{identity:cast[identity] for identity in cast if identity in roles},"episodes":episodes,
+            "lines":records,"notes":"Signal/identity/line mapping is checked, pronunciation/performance/voice continuity are not approved."}
+        tmp = folder/"manifest.json.partial"
+        tmp.write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+"\n")
+        tmp.replace(folder/"manifest.json")
+
+    def render(folder, batches, episodes):
+        records, clips = [], {}
+        for batch in batches:
+            for line in batch["lines"]:
+                voice = cast[line["voiceIdentity"]]
+                lang = "en-us" if voice.startswith("a") else "en-gb"
+                signal, sr = k.create(line["en"], voice=voice, speed=1.0, lang=lang)
+                signal = np.asarray(signal, dtype=np.float32)
+                duration = len(signal) / sr
+                if sr != 24000 or signal.ndim != 1 or not np.all(np.isfinite(signal)) or not 0.25 <= duration <= 35:
+                    raise ValueError("unusable signal shape/duration: "+line["lineId"])
+                raw_peak = float(np.max(np.abs(signal)))
+                gain = min(1.0, 0.98 / raw_peak) if raw_peak > 0 else 1.0
+                if gain < 0.5:
+                    raise ValueError("excessive raw amplitude: "+line["lineId"])
+                if gain < 1.0:
+                    signal = signal * gain
+                    print("attenuate", line["lineId"], raw_peak, gain, flush=True)
+                peak = float(np.max(np.abs(signal)))
+                rms = float(np.sqrt(np.mean(signal * signal)))
+                if not 0.015 <= rms or peak > 1:
+                    raise ValueError("unusable signal amplitude: "+line["lineId"]+f" peak={peak} rms={rms}")
+                pcm = np.rint(np.clip(signal, -1, 1) * 32767).astype(np.int16)
+                out = folder / (line["lineId"]+".wav")
+                write_wav(out, pcm, sr)
+                records.append({**line, "episode": batch["episode"], "scriptSha256":batch["scriptSha256"],
+                                "candidateVoice":voice, "language":lang, "path":out.name,
+                                "sha256":digest(out), "seconds":round(duration,6),
+                                "peak":round(peak,6), "rms":round(rms,6),
+                                "rawPeak":round(raw_peak,6), "gain":round(gain,6), "listening":"pending"})
+                clips.setdefault(batch["episode"],[]).append(pcm)
+                print(line["lineId"], voice, round(duration,2), flush=True)
+        write_manifest(folder, episodes, records, clips)
+
+    if a.checkpoint_episodes:
+        for ep in a.episode:
+            folder = root/ep
+            folder.mkdir(mode=0o700)
+            render(folder, [batch for batch in plan["batches"] if batch["episode"] == ep], [ep])
+            print("checkpoint", ep, flush=True)
+    else:
+        render(root, plan["batches"], a.episode)
 
 if __name__ == "__main__":
     main()

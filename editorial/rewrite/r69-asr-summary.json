@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "status": "private-unconstrained-asr-triage-only",
+  "decoder": "PocketSphinx 5.0.4 US English bundled model",
+  "modelSha256": {
+    "cmudict-en-us.dict": "cb01cf8b6a47f5a97ed46b01e96ea8a924d07d1abfd770f787836013df8537da",
+    "en-us/README": "8b88de980568509c646d0527b8414beef136964391903b40996d32f737bf752e",
+    "en-us/feat.params": "c982c5f75e2a30c34d2c9ef1f6b129a5a00e67e3e927565076b58664cc2404c9",
+    "en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+    "en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+    "en-us/noisedict": "7295b07df2c204c4f87c6782b6be1a3859d7006d4e3864181c955d6dab105a33",
+    "en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+    "en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+    "en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+    "en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+    "en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+  },
+  "episodeCount": 12,
+  "lines": 201,
+  "exactLines": 93,
+  "flaggedLines": 108,
+  "referenceWords": 1792,
+  "editErrors": 232,
+  "wordErrorRate": 0.129464,
+  "listening": "pending",
+  "productionApproved": false,
+  "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
+  "privateReportSha256": "e65609ac5561593585a5b8927d6b13ff9fbf325e9f1c280cf62f67ff4ec99a2b",
+  "sampleFlags": [
+    {
+      "lineId": "kh-06-l01",
+      "episode": "kh-06",
+      "audioSha256": "28b89ebbda87efd96e402b755c47de0422026259f4c927ecf23584131df8f4d6",
+      "candidateVoice": "bf_isabella",
+      "expected": "Use our version and the hall is yours.",
+      "decoded": "you sound fashion and holyfield",
+      "referenceWords": 8,
+      "editErrors": 7,
+      "flag": true
+    },
+    {
+      "lineId": "kh-10-l10",
+      "episode": "kh-10",
+      "audioSha256": "07cb2212c66e24969390f3c326a559679ccb6372527abe2f4e454c466c43c603",
+      "candidateVoice": "bf_isabella",
+      "expected": "Who paid the crew when the first screening fell through?",
+      "decoded": "he paid the kray win this test screening fell three",
+      "referenceWords": 10,
+      "editErrors": 6,
+      "flag": true
+    },
+    {
+      "lineId": "kh-12-l04",
+      "episode": "kh-12",
+      "audioSha256": "4889f2d2dc55ecb2b7735e09a59b9a1ee90b7b45256ffc3f414d6f34431d1d19",
+      "candidateVoice": "am_michael",
+      "expected": "Could I leave it here and use it when I come back?",
+      "decoded": "could i leave it here in use up my comeback",
+      "referenceWords": 12,
+      "editErrors": 6,
+      "flag": true
+    },
+    {
+      "lineId": "kh-07-l12",
+      "episode": "kh-07",
+      "audioSha256": "9f205a966cff401a920ce77ca9d2f260e973afc8c2c7fa6f90f122dd920a0653",
+      "candidateVoice": "af_nicole",
+      "expected": "I was so worried about the credits that I'd forgotten what the film was about.",
+      "decoded": "i was still wary about the credits and i'd forgotten what the film was a ballot",
+      "referenceWords": 15,
+      "editErrors": 5,
+      "flag": true
+    },
+    {
+      "lineId": "kh-10-l11",
+      "episode": "kh-10",
+      "audioSha256": "c17388f1a055e52f37f0f201f2b6e55e4e018fa095d3c9a5f51b10bfd7fbc77a",
+      "candidateVoice": "af_nicole",
+      "expected": "You did. That's why your name's up there too.",
+      "decoded": "he did that's why you name something too",
+      "referenceWords": 9,
+      "editErrors": 5,
+      "flag": true
+    },
+    {
+      "lineId": "kh-12-l09",
+      "episode": "kh-12",
+      "audioSha256": "c6ec6407e5565450fefa8ccf923ac3ba62f661e65d8f0820b0788333b0f8a68e",
+      "candidateVoice": "am_adam",
+      "expected": "Last time you asked if it went on the rice. You didn't wait for the answer.",
+      "decoded": "last time you ask of the one on the rise you didn't wait for the answer",
+      "referenceWords": 16,
+      "editErrors": 5,
+      "flag": true
+    },
+    {
+      "lineId": "kh-12-l17",
+      "episode": "kh-12",
+      "audioSha256": "7e82571ad6d062e5114fbf201fed33b6a878e6ce352418bf077690a44d921892",
+      "candidateVoice": "am_michael",
+      "expected": "That's not a noodle. That's a garden hose.",
+      "decoded": "that's not unusual that the garden holmes",
+      "referenceWords": 8,
+      "editErrors": 5,
+      "flag": true
+    },
+    {
+      "lineId": "kh-04-l05",
+      "episode": "kh-04",
+      "audioSha256": "1a5396058950abe84a23116689343b2aa61b3f53d006b46cea20aa2508a55222",
+      "candidateVoice": "am_onyx",
+      "expected": "And if they don't want a name on screen, that's their choice too.",
+      "decoded": "and if they don't wanna name on screen but their choice to",
+      "referenceWords": 13,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "kh-04-l12",
+      "episode": "kh-04",
+      "audioSha256": "a271dfb0ac46de9b4961500929065d635bc15331a96936a78c9f65b0006b215a",
+      "candidateVoice": "bf_isabella",
+      "expected": "You could be working somewhere twice this size by next month.",
+      "decoded": "you could be whacking some way twice the size by next month",
+      "referenceWords": 11,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "kh-05-l07",
+      "episode": "kh-05",
+      "audioSha256": "eb86a3933e61342ea7446bd14769eede35b33af036a36c6da937307967da61de",
+      "candidateVoice": "am_michael",
+      "expected": "Arigato. You don't need to get it perfect.",
+      "decoded": "aragon oh you'll need to get a perfect",
+      "referenceWords": 8,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "kh-06-l04",
+      "episode": "kh-06",
+      "audioSha256": "21b2179685a1c8a3d0dbc9ee2196e815b41acbe7e8b0e42cf2ed72f5af885cfe",
+      "candidateVoice": "af_nicole",
+      "expected": "It won't solve anything. They can close another door.",
+      "decoded": "it won't solve anything they can close and other two are",
+      "referenceWords": 9,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "kh-06-l10",
+      "episode": "kh-06",
+      "audioSha256": "cabc3e28f3febe5baed9f7917221da772d80bb0329f6640c4e061b983a83d432",
+      "candidateVoice": "am_michael",
+      "expected": "Would it be possible to show a short film in your courtyard?",
+      "decoded": "would be possible to show were short film in your court yard",
+      "referenceWords": 12,
+      "editErrors": 4,
+      "flag": true
+    }
+  ]
+}

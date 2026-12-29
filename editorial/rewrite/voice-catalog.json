@@ -797,7 +797,7 @@
       "auditionCues": [
         {
           "episode": "ke-01",
-          "scriptSha256": "e01763435393d7283753323f244a20cb982088d87362d2f67b1c812d9a9349a3",
+          "scriptSha256": "d9e32587c48006d3702b3729c1645fc343478e3bf2ca4403687a2142f799d651",
           "lineId": "ke-01-l02",
           "sceneId": "ke-01-s01",
           "speaker": "ムワナイディ",
@@ -808,7 +808,7 @@
         },
         {
           "episode": "ke-12",
-          "scriptSha256": "1f999e6035bb376f455d4317e32f9521958d72e8cd678b2ea5951e55ee183c0c",
+          "scriptSha256": "9a1692abaf322049578f241093892e2d40fbcfa4a47a8b3d2595ee6cc64c4a9b",
           "lineId": "ke-12-l15",
           "sceneId": "ke-12-s07",
           "speaker": "ムワナイディ",
@@ -899,7 +899,7 @@
         },
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l21",
           "sceneId": "us-01-s11",
           "speaker": "アダ",
@@ -1456,7 +1456,7 @@
       "auditionCues": [
         {
           "episode": "sn-01",
-          "scriptSha256": "d1d8806db208cee51d650b482b229b9b0d867fc9ed09f86d999f0b706f08e4eb",
+          "scriptSha256": "aff3cf25a26d094b0278a03f66b53f0527dc233989b7e0f710d161cccb77da5d",
           "lineId": "sn-01-l02",
           "sceneId": "sn-01-s01",
           "speaker": "アワ",
@@ -1467,7 +1467,7 @@
         },
         {
           "episode": "sn-12",
-          "scriptSha256": "81045153815134f4f9618b64e31ea5c9e0b610593461770dd2b6cfa77df526d7",
+          "scriptSha256": "b490d402700d8c1cebd9c2ab393224a1f1245cab7da003a2b4075c1872a8537c",
           "lineId": "sn-12-l12",
           "sceneId": "sn-12-s06",
           "speaker": "アワ",
@@ -1588,7 +1588,7 @@
       "auditionCues": [
         {
           "episode": "zf-02",
-          "scriptSha256": "12fa3a7d572bbcbc8a1414e58b4da601f775a8cfbf2c0aba57329e0775975da4",
+          "scriptSha256": "fceb0336191d1f804b4c358b57a1bd9a9906f7ca782b3b9cc770534eba5178bc",
           "lineId": "zf-02-l01",
           "sceneId": "zf-02-s01",
           "speaker": "テンダイ",
@@ -1599,7 +1599,7 @@
         },
         {
           "episode": "zf-12",
-          "scriptSha256": "899e7b28b16a4d0b51b64272f27e02fe2f9b7ee9d37112ee2d15d08ab40cde0b",
+          "scriptSha256": "e855878cf8268ce6320f9477844ee71d6a9c4fdd2912673aefbbd17f000b686c",
           "lineId": "zf-12-l23",
           "sceneId": "zf-12-s11",
           "speaker": "テンダイ",
@@ -1851,7 +1851,7 @@
       "auditionCues": [
         {
           "episode": "sn-02",
-          "scriptSha256": "b1d836a3822a392fc2c95b2248c4b4c75c75949bf5afaccdc5d83659ac552f37",
+          "scriptSha256": "8bc7deabbe3e755cf4dac0ca71c41ed092b55b50647e45fd98fb2e4d10134c05",
           "lineId": "sn-02-l13",
           "sceneId": "sn-02-s06",
           "speaker": "ビンタ",
@@ -1862,7 +1862,7 @@
         },
         {
           "episode": "sn-11",
-          "scriptSha256": "a6540178110cd5ed08d179d611cc0ff92149b52ac847f773e5bc709ec5f55bf0",
+          "scriptSha256": "5364e69a59c32f760c16ec1ead4e5711b2020b176e8886623ab2267ad1edc31b",
           "lineId": "sn-11-l05",
           "sceneId": "sn-11-s03",
           "speaker": "ビンタ",
@@ -2028,7 +2028,7 @@
       "auditionCues": [
         {
           "episode": "zf-01",
-          "scriptSha256": "c1025efc6ec021b771afa54a5941e536fcc1ac0091181561ce4354163a068fbb",
+          "scriptSha256": "7aeca9b0c8410f3f3bc381a65cb788f67f2721cf9ab06728b9cacc0686f84c7c",
           "lineId": "zf-01-l06",
           "sceneId": "zf-01-s03",
           "speaker": "半券屋",
@@ -2039,7 +2039,7 @@
         },
         {
           "episode": "zf-12",
-          "scriptSha256": "899e7b28b16a4d0b51b64272f27e02fe2f9b7ee9d37112ee2d15d08ab40cde0b",
+          "scriptSha256": "e855878cf8268ce6320f9477844ee71d6a9c4fdd2912673aefbbd17f000b686c",
           "lineId": "zf-12-l03",
           "sceneId": "zf-12-s02",
           "speaker": "半券屋",
@@ -2073,7 +2073,7 @@
       "auditionCues": [
         {
           "episode": "ke-02",
-          "scriptSha256": "9e99da695492893468a2a0295707acc4b7776a669297d5915cf232927fd75a8f",
+          "scriptSha256": "fd7961e2981df69fbce19586e5d96bdc83b9c238680349d0e1a5bb83ad702966",
           "lineId": "ke-02-l07",
           "sceneId": "ke-02-s04",
           "speaker": "エリック",
@@ -2084,7 +2084,7 @@
         },
         {
           "episode": "ke-12",
-          "scriptSha256": "1f999e6035bb376f455d4317e32f9521958d72e8cd678b2ea5951e55ee183c0c",
+          "scriptSha256": "9a1692abaf322049578f241093892e2d40fbcfa4a47a8b3d2595ee6cc64c4a9b",
           "lineId": "ke-12-l25",
           "sceneId": "ke-12-s11",
           "speaker": "エリック",
@@ -2388,7 +2388,7 @@
       "auditionCues": [
         {
           "episode": "zf-01",
-          "scriptSha256": "c1025efc6ec021b771afa54a5941e536fcc1ac0091181561ce4354163a068fbb",
+          "scriptSha256": "7aeca9b0c8410f3f3bc381a65cb788f67f2721cf9ab06728b9cacc0686f84c7c",
           "lineId": "zf-01-l02",
           "sceneId": "zf-01-s01",
           "speaker": "ドーラ",
@@ -2399,7 +2399,7 @@
         },
         {
           "episode": "zf-12",
-          "scriptSha256": "899e7b28b16a4d0b51b64272f27e02fe2f9b7ee9d37112ee2d15d08ab40cde0b",
+          "scriptSha256": "e855878cf8268ce6320f9477844ee71d6a9c4fdd2912673aefbbd17f000b686c",
           "lineId": "zf-12-l14",
           "sceneId": "zf-12-s07",
           "speaker": "ドーラ",
@@ -2525,7 +2525,7 @@
       "auditionCues": [
         {
           "episode": "sn-02",
-          "scriptSha256": "b1d836a3822a392fc2c95b2248c4b4c75c75949bf5afaccdc5d83659ac552f37",
+          "scriptSha256": "8bc7deabbe3e755cf4dac0ca71c41ed092b55b50647e45fd98fb2e4d10134c05",
           "lineId": "sn-02-l01",
           "sceneId": "sn-02-s01",
           "speaker": "イドリサ",
@@ -2536,7 +2536,7 @@
         },
         {
           "episode": "ke-12",
-          "scriptSha256": "1f999e6035bb376f455d4317e32f9521958d72e8cd678b2ea5951e55ee183c0c",
+          "scriptSha256": "9a1692abaf322049578f241093892e2d40fbcfa4a47a8b3d2595ee6cc64c4a9b",
           "lineId": "ke-12-l28",
           "sceneId": "ke-12-s12",
           "speaker": "イドリサ",
@@ -2569,7 +2569,7 @@
       "auditionCues": [
         {
           "episode": "us-04",
-          "scriptSha256": "0230e9d646c6912c6002906df3f0636cab7846b21a6c27876d9c1bdf4c15b8e7",
+          "scriptSha256": "d8181c9d2236f3335cbbb00cd7557b6c57945bc9f96bb4dfabbaea62366fbeae",
           "lineId": "us-04-l09",
           "sceneId": "us-04-s05",
           "speaker": "ソル",
@@ -2580,7 +2580,7 @@
         },
         {
           "episode": "us-12",
-          "scriptSha256": "22a2f5cfd893e3b175f677a6ebc99f031f62d4db6ac77be3a812e90c1ddd0506",
+          "scriptSha256": "94033ebc60ee9030dbee7b62023cff7ff974fdde07face52c771604ebc148640",
           "lineId": "us-12-l23",
           "sceneId": "us-12-s12",
           "speaker": "ソル",
@@ -2656,18 +2656,18 @@
       "auditionCues": [
         {
           "episode": "sn-03",
-          "scriptSha256": "1c4ad4753b27797f74b6bd9bed8f57c27cd06277267b989ad7baa226a37fd9a2",
+          "scriptSha256": "8fa9ae73eb53ff684c8c9837d7e0769fd05463834d202195bd35bab75236bfa1",
           "lineId": "sn-03-l09",
           "sceneId": "sn-03-s05",
           "speaker": "正面屋",
           "sourceIdentity": "正面屋",
           "delivery": "direct",
-          "en": "I want the whole audience facing one stage.",
-          "ja": "お客さん全員に一つの舞台を向いてもらいたい。"
+          "en": "I'd like everyone facing the same stage.",
+          "ja": "一つの舞台を、みんなで正面から見てほしいんだ。"
         },
         {
           "episode": "sn-10",
-          "scriptSha256": "a01c7b9ea51eecc81038a47cf5a40a0c4f7128b4adc3499e54af048d4108ed82",
+          "scriptSha256": "448dc8c6c23e33cb2d94d6699391dea0bce363156c386723ffccbdb14f2cc14f",
           "lineId": "sn-10-l23",
           "sceneId": "sn-10-s11",
           "speaker": "正面屋",
@@ -2734,7 +2734,7 @@
       "auditionCues": [
         {
           "episode": "us-02",
-          "scriptSha256": "8b20a64db8e102f1de26853ce8bc97fbd601bb18b4a5162b7d6e0192e821c0f3",
+          "scriptSha256": "71732d0406bab652c6420625aa063bb4b93fb1cfbf4e2c078dd636c5baffcfbe",
           "lineId": "us-02-l01",
           "sceneId": "us-02-s01",
           "speaker": "イマニ",
@@ -2745,7 +2745,7 @@
         },
         {
           "episode": "us-05",
-          "scriptSha256": "22281884b3dd6c425613c8e700f85fd7c98e65a6f090b29a4dfa86684125a2dc",
+          "scriptSha256": "19801b40492355aa636038543c43d7b20dacf94c8856ad153bc90e9f3fe426c1",
           "lineId": "us-05-l21",
           "sceneId": "us-05-s11",
           "speaker": "イマニ",
@@ -2779,7 +2779,7 @@
       "auditionCues": [
         {
           "episode": "sn-01",
-          "scriptSha256": "d1d8806db208cee51d650b482b229b9b0d867fc9ed09f86d999f0b706f08e4eb",
+          "scriptSha256": "aff3cf25a26d094b0278a03f66b53f0527dc233989b7e0f710d161cccb77da5d",
           "lineId": "sn-01-l12",
           "sceneId": "sn-01-s06",
           "speaker": "チャーリー",
@@ -2790,7 +2790,7 @@
         },
         {
           "episode": "sn-12",
-          "scriptSha256": "81045153815134f4f9618b64e31ea5c9e0b610593461770dd2b6cfa77df526d7",
+          "scriptSha256": "b490d402700d8c1cebd9c2ab393224a1f1245cab7da003a2b4075c1872a8537c",
           "lineId": "sn-12-l25",
           "sceneId": "sn-12-s12",
           "speaker": "チャーリー",
@@ -2991,7 +2991,7 @@
       "auditionCues": [
         {
           "episode": "ke-01",
-          "scriptSha256": "e01763435393d7283753323f244a20cb982088d87362d2f67b1c812d9a9349a3",
+          "scriptSha256": "d9e32587c48006d3702b3729c1645fc343478e3bf2ca4403687a2142f799d651",
           "lineId": "ke-01-l04",
           "sceneId": "ke-01-s02",
           "speaker": "ファリダ",
@@ -3002,7 +3002,7 @@
         },
         {
           "episode": "ke-12",
-          "scriptSha256": "1f999e6035bb376f455d4317e32f9521958d72e8cd678b2ea5951e55ee183c0c",
+          "scriptSha256": "9a1692abaf322049578f241093892e2d40fbcfa4a47a8b3d2595ee6cc64c4a9b",
           "lineId": "ke-12-l14",
           "sceneId": "ke-12-s06",
           "speaker": "ファリダ",
@@ -3033,7 +3033,7 @@
       "auditionCues": [
         {
           "episode": "us-06",
-          "scriptSha256": "e2906308a11d165b0eb75ad53a04b1e331f8ab1eb208aa93db2122552bee1d22",
+          "scriptSha256": "9b2d04b3a533b731a82b7a778c70bb6f159a0064e0ff4d4e36abd2ba23d34329",
           "lineId": "us-06-l09",
           "sceneId": "us-06-s04",
           "speaker": "ダニ",
@@ -3044,7 +3044,7 @@
         },
         {
           "episode": "us-12",
-          "scriptSha256": "22a2f5cfd893e3b175f677a6ebc99f031f62d4db6ac77be3a812e90c1ddd0506",
+          "scriptSha256": "94033ebc60ee9030dbee7b62023cff7ff974fdde07face52c771604ebc148640",
           "lineId": "us-12-l08",
           "sceneId": "us-12-s04",
           "speaker": "ダニ",
@@ -3199,7 +3199,7 @@
       "auditionCues": [
         {
           "episode": "ke-03",
-          "scriptSha256": "ca8664c8b5dadc60fdc0b240aa85e7e75f27c9d47c82d03cea4493f7189c6197",
+          "scriptSha256": "ea950a9bbce13e3db6cea040b7c7821b75f835e3f16998654e70ed8b12b17bf9",
           "lineId": "ke-03-l07",
           "sceneId": "ke-03-s03",
           "speaker": "ハミシ",
@@ -3210,7 +3210,7 @@
         },
         {
           "episode": "ke-12",
-          "scriptSha256": "1f999e6035bb376f455d4317e32f9521958d72e8cd678b2ea5951e55ee183c0c",
+          "scriptSha256": "9a1692abaf322049578f241093892e2d40fbcfa4a47a8b3d2595ee6cc64c4a9b",
           "lineId": "ke-12-l12",
           "sceneId": "ke-12-s06",
           "speaker": "ハミシ",
@@ -3398,7 +3398,7 @@
       "auditionCues": [
         {
           "episode": "zf-01",
-          "scriptSha256": "c1025efc6ec021b771afa54a5941e536fcc1ac0091181561ce4354163a068fbb",
+          "scriptSha256": "7aeca9b0c8410f3f3bc381a65cb788f67f2721cf9ab06728b9cacc0686f84c7c",
           "lineId": "zf-01-l10",
           "sceneId": "zf-01-s05",
           "speaker": "タンディ",
@@ -3409,14 +3409,14 @@
         },
         {
           "episode": "zf-08",
-          "scriptSha256": "c8d4f8b9f0f977f3508885d2a5e985cc2c017efa0412bb6794fa7036b8894b4c",
+          "scriptSha256": "df2ce00eac65f2cf156f77c27e5aec0d4a1b5a79ecfec70fbdcc7ff6cc16012d",
           "lineId": "zf-08-l12",
           "sceneId": "zf-08-s05",
           "speaker": "タンディ",
           "sourceIdentity": "タンディ",
           "delivery": "direct",
-          "en": "What time do you have to leave here to make it to dinner?",
-          "ja": "お夕飯に間に合うには、ここを何時に出ればいいですか？"
+          "en": "What time do you need to leave town to have dinner with your sister?",
+          "ja": "お姉さんと夕飯を食べるには、何時に町を出れば間に合いますか？"
         }
       ],
       "voiceStatus": "unassigned",
@@ -3520,7 +3520,7 @@
       "auditionCues": [
         {
           "episode": "us-06",
-          "scriptSha256": "e2906308a11d165b0eb75ad53a04b1e331f8ab1eb208aa93db2122552bee1d22",
+          "scriptSha256": "9b2d04b3a533b731a82b7a778c70bb6f159a0064e0ff4d4e36abd2ba23d34329",
           "lineId": "us-06-l13",
           "sceneId": "us-06-s06",
           "speaker": "カウント",
@@ -3531,7 +3531,7 @@
         },
         {
           "episode": "us-11",
-          "scriptSha256": "87ce521a5e2e4d58a071fbdb9868f66e9aab9905d486e59250bd312973819290",
+          "scriptSha256": "34fd3ff2e2c4401baa5867d94cc79cc4170f6255beed54b06c42931f52f99fa7",
           "lineId": "us-11-l22",
           "sceneId": "us-11-s11",
           "speaker": "カウント",
@@ -4298,7 +4298,7 @@
       "auditionCues": [
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l09",
           "sceneId": "us-01-s05",
           "speaker": "店主",
@@ -4309,7 +4309,7 @@
         },
         {
           "episode": "us-05",
-          "scriptSha256": "22281884b3dd6c425613c8e700f85fd7c98e65a6f090b29a4dfa86684125a2dc",
+          "scriptSha256": "19801b40492355aa636038543c43d7b20dacf94c8856ad153bc90e9f3fe426c1",
           "lineId": "us-05-l15",
           "sceneId": "us-05-s08",
           "speaker": "店主",
@@ -4606,7 +4606,7 @@
       "auditionCues": [
         {
           "episode": "ke-07",
-          "scriptSha256": "d8e98a903ee4aa530f7e4b661989b1ddb3b51b45913e6be5bcbe4a1a82aec71b",
+          "scriptSha256": "c27da9b562050e8b46b9046457e97488377bc42207009250d385b693b1f2d2c3",
           "lineId": "ke-07-l01",
           "sceneId": "ke-07-s01",
           "speaker": "鍵括り",
@@ -4617,14 +4617,14 @@
         },
         {
           "episode": "ke-11",
-          "scriptSha256": "e652b4984a7b0468b3487c65b2c0f92555f7965595bf4007fa3d8e4003b2e394",
+          "scriptSha256": "440fb59c4242c4f4ad464e600364e6e62577846bb98f49e29561e26b5b70bdf4",
           "lineId": "ke-11-l10",
           "sceneId": "ke-11-s05",
           "speaker": "鍵括り",
           "sourceIdentity": "鍵括り",
           "delivery": "direct",
-          "en": "She asked me much the same thing about you.",
-          "ja": "あちらもあなたのことをそう言ってましたよ。"
+          "en": "Funny you should ask. She wants to see how you set up, too.",
+          "ja": "そりゃ面白い。あちらもあなたの支度を見たいそうですよ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -5207,7 +5207,7 @@
       "auditionCues": [
         {
           "episode": "us-10",
-          "scriptSha256": "778a5db712978cac9b1373f5de651bf5608e050c169824e8b7cac4957a6d998a",
+          "scriptSha256": "76fff2745871cf9d5644edda24abfe94e06598ba1e71821dc189b30b7dfaa0a9",
           "lineId": "us-10-l03",
           "sceneId": "us-10-s02",
           "speaker": "レイラ",
@@ -5218,7 +5218,7 @@
         },
         {
           "episode": "us-11",
-          "scriptSha256": "87ce521a5e2e4d58a071fbdb9868f66e9aab9905d486e59250bd312973819290",
+          "scriptSha256": "34fd3ff2e2c4401baa5867d94cc79cc4170f6255beed54b06c42931f52f99fa7",
           "lineId": "us-11-l18",
           "sceneId": "us-11-s09",
           "speaker": "レイラ",
@@ -5244,7 +5244,7 @@
       "auditionCues": [
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l18",
           "sceneId": "zf-07-s09",
           "speaker": "旅行者",
@@ -5255,7 +5255,7 @@
         },
         {
           "episode": "zf-08",
-          "scriptSha256": "c8d4f8b9f0f977f3508885d2a5e985cc2c017efa0412bb6794fa7036b8894b4c",
+          "scriptSha256": "df2ce00eac65f2cf156f77c27e5aec0d4a1b5a79ecfec70fbdcc7ff6cc16012d",
           "lineId": "zf-08-l26",
           "sceneId": "zf-08-s11",
           "speaker": "旅行者",
@@ -5394,7 +5394,7 @@
       "auditionCues": [
         {
           "episode": "ke-05",
-          "scriptSha256": "f4ae1d4e80adb3621db56c0e5ee16a4472f7e8633a576def66ab645ed5dcab97",
+          "scriptSha256": "c31d7c115c6b2dfa2d7a3adfaab9537a1ce0571760ea23964b3f7e748d91bdec",
           "lineId": "ke-05-l02",
           "sceneId": "ke-05-s01",
           "speaker": "持ち主",
@@ -5405,7 +5405,7 @@
         },
         {
           "episode": "ke-11",
-          "scriptSha256": "e652b4984a7b0468b3487c65b2c0f92555f7965595bf4007fa3d8e4003b2e394",
+          "scriptSha256": "440fb59c4242c4f4ad464e600364e6e62577846bb98f49e29561e26b5b70bdf4",
           "lineId": "ke-11-l04",
           "sceneId": "ke-11-s02",
           "speaker": "持ち主",
@@ -6176,7 +6176,7 @@
       "auditionCues": [
         {
           "episode": "sn-04",
-          "scriptSha256": "3a25c72d5d1459eaa95c55620e4c844729285833f6613f26efbd58bdfbd1e758",
+          "scriptSha256": "0446a8110bfe8dfe06afba07cff7eef20acf0ccd78f70d2f83aef28b9f2a4af6",
           "lineId": "sn-04-l15",
           "sceneId": "sn-04-s08",
           "speaker": "娘",
@@ -6187,7 +6187,7 @@
         },
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l19",
           "sceneId": "sn-09-s08",
           "speaker": "娘",
@@ -7060,7 +7060,7 @@
       "auditionCues": [
         {
           "episode": "ke-08",
-          "scriptSha256": "1c40acd61a412e444d26e9cd1185ee646d1eaa656ae909e9c84b7051ff041204",
+          "scriptSha256": "930077a4c6b6407b1267e6c2dbe189e31834d278474982117cc75fa39fc137c8",
           "lineId": "ke-08-l10",
           "sceneId": "ke-08-s05",
           "speaker": "客",
@@ -7071,7 +7071,7 @@
         },
         {
           "episode": "ke-08",
-          "scriptSha256": "1c40acd61a412e444d26e9cd1185ee646d1eaa656ae909e9c84b7051ff041204",
+          "scriptSha256": "930077a4c6b6407b1267e6c2dbe189e31834d278474982117cc75fa39fc137c8",
           "lineId": "ke-08-l23",
           "sceneId": "ke-08-s10",
           "speaker": "客",
@@ -7499,7 +7499,7 @@
       "auditionCues": [
         {
           "episode": "zf-09",
-          "scriptSha256": "8090756436cf8940c15015a7c5722672a4a6505eaaefa42f9771614cc4e5333e",
+          "scriptSha256": "d57b5b2baf2dfbe194fe0b47f4cd3cf0e291fa6fe0168f49fc4aca5d15ba9fb9",
           "lineId": "zf-09-l01",
           "sceneId": "zf-09-s01",
           "speaker": "旅行者",
@@ -7510,7 +7510,7 @@
         },
         {
           "episode": "zf-09",
-          "scriptSha256": "8090756436cf8940c15015a7c5722672a4a6505eaaefa42f9771614cc4e5333e",
+          "scriptSha256": "d57b5b2baf2dfbe194fe0b47f4cd3cf0e291fa6fe0168f49fc4aca5d15ba9fb9",
           "lineId": "zf-09-l15",
           "sceneId": "zf-09-s08",
           "speaker": "旅行者",
@@ -7574,7 +7574,7 @@
       "auditionCues": [
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l23",
           "sceneId": "us-01-s12",
           "speaker": "旅人",
@@ -7585,7 +7585,7 @@
         },
         {
           "episode": "us-03",
-          "scriptSha256": "05e7b88ca1c93e9c38cbca83a06d2d850251bd8b67bb49695c54129af9cb2ad4",
+          "scriptSha256": "b109434ccf2ff2d4a5e88a7339ab7bef4e00be4aa555e02a9aa199e6b9ba8e72",
           "lineId": "us-03-l11",
           "sceneId": "us-03-s06",
           "speaker": "旅人",
@@ -7718,7 +7718,7 @@
       "auditionCues": [
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l01",
           "sceneId": "sn-09-s01",
           "speaker": "子ども",
@@ -7729,7 +7729,7 @@
         },
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l07",
           "sceneId": "sn-09-s04",
           "speaker": "子ども",
@@ -7756,7 +7756,7 @@
       "auditionCues": [
         {
           "episode": "us-08",
-          "scriptSha256": "3323f0d72888f77237140bd7f10764904185ef8b2856b38da81a2a2aa0e1e7b3",
+          "scriptSha256": "d370006e4683ad5e7360c7f835404d9805de3428eeb64f11ec40b2bfbbdd168a",
           "lineId": "us-08-l19",
           "sceneId": "us-08-s10",
           "speaker": "撮影担当",
@@ -7767,7 +7767,7 @@
         },
         {
           "episode": "us-11",
-          "scriptSha256": "87ce521a5e2e4d58a071fbdb9868f66e9aab9905d486e59250bd312973819290",
+          "scriptSha256": "34fd3ff2e2c4401baa5867d94cc79cc4170f6255beed54b06c42931f52f99fa7",
           "lineId": "us-11-l15",
           "sceneId": "us-11-s08",
           "speaker": "撮影担当",
@@ -7793,7 +7793,7 @@
       "auditionCues": [
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l16",
           "sceneId": "zf-07-s08",
           "speaker": "父親",
@@ -7804,7 +7804,7 @@
         },
         {
           "episode": "zf-08",
-          "scriptSha256": "c8d4f8b9f0f977f3508885d2a5e985cc2c017efa0412bb6794fa7036b8894b4c",
+          "scriptSha256": "df2ce00eac65f2cf156f77c27e5aec0d4a1b5a79ecfec70fbdcc7ff6cc16012d",
           "lineId": "zf-08-l21",
           "sceneId": "zf-08-s09",
           "speaker": "父親",
@@ -8379,7 +8379,7 @@
       "auditionCues": [
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l02",
           "sceneId": "us-01-s01",
           "speaker": "乗客",
@@ -8390,7 +8390,7 @@
         },
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l05",
           "sceneId": "us-01-s03",
           "speaker": "乗客",
@@ -9826,7 +9826,7 @@
       "auditionCues": [
         {
           "episode": "us-07",
-          "scriptSha256": "296cb3e271673c123e11989073ddb59a88354ac6e33f0066a6b8a35080de2cc1",
+          "scriptSha256": "cbdc5b16effd4a814bd0039ddba3ea301c50d7a61ea2cbccfe0343e5de9ba811",
           "lineId": "us-07-l16",
           "sceneId": "us-07-s08",
           "speaker": "知人",
@@ -9837,7 +9837,7 @@
         },
         {
           "episode": "us-07",
-          "scriptSha256": "296cb3e271673c123e11989073ddb59a88354ac6e33f0066a6b8a35080de2cc1",
+          "scriptSha256": "cbdc5b16effd4a814bd0039ddba3ea301c50d7a61ea2cbccfe0343e5de9ba811",
           "lineId": "us-07-l18",
           "sceneId": "us-07-s09",
           "speaker": "知人",
@@ -9934,7 +9934,7 @@
       "auditionCues": [
         {
           "episode": "zf-12",
-          "scriptSha256": "899e7b28b16a4d0b51b64272f27e02fe2f9b7ee9d37112ee2d15d08ab40cde0b",
+          "scriptSha256": "e855878cf8268ce6320f9477844ee71d6a9c4fdd2912673aefbbd17f000b686c",
           "lineId": "zf-12-l24",
           "sceneId": "zf-12-s12",
           "speaker": "弟",
@@ -9945,7 +9945,7 @@
         },
         {
           "episode": "zf-12",
-          "scriptSha256": "899e7b28b16a4d0b51b64272f27e02fe2f9b7ee9d37112ee2d15d08ab40cde0b",
+          "scriptSha256": "e855878cf8268ce6320f9477844ee71d6a9c4fdd2912673aefbbd17f000b686c",
           "lineId": "zf-12-l26",
           "sceneId": "zf-12-s12",
           "speaker": "弟",
@@ -10151,7 +10151,7 @@
       "auditionCues": [
         {
           "episode": "ke-10",
-          "scriptSha256": "e17144f2e81ed48eac7565cdb822819740e1767dbec1934734ea3ec8eff58379",
+          "scriptSha256": "4cda74bd55c00299c073c83b142597f7e05c0c7b1f2243a6178c1276f5ff9d2a",
           "lineId": "ke-10-l17",
           "sceneId": "ke-10-s07",
           "speaker": "持ち主",
@@ -10162,7 +10162,7 @@
         },
         {
           "episode": "ke-10",
-          "scriptSha256": "e17144f2e81ed48eac7565cdb822819740e1767dbec1934734ea3ec8eff58379",
+          "scriptSha256": "4cda74bd55c00299c073c83b142597f7e05c0c7b1f2243a6178c1276f5ff9d2a",
           "lineId": "ke-10-l18",
           "sceneId": "ke-10-s08",
           "speaker": "持ち主",
@@ -10333,7 +10333,7 @@
       "auditionCues": [
         {
           "episode": "zf-01",
-          "scriptSha256": "c1025efc6ec021b771afa54a5941e536fcc1ac0091181561ce4354163a068fbb",
+          "scriptSha256": "7aeca9b0c8410f3f3bc381a65cb788f67f2721cf9ab06728b9cacc0686f84c7c",
           "lineId": "zf-01-l23",
           "sceneId": "zf-01-s11",
           "speaker": "宿の人",
@@ -10344,7 +10344,7 @@
         },
         {
           "episode": "zf-04",
-          "scriptSha256": "15eeb9eab88ab038644596bc1c492eab5396403393ae15a582cb787a77954a3f",
+          "scriptSha256": "4a02463ba1294e07db4ba94386663c0143bb3701c630787cc9fd4eea9270939f",
           "lineId": "zf-04-l11",
           "sceneId": "zf-04-s05",
           "speaker": "宿の人",
@@ -10657,7 +10657,7 @@
       "auditionCues": [
         {
           "episode": "zf-08",
-          "scriptSha256": "c8d4f8b9f0f977f3508885d2a5e985cc2c017efa0412bb6794fa7036b8894b4c",
+          "scriptSha256": "df2ce00eac65f2cf156f77c27e5aec0d4a1b5a79ecfec70fbdcc7ff6cc16012d",
           "lineId": "zf-08-l18",
           "sceneId": "zf-08-s08",
           "speaker": "子ども",
@@ -10668,7 +10668,7 @@
         },
         {
           "episode": "zf-08",
-          "scriptSha256": "c8d4f8b9f0f977f3508885d2a5e985cc2c017efa0412bb6794fa7036b8894b4c",
+          "scriptSha256": "df2ce00eac65f2cf156f77c27e5aec0d4a1b5a79ecfec70fbdcc7ff6cc16012d",
           "lineId": "zf-08-l22",
           "sceneId": "zf-08-s09",
           "speaker": "子ども",
@@ -11162,7 +11162,7 @@
       "auditionCues": [
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l08",
           "sceneId": "zf-07-s04",
           "speaker": "会場係",
@@ -11173,7 +11173,7 @@
         },
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l19",
           "sceneId": "zf-07-s09",
           "speaker": "会場係",
@@ -11234,18 +11234,18 @@
       "auditionCues": [
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l20",
           "sceneId": "sn-09-s09",
           "speaker": "子ども",
           "sourceIdentity": "大陸側の前席の子",
           "delivery": "direct",
-          "en": "Is it going to open its hand again?",
-          "ja": "また手を開くの？"
+          "en": "Do you think it'll open up again?",
+          "ja": "あの手、また開くと思う？"
         },
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l24",
           "sceneId": "sn-09-s11",
           "speaker": "子ども",
@@ -11270,7 +11270,7 @@
       "auditionCues": [
         {
           "episode": "sn-04",
-          "scriptSha256": "3a25c72d5d1459eaa95c55620e4c844729285833f6613f26efbd58bdfbd1e758",
+          "scriptSha256": "0446a8110bfe8dfe06afba07cff7eef20acf0ccd78f70d2f83aef28b9f2a4af6",
           "lineId": "sn-04-l04",
           "sceneId": "sn-04-s02",
           "speaker": "近所の人",
@@ -11281,7 +11281,7 @@
         },
         {
           "episode": "sn-04",
-          "scriptSha256": "3a25c72d5d1459eaa95c55620e4c844729285833f6613f26efbd58bdfbd1e758",
+          "scriptSha256": "0446a8110bfe8dfe06afba07cff7eef20acf0ccd78f70d2f83aef28b9f2a4af6",
           "lineId": "sn-04-l05",
           "sceneId": "sn-04-s03",
           "speaker": "近所の人",
@@ -11453,7 +11453,7 @@
       "auditionCues": [
         {
           "episode": "ke-09",
-          "scriptSha256": "04aaa7abd2f04d6ec2b1074bcb3cdc351ea86b8abf637aae5a618a974972dd99",
+          "scriptSha256": "fb3968fedeff11f4c699925cb539fe5db72560f5eb34931fa7d538a6b988ba86",
           "lineId": "ke-09-l02",
           "sceneId": "ke-09-s01",
           "speaker": "店の人",
@@ -11464,7 +11464,7 @@
         },
         {
           "episode": "ke-12",
-          "scriptSha256": "1f999e6035bb376f455d4317e32f9521958d72e8cd678b2ea5951e55ee183c0c",
+          "scriptSha256": "9a1692abaf322049578f241093892e2d40fbcfa4a47a8b3d2595ee6cc64c4a9b",
           "lineId": "ke-12-l01",
           "sceneId": "ke-12-s01",
           "speaker": "店の人",
@@ -11599,7 +11599,7 @@
       "auditionCues": [
         {
           "episode": "sn-06",
-          "scriptSha256": "14afee54f3bf2f33ec1bcf7497331aad9f916f509c00dfcaf7ba284e3f716858",
+          "scriptSha256": "43b24727f56f6042a16e19921fa3fd1db7d5e1db3d0cba6acacc2b6df85359f7",
           "lineId": "sn-06-l11",
           "sceneId": "sn-06-s06",
           "speaker": "店主",
@@ -11610,7 +11610,7 @@
         },
         {
           "episode": "sn-10",
-          "scriptSha256": "a01c7b9ea51eecc81038a47cf5a40a0c4f7128b4adc3499e54af048d4108ed82",
+          "scriptSha256": "448dc8c6c23e33cb2d94d6699391dea0bce363156c386723ffccbdb14f2cc14f",
           "lineId": "sn-10-l22",
           "sceneId": "sn-10-s11",
           "speaker": "店主",
@@ -11635,7 +11635,7 @@
       "auditionCues": [
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l04",
           "sceneId": "sn-09-s02",
           "speaker": "観客",
@@ -11646,7 +11646,7 @@
         },
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l06",
           "sceneId": "sn-09-s03",
           "speaker": "観客",
@@ -11924,7 +11924,7 @@
       "auditionCues": [
         {
           "episode": "ke-06",
-          "scriptSha256": "e6114e8450dc4b2eef446958cadb2a538f1d69b2f3269fff09fdbdeb55ece72f",
+          "scriptSha256": "a24ccbde1e6e4636c29ca027e0d9ff1469a74f358259e09e14d9773d74cf2e06",
           "lineId": "ke-06-l07",
           "sceneId": "ke-06-s04",
           "speaker": "客",
@@ -11935,7 +11935,7 @@
         },
         {
           "episode": "ke-06",
-          "scriptSha256": "e6114e8450dc4b2eef446958cadb2a538f1d69b2f3269fff09fdbdeb55ece72f",
+          "scriptSha256": "a24ccbde1e6e4636c29ca027e0d9ff1469a74f358259e09e14d9773d74cf2e06",
           "lineId": "ke-06-l09",
           "sceneId": "ke-06-s04",
           "speaker": "客",
@@ -12035,7 +12035,7 @@
       "auditionCues": [
         {
           "episode": "us-04",
-          "scriptSha256": "0230e9d646c6912c6002906df3f0636cab7846b21a6c27876d9c1bdf4c15b8e7",
+          "scriptSha256": "d8181c9d2236f3335cbbb00cd7557b6c57945bc9f96bb4dfabbaea62366fbeae",
           "lineId": "us-04-l12",
           "sceneId": "us-04-s06",
           "speaker": "客",
@@ -12185,7 +12185,7 @@
       "auditionCues": [
         {
           "episode": "ke-03",
-          "scriptSha256": "ca8664c8b5dadc60fdc0b240aa85e7e75f27c9d47c82d03cea4493f7189c6197",
+          "scriptSha256": "ea950a9bbce13e3db6cea040b7c7821b75f835e3f16998654e70ed8b12b17bf9",
           "lineId": "ke-03-l13",
           "sceneId": "ke-03-s06",
           "speaker": "店主",
@@ -12435,7 +12435,7 @@
       "auditionCues": [
         {
           "episode": "sn-10",
-          "scriptSha256": "a01c7b9ea51eecc81038a47cf5a40a0c4f7128b4adc3499e54af048d4108ed82",
+          "scriptSha256": "448dc8c6c23e33cb2d94d6699391dea0bce363156c386723ffccbdb14f2cc14f",
           "lineId": "sn-10-l14",
           "sceneId": "sn-10-s07",
           "speaker": "撮影担当",
@@ -12460,7 +12460,7 @@
       "auditionCues": [
         {
           "episode": "sn-12",
-          "scriptSha256": "81045153815134f4f9618b64e31ea5c9e0b610593461770dd2b6cfa77df526d7",
+          "scriptSha256": "b490d402700d8c1cebd9c2ab393224a1f1245cab7da003a2b4075c1872a8537c",
           "lineId": "sn-12-l24",
           "sceneId": "sn-12-s11",
           "speaker": "運転手",
@@ -12660,7 +12660,7 @@
       "auditionCues": [
         {
           "episode": "sn-04",
-          "scriptSha256": "3a25c72d5d1459eaa95c55620e4c844729285833f6613f26efbd58bdfbd1e758",
+          "scriptSha256": "0446a8110bfe8dfe06afba07cff7eef20acf0ccd78f70d2f83aef28b9f2a4af6",
           "lineId": "sn-04-l24",
           "sceneId": "sn-04-s12",
           "speaker": "船で働く友人",
@@ -13010,7 +13010,7 @@
       "auditionCues": [
         {
           "episode": "ke-11",
-          "scriptSha256": "e652b4984a7b0468b3487c65b2c0f92555f7965595bf4007fa3d8e4003b2e394",
+          "scriptSha256": "440fb59c4242c4f4ad464e600364e6e62577846bb98f49e29561e26b5b70bdf4",
           "lineId": "ke-11-l13",
           "sceneId": "ke-11-s07",
           "speaker": "客",
@@ -13435,7 +13435,7 @@
       "auditionCues": [
         {
           "episode": "sn-08",
-          "scriptSha256": "4fc56958a8f0a6a2541ee39caf29bf505cf5eba3850cc9ea07947279015bbf45",
+          "scriptSha256": "fd662eddbac4834c0091798e364bb86e989907bc051d322ea56d8e13a1b59972",
           "lineId": "sn-08-l11",
           "sceneId": "sn-08-s05",
           "speaker": "近所の人",
@@ -13685,7 +13685,7 @@
       "auditionCues": [
         {
           "episode": "sn-06",
-          "scriptSha256": "14afee54f3bf2f33ec1bcf7497331aad9f916f509c00dfcaf7ba284e3f716858",
+          "scriptSha256": "43b24727f56f6042a16e19921fa3fd1db7d5e1db3d0cba6acacc2b6df85359f7",
           "lineId": "sn-06-l02",
           "sceneId": "sn-06-s01",
           "speaker": "近所の人",
@@ -13860,7 +13860,7 @@
       "auditionCues": [
         {
           "episode": "sn-04",
-          "scriptSha256": "3a25c72d5d1459eaa95c55620e4c844729285833f6613f26efbd58bdfbd1e758",
+          "scriptSha256": "0446a8110bfe8dfe06afba07cff7eef20acf0ccd78f70d2f83aef28b9f2a4af6",
           "lineId": "sn-04-l13",
           "sceneId": "sn-04-s07",
           "speaker": "友人",
@@ -14085,7 +14085,7 @@
       "auditionCues": [
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l12",
           "sceneId": "zf-07-s06",
           "speaker": "子ども",
@@ -14135,7 +14135,7 @@
       "auditionCues": [
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l08",
           "sceneId": "us-01-s04",
           "speaker": "店員",
@@ -14260,7 +14260,7 @@
       "auditionCues": [
         {
           "episode": "us-04",
-          "scriptSha256": "0230e9d646c6912c6002906df3f0636cab7846b21a6c27876d9c1bdf4c15b8e7",
+          "scriptSha256": "d8181c9d2236f3335cbbb00cd7557b6c57945bc9f96bb4dfabbaea62366fbeae",
           "lineId": "us-04-l06",
           "sceneId": "us-04-s03",
           "speaker": "客",
@@ -14760,7 +14760,7 @@
       "auditionCues": [
         {
           "episode": "us-10",
-          "scriptSha256": "778a5db712978cac9b1373f5de651bf5608e050c169824e8b7cac4957a6d998a",
+          "scriptSha256": "76fff2745871cf9d5644edda24abfe94e06598ba1e71821dc189b30b7dfaa0a9",
           "lineId": "us-10-l04",
           "sceneId": "us-10-s02",
           "speaker": "友人",
@@ -14910,7 +14910,7 @@
       "auditionCues": [
         {
           "episode": "sn-01",
-          "scriptSha256": "d1d8806db208cee51d650b482b229b9b0d867fc9ed09f86d999f0b706f08e4eb",
+          "scriptSha256": "aff3cf25a26d094b0278a03f66b53f0527dc233989b7e0f710d161cccb77da5d",
           "lineId": "sn-01-l27",
           "sceneId": "sn-01-s12",
           "speaker": "旅人",
@@ -14960,7 +14960,7 @@
       "auditionCues": [
         {
           "episode": "sn-06",
-          "scriptSha256": "14afee54f3bf2f33ec1bcf7497331aad9f916f509c00dfcaf7ba284e3f716858",
+          "scriptSha256": "43b24727f56f6042a16e19921fa3fd1db7d5e1db3d0cba6acacc2b6df85359f7",
           "lineId": "sn-06-l15",
           "sceneId": "sn-06-s08",
           "speaker": "会場の人",
@@ -15010,7 +15010,7 @@
       "auditionCues": [
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l14",
           "sceneId": "zf-07-s07",
           "speaker": "客",
@@ -15085,7 +15085,7 @@
       "auditionCues": [
         {
           "episode": "ke-04",
-          "scriptSha256": "ae334fea73c11c21991ee2f5df8d8f538084e4bb553b9bdd0012b8a5547aa002",
+          "scriptSha256": "83eca7a4e60b458d388df5958105a376ddef80d303f75b6093e4282cb92380ed",
           "lineId": "ke-04-l04",
           "sceneId": "ke-04-s02",
           "speaker": "店主",
@@ -15235,7 +15235,7 @@
       "auditionCues": [
         {
           "episode": "sn-06",
-          "scriptSha256": "14afee54f3bf2f33ec1bcf7497331aad9f916f509c00dfcaf7ba284e3f716858",
+          "scriptSha256": "43b24727f56f6042a16e19921fa3fd1db7d5e1db3d0cba6acacc2b6df85359f7",
           "lineId": "sn-06-l08",
           "sceneId": "sn-06-s04",
           "speaker": "会場の人",
@@ -15260,7 +15260,7 @@
       "auditionCues": [
         {
           "episode": "sn-09",
-          "scriptSha256": "1c0d1b0dce41339e8211925d0849677225dfdb1a1cc7f1e60753c07204c04582",
+          "scriptSha256": "78829d3a3085600b87de76d0f548ec4e43b3cac3744037ad4356edce1cbc1972",
           "lineId": "sn-09-l10",
           "sceneId": "sn-09-s05",
           "speaker": "親",
@@ -15285,7 +15285,7 @@
       "auditionCues": [
         {
           "episode": "us-12",
-          "scriptSha256": "22a2f5cfd893e3b175f677a6ebc99f031f62d4db6ac77be3a812e90c1ddd0506",
+          "scriptSha256": "94033ebc60ee9030dbee7b62023cff7ff974fdde07face52c771604ebc148640",
           "lineId": "us-12-l27",
           "sceneId": "us-12-s14",
           "speaker": "乗客",
@@ -15310,7 +15310,7 @@
       "auditionCues": [
         {
           "episode": "us-12",
-          "scriptSha256": "22a2f5cfd893e3b175f677a6ebc99f031f62d4db6ac77be3a812e90c1ddd0506",
+          "scriptSha256": "94033ebc60ee9030dbee7b62023cff7ff974fdde07face52c771604ebc148640",
           "lineId": "us-12-l25",
           "sceneId": "us-12-s13",
           "speaker": "友人",
@@ -15410,7 +15410,7 @@
       "auditionCues": [
         {
           "episode": "us-11",
-          "scriptSha256": "87ce521a5e2e4d58a071fbdb9868f66e9aab9905d486e59250bd312973819290",
+          "scriptSha256": "34fd3ff2e2c4401baa5867d94cc79cc4170f6255beed54b06c42931f52f99fa7",
           "lineId": "us-11-l10",
           "sceneId": "us-11-s05",
           "speaker": "客",
@@ -15435,14 +15435,14 @@
       "auditionCues": [
         {
           "episode": "zf-01",
-          "scriptSha256": "c1025efc6ec021b771afa54a5941e536fcc1ac0091181561ce4354163a068fbb",
+          "scriptSha256": "7aeca9b0c8410f3f3bc381a65cb788f67f2721cf9ab06728b9cacc0686f84c7c",
           "lineId": "zf-01-l18",
           "sceneId": "zf-01-s08",
           "speaker": "宿の客",
           "sourceIdentity": "濡れた靴の相部屋の客",
           "delivery": "direct",
-          "en": "Since lunch. I'd hang on to those sandals if I were you.",
-          "ja": "昼からだよ。僕ならそのサンダル、大事にするね。"
+          "en": "Since lunch. You'll be glad you brought those sandals.",
+          "ja": "昼からだよ。そのサンダル、持ってきてよかったって思うぞ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -15460,7 +15460,7 @@
       "auditionCues": [
         {
           "episode": "sn-08",
-          "scriptSha256": "4fc56958a8f0a6a2541ee39caf29bf505cf5eba3850cc9ea07947279015bbf45",
+          "scriptSha256": "fd662eddbac4834c0091798e364bb86e989907bc051d322ea56d8e13a1b59972",
           "lineId": "sn-08-l04",
           "sceneId": "sn-08-s02",
           "speaker": "子ども",
@@ -15485,7 +15485,7 @@
       "auditionCues": [
         {
           "episode": "zf-07",
-          "scriptSha256": "00111bf5fb5c51fabfbcaadbe054d69cacafe6f07934b9f6478afa9d23401c52",
+          "scriptSha256": "261552cada0c9c1f2e51a033f410012e315e0525f45f2f9c5c846883b14fadee",
           "lineId": "zf-07-l01",
           "sceneId": "zf-07-s01",
           "speaker": "旅行者",
@@ -15510,7 +15510,7 @@
       "auditionCues": [
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l11",
           "sceneId": "us-01-s06",
           "speaker": "客",
@@ -15560,7 +15560,7 @@
       "auditionCues": [
         {
           "episode": "us-01",
-          "scriptSha256": "7728b929a89b72dd6c2a27bd122759e349a6e9684a0ed5a436b57cab3750b1e3",
+          "scriptSha256": "3e753c53edfbb2b8b426465339ef0d0dce1bbe9b5a70abcb6c52abc68c6c0426",
           "lineId": "us-01-l17",
           "sceneId": "us-01-s09",
           "speaker": "通行人",
@@ -15585,7 +15585,7 @@
       "auditionCues": [
         {
           "episode": "sn-10",
-          "scriptSha256": "a01c7b9ea51eecc81038a47cf5a40a0c4f7128b4adc3499e54af048d4108ed82",
+          "scriptSha256": "448dc8c6c23e33cb2d94d6699391dea0bce363156c386723ffccbdb14f2cc14f",
           "lineId": "sn-10-l21",
           "sceneId": "sn-10-s10",
           "speaker": "大工",
@@ -15610,7 +15610,7 @@
       "auditionCues": [
         {
           "episode": "ke-08",
-          "scriptSha256": "1c40acd61a412e444d26e9cd1185ee646d1eaa656ae909e9c84b7051ff041204",
+          "scriptSha256": "930077a4c6b6407b1267e6c2dbe189e31834d278474982117cc75fa39fc137c8",
           "lineId": "ke-08-l20",
           "sceneId": "ke-08-s09",
           "speaker": "客",

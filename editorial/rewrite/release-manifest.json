@@ -4799,6 +4799,693 @@
         }
       ]
     },
+    "sg-08": {
+      "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355",
+      "manga": {
+        "version": "sg-08-manga-v4",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T03:57:55+09:00",
+        "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+        "review": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。\nR56: GPT-6.1 Terra 全8コマ原寸独立再審、前後話・原稿と差替え原画照合。GPT-6.2 Solが全話一覧再比較。旧版・URLを保全。第6話自体は保留中。ザック・自転車の設計変更時は第8話も再照合。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-01.webp",
+            "sha256": "6c048f6bb51f500c4ef8742803982e7f833b93f1ba70c982d35fb7afb334d961",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-02.webp",
+            "sha256": "a6e5cba2a07bca250d7f7bcbcda4786345aae93b0cef872473f0a7b98bb07c0c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-03.webp",
+            "sha256": "4799721c2d526fce2e8b21fd8baab32e7bf0dcbe1a71563f94dc031f9a0c66ea",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-04.webp",
+            "sha256": "5ef3aecb36e00f32de2280ad30bf832e06154c223531865466ac3ea92e10cbc2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-05.webp",
+            "sha256": "485a5bc6c166ab5fb1c9f725c154d983f2e6f785100fd5da76da65315f44b0c9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-06.webp",
+            "sha256": "266da0a41cb8054d08fe5ab0babb640ef95a2e8f886496d624a5a136aba88f48",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-07.webp",
+            "sha256": "30f0bfbcbdccf77c7bd209922d0f792975d883b39aad5a69c85e0a6216b4fab6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sg-08-manga-v4/panel-08.webp",
+            "sha256": "51fef1eef91a7d6330fca880139ee8e4b0eee6702c684cb019cc797ab7804e1e",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "カメラを構えたリナの肩越しに、木漏れ日の壁画を背に立つレンが見える。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "タイマーでの一枚。壁画の下でレンとリナは目をつぶって寄り添っている。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "カメラを持つリナ、レンと、黒い金網かごの自転車から降りたファリド。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ファリドが紙を開き、テーブルに携帯を置く。背景に深緑の自転車。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ファリドが腕を組み、レンとリナが話を聞く。ザック側面に赤茶色の当て布。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "柱廊に立つ二人の肩越しに、自転車を押して遠ざかるファリドの背中が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "夕方、柱のそばに腰を下ろし、レンに手のひらを向けて話すリナ。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夕暮れの路地で歩幅を合わせるレンとリナ。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "sg-08-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-29T03:57:55+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。\nR56: GPT-6.1 Terra 全8コマ原寸独立再審、前後話・原稿と差替え原画照合。GPT-6.2 Solが全話一覧再比較。旧版・URLを保全。第6話自体は保留中。ザック・自転車の設計変更時は第8話も再照合。 自転車は黒い金網前かご、リナの左腕に丸い銀時計。紙と携帯を並べる。黒いサドル、深緑の自転車と荷台。黒いサドル、レンのザック側面の赤茶布を揃え、余分な上部の布を除く。",
+          "references": [
+            "sg-05-manga-v3/panel-04",
+            "sg-06-manga-v3/panel-07",
+            "sg-08-manga-v2 全8枚"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "手前のレンズと奥のレンを木の影で結び、前景の肩で奥行きを取る。"
+            },
+            {
+              "panel": 2,
+              "notes": "額の傾きと閉じたまぶたを揃え、手前の三脚に焦点を奪わせない。"
+            },
+            {
+              "panel": 3,
+              "notes": "店先へ移動。カメラをしまう前のリナを見ながら近づくファリド。 R56: 自転車は黒い金網前かご、リナの左腕に丸い銀時計。"
+            },
+            {
+              "panel": 4,
+              "notes": "ベージュの袖と契約の控えの折り山を別の明度にし、荷物は席の外。 R56: 紙と携帯を並べる。黒いサドル、深緑の自転車と荷台。"
+            },
+            {
+              "panel": 5,
+              "notes": "三人の足場と壁に寄せた自転車を俯瞰。背負い直した鞄の留め具は二つ。 R56: 黒いサドル、レンのザック側面の赤茶布を揃え、余分な上部の布を除く。"
+            },
+            {
+              "panel": 6,
+              "notes": "手前の二人を黒で切り、アーチを通って消える自転車まで通路を確保。"
+            },
+            {
+              "panel": 7,
+              "notes": "窓側の光で頬と聞く姿勢を分け、左の腕時計を保持。"
+            },
+            {
+              "panel": 8,
+              "notes": "左の時計と二本の革ベルト、手の隙間を、歩幅が変わる直前で止める。"
+            }
+          ]
+        }
+      },
+      "published": false,
+      "previousManga": [
+        {
+          "version": "sg-08-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T10:03:00+09:00",
+          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
+          "review": "8コマ独立作画。壁画、写真を撮る順序、リナとレンの髪・服、ファリドと自転車、相談と別れ、触れずに並んで歩く姿を目視。5コマ目は余分な人物と不要なザックを2回の再生成で除いた。壁画・路地は架空の構成で実在店の記録ではない。音声・同期・全方向設定の最終確認は未実施。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-01.webp",
+              "sha256": "8fb751976ed57bca7a39b84d0fa171ce6a9a3cedc3d968a8f5d4a049a16b7768",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-02.webp",
+              "sha256": "5a8ff92f0d2840409f7f82cc62f0a9d06ceac1da58cdfe714b1ac5dfb387d397",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-03.webp",
+              "sha256": "15ee396b94c94bdf546a536d983efee0f55e01ac3ba455679d21de6b62cbc9ff",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-04.webp",
+              "sha256": "82fd54d7ffdf50faed7c494309fffca4b6a6d657fa7bb9f1ea0ee364543e5c15",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-05.webp",
+              "sha256": "40750e3f35c422b87570f73d99dd916e67c6e7afa97487b42a22c16f45cac12d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-06.webp",
+              "sha256": "e8d6950d4b19058a6836c820f42c57ab66ed715e71ffdf4174681b8f8cbf46b8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-07.webp",
+              "sha256": "968fa9dfc5bbc514a305a286f09741e4f212e726a1c3d0e6c2c9bb264ced2088",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-08-manga-v1/panel-08.webp",
+              "sha256": "08d8077d0f661b1e3d0629103f928d037d3c3c40dfb4990b32794e6db64cb278",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "リナが路地の壁画の前でレンの写真を撮る。"
+              },
+              {
+                "panel": 2,
+                "alt": "二人が一緒に写真に収まる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "自転車を押すファリドが二人に声をかける。"
+              },
+              {
+                "panel": 4,
+                "alt": "ファリドが仕事の記録について二人に話す。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "レン、リナ、ファリドの三人が相談する。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "ファリドが自転車を押して路地を去る。"
+              },
+              {
+                "panel": 7,
+                "alt": "リナがレンに話し、レンは真剣に耳を傾ける。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "二人が並んで夕食を探しに歩く。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-08-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-27T12:44:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "同じ街路と食卓の暖色ハッチが連続する。写真を撮る視点、別れ・再会の人物配置をメリハリのある画角に改める。",
+            "references": [
+              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
+              "固定参照の既刊レン・地域別人物画",
+              "第15回までの13話の全コマ比較"
+            ]
+          }
+        },
+        {
+          "version": "sg-08-manga-v2",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-27T20:15:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "旧v1全8コマを独立再制作。リナの橙、レン濃藍・修理済み茶ザック、ファリドの淡茶シャツと口髭、路地、時間順をR16で比較。新候補5はザックの誤りで入替。旧版保存。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-01.webp",
+              "sha256": "6ccadb07f065a521727c98bfc062faaed72bf2c851d2a21d0a269656259f8490",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-02.webp",
+              "sha256": "e8058f5cd123f856c64d514e325ce70bf568815db293dbc76ffc3ae1f1ccdacb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-03.webp",
+              "sha256": "7c6c159f41bae1f3ab31061b3860386737da6267eaf2242f191f9cb794047525",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-04.webp",
+              "sha256": "33040a8a289dd0b297357c8885ff85628f88ccd2fe61adc28970645020fd6e40",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-05.webp",
+              "sha256": "fc4c1623134404b9f1aef503b678da5446e0520782e70ccc8481e396a5120000",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-06.webp",
+              "sha256": "7fd92fbfa923ad7745f097b40e5af36a5f2ffc23b3d08fe802d27f8ec1ab234b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-07.webp",
+              "sha256": "30f0bfbcbdccf77c7bd209922d0f792975d883b39aad5a69c85e0a6216b4fab6",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-08-manga-v2/panel-08.webp",
+              "sha256": "51fef1eef91a7d6330fca880139ee8e4b0eee6702c684cb019cc797ab7804e1e",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "壁画のそばでリナがレンを撮影する。"
+              },
+              {
+                "panel": 2,
+                "alt": "カメラを置いて壁画の前で二人が写真に収まる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "ファリドが店先の二人に近づく。"
+              },
+              {
+                "panel": 4,
+                "alt": "配送の記録を手にしたファリドが事情を話す。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "レン、リナ、ファリドが路地で相談する。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "自転車を押すファリドの背中を見送る二人。"
+              },
+              {
+                "panel": 7,
+                "alt": "リナが記録を確認したいとレンに伝える。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "夕暮れの路地で歩幅を合わせるレンとリナ。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-08-manga-v2",
+            "status": "pass",
+            "checkedAt": "2026-12-27T20:15:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "旧v1全8コマを独立再制作。リナの橙、レン濃藍・修理済み茶ザック、ファリドの淡茶シャツと口髭、路地、時間順をR16で比較。新候補5はザックの誤りで入替。旧版保存。",
+            "references": [
+              "原稿sg-08",
+              "SG05–07 R16固定画",
+              "旧sg-08-manga-v1全8コマ"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "壁画と撮影の視線。"
+              },
+              {
+                "panel": 2,
+                "notes": "一緒に撮るカメラ、二人の顔。"
+              },
+              {
+                "panel": 3,
+                "notes": "ファリドの登場。"
+              },
+              {
+                "panel": 4,
+                "notes": "報酬を示す紙と三人。"
+              },
+              {
+                "panel": 5,
+                "notes": "茶色のザック、三人の相談。"
+              },
+              {
+                "panel": 6,
+                "notes": "ファリドが去る、自転車。"
+              },
+              {
+                "panel": 7,
+                "notes": "リナとレンのみ、言葉と表情。"
+              },
+              {
+                "panel": 8,
+                "notes": "夕方の歩幅とザック。"
+              }
+            ]
+          },
+          "scriptSha256": "aeb992ef1b49d41033c84a1af56b7e5d399de93750207421c69f12ee910af5e3"
+        },
+        {
+          "version": "sg-08-manga-v3",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-28T06:56:50+09:00",
+          "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
+          "review": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-01.webp",
+              "sha256": "6c048f6bb51f500c4ef8742803982e7f833b93f1ba70c982d35fb7afb334d961",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-02.webp",
+              "sha256": "a6e5cba2a07bca250d7f7bcbcda4786345aae93b0cef872473f0a7b98bb07c0c",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-03.webp",
+              "sha256": "7c6c159f41bae1f3ab31061b3860386737da6267eaf2242f191f9cb794047525",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-04.webp",
+              "sha256": "072c14a1d4c00ee25698b98c58f4742d582b634253dfda273ef9298e457e3fe9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-05.webp",
+              "sha256": "b283c539b4f4b8402d6b16bcd8fc6537ac88f328ca69daa11008b410c169aa7f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-06.webp",
+              "sha256": "266da0a41cb8054d08fe5ab0babb640ef95a2e8f886496d624a5a136aba88f48",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-07.webp",
+              "sha256": "30f0bfbcbdccf77c7bd209922d0f792975d883b39aad5a69c85e0a6216b4fab6",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-08-manga-v3/panel-08.webp",
+              "sha256": "51fef1eef91a7d6330fca880139ee8e4b0eee6702c684cb019cc797ab7804e1e",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "カメラを構えたリナの肩越しに、木漏れ日の壁画を背に立つレンが見える。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "タイマーでの一枚。壁画の下でレンとリナは目をつぶって寄り添っている。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "ファリドが店先の二人に近づく。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "ファリドが折った紙を開いて示す。レンとリナが両側からのぞき込む。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "路地の石段の前で、腕を組んだファリドを囲んで相談する三人。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "柱廊に立つ二人の肩越しに、自転車を押して遠ざかるファリドの背中が見える。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "夕方、柱のそばに腰を下ろし、レンに手のひらを向けて話すリナ。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "夕暮れの路地で歩幅を合わせるレンとリナ。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-08-manga-v3",
+            "status": "pass",
+            "checkedAt": "2026-12-28T06:56:50+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。",
+            "references": [
+              "sg-05-manga-v3/panel-04",
+              "sg-06-manga-v3/panel-07",
+              "sg-08-manga-v2 全8枚"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "手前のレンズと奥のレンを木の影で結び、前景の肩で奥行きを取る。"
+              },
+              {
+                "panel": 2,
+                "notes": "額の傾きと閉じたまぶたを揃え、手前の三脚に焦点を奪わせない。"
+              },
+              {
+                "panel": 3,
+                "notes": "店先へ移動。カメラをしまう前のリナを見ながら近づくファリド。"
+              },
+              {
+                "panel": 4,
+                "notes": "ベージュの袖と契約の控えの折り山を別の明度にし、荷物は席の外。"
+              },
+              {
+                "panel": 5,
+                "notes": "三人の足場と壁に寄せた自転車を俯瞰。背負い直した鞄の留め具は二つ。"
+              },
+              {
+                "panel": 6,
+                "notes": "手前の二人を黒で切り、アーチを通って消える自転車まで通路を確保。"
+              },
+              {
+                "panel": 7,
+                "notes": "窓側の光で頬と聞く姿勢を分け、左の腕時計を保持。"
+              },
+              {
+                "panel": 8,
+                "notes": "左の時計と二本の革ベルト、手の隙間を、歩幅が変わる直前で止める。"
+              }
+            ]
+          },
+          "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355"
+        }
+      ],
+      "scriptRevisions": [
+        {
+          "previousScriptSha256": "bb00549f6253483d6b162f59572df490d3be5fb2aea7bd4892cf964039460e11",
+          "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355",
+          "checkedAt": "2026-12-29T01:49:09+09:00",
+          "panels": [
+            5,
+            6,
+            7
+          ],
+          "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。"
+        }
+      ]
+    },
     "sg-09": {
       "scriptSha256": "b4b493a6873fd365d59bcba774e094ce6d904f0796f0d2cd16291f73b34a4deb",
       "manga": {
@@ -5484,693 +6171,6 @@
             2
           ],
           "review": "R57独立原寸照合で蓋付き金属箱の中の髪留め、鍵、銀の片靴を確認。空き缶を金属の箱に改稿、日英対訳は変更なし。"
-        }
-      ]
-    },
-    "sg-08": {
-      "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355",
-      "manga": {
-        "version": "sg-08-manga-v4",
-        "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-29T03:57:55+09:00",
-        "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-        "review": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。\nR56: GPT-6.1 Terra 全8コマ原寸独立再審、前後話・原稿と差替え原画照合。GPT-6.2 Solが全話一覧再比較。旧版・URLを保全。第6話自体は保留中。ザック・自転車の設計変更時は第8話も再照合。",
-        "assets": [
-          {
-            "panel": 1,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-01.webp",
-            "sha256": "6c048f6bb51f500c4ef8742803982e7f833b93f1ba70c982d35fb7afb334d961",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 2,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-02.webp",
-            "sha256": "a6e5cba2a07bca250d7f7bcbcda4786345aae93b0cef872473f0a7b98bb07c0c",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 3,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-03.webp",
-            "sha256": "4799721c2d526fce2e8b21fd8baab32e7bf0dcbe1a71563f94dc031f9a0c66ea",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 4,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-04.webp",
-            "sha256": "5ef3aecb36e00f32de2280ad30bf832e06154c223531865466ac3ea92e10cbc2",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 5,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-05.webp",
-            "sha256": "485a5bc6c166ab5fb1c9f725c154d983f2e6f785100fd5da76da65315f44b0c9",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 6,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-06.webp",
-            "sha256": "266da0a41cb8054d08fe5ab0babb640ef95a2e8f886496d624a5a136aba88f48",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 7,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-07.webp",
-            "sha256": "30f0bfbcbdccf77c7bd209922d0f792975d883b39aad5a69c85e0a6216b4fab6",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 8,
-            "path": "rewrite/versions/sg-08-manga-v4/panel-08.webp",
-            "sha256": "51fef1eef91a7d6330fca880139ee8e4b0eee6702c684cb019cc797ab7804e1e",
-            "width": 1536,
-            "height": 1024
-          }
-        ],
-        "scenes": [
-          [
-            {
-              "panel": 1,
-              "alt": "カメラを構えたリナの肩越しに、木漏れ日の壁画を背に立つレンが見える。"
-            }
-          ],
-          [
-            {
-              "panel": 2,
-              "alt": "タイマーでの一枚。壁画の下でレンとリナは目をつぶって寄り添っている。"
-            }
-          ],
-          [
-            {
-              "panel": 3,
-              "alt": "カメラを持つリナ、レンと、黒い金網かごの自転車から降りたファリド。"
-            }
-          ],
-          [
-            {
-              "panel": 4,
-              "alt": "ファリドが紙を開き、テーブルに携帯を置く。背景に深緑の自転車。"
-            }
-          ],
-          [
-            {
-              "panel": 5,
-              "alt": "ファリドが腕を組み、レンとリナが話を聞く。ザック側面に赤茶色の当て布。"
-            }
-          ],
-          [
-            {
-              "panel": 6,
-              "alt": "柱廊に立つ二人の肩越しに、自転車を押して遠ざかるファリドの背中が見える。"
-            }
-          ],
-          [
-            {
-              "panel": 7,
-              "alt": "夕方、柱のそばに腰を下ろし、レンに手のひらを向けて話すリナ。"
-            }
-          ],
-          [
-            {
-              "panel": 8,
-              "alt": "夕暮れの路地で歩幅を合わせるレンとリナ。"
-            }
-          ]
-        ],
-        "artDirection": {
-          "revision": "noir-r16",
-          "version": "sg-08-manga-v4",
-          "status": "pass",
-          "checkedAt": "2026-12-29T03:57:55+09:00",
-          "panelsReviewed": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8
-          ],
-          "notes": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。\nR56: GPT-6.1 Terra 全8コマ原寸独立再審、前後話・原稿と差替え原画照合。GPT-6.2 Solが全話一覧再比較。旧版・URLを保全。第6話自体は保留中。ザック・自転車の設計変更時は第8話も再照合。 自転車は黒い金網前かご、リナの左腕に丸い銀時計。紙と携帯を並べる。黒いサドル、深緑の自転車と荷台。黒いサドル、レンのザック側面の赤茶布を揃え、余分な上部の布を除く。",
-          "references": [
-            "sg-05-manga-v3/panel-04",
-            "sg-06-manga-v3/panel-07",
-            "sg-08-manga-v2 全8枚"
-          ],
-          "axes": {
-            "linework": "pass",
-            "palette": "pass",
-            "anatomy": "pass",
-            "identity": "pass",
-            "composition": "pass",
-            "continuity": "pass"
-          },
-          "panelNotes": [
-            {
-              "panel": 1,
-              "notes": "手前のレンズと奥のレンを木の影で結び、前景の肩で奥行きを取る。"
-            },
-            {
-              "panel": 2,
-              "notes": "額の傾きと閉じたまぶたを揃え、手前の三脚に焦点を奪わせない。"
-            },
-            {
-              "panel": 3,
-              "notes": "店先へ移動。カメラをしまう前のリナを見ながら近づくファリド。 R56: 自転車は黒い金網前かご、リナの左腕に丸い銀時計。"
-            },
-            {
-              "panel": 4,
-              "notes": "ベージュの袖と契約の控えの折り山を別の明度にし、荷物は席の外。 R56: 紙と携帯を並べる。黒いサドル、深緑の自転車と荷台。"
-            },
-            {
-              "panel": 5,
-              "notes": "三人の足場と壁に寄せた自転車を俯瞰。背負い直した鞄の留め具は二つ。 R56: 黒いサドル、レンのザック側面の赤茶布を揃え、余分な上部の布を除く。"
-            },
-            {
-              "panel": 6,
-              "notes": "手前の二人を黒で切り、アーチを通って消える自転車まで通路を確保。"
-            },
-            {
-              "panel": 7,
-              "notes": "窓側の光で頬と聞く姿勢を分け、左の腕時計を保持。"
-            },
-            {
-              "panel": 8,
-              "notes": "左の時計と二本の革ベルト、手の隙間を、歩幅が変わる直前で止める。"
-            }
-          ]
-        }
-      },
-      "published": false,
-      "previousManga": [
-        {
-          "version": "sg-08-manga-v1",
-          "format": "panels",
-          "verified": true,
-          "checkedAt": "2026-12-27T10:03:00+09:00",
-          "source": "本チャットの新規オリジナル作画。既刊BPCを参照し、架空場面を描写。",
-          "review": "8コマ独立作画。壁画、写真を撮る順序、リナとレンの髪・服、ファリドと自転車、相談と別れ、触れずに並んで歩く姿を目視。5コマ目は余分な人物と不要なザックを2回の再生成で除いた。壁画・路地は架空の構成で実在店の記録ではない。音声・同期・全方向設定の最終確認は未実施。",
-          "assets": [
-            {
-              "panel": 1,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-01.webp",
-              "sha256": "8fb751976ed57bca7a39b84d0fa171ce6a9a3cedc3d968a8f5d4a049a16b7768",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 2,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-02.webp",
-              "sha256": "5a8ff92f0d2840409f7f82cc62f0a9d06ceac1da58cdfe714b1ac5dfb387d397",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 3,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-03.webp",
-              "sha256": "15ee396b94c94bdf546a536d983efee0f55e01ac3ba455679d21de6b62cbc9ff",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 4,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-04.webp",
-              "sha256": "82fd54d7ffdf50faed7c494309fffca4b6a6d657fa7bb9f1ea0ee364543e5c15",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 5,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-05.webp",
-              "sha256": "40750e3f35c422b87570f73d99dd916e67c6e7afa97487b42a22c16f45cac12d",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 6,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-06.webp",
-              "sha256": "e8d6950d4b19058a6836c820f42c57ab66ed715e71ffdf4174681b8f8cbf46b8",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 7,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-07.webp",
-              "sha256": "968fa9dfc5bbc514a305a286f09741e4f212e726a1c3d0e6c2c9bb264ced2088",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 8,
-              "path": "rewrite/versions/sg-08-manga-v1/panel-08.webp",
-              "sha256": "08d8077d0f661b1e3d0629103f928d037d3c3c40dfb4990b32794e6db64cb278",
-              "width": 1536,
-              "height": 1024
-            }
-          ],
-          "scenes": [
-            [
-              {
-                "panel": 1,
-                "alt": "リナが路地の壁画の前でレンの写真を撮る。"
-              },
-              {
-                "panel": 2,
-                "alt": "二人が一緒に写真に収まる。"
-              }
-            ],
-            [
-              {
-                "panel": 3,
-                "alt": "自転車を押すファリドが二人に声をかける。"
-              },
-              {
-                "panel": 4,
-                "alt": "ファリドが仕事の記録について二人に話す。"
-              }
-            ],
-            [
-              {
-                "panel": 5,
-                "alt": "レン、リナ、ファリドの三人が相談する。"
-              }
-            ],
-            [
-              {
-                "panel": 6,
-                "alt": "ファリドが自転車を押して路地を去る。"
-              },
-              {
-                "panel": 7,
-                "alt": "リナがレンに話し、レンは真剣に耳を傾ける。"
-              }
-            ],
-            [
-              {
-                "panel": 8,
-                "alt": "二人が並んで夕食を探しに歩く。"
-              }
-            ]
-          ],
-          "artDirection": {
-            "revision": "noir-r16",
-            "version": "sg-08-manga-v1",
-            "status": "recheck",
-            "checkedAt": "2026-12-27T12:44:00+09:00",
-            "panelsReviewed": [
-              1,
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ],
-            "notes": "同じ街路と食卓の暖色ハッチが連続する。写真を撮る視点、別れ・再会の人物配置をメリハリのある画角に改める。",
-            "references": [
-              "既刊 LIGHT AND SHADOW / data/noir-art.mjs",
-              "固定参照の既刊レン・地域別人物画",
-              "第15回までの13話の全コマ比較"
-            ]
-          }
-        },
-        {
-          "version": "sg-08-manga-v2",
-          "format": "panels",
-          "verified": true,
-          "checkedAt": "2026-12-27T20:15:00+09:00",
-          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-          "review": "旧v1全8コマを独立再制作。リナの橙、レン濃藍・修理済み茶ザック、ファリドの淡茶シャツと口髭、路地、時間順をR16で比較。新候補5はザックの誤りで入替。旧版保存。",
-          "assets": [
-            {
-              "panel": 1,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-01.webp",
-              "sha256": "6ccadb07f065a521727c98bfc062faaed72bf2c851d2a21d0a269656259f8490",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 2,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-02.webp",
-              "sha256": "e8058f5cd123f856c64d514e325ce70bf568815db293dbc76ffc3ae1f1ccdacb",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 3,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-03.webp",
-              "sha256": "7c6c159f41bae1f3ab31061b3860386737da6267eaf2242f191f9cb794047525",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 4,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-04.webp",
-              "sha256": "33040a8a289dd0b297357c8885ff85628f88ccd2fe61adc28970645020fd6e40",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 5,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-05.webp",
-              "sha256": "fc4c1623134404b9f1aef503b678da5446e0520782e70ccc8481e396a5120000",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 6,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-06.webp",
-              "sha256": "7fd92fbfa923ad7745f097b40e5af36a5f2ffc23b3d08fe802d27f8ec1ab234b",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 7,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-07.webp",
-              "sha256": "30f0bfbcbdccf77c7bd209922d0f792975d883b39aad5a69c85e0a6216b4fab6",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 8,
-              "path": "rewrite/versions/sg-08-manga-v2/panel-08.webp",
-              "sha256": "51fef1eef91a7d6330fca880139ee8e4b0eee6702c684cb019cc797ab7804e1e",
-              "width": 1536,
-              "height": 1024
-            }
-          ],
-          "scenes": [
-            [
-              {
-                "panel": 1,
-                "alt": "壁画のそばでリナがレンを撮影する。"
-              },
-              {
-                "panel": 2,
-                "alt": "カメラを置いて壁画の前で二人が写真に収まる。"
-              }
-            ],
-            [
-              {
-                "panel": 3,
-                "alt": "ファリドが店先の二人に近づく。"
-              },
-              {
-                "panel": 4,
-                "alt": "配送の記録を手にしたファリドが事情を話す。"
-              }
-            ],
-            [
-              {
-                "panel": 5,
-                "alt": "レン、リナ、ファリドが路地で相談する。"
-              }
-            ],
-            [
-              {
-                "panel": 6,
-                "alt": "自転車を押すファリドの背中を見送る二人。"
-              },
-              {
-                "panel": 7,
-                "alt": "リナが記録を確認したいとレンに伝える。"
-              }
-            ],
-            [
-              {
-                "panel": 8,
-                "alt": "夕暮れの路地で歩幅を合わせるレンとリナ。"
-              }
-            ]
-          ],
-          "artDirection": {
-            "revision": "noir-r16",
-            "version": "sg-08-manga-v2",
-            "status": "pass",
-            "checkedAt": "2026-12-27T20:15:00+09:00",
-            "panelsReviewed": [
-              1,
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ],
-            "notes": "旧v1全8コマを独立再制作。リナの橙、レン濃藍・修理済み茶ザック、ファリドの淡茶シャツと口髭、路地、時間順をR16で比較。新候補5はザックの誤りで入替。旧版保存。",
-            "references": [
-              "原稿sg-08",
-              "SG05–07 R16固定画",
-              "旧sg-08-manga-v1全8コマ"
-            ],
-            "axes": {
-              "linework": "pass",
-              "palette": "pass",
-              "anatomy": "pass",
-              "identity": "pass",
-              "composition": "pass",
-              "continuity": "pass"
-            },
-            "panelNotes": [
-              {
-                "panel": 1,
-                "notes": "壁画と撮影の視線。"
-              },
-              {
-                "panel": 2,
-                "notes": "一緒に撮るカメラ、二人の顔。"
-              },
-              {
-                "panel": 3,
-                "notes": "ファリドの登場。"
-              },
-              {
-                "panel": 4,
-                "notes": "報酬を示す紙と三人。"
-              },
-              {
-                "panel": 5,
-                "notes": "茶色のザック、三人の相談。"
-              },
-              {
-                "panel": 6,
-                "notes": "ファリドが去る、自転車。"
-              },
-              {
-                "panel": 7,
-                "notes": "リナとレンのみ、言葉と表情。"
-              },
-              {
-                "panel": 8,
-                "notes": "夕方の歩幅とザック。"
-              }
-            ]
-          },
-          "scriptSha256": "aeb992ef1b49d41033c84a1af56b7e5d399de93750207421c69f12ee910af5e3"
-        },
-        {
-          "version": "sg-08-manga-v3",
-          "format": "panels",
-          "verified": true,
-          "checkedAt": "2026-12-28T06:56:50+09:00",
-          "source": "BPC既刊同話の対応コマを継承し、変更箇所を本チャットで新たに作画。架空の場面。",
-          "review": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。",
-          "assets": [
-            {
-              "panel": 1,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-01.webp",
-              "sha256": "6c048f6bb51f500c4ef8742803982e7f833b93f1ba70c982d35fb7afb334d961",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 2,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-02.webp",
-              "sha256": "a6e5cba2a07bca250d7f7bcbcda4786345aae93b0cef872473f0a7b98bb07c0c",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 3,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-03.webp",
-              "sha256": "7c6c159f41bae1f3ab31061b3860386737da6267eaf2242f191f9cb794047525",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 4,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-04.webp",
-              "sha256": "072c14a1d4c00ee25698b98c58f4742d582b634253dfda273ef9298e457e3fe9",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 5,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-05.webp",
-              "sha256": "b283c539b4f4b8402d6b16bcd8fc6537ac88f328ca69daa11008b410c169aa7f",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 6,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-06.webp",
-              "sha256": "266da0a41cb8054d08fe5ab0babb640ef95a2e8f886496d624a5a136aba88f48",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 7,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-07.webp",
-              "sha256": "30f0bfbcbdccf77c7bd209922d0f792975d883b39aad5a69c85e0a6216b4fab6",
-              "width": 1536,
-              "height": 1024
-            },
-            {
-              "panel": 8,
-              "path": "rewrite/versions/sg-08-manga-v3/panel-08.webp",
-              "sha256": "51fef1eef91a7d6330fca880139ee8e4b0eee6702c684cb019cc797ab7804e1e",
-              "width": 1536,
-              "height": 1024
-            }
-          ],
-          "scenes": [
-            [
-              {
-                "panel": 1,
-                "alt": "カメラを構えたリナの肩越しに、木漏れ日の壁画を背に立つレンが見える。"
-              }
-            ],
-            [
-              {
-                "panel": 2,
-                "alt": "タイマーでの一枚。壁画の下でレンとリナは目をつぶって寄り添っている。"
-              }
-            ],
-            [
-              {
-                "panel": 3,
-                "alt": "ファリドが店先の二人に近づく。"
-              }
-            ],
-            [
-              {
-                "panel": 4,
-                "alt": "ファリドが折った紙を開いて示す。レンとリナが両側からのぞき込む。"
-              }
-            ],
-            [
-              {
-                "panel": 5,
-                "alt": "路地の石段の前で、腕を組んだファリドを囲んで相談する三人。"
-              }
-            ],
-            [
-              {
-                "panel": 6,
-                "alt": "柱廊に立つ二人の肩越しに、自転車を押して遠ざかるファリドの背中が見える。"
-              }
-            ],
-            [
-              {
-                "panel": 7,
-                "alt": "夕方、柱のそばに腰を下ろし、レンに手のひらを向けて話すリナ。"
-              }
-            ],
-            [
-              {
-                "panel": 8,
-                "alt": "夕暮れの路地で歩幅を合わせるレンとリナ。"
-              }
-            ]
-          ],
-          "artDirection": {
-            "revision": "noir-r16",
-            "version": "sg-08-manga-v3",
-            "status": "pass",
-            "checkedAt": "2026-12-28T06:56:50+09:00",
-            "panelsReviewed": [
-              1,
-              2,
-              3,
-              4,
-              5,
-              6,
-              7,
-              8
-            ],
-            "notes": "朝の撮影から夕食へ向かう路地までの八場面。撮る、しまう、見送るというリナの選択をカメラの位置と後ろ姿で区別。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。",
-            "references": [
-              "sg-05-manga-v3/panel-04",
-              "sg-06-manga-v3/panel-07",
-              "sg-08-manga-v2 全8枚"
-            ],
-            "axes": {
-              "linework": "pass",
-              "palette": "pass",
-              "anatomy": "pass",
-              "identity": "pass",
-              "composition": "pass",
-              "continuity": "pass"
-            },
-            "panelNotes": [
-              {
-                "panel": 1,
-                "notes": "手前のレンズと奥のレンを木の影で結び、前景の肩で奥行きを取る。"
-              },
-              {
-                "panel": 2,
-                "notes": "額の傾きと閉じたまぶたを揃え、手前の三脚に焦点を奪わせない。"
-              },
-              {
-                "panel": 3,
-                "notes": "店先へ移動。カメラをしまう前のリナを見ながら近づくファリド。"
-              },
-              {
-                "panel": 4,
-                "notes": "ベージュの袖と契約の控えの折り山を別の明度にし、荷物は席の外。"
-              },
-              {
-                "panel": 5,
-                "notes": "三人の足場と壁に寄せた自転車を俯瞰。背負い直した鞄の留め具は二つ。"
-              },
-              {
-                "panel": 6,
-                "notes": "手前の二人を黒で切り、アーチを通って消える自転車まで通路を確保。"
-              },
-              {
-                "panel": 7,
-                "notes": "窓側の光で頬と聞く姿勢を分け、左の腕時計を保持。"
-              },
-              {
-                "panel": 8,
-                "notes": "左の時計と二本の革ベルト、手の隙間を、歩幅が変わる直前で止める。"
-              }
-            ]
-          },
-          "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355"
-        }
-      ],
-      "scriptRevisions": [
-        {
-          "previousScriptSha256": "bb00549f6253483d6b162f59572df490d3be5fb2aea7bd4892cf964039460e11",
-          "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355",
-          "checkedAt": "2026-12-29T01:49:09+09:00",
-          "panels": [
-            5,
-            6,
-            7
-          ],
-          "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,7。全コマの再検品ではなく変更箇所の検査。"
         }
       ]
     },
@@ -8535,185 +8535,6 @@
         }
       ]
     },
-    "th-03": {
-      "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",
-      "manga": {
-        "version": "th-03-manga-v1",
-        "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-27T12:53:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
-        "review": "R16の初回独立8コマ。既刊のレンの顔・服と茶ザック、タイのノックの左手首の青布・ラットの生成りシャツと前掛けを比較。大きな黒面、青灰の朝、雨から夜の色調、視点の変化を全コマで目視。窓口に誤って仲間が混在した2、複数コマに分割された8を再生成し、一人の旅の決断と夜の余韻を揃えた。6、7の帳票と地図・写真は別小道具。駅・店舗は創作背景のため実在の特定施設の正確な再現とは扱わない。音声および全巻の最終校了は未了。",
-        "assets": [
-          {
-            "panel": 1,
-            "path": "rewrite/versions/th-03-manga-v1/panel-01.webp",
-            "sha256": "22a1b5cb45073300dbbbfca72e1949614651b306d0b11dbc144cc656bbc70716",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 2,
-            "path": "rewrite/versions/th-03-manga-v1/panel-02.webp",
-            "sha256": "51aa03bebafc7621245c8716566952e0cb9eae7b1a6caf2e45b63696c70415a6",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 3,
-            "path": "rewrite/versions/th-03-manga-v1/panel-03.webp",
-            "sha256": "44a547bb4ced67118b4b89ea2465393cfd2b2469804fafb0ba701cd8606cf6b2",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 4,
-            "path": "rewrite/versions/th-03-manga-v1/panel-04.webp",
-            "sha256": "db10c5cf44b814f407d7f1b09ab23a8a32c0ad6b66bb1ade9d28c54220d5ebec",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 5,
-            "path": "rewrite/versions/th-03-manga-v1/panel-05.webp",
-            "sha256": "a4bd659fd2f69e50b52b0cddfdbd3e91d1619eb866350d47828736a32b19b6de",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 6,
-            "path": "rewrite/versions/th-03-manga-v1/panel-06.webp",
-            "sha256": "35d853a37ea1045d414008bb0de5f16cb7bc146df916fe66a2ef4d8fdfc10f0e",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 7,
-            "path": "rewrite/versions/th-03-manga-v1/panel-07.webp",
-            "sha256": "b0e4b1532308455ac90d70acd290ba14208eef3d7b488e9b6facc1e1f4e0ea8f",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 8,
-            "path": "rewrite/versions/th-03-manga-v1/panel-08.webp",
-            "sha256": "cb9d19d941ed92808d2489299f8445dc32b98564d9ebc1a5e652ca97954026bc",
-            "width": 1536,
-            "height": 1024
-          }
-        ],
-        "scenes": [
-          [
-            {
-              "panel": 1,
-              "alt": "駅の建物でレンが列車の案内を見つめる。"
-            },
-            {
-              "panel": 2,
-              "alt": "レンが一人で窓口の係員に乗換と寝台を尋ねる。"
-            }
-          ],
-          [
-            {
-              "panel": 3,
-              "alt": "レンが駅の外でラットからの電話を聞く。"
-            }
-          ],
-          [
-            {
-              "panel": 4,
-              "alt": "船着き場でノックが二人に当日の場所を説明する。"
-            },
-            {
-              "panel": 5,
-              "alt": "ノックがレンの筆を止め、見たことだけを伝える。"
-            }
-          ],
-          [
-            {
-              "panel": 6,
-              "alt": "ラットの店で二人の配達員と別々の受取票を照合する。"
-            },
-            {
-              "panel": 7,
-              "alt": "雨の音の中でラットが地図と船着き場の写真を指し、ノックが安堵する。"
-            }
-          ],
-          [
-            {
-              "panel": 8,
-              "alt": "日暮れ、宿の階段でレンがリナのメッセージを読む。"
-            }
-          ]
-        ],
-        "artDirection": {
-          "revision": "noir-r16",
-          "version": "th-03-manga-v1",
-          "status": "pass",
-          "checkedAt": "2026-12-27T12:53:00+09:00",
-          "panelsReviewed": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8
-          ],
-          "notes": "R16の初回独立8コマ。既刊のレンの顔・服と茶ザック、タイのノックの左手首の青布・ラットの生成りシャツと前掛けを比較。大きな黒面、青灰の朝、雨から夜の色調、視点の変化を全コマで目視。窓口に誤って仲間が混在した2、複数コマに分割された8を再生成し、一人の旅の決断と夜の余韻を揃えた。6、7の帳票と地図・写真は別小道具。駅・店舗は創作背景のため実在の特定施設の正確な再現とは扱わない。音声および全巻の最終校了は未了。",
-          "references": [
-            "comic-art-direction.md",
-            "data/noir-art.mjs：既刊レンの固定参照",
-            "data/content/thailand.mjs：既刊ノック・ラット",
-            "th-01-manga-v1：前話人物の比較"
-          ],
-          "axes": {
-            "linework": "pass",
-            "palette": "pass",
-            "anatomy": "pass",
-            "identity": "pass",
-            "composition": "pass",
-            "continuity": "pass"
-          },
-          "panelNotes": [
-            {
-              "panel": 1,
-              "notes": "朝の構内を広角で示し、人物を小さくして旅の出発意欲を表現。黒い鉄骨と光の斜線。"
-            },
-            {
-              "panel": 2,
-              "notes": "一人のレンと係員だけを主要人物にした修正版。視線と手帳、窓口の仕切りの関係を確認。"
-            },
-            {
-              "panel": 3,
-              "notes": "手帳と携帯、レンの目元の深い影で迷いを描く。服と髪の輪郭を既刊と照合。"
-            },
-            {
-              "panel": 4,
-              "notes": "ラットとノック、レンを別人として描写、ノックの左手の青布と川・桟橋の向きを確認。"
-            },
-            {
-              "panel": 5,
-              "notes": "書こうとするレンの右手を止めるノックの右手、青布の左手が紙に向く。顔・指の形と視線を確認。"
-            },
-            {
-              "panel": 6,
-              "notes": "二人の配達員、別々の控えと卓の奥行き。人物の位置と衣服を確認。"
-            },
-            {
-              "panel": 7,
-              "notes": "雨と灯り、町の地図と写真を別々に描く。ノックの複雑な表情と左手の青布を確認。"
-            },
-            {
-              "panel": 8,
-              "notes": "独立画へ再生成。湿った路地、暗い窓、ひとりのレン・茶ザックと携帯。余計な人物や枠なし。"
-            }
-          ]
-        }
-      },
-      "published": false
-    },
     "th-02": {
       "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126",
       "manga": {
@@ -8888,6 +8709,185 @@
             {
               "panel": 8,
               "notes": "屋台を出た二人、同じ受取票、暗い川辺と街灯。ノックの青い左手首を確認。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-03": {
+      "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",
+      "manga": {
+        "version": "th-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T12:53:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
+        "review": "R16の初回独立8コマ。既刊のレンの顔・服と茶ザック、タイのノックの左手首の青布・ラットの生成りシャツと前掛けを比較。大きな黒面、青灰の朝、雨から夜の色調、視点の変化を全コマで目視。窓口に誤って仲間が混在した2、複数コマに分割された8を再生成し、一人の旅の決断と夜の余韻を揃えた。6、7の帳票と地図・写真は別小道具。駅・店舗は創作背景のため実在の特定施設の正確な再現とは扱わない。音声および全巻の最終校了は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-03-manga-v1/panel-01.webp",
+            "sha256": "22a1b5cb45073300dbbbfca72e1949614651b306d0b11dbc144cc656bbc70716",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-03-manga-v1/panel-02.webp",
+            "sha256": "51aa03bebafc7621245c8716566952e0cb9eae7b1a6caf2e45b63696c70415a6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-03-manga-v1/panel-03.webp",
+            "sha256": "44a547bb4ced67118b4b89ea2465393cfd2b2469804fafb0ba701cd8606cf6b2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-03-manga-v1/panel-04.webp",
+            "sha256": "db10c5cf44b814f407d7f1b09ab23a8a32c0ad6b66bb1ade9d28c54220d5ebec",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-03-manga-v1/panel-05.webp",
+            "sha256": "a4bd659fd2f69e50b52b0cddfdbd3e91d1619eb866350d47828736a32b19b6de",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-03-manga-v1/panel-06.webp",
+            "sha256": "35d853a37ea1045d414008bb0de5f16cb7bc146df916fe66a2ef4d8fdfc10f0e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-03-manga-v1/panel-07.webp",
+            "sha256": "b0e4b1532308455ac90d70acd290ba14208eef3d7b488e9b6facc1e1f4e0ea8f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-03-manga-v1/panel-08.webp",
+            "sha256": "cb9d19d941ed92808d2489299f8445dc32b98564d9ebc1a5e652ca97954026bc",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "駅の建物でレンが列車の案内を見つめる。"
+            },
+            {
+              "panel": 2,
+              "alt": "レンが一人で窓口の係員に乗換と寝台を尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが駅の外でラットからの電話を聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "船着き場でノックが二人に当日の場所を説明する。"
+            },
+            {
+              "panel": 5,
+              "alt": "ノックがレンの筆を止め、見たことだけを伝える。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ラットの店で二人の配達員と別々の受取票を照合する。"
+            },
+            {
+              "panel": 7,
+              "alt": "雨の音の中でラットが地図と船着き場の写真を指し、ノックが安堵する。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "日暮れ、宿の階段でレンがリナのメッセージを読む。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T12:53:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "R16の初回独立8コマ。既刊のレンの顔・服と茶ザック、タイのノックの左手首の青布・ラットの生成りシャツと前掛けを比較。大きな黒面、青灰の朝、雨から夜の色調、視点の変化を全コマで目視。窓口に誤って仲間が混在した2、複数コマに分割された8を再生成し、一人の旅の決断と夜の余韻を揃えた。6、7の帳票と地図・写真は別小道具。駅・店舗は創作背景のため実在の特定施設の正確な再現とは扱わない。音声および全巻の最終校了は未了。",
+          "references": [
+            "comic-art-direction.md",
+            "data/noir-art.mjs：既刊レンの固定参照",
+            "data/content/thailand.mjs：既刊ノック・ラット",
+            "th-01-manga-v1：前話人物の比較"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "朝の構内を広角で示し、人物を小さくして旅の出発意欲を表現。黒い鉄骨と光の斜線。"
+            },
+            {
+              "panel": 2,
+              "notes": "一人のレンと係員だけを主要人物にした修正版。視線と手帳、窓口の仕切りの関係を確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "手帳と携帯、レンの目元の深い影で迷いを描く。服と髪の輪郭を既刊と照合。"
+            },
+            {
+              "panel": 4,
+              "notes": "ラットとノック、レンを別人として描写、ノックの左手の青布と川・桟橋の向きを確認。"
+            },
+            {
+              "panel": 5,
+              "notes": "書こうとするレンの右手を止めるノックの右手、青布の左手が紙に向く。顔・指の形と視線を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "二人の配達員、別々の控えと卓の奥行き。人物の位置と衣服を確認。"
+            },
+            {
+              "panel": 7,
+              "notes": "雨と灯り、町の地図と写真を別々に描く。ノックの複雑な表情と左手の青布を確認。"
+            },
+            {
+              "panel": 8,
+              "notes": "独立画へ再生成。湿った路地、暗い窓、ひとりのレン・茶ザックと携帯。余計な人物や枠なし。"
             }
           ]
         }
@@ -10012,184 +10012,6 @@
       },
       "published": false
     },
-    "th-12": {
-      "scriptSha256": "6281a65c3c1d2d9aa06bb0b24f43300feb8886c63834a8d87c9e3cbff2289738",
-      "manga": {
-        "version": "th-12-manga-v1",
-        "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-27T19:09:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "5場面独立8コマを通読。夜行列車、宿の予約違い、翌朝同じ宿主との再会、ワローロット市場、ノックへの連絡とカンボジアへの旅程、夜の地図を時系列で照合。宿主の口髭と服、女性の売り手、緑の服の旅仲間、レンの茶ザックの位置を再制作して固定。タイ既刊とR16のインク、面影、明暗、構図を目視比較。市場・宿は物語の架空描写。新音声と全巻校了は未了。",
-        "assets": [
-          {
-            "panel": 1,
-            "path": "rewrite/versions/th-12-manga-v1/panel-01.webp",
-            "sha256": "18b642c19438dfa0bc236c95cf5fa6b7f7d7bc17b4c1e365aa1d955c15e472b0",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 2,
-            "path": "rewrite/versions/th-12-manga-v1/panel-02.webp",
-            "sha256": "7e40863180ae1926c82d2138fda2d9608a961bee62a7572c603b5b6ca7cc0813",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 3,
-            "path": "rewrite/versions/th-12-manga-v1/panel-03.webp",
-            "sha256": "5d860d831196487a50599f4fbce2009367c2d64b2ff3e633c793a9e58e949a7b",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 4,
-            "path": "rewrite/versions/th-12-manga-v1/panel-04.webp",
-            "sha256": "fba04e2161afa51d701311d6c5541bf75b147fb628219c083bb7d22332d13ac1",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 5,
-            "path": "rewrite/versions/th-12-manga-v1/panel-05.webp",
-            "sha256": "59bc546c400508ba721a89511bacd8236c762c9fff67f02cf9b848cd0dd5bf18",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 6,
-            "path": "rewrite/versions/th-12-manga-v1/panel-06.webp",
-            "sha256": "3b1d45c6d82a6a66ac76f17c9c1e7a21a328b6320677f9c3248b466a4afa3141",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 7,
-            "path": "rewrite/versions/th-12-manga-v1/panel-07.webp",
-            "sha256": "fe15de0d98fabe1009a3e15c52035aac346aa1e7c2ab14ad88c896fc004596eb",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 8,
-            "path": "rewrite/versions/th-12-manga-v1/panel-08.webp",
-            "sha256": "01d8f302d4d6769a4ac00cd36896fb173a49a45f29ad3c87a0aea2bcdfc85fc7",
-            "width": 1536,
-            "height": 1024
-          }
-        ],
-        "scenes": [
-          [
-            {
-              "panel": 1,
-              "alt": "夜行列車の窓からチェンマイへ近づく朝の光を見るレン。"
-            },
-            {
-              "panel": 2,
-              "alt": "予約が見つからないレンに宿主が空室の状況を説明する。"
-            }
-          ],
-          [
-            {
-              "panel": 3,
-              "alt": "紹介された別の宿で横になり、ようやく休むレン。"
-            },
-            {
-              "panel": 4,
-              "alt": "翌朝、レンを迎える小さな宿の主人。"
-            }
-          ],
-          [
-            {
-              "panel": 5,
-              "alt": "ワローロット市場で旅仲間とソーセージや緑の唐辛子ペーストを見る。"
-            },
-            {
-              "panel": 6,
-              "alt": "同じ女性の売り手に緑のペーストについて尋ねる。"
-            }
-          ],
-          [
-            {
-              "panel": 7,
-              "alt": "市場写真を携帯で送り、旅仲間と地図を見て次の旅を話すレン。"
-            }
-          ],
-          [
-            {
-              "panel": 8,
-              "alt": "夜、小さな宿の机に地図を広げて旅を振り返る。"
-            }
-          ]
-        ],
-        "artDirection": {
-          "revision": "noir-r16",
-          "version": "th-12-manga-v1",
-          "status": "pass",
-          "checkedAt": "2026-12-27T19:09:00+09:00",
-          "panelsReviewed": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8
-          ],
-          "notes": "5場面独立8コマを通読。夜行列車、宿の予約違い、翌朝同じ宿主との再会、ワローロット市場、ノックへの連絡とカンボジアへの旅程、夜の地図を時系列で照合。宿主の口髭と服、女性の売り手、緑の服の旅仲間、レンの茶ザックの位置を再制作して固定。タイ既刊とR16のインク、面影、明暗、構図を目視比較。市場・宿は物語の架空描写。新音声と全巻校了は未了。",
-          "references": [
-            "R16固定画とタイ第8・9話のレン",
-            "タイ第12話正本、既刊タイ第1話の顔と旅装",
-            "タイ第12話の再制作候補4・6・7と全8コマ"
-          ],
-          "axes": {
-            "linework": "pass",
-            "palette": "pass",
-            "anatomy": "pass",
-            "identity": "pass",
-            "composition": "pass",
-            "continuity": "pass"
-          },
-          "panelNotes": [
-            {
-              "panel": 1,
-              "notes": "朝の車窓、レンの茶ザックは手元。"
-            },
-            {
-              "panel": 2,
-              "notes": "小宿の木の受付、同じ主人と携帯。"
-            },
-            {
-              "panel": 3,
-              "notes": "別宿の寝床と足元にザック。"
-            },
-            {
-              "panel": 4,
-              "notes": "翌朝の同じ口髭、生成りの服、入口。"
-            },
-            {
-              "panel": 5,
-              "notes": "市場の緑のペーストとソーセージ、旅仲間の緑の服。"
-            },
-            {
-              "panel": 6,
-              "notes": "同一の女性の売り手と食材、三人の視線。"
-            },
-            {
-              "panel": 7,
-              "notes": "ザックは椅子横、写真を送る携帯と紙地図。"
-            },
-            {
-              "panel": 8,
-              "notes": "夜の窓と手元の地図、静かな視線。"
-            }
-          ]
-        }
-      },
-      "published": false
-    },
     "th-10": {
       "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",
       "manga": {
@@ -10553,6 +10375,184 @@
             {
               "panel": 8,
               "notes": "夜の手帳と茶ザック、静かな余韻。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "th-12": {
+      "scriptSha256": "6281a65c3c1d2d9aa06bb0b24f43300feb8886c63834a8d87c9e3cbff2289738",
+      "manga": {
+        "version": "th-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-27T19:09:00+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "5場面独立8コマを通読。夜行列車、宿の予約違い、翌朝同じ宿主との再会、ワローロット市場、ノックへの連絡とカンボジアへの旅程、夜の地図を時系列で照合。宿主の口髭と服、女性の売り手、緑の服の旅仲間、レンの茶ザックの位置を再制作して固定。タイ既刊とR16のインク、面影、明暗、構図を目視比較。市場・宿は物語の架空描写。新音声と全巻校了は未了。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/th-12-manga-v1/panel-01.webp",
+            "sha256": "18b642c19438dfa0bc236c95cf5fa6b7f7d7bc17b4c1e365aa1d955c15e472b0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/th-12-manga-v1/panel-02.webp",
+            "sha256": "7e40863180ae1926c82d2138fda2d9608a961bee62a7572c603b5b6ca7cc0813",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/th-12-manga-v1/panel-03.webp",
+            "sha256": "5d860d831196487a50599f4fbce2009367c2d64b2ff3e633c793a9e58e949a7b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/th-12-manga-v1/panel-04.webp",
+            "sha256": "fba04e2161afa51d701311d6c5541bf75b147fb628219c083bb7d22332d13ac1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/th-12-manga-v1/panel-05.webp",
+            "sha256": "59bc546c400508ba721a89511bacd8236c762c9fff67f02cf9b848cd0dd5bf18",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/th-12-manga-v1/panel-06.webp",
+            "sha256": "3b1d45c6d82a6a66ac76f17c9c1e7a21a328b6320677f9c3248b466a4afa3141",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/th-12-manga-v1/panel-07.webp",
+            "sha256": "fe15de0d98fabe1009a3e15c52035aac346aa1e7c2ab14ad88c896fc004596eb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/th-12-manga-v1/panel-08.webp",
+            "sha256": "01d8f302d4d6769a4ac00cd36896fb173a49a45f29ad3c87a0aea2bcdfc85fc7",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夜行列車の窓からチェンマイへ近づく朝の光を見るレン。"
+            },
+            {
+              "panel": 2,
+              "alt": "予約が見つからないレンに宿主が空室の状況を説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "紹介された別の宿で横になり、ようやく休むレン。"
+            },
+            {
+              "panel": 4,
+              "alt": "翌朝、レンを迎える小さな宿の主人。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ワローロット市場で旅仲間とソーセージや緑の唐辛子ペーストを見る。"
+            },
+            {
+              "panel": 6,
+              "alt": "同じ女性の売り手に緑のペーストについて尋ねる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "市場写真を携帯で送り、旅仲間と地図を見て次の旅を話すレン。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "夜、小さな宿の机に地図を広げて旅を振り返る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "th-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-27T19:09:00+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "notes": "5場面独立8コマを通読。夜行列車、宿の予約違い、翌朝同じ宿主との再会、ワローロット市場、ノックへの連絡とカンボジアへの旅程、夜の地図を時系列で照合。宿主の口髭と服、女性の売り手、緑の服の旅仲間、レンの茶ザックの位置を再制作して固定。タイ既刊とR16のインク、面影、明暗、構図を目視比較。市場・宿は物語の架空描写。新音声と全巻校了は未了。",
+          "references": [
+            "R16固定画とタイ第8・9話のレン",
+            "タイ第12話正本、既刊タイ第1話の顔と旅装",
+            "タイ第12話の再制作候補4・6・7と全8コマ"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "朝の車窓、レンの茶ザックは手元。"
+            },
+            {
+              "panel": 2,
+              "notes": "小宿の木の受付、同じ主人と携帯。"
+            },
+            {
+              "panel": 3,
+              "notes": "別宿の寝床と足元にザック。"
+            },
+            {
+              "panel": 4,
+              "notes": "翌朝の同じ口髭、生成りの服、入口。"
+            },
+            {
+              "panel": 5,
+              "notes": "市場の緑のペーストとソーセージ、旅仲間の緑の服。"
+            },
+            {
+              "panel": 6,
+              "notes": "同一の女性の売り手と食材、三人の視線。"
+            },
+            {
+              "panel": 7,
+              "notes": "ザックは椅子横、写真を送る携帯と紙地図。"
+            },
+            {
+              "panel": 8,
+              "notes": "夜の窓と手元の地図、静かな視線。"
             }
           ]
         }
@@ -21823,207 +21823,6 @@
       },
       "published": false
     },
-    "tr-09": {
-      "scriptSha256": "35fab7fa8390d99135f7f0d5e670fa83e4401c3b5625380b8dd38a0f5dd4b527",
-      "manga": {
-        "version": "tr-09-manga-v1",
-        "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-28T22:06:50+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "第83話、全9コマ。夜行バスの窓側レンと通路側律、別の二人の旅人、動画によるセリンとケマルの別れを原稿・前話と照合。第5〜6コマは消灯と夜の反射を維持。第6コマは暗いので小画面で顔の可読性を確認。紙の青い句点・動画の留め金・地図の細部は本文併読。第9コマの車内手すりはやや路線バス風。",
-        "assets": [
-          {
-            "panel": 1,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-01.webp",
-            "sha256": "064cbdb6ca78faaf42ea780f4f8aa25975262dcc4da35e3fccd57edf11c04500",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 2,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-02.webp",
-            "sha256": "058bd7d81e79727389ecc39d43762853acce8957b3a2eb6a495e1caf0bfa9dde",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 3,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-03.webp",
-            "sha256": "535a44ded2156ca77a1386c5362fc95c5ce8debc3a2c6e3d1d39c4e6346dae13",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 4,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-04.webp",
-            "sha256": "20fd45b69967690722dad9ce7c5c8b2b3e9be9a1020dfaefc81108871a1f6c94",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 5,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-05.webp",
-            "sha256": "02c086ca0061f7c6279a392e73307251ddd5200e96c2fec1cee90c2d31a82010",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 6,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-06.webp",
-            "sha256": "5f8b167215782687ece458055f2d83c8c514d97e214263bae96987471f2f09da",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 7,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-07.webp",
-            "sha256": "307f3f2828a453bf7dd678d1a891b6f6132a31b74cd90cdcb289d2cf4c353a0c",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 8,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-08.webp",
-            "sha256": "04ed8b1df06a4c685e370a9d84c80bb96534562e5f56be7099f3a4750b1c3612",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 9,
-            "path": "rewrite/versions/tr-09-manga-v1/panel-09.webp",
-            "sha256": "209d2e994bbffb8f3bcc60f9d36cbd51e56b0655ed7c99562055172a7f5dd5c4",
-            "width": 1536,
-            "height": 1024
-          }
-        ],
-        "scenes": [
-          [
-            {
-              "panel": 1,
-              "alt": "売店の前で乗り場を指す帽子の旅人"
-            }
-          ],
-          [
-            {
-              "panel": 2,
-              "alt": "レンが小鞄の紙を確かめ係員と律が荷札を持つ"
-            }
-          ],
-          [
-            {
-              "panel": 3,
-              "alt": "二人がセリンからの動画を見る"
-            }
-          ],
-          [
-            {
-              "panel": 4,
-              "alt": "窓側で流れる街を見るレンと律"
-            }
-          ],
-          [
-            {
-              "panel": 5,
-              "alt": "暗いバスで律が水の瓶を置く"
-            }
-          ],
-          [
-            {
-              "panel": 6,
-              "alt": "律が眠りレンが見守る"
-            }
-          ],
-          [
-            {
-              "panel": 7,
-              "alt": "夜の駐車場でレンが年配の旅人に話しかける"
-            }
-          ],
-          [
-            {
-              "panel": 8,
-              "alt": "レンが旅人へ案内を渡し律が茶を持って帰る"
-            }
-          ],
-          [
-            {
-              "panel": 9,
-              "alt": "眠る律がビスケットの包みを握りレンが話しかける"
-            }
-          ]
-        ],
-        "artDirection": {
-          "revision": "noir-r16",
-          "version": "tr-09-manga-v1",
-          "status": "pass",
-          "checkedAt": "2026-12-28T22:06:50+09:00",
-          "panelsReviewed": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ],
-          "notes": "第83話、全9コマ。夜行バスの窓側レンと通路側律、別の二人の旅人、動画によるセリンとケマルの別れを原稿・前話と照合。第5〜6コマは消灯と夜の反射を維持。第6コマは暗いので小画面で顔の可読性を確認。紙の青い句点・動画の留め金・地図の細部は本文併読。第9コマの車内手すりはやや路線バス風。",
-          "references": [
-            "tr-06-manga-v1",
-            "tr-07-manga-v1"
-          ],
-          "axes": {
-            "linework": "pass",
-            "palette": "pass",
-            "anatomy": "pass",
-            "identity": "pass",
-            "composition": "pass",
-            "continuity": "pass"
-          },
-          "panelNotes": [
-            {
-              "panel": 1,
-              "notes": "端末、売店、窓口。帽子の旅人はセリンとは別人。"
-            },
-            {
-              "panel": 2,
-              "notes": "積み込み前の二枚の紙と荷札、青い句点は大きめ。"
-            },
-            {
-              "panel": 3,
-              "notes": "動画内だけにセリンとケマル、赤い台車。人物本人は同乗しない。"
-            },
-            {
-              "panel": 4,
-              "notes": "座席の配置と発車後の高揚、車窓の反射。"
-            },
-            {
-              "panel": 5,
-              "notes": "室内の消灯と窓の二人の反射、膝の水瓶。"
-            },
-            {
-              "panel": 6,
-              "notes": "セリンとケマルを描かない。消灯中の人物の輪郭。"
-            },
-            {
-              "panel": 7,
-              "notes": "レン一人で休憩へ。冒頭の帽子の人とは別人。"
-            },
-            {
-              "panel": 8,
-              "notes": "三人のみ。地図と二杯の茶、別れ。"
-            },
-            {
-              "panel": 9,
-              "notes": "車内へ戻り、握った菓子と二人。"
-            }
-          ]
-        }
-      },
-      "published": false
-    },
     "tr-08": {
       "scriptSha256": "44c826547c111bbe7e5b247f027d5e7c9d1cac95657441064cf7786683a0faa8",
       "manga": {
@@ -22237,6 +22036,207 @@
             {
               "panel": 10,
               "notes": "昼の反射、仕事着、魚と台"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "tr-09": {
+      "scriptSha256": "35fab7fa8390d99135f7f0d5e670fa83e4401c3b5625380b8dd38a0f5dd4b527",
+      "manga": {
+        "version": "tr-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T22:06:50+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "第83話、全9コマ。夜行バスの窓側レンと通路側律、別の二人の旅人、動画によるセリンとケマルの別れを原稿・前話と照合。第5〜6コマは消灯と夜の反射を維持。第6コマは暗いので小画面で顔の可読性を確認。紙の青い句点・動画の留め金・地図の細部は本文併読。第9コマの車内手すりはやや路線バス風。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-01.webp",
+            "sha256": "064cbdb6ca78faaf42ea780f4f8aa25975262dcc4da35e3fccd57edf11c04500",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-02.webp",
+            "sha256": "058bd7d81e79727389ecc39d43762853acce8957b3a2eb6a495e1caf0bfa9dde",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-03.webp",
+            "sha256": "535a44ded2156ca77a1386c5362fc95c5ce8debc3a2c6e3d1d39c4e6346dae13",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-04.webp",
+            "sha256": "20fd45b69967690722dad9ce7c5c8b2b3e9be9a1020dfaefc81108871a1f6c94",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-05.webp",
+            "sha256": "02c086ca0061f7c6279a392e73307251ddd5200e96c2fec1cee90c2d31a82010",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-06.webp",
+            "sha256": "5f8b167215782687ece458055f2d83c8c514d97e214263bae96987471f2f09da",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-07.webp",
+            "sha256": "307f3f2828a453bf7dd678d1a891b6f6132a31b74cd90cdcb289d2cf4c353a0c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-08.webp",
+            "sha256": "04ed8b1df06a4c685e370a9d84c80bb96534562e5f56be7099f3a4750b1c3612",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/tr-09-manga-v1/panel-09.webp",
+            "sha256": "209d2e994bbffb8f3bcc60f9d36cbd51e56b0655ed7c99562055172a7f5dd5c4",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "売店の前で乗り場を指す帽子の旅人"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが小鞄の紙を確かめ係員と律が荷札を持つ"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "二人がセリンからの動画を見る"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "窓側で流れる街を見るレンと律"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "暗いバスで律が水の瓶を置く"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "律が眠りレンが見守る"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "夜の駐車場でレンが年配の旅人に話しかける"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンが旅人へ案内を渡し律が茶を持って帰る"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "眠る律がビスケットの包みを握りレンが話しかける"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "tr-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T22:06:50+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "第83話、全9コマ。夜行バスの窓側レンと通路側律、別の二人の旅人、動画によるセリンとケマルの別れを原稿・前話と照合。第5〜6コマは消灯と夜の反射を維持。第6コマは暗いので小画面で顔の可読性を確認。紙の青い句点・動画の留め金・地図の細部は本文併読。第9コマの車内手すりはやや路線バス風。",
+          "references": [
+            "tr-06-manga-v1",
+            "tr-07-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "端末、売店、窓口。帽子の旅人はセリンとは別人。"
+            },
+            {
+              "panel": 2,
+              "notes": "積み込み前の二枚の紙と荷札、青い句点は大きめ。"
+            },
+            {
+              "panel": 3,
+              "notes": "動画内だけにセリンとケマル、赤い台車。人物本人は同乗しない。"
+            },
+            {
+              "panel": 4,
+              "notes": "座席の配置と発車後の高揚、車窓の反射。"
+            },
+            {
+              "panel": 5,
+              "notes": "室内の消灯と窓の二人の反射、膝の水瓶。"
+            },
+            {
+              "panel": 6,
+              "notes": "セリンとケマルを描かない。消灯中の人物の輪郭。"
+            },
+            {
+              "panel": 7,
+              "notes": "レン一人で休憩へ。冒頭の帽子の人とは別人。"
+            },
+            {
+              "panel": 8,
+              "notes": "三人のみ。地図と二杯の茶、別れ。"
+            },
+            {
+              "panel": 9,
+              "notes": "車内へ戻り、握った菓子と二人。"
             }
           ]
         }
@@ -23265,226 +23265,6 @@
       },
       "published": false
     },
-    "ma-02": {
-      "scriptSha256": "ac329fc5403083b598db2f05c4e709a2ad0bc8623932dfd0c05e0397f635dcfb",
-      "manga": {
-        "version": "ma-02-manga-v1",
-        "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-28T23:59:42+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "全10場面を独立検品。イドリスの髪と茶のベスト、若者の濃緑、ヤスミンの藍スカーフ、石造の工房の陰影を一貫。陶片・引き出し・木枠・椅子と梱包の場面順を照合。微細な刻み・陶片のひびは本文併読。",
-        "assets": [
-          {
-            "panel": 1,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-01.webp",
-            "sha256": "3ba231f47bf1add25f33beea7225319e8e49161efac5584288b29f1486929bd5",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 2,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-02.webp",
-            "sha256": "400ebe7dd48126dc8a702dbeb29c952d7a2c8cbb41a9a1cc2ded811c3ac637e2",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 3,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-03.webp",
-            "sha256": "31457feebbd805c9240aa160d5b86ab775521de079ee61b6c0bcf5f16c9fb35e",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 4,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-04.webp",
-            "sha256": "46ccdd92d565534d6160bdefc4bfeb62267af3cba168919f74580ec89948fcbc",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 5,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-05.webp",
-            "sha256": "86d303d244e0977870f9bf41d4e8098977ec83303d0d2a1bc6eedf5af189519e",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 6,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-06.webp",
-            "sha256": "c5ab8a8d134e2cc318998ab18ec09e75a6b794223bbb08b55bdbc43b90a8251b",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 7,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-07.webp",
-            "sha256": "b352fa5f79b204a4d9491a1651192d820be5ad39b368bc012d6296734dc635cc",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 8,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-08.webp",
-            "sha256": "9cd68bc7df66efa85290e28365885f166628e4ffe57a9436a584dcec78542b38",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 9,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-09.webp",
-            "sha256": "d5911b2fb99584c7fcf9836f2095172c5d8de02be9498ebfed2018e4dfb0723f",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 10,
-            "path": "rewrite/versions/ma-02-manga-v1/panel-10.webp",
-            "sha256": "c406b6414033b13b37decbc85de2764bb16365722e64e7a0e800ddb9431d1283",
-            "width": 1536,
-            "height": 1024
-          }
-        ],
-        "scenes": [
-          [
-            {
-              "panel": 1,
-              "alt": "イドリスが土色の陶片の裏側を示す"
-            }
-          ],
-          [
-            {
-              "panel": 2,
-              "alt": "二人が青い星の見本を確かめる"
-            }
-          ],
-          [
-            {
-              "panel": 3,
-              "alt": "イドリスが一枚の緑の陶片を持ち上げる"
-            }
-          ],
-          [
-            {
-              "panel": 4,
-              "alt": "若者が窓辺の机の引き出しを外す"
-            }
-          ],
-          [
-            {
-              "panel": 5,
-              "alt": "イドリスが若者の木枠を引き取る"
-            }
-          ],
-          [
-            {
-              "panel": 6,
-              "alt": "イドリスが低い椅子で昔の姿を真似る"
-            }
-          ],
-          [
-            {
-              "panel": 7,
-              "alt": "若者が青い板を布で包む"
-            }
-          ],
-          [
-            {
-              "panel": 8,
-              "alt": "イドリスがレンに陶片の選び方を話す"
-            }
-          ],
-          [
-            {
-              "panel": 9,
-              "alt": "レンが緑の陶片を掌に置いて手帳に描く"
-            }
-          ],
-          [
-            {
-              "panel": 10,
-              "alt": "レンが若者のため窓際へ椅子を引く"
-            }
-          ]
-        ],
-        "artDirection": {
-          "revision": "noir-r16",
-          "version": "ma-02-manga-v1",
-          "status": "pass",
-          "checkedAt": "2026-12-28T23:59:42+09:00",
-          "panelsReviewed": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10
-          ],
-          "notes": "全10場面を独立検品。イドリスの髪と茶のベスト、若者の濃緑、ヤスミンの藍スカーフ、石造の工房の陰影を一貫。陶片・引き出し・木枠・椅子と梱包の場面順を照合。微細な刻み・陶片のひびは本文併読。",
-          "references": [
-            "ma-03-costume-v2",
-            "Vermeer-01",
-            "tr-11-manga-v2"
-          ],
-          "axes": {
-            "linework": "pass",
-            "palette": "pass",
-            "anatomy": "pass",
-            "identity": "pass",
-            "composition": "pass",
-            "continuity": "pass"
-          },
-          "panelNotes": [
-            {
-              "panel": 1,
-              "notes": "土の色、作業台、三人"
-            },
-            {
-              "panel": 2,
-              "notes": "見本板、親指、色面"
-            },
-            {
-              "panel": 3,
-              "notes": "手元と顔、釉薬と土"
-            },
-            {
-              "panel": 4,
-              "notes": "低い机、窓光、四人"
-            },
-            {
-              "panel": 5,
-              "notes": "枠と手、視線の緊張"
-            },
-            {
-              "panel": 6,
-              "notes": "椅子、四人、笑いと身体の姿勢"
-            },
-            {
-              "panel": 7,
-              "notes": "布の折り、見本の板、作業者"
-            },
-            {
-              "panel": 8,
-              "notes": "端材の箱、陶片、顔"
-            },
-            {
-              "panel": 9,
-              "notes": "釉薬の色、掌と鉛筆"
-            },
-            {
-              "panel": 10,
-              "notes": "椅子、若者、工房の窓"
-            }
-          ]
-        }
-      },
-      "published": false
-    },
     "ma-01": {
       "scriptSha256": "f8c11e444e8207b5c48571e1a11f449c94d0641dc0479f0998653cdca1377933",
       "manga": {
@@ -23717,6 +23497,226 @@
             {
               "panel": 11,
               "notes": "上段、靴下、ひとりの夜"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "ma-02": {
+      "scriptSha256": "ac329fc5403083b598db2f05c4e709a2ad0bc8623932dfd0c05e0397f635dcfb",
+      "manga": {
+        "version": "ma-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-28T23:59:42+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+        "review": "全10場面を独立検品。イドリスの髪と茶のベスト、若者の濃緑、ヤスミンの藍スカーフ、石造の工房の陰影を一貫。陶片・引き出し・木枠・椅子と梱包の場面順を照合。微細な刻み・陶片のひびは本文併読。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-01.webp",
+            "sha256": "3ba231f47bf1add25f33beea7225319e8e49161efac5584288b29f1486929bd5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-02.webp",
+            "sha256": "400ebe7dd48126dc8a702dbeb29c952d7a2c8cbb41a9a1cc2ded811c3ac637e2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-03.webp",
+            "sha256": "31457feebbd805c9240aa160d5b86ab775521de079ee61b6c0bcf5f16c9fb35e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-04.webp",
+            "sha256": "46ccdd92d565534d6160bdefc4bfeb62267af3cba168919f74580ec89948fcbc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-05.webp",
+            "sha256": "86d303d244e0977870f9bf41d4e8098977ec83303d0d2a1bc6eedf5af189519e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-06.webp",
+            "sha256": "c5ab8a8d134e2cc318998ab18ec09e75a6b794223bbb08b55bdbc43b90a8251b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-07.webp",
+            "sha256": "b352fa5f79b204a4d9491a1651192d820be5ad39b368bc012d6296734dc635cc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-08.webp",
+            "sha256": "9cd68bc7df66efa85290e28365885f166628e4ffe57a9436a584dcec78542b38",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-09.webp",
+            "sha256": "d5911b2fb99584c7fcf9836f2095172c5d8de02be9498ebfed2018e4dfb0723f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-02-manga-v1/panel-10.webp",
+            "sha256": "c406b6414033b13b37decbc85de2764bb16365722e64e7a0e800ddb9431d1283",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "イドリスが土色の陶片の裏側を示す"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "二人が青い星の見本を確かめる"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "イドリスが一枚の緑の陶片を持ち上げる"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "若者が窓辺の机の引き出しを外す"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "イドリスが若者の木枠を引き取る"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "イドリスが低い椅子で昔の姿を真似る"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "若者が青い板を布で包む"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "イドリスがレンに陶片の選び方を話す"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "レンが緑の陶片を掌に置いて手帳に描く"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "レンが若者のため窓際へ椅子を引く"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-28T23:59:42+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "全10場面を独立検品。イドリスの髪と茶のベスト、若者の濃緑、ヤスミンの藍スカーフ、石造の工房の陰影を一貫。陶片・引き出し・木枠・椅子と梱包の場面順を照合。微細な刻み・陶片のひびは本文併読。",
+          "references": [
+            "ma-03-costume-v2",
+            "Vermeer-01",
+            "tr-11-manga-v2"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "土の色、作業台、三人"
+            },
+            {
+              "panel": 2,
+              "notes": "見本板、親指、色面"
+            },
+            {
+              "panel": 3,
+              "notes": "手元と顔、釉薬と土"
+            },
+            {
+              "panel": 4,
+              "notes": "低い机、窓光、四人"
+            },
+            {
+              "panel": 5,
+              "notes": "枠と手、視線の緊張"
+            },
+            {
+              "panel": 6,
+              "notes": "椅子、四人、笑いと身体の姿勢"
+            },
+            {
+              "panel": 7,
+              "notes": "布の折り、見本の板、作業者"
+            },
+            {
+              "panel": 8,
+              "notes": "端材の箱、陶片、顔"
+            },
+            {
+              "panel": 9,
+              "notes": "釉薬の色、掌と鉛筆"
+            },
+            {
+              "panel": 10,
+              "notes": "椅子、若者、工房の窓"
             }
           ]
         }
@@ -24840,6 +24840,247 @@
             {
               "panel": 11,
               "notes": "閉じたパン屋の前で旅行者からレンへ、切り口の見える半分のパンを渡す。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "ma-11": {
+      "scriptSha256": "a760be26dd4ecef9a325d3f9dcd3282459b87cac79c40cd22da52ef6e4f48053",
+      "manga": {
+        "version": "ma-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T19:06:05+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊・人物設定を参照し、物語に沿って描いた創作場面。",
+        "review": "R71 内蔵画像編集とGPT-6.2による候補制作、GPT-6.3 Astraによる独立原寸検品。既刊MA10/12全22コマ、MA01/04、固定盤面参照と比較。全11場面を個別に検品し、05–07の木地と六片、青端・縦溝・ねじ、08–09の包み、03・11・MA12の写し、10の白口髭を照合。05の溝幅・ねじの厳密寸法と棚の小差、机下での掌・声・時刻・許可の経緯は本文併読。MA08/09の未確定候補・全巻校了・音声は別途検品。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-01.webp",
+            "sha256": "dd1b0fcd0553dfabf4c06d6b179a24f94938fcd0d95e32a34a2d90bdfa41a7e9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-02.webp",
+            "sha256": "e2451b608f6003f900f22b28a218c43cf9eae9ca5f59fb5922bc6dc39c46092b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-03.webp",
+            "sha256": "45d56ae3b250e71d9fe5a33ebbbcd6a1b3e468e534dac78d960feaa6cee036ab",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-04.webp",
+            "sha256": "ad478430bf6a257056eee535f54e314c87600d15bcfcb633aec886b2e373d6f7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-05.webp",
+            "sha256": "1b28db9d27072407d7ccbb4f210a927837c071eaf66c8478f3f4cb5165596fdf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-06.webp",
+            "sha256": "d193b945919b8d4af4541af15b5f36d27868a2253e1aa1d58c95cda7403f9baf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-07.webp",
+            "sha256": "329602201053456d2763be5a6169172c97bc95df53f38586a15abbd7d09e279b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-08.webp",
+            "sha256": "d83061902ad4d77e296b7b5ad40a4fffa5bf713a3373c9b6999cd65691d4eab5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-09.webp",
+            "sha256": "9ccaba9168c0e388f13a7b35838dcd6f2b1e51db8d80025b4d7efbae302e679e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-10.webp",
+            "sha256": "f1ed9e6b16edd03e2501e3b3c1463c91ecbe70714518cc881627505518411f19",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/ma-11-manga-v1/panel-11.webp",
+            "sha256": "c9763c3f7551c110dce91497313e30f8feaba008fc5f42eac1b08df95ed0fe6a",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "目を閉じたヤスミンの前で茶屋の主人が白く欠けた青い星の鍋敷きを回す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "茶二杯と薄いパンの卓でレンが青い鍋敷きの一辺を上げ、主人が笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "主人の描いた片耳の大きな少年、パン屋と門への略図をレンとヤスミンが見る。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "金工の職人たちの向こうをヤスミンが振り返りながら走る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "緑の六片と青い先端のある木板の中央に銀のねじが収まり、レンが机の脇で両掌を開く。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "サミアがレシートにペンを走らせ、レンの板ともう一枚の板が卓に並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "イドリスが薄板二枚を差し出し、レンが山の絵を広げる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "二枚の薄板と布で包んだ陶片の板を、イドリスが紐で結ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "戸口で旅行者が手を振り、レンがねじをイドリスに返す。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "白い口髭のラシードが机に布を掛け、サミアが端を折る様子をレンが撮影する。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "夜の宿でレンがパン屋と片耳の大きな少年と門の略図を薄紙へ写す。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-29T19:06:05+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "R71 内蔵画像編集とGPT-6.2による候補制作、GPT-6.3 Astraによる独立原寸検品。既刊MA10/12全22コマ、MA01/04、固定盤面参照と比較。全11場面を個別に検品し、05–07の木地と六片、青端・縦溝・ねじ、08–09の包み、03・11・MA12の写し、10の白口髭を照合。05の溝幅・ねじの厳密寸法と棚の小差、机下での掌・声・時刻・許可の経緯は本文併読。MA08/09の未確定候補・全巻校了・音声は別途検品。",
+          "references": [
+            "ma-01-manga-v1",
+            "ma-04-manga-v1",
+            "ma-07-manga-v1",
+            "ma-10-manga-v1",
+            "ma-12-manga-v1",
+            "Vermeer-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "MA10-10の朝食の約束を受けて、目を閉じて笑うヤスミンと、注文前に指一本で鍋敷きを回す主人。まだ茶杯はない。MA01-04と同じ白帽・前掛け、四角い青い星の手前右に白い欠けがある。"
+            },
+            {
+              "panel": 2,
+              "notes": "薄いパンと茶二杯、手前にザック。レンが欠け角のある板の一辺を上げ、主人が笑う。裏の文字はここでは明かさない。板の左奥に細い脚のような線があるが、裏の構造は断定できない。"
+            },
+            {
+              "panel": 3,
+              "notes": "旧候補の三杯を二杯に戻し、ちぎったパンを残す。ポットの下で手前の角から右辺にかけて白く欠ける。MA12-04で裏を見せる角に対応する。少年の耳は見る側の右だけが大きく、三本の線、パン屋のひさし、道、門の順が11とMA12-10へつながる。"
+            },
+            {
+              "panel": 4,
+              "notes": "大きな器を打つ手、小鉢を持つ手、奥の三人目を描き分けた。ヤスミンが砂色の裾をひるがえし、振り返って走る。以後は画面に戻らない。音の高低と出所は本文で追う。"
+            },
+            {
+              "panel": 5,
+              "notes": "手前左の木板に濃緑の長片四つ、向かい合う淡い小片二つ、右上だけ青い先端。銀のねじが中央の縦溝に収まり、三人が見下ろす。レンの両掌は机の右脇で天板より低く開き、机の真下までは差し込んでいない。v1は掌が高く、v1・v2はねじが横向きで中央が過度に開いた。v3で縦向きとなり、頭と軸、ねじ山が読める。"
+            },
+            {
+              "panel": 6,
+              "notes": "サミアのペンと紙、向き合う二人の視線。金額は紙の向こう側で本文が補う。v1より大きく見える左のレンの板からねじが外れ、右には中心で六片の合う別の板。固定見本と左右、方向、色が合う。"
+            },
+            {
+              "panel": 7,
+              "notes": "v1・v2の外周にあった薄茶の枠と黒線を解消。左のイドリスが両手で薄板二枚を差し出し、右のレンが山の絵を広げる。机上の緑の板には右上の青端と中央の二片。絵に角が触れ、包みに戻すまでの動作は本文が補う。"
+            },
+            {
+              "panel": 8,
+              "notes": "上下の板とその間の房のある布を区別できる。イドリスの両手が中央の結び目へ、レンの指が紐の端へ伸びる。包みの中の青い角と当て布、レンのもう一方の掌は見えない。"
+            },
+            {
+              "panel": 9,
+              "notes": "縦に二本、横に一本の紐、中央で交差する結び目、板二枚と布端が08と対応。レンがねじをつまみ、イドリスが掌を出す。戸口の旅人は黒髭、砂色の頭布と寝具を載せた荷。レンの掌の斜め四筋は指先の裏に隠れ、本文で伝わる。"
+            },
+            {
+              "panel": 10,
+              "notes": "R68旧画の黒い口髭を修正。MA04-04、MA10-01・08、MA12-03のラシードと同じ太い白い口髭、青緑の刺繍ベスト。左の灰髪のイドリスと区別できる。旅人が青と赤の色片を持ち、ラシードが布を広げ、サミアが端をつまみ、レンが撮影する。許可を得た経緯と時刻は本文で補う。"
+            },
+            {
+              "panel": 11,
+              "notes": "夜の宿でザックを寝台に置き、レンが薄紙を留めて写す。03のパン屋、大きい片耳と三本の線、家々、門をMA12-10の封筒の絵まで追える。MA12-11では耳がのぞく。生えかけの前歯はレンの記憶であり、この略画の笑顔に歯は描かれていない。"
             }
           ]
         }

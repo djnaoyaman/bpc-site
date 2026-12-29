@@ -6,9 +6,9 @@
     "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
     "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
   },
-  "episodeCount": 100,
-  "lines": 1804,
-  "seconds": 5249.441208,
+  "episodeCount": 101,
+  "lines": 1837,
+  "seconds": 5350.21225,
   "episodes": [
     {
       "id": "sg-01",
@@ -609,6 +609,12 @@
       "scriptSha256": "db79a68cfe8964215d1d8de507124c1cbd2d62678f1265ecb23a71d5cea0c9fa",
       "lines": 18,
       "seconds": 58.681208
+    },
+    {
+      "id": "oman-04",
+      "scriptSha256": "789bb20429f78c9fcec497d215f6fb4bc5fe5ee9a4e94eab106675336cd4fb0c",
+      "lines": 33,
+      "seconds": 100.771042
     }
   ],
   "cast": {
@@ -754,7 +760,9 @@
     "ギザの食堂の主人": "bm_george",
     "職人": "bm_lewis",
     "ユースフ": "am_adam",
-    "大学生": "am_echo"
+    "大学生": "am_echo",
+    "スールのサルマ": "af_bella",
+    "スールのラシド": "am_adam"
   },
   "crossBatchVoiceReuse": {
     "af_bella": [
@@ -763,7 +771,8 @@
       "ズエン",
       "パサン",
       "セリン",
-      "マリアム"
+      "マリアム",
+      "スールのサルマ"
     ],
     "am_onyx": [
       "チャンギの眼鏡の客",
@@ -846,7 +855,8 @@
       "谷の茶屋の荷運びの男",
       "カラキョイの搬入口係",
       "フェズの陶器店主",
-      "ユースフ"
+      "ユースフ",
+      "スールのラシド"
     ],
     "am_santa": [
       "ベン",
@@ -948,5 +958,5 @@
   },
   "productionAudio": 0,
   "listening": "pending",
-  "verification": "Earlier 96 private-candidate records retained; new eg-01, eg-02, eg-03, eg-04: full exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics and combined audio. EG roles use temporary private audition voice mapping only. No pronunciation/performance approval or release."
+  "verification": "Earlier 100 private-candidate records retained; new oman-04: full exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics and combined audio. OMAN04 uses temporary private audition voice mapping only. OMAN01-03 stopped at incomplete checkpoints after worker memory exhaustion and remain excluded. No pronunciation/performance approval or release."
 }

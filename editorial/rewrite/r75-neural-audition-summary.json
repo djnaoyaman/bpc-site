@@ -6,9 +6,9 @@
     "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
     "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
   },
-  "episodeCount": 96,
-  "lines": 1732,
-  "seconds": 5027.4455,
+  "episodeCount": 100,
+  "lines": 1804,
+  "seconds": 5249.441208,
   "episodes": [
     {
       "id": "sg-01",
@@ -585,6 +585,30 @@
       "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
       "lines": 21,
       "seconds": 58.831792
+    },
+    {
+      "id": "eg-01",
+      "scriptSha256": "7fe88d7ec31d19ce892bb94794a98175e6c6a646a599105bdca7dc4aa563b7b8",
+      "lines": 18,
+      "seconds": 48.125292
+    },
+    {
+      "id": "eg-02",
+      "scriptSha256": "231a2d3755faf86c9acf559142c03f901a0fbd6a7295321eff561ba620c59b79",
+      "lines": 18,
+      "seconds": 60.437958
+    },
+    {
+      "id": "eg-03",
+      "scriptSha256": "38e960e476fd369b2d1de16e4dd176ac40c266edd625f0f063b6315cb8030da6",
+      "lines": 18,
+      "seconds": 54.75125
+    },
+    {
+      "id": "eg-04",
+      "scriptSha256": "db79a68cfe8964215d1d8de507124c1cbd2d62678f1265ecb23a71d5cea0c9fa",
+      "lines": 18,
+      "seconds": 58.681208
     }
   ],
   "cast": {
@@ -725,7 +749,12 @@
     "フェズの見習い": "am_echo",
     "星の板を仕入れた店主": "bm_fable",
     "金曜に帰る器の客": "bf_lily",
-    "宿のフランス人旅行者": "am_fenrir"
+    "宿のフランス人旅行者": "am_fenrir",
+    "マリアム": "af_bella",
+    "ギザの食堂の主人": "bm_george",
+    "職人": "bm_lewis",
+    "ユースフ": "am_adam",
+    "大学生": "am_echo"
   },
   "crossBatchVoiceReuse": {
     "af_bella": [
@@ -733,7 +762,8 @@
       "ナイナ",
       "ズエン",
       "パサン",
-      "セリン"
+      "セリン",
+      "マリアム"
     ],
     "am_onyx": [
       "チャンギの眼鏡の客",
@@ -753,7 +783,8 @@
       "ダナン行き仲介窓口の男",
       "靴下をなくした旅人",
       "ジョー",
-      "イドリス"
+      "イドリス",
+      "ギザの食堂の主人"
     ],
     "am_eric": [
       "シンガポールの通行人",
@@ -773,7 +804,8 @@
       "カオラウの店主",
       "村の友人を訪ねる旅人",
       "四人卓の喫茶店主",
-      "フェズの見習い"
+      "フェズの見習い",
+      "大学生"
     ],
     "af_heart": [
       "リナ",
@@ -813,7 +845,8 @@
       "湖畔の客",
       "谷の茶屋の荷運びの男",
       "カラキョイの搬入口係",
-      "フェズの陶器店主"
+      "フェズの陶器店主",
+      "ユースフ"
     ],
     "am_santa": [
       "ベン",
@@ -847,7 +880,8 @@
       "ホイアンの宿主",
       "山の写真を頼んだ旅人",
       "カドゥキョイの喫茶店主",
-      "フェズの茶屋の主人"
+      "フェズの茶屋の主人",
+      "職人"
     ],
     "am_liam": [
       "ニザム",
@@ -914,5 +948,5 @@
   },
   "productionAudio": 0,
   "listening": "pending",
-  "verification": "Earlier 88 private-candidate records: all current episode digests rechecked; new ma-02, ma-05, ma-06, ma-07, ma-09, ma-10, ma-11, ma-12: full exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics and combined audio; recurring stock voice mapping checked across all 96 records. No pronunciation/performance approval or release; earlier WAV bytes not reopened in this run."
+  "verification": "Earlier 96 private-candidate records retained; new eg-01, eg-02, eg-03, eg-04: full exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics and combined audio. EG roles use temporary private audition voice mapping only. No pronunciation/performance approval or release."
 }

@@ -1,0 +1,358 @@
+{
+  "schema": 1,
+  "status": "private-candidate-not-for-release",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0",
+  "artifactSha256": {
+    "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "episodeCount": 36,
+  "lines": 532,
+  "seconds": 1498.477376,
+  "episodes": [
+    {
+      "id": "sg-01",
+      "scriptSha256": "16b430553d9dffaec81377989b8fc3f3f2564bbad27d91e0942462f49cd8dbbc",
+      "lines": 8,
+      "seconds": 19.355875
+    },
+    {
+      "id": "sg-02",
+      "scriptSha256": "bec5f6b6a80b82e04cf8789b4c5759b0d95c80c659f6893c62bf4c23a7e46f81",
+      "lines": 8,
+      "seconds": 20.431292
+    },
+    {
+      "id": "sg-03",
+      "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
+      "lines": 16,
+      "seconds": 40.285833
+    },
+    {
+      "id": "sg-04",
+      "scriptSha256": "ad4c6bac01d00d7f563d47bd6356ca51200f5c6ee2b1299c1b1e5d852f9f9740",
+      "lines": 16,
+      "seconds": 44.89725
+    },
+    {
+      "id": "sg-05",
+      "scriptSha256": "39342ba0cb6a901f84160b00b7b45e4db5fe3228dab10436317a3930e46ff549",
+      "lines": 19,
+      "seconds": 50.63925
+    },
+    {
+      "id": "sg-06",
+      "scriptSha256": "e06b08f9466daf9e7a42582493aade8fc14c4ffcd1280a32d2f4910c9392375c",
+      "lines": 19,
+      "seconds": 49.984583
+    },
+    {
+      "id": "sg-07",
+      "scriptSha256": "fbcb06c73a1af4fe3bec37f5d3b6c200d83f2907b0333a04b3661f63d23383cf",
+      "lines": 16,
+      "seconds": 41.640625
+    },
+    {
+      "id": "sg-08",
+      "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355",
+      "lines": 19,
+      "seconds": 47.418583
+    },
+    {
+      "id": "sg-09",
+      "scriptSha256": "b4b493a6873fd365d59bcba774e094ce6d904f0796f0d2cd16291f73b34a4deb",
+      "lines": 20,
+      "seconds": 52.49525
+    },
+    {
+      "id": "sg-10",
+      "scriptSha256": "db703e1f8a43961ea74731849bb43f1d3e2f09df917e05af0de44231ea7fafff",
+      "lines": 21,
+      "seconds": 53.795208
+    },
+    {
+      "id": "sg-11",
+      "scriptSha256": "1f4825a6c2d3c1a35e2c41a6c447a223dd047e3697e4c24df7f3113478df78ab",
+      "lines": 19,
+      "seconds": 59.036
+    },
+    {
+      "id": "sg-12",
+      "scriptSha256": "b59e233460a354998dd279beb8cd450736cba7f1270d209218f8ef8b9573950d",
+      "lines": 20,
+      "seconds": 58.766542
+    },
+    {
+      "id": "th-01",
+      "scriptSha256": "d475c77a96203de541bef629e9a667fbcc10ab80439f8b0d8cd686ddb205c809",
+      "lines": 20,
+      "seconds": 47.14525
+    },
+    {
+      "id": "th-02",
+      "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126",
+      "lines": 10,
+      "seconds": 29.805917
+    },
+    {
+      "id": "th-03",
+      "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",
+      "lines": 10,
+      "seconds": 30.777292
+    },
+    {
+      "id": "th-04",
+      "scriptSha256": "195214d995883157be62a99fdfb05001a3f6ca85ae0b47e56cbba3a0f05c1375",
+      "lines": 10,
+      "seconds": 29.127833
+    },
+    {
+      "id": "th-05",
+      "scriptSha256": "ecfca8e3c8429c793969d34d97a10a58f7276000de4cd2a00ba24a453b6d7953",
+      "lines": 10,
+      "seconds": 29.434458
+    },
+    {
+      "id": "th-06",
+      "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",
+      "lines": 10,
+      "seconds": 28.405333
+    },
+    {
+      "id": "th-07",
+      "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2",
+      "lines": 10,
+      "seconds": 29.680542
+    },
+    {
+      "id": "th-08",
+      "scriptSha256": "674f8e0f6f50b16372bd1eb0963836c10ff73fc9a812c8431be1b90bd7a9d17d",
+      "lines": 10,
+      "seconds": 29.1385
+    },
+    {
+      "id": "th-09",
+      "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da",
+      "lines": 10,
+      "seconds": 25.365292
+    },
+    {
+      "id": "th-10",
+      "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",
+      "lines": 10,
+      "seconds": 27.565917
+    },
+    {
+      "id": "th-11",
+      "scriptSha256": "47b595658e753a89b0551baedbcb04c40526db601aaa4a338c1f05e09114a96a",
+      "lines": 10,
+      "seconds": 27.649875
+    },
+    {
+      "id": "th-12",
+      "scriptSha256": "6281a65c3c1d2d9aa06bb0b24f43300feb8886c63834a8d87c9e3cbff2289738",
+      "lines": 10,
+      "seconds": 27.450542
+    },
+    {
+      "id": "kh-01",
+      "scriptSha256": "dcf79770d2ef2adf23b6dafa81c4e7b9075f92dd789598ad04e6f9e0b9dcaf99",
+      "lines": 16,
+      "seconds": 54.10125
+    },
+    {
+      "id": "kh-02",
+      "scriptSha256": "00ebe21f8a630a7c7b401e6bf690f6862c3aaf52f133c4fbacfb132e4bfc23dd",
+      "lines": 16,
+      "seconds": 43.870583
+    },
+    {
+      "id": "kh-03",
+      "scriptSha256": "b6c7c8c022a24458f6d3486fe7ba5fdcdb9bac3367f6c21b4d8760e251c7abb3",
+      "lines": 15,
+      "seconds": 42.603917
+    },
+    {
+      "id": "kh-04",
+      "scriptSha256": "9fa303b94e17c48692359378a73f12a9e0f5bb6d75cbf50a5e2c25e4872fbc70",
+      "lines": 16,
+      "seconds": 56.105208
+    },
+    {
+      "id": "kh-05",
+      "scriptSha256": "cadde0e2db999a3b3ceed2e22f268a3faf17261c36e4c0dc88d1fe61bd9c163d",
+      "lines": 15,
+      "seconds": 37.562667
+    },
+    {
+      "id": "kh-06",
+      "scriptSha256": "60f0e74c5fa86676be6c7a45725c66cb8673cd758f1bb0c0e652604679f0e2f3",
+      "lines": 16,
+      "seconds": 58.768458
+    },
+    {
+      "id": "kh-07",
+      "scriptSha256": "88e36d0ae7a2f724c17ef384ab3ba9b7236e4bc0f57ed631643192f291d09a2e",
+      "lines": 16,
+      "seconds": 52.773292
+    },
+    {
+      "id": "kh-08",
+      "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d",
+      "lines": 16,
+      "seconds": 44.199292
+    },
+    {
+      "id": "kh-09",
+      "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
+      "lines": 16,
+      "seconds": 45.71525
+    },
+    {
+      "id": "kh-10",
+      "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
+      "lines": 19,
+      "seconds": 56.40125
+    },
+    {
+      "id": "kh-11",
+      "scriptSha256": "3359f73d7ccbb65aad3b53ef81cd62edc96310ebc1e64a5525a3658d5e4e7c6a",
+      "lines": 20,
+      "seconds": 51.417875
+    },
+    {
+      "id": "kh-12",
+      "scriptSha256": "3c51c4ed68ff789f57d1f6d05fad8f125adb212f51431a80666f7d74940c8ffa",
+      "lines": 20,
+      "seconds": 54.665292
+    }
+  ],
+  "cast": {
+    "レン": "am_michael",
+    "シンガポールのマヤ": "af_bella",
+    "チャンギの眼鏡の客": "am_onyx",
+    "ノア": "bm_george",
+    "シンガポールの通行人": "am_eric",
+    "アミル": "am_echo",
+    "リナ": "af_heart",
+    "プリヤ": "af_nicole",
+    "バラ": "am_fenrir",
+    "リナが撮影を頼んだ店主": "af_sarah",
+    "ファリド": "am_adam",
+    "ベン": "am_santa",
+    "ノック": "am_puck",
+    "スプール": "bm_fable",
+    "上段に移った旅人": "bm_lewis",
+    "ニザム": "am_liam",
+    "サム": "bm_daniel",
+    "港の黄色い仕事着の作業員": "am_eric",
+    "宿近くの店員": "af_alloy",
+    "ター・ティアンの係員": "am_liam",
+    "ラット": "af_nova",
+    "ウェイク": "am_onyx",
+    "北行き列車の窓口係": "bm_daniel",
+    "マイ": "af_jessica",
+    "ハル": "am_fenrir",
+    "パット": "bm_george",
+    "花市場の頭巾の船員": "am_echo",
+    "花市場で地図を指す男性": "am_eric",
+    "花市場の帽子の船員": "am_santa",
+    "皿を貸す店主": "af_sarah",
+    "対岸の倉庫担当者": "am_adam",
+    "もう片方の箱を待つ船員": "bm_lewis",
+    "チェンマイの宿主": "af_kore",
+    "ワローロット市場の旅仲間": "af_aoede",
+    "スレイ・レイ": "af_nicole",
+    "チェンダ": "af_river",
+    "リライト": "bf_isabella",
+    "ヴァンナック": "am_onyx",
+    "バッタンバンの食堂の店主": "am_adam",
+    "桟橋の写真の撮影者": "am_echo",
+    "上映会の中庭の家主": "bm_george",
+    "バッタンバンの宿の受付": "af_sky",
+    "門で雨宿りをした男性": "bm_fable",
+    "アンコールの案内人": "bm_daniel",
+    "トゥクトゥクの運転手": "am_santa",
+    "市場の場面で声を上げた父親": "am_liam",
+    "市場の場面で父をたしなめる息子": "am_puck",
+    "上映会の最後列の男性": "am_fenrir",
+    "シェムリアップの宿の受付": "bf_emma",
+    "市場の果物の売り手": "af_sarah",
+    "きしむ椅子を気に入った友人": "af_alloy"
+  },
+  "crossBatchVoiceReuse": {
+    "am_onyx": [
+      "チャンギの眼鏡の客",
+      "ウェイク",
+      "ヴァンナック"
+    ],
+    "bm_george": [
+      "ノア",
+      "パット",
+      "上映会の中庭の家主"
+    ],
+    "am_eric": [
+      "シンガポールの通行人",
+      "港の黄色い仕事着の作業員",
+      "花市場で地図を指す男性"
+    ],
+    "am_echo": [
+      "アミル",
+      "花市場の頭巾の船員",
+      "桟橋の写真の撮影者"
+    ],
+    "af_nicole": [
+      "プリヤ",
+      "スレイ・レイ"
+    ],
+    "am_fenrir": [
+      "バラ",
+      "ハル",
+      "上映会の最後列の男性"
+    ],
+    "af_sarah": [
+      "リナが撮影を頼んだ店主",
+      "皿を貸す店主",
+      "市場の果物の売り手"
+    ],
+    "am_adam": [
+      "ファリド",
+      "対岸の倉庫担当者",
+      "バッタンバンの食堂の店主"
+    ],
+    "am_santa": [
+      "ベン",
+      "花市場の帽子の船員",
+      "トゥクトゥクの運転手"
+    ],
+    "am_puck": [
+      "ノック",
+      "市場の場面で父をたしなめる息子"
+    ],
+    "bm_fable": [
+      "スプール",
+      "門で雨宿りをした男性"
+    ],
+    "bm_lewis": [
+      "上段に移った旅人",
+      "もう片方の箱を待つ船員"
+    ],
+    "am_liam": [
+      "ニザム",
+      "ター・ティアンの係員",
+      "市場の場面で声を上げた父親"
+    ],
+    "bm_daniel": [
+      "サム",
+      "北行き列車の窓口係",
+      "アンコールの案内人"
+    ],
+    "af_alloy": [
+      "宿近くの店員",
+      "きしむ椅子を気に入った友人"
+    ]
+  },
+  "productionAudio": 0,
+  "listening": "pending",
+  "verification": "Exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics, exact combined audio and recurring stock voice mapping; no pronunciation/performance approval."
+}

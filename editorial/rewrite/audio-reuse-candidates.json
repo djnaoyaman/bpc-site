@@ -21,7 +21,7 @@
     },
     {
       "episode": "au-02",
-      "scriptSha256": "bb276513f4d8195a5cfb47365d510f33f3380a51477ae6df5e5971de289285a0",
+      "scriptSha256": "210a435d1b7252918433be59d5cd39fa409c1ce0a053da9261e001424f1bccb2",
       "scene": 4,
       "line": 1,
       "speaker": "二針",
@@ -36,7 +36,7 @@
     },
     {
       "episode": "tw-03",
-      "scriptSha256": "0fec07a73e6f8c83b92e9964ecc902145fefda9443b74372483a6ca47517efb7",
+      "scriptSha256": "3b7b24e41f412dc6bc9a864e7a78fc5ea43655978604078bc9404662ed37bab5",
       "scene": 1,
       "line": 1,
       "speaker": "表紙屋",
@@ -51,7 +51,7 @@
     },
     {
       "episode": "tw-05",
-      "scriptSha256": "f1457f581bdcd0f3433d9032a1744cf9ba5cf63323203a79bf585a1c335d0a1d",
+      "scriptSha256": "f9462d80ef6dbb355d5f7fd97ff208d32c54d5e134b1d291d61e0ee086d65231",
       "scene": 4,
       "line": 1,
       "speaker": "レン",
@@ -66,7 +66,7 @@
     },
     {
       "episode": "neva-01",
-      "scriptSha256": "bc0b794870ce4e6dd376c1abdd17e32ce443d39ed261fdda1500d18c13e1bee7",
+      "scriptSha256": "e5fb2b1d96e3936b590b550f9fd1d7480f28848f293c75976d8eee11e7f046e9",
       "scene": 6,
       "line": 1,
       "speaker": "レン",
@@ -81,7 +81,7 @@
     },
     {
       "episode": "neva-06",
-      "scriptSha256": "98dc89c39d3f8accf26139509d4614b6f5c354786cc3005965d525de8ceb7d79",
+      "scriptSha256": "0f9f609fc6b54ac027f96ba715c01ec1d9470b43671bb6efd991fa1665301900",
       "scene": 1,
       "line": 1,
       "speaker": "レン",
@@ -93,7 +93,7 @@
     },
     {
       "episode": "fr-01",
-      "scriptSha256": "8d0115e72fad9a8d387ca59ea88a25bcacd8d7eb7a90dd56b7a90e8c2a8680a4",
+      "scriptSha256": "cc917e57afa4b09300304a0d95cb4ae0099c12f4110d3b0677e032b53c211a5c",
       "scene": 6,
       "line": 1,
       "speaker": "レン",
@@ -108,7 +108,7 @@
     },
     {
       "episode": "es-01",
-      "scriptSha256": "606a35b40e3b8d77ca775f2b7b63e966654e521479521f02282e90f69685f157",
+      "scriptSha256": "d954322840f0a19f79b1c1045b8ca6d61f2edf0cfb3ea0b21858ab7db447e405",
       "scene": 2,
       "line": 1,
       "speaker": "レン",

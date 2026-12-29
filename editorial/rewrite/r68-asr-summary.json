@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "status": "private-unconstrained-asr-triage-only",
+  "decoder": "PocketSphinx 5.0.4 US English bundled model",
+  "modelSha256": {
+    "cmudict-en-us.dict": "cb01cf8b6a47f5a97ed46b01e96ea8a924d07d1abfd770f787836013df8537da",
+    "en-us/README": "8b88de980568509c646d0527b8414beef136964391903b40996d32f737bf752e",
+    "en-us/feat.params": "c982c5f75e2a30c34d2c9ef1f6b129a5a00e67e3e927565076b58664cc2404c9",
+    "en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+    "en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+    "en-us/noisedict": "7295b07df2c204c4f87c6782b6be1a3859d7006d4e3864181c955d6dab105a33",
+    "en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+    "en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+    "en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+    "en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+    "en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+  },
+  "episodeCount": 12,
+  "lines": 130,
+  "exactLines": 64,
+  "flaggedLines": 66,
+  "referenceWords": 1167,
+  "editErrors": 127,
+  "wordErrorRate": 0.108826,
+  "listening": "pending",
+  "productionApproved": false,
+  "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
+  "privateReportSha256": "e6fe3b1a89472e7cff0bef89f0c520de74a3670b30429687edcb0810cccd6fb9",
+  "sampleFlags": [
+    {
+      "lineId": "th-01-l20",
+      "episode": "th-01",
+      "audioSha256": "135e91badf0f65f5eff6138f3459c826e26fdf39b78d1dbeb7ad796aabc407bf",
+      "candidateVoice": "am_puck",
+      "expected": "Early. You sure you want to know?",
+      "decoded": "really she wants now",
+      "referenceWords": 7,
+      "editErrors": 7,
+      "flag": true
+    },
+    {
+      "lineId": "th-02-l04",
+      "episode": "th-02",
+      "audioSha256": "a1a44acfc2ba57102de6bf87629b5f043986cdf7fc674b9f81b3218a17140120",
+      "candidateVoice": "am_puck",
+      "expected": "Let's find out where it went before you spend any more money.",
+      "decoded": "let's find out where when the free spending more money",
+      "referenceWords": 12,
+      "editErrors": 6,
+      "flag": true
+    },
+    {
+      "lineId": "th-09-l10",
+      "episode": "th-09",
+      "audioSha256": "8695a7965fc9a5336b06041f11e6bb34ef041531356d8522b8288e6af03fee94",
+      "candidateVoice": "am_puck",
+      "expected": "Pack it up. Rat won't mind us bringing dessert.",
+      "decoded": "hacking up raul mind is bringing desert",
+      "referenceWords": 9,
+      "editErrors": 6,
+      "flag": true
+    },
+    {
+      "lineId": "th-03-l08",
+      "episode": "th-03",
+      "audioSha256": "71a397d474339b0e5a417f83033e7009277cb3ffdbd7ae2933556c70ac93ff16",
+      "candidateVoice": "am_michael",
+      "expected": "Got it. Let's write down only what you saw.",
+      "decoded": "got it would try go mobile me what you saw",
+      "referenceWords": 9,
+      "editErrors": 5,
+      "flag": true
+    },
+    {
+      "lineId": "th-02-l07",
+      "episode": "th-02",
+      "audioSha256": "870f4e650fd730f441cf0fa09d4e30a675b1c457de4c2d2a80541d5071147533",
+      "candidateVoice": "af_nova",
+      "expected": "Leave it with us for now. Have you two eaten?",
+      "decoded": "levi with us for now have you to eat",
+      "referenceWords": 10,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "th-12-l10",
+      "episode": "th-12",
+      "audioSha256": "a67adfb9c2f805bc9009855c310d698d8532cb3e25b1e84d8d0f482ac91049f4",
+      "candidateVoice": "am_michael",
+      "expected": "Sure. I'll send you what I find.",
+      "decoded": "short i also knew what i find",
+      "referenceWords": 7,
+      "editErrors": 4,
+      "flag": true
+    },
+    {
+      "lineId": "th-01-l01",
+      "episode": "th-01",
+      "audioSha256": "634ee691839f852f1cb193f6b2e7f199a86962ec57768b8350eddc4c4f11ba8e",
+      "candidateVoice": "am_michael",
+      "expected": "Is this the pier in the picture?",
+      "decoded": "is this the pyramid picture",
+      "referenceWords": 7,
+      "editErrors": 3,
+      "flag": true
+    },
+    {
+      "lineId": "th-01-l07",
+      "episode": "th-01",
+      "audioSha256": "b4a58c4ee1bcadbad9d084c17e3363c90e7e3e81ecd1d9e2b847e15d222e79d0",
+      "candidateVoice": "am_puck",
+      "expected": "I've never been to Chiang Mai. Have you?",
+      "decoded": "i've never been teaching mine have you",
+      "referenceWords": 8,
+      "editErrors": 3,
+      "flag": true
+    }
+  ],
+  "byCandidateVoice": {
+    "af_aoede": {
+      "lines": 3,
+      "flaggedLines": 1,
+      "referenceWords": 30,
+      "editErrors": 1,
+      "wordErrorRate": 0.033333
+    },
+    "af_heart": {
+      "lines": 2,
+      "flaggedLines": 2,
+      "referenceWords": 24,
+      "editErrors": 3,
+      "wordErrorRate": 0.125
+    },
+    "af_jessica": {
+      "lines": 4,
+      "flaggedLines": 2,
+      "referenceWords": 37,
+      "editErrors": 2,
+      "wordErrorRate": 0.054054
+    },
+    "af_kore": {
+      "lines": 2,
+      "flaggedLines": 0,
+      "referenceWords": 13,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    },
+    "af_nova": {
+      "lines": 16,
+      "flaggedLines": 7,
+      "referenceWords": 147,
+      "editErrors": 11,
+      "wordErrorRate": 0.07483
+    },
+    "af_sarah": {
+      "lines": 1,
+      "flaggedLines": 1,
+      "referenceWords": 9,
+      "editErrors": 1,
+      "wordErrorRate": 0.111111
+    },
+    "am_adam": {
+      "lines": 1,
+      "flaggedLines": 0,
+      "referenceWords": 10,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    },
+    "am_echo": {
+      "lines": 1,
+      "flaggedLines": 1,
+      "referenceWords": 8,
+      "editErrors": 1,
+      "wordErrorRate": 0.125
+    },
+    "am_eric": {
+      "lines": 1,
+      "flaggedLines": 0,
+      "referenceWords": 8,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    },
+    "am_fenrir": {
+      "lines": 1,
+      "flaggedLines": 0,
+      "referenceWords": 11,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    },
+    "am_liam": {
+      "lines": 1,
+      "flaggedLines": 0,
+      "referenceWords": 8,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    },
+    "am_michael": {
+      "lines": 53,
+      "flaggedLines": 28,
+      "referenceWords": 454,
+      "editErrors": 55,
+      "wordErrorRate": 0.121145
+    },
+    "am_onyx": {
+      "lines": 5,
+      "flaggedLines": 1,
+      "referenceWords": 48,
+      "editErrors": 1,
+      "wordErrorRate": 0.020833
+    },
+    "am_puck": {
+      "lines": 30,
+      "flaggedLines": 19,
+      "referenceWords": 278,
+      "editErrors": 46,
+      "wordErrorRate": 0.165468
+    },
+    "am_santa": {
+      "lines": 1,
+      "flaggedLines": 0,
+      "referenceWords": 10,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    },
+    "bm_daniel": {
+      "lines": 1,
+      "flaggedLines": 1,
+      "referenceWords": 8,
+      "editErrors": 1,
+      "wordErrorRate": 0.125
+    },
+    "bm_george": {
+      "lines": 6,
+      "flaggedLines": 3,
+      "referenceWords": 57,
+      "editErrors": 5,
+      "wordErrorRate": 0.087719
+    },
+    "bm_lewis": {
+      "lines": 1,
+      "flaggedLines": 0,
+      "referenceWords": 7,
+      "editErrors": 0,
+      "wordErrorRate": 0.0
+    }
+  }
+}

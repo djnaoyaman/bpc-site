@@ -238,3 +238,6 @@ python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof-r29
 
 ## R65　滝の両岸と南アフリカ再読
 第207〜230話24話・288場面・631対訳を通読。地の文99か所、対訳99組を深化し、UNICEFの2019年訪問記を材料の裏付けに追加（旧資料は未再確認として保持）。MA10を11コマ新規登録。MA08は独立原寸検品で保留。初のローカル・無課金ニューラル候補5話67台詞は実聴取未了のため非公開。仮読み証拠は全332話の現行正本と一致。詳しくは r65-review.md、r65-art-review.md、r65-audio-proof-summary.json、r65-neural-audition-summary.json。
+
+## R68　帰路から東京の工房まで
+第279〜332話54話・745場面・1761対訳を通読し、地の文295か所と対訳224組を深化。初稿全332話、構成稿0、3692場面8093対訳。7話の旧音源候補は既存行・位置を維持してdigestのみ更新。MA08の5編集とMA11の11場面28候補は全話合格前につき非公開。新規本録音0、英語ニューラル仮音声はカンボジア12話201台詞を加えて36話532台詞（実聴取未了）。仮読み同期・PCM検査54話、現行全332話のdigest照合済み。詳細 r68-review.md / r68-art-review.md / r68-audio-proof-summary.json / r68-neural-audition-summary.json / r68-asr-summary.json。

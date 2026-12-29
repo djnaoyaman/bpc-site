@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "status": "private-candidate-not-for-release",
+  "engine": "kokoro-onnx 0.6.1 / Kokoro-82M v1.0",
+  "artifactSha256": {
+    "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
+    "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
+  },
+  "episodeCount": 12,
+  "lines": 201,
+  "seconds": 538.746291,
+  "episodes": [
+    {
+      "id": "sg-01",
+      "scriptSha256": "16b430553d9dffaec81377989b8fc3f3f2564bbad27d91e0942462f49cd8dbbc",
+      "lines": 8,
+      "seconds": 19.355875
+    },
+    {
+      "id": "sg-02",
+      "scriptSha256": "bec5f6b6a80b82e04cf8789b4c5759b0d95c80c659f6893c62bf4c23a7e46f81",
+      "lines": 8,
+      "seconds": 20.431292
+    },
+    {
+      "id": "sg-03",
+      "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
+      "lines": 16,
+      "seconds": 40.285833
+    },
+    {
+      "id": "sg-04",
+      "scriptSha256": "ad4c6bac01d00d7f563d47bd6356ca51200f5c6ee2b1299c1b1e5d852f9f9740",
+      "lines": 16,
+      "seconds": 44.89725
+    },
+    {
+      "id": "sg-05",
+      "scriptSha256": "39342ba0cb6a901f84160b00b7b45e4db5fe3228dab10436317a3930e46ff549",
+      "lines": 19,
+      "seconds": 50.63925
+    },
+    {
+      "id": "sg-06",
+      "scriptSha256": "e06b08f9466daf9e7a42582493aade8fc14c4ffcd1280a32d2f4910c9392375c",
+      "lines": 19,
+      "seconds": 49.984583
+    },
+    {
+      "id": "sg-07",
+      "scriptSha256": "fbcb06c73a1af4fe3bec37f5d3b6c200d83f2907b0333a04b3661f63d23383cf",
+      "lines": 16,
+      "seconds": 41.640625
+    },
+    {
+      "id": "sg-08",
+      "scriptSha256": "02100a0e1d6a2dc49e7906611517e07f07e8553962ba11b51bccf089e30cb355",
+      "lines": 19,
+      "seconds": 47.418583
+    },
+    {
+      "id": "sg-09",
+      "scriptSha256": "b4b493a6873fd365d59bcba774e094ce6d904f0796f0d2cd16291f73b34a4deb",
+      "lines": 20,
+      "seconds": 52.49525
+    },
+    {
+      "id": "sg-10",
+      "scriptSha256": "db703e1f8a43961ea74731849bb43f1d3e2f09df917e05af0de44231ea7fafff",
+      "lines": 21,
+      "seconds": 53.795208
+    },
+    {
+      "id": "sg-11",
+      "scriptSha256": "1f4825a6c2d3c1a35e2c41a6c447a223dd047e3697e4c24df7f3113478df78ab",
+      "lines": 19,
+      "seconds": 59.036
+    },
+    {
+      "id": "sg-12",
+      "scriptSha256": "b59e233460a354998dd279beb8cd450736cba7f1270d209218f8ef8b9573950d",
+      "lines": 20,
+      "seconds": 58.766542
+    }
+  ],
+  "cast": {
+    "レン": "am_michael",
+    "シンガポールのマヤ": "af_bella",
+    "チャンギの眼鏡の客": "am_onyx",
+    "ノア": "bm_george",
+    "シンガポールの通行人": "am_eric",
+    "アミル": "am_echo",
+    "リナ": "af_heart",
+    "プリヤ": "af_nicole",
+    "バラ": "am_fenrir",
+    "リナが撮影を頼んだ店主": "af_sarah",
+    "ファリド": "am_adam",
+    "ベン": "am_santa",
+    "ノック": "am_puck",
+    "スプール": "bm_fable",
+    "上段に移った旅人": "bm_lewis",
+    "ニザム": "am_liam",
+    "サム": "bm_daniel",
+    "港の黄色い仕事着の作業員": "am_eric",
+    "宿近くの店員": "af_alloy"
+  },
+  "crossBatchVoiceReuse": {
+    "am_eric": [
+      "シンガポールの通行人",
+      "港の黄色い仕事着の作業員"
+    ]
+  },
+  "productionAudio": 0,
+  "listening": "pending; actual audio playback attempt returned audio input unsupported",
+  "verification": "Exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics, exact combined audio and recurring stock voice mapping; no pronunciation/performance approval.",
+  "newEpisodeCount": 7,
+  "newLines": 134,
+  "newSeconds": 363.136791,
+  "modelLicense": "Apache-2.0",
+  "wrapperLicense": "MIT",
+  "networkGuard": "Local CPU renderer with telemetry disabled, seccomp network guard and denied IPv4/IPv6 socket probes; manifest declaration checked.",
+  "note": "No approval of performance or final cast. Cross-batch stock voice reuse is explicitly listed; no overlap within each rendered batch. Candidate audio kept outside site."
+}

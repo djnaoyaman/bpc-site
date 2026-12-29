@@ -69,6 +69,8 @@ def main():
         p.add_argument("--"+name, required=True, type=Path)
     p.add_argument("--checkpoint-episodes", action="store_true",
                    help="Commit each completed private episode to its own folder with a manifest; unfinished folders remain unverified.")
+    p.add_argument("--low-memory", action="store_true",
+                   help="Disable graph optimizations and use one CPU thread on memory-constrained hosts.")
     p.add_argument("episode", nargs="+")
     a = p.parse_args()
     root = a.output.resolve()
@@ -98,7 +100,9 @@ def main():
     ort.disable_telemetry_events()
     # Use explicit CPU execution; this run performs no online requests.
     options = ort.SessionOptions()
-    options.intra_op_num_threads = 2
+    options.intra_op_num_threads = 1 if a.low_memory else 2
+    if a.low_memory:
+        options.graph_optimization_level = ort.GraphOptimizationLevel.ORT_DISABLE_ALL
     options.inter_op_num_threads = 1
     # Bound the lifetime of temporary allocations across differently sized dialogue lines.
     options.enable_cpu_mem_arena = False
@@ -115,6 +119,7 @@ def main():
         manifest = {"schema":1,"status":"private-candidate-not-for-release",
             "engine":"kokoro-onnx 0.6.1 / Kokoro-82M v1.0","modelLicense":"Apache-2.0",
             "wrapperLicense":"MIT","networkGuard":"seccomp denied socket/connect/sendto/sendmsg/sendmmsg; IPv4/IPv6 socket probes denied; runtime telemetry disabled","artifactSha256":PINS,
+            "runtimeProfile":"low-memory/no graph optimization/1 CPU thread" if a.low_memory else "default/2 CPU threads",
             "cast":{identity:cast[identity] for identity in cast if identity in roles},"episodes":episodes,
             "lines":records,"notes":"Signal/identity/line mapping is checked, pronunciation/performance/voice continuity are not approved."}
         tmp = folder/"manifest.json.partial"

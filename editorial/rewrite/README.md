@@ -253,3 +253,7 @@ python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof-r29
 
 ## R72　南アフリカ・マダガスカル・ブラジル・アルゼンチンの再読
 第219〜266話48話（604場面1353対訳）の地の文141箇所・対訳52組を深化。別にneva-08のリナの英字綴りを修正、計49話を更新。全332話初稿・構成稿0・3692場面8093対訳222資料。旧見出し・話者・場面順・資料IDを維持。新版49話の仮読み1389対訳を独立PCM検査し、現行正本の全332話digestを照合。音声候補・本録音・完成公開は区別する。詳しくは r72-review.md / r72-art-review.md / r72-audio-proof-summary.json / r72-neural-audition-summary.json / r72-asr-summary.json。
+
+## R73　チリから最終話まで再読
+
+第267〜332話の9章66話・899場面・2111対訳を再編集し、地の文137か所・日英対訳74組を深化。全332話（構成稿0、3692場面、8093対訳、222資料）を維持。話ID・出典ID・話者と場面順を保全し、7件の旧音源候補は対訳と位置を照合した上で新版digestのみ更新。ネヴァの食堂の店員の役名を正規化。第267〜332話の新版仮読み同期を再計測し、現行全332話digestを独立PCM検査した。仮音声は聴取・演技・発音の合格とは別。漫画と衣装は独立検品を満たした話単位でのみ確定する。詳細 r73-review.md / r73-audio-proof-summary.json / r73-neural-audition-summary.json / r73-asr-summary.json / r73-art-review.md。

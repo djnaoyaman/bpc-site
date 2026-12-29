@@ -6,9 +6,9 @@
     "model": "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a",
     "voices": "bca610b8308e8d99f32e6fe4197e7ec01679264efed0cac9140fe9c29f1fbf7d"
   },
-  "episodeCount": 93,
-  "lines": 1667,
-  "seconds": 4837.859999,
+  "episodeCount": 96,
+  "lines": 1732,
+  "seconds": 5027.4455,
   "episodes": [
     {
       "id": "sg-01",
@@ -567,6 +567,24 @@
       "scriptSha256": "6d205d2cc224609900fed08f5a6adc715f8ba25f0fc48d2f19e873517688f3e5",
       "lines": 24,
       "seconds": 81.368375
+    },
+    {
+      "id": "ma-10",
+      "scriptSha256": "eac3a406c8fe217394e0ad9e451ead019c9f3c939190b9daebb10d03e6698e46",
+      "lines": 23,
+      "seconds": 65.902542
+    },
+    {
+      "id": "ma-11",
+      "scriptSha256": "a760be26dd4ecef9a325d3f9dcd3282459b87cac79c40cd22da52ef6e4f48053",
+      "lines": 21,
+      "seconds": 64.851167
+    },
+    {
+      "id": "ma-12",
+      "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
+      "lines": 21,
+      "seconds": 58.831792
     }
   ],
   "cast": {
@@ -706,7 +724,8 @@
     "サミア": "af_sarah",
     "フェズの見習い": "am_echo",
     "星の板を仕入れた店主": "bm_fable",
-    "金曜に帰る器の客": "bf_lily"
+    "金曜に帰る器の客": "bf_lily",
+    "宿のフランス人旅行者": "am_fenrir"
   },
   "crossBatchVoiceReuse": {
     "af_bella": [
@@ -773,7 +792,8 @@
       "バラ",
       "ハル",
       "上映会の最後列の男性",
-      "ギョレメの宿主"
+      "ギョレメの宿主",
+      "宿のフランス人旅行者"
     ],
     "af_sarah": [
       "リナが撮影を頼んだ店主",
@@ -894,5 +914,5 @@
   },
   "productionAudio": 0,
   "listening": "pending",
-  "verification": "Earlier 88 private-candidate records: all current episode digests rechecked; new ma-02, ma-05, ma-06, ma-07, ma-09: full exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics and combined audio; recurring stock voice mapping checked across all 93 records. No pronunciation/performance approval or release; earlier WAV bytes not reopened in this run."
+  "verification": "Earlier 88 private-candidate records: all current episode digests rechecked; new ma-02, ma-05, ma-06, ma-07, ma-09, ma-10, ma-11, ma-12: full exact current bilingual line/scene/role/digest, WAV SHA-256, PCM format/metrics and combined audio; recurring stock voice mapping checked across all 96 records. No pronunciation/performance approval or release; earlier WAV bytes not reopened in this run."
 }

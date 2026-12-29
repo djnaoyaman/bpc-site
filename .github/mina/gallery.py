@@ -32,11 +32,25 @@ def rate_wait(url, exc, attempt):
         wait = max(wait, int(reset) - int(time.time()) + 1)
     return wait
 
+# Actions' existing read-only token is scoped to this step. Never send it to
+# Pages, propagate it to child processes, or forward it across a redirect.
+_token=os.environ.pop('MINA_GALLERY_TOKEN','')
+api_path=re.compile(r'https://api\.github\.com/repos/djnaoyaman/bpc-(?:images|media)/'
+                    r'(?:actions/runs\?event=dynamic&branch=main&per_page=5|git/trees/[a-f0-9]{40}\?recursive=1)')
+def request_for(url):
+    request=Request(url,headers={'User-Agent':'Road-Talk-release-audit','Cache-Control':'no-cache'})
+    if api_path.fullmatch(url):
+        if not _token and os.environ.get('GITHUB_ACTIONS')=='true':
+            raise RuntimeError('Missing read-only gallery token')
+        if _token:
+            request.add_unredirected_header('Authorization','Bearer '+_token)
+    return request
+
 def get(url):
     budget = 180
     for attempt in range(3):
         try:
-            with urlopen(Request(url,headers={'User-Agent':'Road-Talk-release-audit','Cache-Control':'no-cache'}),timeout=24) as r:
+            with urlopen(request_for(url),timeout=24) as r:
                 assert r.status==200 and r.url==url,url
                 data=r.read(12000001)
                 assert len(data)<=12000000

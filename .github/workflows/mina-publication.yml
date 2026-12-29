@@ -52,10 +52,12 @@ jobs:
         env:
           LEVEL: ${{ steps.risk.outputs.level }}
         run: python3 .github/mina/check.py "$LEVEL"
+      - name: Test API limits and credential isolation offline
+        run: python3 .github/mina/test_gallery_rate.py
       - name: Verify Road Talk links and media against published galleries
-        run: |
-          python3 .github/mina/test_gallery_rate.py
-          python3 .github/mina/gallery.py
+        env:
+          MINA_GALLERY_TOKEN: ${{ github.token }}
+        run: python3 .github/mina/gallery.py
       - name: Check complete rewrite, generated routes and deliberate missing page
         if: steps.risk.outputs.level == '4'
         run: |

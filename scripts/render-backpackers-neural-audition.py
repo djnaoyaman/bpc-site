@@ -71,10 +71,15 @@ def main():
                    help="Commit each completed private episode to its own folder with a manifest; unfinished folders remain unverified.")
     p.add_argument("--low-memory", action="store_true",
                    help="Disable graph optimizations and use one CPU thread on memory-constrained hosts.")
+    p.add_argument("--line-checkpoints", type=int, metavar="N",
+                   help="Render up to N new lines per fresh CPU worker, private per-line integrity checkpoints; restart without discarding valid clips.")
+    p.add_argument("--line-worker", action="store_true", help=argparse.SUPPRESS)
     p.add_argument("episode", nargs="+")
     a = p.parse_args()
+    if a.output.is_symlink():
+        p.error("output must not be a symlink")
     root = a.output.resolve()
-    if Path(tempfile.gettempdir()).resolve() not in root.parents or root.exists():
+    if Path(tempfile.gettempdir()).resolve() not in root.parents or (root.exists() and not a.line_checkpoints):
         p.error("output must be a new private folder in the system temp directory")
     if len(set(a.episode)) != len(a.episode):
         p.error("duplicate episode")
@@ -92,7 +97,134 @@ def main():
     available = np.load(a.voices).files
     if any(v not in available or not v.startswith(("af_", "am_", "bf_", "bm_")) for v in cast.values()):
         p.error("unknown or non-English stock voice")
-    root.mkdir(mode=0o700)
+    if a.line_checkpoints:
+        if not a.low_memory or not 1 <= a.line_checkpoints <= 12 or a.checkpoint_episodes or len(a.episode) != 1:
+            p.error("line checkpoints require --low-memory, a single episode and 1..12 lines per worker")
+        ep = a.episode[0]
+        if (root.exists() and not root.is_dir()) or root.is_symlink():
+            p.error("unsafe checkpoint directory")
+        root.mkdir(mode=0o700, exist_ok=True)
+        state = root / ".checkpoints"
+        state.mkdir(mode=0o700, exist_ok=True)
+        if state.is_symlink():
+            p.error("unsafe checkpoint state")
+        exact = [{**line, "episode": batch["episode"], "scriptSha256": batch["scriptSha256"]}
+                 for batch in plan["batches"] for line in batch["lines"]]
+
+        def validate_checkpoint(line):
+            lid = line["lineId"]
+            meta, wav = state/(lid+".json"), root/(lid+".wav")
+            if meta.is_symlink() or wav.is_symlink():
+                raise ValueError("symlink checkpoint: "+lid)
+            if not meta.is_file():
+                return None
+            rec = json.loads(meta.read_text())
+            voice = cast[line["voiceIdentity"]]
+            if (rec.get("checkpointPins") != PINS or rec.get("checkpointEngine") != "kokoro-onnx 0.6.1 / Kokoro-82M v1.0"
+                    or any(rec.get(k) != v for k,v in line.items()) or rec["candidateVoice"] != voice
+                    or rec["language"] != ("en-us" if voice.startswith("a") else "en-gb")
+                    or rec["path"] != wav.name or rec["listening"] != "pending"
+                    or not wav.is_file() or wav.is_symlink() or digest(wav) != rec["sha256"]):
+                raise ValueError("checkpoint mismatch: "+lid)
+            with wave.open(str(wav),"rb") as w:
+                if (w.getnchannels(),w.getsampwidth(),w.getframerate(),w.getcomptype()) != (1,2,24000,"NONE"):
+                    raise ValueError("checkpoint WAV format: "+lid)
+                samples=np.frombuffer(w.readframes(w.getnframes()),dtype="<i2").astype(np.float64)/32767
+            if (not len(samples) or abs(len(samples)/24000-rec["seconds"])>0.000001
+                    or abs(np.max(np.abs(samples))-rec["peak"])>0.0001
+                    or abs(np.sqrt(np.mean(samples*samples))-rec["rms"])>0.0001):
+                raise ValueError("checkpoint signal: "+lid)
+            return rec
+
+        def incomplete():
+            return [line for line in exact if validate_checkpoint(line) is None]
+
+        if (root/"manifest.json").exists():
+            if a.line_worker:
+                p.error("finished manifest already exists")
+            # A completed private manifest may precede cleanup after a crash.
+            # Revalidate it before removing only its own migrated checkpoints.
+            manifest = json.loads((root/"manifest.json").read_text())
+            if (manifest.get("episodes") != [ep] or manifest.get("cast") != cast
+                    or manifest.get("artifactSha256") != PINS
+                    or len(manifest.get("lines", [])) != len(exact)):
+                raise ValueError("completed manifest does not match current plan")
+            for line, recorded in zip(exact, manifest["lines"]):
+                if any(recorded.get(key) != value for key,value in line.items()):
+                    raise ValueError("completed manifest line differs: "+line["lineId"])
+                lid = line["lineId"]
+                rec = validate_checkpoint(line)
+                if rec is not None:
+                    rec.pop("checkpointPins")
+                    rec.pop("checkpointEngine")
+                    if rec != recorded:
+                        raise ValueError("completed manifest differs from checkpoint: "+lid)
+            for line in exact:
+                (state/(line["lineId"]+".json")).unlink(missing_ok=True)
+            state.rmdir()
+            subprocess.run([__import__("sys").executable, str(Path(__file__).with_name("check-backpackers-neural-audition.py")), str(root)], check=True)
+            print("already complete; independently checked", ep, flush=True)
+            return
+
+        if not a.line_worker:
+            # Parent owns orchestration. Workers use the exact same pinned model/cast
+            # and fail-closed offline sandbox; after a crash only atomic verified
+            # checkpoints are reused. No release manifest or site path is touched.
+            import sys
+            import time
+            consecutive_stalls = 0
+            for attempt in range(100):
+                before = len(incomplete())
+                if not before:
+                    break
+                run = subprocess.run([sys.executable, str(Path(__file__).resolve()),
+                    "--model", str(a.model), "--voices", str(a.voices), "--cast", str(a.cast),
+                    "--output", str(root), "--low-memory", "--line-checkpoints", str(a.line_checkpoints),
+                    "--line-worker", ep])
+                after = len(incomplete())
+                print("worker", ep, "exit", run.returncode, "remaining", after, flush=True)
+                if after < before:
+                    consecutive_stalls = 0
+                else:
+                    consecutive_stalls += 1
+                    if consecutive_stalls >= 3 or run.returncode not in (0, -9, 137):
+                        raise RuntimeError("no checkpoint progress")
+                    time.sleep(2)
+            if incomplete():
+                raise RuntimeError("incomplete candidate")
+            records, clips = [], []
+            for line in exact:
+                rec = validate_checkpoint(line)
+                rec.pop("checkpointPins")
+                rec.pop("checkpointEngine")
+                records.append(rec)
+                with wave.open(str(root/rec["path"]),"rb") as w:
+                    clips.append(np.frombuffer(w.readframes(w.getnframes()),dtype="<i2"))
+            combined = np.concatenate([item for clip in clips for item in (clip,np.zeros(9600,dtype=np.int16))])
+            write_wav(root/(ep+"-audition.wav"), combined, 24000)
+            m = {"schema":1,"status":"private-candidate-not-for-release",
+                "engine":"kokoro-onnx 0.6.1 / Kokoro-82M v1.0","modelLicense":"Apache-2.0","wrapperLicense":"MIT",
+                "networkGuard":"seccomp denied socket/connect/sendto/sendmsg/sendmmsg; IPv4/IPv6 socket probes denied; runtime telemetry disabled",
+                "artifactSha256":PINS,"runtimeProfile":"low-memory/no graph optimization/1 CPU thread; fresh workers with atomic line checkpoints",
+                "cast":cast,"episodes":[ep],"lines":records,
+                "notes":"Signal/identity/line mapping is checked, pronunciation/performance/voice continuity are not approved."}
+            tmp=root/"manifest.json.partial"
+            tmp.write_text(json.dumps(m,ensure_ascii=False,indent=2)+"\n")
+            # Publish manifest before cleaning checkpoints; crash recovery
+            # validates their migration. This is a private candidate, not approval.
+            tmp.replace(root/"manifest.json")
+            for line in exact:
+                (state/(line["lineId"]+".json")).unlink()
+            state.rmdir()
+            print("checkpoint episode complete",ep,len(records),flush=True)
+            return
+        pending_ids = {line["lineId"] for line in incomplete()[:a.line_checkpoints]}
+        if not pending_ids:
+            return
+    else:
+        if a.line_worker:
+            p.error("worker called without line checkpoints")
+        root.mkdir(mode=0o700)
     enforce_offline()
     import onnxruntime as ort
     from kokoro_onnx import Kokoro
@@ -130,6 +262,8 @@ def main():
         records, clips = [], {}
         for batch in batches:
             for line in batch["lines"]:
+                if a.line_worker and line["lineId"] not in pending_ids:
+                    continue
                 voice = cast[line["voiceIdentity"]]
                 lang = "en-us" if voice.startswith("a") else "en-gb"
                 signal, sr = k.create(line["en"], voice=voice, speed=1.0, lang=lang)
@@ -150,15 +284,32 @@ def main():
                     raise ValueError("unusable signal amplitude: "+line["lineId"]+f" peak={peak} rms={rms}")
                 pcm = np.rint(np.clip(signal, -1, 1) * 32767).astype(np.int16)
                 out = folder / (line["lineId"]+".wav")
-                write_wav(out, pcm, sr)
+                if a.line_worker:
+                    # Output after a failed prior attempt may lack a record;
+                    # never count it. Keep the verified new clip in the same
+                    # private path, and atomically commit its metadata last.
+                    tmp=out.with_suffix(".wav.partial")
+                    write_wav(tmp, pcm, sr)
+                    tmp.replace(out)
+                else:
+                    write_wav(out, pcm, sr)
                 records.append({**line, "episode": batch["episode"], "scriptSha256":batch["scriptSha256"],
                                 "candidateVoice":voice, "language":lang, "path":out.name,
                                 "sha256":digest(out), "seconds":round(duration,6),
                                 "peak":round(peak,6), "rms":round(rms,6),
                                 "rawPeak":round(raw_peak,6), "gain":round(gain,6), "listening":"pending"})
-                clips.setdefault(batch["episode"],[]).append(pcm)
+                if a.line_worker:
+                    rec={**records[-1], "checkpointPins":PINS,
+                         "checkpointEngine":"kokoro-onnx 0.6.1 / Kokoro-82M v1.0"}
+                    meta=state/(line["lineId"]+".json")
+                    tmp=meta.with_suffix(".json.partial")
+                    tmp.write_text(json.dumps(rec,ensure_ascii=False,indent=2)+"\n")
+                    tmp.replace(meta)
+                else:
+                    clips.setdefault(batch["episode"],[]).append(pcm)
                 print(line["lineId"], voice, round(duration,2), flush=True)
-        write_manifest(folder, episodes, records, clips)
+        if not a.line_worker:
+            write_manifest(folder, episodes, records, clips)
 
     if a.checkpoint_episodes:
         for ep in a.episode:

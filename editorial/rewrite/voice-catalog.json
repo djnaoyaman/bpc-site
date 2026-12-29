@@ -1087,7 +1087,7 @@
         },
         {
           "episode": "mx-01",
-          "scriptSha256": "72da71455fce5d1e92d351646eb0bf4882cbc3e53a4700f13601071284e0dd1a",
+          "scriptSha256": "eda688cfe78733c08ed6a16d7bed21bafb8e6b1dd3e431947120605aa1635f14",
           "lineId": "mx-01-l10",
           "sceneId": "mx-01-s05",
           "speaker": "マリアム",
@@ -1171,7 +1171,7 @@
       "auditionCues": [
         {
           "episode": "pe-09",
-          "scriptSha256": "e21356746f50acde69e86e893851a47576b20366380e7f1d83f76bf13beb799e",
+          "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
           "lineId": "pe-09-l05",
           "sceneId": "pe-09-s03",
           "speaker": "トマス",
@@ -1182,14 +1182,14 @@
         },
         {
           "episode": "bo-11",
-          "scriptSha256": "90fc6b0d623a934cc1c25c2d6273d02560ee63c2aea2ea2020b848bffa953cc2",
+          "scriptSha256": "2d72a9d98d9810ffd3db1ef86ab88e2b6a563ed7ed9c0944610675b2c8c6b5b7",
           "lineId": "bo-11-l14",
           "sceneId": "bo-11-s07",
           "speaker": "トマス",
           "sourceIdentity": "アンデスのトマス",
           "delivery": "direct",
-          "en": "I didn't even make it out of the station.",
-          "ja": "ターミナルを出るまでもたなかったよ。"
+          "en": "I took the first bite in the aisle.",
+          "ja": "座る前に通路でひと口かじってたよ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -1223,7 +1223,7 @@
       "auditionCues": [
         {
           "episode": "mx-03",
-          "scriptSha256": "6f5aab173231bfda78c366dffa332cb7bb258bd8072d75713c212d650d4606ab",
+          "scriptSha256": "243b4fed2188db4853e8ed193532b23482608b8dbd290c0dd369bae188b930fa",
           "lineId": "mx-03-l19",
           "sceneId": "mx-03-s11",
           "speaker": "イネス",
@@ -1234,7 +1234,7 @@
         },
         {
           "episode": "pe-12",
-          "scriptSha256": "7df56ec081a7c9639e596a0d98ff4b3fc1c54190f99514333577654c94e49b1c",
+          "scriptSha256": "a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d",
           "lineId": "pe-12-l13",
           "sceneId": "pe-12-s06",
           "speaker": "イネス",
@@ -1329,7 +1329,7 @@
         },
         {
           "episode": "mx-11",
-          "scriptSha256": "3cb4c703052c6cca760a66aecd7fa07da42a2b85d59a6cc40e48695ca2e5b79d",
+          "scriptSha256": "1335a16ff7783cab19919abe29796df223f92093d1c3eccc95c50da9a270ad29",
           "lineId": "mx-11-l24",
           "sceneId": "mx-11-s12",
           "speaker": "律",
@@ -1940,7 +1940,7 @@
       "auditionCues": [
         {
           "episode": "bo-02",
-          "scriptSha256": "dc1e0ecae36e73b69dc9929e72dd9dd61cc7a2700b245933ab430c66c31b2f0c",
+          "scriptSha256": "d334af4d6f34636cd56d654ac94f4ecb936119b13dea2222b8b127293a66477c",
           "lineId": "bo-02-l01",
           "sceneId": "bo-02-s01",
           "speaker": "ルシア",
@@ -1951,7 +1951,7 @@
         },
         {
           "episode": "bo-10",
-          "scriptSha256": "edbcc5dc24c080abc353a6a8d48b2aa181403b0eecb060c10f4b694997f29ce2",
+          "scriptSha256": "2ba2bff8a7d9512608e7e4c417a70059fd3de8cc4d9cde70911856396ea99134",
           "lineId": "bo-10-l16",
           "sceneId": "bo-10-s08",
           "speaker": "ルシア",
@@ -2201,7 +2201,7 @@
       "auditionCues": [
         {
           "episode": "pe-02",
-          "scriptSha256": "ab304410c2d38562ec5c2da6718fee89e33efc27abbc6ad505318241c3659e49",
+          "scriptSha256": "c92c199914cf123ff2308f10323ae1f4d90bf34540dc42db34b7d90e49f8feb5",
           "lineId": "pe-02-l05",
           "sceneId": "pe-02-s03",
           "speaker": "エレナ",
@@ -2212,7 +2212,7 @@
         },
         {
           "episode": "pe-12",
-          "scriptSha256": "7df56ec081a7c9639e596a0d98ff4b3fc1c54190f99514333577654c94e49b1c",
+          "scriptSha256": "a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d",
           "lineId": "pe-12-l24",
           "sceneId": "pe-12-s09",
           "speaker": "エレナ",
@@ -3757,7 +3757,7 @@
       "auditionCues": [
         {
           "episode": "mx-05",
-          "scriptSha256": "f6ed48e1df644a6de55e1dd8146f9ac6c950c8868f6950c2b3ae982f0fb5c612",
+          "scriptSha256": "463444a7c1e86201fe69277a21e5db35820f778b2a160640db7b8749d6b19916",
           "lineId": "mx-05-l02",
           "sceneId": "mx-05-s01",
           "speaker": "配達員",
@@ -3768,7 +3768,7 @@
         },
         {
           "episode": "mx-11",
-          "scriptSha256": "3cb4c703052c6cca760a66aecd7fa07da42a2b85d59a6cc40e48695ca2e5b79d",
+          "scriptSha256": "1335a16ff7783cab19919abe29796df223f92093d1c3eccc95c50da9a270ad29",
           "lineId": "mx-11-l17",
           "sceneId": "mx-11-s10",
           "speaker": "配達員",
@@ -3796,7 +3796,7 @@
       "auditionCues": [
         {
           "episode": "pe-03",
-          "scriptSha256": "6c7a9ab9c8cebcdf5f2e2feef2bcd1c355e126673e5ebaec804b345fdf8a895b",
+          "scriptSha256": "8fd6d19dd4dd093d91c521b656aa28d7289c7ae7fd8d5f629b500c95cab9d4a2",
           "lineId": "pe-03-l16",
           "sceneId": "pe-03-s09",
           "speaker": "カストディアン",
@@ -3807,7 +3807,7 @@
         },
         {
           "episode": "pe-11",
-          "scriptSha256": "bea7c5f5834e810f780b6d134a405a1510a409fb2885fc6c1892851a0c944cb8",
+          "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
           "lineId": "pe-11-l28",
           "sceneId": "pe-11-s16",
           "speaker": "カストディアン",
@@ -4337,7 +4337,7 @@
       "auditionCues": [
         {
           "episode": "mx-03",
-          "scriptSha256": "6f5aab173231bfda78c366dffa332cb7bb258bd8072d75713c212d650d4606ab",
+          "scriptSha256": "243b4fed2188db4853e8ed193532b23482608b8dbd290c0dd369bae188b930fa",
           "lineId": "mx-03-l02",
           "sceneId": "mx-03-s02",
           "speaker": "ルペ",
@@ -4348,7 +4348,7 @@
         },
         {
           "episode": "mx-12",
-          "scriptSha256": "21912ce61d5eb45154826762357c7c80c497d8b8a102a1c2c3b43834e2c1ab06",
+          "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
           "lineId": "mx-12-l15",
           "sceneId": "mx-12-s07",
           "speaker": "ルペ",
@@ -4760,7 +4760,7 @@
       "auditionCues": [
         {
           "episode": "pe-02",
-          "scriptSha256": "ab304410c2d38562ec5c2da6718fee89e33efc27abbc6ad505318241c3659e49",
+          "scriptSha256": "c92c199914cf123ff2308f10323ae1f4d90bf34540dc42db34b7d90e49f8feb5",
           "lineId": "pe-02-l07",
           "sceneId": "pe-02-s04",
           "speaker": "職人",
@@ -4771,7 +4771,7 @@
         },
         {
           "episode": "pe-11",
-          "scriptSha256": "bea7c5f5834e810f780b6d134a405a1510a409fb2885fc6c1892851a0c944cb8",
+          "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
           "lineId": "pe-11-l25",
           "sceneId": "pe-11-s14",
           "speaker": "職人",
@@ -5470,7 +5470,7 @@
       "auditionCues": [
         {
           "episode": "mx-05",
-          "scriptSha256": "f6ed48e1df644a6de55e1dd8146f9ac6c950c8868f6950c2b3ae982f0fb5c612",
+          "scriptSha256": "463444a7c1e86201fe69277a21e5db35820f778b2a160640db7b8749d6b19916",
           "lineId": "mx-05-l13",
           "sceneId": "mx-05-s06",
           "speaker": "ドリフト",
@@ -5481,7 +5481,7 @@
         },
         {
           "episode": "mx-11",
-          "scriptSha256": "3cb4c703052c6cca760a66aecd7fa07da42a2b85d59a6cc40e48695ca2e5b79d",
+          "scriptSha256": "1335a16ff7783cab19919abe29796df223f92093d1c3eccc95c50da9a270ad29",
           "lineId": "mx-11-l09",
           "sceneId": "mx-11-s04",
           "speaker": "ドリフト",
@@ -5580,7 +5580,7 @@
       "auditionCues": [
         {
           "episode": "bo-04",
-          "scriptSha256": "8480ac881f974d99ca8541c16cb33c15344c3268d9b1f1f1f61dd2a0c6150dfd",
+          "scriptSha256": "f3f411e4a40653aaaa602d8c0bfe0744fb1bafce6b852f019c1b72b938a7e144",
           "lineId": "bo-04-l03",
           "sceneId": "bo-04-s02",
           "speaker": "マーチャント",
@@ -5591,7 +5591,7 @@
         },
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l21",
           "sceneId": "bo-09-s09",
           "speaker": "マーチャント",
@@ -6729,7 +6729,7 @@
       "auditionCues": [
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l06",
           "sceneId": "bo-09-s03",
           "speaker": "旅人",
@@ -6740,7 +6740,7 @@
         },
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l16",
           "sceneId": "bo-09-s08",
           "speaker": "旅人",
@@ -7024,7 +7024,7 @@
       "auditionCues": [
         {
           "episode": "bo-05",
-          "scriptSha256": "23572d0cad732c86933beeff1ec6f2cebc4680d757ce4a14caea145aead96773",
+          "scriptSha256": "36a13a7ff8e57d31ffbc5939b0b215b920403a9b2840f2cf4fa81e9a05d27c85",
           "lineId": "bo-05-l09",
           "sceneId": "bo-05-s04",
           "speaker": "宿主",
@@ -7035,7 +7035,7 @@
         },
         {
           "episode": "bo-11",
-          "scriptSha256": "90fc6b0d623a934cc1c25c2d6273d02560ee63c2aea2ea2020b848bffa953cc2",
+          "scriptSha256": "2d72a9d98d9810ffd3db1ef86ab88e2b6a563ed7ed9c0944610675b2c8c6b5b7",
           "lineId": "bo-11-l01",
           "sceneId": "bo-11-s01",
           "speaker": "宿主",
@@ -7353,7 +7353,7 @@
       "auditionCues": [
         {
           "episode": "bo-07",
-          "scriptSha256": "117db6e7563d86b8dbdc87eeacb64d6be3c6c3d4ce5ed4abcc19b17f3693b7ad",
+          "scriptSha256": "4116ec79341e2eac6ceb3af741b82a28a02792baa3e1df9f5ccd380537c85b2d",
           "lineId": "bo-07-l11",
           "sceneId": "bo-07-s05",
           "speaker": "旅行者",
@@ -7364,7 +7364,7 @@
         },
         {
           "episode": "bo-07",
-          "scriptSha256": "117db6e7563d86b8dbdc87eeacb64d6be3c6c3d4ce5ed4abcc19b17f3693b7ad",
+          "scriptSha256": "4116ec79341e2eac6ceb3af741b82a28a02792baa3e1df9f5ccd380537c85b2d",
           "lineId": "bo-07-l17",
           "sceneId": "bo-07-s07",
           "speaker": "旅行者",
@@ -7682,7 +7682,7 @@
       "auditionCues": [
         {
           "episode": "pe-07",
-          "scriptSha256": "4f6e94627b921b1917ffa09f7d22602bcf0664423a590108b76b90464ac94f3f",
+          "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3",
           "lineId": "pe-07-l14",
           "sceneId": "pe-07-s07",
           "speaker": "売り手",
@@ -7693,7 +7693,7 @@
         },
         {
           "episode": "pe-07",
-          "scriptSha256": "4f6e94627b921b1917ffa09f7d22602bcf0664423a590108b76b90464ac94f3f",
+          "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3",
           "lineId": "pe-07-l18",
           "sceneId": "pe-07-s09",
           "speaker": "売り手",
@@ -7940,7 +7940,7 @@
       "auditionCues": [
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l17",
           "sceneId": "bo-09-s08",
           "speaker": "責任者",
@@ -7951,7 +7951,7 @@
         },
         {
           "episode": "bo-11",
-          "scriptSha256": "90fc6b0d623a934cc1c25c2d6273d02560ee63c2aea2ea2020b848bffa953cc2",
+          "scriptSha256": "2d72a9d98d9810ffd3db1ef86ab88e2b6a563ed7ed9c0944610675b2c8c6b5b7",
           "lineId": "bo-11-l03",
           "sceneId": "bo-11-s02",
           "speaker": "責任者",
@@ -7977,7 +7977,7 @@
       "auditionCues": [
         {
           "episode": "bo-07",
-          "scriptSha256": "117db6e7563d86b8dbdc87eeacb64d6be3c6c3d4ce5ed4abcc19b17f3693b7ad",
+          "scriptSha256": "4116ec79341e2eac6ceb3af741b82a28a02792baa3e1df9f5ccd380537c85b2d",
           "lineId": "bo-07-l03",
           "sceneId": "bo-07-s02",
           "speaker": "旅人",
@@ -7988,7 +7988,7 @@
         },
         {
           "episode": "bo-08",
-          "scriptSha256": "88435806ec7efbdd125ffc8bd4b7dd28bc8dbb364aba6944961f006739901583",
+          "scriptSha256": "1eec010d55a6091f2386476d2d07aafb6afd972eb975a521a6897cc83d3279aa",
           "lineId": "bo-08-l19",
           "sceneId": "bo-08-s09",
           "speaker": "旅人",
@@ -8451,7 +8451,7 @@
       "auditionCues": [
         {
           "episode": "mx-06",
-          "scriptSha256": "56601ecdbf9c39ef2b5c18555ed2fbd9c7be8cfeed4745f04fcf205a1a36ccac",
+          "scriptSha256": "4ba99bff4a9a50c5dfe3b61307b8ac21d3bd79722fb08a360155131414aeb78b",
           "lineId": "mx-06-l12",
           "sceneId": "mx-06-s06",
           "speaker": "旅人",
@@ -8462,7 +8462,7 @@
         },
         {
           "episode": "mx-06",
-          "scriptSha256": "56601ecdbf9c39ef2b5c18555ed2fbd9c7be8cfeed4745f04fcf205a1a36ccac",
+          "scriptSha256": "4ba99bff4a9a50c5dfe3b61307b8ac21d3bd79722fb08a360155131414aeb78b",
           "lineId": "mx-06-l14",
           "sceneId": "mx-06-s07",
           "speaker": "旅人",
@@ -9065,7 +9065,7 @@
       "auditionCues": [
         {
           "episode": "mx-01",
-          "scriptSha256": "72da71455fce5d1e92d351646eb0bf4882cbc3e53a4700f13601071284e0dd1a",
+          "scriptSha256": "eda688cfe78733c08ed6a16d7bed21bafb8e6b1dd3e431947120605aa1635f14",
           "lineId": "mx-01-l16",
           "sceneId": "mx-01-s09",
           "speaker": "青年",
@@ -9076,7 +9076,7 @@
         },
         {
           "episode": "mx-01",
-          "scriptSha256": "72da71455fce5d1e92d351646eb0bf4882cbc3e53a4700f13601071284e0dd1a",
+          "scriptSha256": "eda688cfe78733c08ed6a16d7bed21bafb8e6b1dd3e431947120605aa1635f14",
           "lineId": "mx-01-l21",
           "sceneId": "mx-01-s11",
           "speaker": "青年",
@@ -9283,7 +9283,7 @@
       "auditionCues": [
         {
           "episode": "bo-04",
-          "scriptSha256": "8480ac881f974d99ca8541c16cb33c15344c3268d9b1f1f1f61dd2a0c6150dfd",
+          "scriptSha256": "f3f411e4a40653aaaa602d8c0bfe0744fb1bafce6b852f019c1b72b938a7e144",
           "lineId": "bo-04-l02",
           "sceneId": "bo-04-s01",
           "speaker": "窓口係",
@@ -9294,7 +9294,7 @@
         },
         {
           "episode": "bo-04",
-          "scriptSha256": "8480ac881f974d99ca8541c16cb33c15344c3268d9b1f1f1f61dd2a0c6150dfd",
+          "scriptSha256": "f3f411e4a40653aaaa602d8c0bfe0744fb1bafce6b852f019c1b72b938a7e144",
           "lineId": "bo-04-l19",
           "sceneId": "bo-04-s09",
           "speaker": "窓口係",
@@ -9319,7 +9319,7 @@
       "auditionCues": [
         {
           "episode": "mx-04",
-          "scriptSha256": "01e6727887e1f6f121fae712225d4b6372038b08c9820ad266d32bdd14d7e6a3",
+          "scriptSha256": "d5405701a36fca5fb8f0a934c34f252ce2379e3312d47bc01e7124dcf8d66e31",
           "lineId": "mx-04-l02",
           "sceneId": "mx-04-s01",
           "speaker": "案内人",
@@ -9330,7 +9330,7 @@
         },
         {
           "episode": "mx-04",
-          "scriptSha256": "01e6727887e1f6f121fae712225d4b6372038b08c9820ad266d32bdd14d7e6a3",
+          "scriptSha256": "d5405701a36fca5fb8f0a934c34f252ce2379e3312d47bc01e7124dcf8d66e31",
           "lineId": "mx-04-l07",
           "sceneId": "mx-04-s03",
           "speaker": "案内人",
@@ -9572,7 +9572,7 @@
       "auditionCues": [
         {
           "episode": "pe-01",
-          "scriptSha256": "25a8b93aaae310320cfc7c6200cffa6cbcb117ce58adecdb0949c9111cfd9c12",
+          "scriptSha256": "f62dc78fca81abd991ce70e1fb8d75bbd763c9f2e2efe4d544444a4cb86b368d",
           "lineId": "pe-01-l15",
           "sceneId": "pe-01-s07",
           "speaker": "店主",
@@ -9583,7 +9583,7 @@
         },
         {
           "episode": "pe-01",
-          "scriptSha256": "25a8b93aaae310320cfc7c6200cffa6cbcb117ce58adecdb0949c9111cfd9c12",
+          "scriptSha256": "f62dc78fca81abd991ce70e1fb8d75bbd763c9f2e2efe4d544444a4cb86b368d",
           "lineId": "pe-01-l21",
           "sceneId": "pe-01-s10",
           "speaker": "店主",
@@ -9608,7 +9608,7 @@
       "auditionCues": [
         {
           "episode": "pe-09",
-          "scriptSha256": "e21356746f50acde69e86e893851a47576b20366380e7f1d83f76bf13beb799e",
+          "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
           "lineId": "pe-09-l02",
           "sceneId": "pe-09-s02",
           "speaker": "係員",
@@ -9619,7 +9619,7 @@
         },
         {
           "episode": "pe-09",
-          "scriptSha256": "e21356746f50acde69e86e893851a47576b20366380e7f1d83f76bf13beb799e",
+          "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
           "lineId": "pe-09-l04",
           "sceneId": "pe-09-s02",
           "speaker": "係員",
@@ -10874,7 +10874,7 @@
       "auditionCues": [
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l02",
           "sceneId": "mx-02-s01",
           "speaker": "受付係",
@@ -10885,7 +10885,7 @@
         },
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l08",
           "sceneId": "mx-02-s04",
           "speaker": "受付係",
@@ -10910,7 +10910,7 @@
       "auditionCues": [
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l03",
           "sceneId": "mx-02-s02",
           "speaker": "修理屋",
@@ -10921,7 +10921,7 @@
         },
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l05",
           "sceneId": "mx-02-s03",
           "speaker": "修理屋",
@@ -11054,7 +11054,7 @@
       "auditionCues": [
         {
           "episode": "mx-08",
-          "scriptSha256": "767fd861ee9056eb70c17962542d552eba5fe41868ae7837ae8e706e54816895",
+          "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
           "lineId": "mx-08-l10",
           "sceneId": "mx-08-s03",
           "speaker": "客",
@@ -11065,7 +11065,7 @@
         },
         {
           "episode": "mx-08",
-          "scriptSha256": "767fd861ee9056eb70c17962542d552eba5fe41868ae7837ae8e706e54816895",
+          "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
           "lineId": "mx-08-l13",
           "sceneId": "mx-08-s05",
           "speaker": "客",
@@ -11198,7 +11198,7 @@
       "auditionCues": [
         {
           "episode": "mx-05",
-          "scriptSha256": "f6ed48e1df644a6de55e1dd8146f9ac6c950c8868f6950c2b3ae982f0fb5c612",
+          "scriptSha256": "463444a7c1e86201fe69277a21e5db35820f778b2a160640db7b8749d6b19916",
           "lineId": "mx-05-l08",
           "sceneId": "mx-05-s03",
           "speaker": "運転手",
@@ -11209,7 +11209,7 @@
         },
         {
           "episode": "mx-05",
-          "scriptSha256": "f6ed48e1df644a6de55e1dd8146f9ac6c950c8868f6950c2b3ae982f0fb5c612",
+          "scriptSha256": "463444a7c1e86201fe69277a21e5db35820f778b2a160640db7b8749d6b19916",
           "lineId": "mx-05-l06",
           "sceneId": "mx-05-s03",
           "speaker": "運転手",
@@ -11416,7 +11416,7 @@
       "auditionCues": [
         {
           "episode": "mx-08",
-          "scriptSha256": "767fd861ee9056eb70c17962542d552eba5fe41868ae7837ae8e706e54816895",
+          "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
           "lineId": "mx-08-l17",
           "sceneId": "mx-08-s06",
           "speaker": "隣の客",
@@ -11427,7 +11427,7 @@
         },
         {
           "episode": "mx-08",
-          "scriptSha256": "767fd861ee9056eb70c17962542d552eba5fe41868ae7837ae8e706e54816895",
+          "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
           "lineId": "mx-08-l15",
           "sceneId": "mx-08-s06",
           "speaker": "隣の客",
@@ -11671,7 +11671,7 @@
       "auditionCues": [
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l09",
           "sceneId": "bo-09-s05",
           "speaker": "男性客",
@@ -11682,14 +11682,14 @@
         },
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l15",
           "sceneId": "bo-09-s07",
           "speaker": "男性客",
           "sourceIdentity": "同じ席番号の男性客",
           "delivery": "direct",
-          "en": "Which one of us did you expect to wait for a second bus?",
-          "ja": "その二台目を、私たちのどっちに待たせるつもりだったの？"
+          "en": "So which of us were you going to leave here waiting for that second bus?",
+          "ja": "じゃあ、その二台目をここで待つのは、僕とこの人のどっちだったんですか？"
         }
       ],
       "voiceStatus": "unassigned",
@@ -11707,7 +11707,7 @@
       "auditionCues": [
         {
           "episode": "pe-04",
-          "scriptSha256": "20ef486601e7c8b7dec4d7ed1687c79fcdd81d6b54bdfe4136d5dd85bb40d31b",
+          "scriptSha256": "d9fec57ba1fef9ecc3c0a10477ced2a026346b3f48e9f0f8460ade65b65e1bed",
           "lineId": "pe-04-l10",
           "sceneId": "pe-04-s04",
           "speaker": "助手",
@@ -11718,7 +11718,7 @@
         },
         {
           "episode": "pe-04",
-          "scriptSha256": "20ef486601e7c8b7dec4d7ed1687c79fcdd81d6b54bdfe4136d5dd85bb40d31b",
+          "scriptSha256": "d9fec57ba1fef9ecc3c0a10477ced2a026346b3f48e9f0f8460ade65b65e1bed",
           "lineId": "pe-04-l14",
           "sceneId": "pe-04-s06",
           "speaker": "助手",
@@ -11779,7 +11779,7 @@
       "auditionCues": [
         {
           "episode": "pe-11",
-          "scriptSha256": "bea7c5f5834e810f780b6d134a405a1510a409fb2885fc6c1892851a0c944cb8",
+          "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
           "lineId": "pe-11-l21",
           "sceneId": "pe-11-s11",
           "speaker": "娘",
@@ -11790,7 +11790,7 @@
         },
         {
           "episode": "pe-11",
-          "scriptSha256": "bea7c5f5834e810f780b6d134a405a1510a409fb2885fc6c1892851a0c944cb8",
+          "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
           "lineId": "pe-11-l20",
           "sceneId": "pe-11-s10",
           "speaker": "娘",
@@ -12060,14 +12060,14 @@
       "auditionCues": [
         {
           "episode": "bo-09",
-          "scriptSha256": "f518aa3f354aa323acc92ab6a88074dd48461b9009dd079667d2acfafc23d590",
+          "scriptSha256": "c2bd5e9732a2530a106eaf26e687a3c50ef9a37746d48fe07c4b201acdf18c5b",
           "lineId": "bo-09-l04",
           "sceneId": "bo-09-s02",
           "speaker": "窓口係",
           "sourceIdentity": "ウユニの取引窓口係",
           "delivery": "direct",
-          "en": "We didn't issue these tickets. You can't get on our bus with them.",
-          "ja": "うちで出した切符じゃありません。これでうちのバスには乗れませんよ。"
+          "en": "That's not one of our tickets. You can't board our bus with that.",
+          "ja": "この札はうちの切符じゃありません。これではうちのバスに乗れませんよ。"
         }
       ],
       "voiceStatus": "unassigned",
@@ -12085,7 +12085,7 @@
       "auditionCues": [
         {
           "episode": "bo-01",
-          "scriptSha256": "e4732249b429f11bd8863d9277b99fbb2d0481ec56496023cacfadb79ac1d7ae",
+          "scriptSha256": "f2e51d21b487782f1c5b086a3f40c059a6e75d58219edca056b05abb92483f48",
           "lineId": "bo-01-l02",
           "sceneId": "bo-01-s01",
           "speaker": "係員",
@@ -12260,7 +12260,7 @@
       "auditionCues": [
         {
           "episode": "pe-05",
-          "scriptSha256": "f0c34afe1dd48f4bdfe8a7124f14737af61d762197a1da109c6bf4e31b6b1d39",
+          "scriptSha256": "8cdc39536e3a51b3fe34ca83ed4db1c2ff7458d6def27eecc94e02b610680591",
           "lineId": "pe-05-l16",
           "sceneId": "pe-05-s08",
           "speaker": "担当者",
@@ -12285,7 +12285,7 @@
       "auditionCues": [
         {
           "episode": "pe-09",
-          "scriptSha256": "e21356746f50acde69e86e893851a47576b20366380e7f1d83f76bf13beb799e",
+          "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
           "lineId": "pe-09-l12",
           "sceneId": "pe-09-s05",
           "speaker": "宿主",
@@ -12310,7 +12310,7 @@
       "auditionCues": [
         {
           "episode": "pe-03",
-          "scriptSha256": "6c7a9ab9c8cebcdf5f2e2feef2bcd1c355e126673e5ebaec804b345fdf8a895b",
+          "scriptSha256": "8fd6d19dd4dd093d91c521b656aa28d7289c7ae7fd8d5f629b500c95cab9d4a2",
           "lineId": "pe-03-l04",
           "sceneId": "pe-03-s02",
           "speaker": "店主",
@@ -12335,7 +12335,7 @@
       "auditionCues": [
         {
           "episode": "pe-11",
-          "scriptSha256": "bea7c5f5834e810f780b6d134a405a1510a409fb2885fc6c1892851a0c944cb8",
+          "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
           "lineId": "pe-11-l08",
           "sceneId": "pe-11-s04",
           "speaker": "会場管理者",
@@ -12385,7 +12385,7 @@
       "auditionCues": [
         {
           "episode": "bo-03",
-          "scriptSha256": "0570f553d5ff0088f1fbb2172c655932c88e3381d654cb5ebaf286f1cafe6d49",
+          "scriptSha256": "acf09a7b73ea2856da8bb02968dc8fe2397887aba7b6fced14fdbc74e0ccedd7",
           "lineId": "bo-03-l04",
           "sceneId": "bo-03-s02",
           "speaker": "店員",
@@ -12910,7 +12910,7 @@
       "auditionCues": [
         {
           "episode": "mx-06",
-          "scriptSha256": "56601ecdbf9c39ef2b5c18555ed2fbd9c7be8cfeed4745f04fcf205a1a36ccac",
+          "scriptSha256": "4ba99bff4a9a50c5dfe3b61307b8ac21d3bd79722fb08a360155131414aeb78b",
           "lineId": "mx-06-l09",
           "sceneId": "mx-06-s04",
           "speaker": "係員",
@@ -13185,7 +13185,7 @@
       "auditionCues": [
         {
           "episode": "mx-01",
-          "scriptSha256": "72da71455fce5d1e92d351646eb0bf4882cbc3e53a4700f13601071284e0dd1a",
+          "scriptSha256": "eda688cfe78733c08ed6a16d7bed21bafb8e6b1dd3e431947120605aa1635f14",
           "lineId": "mx-01-l06",
           "sceneId": "mx-01-s03",
           "speaker": "店員",
@@ -13260,7 +13260,7 @@
       "auditionCues": [
         {
           "episode": "bo-01",
-          "scriptSha256": "e4732249b429f11bd8863d9277b99fbb2d0481ec56496023cacfadb79ac1d7ae",
+          "scriptSha256": "f2e51d21b487782f1c5b086a3f40c059a6e75d58219edca056b05abb92483f48",
           "lineId": "bo-01-l17",
           "sceneId": "bo-01-s08",
           "speaker": "宿主",
@@ -13485,7 +13485,7 @@
       "auditionCues": [
         {
           "episode": "bo-08",
-          "scriptSha256": "88435806ec7efbdd125ffc8bd4b7dd28bc8dbb364aba6944961f006739901583",
+          "scriptSha256": "1eec010d55a6091f2386476d2d07aafb6afd972eb975a521a6897cc83d3279aa",
           "lineId": "bo-08-l02",
           "sceneId": "bo-08-s01",
           "speaker": "案内人",
@@ -13585,7 +13585,7 @@
       "auditionCues": [
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l16",
           "sceneId": "mx-02-s07",
           "speaker": "花屋",
@@ -13735,7 +13735,7 @@
       "auditionCues": [
         {
           "episode": "mx-11",
-          "scriptSha256": "3cb4c703052c6cca760a66aecd7fa07da42a2b85d59a6cc40e48695ca2e5b79d",
+          "scriptSha256": "1335a16ff7783cab19919abe29796df223f92093d1c3eccc95c50da9a270ad29",
           "lineId": "mx-11-l13",
           "sceneId": "mx-11-s07",
           "speaker": "作業員",
@@ -13760,7 +13760,7 @@
       "auditionCues": [
         {
           "episode": "mx-01",
-          "scriptSha256": "72da71455fce5d1e92d351646eb0bf4882cbc3e53a4700f13601071284e0dd1a",
+          "scriptSha256": "eda688cfe78733c08ed6a16d7bed21bafb8e6b1dd3e431947120605aa1635f14",
           "lineId": "mx-01-l08",
           "sceneId": "mx-01-s04",
           "speaker": "楽器店員",
@@ -13835,7 +13835,7 @@
       "auditionCues": [
         {
           "episode": "mx-09",
-          "scriptSha256": "6f44cb9f4f5a95be54e9ed3db46d7fe7797c732ea8ec940f43a47c98e927a606",
+          "scriptSha256": "24c8e441a950e54c01f2aed07c4cc755cd4039c21451b81a2e3f00f3774eb9d0",
           "lineId": "mx-09-l12",
           "sceneId": "mx-09-s06",
           "speaker": "帰宅中の配達員",
@@ -13885,7 +13885,7 @@
       "auditionCues": [
         {
           "episode": "pe-06",
-          "scriptSha256": "45af3726aac686fdf2bba3a3a26710e22378a3128b4c1cef23ac1054042c11ce",
+          "scriptSha256": "0ba105fe6f7ca9eab2baf21917eda56aa086419f8808765d69899cd107c47dd4",
           "lineId": "pe-06-l07",
           "sceneId": "pe-06-s03",
           "speaker": "旅人",
@@ -14510,7 +14510,7 @@
       "auditionCues": [
         {
           "episode": "mx-06",
-          "scriptSha256": "56601ecdbf9c39ef2b5c18555ed2fbd9c7be8cfeed4745f04fcf205a1a36ccac",
+          "scriptSha256": "4ba99bff4a9a50c5dfe3b61307b8ac21d3bd79722fb08a360155131414aeb78b",
           "lineId": "mx-06-l17",
           "sceneId": "mx-06-s09",
           "speaker": "同室の客",
@@ -14535,7 +14535,7 @@
       "auditionCues": [
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l12",
           "sceneId": "mx-02-s06",
           "speaker": "店員",
@@ -14660,7 +14660,7 @@
       "auditionCues": [
         {
           "episode": "mx-08",
-          "scriptSha256": "767fd861ee9056eb70c17962542d552eba5fe41868ae7837ae8e706e54816895",
+          "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
           "lineId": "mx-08-l12",
           "sceneId": "mx-08-s04",
           "speaker": "係員",
@@ -14685,7 +14685,7 @@
       "auditionCues": [
         {
           "episode": "pe-07",
-          "scriptSha256": "4f6e94627b921b1917ffa09f7d22602bcf0664423a590108b76b90464ac94f3f",
+          "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3",
           "lineId": "pe-07-l08",
           "sceneId": "pe-07-s04",
           "speaker": "店の人",
@@ -15135,7 +15135,7 @@
       "auditionCues": [
         {
           "episode": "mx-02",
-          "scriptSha256": "1ac1999a12f95a8a93da7c74507d71b631b3214f80edc99432219ac9885ff2f0",
+          "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
           "lineId": "mx-02-l09",
           "sceneId": "mx-02-s05",
           "speaker": "旅人",
@@ -15735,7 +15735,7 @@
       "auditionCues": [
         {
           "episode": "pe-11",
-          "scriptSha256": "bea7c5f5834e810f780b6d134a405a1510a409fb2885fc6c1892851a0c944cb8",
+          "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
           "lineId": "pe-11-l17",
           "sceneId": "pe-11-s09",
           "speaker": "観客",
@@ -15785,7 +15785,7 @@
       "auditionCues": [
         {
           "episode": "mx-03",
-          "scriptSha256": "6f5aab173231bfda78c366dffa332cb7bb258bd8072d75713c212d650d4606ab",
+          "scriptSha256": "243b4fed2188db4853e8ed193532b23482608b8dbd290c0dd369bae188b930fa",
           "lineId": "mx-03-l14",
           "sceneId": "mx-03-s08",
           "speaker": "配達員",
@@ -15810,7 +15810,7 @@
       "auditionCues": [
         {
           "episode": "bo-11",
-          "scriptSha256": "90fc6b0d623a934cc1c25c2d6273d02560ee63c2aea2ea2020b848bffa953cc2",
+          "scriptSha256": "2d72a9d98d9810ffd3db1ef86ab88e2b6a563ed7ed9c0944610675b2c8c6b5b7",
           "lineId": "bo-11-l15",
           "sceneId": "bo-11-s08",
           "speaker": "旅行者",

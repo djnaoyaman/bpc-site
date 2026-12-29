@@ -40,3 +40,25 @@ run(401, {'Retry-After': 3}, [], False)
 run(500, {}, [3, 9], True, times=2)
 run(502, {}, [3, 9], False, times=3)
 print('15 passed')
+
+from urllib.request import HTTPRedirectHandler
+runs='actions/runs?event=dynamic&branch=main&per_page=5'
+tree='git/trees/'+'a'*40+'?recursive=1'
+with m.patch.object(g,'_token','unit-test-only'):
+    for name in ['bpc-images','bpc-media']:
+        for suffix in [runs,tree]:
+            target=api.replace('bpc-media',name)+suffix
+            req=g.request_for(target)
+            assert req.get_header('Authorization')=='Bearer unit-test-only'
+            redirected=HTTPRedirectHandler().redirect_request(req,None,302,'',{},g.archive)
+            assert not redirected.has_header('Authorization')
+    for u in [g.archive,g.work,api+'issues',api+runs+'&extra=1',api.replace('bpc-media','bpc')+tree,
+              api.replace('api.github.com','api.github.com.invalid')+runs]:
+        assert not g.request_for(u).has_header('Authorization')
+    run(403, {}, [], False, url=api+runs)
+    run(401, {}, [], False, url=api+tree)
+with m.patch.object(g,'_token',''),m.patch.dict(g.os.environ,GITHUB_ACTIONS='true'):
+    try:g.request_for(api+tree)
+    except RuntimeError:pass
+    else:raise AssertionError('Unexpected anonymous Actions request')
+print('Read-only gallery request boundaries passed')

@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "status": "private-unconstrained-asr-triage-only",
+  "decoder": "PocketSphinx 5.0.4 US English bundled model",
+  "modelSha256": {
+    "cmudict-en-us.dict": "cb01cf8b6a47f5a97ed46b01e96ea8a924d07d1abfd770f787836013df8537da",
+    "en-us/README": "8b88de980568509c646d0527b8414beef136964391903b40996d32f737bf752e",
+    "en-us/feat.params": "c982c5f75e2a30c34d2c9ef1f6b129a5a00e67e3e927565076b58664cc2404c9",
+    "en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+    "en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+    "en-us/noisedict": "7295b07df2c204c4f87c6782b6be1a3859d7006d4e3864181c955d6dab105a33",
+    "en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+    "en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+    "en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+    "en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+    "en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+  },
+  "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
+  "india": {
+    "schema": 1,
+    "status": "private-unconstrained-asr-triage-only",
+    "decoder": "PocketSphinx 5.0.4 US English bundled model",
+    "modelSha256": {
+      "cmudict-en-us.dict": "cb01cf8b6a47f5a97ed46b01e96ea8a924d07d1abfd770f787836013df8537da",
+      "en-us/README": "8b88de980568509c646d0527b8414beef136964391903b40996d32f737bf752e",
+      "en-us/feat.params": "c982c5f75e2a30c34d2c9ef1f6b129a5a00e67e3e927565076b58664cc2404c9",
+      "en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+      "en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+      "en-us/noisedict": "7295b07df2c204c4f87c6782b6be1a3859d7006d4e3864181c955d6dab105a33",
+      "en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+      "en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+      "en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+      "en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+      "en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+    },
+    "episodeCount": 12,
+    "lines": 242,
+    "exactLines": 109,
+    "flaggedLines": 133,
+    "referenceWords": 2165,
+    "editErrors": 325,
+    "wordErrorRate": 0.150115,
+    "listening": "pending",
+    "productionApproved": false,
+    "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
+    "privateReportSha256": "d0dbdc80121670b381e045361dee4f696cb7a255a9dd4b90ea003d37d5912290",
+    "sampleFlags": [
+      {
+        "lineId": "in-06-l17",
+        "episode": "in-06",
+        "audioSha256": "bb3af49a9cf2feffa578e08f328dd2e4e1e15db81f2a428a335b782fd9c432cc",
+        "candidateVoice": "am_michael",
+        "expected": "Can I come back for dinner and hear about your trip?",
+        "decoded": "to my comeback for dinner and he rebellious trade up",
+        "referenceWords": 11,
+        "editErrors": 8,
+        "flag": true
+      },
+      {
+        "lineId": "in-07-l07",
+        "episode": "in-07",
+        "audioSha256": "de8ccf51fa90984ca8794d692d83d91edce27458dba4df1a4a9e58eff275f2c6",
+        "candidateVoice": "bm_fable",
+        "expected": "Leave a little room in your palm. There you go.",
+        "decoded": "the villas will remain your palm and speak out",
+        "referenceWords": 10,
+        "editErrors": 8,
+        "flag": true
+      },
+      {
+        "lineId": "in-10-l15",
+        "episode": "in-10",
+        "audioSha256": "233b0ab3216c950ed24eb3fe7becd4222d9ddf3d8d80aa654edcbc7a133b07e8",
+        "candidateVoice": "af_bella",
+        "expected": "You were here at four. You were under it looking for a battery.",
+        "decoded": "you wish your ad for you weren't are looking for battery",
+        "referenceWords": 13,
+        "editErrors": 8,
+        "flag": true
+      },
+      {
+        "lineId": "in-10-l07",
+        "episode": "in-10",
+        "audioSha256": "092d9e64b792b44a2274176e06008b588568058d14aa0e600920764d6377637b",
+        "candidateVoice": "bf_isabella",
+        "expected": "Did he tell you I walk slowly? Wait till you see him on the steps.",
+        "decoded": "did he tell you my books you a way to you see him on the stats",
+        "referenceWords": 15,
+        "editErrors": 7,
+        "flag": true
+      },
+      {
+        "lineId": "in-11-l08",
+        "episode": "in-11",
+        "audioSha256": "9405087658daea31a02ca7bd699aabad86c53dee5c8077cf78e38a55b5317830",
+        "candidateVoice": "bm_fable",
+        "expected": "Can you move over a little? That's our last singer behind you.",
+        "decoded": "can you move over little that'll last seen about hind here",
+        "referenceWords": 12,
+        "editErrors": 7,
+        "flag": true
+      },
+      {
+        "lineId": "in-07-l06",
+        "episode": "in-07",
+        "audioSha256": "1bdf1e62716f2d5ee24d278e22973b316960a825a0413e9ba57968fe6ba5c324",
+        "candidateVoice": "am_michael",
+        "expected": "How do you get that low note out of these?",
+        "decoded": "how'd you get that loan or out of the east",
+        "referenceWords": 10,
+        "editErrors": 6,
+        "flag": true
+      },
+      {
+        "lineId": "in-10-l14",
+        "episode": "in-10",
+        "audioSha256": "1de8d5d2431e08074a73adc0b4ee78d06b248eaecf37a53cd04f81cca25df9c9",
+        "candidateVoice": "am_michael",
+        "expected": "You could've told me. I'd have been here at four.",
+        "decoded": "you could've told me i didn't hear it for",
+        "referenceWords": 10,
+        "editErrors": 6,
+        "flag": true
+      },
+      {
+        "lineId": "in-04-l01",
+        "episode": "in-04",
+        "audioSha256": "0344507780afc1c269aa712872f4813df3293189049fa447feb91e8b05ce1919",
+        "candidateVoice": "af_bella",
+        "expected": "I said I'd be home for dinner. I didn't say there'd be two of us.",
+        "decoded": "i thought i'd be home for dinner i was a thirty two of us",
+        "referenceWords": 15,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "in-04-l04",
+        "episode": "in-04",
+        "audioSha256": "a7dec59c2a91a6ead0168c63174d0315379afbf9616cdc04070d69532d84dc1d",
+        "candidateVoice": "af_heart",
+        "expected": "Move those shoes over, will you? Both pairs.",
+        "decoded": "none of them she's over will you both paris",
+        "referenceWords": 8,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "in-08-l02",
+        "episode": "in-08",
+        "audioSha256": "d8f5775abebb36d8713374fd9df165f4a0f5b135d6c60ad65ef23eb433b5a2ca",
+        "candidateVoice": "am_michael",
+        "expected": "I can hear the wood just fine. I can't hear a word you're saying.",
+        "decoded": "i can hear the wood just fallen i can hear word church in",
+        "referenceWords": 14,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "in-08-l04",
+        "episode": "in-08",
+        "audioSha256": "e003e85702529e80784e9b95f2b914c07788d24407481941e87f9ebbb8b036bd",
+        "candidateVoice": "af_nicole",
+        "expected": "Don't be. Now we know where you lost me.",
+        "decoded": "don't be a now we know which is nice to me",
+        "referenceWords": 9,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "in-11-l02",
+        "episode": "in-11",
+        "audioSha256": "36737b3af860b6a39194dc50b02d237598bbe79e683944f76d4401a5ba85a20e",
+        "candidateVoice": "bm_fable",
+        "expected": "Fine by me. Let us all hear it before it goes any further.",
+        "decoded": "fine by me less so here it before it goes any fathom",
+        "referenceWords": 13,
+        "editErrors": 5,
+        "flag": true
+      }
+    ]
+  },
+  "vietnam": {
+    "episodeCount": 12,
+    "lines": 215,
+    "exactLines": 96,
+    "flaggedLines": 119,
+    "referenceWords": 2044,
+    "editErrors": 270,
+    "wordErrorRate": 0.132094,
+    "listening": "pending",
+    "productionApproved": false,
+    "privateReportSHA256": [
+      "1863a3b7cedd46e43c3e5c0c7105c2a3e9bd91c361164b284adfd275300e9e9a",
+      "891ac9d566724084801b1dfccef640f0257c71a9bf84c66d1069d0d2b9c8ca8b"
+    ],
+    "sampleFlags": [
+      {
+        "lineId": "vn-05-l07",
+        "episode": "vn-05",
+        "audioSha256": "e214f02c40ccfb478e50ab54262da64773374c29e5dbb34f72a2f21b768dc404",
+        "candidateVoice": "af_bella",
+        "expected": "Cảm ơn nhiều. That's it. Try it again.",
+        "decoded": "the letter when you three am on an h i later we'll see when you say to try it again",
+        "referenceWords": 10,
+        "editErrors": 17,
+        "flag": true
+      },
+      {
+        "lineId": "vn-07-l02",
+        "episode": "vn-07",
+        "audioSha256": "025232a462336880ac073a34f578500ecaa19e4f476e2e5af8e71b93a4c7fc75",
+        "candidateVoice": "bm_lewis",
+        "expected": "Just say \"cảm ơn.\" She'll appreciate it.",
+        "decoded": "just sexy lead to one in three m. on to appreciate it",
+        "referenceWords": 8,
+        "editErrors": 8,
+        "flag": true
+      },
+      {
+        "lineId": "vn-03-l05",
+        "episode": "vn-03",
+        "audioSha256": "351be05dd2e2085b419a5bf25d8ab1e3eef601f3ea1bee4f6c57aba68008a09b",
+        "candidateVoice": "am_puck",
+        "expected": "Have you booked a seat yet?",
+        "decoded": "have you been to see yeah",
+        "referenceWords": 6,
+        "editErrors": 4,
+        "flag": true
+      },
+      {
+        "lineId": "vn-07-l06",
+        "episode": "vn-07",
+        "audioSha256": "5cfde685355da14a4a2ee040c4e1af0770158dc27c9745772cc653f3bd871642",
+        "candidateVoice": "af_heart",
+        "expected": "We did. We had to eat in shifts.",
+        "decoded": "we dead we had even shafts",
+        "referenceWords": 8,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "vn-07-l16",
+        "episode": "vn-07",
+        "audioSha256": "1039e6230e6875409cf731300d04ff3141d4db8a9192f72a20da0c1f70dc5af4",
+        "candidateVoice": "af_heart",
+        "expected": "Will you both come along? Bring that drawing, too.",
+        "decoded": "we both come along bring that trying to you",
+        "referenceWords": 9,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "vn-02-l01",
+        "episode": "vn-02",
+        "audioSha256": "999574c836165058df9f8aba533e293a0733b537a22ba45c1196d7e1fe5004e1",
+        "candidateVoice": "bm_daniel",
+        "expected": "Give it a try on this scrap first.",
+        "decoded": "give it a try you miss grab post",
+        "referenceWords": 8,
+        "editErrors": 4,
+        "flag": true
+      },
+      {
+        "lineId": "vn-02-l06",
+        "episode": "vn-02",
+        "audioSha256": "07672b1d6fadb9afe81288aaf50c0135ee1b66c70e24a783a60069fdded81fbc",
+        "candidateVoice": "bm_daniel",
+        "expected": "The machine's working. The tailor needs more practice.",
+        "decoded": "the machines were looking the trailer needs more practice",
+        "referenceWords": 8,
+        "editErrors": 4,
+        "flag": true
+      },
+      {
+        "lineId": "vn-11-l10",
+        "episode": "vn-11",
+        "audioSha256": "7b5ba8bb32eff86b1aaf0ef375caa13c319b15396ea198c5cefa0ef1bdb87b2e",
+        "candidateVoice": "am_michael",
+        "expected": "Those are private. I just want a ticket for myself.",
+        "decoded": "goals are private and i just wanted to get for myself",
+        "referenceWords": 10,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "vn-10-l12",
+        "episode": "vn-10",
+        "audioSha256": "a8af2cd06b3ba4385c737e854ac0365ef81865acf5e291aeea9bbf958b9b4e5b",
+        "candidateVoice": "am_michael",
+        "expected": "Linh, are you all right? Shall I stay for a while?",
+        "decoded": "lim are you alright july stay for a while",
+        "referenceWords": 11,
+        "editErrors": 5,
+        "flag": true
+      },
+      {
+        "lineId": "vn-10-l01",
+        "episode": "vn-10",
+        "audioSha256": "08117532638999cb1ec36027ac71df3084fe239f99f95a3f8221cbcaac6aa430",
+        "candidateVoice": "bf_isabella",
+        "expected": "How much do I owe you for the raincoat?",
+        "decoded": "how much do i tell you for the ring to it",
+        "referenceWords": 9,
+        "editErrors": 4,
+        "flag": true
+      },
+      {
+        "lineId": "vn-11-l18",
+        "episode": "vn-11",
+        "audioSha256": "38619745899ee7c8626d92f5d9a613a7ba813dc155f4d11b8d3bce575ada0244",
+        "candidateVoice": "am_michael",
+        "expected": "I would. I owe her a bag of sweets.",
+        "decoded": "i would buy over bag of sweets",
+        "referenceWords": 9,
+        "editErrors": 4,
+        "flag": true
+      },
+      {
+        "lineId": "vn-03-l08",
+        "episode": "vn-03",
+        "audioSha256": "38ae779e05808371a9305a158d709eb318b73bf66b90e479c973cf6ca50cd7f7",
+        "candidateVoice": "am_michael",
+        "expected": "I thought I travelled light until today.",
+        "decoded": "i thought i'd traveled like until today",
+        "referenceWords": 7,
+        "editErrors": 3,
+        "flag": true
+      }
+    ]
+  }
+}

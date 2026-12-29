@@ -24845,6 +24845,246 @@
         }
       },
       "published": false
+    },
+    "ma-12": {
+      "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
+      "manga": {
+        "version": "ma-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-29T18:24:10+09:00",
+        "source": "本チャットの新規オリジナル作画。BPC既刊・人物設定を参照し、物語に沿って描いた創作場面。",
+        "review": "R70の制作担当GPT-6.3 Astra、独立原寸検品GPT-6.2 SolおよびGPT-6.1 Terra。全11場面の個別画像と既刊MA01/04/07/10、MA11の保留候補を前後比較。02は携帯の時計、04は本文で裏面の名前を明かす既定方針、06は三つの星、09は動画の静止表現、10はパン屋から門までの写し、11は耳が開口より外へ出る直前を修正確認。11のフラップを閉じる動作、門の略画の細部は本文と併読。MA11は未確定で全巻校了ではない。音声・完成版は別工程。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-01.webp",
+            "sha256": "0e1f3fcd0c056751d3d9c97a7cc8b240b23d80dbca9e36d89c1334f8a64206e9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-02.webp",
+            "sha256": "5e502310e0022f1aae79aa5a33ae9fe450bf48c6a754e0c479804db89d0627b8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-03.webp",
+            "sha256": "ef98575ac4a61b309b5833ffaa5d3a04643c7b08619113bfdf616aba19771f0c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-04.webp",
+            "sha256": "4b6b865f1892deca5b0f71e6f57da5d38ffb5abe3bc70c0e874fda0326fdbc10",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-05.webp",
+            "sha256": "cfc34cbbb8137e9060df9e2877c080530aff2eb5b580763db319b669a907fb49",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-06.webp",
+            "sha256": "8b0db631fd93ab20052c5b7e8f21cafb228ba059353d313a37d6f6018d8cfffe",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-07.webp",
+            "sha256": "1d370c4477857311fe903807d6675a3c5a21bfbfaa165ff42ef5647af674bdf9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-08.webp",
+            "sha256": "ee69949cdd14ec643d0378fe7ad810227a6ed669bfa575b27e760bdfac3f06f6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-09.webp",
+            "sha256": "92afeabcceea52ddbcb726999016e349212056340d86ecd45c013133f18e4fbc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-10.webp",
+            "sha256": "4bfd686b68e842366ebfd837b536363abb305a992562ca16843cf7074fb86a2c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/ma-12-manga-v1/panel-11.webp",
+            "sha256": "c55c6fd3473dbce956e57b0e842b3e5874da2135a766ac8e85f11e85868fe150",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "出発の朝、ラシードの店の裏でイドリスがレンのために椅子を差し出し、サミアと若者が陶片を並べる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "椅子の前に座ったレンは両膝の間にザックを置き、携帯を見る。サミアが木枠の色片を組み替える。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ラシードが指を三本立て、レンと藍色の頭巾のヤスミンが話を聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "茶屋の主人が青縁の四角い鍋敷きを裏返し、ヤスミンが小さな記号を指でたどる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "空のパン籠のそばで少年が段の上からレンの両肩をつかみ、店の方を向かせる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ヤスミンとレンが手帳を開き、荷札と店の札と門に描いた三つの星を比較する。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "青い門の前でレンが立ち止まり、向こうからヤスミンが手を伸ばす。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "額を寄せた二人。ヤスミンの黒い染みのある指がレンの肩に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "移動中の車内でレンが携帯の緑色の布の陰から顔をのぞかせる女性を見る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "空港の座席で、茶二杯の写真を映した携帯のそば、レンがパン屋と少年と門の写しを封筒に入れる。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "少年の耳を描いた紙が開いた封筒の端から出ている。レンが紙の角をつまみ、折るか迷う。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-29T18:24:10+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "R70の制作担当GPT-6.3 Astra、独立原寸検品GPT-6.2 SolおよびGPT-6.1 Terra。全11場面の個別画像と既刊MA01/04/07/10、MA11の保留候補を前後比較。02は携帯の時計、04は本文で裏面の名前を明かす既定方針、06は三つの星、09は動画の静止表現、10はパン屋から門までの写し、11は耳が開口より外へ出る直前を修正確認。11のフラップを閉じる動作、門の略画の細部は本文と併読。MA11は未確定で全巻校了ではない。音声・完成版は別工程。",
+          "references": [
+            "ma-01-manga-v1",
+            "ma-04-manga-v1",
+            "ma-07-manga-v1",
+            "ma-10-manga-v1",
+            "Vermeer-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "椅子を出すイドリスとサミア・若者、戸口のザック。古い見本を寄せる直前の動きは本文。"
+            },
+            {
+              "panel": 2,
+              "notes": "01に続く同じ作業場。ザックは両膝の間、青片の組み替え中、時計は本人向きの携帯で表す。"
+            },
+            {
+              "panel": 3,
+              "notes": "ラシードの三本指と既刊に近い顔。ヤスミンの藍頭巾と金の輪。"
+            },
+            {
+              "panel": 4,
+              "notes": "四角い青縁・欠け角・裏書き。文字を焼き込まず名前は本文で明かす。"
+            },
+            {
+              "panel": 5,
+              "notes": "少年の両手と空籠。既刊MA01の少年の顔・赤ベストと照合。"
+            },
+            {
+              "panel": 6,
+              "notes": "三つの星、荷札のみ長い下向きの線。手帳の門は略画で実物の逐一の写しではない。"
+            },
+            {
+              "panel": 7,
+              "notes": "青側の門へ出た二人の間に人波。緑側から出た順は本文と併読。"
+            },
+            {
+              "panel": 8,
+              "notes": "額と肩を寄せ、指の黒い染み、衣装と門の連続。"
+            },
+            {
+              "panel": 9,
+              "notes": "車内、携帯の緑の布と妹。動画は一瞬を描き、本文で再生と姉妹を示す。"
+            },
+            {
+              "panel": 10,
+              "notes": "パン屋・少年の耳・道と門をMA11の写し候補から引継ぎ、空港と茶の写真を配置。"
+            },
+            {
+              "panel": 11,
+              "notes": "耳の紙が開口から出て、角をつまんだ一瞬。フラップの動作は本文。10の耳・線・髪を照合。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

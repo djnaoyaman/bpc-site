@@ -62,5 +62,8 @@ for(const l of lines.filter(l=>l.speaker==='親友（メッセージ）')){
   assert.equal(l.voiceIdentity,'カミラ');assert.equal(l.sourceIdentity,'カミラの親友');assert.equal(l.delivery,'read-aloud');
 }
 assert.deepEqual([...ids('eg','主人')],['ギザの食堂の主人']);
+assert.equal(lines.find(l=>l.lineId==='vn-07-l02').voiceIdentity,'ホイアンの宿主');
+assert.equal(lines.find(l=>l.lineId==='vn-11-l02').voiceIdentity,'ホイアンの宿の母');
+for(const cue of ['vn-11-l15','vn-11-l16'])assert.equal(lines.find(l=>l.lineId===cue).delivery,'call');
 assert(lines.some(l=>l.delivery==='recorded'&&l.speaker.endsWith('（録音）')));
 console.log(JSON.stringify({episodes:episodes.size,lines:seen.size,identities:identities.size,batches:plan.groups,characters:chars,words,deliveries,credits,verified:'exact ordered bilingual cues, digest, 2 voices, 3500 characters and reviewed identity constraints',productionAudio:0}));

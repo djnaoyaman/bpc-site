@@ -36,6 +36,15 @@ export function productionRole(id,sceneIndex,speaker){
     if(!voiceIdentity)throw Error('Review identity: '+id+' '+root);
     sourceIdentity=voiceIdentity;
   }
+  if(id==='vn-07'&&root==='ホイアンの宿の母'){
+    // The host speaks about their mother in the third person; she speaks in VN11.
+    voiceIdentity='ホイアンの宿主';
+    sourceIdentity=voiceIdentity;
+  }
+  if(id==='vn-11'&&sceneIndex===7&&(root==='ハル'||root==='レン')){
+    // The narrative explicitly identifies this exchange as a call to Tokyo.
+    delivery='call';
+  }
   if(id==='eg-01'&&root==='ギザの宿の主人'){
     // EG01 takes place at a restaurant, not at the accommodation. Keep the historical proof role.
     voiceIdentity='ギザの食堂の主人';

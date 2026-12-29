@@ -98,8 +98,11 @@ def main():
     ort.disable_telemetry_events()
     # Use explicit CPU execution; this run performs no online requests.
     options = ort.SessionOptions()
-    options.intra_op_num_threads = 4
+    options.intra_op_num_threads = 2
     options.inter_op_num_threads = 1
+    # Bound the lifetime of temporary allocations across differently sized dialogue lines.
+    options.enable_cpu_mem_arena = False
+    options.enable_mem_pattern = False
     session = ort.InferenceSession(str(a.model), sess_options=options, providers=["CPUExecutionProvider"])
     k = Kokoro.from_session(session, str(a.voices))
     def write_manifest(folder, episodes, records, clips):

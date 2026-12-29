@@ -1,0 +1,467 @@
+{
+  "schema": 1,
+  "incident": "local-cache-alias-self-link",
+  "date": "2026-12-29",
+  "baselineMain": "d789c8b415b895f6c75a96db976dafe99e97491e",
+  "affectedRawCandidates": 91,
+  "restoredRawCandidates": 0,
+  "rawCandidates": [
+    {
+      "filename": "exec-01ed2808-22ab-45ff-ab22-fd36376265cd.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-0260db44-5a09-4c57-b16d-1c378d706fc1.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-02b3192d-7853-4a23-b029-1550b602c9bf.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-04849bfd-5501-416e-bd0b-d23d401c8583.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-04cc0efc-7fe5-4537-a4c8-8ce247147b65.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-05a4633f-cd8e-4600-ad80-d79692ff0553.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-06061ac2-d424-44bb-8624-225dc09c11bc.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-06b57b46-3ede-47f2-a2e1-f5998d3b5bcc.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-1040d3e3-32cd-453d-997b-519de9cefe2b.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-140d24af-5af6-4583-b04f-3a8f85b0cd9c.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-157f8f11-d2d7-4797-abfd-82d635130f07.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-1782e725-6f73-4404-86d1-32b1f58289f0.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-19776e59-0e4b-4de4-ab9a-865393273509.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-1b0e079e-7412-4346-a97d-b0ed42f79adb.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-1d1e20c6-30c7-4ee0-9993-da869f7b4d52.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-1e1290ac-a05a-439b-9773-9b4344b41158.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-24467df0-792e-46e5-ba31-517865cbfb05.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-269bdb26-f5c9-4eb4-ac42-4281f8b2a5d3.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-274680ae-2891-41d3-a343-7fc02e49052d.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-285e34c3-5e85-4cb1-a1b4-57df4478f424.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-291651b6-079c-460b-a833-ba4ed06ea395.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-2b26df87-7c02-400e-9b3d-a71c75e35fbf.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-2f708852-7459-4dd5-b438-42848c3a2c61.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-3113154d-fd62-4a9e-9aa3-c98013bec66c.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-330d7783-58c2-4f70-8a29-5fdf223928be.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-37e15796-fba1-4e14-b45a-dfc506586422.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-38368d2f-8705-4118-bc69-faadc2f45be3.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-3d59314f-a20f-4272-97c3-08f1a5bcc082.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-3d60a401-9953-44b9-a3ff-a01272e6d528.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-3e6fab17-7fa0-4682-ba35-b6d6868dd1e0.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-3f2748ed-247e-41cf-9d31-d92c617b47a9.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-40c2ead6-d462-48fc-ac1d-84e131dd5e10.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-414adc40-3887-4fbf-b9d9-2d0968debbb8.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-47106fe8-790b-40c6-9a23-4ca1f84562b2.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-49786a3c-ff60-4736-ab28-bc23ab0acd16.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-4d232302-e23d-4921-bc19-f8a6a2ab42c3.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-4dadf981-e4a0-4fae-8883-096171cd9e43.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-4f1dfe01-9cf5-4ec3-a44a-51d240f9f56e.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-52500bda-42c7-4aa9-95c1-7455b195578b.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-54d7c118-c57c-4b28-ab17-83a7b11f9a6a.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-55c48d4c-26b5-4dc8-962e-0c4ec3d2a8e8.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-583d53d4-bb58-417b-911f-76de63fa79c8.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-58c65a54-d9b1-4276-8f6c-3820fa6f7720.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-60d97f84-ecce-458c-ab44-d458f4c30612.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-64348c53-4259-4a28-ba31-fbb3fcc9e675.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-65e1169b-f5b5-4c9b-b07f-964abae9c324.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-6d76a85d-27c0-4b9f-bac3-aa87697acbc6.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-6dcbcaed-d187-4eda-90c6-82f6bfd7fe54.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-6e3b85b2-3dea-49e9-adfa-1a87f6cff4d5.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-6eeea815-1d98-4f1e-a777-132b1e059fa2.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-73bce886-be2e-40aa-9634-d6170dd298c6.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-7b172b78-5d1a-4602-8a37-a2adc237e1cf.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-7b3a325b-ee26-40a4-94d3-463a9c4339a6.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-806082ac-1e82-4fc9-ba8f-9ec345fa6a73.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-889c6dd3-8392-4d12-8cd2-620c7a618429.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-8f24a7d2-3bb4-47bc-8ff0-02ee899b3a0d.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-9239ea60-35c5-4a68-bf14-7f17ede76347.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-93a3b2ea-170f-4e86-b93e-1ba0474c2514.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-96cef6b6-787d-446a-9053-2d4e3c12ad74.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-a2be58c5-9f43-4ccf-b491-96e36701e3ec.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-a3cad04d-3c7f-4c57-aa36-f80ae2e135e8.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-a89dd39a-57f0-47f2-90e9-b196b8cea184.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-aad19a8d-8134-4902-85b5-60907037a266.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-ac12a8ab-5d1e-47b2-a578-7ae8d5ee9e5b.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-adc29c89-7c00-48d8-ab0c-0ae840c6ab10.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-aedba593-7121-4231-a04c-b81edba973bf.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-af260ca6-5904-45dc-a68d-fe762aa92acf.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-b4dcbabd-70c2-48e3-af06-5383c4a08b3e.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-b745235e-e195-40a3-bac5-a381a584005f.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-ba3ce858-579c-4bc5-838f-32f3acd277b3.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-ba6a8373-72f0-49cb-897b-8ddd71cf8b8c.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-bd5c7102-10eb-4cab-a84d-3dcb7fac951f.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-c362d125-e004-4ae5-a8bd-a2732244c5e9.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-c5d5b8ee-88a1-43b9-9007-0bd08c6dfcf3.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-c9a85022-34ae-47f3-b40e-ae3b9d98f9d9.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-d0bfbe00-abdc-478f-8618-1b019222b55f.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-d2e52b30-74f8-459d-b187-ad7c2b69521f.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-d585ce46-64ad-420f-9045-5405a4c01236.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-d75f8fe2-de02-441d-8cbd-9148f438c224.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-db155fe3-8d0b-4989-87a6-d9b038c57f38.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-dc45e12f-4d78-47ca-9d7b-9c82651a8ec7.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-dc7811d9-9e54-4dab-923a-fedff7b0ea65.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-dcac5a72-f95f-457c-a244-7f2a1d59067b.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-e2d99803-f567-434d-8149-4f5be100aa92.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-e51b48d8-06e1-4fdb-8764-058db9f4021b.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-e80151cb-1779-4710-9d1f-2dad7bf0ddf4.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-ef72dcd9-eef2-4742-aba5-cb150bc0e138.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-ef9365ab-4dac-4e1f-9414-2829612e0fb7.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-f4f61beb-b071-47f1-b4d5-de04572aea38.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-f90232af-f88f-44b9-8e88-8bf440da6378.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    },
+    {
+      "filename": "exec-f9b7e775-faaa-4263-9fde-97bc6e951bf4.png",
+      "status": "unrecovered-local-raw",
+      "replacement": "none"
+    }
+  ],
+  "publishedAssets": "No remote deletion or asset write. All 633 local cache files restored byte-for-byte from fixed main commit and verified against Git blob SHA; all 1325 unchanged scoped files match baseline, only BO and WE changed before generation.",
+  "restoredPublishedCacheFiles": 633
+}

@@ -265,3 +265,19 @@ python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof-r29
 ## R75　西欧からマダガスカルまで再読
 
 第147〜242話96話（1149場面・2473対訳）を改訂。地の文265、日英対訳111組を改めた。独立検品、連続性、資料再照合、未確定の漫画・音声は [R75編集記録](r75-review.md) に分離。332話初稿の構造と従来公開資産を維持。
+
+### 収録候補の連続処理（R75）
+
+`scripts/run-backpackers-neural-queue.py` は、同一作業ルートのロック、時間上限（次話着手を止めるソフト上限）、既存候補の現行正本との完全照合、6台詞ずつの軽量ワーカー再開、話単位の検査記録を統合する。外部APIなし。既存許諾の固定Kokoroモデルと役別配役JSONを用い、生成先はシステム一時領域の非公開フォルダのみとする。過去候補の再生成を避け、環境消失に備えて合格候補と途中チェックポイントを非公開保全してから次の制作に進む。
+
+実行例（ローカル環境を復元し、必要なモデル・配役・Pythonのパスを実在確認してから実行する）:
+
+```sh
+TMPDIR=/mnt/data python scripts/run-backpackers-neural-queue.py \
+  --root /mnt/data/bpc-private-auditions --cast-dir /path/to/private-casts \
+  --model /path/to/kokoro-v1.0.onnx --voices /path/to/voices-v1.0.bin \
+  --tts-python /path/to/tts/python --asr-python /path/to/asr/python \
+  --minutes 20 ma-07 ma-10 ma-11 ma-12
+```
+
+`queue-records/queue-latest.json` で完了・途中・残件を判別する。ASRは発音検品の代替にはならない。未聴取はすべて本番未承認とし、実聴取・話者・演技・漫画同期の確認後にのみ正式配役・公開へ進む。ローカル連続処理の構成であり、独立した24時間常駐運転を保証するものではない。

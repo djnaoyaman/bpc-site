@@ -250,3 +250,6 @@ python3 scripts/check-backpackers-audio-proof.py /tmp/bpc-proof-r29
 
 ## R71　米国・セネガル・ケニア・南部アフリカの再読
 第171〜218話48話・562場面・1229日英対訳を再読し、地の文180か所・対訳61組を深化。全332話初稿・構成稿0・3692場面8093対訳222資料を維持。前後話の整合、生活の描写、記録許諾、旅の中毒性、関係の変化を確認し、旧ID・見出し・話者順を保全。MA11の11コマを別担当原寸検品により合格登録。既刊95話820コマ。MA05/08/09・EG01/02は全話合格前につき保留。本録音0、完成公開0。新版48話の仮読み同期を確認し、未聴取のニューラル候補は非公開。r71-review.md / r71-art-review.md / r71-audio-proof-summary.json / r71-neural-audition-summary.json / r71-asr-summary.json。
+
+## R72　南アフリカ・マダガスカル・ブラジル・アルゼンチンの再読
+第219〜266話48話（604場面1353対訳）の地の文141箇所・対訳52組を深化。別にneva-08のリナの英字綴りを修正、計49話を更新。全332話初稿・構成稿0・3692場面8093対訳222資料。旧見出し・話者・場面順・資料IDを維持。新版49話の仮読み1389対訳を独立PCM検査し、現行正本の全332話digestを照合。音声候補・本録音・完成公開は区別する。詳しくは r72-review.md / r72-art-review.md / r72-audio-proof-summary.json / r72-neural-audition-summary.json / r72-asr-summary.json。

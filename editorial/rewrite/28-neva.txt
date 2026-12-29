@@ -389,4 +389,4 @@
 >リナ（メッセージ）|Is that you coming home or you leaving again?|今の、あなたが帰ってきたところ？　それともまた出かけるところ？
 >レン（メッセージ）|That's somebody else's suitcase. Remember, I carry my luggage on my back.|誰かのスーツケースだよ。僕のは背負って歩くやつだろ。
 >リナ（メッセージ）|I know. I just wanted to hear you say you were coming home.|知ってるよ。ただ、帰るって言うのが聞きたかったの。
->レン（メッセージ）|I'm coming home, Rina. Save me the seat next to you.|帰るよ、リナ。隣、僕の分も空けておいて。
+>レン（メッセージ）|I'm coming home, Lina. Save me the seat next to you.|帰るよ、リナ。隣、僕の分も空けておいて。

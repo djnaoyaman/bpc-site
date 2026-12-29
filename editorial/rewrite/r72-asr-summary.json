@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "status": "private-unconstrained-asr-triage-only",
+  "decoder": "PocketSphinx 5.0.4 US English bundled model",
+  "modelSha256": {
+    "cmudict-en-us.dict": "cb01cf8b6a47f5a97ed46b01e96ea8a924d07d1abfd770f787836013df8537da",
+    "en-us/README": "8b88de980568509c646d0527b8414beef136964391903b40996d32f737bf752e",
+    "en-us/feat.params": "c982c5f75e2a30c34d2c9ef1f6b129a5a00e67e3e927565076b58664cc2404c9",
+    "en-us/mdef": "2360f9a86889c1cfee8bd618a0269387911e5fb2920a594f506b18b8c79683b0",
+    "en-us/means": "832019e32cac12eb318964f96f469034acb12d0348eeddc3831831a100cb4dd4",
+    "en-us/noisedict": "7295b07df2c204c4f87c6782b6be1a3859d7006d4e3864181c955d6dab105a33",
+    "en-us/sendump": "8c9564c0d5bef69ca9d9bf1014abe162f071644cf02cf1fa8a483c3dc165a7a8",
+    "en-us/transition_matrices": "c1f7f28ea43177be734be1f88bd7f1b9a853d0e660f8599c67c6eaeca8bb539a",
+    "en-us/variances": "b00d696f85e96834fc10f8e5f06428d8c4db6bffdbe5845b6f69bf6efbc48fa5",
+    "en-us-phone.lm.bin": "c57e0fa4191b096b1279cfe3a77927f52568fdecfc6624ddb5cec9527c763a54",
+    "en-us.lm.bin": "db21d0642286677699e6dbc859d2e5395570222361999387ce60f6e1d01995d6"
+  },
+  "warning": "ASR mismatches can reflect decoder/accent/normalization limitations; exact matches do not demonstrate natural pronunciation or acting.",
+  "listening": "pending",
+  "productionApproved": false,
+  "episodeCount": 9,
+  "lines": 195,
+  "exactLines": 74,
+  "flaggedLines": 121,
+  "referenceWords": 1951,
+  "editErrors": 288,
+  "wordErrorRate": 0.147617,
+  "privateReports": [
+    {
+      "file": "tr-asr-01-02.json",
+      "sha256": "ff3e3238ba733c260cbb9fc42a34551a896960bfcaa885efd25a8d032dc035c8",
+      "episodeCount": 2,
+      "lines": 42,
+      "exactLines": 18,
+      "flaggedLines": 24,
+      "referenceWords": 427,
+      "editErrors": 70,
+      "wordErrorRate": 0.163934
+    },
+    {
+      "file": "tr-asr-03.json",
+      "sha256": "2385e69ddfa8b4fd25ae3449c21ab5666e9a32dff517cf0f5a3b7c0bf7386977",
+      "episodeCount": 1,
+      "lines": 23,
+      "exactLines": 9,
+      "flaggedLines": 14,
+      "referenceWords": 229,
+      "editErrors": 27,
+      "wordErrorRate": 0.117904
+    },
+    {
+      "file": "tr-asr-04.json",
+      "sha256": "e09d8173dee370ed7563578dc84deaa804a1558ad227ba222714a4207981f30b",
+      "episodeCount": 1,
+      "lines": 20,
+      "exactLines": 6,
+      "flaggedLines": 14,
+      "referenceWords": 214,
+      "editErrors": 35,
+      "wordErrorRate": 0.163551
+    },
+    {
+      "file": "tr-asr-05.json",
+      "sha256": "db2d042e2ff817750b2ec335ffd7a45fa57faae4d4c6ea222f53daed5b1a8a00",
+      "episodeCount": 1,
+      "lines": 22,
+      "exactLines": 6,
+      "flaggedLines": 16,
+      "referenceWords": 246,
+      "editErrors": 47,
+      "wordErrorRate": 0.191057
+    },
+    {
+      "file": "tr-asr-06.json",
+      "sha256": "e827c07e0dbb7b95a371410404d21d49c3328bc562398a724db318d6cf81b103",
+      "episodeCount": 1,
+      "lines": 21,
+      "exactLines": 9,
+      "flaggedLines": 12,
+      "referenceWords": 196,
+      "editErrors": 29,
+      "wordErrorRate": 0.147959
+    },
+    {
+      "file": "tr-asr-07.json",
+      "sha256": "baadbb5b70a3245a40364fdf95feea763e154e0625e7921625178df296a0a6f6",
+      "episodeCount": 1,
+      "lines": 23,
+      "exactLines": 12,
+      "flaggedLines": 11,
+      "referenceWords": 228,
+      "editErrors": 19,
+      "wordErrorRate": 0.083333
+    },
+    {
+      "file": "tr-asr-08.json",
+      "sha256": "23aecf39e8e6f48e87931b404a9af1c0b1207aad499f1801019d09f2ad3a5534",
+      "episodeCount": 1,
+      "lines": 22,
+      "exactLines": 8,
+      "flaggedLines": 14,
+      "referenceWords": 224,
+      "editErrors": 29,
+      "wordErrorRate": 0.129464
+    },
+    {
+      "file": "tr-asr-09.json",
+      "sha256": "768fb361bd253a985ca4500a339973c1eb9c452ac908edbe6fc173b96f0d2068",
+      "episodeCount": 1,
+      "lines": 22,
+      "exactLines": 6,
+      "flaggedLines": 16,
+      "referenceWords": 187,
+      "editErrors": 32,
+      "wordErrorRate": 0.171123
+    }
+  ],
+  "episodes": [
+    "tr-01",
+    "tr-02",
+    "tr-03",
+    "tr-04",
+    "tr-05",
+    "tr-06",
+    "tr-07",
+    "tr-08",
+    "tr-09"
+  ]
+}

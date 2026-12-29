@@ -317,6 +317,17 @@ for(const e of data.episodes.filter(e=>['cl','nz','au','tw','uz','neva','oman','
  assert.ok(e.scenes.length>=6&&e.scenes.reduce((n,s)=>n+s.lines.length,0)>=10&&e.scenes.reduce((n,s)=>n+s.text.length,0)>=440,'R21 regression '+e.id);
 }
 const get=id=>data.episodes.find(e=>e.id===id).scenes.map(s=>s.text+' '+s.lines.map(l=>l.ja).join(' ')).join(' ');
+// R72: the recurring traveller introduced as Lina keeps one English name.
+// The two forgotten umbrellas are an imagined future outing, not a shared memory.
+const dialogueFor=id=>data.episodes.find(e=>e.id===id).scenes.flatMap(s=>s.lines);
+for(const ep of scripts){
+ for(const line of ep.scenes.flatMap(s=>s.lines)){
+  if(line.ja.includes('リナ'))assert.ok(!/\bRina\b/.test(line.en),'Lina spelling '+ep.id);
+ }
+}
+assert.ok(get('br-02').includes('リナと行きたい東京のそば屋')&&get('br-02').includes('傘を忘れて帰りそう'),'BR02 imagined outing');
+assert.ok(dialogueFor('ar-12').some(l=>l.en.includes('picturing Lina and me')&&l.ja.includes('想像')),'AR12 imagined outing');
+
 for(const [id,markers] of [['tw-08',['サマルカンド','裏']],['uz-01',['六つの穴','リン']],['uz-08',['写真','ヴェーラ']],['neva-04',['二枚の板','白線']],['neva-08',['オマーン','写真']],['oman-07',['旅費','板','リナ']],['es-01',['東京','ハル','リナ','マヤ','写真','朝ごはん']]])assert.ok(markers.every(k=>get(id).includes(k)),id);
 assert.equal(stats.script,scripts.length);assert.equal(stats.outline,332-scripts.length);// R22: full second/third reading pass. Catch accidental narrative inside a Japanese dialogue.
 for(const e of data.episodes.filter(e=>['kh','in','vn','np'].includes(e.countryId))){

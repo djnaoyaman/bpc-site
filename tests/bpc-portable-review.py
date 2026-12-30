@@ -7,6 +7,8 @@ import io
 import json
 from pathlib import Path
 import runpy
+import re
+r_http = re.compile(r"^(?:https?|wss?|ftp):", re.I)
 import tempfile
 import wave
 from playwright.sync_api import sync_playwright
@@ -73,10 +75,18 @@ with tempfile.TemporaryDirectory() as tmp:
     with sync_playwright() as pw:
         for engine in ("chromium", "webkit"):
             browser = getattr(pw, engine).launch()
-            page = browser.new_page(offline=True, service_workers="block")
+            # WebKit's offline emulation can prevent even file: navigation.
+            # Deny all network traffic explicitly, including during initial load.
+            page = browser.new_page(offline=engine=="chromium", service_workers="block")
             errors = []
+            def reject_network(route):
+                errors.append("network request from offline review")
+                route.abort()
+            page.context.route(r_http, reject_network)
             page.on("pageerror", lambda e: errors.append(str(e)))
             page.goto(output.as_uri())
+            assert page.url==output.as_uri()
+            assert page.evaluate("document.querySelector('meta[http-equiv]').content.includes(\"connect-src 'none'\")")
             assert page.locator("#title").text_content().startswith("sg-02")
             assert page.locator("#context").is_hidden()
             # Exercise only the player and the reveal lock. Never attest or submit.

@@ -9319,7 +9319,7 @@
       "auditionCues": [
         {
           "episode": "mx-04",
-          "scriptSha256": "d5405701a36fca5fb8f0a934c34f252ce2379e3312d47bc01e7124dcf8d66e31",
+          "scriptSha256": "330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6",
           "lineId": "mx-04-l02",
           "sceneId": "mx-04-s01",
           "speaker": "案内人",
@@ -9330,7 +9330,7 @@
         },
         {
           "episode": "mx-04",
-          "scriptSha256": "d5405701a36fca5fb8f0a934c34f252ce2379e3312d47bc01e7124dcf8d66e31",
+          "scriptSha256": "330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6",
           "lineId": "mx-04-l07",
           "sceneId": "mx-04-s03",
           "speaker": "案内人",

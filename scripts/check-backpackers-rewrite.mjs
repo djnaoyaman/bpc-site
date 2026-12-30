@@ -150,6 +150,14 @@ const manuscript=JSON.parse(execFileSync(process.execPath,[
  fileURLToPath(new URL('./build-backpackers-rewrite.mjs',import.meta.url)),'--check-manuscript'
 ],{encoding:'utf8'}));
 assert.equal(manuscript.length,data.episodes.length,'Generated reader script count');
+// The recollection follows the dinner in Singapore, not the next morning.
+{
+ const scene=(id,n)=>data.episodes.find(ep=>ep.id===id).scenes[n-1];
+ assert.match(scene('sg-12',3).text,/昨夜.*夕食/);
+ assert.match(scene('mx-02',5).text,/シンガポールで夕飯/);
+ assert.match(scene('mx-04',9).text,/シンガポールのあの晩/);
+ assert.equal(scene('mx-04',9).lines.length,0);
+}
 for(const [index,{id,status,source,scriptSha256}] of data.episodes.entries()){
  assert.deepEqual(manuscript[index],{id,status,source,scriptSha256},'Generated reader script differs from manuscript '+id);
 }

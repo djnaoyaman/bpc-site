@@ -1,0 +1,127 @@
+// Read-only production worklist. No assets, approval flags or site files are written.
+import fs from 'node:fs';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+import {validateStoryboards} from './check-backpackers-storyboards.mjs';
+
+export function productionPlan(sources,boards,release,auditions,digest,exists){
+ const check=validateStoryboards(sources,boards);
+ if(check.errors.length||check.episodes!==332)throw Error('Invalid scripts/storyboards: '+check.errors.join('; '));
+ if(release.schema!==1||auditions.schema!==1||auditions.status!=='private-candidate-not-for-release'||!Array.isArray(auditions.episodes))throw Error('Invalid manifests');
+ const rows=new Map(), shots=new Map(), candidates=new Map(), paths=new Set();
+ for(const [file,s] of Object.entries(sources).sort(([a],[b])=>a.localeCompare(b))){
+  let ep,scene;
+  for(const line of s.split(/\r?\n/)){
+   if(!line.trim())continue;
+   if(line.startsWith('@')){
+    const [id,title,source]=line.slice(1).split('|');
+    ep={id,title,source:source||null,scenes:[]};rows.set(id,ep);scene=null;
+   }else if(line.startsWith('>')){
+    const [speaker,en,ja]=line.slice(1).split('|');
+    if(!scene||!speaker||!en||!ja)throw Error('Invalid dialogue '+file+' '+ep?.id);
+    scene.lines.push({speaker,en,ja});
+   }else if(!line.startsWith('#')){
+    scene={text:line.trim(),lines:[]};ep.scenes.push(scene);
+   }
+  }
+ }
+ for(const [file,s] of Object.entries(boards)){
+  let current;
+  for(const line of s.split(/\r?\n/)){
+   const h=/^## ([a-z]+-\d+) .+（\d+場面）$/.exec(line);
+   if(line.startsWith('## '))current=null;
+   if(h){current={file,shots:[]};shots.set(h[1],current);}
+   const shot=/^\d+\. (.+)$/.exec(line);
+   if(current&&shot)current.shots.push(shot[1]);
+  }
+ }
+ for(const a of auditions.episodes){
+  if(!rows.has(a.id)||candidates.has(a.id))throw Error('Unknown/duplicate audition '+a.id);
+  candidates.set(a.id,a);
+ }
+ if(candidates.size!==auditions.episodeCount||[...candidates.values()].reduce((n,a)=>n+a.lines,0)!==auditions.lines)throw Error('Audition summary count mismatch');
+ for(const id of Object.keys(release.episodes))if(!rows.has(id))throw Error('Unknown release '+id);
+ const jobs=[];
+ for(const [id,ep] of rows){
+  const scriptSha256=digest(JSON.stringify({id,title:ep.title,scenes:ep.scenes}));
+  const r=release.episodes[id], a=candidates.get(id), b=shots.get(id);
+  const pairs=ep.scenes.reduce((n,s)=>n+s.lines.length,0);
+  if(r&&r.scriptSha256!==scriptSha256)throw Error('Stale release '+id);
+  if(a&&(a.scriptSha256!==scriptSha256||a.lines!==pairs))throw Error('Stale audition '+id);
+  for(const part of [r?.manga,r?.audio].filter(Boolean)){
+   if(!part.verified||!part.assets?.length)throw Error('Unverified manifest '+id);
+   for(const asset of part.assets){
+    if(!asset.path?.startsWith('rewrite/versions/'+part.version+'/')||!exists(asset.path)||paths.has(asset.path))throw Error('Missing/duplicate manifest asset '+asset.path);
+    paths.add(asset.path);
+   }
+  }
+  // These are existing manifest claims, not fresh visual/listening verification.
+  const manga=r?.manga?.verified===true&&r.manga.artDirection?.status==='pass'&&r.manga.artDirection?.revision==='noir-r16';
+  const audio=r?.audio?.verified===true;
+  const published=r?.published===true;
+  if(published&&(!manga||!audio))throw Error('Incomplete published '+id);
+  if(!manga&&!b)throw Error('Missing production board '+id);
+  let n=0;
+  const scenes=ep.scenes.map((s,i)=>{
+   const sceneId=id+'-s'+String(i+1).padStart(2,'0');
+   return {sceneId,text:s.text,...(b?{shot:b.shots[i]}:{}),lines:s.lines.map(l=>({lineId:id+'-l'+String(++n).padStart(2,'0'),sceneId,...l}))};
+  });
+  jobs.push({id,title:ep.title,source:ep.source,scriptSha256,mangaManifestPass:manga,audioManifestPass:audio,publicManifestPass:published,privateAuditionCandidate:!!a,scenes:ep.scenes.length,pairs,boardFile:b?.file??null,tasks:[...(!manga?['reference-lock','draw','independent-visual-review']:[]),...(!audio?(a?['retrieve-private-candidate','listen','sync']:['render-private','listen','sync']):[]),...(!published?['browser-and-release-verification']:[])],packet:scenes});
+ }
+ const artPriority=['eg-01','eg-02','ma-05','ma-08','ma-09'];
+ const pick=ids=>jobs.filter(j=>ids.includes(j.id)&&!j.mangaManifestPass).sort((a,b)=>ids.indexOf(a.id)-ids.indexOf(b.id)).map(j=>j.id);
+ const firstAudio=jobs.filter(j=>j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ const firstArt=pick(artPriority);
+ const art=jobs.filter(j=>!j.mangaManifestPass&&!firstArt.includes(j.id)).map(j=>j.id);
+ const candidateAudio=jobs.filter(j=>!j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ const renderPriority=['oman-01','oman-02','oman-03'];
+ const render=jobs.filter(j=>!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ const renderFirst=renderPriority.filter(id=>render.includes(id));
+ return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:candidates.size,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},lanes:{listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderFirst,renderPrivateRemaining:render.filter(id=>!renderFirst.includes(id))},jobs};
+}
+// Regression cases exercise existing data without touching the source or manifests.
+export function selfTestProductionPlan(sources,boards,release,auditions,digest,exists){
+ const valid=productionPlan(sources,boards,release,auditions,digest,exists);
+ const clone=x=>JSON.parse(JSON.stringify(x));
+ const expectError=(label,fn,pattern)=>{
+  try{fn();}catch(e){if(pattern.test(String(e.message)))return label;throw e;}
+  throw Error('Expected rejection: '+label);
+ };
+ const check=(b,r,a,x=exists)=>productionPlan(sources,b,r,a,digest,x);
+ const bkey=Object.keys(boards).find(k=>valid.jobs.some(j=>!j.mangaManifestPass&&j.boardFile===k));
+ const rid=Object.keys(release.episodes).find(id=>release.episodes[id].manga?.assets?.length);
+ const missing={...boards};delete missing[bkey];
+ const staleR=clone(release);staleR.episodes[rid].scriptSha256='0'.repeat(64);
+ const staleA=clone(auditions);staleA.episodes[0].scriptSha256='0'.repeat(64);
+ const dupA=clone(auditions);dupA.episodes.push(dupA.episodes[0]);
+ const countA=clone(auditions);countA.lines++;
+ const path0=release.episodes[rid].manga.assets[0].path;
+ const fake=clone(release);delete fake.episodes[rid].audio;fake.episodes[rid].published=true;
+ const tests=[
+  expectError('missing board',()=>check(missing,release,auditions),/Missing production board/),
+  expectError('stale release',()=>check(boards,staleR,auditions),/Stale release/),
+  expectError('stale candidate',()=>check(boards,release,staleA),/Stale audition/),
+  expectError('duplicate candidate',()=>check(boards,release,dupA),/duplicate audition/),
+  expectError('wrong candidate count',()=>check(boards,release,countA),/count mismatch/),
+  expectError('missing asset',()=>check(boards,release,auditions,p=>p!==path0&&exists(p)),/Missing\/duplicate manifest asset/),
+  expectError('premature release',()=>check(boards,fake,auditions),/Incomplete published/),
+  expectError('duplicate board',()=>check({...boards,duplicate:boards[bkey]},release,auditions),/repeated board/)
+ ];
+ return {passed:tests.length,tests};
+}
+
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ const base=fileURLToPath(new URL('../',import.meta.url)),dir=path.join(base,'editorial/rewrite');
+ const files=fs.readdirSync(dir);
+ const read=pattern=>Object.fromEntries(files.filter(f=>pattern.test(f)).map(f=>[f,fs.readFileSync(path.join(dir,f),'utf8')]));
+ const json=f=>JSON.parse(fs.readFileSync(path.join(dir,f),'utf8'));
+ const latest=files.filter(f=>/^r\d+-neural-audition-summary\.json$/.test(f)).sort((a,b)=>Number(b.match(/^r(\d+)/)[1])-Number(a.match(/^r(\d+)/)[1]))[0];
+ if(!latest)throw Error('Missing private audition summary');
+ const args=[read(/^\d\d-.*\.txt$/),read(/^r\d+-storyboards\.md$/),json('release-manifest.json'),json(latest),s=>createHash('sha256').update(s).digest('hex'),p=>fs.existsSync(path.join(base,p))];
+ if(process.argv.includes('--self-test')){console.log(JSON.stringify(selfTestProductionPlan(...args),null,2));process.exit(0);}
+ const plan=productionPlan(...args);
+ const id=process.argv.find(x=>x.startsWith('--episode=') )?.slice(10);
+ if(id&&!plan.jobs.some(j=>j.id===id))throw Error('Unknown episode '+id);
+ console.log(JSON.stringify(id?plan.jobs.find(j=>j.id===id):process.argv.includes('--packets')?plan:{...plan,jobs:plan.jobs.map(({packet,...j})=>j)},null,2));
+}

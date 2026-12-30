@@ -196,7 +196,7 @@ with sync_playwright() as pw:
   assert reader.locator('.prev-next a').evaluate_all("nodes=>nodes.map(n=>n.getAttribute('href'))")==['#'+x for x in expected],id
   assert reader.locator('.view-controls a').first.get_attribute('href')=='../journeys/'+ep['countryId']+'/'+id+'/',id
   assert reader.locator('audio').count()==len(ep.get('recording',{}).get('lines',[])),id
-  if ep['media']['manga']:
+  if ep.get('art'):
    # Decode all reviewed panels of the representative episodes at native size.
    art=[p for scene in ep['art']['scenes'] for p in scene]
    actual=reader.locator('.art-panel img').evaluate_all("""async nodes=>Promise.all(nodes.map(async n=>{

@@ -39,7 +39,10 @@ with tempfile.TemporaryDirectory() as tmp:
             assert not eligible and not ep["media"]["published"], eid
             assert not wb["approved_manga"]({**ep, "media": {"manga": True}}, manga), eid
     # Always test three publicly approved stories. Never turn a held panel into a pass.
-    priority = ["sg-02", "sg-01", "th-09", "th-12", "th-10", "th-11"]
+    priority = ["sg-02", "sg-01", "th-09", "th-12", "th-10", "th-11", "th-06"]
+    priority.extend(i for i in by_id if i not in priority and by_id[i]["media"]["manga"]
+                    and len(by_id[i]["art"]["scenes"]) >= 8
+                    and sum(len(s["lines"]) for s in by_id[i]["scenes"]) >= 10)
     selected = [i for i in priority if by_id[i]["media"]["manga"]][:3]
     assert len(selected) == 3
     for eid in selected:
@@ -67,12 +70,41 @@ with tempfile.TemporaryDirectory() as tmp:
         packet["episodes"].append(dict(id=eid, title=ep["title"], scenes=scenes, clips=clips,
                                         mangaVersion=manga["version"], scriptSha256=ep["scriptSha256"]))
     assert panels >= 24 and lines >= 26
+    recovery = runpy.run_path(str(root / "scripts/recover-backpackers-neural-zip.py"))
+    held = [eid for eid, ep in by_id.items() if ep.get("artReview", {}).get("status") == "recheck"]
+    if held:
+        audit = dict(productionApproved=False, requested=sorted(held), checked=dict(
+            episodes=[dict(id=i, scriptSha256=by_id[i]["scriptSha256"]) for i in held]))
+        assert recovery["handoff"](audit, held) == dict(held=held, exports=[], productionApproved=False)
+    out = folder / "handoff"
+    exports = recovery["export_each"](wb, packet, [folder], out)
+    assert [x["id"] for x in exports] == selected and out.stat().st_mode & 0o077 == 0
+    for doc in exports:
+        path = Path(doc["path"])
+        assert not doc["productionApproved"] and path.stat().st_mode & 0o077 == 0
+        assert wb["sha"](path) == doc["workbenchSha256"]
+        html = path.read_text()
+        assert str(folder) not in html and html.count("data:audio/wav;base64,") == doc["lines"]
+        assert all((i + "-l01" in html) == (i == doc["id"]) for i in selected)
+    try:
+        recovery["export_each"](wb, packet, [folder], out)
+    except ValueError as exc:
+        assert "already exists" in str(exc)
+    else:
+        raise AssertionError("handoff overwritten")
     packed = wb["portable_copy"](packet, [folder])
     for ep in packed["episodes"]:
         for item in ep["clips"] + [p for s in ep["scenes"].values() for p in s["panels"]]:
             raw = base64.b64decode(item["url"].split(",", 1)[1], validate=True)
             assert hashlib.sha256(raw).hexdigest() == item["sha256"]
     f.write_bytes(b"invalidated test input")
+    try:
+        recovery["export_each"](wb, packet, [folder], folder / "invalid")
+    except ValueError as exc:
+        assert "Changed media" in str(exc)
+        assert not (folder / "invalid").exists() and not list(folder.glob(".handoff-*"))
+    else:
+        raise AssertionError("partial handoff survived")
     try:
         wb["portable_copy"](packet, [folder])
     except ValueError as exc:

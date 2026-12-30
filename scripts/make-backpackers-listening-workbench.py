@@ -46,6 +46,7 @@ def approved_manga(ep, m):
             and m.get("artDirection", {}).get("status") == "pass"
             and m["artDirection"]["version"] == m["version"]
             and ep.get("artReview", {}).get("status") == "pass"
+            and m.get("afterDialogueScenes", []) == ep["art"].get("afterDialogueScenes", [])
             and [[(p["panel"], p["alt"]) for p in s] for s in m["scenes"]]
             == [[(p["panel"], p["alt"]) for p in s] for s in ep["art"]["scenes"]])
 
@@ -88,7 +89,8 @@ def packets(folders, ids, limit):
         require(ep["scriptSha256"] == verified[eid]["scriptSha256"]
                 == release[eid]["scriptSha256"]
                 and len(m["scenes"]) == len(ep["scenes"]), "Stale media: " + eid)
-        scenes = {f"{eid}-s{i:02}": {"text": s["text"], "panels": []}
+        scenes = {f"{eid}-s{i:02}": {"text": s["text"], "panels": [],
+                                    "afterDialogue": i in m.get("afterDialogueScenes", [])}
                   for i, s in enumerate(ep["scenes"], 1)}
         assets = {a["panel"]: a for a in m["assets"]}
         ordered = []
@@ -204,7 +206,7 @@ function progress(){
   get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+n+"・要修正 "+(reviews.size-n)+"・残 "+(lines.length-reviews.size);
   get("pending").disabled = !lines.some((c, i)=>i!==idx&&!reviews.has(key(c)));
 }
-function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,panelSha256:c.scene.panels.map(p=>p.sha256)}}
+function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,panelSha256:c.scene.panels.map(p=>p.sha256)}}
 function openLine(){
   audio.pause(); blindText=""; played=false; revealed=false; playing=false; prior=0; total=0;
   const c=lines[idx]; audio.src=c.url; audio.playbackRate=1;
@@ -235,7 +237,7 @@ get("reveal").onclick=()=>{
   if(!played||!get("heard").value.trim()){say("通し再生と聞き取った内容の記入が必要です。聞き取れない場合はその旨を記録してください。");return}
   if(revealed)return;
   blindText=get("heard").value.trim();get("heard").readOnly=true;revealed=true;
-  const c=lines[idx]; get("en").textContent=c.en;get("ja").textContent=c.ja;get("narration").textContent=c.scene.text;
+  const c=lines[idx]; get("en").textContent=c.en;get("ja").textContent=c.ja;get("narration").textContent=c.scene.text+(c.scene.afterDialogue?" 【この絵は場面の最後の台詞の後に表示】":"");
   for(const p of c.scene.panels){const img=document.createElement("img");img.src=p.url;img.alt=p.alt;get("panels").append(img)}
   get("context").hidden=false;
 };

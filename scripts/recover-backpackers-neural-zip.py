@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import runpy
 import shutil
 import stat
 import subprocess
@@ -242,21 +243,81 @@ def self_test():
     print('PASS synthetic extraction, selection, traversal, collision, path, hash, duplicate JSON, symlink, ambiguity, cleanup, overwrite guards; no audio heard or approved')
 
 
+def export_each(wb, packet, folders, out):
+    """Write each verified episode separately, committing the directory only as a unit."""
+    stage = runpy.run_path(str(ROOT / 'scripts/prepare-backpackers-reviewed-audio.py'))
+    parent = stage['parent'](out.parent)
+    require(not out.exists() and not out.is_symlink(), 'Output already exists')
+    require(packet['status'] == wb['STATUS'] and packet['episodes'], 'Invalid review packet')
+    exports = []
+    with tempfile.TemporaryDirectory(dir=parent, prefix='.handoff-') as tmp:
+        for ep in packet['episodes']:
+            eid = ep['id']
+            require(EP.fullmatch(eid) and ep['clips'] and
+                    all(c['episode'] == eid for c in ep['clips']), 'Mixed or empty handoff')
+            voices = {c['candidateVoice'] for c in ep['clips']}
+            reuse = {v: ids for v, ids in packet['crossBatchVoiceReuse'].items() if v in voices}
+            one = dict(packet, episodes=[ep], excluded=[], crossBatchVoiceReuse=reuse)
+            raw = wb['render'](wb['portable_copy'](one, folders)).encode('utf-8')
+            f = Path(tmp) / (eid + '.html')
+            stage['write'](f, raw)
+            digest = hashlib.sha256(raw).hexdigest()
+            require(wb['sha'](f) == digest, 'Readback failed')
+            exports.append(dict(id=eid, path=str(out/f.name), lines=len(ep['clips']),
+                                workbenchSha256=digest, scriptSha256=ep['scriptSha256'],
+                                mangaVersion=ep['mangaVersion'], productionApproved=False))
+        stage['no_replace'](Path(tmp), out)
+    return exports
+
+
+def handoff(result, requested):
+    """Retain held batches, but never embed their media or implicit siblings."""
+    wb = runpy.run_path(str(ROOT / 'scripts/make-backpackers-listening-workbench.py'))
+    corpus = (ROOT / 'rewrite/data.mjs').read_text(encoding='utf-8')
+    eps = {e['id']: e for e in json.loads(corpus.split('export default ', 1)[1]
+                                         .strip().removesuffix(';'))['episodes']}
+    release = json.loads((ROOT / 'editorial/rewrite/release-manifest.json')
+                         .read_text(encoding='utf-8'))['episodes']
+    verified = {e['id']: e for e in result['checked']['episodes']}
+    require(result['productionApproved'] is False and sorted(requested) == result['requested'],
+            'Selection changed')
+    selected, held = [], []
+    for eid in requested:
+        ep = eps[eid]
+        require(ep['scriptSha256'] == verified[eid]['scriptSha256'], 'Stale audio: ' + eid)
+        if wb['approved_manga'](ep, release.get(eid, {}).get('manga', {})):
+            selected.append(eid)
+        else:
+            held.append(eid)
+    exports = []
+    if selected:
+        folders = [Path(b['path']) for b in result['batches']]
+        packet = wb['packets'](folders, selected, len(selected))
+        require([ep['id'] for ep in packet['episodes']] == selected, 'Unexpected handoff IDs')
+        exports = export_each(wb, packet, folders, Path(result['destination'])/'handoff')
+    return dict(held=held, exports=exports, productionApproved=False)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('archive',type=Path,nargs='?')
     p.add_argument('dest',type=Path,nargs='?')
     p.add_argument('episodes',nargs='*')
     p.add_argument('--self-test',action='store_true')
+    p.add_argument('--handoff', action='store_true',
+                   help='Export separate private offline pages for requested art-approved episodes')
     a=p.parse_args()
     if a.self_test:
-        if a.archive or a.dest or a.episodes:
+        if a.archive or a.dest or a.episodes or a.handoff:
             p.error('self-test takes no archive/dest/episodes')
         self_test()
         return
     if not (a.archive and a.dest and a.episodes):
         p.error('archive, unused private destination, and episodes required')
-    print(json.dumps(recover(a.archive,a.dest,a.episodes),ensure_ascii=False,indent=2))
+    result = recover(a.archive,a.dest,a.episodes)
+    if a.handoff:
+        result['handoff'] = handoff(result, a.episodes)
+    print(json.dumps(result,ensure_ascii=False,indent=2))
 
 
 if __name__=='__main__':

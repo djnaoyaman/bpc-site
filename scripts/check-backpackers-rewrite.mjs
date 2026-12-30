@@ -19,7 +19,7 @@ import {episodes,dialogue,phrases} from '../data/content.mjs';
  fake.audio.approval.mediaSha256=mediaDigest(fake);
  checkAudioApproval('test-01',fake);
  for(const change of [
-  r=>r.audio.review=true,r=>r.audio.review='Private stage only',r=>r.audio.approval.independentListeners=1,
+  r=>r.manga.afterDialogueScenes=[1],r=>r.audio.review=true,r=>r.audio.review='Private stage only',r=>r.audio.approval.independentListeners=1,
   r=>r.audio.approval.rights=false,r=>r.audio.approval.lines=[],r=>r.manga.assets[0].sha256='4'.repeat(64),
   r=>r.scriptSha256='5'.repeat(64),r=>r.audio.assets[0].sha256='6'.repeat(64),
   r=>{r.audio.assets[0].path+='#bad';r.audio.approval.mediaSha256=mediaDigest(r)}
@@ -198,7 +198,10 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.ok(release.manga.review.includes('再検品')&&qa.checkedAt===release.manga.checkedAt,'Missing matching recheck record '+id);
    assert.ok(Object.values(qa.axes).some(value=>value!=='pass'),'Missing review concern '+id);
   }
+  assert.deepEqual(ep.art.afterDialogueScenes,release.manga.afterDialogueScenes,'Dialogue timing '+id);
   if(id==='sg-01'&&qa.version==='sg-01-manga-v7'){
+   assert.deepEqual(ep.art.afterDialogueScenes,[3],'Serve after the coffee order');
+   assert.deepEqual(ep.art.scenes[2].map(p=>p.panel),[5]);
    assert.ok(ep.scenes[4].text.includes('最後のひとさじ'));
    assert.deepEqual(ep.art.scenes.slice(3).map(s=>s.map(p=>p.panel)),[[6],[7,8]],'Breakfast after conversation');
   }

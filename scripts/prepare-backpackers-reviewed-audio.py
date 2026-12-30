@@ -109,6 +109,7 @@ def who(s):
 def exact(ep, c):
     return {k: c[k] for k in ('episode','lineId','sceneId','sha256','scriptSha256')} | {
         'mangaVersion': ep['mangaVersion'],
+        'afterDialogue': ep['scenes'][c['sceneId']].get('afterDialogue', False),
         'panelSha256': [p['sha256'] for p in ep['scenes'][c['sceneId']]['panels']]}
 
 
@@ -256,7 +257,7 @@ def self_test():
     a={'schema':1,'status':STATUS,'modelPins':d['modelPins'],'productionApproved':False,'records':[r]}
     b=copy.deepcopy(a); b['records'][0]['reviewer']='Fixture B'
     validate(d,[a,b])
-    for key,val in [('reviewer','Ｆixture A'),('sha256','e'*64),('panelSha256',['e'*64]),('scriptSha256','e'*64),('mangaVersion','old'),('attested',False),('recommendation','revise'),('heard','Something else'),('playbackObservedSeconds',.1),('playbackObservedSeconds',1.1),('checks',dict.fromkeys(CHECKS,False))]:
+    for key,val in [('reviewer','Ｆixture A'),('sha256','e'*64),('afterDialogue',True),('panelSha256',['e'*64]),('scriptSha256','e'*64),('mangaVersion','old'),('attested',False),('recommendation','revise'),('heard','Something else'),('playbackObservedSeconds',.1),('playbackObservedSeconds',1.1),('checks',dict.fromkeys(CHECKS,False))]:
         bad=copy.deepcopy(b);bad['records'][0][key]=val
         try: validate(d,[a,bad])
         except ValueError: continue

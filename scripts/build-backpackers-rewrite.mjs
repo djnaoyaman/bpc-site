@@ -302,6 +302,13 @@ const clean=targets.map(e=>{
    }
    if(kind==='manga'){
     art={format:'panels',scenes:panelMapping(a.scenes,a.assets,true)};
+    if(a.afterDialogueScenes!==undefined){
+     const after=a.afterDialogueScenes;
+     if(!Array.isArray(after)||!after.length||new Set(after).size!==after.length||
+        after.some(i=>!Number.isInteger(i)||i<1||!row.scenes[i-1]?.lines.length))
+      throw Error('Invalid post-dialogue panel selection '+e.id);
+     art.afterDialogueScenes=after;
+    }
     const qa=a.artDirection;
     artReview={status:qa.status,revision:qa.revision};
     return qa.status==='pass';

@@ -32,6 +32,7 @@ for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12
   if(countryId==='sg'){
    const firstVersion=number===1?4:number<=3?3:1;
    versions=[firstVersion,firstVersion+1,firstVersion+2];
+   if(id==='sg-02')versions.push(6,8);
   }else if(id==='th-01')versions=[1,2];
   let panelCount=8;
   if((countryId==='vn'&&number!==7)||(countryId==='np'&&![4,5,9,10].includes(number))||(countryId==='in'&&number<=5))panelCount=9;

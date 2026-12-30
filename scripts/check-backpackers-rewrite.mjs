@@ -199,6 +199,17 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.ok(Object.values(qa.axes).some(value=>value!=='pass'),'Missing review concern '+id);
   }
   assert.deepEqual(ep.art.afterDialogueScenes,release.manga.afterDialogueScenes,'Dialogue timing '+id);
+  if(id==='sg-02'&&qa.version==='sg-02-manga-v8'){
+   const v6=release.previousManga.find(x=>x.version==='sg-02-manga-v6');
+   assert.equal(v6.scriptSha256,release.scriptSha256,'Same Singapore text for the hand repair');
+   assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==v6.assets[k].sha256).map(a=>a.panel),[5]);
+   assert.equal(release.manga.assets[4].sha256,'9e543648e94b9f3667b320ef884b7ec1f5d16d71466adaebe51bf00c34a0754a');
+   assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
+  }
+  if(id==='th-08'&&qa.version==='th-08-manga-v1'){
+   assert.deepEqual(ep.art.scenes[4].map(p=>[p.panel,!!p.afterDialogue]),[[7,false],[8,true]]);
+   assert.deepEqual(ep.scenes[4].lines.map(l=>l.speaker),['レン','リナ']);
+  }
   if(id==='th-10'&&qa.version==='th-10-manga-v1'){
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false],[6,true]]);
    assert.equal(ep.scenes[2].lines.at(-1).en,"I'll take care of it. Please give us some room.");

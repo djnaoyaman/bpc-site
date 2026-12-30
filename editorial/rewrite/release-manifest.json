@@ -697,65 +697,65 @@
     "sg-02": {
       "scriptSha256": "bec5f6b6a80b82e04cf8789b4c5759b0d95c80c659f6893c62bf4c23a7e46f81",
       "manga": {
-        "version": "sg-02-manga-v6",
+        "version": "sg-02-manga-v8",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T19:49:05+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "ホームで同じ留め金、膝に載せ、肩に戻して別れる。ノアの髪と赤茶、駅の庇を打つ雨、通りの案内、雨脚の弱まった店内を通読。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,8。全コマの再検品ではなく変更箇所の検査。\n2〜4から5でノアの左腕の時計が消失。第5コマ再作画。\nR53 再作画後の全話照合合格。旧版保存。\nR96 再検品　第5コマのノアは左腕に黒時計をつけ、掌を読者に向けている。親指が画面右にある現行画は右手の形。左手の親指を画面左へ修正し、肩からのつながりと時計を保つ。独立検品を終えるまで保留。",
+        "checkedAt": "2026-12-30T22:52:48+09:00",
+        "source": "BPCの既刊・人物設定と第6版に基づくオリジナル。第5コマは左手を修正した新規作画。残り7コマは同じ原稿の第6版から継承。",
+        "review": "R99 第6版の解剖上の差戻しを解消。第6版から第5コマの左掌を修正。独立した2担当が8コマを照合。見送りの動作は第3場面冒頭。赤茶の袖、時計、ザックを車内から追い、別れた後の雨と朝食の店まで確認。修正コマは独立検品後の原画から可逆変換し画素差0。音声は別判定。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-01.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-01.webp",
             "sha256": "479f05d22196bdeba54e3d989bbd7ad8a56f92e1d04864de6fc193ccdc9ea55b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-02.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-02.webp",
             "sha256": "7aed81ca8799411d81dcdf7d9cabf46cb0d82cfe8f314660539f8f5a9b97126d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-03.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-03.webp",
             "sha256": "c839b26033db0953d47b55edacd98fc95f8df348035542cb2891f8ecaf1fb6f9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-04.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-04.webp",
             "sha256": "b37da300a6c901ad06d97b03f86c3fcda772d42fe3311dcd3ebde841fef26ad5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-05.webp",
-            "sha256": "b2aa81d0899c695640bdc8f1456f4a11766893ba4a1114a31adc247dafd3735a",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-05.webp",
+            "sha256": "9e543648e94b9f3667b320ef884b7ec1f5d16d71466adaebe51bf00c34a0754a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-06.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-06.webp",
             "sha256": "8d87f95071e73a477c5fe8b48ea1bd194188dade5b6be16ae89ac80b73e2b6fb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-07.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-07.webp",
             "sha256": "418be37109c7dbec8165e96dfb18e206fd6a4e3ce6733b0cccf7dafb7b7e0052",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-02-manga-v6/panel-08.webp",
+            "path": "rewrite/versions/sg-02-manga-v8/panel-08.webp",
             "sha256": "acd2ed0b0efd9ae86f1fb5eb79e15842621f106f7c200d3a55aebdc328a05bf7",
             "width": 1536,
             "height": 1024
@@ -807,9 +807,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-02-manga-v6",
-          "status": "recheck",
-          "checkedAt": "2026-12-30T19:49:05+09:00",
+          "version": "sg-02-manga-v8",
+          "status": "pass",
+          "checkedAt": "2026-12-30T22:52:48+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -820,7 +820,7 @@
             7,
             8
           ],
-          "notes": "ホームで同じ留め金、膝に載せ、肩に戻して別れる。ノアの髪と赤茶、駅の庇を打つ雨、通りの案内、雨脚の弱まった店内を通読。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,8。全コマの再検品ではなく変更箇所の検査。\nR53 全8枚原寸再点検・現行SHA照合。2〜4から5でノアの左腕の時計が消失。第5コマ再作画。 既存絵を保全し、合格集計から除外。\nR53 旧版8コマを原寸再審、修正コマを前後と独立原寸再照合して合格。ノアが振る左腕に黒時計を復元。乗車時の人物、顔・赤茶シャツ・ザック・右手側との連続性を再確認。\nR96 再検品 #5 (b2aa81d0899c) 第5コマのノアは左腕に黒時計をつけ、掌を読者に向けている。親指が画面右にある現行画は右手の形。左手の親指を画面左へ修正し、肩からのつながりと時計を保つ。",
+          "notes": "第6版から第5コマの左掌を修正。独立した2担当が8コマを照合。見送りの動作は第3場面冒頭。赤茶の袖、時計、ザックを車内から追い、別れた後の雨と朝食の店まで確認。",
           "references": [
             "sg-02-manga-v4/panel-02",
             "sg-02-manga-v4/panel-03",
@@ -828,12 +828,15 @@
             "sg-02-manga-v4/panel-07",
             "comic-art-direction.md R16/R18",
             "bpc-images固定 dd6f654: sg-02既刊人物",
-            "sg-01-manga-v5 R16代表画; sg-02-manga-v3（前版）"
+            "sg-01-manga-v5 R16代表画; sg-02-manga-v3（前版）",
+            "sg-02-manga-v6/panel-04",
+            "sg-02-manga-v6/panel-06",
+            "comic-art-direction.md R99"
           ],
           "axes": {
             "linework": "pass",
             "palette": "pass",
-            "anatomy": "recheck",
+            "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
             "continuity": "pass"
@@ -857,7 +860,7 @@
             },
             {
               "panel": 5,
-              "notes": "ノアが降車して見送るレン。ザックを維持、扉が閉じる直前。 R53: ノアが振る左腕に黒時計を復元。乗車時の人物、顔・赤茶シャツ・ザック・右手側との連続性を再確認。 R96 再検品 #5 (b2aa81d0899c) 第5コマのノアは左腕に黒時計をつけ、掌を読者に向けている。親指が画面右にある現行画は右手の形。左手の親指を画面左へ修正し、肩からのつながりと時計を保つ。"
+              "notes": "ホームから振り返るノアの左掌。読者から見て左の親指、五指、黒い時計から肘へのつながりを原寸で確認。車内のレンが携帯を出す直前の開扉中。"
             },
             {
               "panel": 6,
@@ -1361,6 +1364,185 @@
             ]
           },
           "scriptSha256": "a820116a794c7383ea4d6f55048fca713f9eca1147c0c1b0cea51a2881b7369a"
+        },
+        {
+          "version": "sg-02-manga-v6",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-30T19:49:05+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "ホームで同じ留め金、膝に載せ、肩に戻して別れる。ノアの髪と赤茶、駅の庇を打つ雨、通りの案内、雨脚の弱まった店内を通読。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,8。全コマの再検品ではなく変更箇所の検査。\n2〜4から5でノアの左腕の時計が消失。第5コマ再作画。\nR53 再作画後の全話照合合格。旧版保存。\nR96 再検品　第5コマのノアは左腕に黒時計をつけ、掌を読者に向けている。親指が画面右にある現行画は右手の形。左手の親指を画面左へ修正し、肩からのつながりと時計を保つ。独立検品を終えるまで保留。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-01.webp",
+              "sha256": "479f05d22196bdeba54e3d989bbd7ad8a56f92e1d04864de6fc193ccdc9ea55b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-02.webp",
+              "sha256": "7aed81ca8799411d81dcdf7d9cabf46cb0d82cfe8f314660539f8f5a9b97126d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-03.webp",
+              "sha256": "c839b26033db0953d47b55edacd98fc95f8df348035542cb2891f8ecaf1fb6f9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-04.webp",
+              "sha256": "b37da300a6c901ad06d97b03f86c3fcda772d42fe3311dcd3ebde841fef26ad5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-05.webp",
+              "sha256": "b2aa81d0899c695640bdc8f1456f4a11766893ba4a1114a31adc247dafd3735a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-06.webp",
+              "sha256": "8d87f95071e73a477c5fe8b48ea1bd194188dade5b6be16ae89ac80b73e2b6fb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-07.webp",
+              "sha256": "418be37109c7dbec8165e96dfb18e206fd6a4e3ce6733b0cccf7dafb7b7e0052",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-02-manga-v6/panel-08.webp",
+              "sha256": "acd2ed0b0efd9ae86f1fb5eb79e15842621f106f7c200d3a55aebdc328a05bf7",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "駅員が路線図を指してレンに乗り換えを案内する。"
+              },
+              {
+                "panel": 2,
+                "alt": "ノアとレンがホームの案内表示を見上げる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "二人が路線図と宿までの道を見直す。"
+              },
+              {
+                "panel": 4,
+                "alt": "ノアとレンが車内で一つずつ膝にザックを抱え、旅程の話をする。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "先に降りたノアが車内のレンに手を振る。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "駅の庇から雨が落ち、レンの横で排水口に水が流れ込む。"
+              },
+              {
+                "panel": 7,
+                "alt": "案内図の横で、通りすがりの人が道を渡れる方角を指す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "カフェでレンが地図に朝食の店を書き込む。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-02-manga-v6",
+            "status": "recheck",
+            "checkedAt": "2026-12-30T19:49:05+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "ホームで同じ留め金、膝に載せ、肩に戻して別れる。ノアの髪と赤茶、駅の庇を打つ雨、通りの案内、雨脚の弱まった店内を通読。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5,6,8。全コマの再検品ではなく変更箇所の検査。\nR53 全8枚原寸再点検・現行SHA照合。2〜4から5でノアの左腕の時計が消失。第5コマ再作画。 既存絵を保全し、合格集計から除外。\nR53 旧版8コマを原寸再審、修正コマを前後と独立原寸再照合して合格。ノアが振る左腕に黒時計を復元。乗車時の人物、顔・赤茶シャツ・ザック・右手側との連続性を再確認。\nR96 再検品 #5 (b2aa81d0899c) 第5コマのノアは左腕に黒時計をつけ、掌を読者に向けている。親指が画面右にある現行画は右手の形。左手の親指を画面左へ修正し、肩からのつながりと時計を保つ。",
+            "references": [
+              "sg-02-manga-v4/panel-02",
+              "sg-02-manga-v4/panel-03",
+              "sg-02-manga-v4/panel-05",
+              "sg-02-manga-v4/panel-07",
+              "comic-art-direction.md R16/R18",
+              "bpc-images固定 dd6f654: sg-02既刊人物",
+              "sg-01-manga-v5 R16代表画; sg-02-manga-v3（前版）"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "recheck",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "女性駅員とレンの案内のやりとり、茶のザック、駅の遠近。"
+              },
+              {
+                "panel": 2,
+                "notes": "巻き毛と赤茶の上着のノア、ホームの案内と同じザック。"
+              },
+              {
+                "panel": 3,
+                "notes": "今後の宿と経路を紙上で確かめる手、二人の顔と色。"
+              },
+              {
+                "panel": 4,
+                "notes": "車窓の反射、ノアの肘とレンの肩線を確認。肩紐を除き膝上の荷物だけにした。"
+              },
+              {
+                "panel": 5,
+                "notes": "ノアが降車して見送るレン。ザックを維持、扉が閉じる直前。 R53: ノアが振る左腕に黒時計を復元。乗車時の人物、顔・赤茶シャツ・ザック・右手側との連続性を再確認。 R96 再検品 #5 (b2aa81d0899c) 第5コマのノアは左腕に黒時計をつけ、掌を読者に向けている。親指が画面右にある現行画は右手の形。左手の親指を画面左へ修正し、肩からのつながりと時計を保つ。"
+              },
+              {
+                "panel": 6,
+                "notes": "ザックを肩へ戻したレンの全身。庇の雨筋と排水口への流れを読む。"
+              },
+              {
+                "panel": 7,
+                "notes": "道を尋ねるレンと標識を指す腕。周囲の雨は6から続く。"
+              },
+              {
+                "panel": 8,
+                "notes": "雨上がりの街路と地図メモ、レンの顔と手、カフェの暖色。"
+              }
+            ]
+          },
+          "scriptSha256": "bec5f6b6a80b82e04cf8789b4c5759b0d95c80c659f6893c62bf4c23a7e46f81"
         }
       ],
       "scriptRevisions": [
@@ -9753,7 +9935,8 @@
             },
             {
               "panel": 8,
-              "alt": "通話を終えたレンが携帯を置き、木片を見つめる。"
+              "alt": "通話を終えたレンが携帯を置き、木片を見つめる。",
+              "afterDialogue": true
             }
           ]
         ],

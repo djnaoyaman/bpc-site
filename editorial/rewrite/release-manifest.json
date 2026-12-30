@@ -1177,7 +1177,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "sg-02-manga-v3",
@@ -2148,7 +2148,10 @@
           ],
           "mediaSha256": "3cdcf7a2060b88c1443a4d4973ec2353eb292837c643cd97635055a357b516d8"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T06:56:44+09:00",
+      "publicCommit": "694c76bd289e6491e4708ee275c2d9305a8f8299",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sg-02"
     },
     "sg-03": {
       "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",

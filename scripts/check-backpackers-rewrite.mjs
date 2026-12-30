@@ -199,6 +199,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.ok(Object.values(qa.axes).some(value=>value!=='pass'),'Missing review concern '+id);
   }
   assert.deepEqual(ep.art.afterDialogueScenes,release.manga.afterDialogueScenes,'Dialogue timing '+id);
+  if(['th-02-manga-v4','th-09-manga-v7'].includes(qa.version)){
+   const original=release.previousManga.find(x=>x.version===id+'-manga-v1');
+   assert.equal(original.scriptSha256,release.scriptSha256);
+   assert.deepEqual(release.manga.scenes,original.scenes);
+   const changed=release.manga.assets.filter((a,k)=>a.sha256!==original.assets[k].sha256);
+   assert.deepEqual(changed.map(a=>a.panel),id==='th-02'?[1,2,3,4,7]:[1,2,4,5,6,7,8]);
+   assert.equal(ep.scenes.at(-1).lines.length,0);
+  }
   if(id==='sg-02'&&qa.version==='sg-02-manga-v9'){
    const prev=release.previousManga.find(x=>x.version==='sg-02-manga-v8');
    assert.equal(prev.scriptSha256,release.scriptSha256);

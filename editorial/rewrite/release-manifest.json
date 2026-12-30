@@ -9205,65 +9205,65 @@
     "th-02": {
       "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126",
       "manga": {
-        "version": "th-02-manga-v1",
+        "version": "th-02-manga-v4",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T01:43:09+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
-        "review": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。 R102 再検品。ノックの青布が2の左手首から3の右手首へ移る。1の鞄を探る人物、6から7の卓面も再照合。",
+        "checkedAt": "2026-12-31T03:47:08+09:00",
+        "source": "BPCオリジナル原画。修正分を可逆変換し、他は初版の画を維持。",
+        "review": "全8枚を独立原寸検品。監督が通読し、原画と候補音声の参照画像を全画素照合。空の棚から控えの寄り、二脚の椅子を挟む逆光へ。黒の肩の張りを座位でも維持。夜道で下欄を指すまで同じ紙を追える。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-02-manga-v1/panel-01.webp",
-            "sha256": "faae1ac26ce4cd72d3e966ad052b33a1e6c97044e116fedf63ac768a8bd955a3",
+            "path": "rewrite/versions/th-02-manga-v4/panel-01.webp",
+            "sha256": "6321021b82e8f27bbe38cea83834d7b0a9b1519de3538ca35ce9fa3d6b5954d5",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-02-manga-v1/panel-02.webp",
-            "sha256": "2994e73a8b61afda30fdcfc32bc6e207b7ef6cdd0b1167cb3d7f779cdeb7c5d5",
+            "path": "rewrite/versions/th-02-manga-v4/panel-02.webp",
+            "sha256": "9570bb9fc7f60c7a47eb7ba10a78b010287fb6eab498c6da5f0abcaf7347cdc6",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-02-manga-v1/panel-03.webp",
-            "sha256": "48c139b3c42370cd8f48a5c87712b7eca60edefdd5b307e6725f5af8f3ac09a7",
+            "path": "rewrite/versions/th-02-manga-v4/panel-03.webp",
+            "sha256": "0d1e2fc900bfe74beb597cab64484987338fe4ae4c6f4f758a20355c32e7abaf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-02-manga-v1/panel-04.webp",
-            "sha256": "7c3383be0688fd5517d9fa243e642b52b311e28e67639bc352285b08aa0f28c5",
+            "path": "rewrite/versions/th-02-manga-v4/panel-04.webp",
+            "sha256": "29fc27c48f02b959dcdb30f31c02c4758e3df9a6c93d0eb9d10c898bb7fb0d4a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-02-manga-v1/panel-05.webp",
+            "path": "rewrite/versions/th-02-manga-v4/panel-05.webp",
             "sha256": "1ac20f18c340c71dcf19f4eb6c2de48910004779160095281930f55309ef732f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-02-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/th-02-manga-v4/panel-06.webp",
             "sha256": "1829bf51b932a92ea4994814f65910f91b0fed1587f57d4050a94244483a563d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-02-manga-v1/panel-07.webp",
-            "sha256": "eb7f40085d9c4157e8888a3e3513ee3a6dce4e8ca0e875bb8d088072ddaf10b4",
+            "path": "rewrite/versions/th-02-manga-v4/panel-07.webp",
+            "sha256": "b5d9b91325b9f74c43a736cfc6026007e99be14225c56739501ecacbef90bf52",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-02-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/th-02-manga-v4/panel-08.webp",
             "sha256": "6e02412d1ba274d48f7052d53f46b593a5feadadb14e707244ff20bb5bd6c559",
             "width": 1536,
             "height": 1024
@@ -9315,9 +9315,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-02-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-31T01:43:09+09:00",
+          "version": "th-02-manga-v4",
+          "status": "pass",
+          "checkedAt": "2026-12-31T03:47:08+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -9328,13 +9328,15 @@
             7,
             8
           ],
-          "notes": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。 R102 再検品。ノックの青布が2の左手首から3の右手首へ移る。1の鞄を探る人物、6から7の卓面も再照合。",
+          "notes": "空の棚から控えの寄り、二脚の椅子を挟む逆光へ。黒の肩の張りを座位でも維持。夜道で下欄を指すまで同じ紙を追える。",
           "references": [
             "comic-art-direction.md",
             "data/noir-art.mjs：既刊レン",
             "lib/villains.mjs：既刊ウェイク",
             "rewrite/versions/th-02-costume-study-v3/model.webp：四方向",
-            "th-01-manga-v1：前話"
+            "th-01-manga-v1：前話",
+            "th-02-manga-v1",
+            "comic-art-direction.md R104"
           ],
           "axes": {
             "linework": "pass",
@@ -9342,24 +9344,24 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "店の空棚、三人の視線と帳簿、先に箱を見つける判断を示す。朝から日中の光。"
+              "notes": "ノックの右手が鞄の中、青布の左手は縁。ラットは開いた帳簿を示す。"
             },
             {
               "panel": 2,
-              "notes": "青い左手首の結び布、受取票と帳簿の別物であることを確認。俯瞰の黒い格子影。"
+              "notes": "帳簿と細い控え。控え上部の裁ち端が手前に反り、二つの欄の下に署名線が一本。"
             },
             {
               "panel": 3,
-              "notes": "既刊の長い顔と髪、研究v3正面の大きな逆三角肩、着用者左の暗朱と右の白い袖口、長衣の裾、全身比を確認。"
+              "notes": "籐椅子二脚にウェイクの長い影。左身頃の暗朱と白い右袖口、鋭い肩から裾までを照合。"
             },
             {
               "panel": 4,
-              "notes": "座位で肩の構築が残り、右白袖口から伸びる手、左暗朱、ノックの青い左手首と紙を照合。"
+              "notes": "白い右袖口から伸びる手の先にノックの持つ控え。上端と二つの印を残し、下部は手に隠れる。"
             },
             {
               "panel": 5,
@@ -9371,16 +9373,195 @@
             },
             {
               "panel": 7,
-              "notes": "ノックがようやく笑う近景。短髪と左手首、レンの髪・服を確認。"
+              "notes": "ノックが口元を緩める。金属卓に映る小皿と青い左手首。"
             },
             {
               "panel": 8,
-              "notes": "屋台を出た二人、同じ受取票、暗い川辺と街灯。ノックの青い左手首を確認。"
+              "notes": "宿へ戻る夜道。青い左手首と控えの下欄を指す手。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "th-02-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T01:43:09+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
+          "review": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。 R102 再検品。ノックの青布が2の左手首から3の右手首へ移る。1の鞄を探る人物、6から7の卓面も再照合。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-02-manga-v1/panel-01.webp",
+              "sha256": "faae1ac26ce4cd72d3e966ad052b33a1e6c97044e116fedf63ac768a8bd955a3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-02-manga-v1/panel-02.webp",
+              "sha256": "2994e73a8b61afda30fdcfc32bc6e207b7ef6cdd0b1167cb3d7f779cdeb7c5d5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-02-manga-v1/panel-03.webp",
+              "sha256": "48c139b3c42370cd8f48a5c87712b7eca60edefdd5b307e6725f5af8f3ac09a7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-02-manga-v1/panel-04.webp",
+              "sha256": "7c3383be0688fd5517d9fa243e642b52b311e28e67639bc352285b08aa0f28c5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-02-manga-v1/panel-05.webp",
+              "sha256": "1ac20f18c340c71dcf19f4eb6c2de48910004779160095281930f55309ef732f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-02-manga-v1/panel-06.webp",
+              "sha256": "1829bf51b932a92ea4994814f65910f91b0fed1587f57d4050a94244483a563d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-02-manga-v1/panel-07.webp",
+              "sha256": "eb7f40085d9c4157e8888a3e3513ee3a6dce4e8ca0e875bb8d088072ddaf10b4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-02-manga-v1/panel-08.webp",
+              "sha256": "6e02412d1ba274d48f7052d53f46b593a5feadadb14e707244ff20bb5bd6c559",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "ラットの店でレンとノックが受取票を探し、ラットが帳簿を示す。"
+              },
+              {
+                "panel": 2,
+                "alt": "ノックの左手首の青布と受取票、ラットの帳簿の寄り。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "暗朱の布を左に流したウェイクが黒い長衣で椅子を引く。"
+              },
+              {
+                "panel": 4,
+                "alt": "ウェイクの白い右袖口から伸びる手と、控えを守るノック。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "ラットが布の包みを結び、ノックとレンが立ち止まる。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "川沿いの屋台でレンとノックが米麺を食べる。"
+              },
+              {
+                "panel": 7,
+                "alt": "ノックが表情を和らげ、レンと話す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "日暮れの川沿いでノックが受取票の行き先の欄を示す。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-02-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-31T01:43:09+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。 R102 再検品。ノックの青布が2の左手首から3の右手首へ移る。1の鞄を探る人物、6から7の卓面も再照合。",
+            "references": [
+              "comic-art-direction.md",
+              "data/noir-art.mjs：既刊レン",
+              "lib/villains.mjs：既刊ウェイク",
+              "rewrite/versions/th-02-costume-study-v3/model.webp：四方向",
+              "th-01-manga-v1：前話"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "店の空棚、三人の視線と帳簿、先に箱を見つける判断を示す。朝から日中の光。"
+              },
+              {
+                "panel": 2,
+                "notes": "青い左手首の結び布、受取票と帳簿の別物であることを確認。俯瞰の黒い格子影。"
+              },
+              {
+                "panel": 3,
+                "notes": "既刊の長い顔と髪、研究v3正面の大きな逆三角肩、着用者左の暗朱と右の白い袖口、長衣の裾、全身比を確認。"
+              },
+              {
+                "panel": 4,
+                "notes": "座位で肩の構築が残り、右白袖口から伸びる手、左暗朱、ノックの青い左手首と紙を照合。"
+              },
+              {
+                "panel": 5,
+                "notes": "ラットの手と布を中心に再生成。人物の役割に関係のないウェイク後ろ姿を削除。"
+              },
+              {
+                "panel": 6,
+                "notes": "別の屋台として再生成。ラットでない料理人、麺と小皿、濃紺と青結び布。"
+              },
+              {
+                "panel": 7,
+                "notes": "ノックがようやく笑う近景。短髪と左手首、レンの髪・服を確認。"
+              },
+              {
+                "panel": 8,
+                "notes": "屋台を出た二人、同じ受取票、暗い川辺と街灯。ノックの青い左手首を確認。"
+              }
+            ]
+          },
+          "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126"
+        }
+      ]
     },
     "th-03": {
       "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",
@@ -10639,66 +10820,66 @@
     "th-09": {
       "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da",
       "manga": {
-        "version": "th-09-manga-v1",
+        "version": "th-09-manga-v7",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T19:42:30+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "5場面の独立8コマ。延泊代、予算、棚の修理、食べ歩き、電話と店へ戻るまでの時間順、レンのザック、マイ・ラット・ノックの衣装と顔を確認。ノックの左青布を全コマで統一。電話前にラットが食卓にいる候補を不採用とし再制作。翌話の荷物引渡しは先取りしない。音声と最終校了は未了。\nR96 再検品　第6コマに残る串、第8コマの手首から離れた青布の2点を差戻し。修正と独立再検品が必要。",
+        "checkedAt": "2026-12-31T03:47:08+09:00",
+        "source": "BPCオリジナル原画。修正分を可逆変換し、他は初版の画を維持。",
+        "review": "全8枚を独立原寸検品。監督が通読し、原画と候補音声の参照画像を全画素照合。宿と夜市と店先を同じ鞄でつなぐ。串の残りと葉皿、電話と青布の重なりを確認。川の反射を残した無言の受け渡しで終わる。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-09-manga-v1/panel-01.webp",
-            "sha256": "57173eb6c3d73734c78ca4c7f1cc13a8f0d630d30449cc540fe63529707822b6",
+            "path": "rewrite/versions/th-09-manga-v7/panel-01.webp",
+            "sha256": "9a0d7e231d581755927782ba88daab030a950ca533cdc5a790ef66a31ecce5b0",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-09-manga-v1/panel-02.webp",
-            "sha256": "41beefccf27942253af02186dd66190a71c520db5ce8aa4de16da6e4cfbdbabf",
+            "path": "rewrite/versions/th-09-manga-v7/panel-02.webp",
+            "sha256": "ddbce418fb39a5b9799b3f43e3dd23795f15112131d28337b1ecee9a0e9b2d61",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-09-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/th-09-manga-v7/panel-03.webp",
             "sha256": "b041005f534d9c0c6a94e2e17b317ff718d8c1081204de78b45930fef39201c3",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-09-manga-v1/panel-04.webp",
-            "sha256": "c317417a40e04e89112ba238cbeb17a0eeaa0d25d8ac2233fcfd04b9edc64d6a",
+            "path": "rewrite/versions/th-09-manga-v7/panel-04.webp",
+            "sha256": "4aef206b5dadc9e9f427c7692e586905a085258e586faadb65679fc3f812173e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-09-manga-v1/panel-05.webp",
-            "sha256": "6efcf8d220a41afe272d2d3fc49279eea05bfed8c3627526920e4bac4572ba21",
+            "path": "rewrite/versions/th-09-manga-v7/panel-05.webp",
+            "sha256": "50bc608686af46c3258af2f3555fab06582796aefa8c8a1853869fb3a60363fb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-09-manga-v1/panel-06.webp",
-            "sha256": "1845f7b62436bddab6784ca1546884a1e435e82220b287cee48f6e782ee428e5",
+            "path": "rewrite/versions/th-09-manga-v7/panel-06.webp",
+            "sha256": "8789a2d1f4635c266790ac153b945991dda6ce81881c7782323806ce2e7ce31b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-09-manga-v1/panel-07.webp",
-            "sha256": "b82454738dd208f317367842fce614999575f66f9246f0b2acac1c5965905f52",
+            "path": "rewrite/versions/th-09-manga-v7/panel-07.webp",
+            "sha256": "d8536a3381ae9cb0766e657bd25e92c878fd890cb28e731c281289d46817e82d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-09-manga-v1/panel-08.webp",
-            "sha256": "bd37d800e07767b50de336772300117a1cb9250e6591856096d031ab035c6b80",
+            "path": "rewrite/versions/th-09-manga-v7/panel-08.webp",
+            "sha256": "c82713d6f6eca24f8fc757b99360c8ccc31205bb97cb834ac1efdce67a6071dc",
             "width": 1536,
             "height": 1024
           }
@@ -10749,9 +10930,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-09-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-30T19:42:30+09:00",
+          "version": "th-09-manga-v7",
+          "status": "pass",
+          "checkedAt": "2026-12-31T03:47:08+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -10762,11 +10943,13 @@
             7,
             8
           ],
-          "notes": "5場面の独立8コマ。延泊代、予算、棚の修理、食べ歩き、電話と店へ戻るまでの時間順、レンのザック、マイ・ラット・ノックの衣装と顔を確認。ノックの左青布を全コマで統一。電話前にラットが食卓にいる候補を不採用とし再制作。翌話の荷物引渡しは先取りしない。音声と最終校了は未了。\nR96 再検品 #6 (1845f7b62436) 最後の串を渡すのに、皿に具の付いた串が複数残る。\nR96 再検品 #8 (bd37d800e077) ノックの左手首の青布が包みの下に移ったように見える。第6〜7コマとの連続性を修正。",
+          "notes": "宿と夜市と店先を同じ鞄でつなぐ。串の残りと葉皿、電話と青布の重なりを確認。川の反射を残した無言の受け渡しで終わる。",
           "references": [
             "タイ第8話 R16固定画",
             "既刊レン・マイ・ラット・ノック",
-            "タイ第9話原稿・次話の正本"
+            "タイ第9話原稿・次話の正本",
+            "th-09-manga-v1",
+            "comic-art-direction.md R104"
           ],
           "axes": {
             "linework": "pass",
@@ -10774,16 +10957,16 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "マイの黒髪のボブと宿帳、レンの財布。"
+              "notes": "宿の台帳にマイの指。椅子の鞄は二本の帯と右下の赤茶の補強布。"
             },
             {
               "panel": 2,
-              "notes": "財布と紙幣、交通費の計算、ザック。"
+              "notes": "財布と鉛筆、窓からの格子影。補強の周囲の明るい縫い目。"
             },
             {
               "panel": 3,
@@ -10791,28 +10974,205 @@
             },
             {
               "panel": 4,
-              "notes": "夕景、屋台の串と果物、青布は左手。"
+              "notes": "屋台の串と果物、左下に二帯の鞄が残る。"
             },
             {
               "panel": 5,
-              "notes": "二人の視線と明日の仕事への会話。"
+              "notes": "ノックが右の人差し指で青い左手首を示す。"
             },
             {
               "panel": 6,
-              "notes": "ノックの左青布、最後の串、二人の笑顔。 R96 再検品 #6 (1845f7b62436) 最後の串を渡すのに、皿に具の付いた串が複数残る。"
+              "notes": "最後の串が二人の間に渡る。鞄の上端と二帯が見え、補強は枠外。"
             },
             {
               "panel": 7,
-              "notes": "携帯電話、左青布、開いた財布と食事。"
+              "notes": "開いた財布、空の葉皿。ノックの左手は電話とともに耳へ。"
             },
             {
               "panel": 8,
-              "notes": "川辺の店、包装したデザート、左青布、ラットの前掛け。 R96 再検品 #8 (bd37d800e077) ノックの左手首の青布が包みの下に移ったように見える。第6〜7コマとの連続性を修正。"
+              "notes": "夜の店先でラットへ袋を渡す。青布はノックの左手首にあり、袋と離れる。背の鞄は二帯と右下の補強。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "th-09-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-30T19:42:30+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "5場面の独立8コマ。延泊代、予算、棚の修理、食べ歩き、電話と店へ戻るまでの時間順、レンのザック、マイ・ラット・ノックの衣装と顔を確認。ノックの左青布を全コマで統一。電話前にラットが食卓にいる候補を不採用とし再制作。翌話の荷物引渡しは先取りしない。音声と最終校了は未了。\nR96 再検品　第6コマに残る串、第8コマの手首から離れた青布の2点を差戻し。修正と独立再検品が必要。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-09-manga-v1/panel-01.webp",
+              "sha256": "57173eb6c3d73734c78ca4c7f1cc13a8f0d630d30449cc540fe63529707822b6",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-09-manga-v1/panel-02.webp",
+              "sha256": "41beefccf27942253af02186dd66190a71c520db5ce8aa4de16da6e4cfbdbabf",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-09-manga-v1/panel-03.webp",
+              "sha256": "b041005f534d9c0c6a94e2e17b317ff718d8c1081204de78b45930fef39201c3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-09-manga-v1/panel-04.webp",
+              "sha256": "c317417a40e04e89112ba238cbeb17a0eeaa0d25d8ac2233fcfd04b9edc64d6a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-09-manga-v1/panel-05.webp",
+              "sha256": "6efcf8d220a41afe272d2d3fc49279eea05bfed8c3627526920e4bac4572ba21",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-09-manga-v1/panel-06.webp",
+              "sha256": "1845f7b62436bddab6784ca1546884a1e435e82220b287cee48f6e782ee428e5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-09-manga-v1/panel-07.webp",
+              "sha256": "b82454738dd208f317367842fce614999575f66f9246f0b2acac1c5965905f52",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-09-manga-v1/panel-08.webp",
+              "sha256": "bd37d800e07767b50de336772300117a1cb9250e6591856096d031ab035c6b80",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "マイとレンが宿の延泊を相談する。"
+              },
+              {
+                "panel": 2,
+                "alt": "財布を開き北行きの交通費を計算するレン。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "ラットの店で棚を修理するレンとラット。"
+              },
+              {
+                "panel": 4,
+                "alt": "夕方、川辺でレンとノックが屋台料理を食べる。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "レンがノックの翌朝の仕事を尋ねる。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "笑いながら最後の串をノックに手渡すレン。"
+              },
+              {
+                "panel": 7,
+                "alt": "ラットからの電話が鳴りノックが受ける。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "包んだデザートを持ってラットの店へ戻る二人。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-09-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-30T19:42:30+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "5場面の独立8コマ。延泊代、予算、棚の修理、食べ歩き、電話と店へ戻るまでの時間順、レンのザック、マイ・ラット・ノックの衣装と顔を確認。ノックの左青布を全コマで統一。電話前にラットが食卓にいる候補を不採用とし再制作。翌話の荷物引渡しは先取りしない。音声と最終校了は未了。\nR96 再検品 #6 (1845f7b62436) 最後の串を渡すのに、皿に具の付いた串が複数残る。\nR96 再検品 #8 (bd37d800e077) ノックの左手首の青布が包みの下に移ったように見える。第6〜7コマとの連続性を修正。",
+            "references": [
+              "タイ第8話 R16固定画",
+              "既刊レン・マイ・ラット・ノック",
+              "タイ第9話原稿・次話の正本"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "マイの黒髪のボブと宿帳、レンの財布。"
+              },
+              {
+                "panel": 2,
+                "notes": "財布と紙幣、交通費の計算、ザック。"
+              },
+              {
+                "panel": 3,
+                "notes": "棚の固定金具を直す手、ラットの前掛けと袖。"
+              },
+              {
+                "panel": 4,
+                "notes": "夕景、屋台の串と果物、青布は左手。"
+              },
+              {
+                "panel": 5,
+                "notes": "二人の視線と明日の仕事への会話。"
+              },
+              {
+                "panel": 6,
+                "notes": "ノックの左青布、最後の串、二人の笑顔。 R96 再検品 #6 (1845f7b62436) 最後の串を渡すのに、皿に具の付いた串が複数残る。"
+              },
+              {
+                "panel": 7,
+                "notes": "携帯電話、左青布、開いた財布と食事。"
+              },
+              {
+                "panel": 8,
+                "notes": "川辺の店、包装したデザート、左青布、ラットの前掛け。 R96 再検品 #8 (bd37d800e077) ノックの左手首の青布が包みの下に移ったように見える。第6〜7コマとの連続性を修正。"
+              }
+            ]
+          },
+          "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da"
+        }
+      ]
     },
     "th-10": {
       "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",

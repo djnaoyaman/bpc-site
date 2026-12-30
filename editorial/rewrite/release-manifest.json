@@ -10223,65 +10223,65 @@
     "th-04": {
       "scriptSha256": "195214d995883157be62a99fdfb05001a3f6ca85ae0b47e56cbba3a0f05c1375",
       "manga": {
-        "version": "th-04-manga-v1",
+        "version": "th-04-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T07:17:51+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "既刊タイth-04-02のマイの黒いボブ・濃藍シャツを確認して再作画。初候補の男性化、ノックの登場順、腕の青い布、レンの調理中のザックを修正した。第2・3話と同じ黒インク・青灰の陰影・暖色の限定、現実的な人体と顔を確認。共同設備、夕食、仕事・旅の選択、昼夜の連続性を場面ごとに照合した。背景は架空の宿であり実在店舗の正確な再現ではない。新音声・全巻の最終校了は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7。全コマの再検品ではなく変更箇所の検査。 R107 再検品。第1コマは炊飯器からしゃもじで炊き上がった米を取るように見える。私物の札が付いた米袋と計量カップを手前に置き、蓋は閉める。第2コマで棚を示し、第3コマで米を研ぐ順に。",
+        "checkedAt": "2026-12-31T08:48:56+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R109 独立原寸検品と監督の通読。札の付いた米袋にカップが入り、炊飯器は閉じたまま。鍋の湯気から食卓の三人に移り、予算の手帳を灯りの下に残す。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-04-manga-v1/panel-01.webp",
-            "sha256": "f41afc2a81f7545e7ca27cf5153de2c77b0d14e76b4c1cf07462f62e017fdffa",
+            "path": "rewrite/versions/th-04-manga-v2/panel-01.webp",
+            "sha256": "e787119e5894a325d27893b89504321d58c977d8ccbaca80e3c66a93d8eb25c4",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-04-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-02.webp",
             "sha256": "8571b0df44616b2f501b9ede4f114f1bdc8b84ca31e850d0aed066f28e14259a",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-04-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-03.webp",
             "sha256": "35ede9b8909473027e6b1052a92ac22b8ae21d088b60c3d987d5d99314105549",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-04-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-04.webp",
             "sha256": "68932228b1a62d75e5ca104bb0e8ac501738fc062110a2272fe719cf3ec261a1",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-04-manga-v1/panel-05.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-05.webp",
             "sha256": "8a4d3ab76447a30786ec498b3b1c0ca98490f293493044291e4fb0e1883b6902",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-04-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-06.webp",
             "sha256": "f11ae2b9e14879102d5774e1fe4d29cdf0901d01c3ab8e80220693b62c966881",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-04-manga-v1/panel-07.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-07.webp",
             "sha256": "61027a1450bc89babb90d1253c57b6bfafa416a69a74220fa004d073a7464814",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-04-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/th-04-manga-v2/panel-08.webp",
             "sha256": "8e513462e8339b2dd5994c4ab99f75a8b7a89379375d9b252d818eec2a26208b",
             "width": 1536,
             "height": 1024
@@ -10333,9 +10333,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-04-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-31T07:17:51+09:00",
+          "version": "th-04-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-31T08:48:56+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -10346,11 +10346,13 @@
             7,
             8
           ],
-          "notes": "既刊タイth-04-02のマイの黒いボブ・濃藍シャツを確認して再作画。初候補の男性化、ノックの登場順、腕の青い布、レンの調理中のザックを修正した。第2・3話と同じ黒インク・青灰の陰影・暖色の限定、現実的な人体と顔を確認。共同設備、夕食、仕事・旅の選択、昼夜の連続性を場面ごとに照合した。背景は架空の宿であり実在店舗の正確な再現ではない。新音声・全巻の最終校了は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7。全コマの再検品ではなく変更箇所の検査。 R107 第1コマは炊飯器からしゃもじで炊き上がった米を取るように見える。私物の札が付いた米袋と計量カップを手前に置き、蓋は閉める。第2コマで棚を示し、第3コマで米を研ぐ順に。",
+          "notes": "札の付いた米袋にカップが入り、炊飯器は閉じたまま。鍋の湯気から食卓の三人に移り、予算の手帳を灯りの下に残す。",
           "references": [
-            "comic-art-direction.md R16/R17",
-            "bpc-images固定 dd6f654: th-04-02.webp; th-08-03.webp",
-            "th-02-manga-v1 / th-03-manga-v1（レン・ノック）"
+            "th-04-manga-v1",
+            "th-03",
+            "th-05",
+            "comic-art-direction.md R109",
+            "vermeer-08-p03"
           ],
           "axes": {
             "linework": "pass",
@@ -10358,40 +10360,40 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "共同台所の炊飯器と米袋、マイの制止の手、ノックが到着する前の二人のみ。背景混入を除去。"
+              "notes": "制止するマイの掌と米袋の赤い糸を離し、カップを袋の内に置く。"
             },
             {
               "panel": 2,
-              "notes": "マイの指差しと計量カップ、レンとマイの顔を既刊に照合。ノック混入を除去。"
+              "notes": "カップを持つマイの反対の手が上の棚を示す。"
             },
             {
               "panel": 3,
-              "notes": "バナナの袋、ノックの左手首の青布、レンが米をとぐ手とザックなし。"
+              "notes": "窓の光でバナナの袋と研ぎ水の粒が浮く。"
             },
             {
               "panel": 4,
-              "notes": "ノックの青布を左手首へ統一、疲れた表情と台所の奥行き。"
+              "notes": "流しのレンと奥のマイの視線が青布のノックに集まる。"
             },
             {
               "panel": 5,
-              "notes": "レンが一人で電話する場面。顔、濃藍の衣服、暖色の窓の光と影。"
+              "notes": "受話器を耳に当てる横顔の奥で初めて蒸気が上がる。"
             },
             {
               "panel": 6,
-              "notes": "鍋と布巾・皿を差し出す手・マイの顔。奥のレンとノックの話の連続性。"
+              "notes": "白い布で鍋を拭く手と別の人が差し出す皿が分かれる。"
             },
             {
               "panel": 7,
-              "notes": "夕食の卓。黒いボブのマイ・ノックの左青布・レンの異なる輪郭と視線。"
+              "notes": "三つの鉢に対して中央のマイが掌を開く。"
             },
             {
               "panel": 8,
-              "notes": "夜。予算ノートと硬貨、ノックの電話、椅子の傍のザックと青灰の外、人物の連続性。"
+              "notes": "受話器と予算の手帳を別の光の下に置き無言で結ぶ。"
             }
           ]
         }
@@ -10407,6 +10409,183 @@
             7
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7。全コマの再検品ではなく変更箇所の検査。"
+        }
+      ],
+      "previousManga": [
+        {
+          "version": "th-04-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T07:17:51+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "既刊タイth-04-02のマイの黒いボブ・濃藍シャツを確認して再作画。初候補の男性化、ノックの登場順、腕の青い布、レンの調理中のザックを修正した。第2・3話と同じ黒インク・青灰の陰影・暖色の限定、現実的な人体と顔を確認。共同設備、夕食、仕事・旅の選択、昼夜の連続性を場面ごとに照合した。背景は架空の宿であり実在店舗の正確な再現ではない。新音声・全巻の最終校了は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7。全コマの再検品ではなく変更箇所の検査。 R107 再検品。第1コマは炊飯器からしゃもじで炊き上がった米を取るように見える。私物の札が付いた米袋と計量カップを手前に置き、蓋は閉める。第2コマで棚を示し、第3コマで米を研ぐ順に。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-04-manga-v1/panel-01.webp",
+              "sha256": "f41afc2a81f7545e7ca27cf5153de2c77b0d14e76b4c1cf07462f62e017fdffa",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-04-manga-v1/panel-02.webp",
+              "sha256": "8571b0df44616b2f501b9ede4f114f1bdc8b84ca31e850d0aed066f28e14259a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-04-manga-v1/panel-03.webp",
+              "sha256": "35ede9b8909473027e6b1052a92ac22b8ae21d088b60c3d987d5d99314105549",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-04-manga-v1/panel-04.webp",
+              "sha256": "68932228b1a62d75e5ca104bb0e8ac501738fc062110a2272fe719cf3ec261a1",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-04-manga-v1/panel-05.webp",
+              "sha256": "8a4d3ab76447a30786ec498b3b1c0ca98490f293493044291e4fb0e1883b6902",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-04-manga-v1/panel-06.webp",
+              "sha256": "f11ae2b9e14879102d5774e1fe4d29cdf0901d01c3ab8e80220693b62c966881",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-04-manga-v1/panel-07.webp",
+              "sha256": "61027a1450bc89babb90d1253c57b6bfafa416a69a74220fa004d073a7464814",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-04-manga-v1/panel-08.webp",
+              "sha256": "8e513462e8339b2dd5994c4ab99f75a8b7a89379375d9b252d818eec2a26208b",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "タイの宿の台所でレンが米を量るのをマイが止める。"
+              },
+              {
+                "panel": 2,
+                "alt": "マイが共用の食材の棚を指してレンに説明する。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "ノックがバナナの袋を持ってきて、米を洗うレンに声をかける。"
+              },
+              {
+                "panel": 4,
+                "alt": "仕事の疲れを話すノック。レンは流しの前から話を聞く。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "窓辺でレンが工房のハルに電話をかける。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "マイが鍋を拭き、別の旅人が皿を貸す。"
+              },
+              {
+                "panel": 7,
+                "alt": "マイがノックとレンにパットを紹介する話をする。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "夜の共同室でレンが予算を考え、ノックは仕事仲間に電話する。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-04-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-31T07:17:51+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "既刊タイth-04-02のマイの黒いボブ・濃藍シャツを確認して再作画。初候補の男性化、ノックの登場順、腕の青い布、レンの調理中のザックを修正した。第2・3話と同じ黒インク・青灰の陰影・暖色の限定、現実的な人体と顔を確認。共同設備、夕食、仕事・旅の選択、昼夜の連続性を場面ごとに照合した。背景は架空の宿であり実在店舗の正確な再現ではない。新音声・全巻の最終校了は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7。全コマの再検品ではなく変更箇所の検査。 R107 第1コマは炊飯器からしゃもじで炊き上がった米を取るように見える。私物の札が付いた米袋と計量カップを手前に置き、蓋は閉める。第2コマで棚を示し、第3コマで米を研ぐ順に。",
+            "references": [
+              "comic-art-direction.md R16/R17",
+              "bpc-images固定 dd6f654: th-04-02.webp; th-08-03.webp",
+              "th-02-manga-v1 / th-03-manga-v1（レン・ノック）"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "共同台所の炊飯器と米袋、マイの制止の手、ノックが到着する前の二人のみ。背景混入を除去。"
+              },
+              {
+                "panel": 2,
+                "notes": "マイの指差しと計量カップ、レンとマイの顔を既刊に照合。ノック混入を除去。"
+              },
+              {
+                "panel": 3,
+                "notes": "バナナの袋、ノックの左手首の青布、レンが米をとぐ手とザックなし。"
+              },
+              {
+                "panel": 4,
+                "notes": "ノックの青布を左手首へ統一、疲れた表情と台所の奥行き。"
+              },
+              {
+                "panel": 5,
+                "notes": "レンが一人で電話する場面。顔、濃藍の衣服、暖色の窓の光と影。"
+              },
+              {
+                "panel": 6,
+                "notes": "鍋と布巾・皿を差し出す手・マイの顔。奥のレンとノックの話の連続性。"
+              },
+              {
+                "panel": 7,
+                "notes": "夕食の卓。黒いボブのマイ・ノックの左青布・レンの異なる輪郭と視線。"
+              },
+              {
+                "panel": 8,
+                "notes": "夜。予算ノートと硬貨、ノックの電話、椅子の傍のザックと青灰の外、人物の連続性。"
+              }
+            ]
+          },
+          "scriptSha256": "195214d995883157be62a99fdfb05001a3f6ca85ae0b47e56cbba3a0f05c1375"
         }
       ]
     },
@@ -11107,66 +11286,66 @@
     "th-07": {
       "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2",
       "manga": {
-        "version": "th-07-manga-v1",
+        "version": "th-07-manga-v3",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T07:17:51+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "R18候補6枚と第3・4コマの新規制作を通読し、暗朱の折布を着用者左のみ、右白カフ、ノックの左青布、灰色のシャツ、濡れた桟橋の反射へ統一。第3コマは最初の候補のノックの腕が不明瞭なため、ウェイクの全身と客のシルエットを中心とする低い視点に再制作。第4コマは折布が肩を越えない新画へ。立ち位置、紹介状を受領しないこと、古い手袋、マイの濃藍服とボブ、洗濯物の動きを確認。全巻校了・新録音は未了。 R107 再検品。第1コマのザックを第18・20話と同じ二帯の主蓋と右下の赤茶の補強布に。第7コマの側袋は第2コマと同じ中央の留めに。改版候補は第8コマの手袋の金具を再確認。",
+        "checkedAt": "2026-12-31T08:48:56+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R109 独立原寸検品と監督の通読。左右の手袋の金具と当て布を川辺から洗濯台まで追う。ノックの青布、ウェイクの右の白袖と左の折布が逆転しない。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-07-manga-v1/panel-01.webp",
-            "sha256": "25d9358bd40cc33426b58576463a480dba30a02d7781cc2101ae14a618621748",
+            "path": "rewrite/versions/th-07-manga-v3/panel-01.webp",
+            "sha256": "5f550514b5e8b920c1c4d3b0a8ad6fd157b5505cc6666221917aa9b1d4e8a6bc",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-07-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/th-07-manga-v3/panel-02.webp",
             "sha256": "2737af4a2b6626c1937cbb74e068247fa6bd6cdbc35d2ef281ef649ff20e8cdf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-07-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/th-07-manga-v3/panel-03.webp",
             "sha256": "7fd30ceaddaf8c2cb928470d957025943b42456ec6c4d1097ff53f8da9826218",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-07-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/th-07-manga-v3/panel-04.webp",
             "sha256": "5414b6d1785f207d133d28c1e66d5a29588cb1253b32abf6bfb2114eff4d645d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-07-manga-v1/panel-05.webp",
+            "path": "rewrite/versions/th-07-manga-v3/panel-05.webp",
             "sha256": "ad9b1c5a810c84d1d49460dd79945536659c3d215bd0b106514baf669298b10b",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-07-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/th-07-manga-v3/panel-06.webp",
             "sha256": "705b5cf1f0679ac5d3eb92c82d237d4b50644d658ac15e781c2996f09f70fddb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-07-manga-v1/panel-07.webp",
-            "sha256": "6e6d2d50c8add62fd824ebd0e07f23b1c9bd7875992168e7f1f29d5745197585",
+            "path": "rewrite/versions/th-07-manga-v3/panel-07.webp",
+            "sha256": "b2a5d97a41b8b05bdbdcfdfb5a70dda42509278c11504802315a416e4306fd71",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-07-manga-v1/panel-08.webp",
-            "sha256": "be6013d68cc16576091109168a14f5f73d6af305d43c419e4856f9e24a0563de",
+            "path": "rewrite/versions/th-07-manga-v3/panel-08.webp",
+            "sha256": "6801285ad996abb097e9d021e898ea14af780b72719cf27e380c1a9b31bde16b",
             "width": 1536,
             "height": 1024
           }
@@ -11217,9 +11396,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-07-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-31T07:17:51+09:00",
+          "version": "th-07-manga-v3",
+          "status": "pass",
+          "checkedAt": "2026-12-31T08:48:56+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -11230,11 +11409,13 @@
             7,
             8
           ],
-          "notes": "R18候補6枚と第3・4コマの新規制作を通読し、暗朱の折布を着用者左のみ、右白カフ、ノックの左青布、灰色のシャツ、濡れた桟橋の反射へ統一。第3コマは最初の候補のノックの腕が不明瞭なため、ウェイクの全身と客のシルエットを中心とする低い視点に再制作。第4コマは折布が肩を越えない新画へ。立ち位置、紹介状を受領しないこと、古い手袋、マイの濃藍服とボブ、洗濯物の動きを確認。全巻校了・新録音は未了。 R107 第1コマのザックを第18・20話と同じ二帯の主蓋と右下の赤茶の補強布に。第7コマの側袋は第2コマと同じ中央の留めに。改版候補は第8コマの手袋の金具を再確認。",
+          "notes": "左右の手袋の金具と当て布を川辺から洗濯台まで追う。ノックの青布、ウェイクの右の白袖と左の折布が逆転しない。",
           "references": [
-            "comic-art-direction.md R16/R19",
-            "th-02-manga-v1 / th-03-manga-v1 / th-06-manga-v1",
-            "th-02-costume-study-v3研究形状を照合、衣装の全巻確定とはしない"
+            "th-07-manga-v1",
+            "th-06",
+            "th-08",
+            "comic-art-direction.md R109",
+            "vermeer-08-p03"
           ],
           "axes": {
             "linework": "pass",
@@ -11242,45 +11423,222 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "ノックの左青布、古い茶のザックと手袋一組。"
+              "notes": "底を浮かせた鞄の下、濡れた台に左右の手袋が現れる。"
             },
             {
               "panel": 2,
-              "notes": "レンが手袋を見せ、ノックが聞く。"
+              "notes": "レンの指先が手袋の甲をたどる。ノックの左手首は青。"
             },
             {
               "panel": 3,
-              "notes": "ウェイクの全身プロポーション、左暗朱、黒い右肩、右白カフ、紹介状。"
+              "notes": "桟橋の低い視点に長衣の暗朱と紹介状を持つ白いカフが立つ。"
             },
             {
               "panel": 4,
-              "notes": "紹介状にノックが指を触れる。左右の青布・白カフ・暗朱。"
+              "notes": "紙の対角をつまむ二人の間に川面の灯が残る。"
             },
             {
               "panel": 5,
-              "notes": "レンが一歩引く、立位の三人、ウェイクの折布と右白。"
+              "notes": "伸ばした紙とレンの開いた両手の間を空ける。"
             },
             {
               "panel": 6,
-              "notes": "相手の問いにウェイクが紙を自分の手に戻す。"
+              "notes": "見上げるノックの掌に対して紹介状はウェイクの手元に戻る。"
             },
             {
               "panel": 7,
-              "notes": "帰路の桟橋、手袋を握るレンとノック。"
+              "notes": "雨上がりの床の反射を背に黒革を握る指が読める。"
             },
             {
               "panel": 8,
-              "notes": "宿のマイとレン、シーツをたたむ手、手袋は卓上。"
+              "notes": "畳むシーツの手前で二つの留めが光り、甲の補修が並ぶ。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "th-07-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T07:17:51+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "R18候補6枚と第3・4コマの新規制作を通読し、暗朱の折布を着用者左のみ、右白カフ、ノックの左青布、灰色のシャツ、濡れた桟橋の反射へ統一。第3コマは最初の候補のノックの腕が不明瞭なため、ウェイクの全身と客のシルエットを中心とする低い視点に再制作。第4コマは折布が肩を越えない新画へ。立ち位置、紹介状を受領しないこと、古い手袋、マイの濃藍服とボブ、洗濯物の動きを確認。全巻校了・新録音は未了。 R107 再検品。第1コマのザックを第18・20話と同じ二帯の主蓋と右下の赤茶の補強布に。第7コマの側袋は第2コマと同じ中央の留めに。改版候補は第8コマの手袋の金具を再確認。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-07-manga-v1/panel-01.webp",
+              "sha256": "25d9358bd40cc33426b58576463a480dba30a02d7781cc2101ae14a618621748",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-07-manga-v1/panel-02.webp",
+              "sha256": "2737af4a2b6626c1937cbb74e068247fa6bd6cdbc35d2ef281ef649ff20e8cdf",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-07-manga-v1/panel-03.webp",
+              "sha256": "7fd30ceaddaf8c2cb928470d957025943b42456ec6c4d1097ff53f8da9826218",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-07-manga-v1/panel-04.webp",
+              "sha256": "5414b6d1785f207d133d28c1e66d5a29588cb1253b32abf6bfb2114eff4d645d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-07-manga-v1/panel-05.webp",
+              "sha256": "ad9b1c5a810c84d1d49460dd79945536659c3d215bd0b106514baf669298b10b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-07-manga-v1/panel-06.webp",
+              "sha256": "705b5cf1f0679ac5d3eb92c82d237d4b50644d658ac15e781c2996f09f70fddb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-07-manga-v1/panel-07.webp",
+              "sha256": "6e6d2d50c8add62fd824ebd0e07f23b1c9bd7875992168e7f1f29d5745197585",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-07-manga-v1/panel-08.webp",
+              "sha256": "be6013d68cc16576091109168a14f5f73d6af305d43c419e4856f9e24a0563de",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "雨上がり、ノックが古いザックを乾かして夜渡りの手袋を見つける。"
+              },
+              {
+                "panel": 2,
+                "alt": "手袋を手にレンがノックへ夜渡りのことを話す。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "ウェイクの左暗朱の折布と右白カフが濡れた床に映る。"
+              },
+              {
+                "panel": 4,
+                "alt": "ウェイクが紹介状を持ち、ノックはその角に触れる。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "レンは紹介状を受け取らず、ノックが問いを投げかける。"
+              },
+              {
+                "panel": 6,
+                "alt": "ノックが仕事を断った場合をウェイクに尋ねる。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "ウェイクが去った川辺でレンが手袋を握り、ノックが話す。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "宿でマイとレンがシーツをたたむ。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-07-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-31T07:17:51+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "R18候補6枚と第3・4コマの新規制作を通読し、暗朱の折布を着用者左のみ、右白カフ、ノックの左青布、灰色のシャツ、濡れた桟橋の反射へ統一。第3コマは最初の候補のノックの腕が不明瞭なため、ウェイクの全身と客のシルエットを中心とする低い視点に再制作。第4コマは折布が肩を越えない新画へ。立ち位置、紹介状を受領しないこと、古い手袋、マイの濃藍服とボブ、洗濯物の動きを確認。全巻校了・新録音は未了。 R107 第1コマのザックを第18・20話と同じ二帯の主蓋と右下の赤茶の補強布に。第7コマの側袋は第2コマと同じ中央の留めに。改版候補は第8コマの手袋の金具を再確認。",
+            "references": [
+              "comic-art-direction.md R16/R19",
+              "th-02-manga-v1 / th-03-manga-v1 / th-06-manga-v1",
+              "th-02-costume-study-v3研究形状を照合、衣装の全巻確定とはしない"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "ノックの左青布、古い茶のザックと手袋一組。"
+              },
+              {
+                "panel": 2,
+                "notes": "レンが手袋を見せ、ノックが聞く。"
+              },
+              {
+                "panel": 3,
+                "notes": "ウェイクの全身プロポーション、左暗朱、黒い右肩、右白カフ、紹介状。"
+              },
+              {
+                "panel": 4,
+                "notes": "紹介状にノックが指を触れる。左右の青布・白カフ・暗朱。"
+              },
+              {
+                "panel": 5,
+                "notes": "レンが一歩引く、立位の三人、ウェイクの折布と右白。"
+              },
+              {
+                "panel": 6,
+                "notes": "相手の問いにウェイクが紙を自分の手に戻す。"
+              },
+              {
+                "panel": 7,
+                "notes": "帰路の桟橋、手袋を握るレンとノック。"
+              },
+              {
+                "panel": 8,
+                "notes": "宿のマイとレン、シーツをたたむ手、手袋は卓上。"
+              }
+            ]
+          },
+          "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2"
+        }
+      ]
     },
     "th-08": {
       "scriptSha256": "674f8e0f6f50b16372bd1eb0963836c10ff73fc9a812c8431be1b90bd7a9d17d",
@@ -12283,65 +12641,65 @@
     "th-10": {
       "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",
       "manga": {
-        "version": "th-10-manga-v1",
+        "version": "th-10-manga-v5",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T21:48:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "独立8コマ・5場面。ラットの店、対岸へ渡る船、倉庫でウェイクの介入、荷の事故、責任者の中断、別々の宛先の確認、店の帰着。ウェイクの左暗朱・右白カフとノックの左青布を既刊TH07と実コマで比較し、TH10-01、02、08から時系列に不要なウェイクを取り除いた。青箱・別の荷、控えの位置、レンのザック、人物数・視線と倉庫の奥行きを通読。新録音・総合校了未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 3,4,7。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第1コマ 夜船を待つ前話に続けて店の窓外を夜へ。第2コマ 同夜の渡船。青空を対岸の灯と水面の反射に変更。第3コマ 木箱の筋交いと青箱の取手を次話冒頭まで固定。第4コマ 控えの陰の箱の向きと板目を照合。第5コマ 制止する右腕の手背と母指を確認し、ウェイクの背は黒地に細い朱線へ。第6コマ 包帯の処置を台詞08の後に移動。背面の朱と右白カフ、荷箱を修正。第7コマ 両荷札の先にある木箱の縄と開口部をそろえる。",
+        "checkedAt": "2026-12-31T08:48:56+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R109 独立原寸検品と監督の通読。鞄の主帯と側袋を区別し、船上で控えを二枚見せる。倉庫の奥の荷崩れから救助のために空けた場所、荷札を照合する指先へ戻る。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-10-manga-v1/panel-01.webp",
-            "sha256": "d6b73b729eee8b51f0c786f6954e321cbef546267c1208d67fe98a228a3dd7a4",
+            "path": "rewrite/versions/th-10-manga-v5/panel-01.webp",
+            "sha256": "29a408cf0352ba440a1391d43263fd3d508b79e4ca44aa5fe9e3956c0e132004",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-10-manga-v1/panel-02.webp",
-            "sha256": "9d67403cb8417bc1e45aeb0ad187a7c81b22bf12f64d26bf0115fbc32724c715",
+            "path": "rewrite/versions/th-10-manga-v5/panel-02.webp",
+            "sha256": "5fbc0ff0617e720878838481e129a5a444de02b9a4f4dbf77371e0405a277598",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-10-manga-v1/panel-03.webp",
-            "sha256": "991a3f6d2c890c872828647d5fcfccb25ed4d5610412e01c80ebae55cf86c78b",
+            "path": "rewrite/versions/th-10-manga-v5/panel-03.webp",
+            "sha256": "7b463464c75093db8efb86d13c4172f0ac37fa20daa5c72452038febc9dd97a1",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-10-manga-v1/panel-04.webp",
-            "sha256": "5ef449d38c305ab7a651b5ab653b54abccb6a677cb1cbb99a60c0b6a297c4cbb",
+            "path": "rewrite/versions/th-10-manga-v5/panel-04.webp",
+            "sha256": "a37c72ab1bc77a0be31989cb52d17a2aa489586fd9409b94d005a5fb8a120b6e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-10-manga-v1/panel-05.webp",
-            "sha256": "4a8eb63e9a24fad92a070b6ee5dd167ec30cc66e2ef72875d60d0c04b6b85dda",
+            "path": "rewrite/versions/th-10-manga-v5/panel-05.webp",
+            "sha256": "1774def7f2a924448fa7ea63a694272f1e4f89093fb2beda24631405eeec4f3e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-10-manga-v1/panel-06.webp",
-            "sha256": "a2d7d6fb72ddf9d9d2ffd616220053af6a0883296a330fa5687a6432d5e4016e",
+            "path": "rewrite/versions/th-10-manga-v5/panel-06.webp",
+            "sha256": "7879e156b42f8719864a2b3e23958225bd14faeaee5d0d78ab36bde36307d7e9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-10-manga-v1/panel-07.webp",
-            "sha256": "4b4d37226aa119188bfbb4af3daada23107604b5c954344c0c76af2bbf02ae1d",
+            "path": "rewrite/versions/th-10-manga-v5/panel-07.webp",
+            "sha256": "ac62d3e6fdc047152fc29f473d33c90b9e1facffc524c9d8e29031ced78c3dbf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-10-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/th-10-manga-v5/panel-08.webp",
             "sha256": "8d0dd5cae056b817f634837570e70c1f64c6f509e3a344ec0a9a2565cd8bf70f",
             "width": 1536,
             "height": 1024
@@ -12394,9 +12752,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-10-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-30T21:48:00+09:00",
+          "version": "th-10-manga-v5",
+          "status": "pass",
+          "checkedAt": "2026-12-31T08:48:56+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -12407,11 +12765,13 @@
             7,
             8
           ],
-          "notes": "独立8コマ・5場面。ラットの店、対岸へ渡る船、倉庫でウェイクの介入、荷の事故、責任者の中断、別々の宛先の確認、店の帰着。ウェイクの左暗朱・右白カフとノックの左青布を既刊TH07と実コマで比較し、TH10-01、02、08から時系列に不要なウェイクを取り除いた。青箱・別の荷、控えの位置、レンのザック、人物数・視線と倉庫の奥行きを通読。新録音・総合校了未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 3,4,7。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第1コマ 夜船を待つ前話に続けて店の窓外を夜へ。第2コマ 同夜の渡船。青空を対岸の灯と水面の反射に変更。第3コマ 木箱の筋交いと青箱の取手を次話冒頭まで固定。第4コマ 控えの陰の箱の向きと板目を照合。第5コマ 制止する右腕の手背と母指を確認し、ウェイクの背は黒地に細い朱線へ。第6コマ 包帯の処置を台詞08の後に移動。背面の朱と右白カフ、荷箱を修正。第7コマ 両荷札の先にある木箱の縄と開口部をそろえる。",
+          "notes": "鞄の主帯と側袋を区別し、船上で控えを二枚見せる。倉庫の奥の荷崩れから救助のために空けた場所、荷札を照合する指先へ戻る。",
           "references": [
-            "タイ第7話ウェイクの固定画とR16",
-            "タイ第9話のラット・レン・ノック",
-            "タイ第10話の正本と個別候補"
+            "th-10-manga-v1",
+            "th-09",
+            "th-11",
+            "comic-art-direction.md R109",
+            "vermeer-08-p03"
           ],
           "axes": {
             "linework": "pass",
@@ -12419,40 +12779,40 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "店の紙2枚と三人、ウェイク不在。 R98 夜船を待つ前話に続けて店の窓外を夜へ。"
+              "notes": "店のカウンターと鞄の側袋を分けてラットの手を見せる。"
             },
             {
               "panel": 2,
-              "notes": "川と船、ラットが紙を確認。 R98 同夜の渡船。青空を対岸の灯と水面の反射に変更。"
+              "notes": "船内のラットは両手に別の紙。レンの主蓋から金具が下がる。"
             },
             {
               "panel": 3,
-              "notes": "倉庫の大きい箱、ウェイク黒と暗朱、ラットが紙を示す。 R98 木箱の筋交いと青箱の取手を次話冒頭まで固定。"
+              "notes": "暗朱を中央に立たせ、手前には青い箱を残す。"
             },
             {
               "panel": 4,
-              "notes": "ウェイク右カフ白と伸ばす手、ノック左青布。 R98 控えの陰の箱の向きと板目を照合。"
+              "notes": "白い袖口より先に控えを卓へ滑らせるラットの指。"
             },
             {
               "panel": 5,
-              "notes": "荷崩れ、レンが手を上げてノックを止める、ウェイクの後姿。 R98 制止する右腕の手背と母指を確認し、ウェイクの背は黒地に細い朱線へ。"
+              "notes": "手前の制止の掌と奥の崩れた木箱を同時に見せる。"
             },
             {
               "panel": 6,
-              "notes": "責任者が職員に対応を任せ、レンとノックが距離を取る、木箱2つ。 R98 包帯の処置を台詞08の後に移動。背面の朱と右白カフ、荷箱を修正。"
+              "notes": "鞄の小袋と帯が離れ、倉庫中央の通路が空く。"
             },
             {
               "panel": 7,
-              "notes": "青箱と別箱、控え2枚と船員。 R98 両荷札の先にある木箱の縄と開口部をそろえる。"
+              "notes": "左と右の荷札を異なる手が指し、間に控えが二枚。"
             },
             {
               "panel": 8,
-              "notes": "店の机、ラットの電話とノックの報告、ウェイク不在。"
+              "notes": "店の暖色に戻り、電話と帳面を左右の人物に振り分ける。"
             }
           ]
         }
@@ -12469,6 +12829,184 @@
             7
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 3,4,7。全コマの再検品ではなく変更箇所の検査。"
+        }
+      ],
+      "previousManga": [
+        {
+          "version": "th-10-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-30T21:48:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "独立8コマ・5場面。ラットの店、対岸へ渡る船、倉庫でウェイクの介入、荷の事故、責任者の中断、別々の宛先の確認、店の帰着。ウェイクの左暗朱・右白カフとノックの左青布を既刊TH07と実コマで比較し、TH10-01、02、08から時系列に不要なウェイクを取り除いた。青箱・別の荷、控えの位置、レンのザック、人物数・視線と倉庫の奥行きを通読。新録音・総合校了未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 3,4,7。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第1コマ 夜船を待つ前話に続けて店の窓外を夜へ。第2コマ 同夜の渡船。青空を対岸の灯と水面の反射に変更。第3コマ 木箱の筋交いと青箱の取手を次話冒頭まで固定。第4コマ 控えの陰の箱の向きと板目を照合。第5コマ 制止する右腕の手背と母指を確認し、ウェイクの背は黒地に細い朱線へ。第6コマ 包帯の処置を台詞08の後に移動。背面の朱と右白カフ、荷箱を修正。第7コマ 両荷札の先にある木箱の縄と開口部をそろえる。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-10-manga-v1/panel-01.webp",
+              "sha256": "d6b73b729eee8b51f0c786f6954e321cbef546267c1208d67fe98a228a3dd7a4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-10-manga-v1/panel-02.webp",
+              "sha256": "9d67403cb8417bc1e45aeb0ad187a7c81b22bf12f64d26bf0115fbc32724c715",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-10-manga-v1/panel-03.webp",
+              "sha256": "991a3f6d2c890c872828647d5fcfccb25ed4d5610412e01c80ebae55cf86c78b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-10-manga-v1/panel-04.webp",
+              "sha256": "5ef449d38c305ab7a651b5ab653b54abccb6a677cb1cbb99a60c0b6a297c4cbb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-10-manga-v1/panel-05.webp",
+              "sha256": "4a8eb63e9a24fad92a070b6ee5dd167ec30cc66e2ef72875d60d0c04b6b85dda",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-10-manga-v1/panel-06.webp",
+              "sha256": "a2d7d6fb72ddf9d9d2ffd616220053af6a0883296a330fa5687a6432d5e4016e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-10-manga-v1/panel-07.webp",
+              "sha256": "4b4d37226aa119188bfbb4af3daada23107604b5c954344c0c76af2bbf02ae1d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-10-manga-v1/panel-08.webp",
+              "sha256": "8d0dd5cae056b817f634837570e70c1f64c6f509e3a344ec0a9a2565cd8bf70f",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "ラットの店でレンとノックが二つの控えについてラットと確認する。"
+              },
+              {
+                "panel": 2,
+                "alt": "二つの控えを持ち、対岸の倉庫へ船で渡る三人。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "倉庫で長身のウェイクと荷の責任者を前に、ラットが控えを示す。"
+              },
+              {
+                "panel": 4,
+                "alt": "ウェイクの白い右袖口が控えに伸び、ラットが紙をテーブルに置く。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "崩れた荷の前でよろめく船員を見たレンがノックを呼び止める。"
+              },
+              {
+                "panel": 6,
+                "alt": "担当者と作業員が船員を確認し、レンとノックは場所を空ける。",
+                "afterDialogue": true
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "ラットとノック、もう一人の船員がそれぞれの荷の控えを確認する。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "戻った店でラットが開店の連絡、ノックが配達報告を行う。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-10-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-30T21:48:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "独立8コマ・5場面。ラットの店、対岸へ渡る船、倉庫でウェイクの介入、荷の事故、責任者の中断、別々の宛先の確認、店の帰着。ウェイクの左暗朱・右白カフとノックの左青布を既刊TH07と実コマで比較し、TH10-01、02、08から時系列に不要なウェイクを取り除いた。青箱・別の荷、控えの位置、レンのザック、人物数・視線と倉庫の奥行きを通読。新録音・総合校了未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 3,4,7。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第1コマ 夜船を待つ前話に続けて店の窓外を夜へ。第2コマ 同夜の渡船。青空を対岸の灯と水面の反射に変更。第3コマ 木箱の筋交いと青箱の取手を次話冒頭まで固定。第4コマ 控えの陰の箱の向きと板目を照合。第5コマ 制止する右腕の手背と母指を確認し、ウェイクの背は黒地に細い朱線へ。第6コマ 包帯の処置を台詞08の後に移動。背面の朱と右白カフ、荷箱を修正。第7コマ 両荷札の先にある木箱の縄と開口部をそろえる。",
+            "references": [
+              "タイ第7話ウェイクの固定画とR16",
+              "タイ第9話のラット・レン・ノック",
+              "タイ第10話の正本と個別候補"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "店の紙2枚と三人、ウェイク不在。 R98 夜船を待つ前話に続けて店の窓外を夜へ。"
+              },
+              {
+                "panel": 2,
+                "notes": "川と船、ラットが紙を確認。 R98 同夜の渡船。青空を対岸の灯と水面の反射に変更。"
+              },
+              {
+                "panel": 3,
+                "notes": "倉庫の大きい箱、ウェイク黒と暗朱、ラットが紙を示す。 R98 木箱の筋交いと青箱の取手を次話冒頭まで固定。"
+              },
+              {
+                "panel": 4,
+                "notes": "ウェイク右カフ白と伸ばす手、ノック左青布。 R98 控えの陰の箱の向きと板目を照合。"
+              },
+              {
+                "panel": 5,
+                "notes": "荷崩れ、レンが手を上げてノックを止める、ウェイクの後姿。 R98 制止する右腕の手背と母指を確認し、ウェイクの背は黒地に細い朱線へ。"
+              },
+              {
+                "panel": 6,
+                "notes": "責任者が職員に対応を任せ、レンとノックが距離を取る、木箱2つ。 R98 包帯の処置を台詞08の後に移動。背面の朱と右白カフ、荷箱を修正。"
+              },
+              {
+                "panel": 7,
+                "notes": "青箱と別箱、控え2枚と船員。 R98 両荷札の先にある木箱の縄と開口部をそろえる。"
+              },
+              {
+                "panel": 8,
+                "notes": "店の机、ラットの電話とノックの報告、ウェイク不在。"
+              }
+            ]
+          },
+          "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759"
         }
       ]
     },
@@ -29381,6 +29919,705 @@
             {
               "panel": 13,
               "notes": "配達員の手袋に載る紙に短い行と書き足す鉛筆の先。ルペの指の黒さと削りくずが電灯の下で見える。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-04": {
+      "scriptSha256": "330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンの右と左の手のひらに、小さな緑の葉が一枚ずつ。隣のイネスが見守る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "乾燥唐辛子を両手に抱えるレン。向かいの売り手が人混みを指す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "まき火のそばでレンが深い色のモーレを混ぜ、リナが小鉢を手にのぞき込む。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "雨の窓際でイネスが紙に卓の脚を描き足し、両脇の二人が笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "パンを手にしたレンの前で、イネスが卓に置いた携帯に指をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "鉛筆の先に小さな車が二台。紙の中央には四本脚の卓。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "イネスが紙袋の口を折る横で、リナが赤茶の皿を拭く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "車の後部座席。左手に時計をしたリナが卓の右に小さな丸を描く。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "金色の光の中で目を閉じて笑うリナ。襟元に白い四粒が縦に並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "宿のランプの下、レンの手元の絵に三枚の皿と丸い椅子。紙の端に一枚の葉。"
+            }
+          ]
+        ],
+        "version": "mx-04-manga-v5",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T08:48:56+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R109 独立原寸検品と監督の通読。左右の葉を比べる掌から卓の見取り図へ。リナの左時計が見える車内から、白い四粒を着けた夕食時の笑顔を経て机上へ戻る。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-01.webp",
+            "sha256": "63506de3371082ad39a07e5c50f4317b4221db757ef133592ef98c7fcda6b1e5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-02.webp",
+            "sha256": "d6d1c0aae6c7b31ad22fdac354154ea6c85bef9b11a1cf4f32dd8976f23c0aef",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-03.webp",
+            "sha256": "66cf7fc649991fa9dcafe63b34603bec29214c0cea45f6ed008f23f2880bfc35",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-04.webp",
+            "sha256": "f8ad852c6c834301034f55250e0e8516ac6659af277c083ead3327677761cb12",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-05.webp",
+            "sha256": "c8f0f452513aed5cade00c6cfa717253c523b8ced3f34da84b8f2c2844fd8636",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-06.webp",
+            "sha256": "123315a02ce993aced434f495296f9326da30953fff66f7d81afa67b60c60321",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-07.webp",
+            "sha256": "2088149fde0b5446439a9cc4097c3df458d0153d54da4c8f81af1a4a10e38c65",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-08.webp",
+            "sha256": "e9b9065a9cef1d6b4379bc5dbd3268b87dba70be5896403853aa45f97af7ec6e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-09.webp",
+            "sha256": "34b04df9805c7b9fb91934b0a8e9c89905598b56df2d9a34d9067ff084765381",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-04-manga-v5/panel-10.webp",
+            "sha256": "03e95148d8b7e497c0f8efa1f975335a9f53c8d9499a361bfc05503875c9b176",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-04-manga-v5",
+          "status": "pass",
+          "checkedAt": "2026-12-31T08:48:56+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "左右の葉を比べる掌から卓の見取り図へ。リナの左時計が見える車内から、白い四粒を着けた夕食時の笑顔を経て机上へ戻る。",
+          "references": [
+            "mx-03",
+            "mx-05",
+            "comic-art-direction.md R109",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "市場で両掌の葉を見比べる。レンの右と左の手のひらに、小さな緑の葉が一枚ずつ。隣のイネスが見守る。"
+            },
+            {
+              "panel": 2,
+              "notes": "乾燥唐辛子を抱えたレンと指をさす売り手。乾燥唐辛子を両手に抱えるレン。向かいの売り手が人混みを指す。"
+            },
+            {
+              "panel": 3,
+              "notes": "鍋のモーレに木べらを通す。まき火のそばでレンが深い色のモーレを混ぜ、リナが小鉢を手にのぞき込む。"
+            },
+            {
+              "panel": 4,
+              "notes": "雨の窓を背に卓の脚を描き足す。雨の窓際でイネスが紙に卓の脚を描き足し、両脇の二人が笑う。"
+            },
+            {
+              "panel": 5,
+              "notes": "携帯とちぎったパンを前に待つ。パンを手にしたレンの前で、イネスが卓に置いた携帯に指をかける。"
+            },
+            {
+              "panel": 6,
+              "notes": "卓の絵の隅に車を二台描く。鉛筆の先に小さな車が二台。紙の中央には四本脚の卓。"
+            },
+            {
+              "panel": 7,
+              "notes": "紙袋を折るイネスと皿を拭くリナ。イネスが紙袋の口を折る横で、リナが赤茶の皿を拭く。"
+            },
+            {
+              "panel": 8,
+              "notes": "車内の紙に椅子の丸。車の後部座席。左手に時計をしたリナが卓の右に小さな丸を描く。"
+            },
+            {
+              "panel": 9,
+              "notes": "暖色に浮かぶリナの笑い顔と縦の白い四粒。金色の光の中で目を閉じて笑うリナ。襟元に白い四粒が縦に並ぶ。"
+            },
+            {
+              "panel": 10,
+              "notes": "宿の灯で卓に皿三枚と椅子、手前の葉。宿のランプの下、レンの手元の絵に三枚の皿と丸い椅子。紙の端に一枚の葉。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-05": {
+      "scriptSha256": "463444a7c1e86201fe69277a21e5db35820f778b2a160640db7b8749d6b19916",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "台車に腰掛けた配達員の足元に、リナが小さな茶色の鞄を置く。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "携帯を見せる配達員にレンが振り向く。後ろでイネスが電話をかけている。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "運転手が包みから輪ゴムを外す。窓の外ではレンが片手を高く上げて走ってくる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "黒い丸眼鏡のイネスが台車の下に身をかがめ、曲がった金具に白墨で丸をつける。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ルペが紙の控えを指で押さえ、隣のレンが読み込む。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "青灰の肩を大きく張ったドリフト。指先の下に色の違う二本の鍵。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "配達員が卓に身を乗り出し、椅子のドリフトが伝票の途中で鉛筆を止める。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "黄土色の布を重ねた左腰に、ドリフトが二本の鍵を戻す。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ドリフトの背が遠ざかる。卓では配達員から隣の男へ鉛筆が渡る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "配達員が両手で控えの下の角を押さえてレンに見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "レンの鼻がリナの背中にぶつかり、夕日の壁に二人の影が重なる。"
+            }
+          ]
+        ],
+        "version": "mx-05-manga-v5",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T08:48:56+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R109 独立原寸検品と監督の通読。イネスの黒い丸枠と車輪の弧を分ける。ドリフトの張り出した肩、左腰の鍵、背の切替を四面図と照合。金属の輝点から壁に映る二人の影へ。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-01.webp",
+            "sha256": "f13cca9d492b851634d57951407effb7cb957c41131d331b36b0de17bb921501",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-02.webp",
+            "sha256": "19f8bd770a06770c180ab847431f61eafe56ddb0171e66539dcc4fa2ec720dd6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-03.webp",
+            "sha256": "8c72b17f6c9714a36bb03f01e099168b6ec3ea360d61d0204cc37094cfa755e0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-04.webp",
+            "sha256": "1050b4caae4d8fe2dacead924a16be93d0cd09e7e2e533509c671765f89d2704",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-05.webp",
+            "sha256": "b99326eb525fbce1beac601b3e863447970043fad26332b0352e272826972982",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-06.webp",
+            "sha256": "627bc75b24c6c6c4894a37fa0fbf8aea67c633279b1f3d3718c8e442f628bea1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-07.webp",
+            "sha256": "4035c2ad93b0bebad9b59c6968ebd1eeebaf8db7f559a52662d30d6bb8db7b30",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-08.webp",
+            "sha256": "9f0b810c9a335768d5e416e3a2bfe441b5be7942b247c5ca9ee306a7c75c39c4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-09.webp",
+            "sha256": "6981205cb5a8ad1a7a1f29c6b47acc26f18498142a9855bd19aa0a5e30a5bd2b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-10.webp",
+            "sha256": "1f798bcc0f31db19352ba623d1ada67ca29150df0de8ccee0c2163c18a98649a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/mx-05-manga-v5/panel-11.webp",
+            "sha256": "2938a049300da6c225714e52054d8c4ea788f34745827c0bdbfe2a82f0d76801",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-05-manga-v5",
+          "status": "pass",
+          "checkedAt": "2026-12-31T08:48:56+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "イネスの黒い丸枠と車輪の弧を分ける。ドリフトの張り出した肩、左腰の鍵、背の切替を四面図と照合。金属の輝点から壁に映る二人の影へ。",
+          "references": [
+            "mx-04",
+            "mx-06",
+            "comic-art-direction.md R109",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "床の小鞄と座る配達員。台車に腰掛けた配達員の足元に、リナが小さな茶色の鞄を置く。"
+            },
+            {
+              "panel": 2,
+              "notes": "携帯を見る配達員とレン。携帯を見せる配達員にレンが振り向く。後ろでイネスが電話をかけている。"
+            },
+            {
+              "panel": 3,
+              "notes": "車の窓越しの合図。運転手が包みから輪ゴムを外す。窓の外ではレンが片手を高く上げて走ってくる。"
+            },
+            {
+              "panel": 4,
+              "notes": "丸眼鏡のイネスが曲がった金具に白い丸をつける。黒い丸眼鏡のイネスが台車の下に身をかがめ、曲がった金具に白墨で丸をつける。"
+            },
+            {
+              "panel": 5,
+              "notes": "ルペの控え。ルペが紙の控えを指で押さえ、隣のレンが読み込む。"
+            },
+            {
+              "panel": 6,
+              "notes": "二本の鍵を前にしたドリフト。青灰の肩を大きく張ったドリフト。指先の下に色の違う二本の鍵。"
+            },
+            {
+              "panel": 7,
+              "notes": "最終行を飛ばす鉛筆。配達員が卓に身を乗り出し、椅子のドリフトが伝票の途中で鉛筆を止める。"
+            },
+            {
+              "panel": 8,
+              "notes": "左腰の鍵。黄土色の布を重ねた左腰に、ドリフトが二本の鍵を戻す。"
+            },
+            {
+              "panel": 9,
+              "notes": "配達員同士で手渡す鉛筆。ドリフトの背が遠ざかる。卓では配達員から隣の男へ鉛筆が渡る。"
+            },
+            {
+              "panel": 10,
+              "notes": "控えを見せる手。配達員が両手で控えの下の角を押さえてレンに見せる。"
+            },
+            {
+              "panel": 11,
+              "notes": "壁の影とリナの背に当たった鼻。レンの鼻がリナの背中にぶつかり、夕日の壁に二人の影が重なる。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-07": {
+      "scriptSha256": "d0a616864964870d6e11da6b49ec39e41a4a5c83b5432ea733c6f8934eddeb5b",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "噴水の向こうで長い鞄を肩に掛けたリナが両手を上げる。花屋の店主が腕を組んでいる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "コーヒーを挟んでレンとリナが向き合う。リナの指先に二つの砂糖袋。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "倒れた砂糖袋をレンの指が追う。窓には頬杖をついたリナが映る。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ラジオの下でリナが卓の砂糖袋を指でたたく。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "二人が顔を上げ、リナが人さし指を立てて歌に耳を傾ける。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "料理が届く。リナが目を閉じたままフォークの先で自分の皿を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "水のグラスのそばで、レンとリナが顔を寄せて目を合わせる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "空になった皿の向こうでリナが親指と人さし指を近づけ、映画の話をする。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "月の出た通りを歩く二人が、手を伸ばして指先を触れ合わせる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "レンが長い仕事鞄を預かる。リナが宿の前にしゃがんで靴紐を結ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "片方の靴紐をまたほどいたリナが立つ。レンは鞄を持ったまま左手を広げる。"
+            }
+          ]
+        ],
+        "version": "mx-07-manga-v3",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T08:48:56+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R109 独立原寸検品と監督の通読。店主の白髪と眼鏡、緑の前掛けを花屋の場面に合わせる。水とガラスの反射を挟み、結び直した紐とレンが預かったままの長鞄が次話へ続く。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-01.webp",
+            "sha256": "53e76a1137a6c261b744a2ae2fd9de03f87cdc25cc97a64f0b7474b43f6e84fc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-02.webp",
+            "sha256": "f03bd6cd398ceb284282a6a0d87c813a8150b8f80da4c95c8b5c5905ca81029a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-03.webp",
+            "sha256": "3d1539696b91d138a967e349acca92a8c2f27688fb71c63abe1e6278224f38ed",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-04.webp",
+            "sha256": "2a0dd0f010853900cccaa112a1bad1d87106ff8be22e330d88b63175da7ff5b7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-05.webp",
+            "sha256": "bc126bbcf9401508d0fc2d1cb34c95bd5e1ca7920679469eba5364e6264e4a1c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-06.webp",
+            "sha256": "936173bdd9935dd600d257b6953e928d35a150f8367a4264466a0f47c3399b7a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-07.webp",
+            "sha256": "c2cfd1c6a82ac3ec2accd52fe71eaba7b6b7cc6943d95167142910b332dad0f4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-08.webp",
+            "sha256": "4af43b54d1dfdcd6e1dfd4e94c096449beeed33bdd35db42c2415a19ecf25265",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-09.webp",
+            "sha256": "8e12ca5984118c6d8cc3c01d19ee259aad0350dbe4801e862e588d68c6188180",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-10.webp",
+            "sha256": "0a268a9b19f66cd2a6e0bb67bc9a4f55e8790f2aa44b156771593a97b94305b5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/mx-07-manga-v3/panel-11.webp",
+            "sha256": "c2be3bec2054522e152f89d71fabe0d3815d685cf1c135fd0a2adf723df50bc5",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-07-manga-v3",
+          "status": "pass",
+          "checkedAt": "2026-12-31T08:48:56+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "店主の白髪と眼鏡、緑の前掛けを花屋の場面に合わせる。水とガラスの反射を挟み、結び直した紐とレンが預かったままの長鞄が次話へ続く。",
+          "references": [
+            "mx-06",
+            "mx-08",
+            "comic-art-direction.md R109",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "噴水越しの両手と花屋の店主。噴水の向こうで長い鞄を肩に掛けたリナが両手を上げる。花屋の店主が腕を組んでいる。"
+            },
+            {
+              "panel": 2,
+              "notes": "砂糖袋と二客のコーヒー。コーヒーを挟んでレンとリナが向き合う。リナの指先に二つの砂糖袋。"
+            },
+            {
+              "panel": 3,
+              "notes": "倒れた砂糖と窓の反射。倒れた砂糖袋をレンの指が追う。窓には頬杖をついたリナが映る。"
+            },
+            {
+              "panel": 4,
+              "notes": "ラジオの下で拍子をとる。ラジオの下でリナが卓の砂糖袋を指でたたく。"
+            },
+            {
+              "panel": 5,
+              "notes": "歌に耳を傾ける二人。二人が顔を上げ、リナが人さし指を立てて歌に耳を傾ける。"
+            },
+            {
+              "panel": 6,
+              "notes": "一口を差し出す。料理が届く。リナが目を閉じたままフォークの先で自分の皿を指す。"
+            },
+            {
+              "panel": 7,
+              "notes": "水のグラス越しに目を合わせる。水のグラスのそばで、レンとリナが顔を寄せて目を合わせる。"
+            },
+            {
+              "panel": 8,
+              "notes": "映画の終わりを語る。空になった皿の向こうでリナが親指と人さし指を近づけ、映画の話をする。"
+            },
+            {
+              "panel": 9,
+              "notes": "月夜の街で差し出す手。月の出た通りを歩く二人が、手を伸ばして指先を触れ合わせる。"
+            },
+            {
+              "panel": 10,
+              "notes": "鞄を預け靴紐を結ぶ。レンが長い仕事鞄を預かる。リナが宿の前にしゃがんで靴紐を結ぶ。"
+            },
+            {
+              "panel": 11,
+              "notes": "立ち上がりまたほどいた紐。片方の靴紐をまたほどいたリナが立つ。レンは鞄を持ったまま左手を広げる。"
             }
           ]
         }

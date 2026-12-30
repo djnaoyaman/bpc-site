@@ -230,6 +230,9 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
   }
   const revisedPanels={
+   'th-04-manga-v2':['th-04-manga-v1',[1]],
+   'th-07-manga-v3':['th-07-manga-v1',[1,7,8]],
+   'th-10-manga-v5':['th-10-manga-v1',[1,2,3,4,5,6,7]],
    'sg-03-manga-v8':['sg-03-manga-v6',[1,2,4,8]],
    'th-01-manga-v4':['th-01-manga-v2',[4,5,6]],
    'th-11-manga-v4':['th-11-manga-v1',[1,3,4,6,8]]
@@ -240,6 +243,18 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(prev.scriptSha256,release.scriptSha256);
    assert.deepEqual(prev.scenes,release.manga.scenes);
    assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==prev.assets[k].sha256).map(a=>a.panel),changed);
+  }
+  const silentScenes={
+   'mx-04-manga-v5':[9,10],
+   'mx-05-manga-v5':[10,11],
+   'mx-07-manga-v3':[5,11]
+  }[qa.version];
+  if(silentScenes){
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:id==='mx-04'?10:11},(_,k)=>[k+1]));
+   assert.deepEqual(ep.scenes.flatMap((s,k)=>s.lines.length?[]:[k+1]),silentScenes);
+   assert.equal(ep.scenes.flatMap(s=>s.lines).length,23);
+   if(id==='mx-05')assert.match(ep.art.scenes[3][0].alt,/丸眼鏡.*金具/);
+   if(id==='mx-07')assert.match(ep.art.scenes[0][0].alt,/噴水.*花屋/);
   }
   if(['mx-01-manga-v4','mx-03-manga-v5'].includes(qa.version)){
    assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:12},(_,k)=>[k+1]));

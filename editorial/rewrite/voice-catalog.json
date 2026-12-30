@@ -2343,7 +2343,7 @@
       "auditionCues": [
         {
           "episode": "nz-04",
-          "scriptSha256": "ca68c84a7623022b7a6620b675d4843c081009d9781e20b9a2cb5878dd958192",
+          "scriptSha256": "2c53af278b5301efe9d14468b4ff0dbd75f2d6e6f70f009167a309a1c6782ddb",
           "lineId": "nz-04-l03",
           "sceneId": "nz-04-s02",
           "speaker": "予報師",
@@ -4386,7 +4386,7 @@
         },
         {
           "episode": "nz-09",
-          "scriptSha256": "b1f198e206cf14fba06fe33a3eebd51f58a8243d6d0f94d7e291e7ea906f9a42",
+          "scriptSha256": "fefd8cc023b47667135f5b7e311dcda9d8b864c41d55b043518694f47e99cbd9",
           "lineId": "nz-09-l25",
           "sceneId": "nz-09-s10",
           "speaker": "宿の客",
@@ -5954,7 +5954,7 @@
       "auditionCues": [
         {
           "episode": "nz-09",
-          "scriptSha256": "b1f198e206cf14fba06fe33a3eebd51f58a8243d6d0f94d7e291e7ea906f9a42",
+          "scriptSha256": "fefd8cc023b47667135f5b7e311dcda9d8b864c41d55b043518694f47e99cbd9",
           "lineId": "nz-09-l08",
           "sceneId": "nz-09-s04",
           "speaker": "店の仲間",
@@ -14485,7 +14485,7 @@
       "auditionCues": [
         {
           "episode": "nz-02",
-          "scriptSha256": "976dececa3527763a2e4c39abdc9a822ef1c55f1f8cbd1598f0aeb8527987c03",
+          "scriptSha256": "5b74985272703d5164f09dce48c4d85e055f21fde1c875a0cc5bdcaac5983d73",
           "lineId": "nz-02-l16",
           "sceneId": "nz-02-s08",
           "speaker": "店員",

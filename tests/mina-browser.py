@@ -3,6 +3,59 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import mimetypes
 import os
+import io
+import re
+import wave
+# In-memory silent PCM fixture; never written or published.
+qa_audio_path='/bpc-site/rewrite/__qa_audio__.wav'
+qa_buffer=io.BytesIO()
+with wave.open(qa_buffer,'wb') as w:
+ w.setnchannels(1);w.setsampwidth(2);w.setframerate(16000);w.writeframes(bytes(16000))
+qa_audio=qa_buffer.getvalue()
+audio_types={'.wav':'audio/wav','.mp3':'audio/mpeg','.ogg':'audio/ogg','.m4a':'audio/mp4'}
+def media_response(r,data,mime):
+ headers={'Accept-Ranges':'bytes'}
+ requested=r.request.headers.get('range')
+ if requested:
+  m=re.fullmatch(r'bytes=(\d*)-(\d*)',requested)
+  if not m or not any(m.groups()):
+   return r.fulfill(status=416,headers={'Content-Range':f'bytes */{len(data)}'})
+  left,right=m.groups()
+  start=int(left) if left else max(0,len(data)-int(right))
+  end=min(int(right),len(data)-1) if left and right else len(data)-1
+  if start>end:
+   return r.fulfill(status=416,headers={'Content-Range':f'bytes */{len(data)}'})
+  headers['Content-Range']=f'bytes {start}-{end}/{len(data)}'
+  return r.fulfill(status=206,body=data[start:end+1],headers=headers,content_type=mime)
+ return r.fulfill(status=200,body=data,headers=headers,content_type=mime)
+def exercise_audio(page,locator,seconds):
+ # Muted machine playback is a decoder/clock test, not audible review.
+ # Trusted click handles WebKit user activation.
+ locator.evaluate("""(a,seconds)=>{
+   const t=document.createElement('button');t.id='qa-play-trigger';t.textContent='QA play';
+   t.style.cssText='position:fixed;bottom:4px;right:4px;z-index:2147483647';
+   t.addEventListener('click',()=>{
+     a.muted=true;let timer;
+     t.result=Promise.race([
+       (async()=>{
+         await a.play();
+         while(a.currentTime<Math.min(.08,seconds*.4)&&!a.error&&!a.ended)
+           await new Promise(resolve=>setTimeout(resolve,20));
+         return {duration:a.duration,time:a.currentTime,error:a.error?.code||0};
+       })(),
+       new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('audio playback timed out '+a.src)),9000)})
+     ]).catch(e=>({duration:0,time:0,error:String(e)})).finally(()=>{clearTimeout(timer);a.pause()});
+   },{once:true});
+   document.body.append(t);
+ }""",seconds)
+ trigger=page.locator('#qa-play-trigger')
+ try:
+  trigger.click(timeout=2500)
+  result=trigger.evaluate('t=>t.result',timeout=12000)
+ finally:
+  trigger.evaluate('t=>t.remove()')
+ assert result['error']==0 and abs(result['duration']-seconds)<=max(.25,seconds*.04),result
+ assert result['time']>=min(.08,seconds*.4),result
 root=Path(__file__).resolve().parent.parent
 host='https://offline.invalid'
 prefix=host+'/bpc-site/'
@@ -17,12 +70,14 @@ with sync_playwright() as pw:
   if u.hostname=='mock-gtm.invalid':
    tags.append(u.query);return r.fulfill(status=200,body='',content_type='text/javascript')
   if u.hostname!='offline.invalid' or not u.path.startswith('/bpc-site/'):return r.abort()
+  if u.path==qa_audio_path:return media_response(r,qa_audio,'audio/wav')
   p=(root/u.path[len('/bpc-site/'):]).resolve()
   if root not in p.parents and p!=root:return r.abort()
   if p.is_dir():p=p/'index.html'
   if not p.is_file():
    if p.suffix in ('.mjs','.js'):miss.append(str(p))
    return r.abort()
+  if p.suffix.lower() in audio_types:return media_response(r,p.read_bytes(),audio_types[p.suffix.lower()])
   data=p.read_bytes().replace(b'https://djnaoyaman.github.io',host.encode()).replace(b'https://www.googletagmanager.com',b'https://mock-gtm.invalid')
   r.fulfill(status=200,body=data,content_type=('text/javascript' if p.suffix in ('.js','.mjs') else mimetypes.guess_type(p)[0] or 'application/octet-stream'))
  ctx.route('**/*',route)
@@ -150,6 +205,43 @@ with sync_playwright() as pw:
     }))""")
    assert actual==[['./'+p['path'],p['alt'],p['width'],p['height']] for p in art],id
    panels+=len(art)
+ # Verify all published audio episode mappings, with bounded playback coverage.
+ reader.evaluate("""path=>{
+   const a=document.createElement('audio');a.id='qa-audio';a.src=path;
+   document.body.append(a);
+ }""",qa_audio_path)
+ exercise_audio(reader,reader.locator('#qa-audio'),.5)
+ reader.locator('#qa-audio').evaluate('a=>a.remove()')
+ audio_episodes=[ep for ep in entries if ep['media']['audio']]
+ audio_count=sum(len(ep['recording']['lines']) for ep in audio_episodes)
+ assert len(audio_episodes)==stats['newAudio']
+ if audio_episodes:
+  reader.goto(readroot,wait_until='domcontentloaded')
+  reader.locator('[name=stage][value=audio]').check()
+  assert reader.locator('.episodes a').count()==len(audio_episodes)
+  reader.locator('[name=stage][value=all]').check()
+ played=0
+ for ep in audio_episodes:
+  id=ep['id']
+  reader.goto(readroot+'#'+id,wait_until='domcontentloaded')
+  reader.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=ep['title'])
+  lines=[l for scene in ep['scenes'] for l in scene['lines']]
+  clips=ep['recording']['lines']
+  players=reader.locator('.dialogue audio')
+  assert len(lines)==len(clips)==players.count(),id
+  actual=players.evaluate_all("""nodes=>nodes.map(a=>{
+   const d=a.closest('.dialogue');return [a.getAttribute('src'),a.getAttribute('aria-label'),
+    d.querySelector('.speaker').textContent,d.querySelector('p[lang=en]').textContent,
+    d.querySelector('p[lang=ja]').textContent,a.controls]
+  })""")
+  assert actual==[['./'+c['path'],l['speaker']+'の英語音声',l['speaker'],l['en'],l['ja'],True]
+                  for c,l in zip(clips,lines)],id
+  selected=range(len(clips)) if audio_count<=96 else sorted({0,len(clips)-1})
+  for i in selected:
+   try:exercise_audio(reader,players.nth(i),clips[i]['seconds'])
+   except Exception as e:raise AssertionError(f"Browser playback failed {id} {clips[i]['lineId']}") from e
+   played+=1
+ print(f'PASS technical audio {engine}: fixture, {len(audio_episodes)} episodes / {audio_count} line mappings / {played} real browser play tests (not audible review)',flush=True)
  # Revisit a chapter boundary by the real interactive pager.
  reader.goto(readroot+'#ma-12',wait_until='domcontentloaded')
  reader.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['ma-12']['title'])

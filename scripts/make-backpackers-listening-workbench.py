@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Private offline listening workbench for verified candidate audio.
+
+Reads local candidate batches and current manuscript/publication manifest.
+Creates a single private HTML draft-review interface, never changes release state.
+"""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import stat
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parent.parent
+STATUS = "PRIVATE_LISTENING_DRAFT_NOT_APPROVAL"
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def private(path, exists=True):
+    p = path.absolute()
+    base = Path(tempfile.gettempdir()).resolve()
+    require(p.resolve() == p and base in p.parents
+            and ROOT not in p.parents, "Unsafe private path: " + str(p))
+    require(not exists or p.exists(), "Missing path: " + str(p))
+    return p
+
+
+def sha(path):
+    with path.open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def packets(folders, ids, limit):
+    folders = [private(p) for p in folders]
+    for folder in folders:
+        require(folder.is_dir() and folder.stat().st_mode & 0o077 == 0
+                and all(f.is_file() and not f.is_symlink()
+                                        for f in folder.iterdir()), "Unsafe candidate folder")
+    checked = json.loads(subprocess.check_output(
+        [sys.executable, str(ROOT / "scripts/check-backpackers-neural-audition.py"),
+         *map(str, folders)]))
+    require(checked["status"] == "private-candidate-not-for-release"
+            and checked["productionAudio"] == 0 and checked["listening"] == "pending",
+            "Unexpected checker result")
+    verified = {x["id"]: x for x in checked["episodes"]}
+    require(len(verified) == checked["episodeCount"] and set(ids) <= set(verified)
+            and len(ids) == len(set(ids)), "Invalid selected episodes")
+    corpus = json.loads((ROOT / "rewrite/data.mjs").read_text(encoding="utf-8")
+                        .split("export default ", 1)[1].strip().removesuffix(";"))
+    eps = {x["id"]: x for x in corpus["episodes"]}
+    release = json.loads((ROOT / "editorial/rewrite/release-manifest.json")
+                         .read_text(encoding="utf-8"))["episodes"]
+    rows = {}
+    for folder in folders:
+        for row in json.loads((folder / "manifest.json").read_text(encoding="utf-8"))["lines"]:
+            rows.setdefault(row["episode"], []).append((folder, row))
+    result, excluded = [], []
+    for eid in ids or sorted(verified, key=lambda x: (verified[x]["seconds"], eps[x]["number"])):
+        ep = eps[eid]
+        m = release.get(eid, {}).get("manga", {})
+        eligible = (ep["media"]["manga"] and m.get("verified") is True
+                    and m.get("format") == "panels"
+                    and m.get("artDirection", {}).get("status") == "pass"
+                    and m["artDirection"]["version"] == m["version"])
+        if not eligible:
+            require(not ids, "Requested episode lacks approved manga: " + eid)
+            excluded.append(eid)
+            continue
+        if len(result) >= limit:
+            continue
+        require(ep["scriptSha256"] == verified[eid]["scriptSha256"]
+                == release[eid]["scriptSha256"]
+                and len(m["scenes"]) == len(ep["scenes"]), "Stale media: " + eid)
+        scenes = {f"{eid}-s{i:02}": {"text": s["text"], "panels": []}
+                  for i, s in enumerate(ep["scenes"], 1)}
+        assets = {a["panel"]: a for a in m["assets"]}
+        ordered = []
+        for i, scene in enumerate(m["scenes"], 1):
+            require(bool(scene), "Empty manga scene")
+            for panel in scene:
+                a = assets[panel["panel"]]
+                f = ROOT / a["path"]
+                require(f.resolve() == f and ROOT / "rewrite" in f.parents
+                        and f.is_file() and sha(f) == a["sha256"], "Art digest/path mismatch")
+                scenes[f"{eid}-s{i:02}"]["panels"].append(
+                    {"url": f.as_uri(), "alt": panel["alt"], "sha256": a["sha256"]})
+                ordered.append(a["panel"])
+        require(ordered == sorted(assets) == m["artDirection"]["panelsReviewed"]
+                and len(assets) == len(m["assets"]),
+                "Panel order mismatch")
+        clips = []
+        require(len(rows[eid]) == verified[eid]["lines"], "Missing candidate lines")
+        for folder, row in rows[eid]:
+            f = private(folder / row["path"])
+            require(row["sceneId"] in scenes and sha(f) == row["sha256"],
+                    "WAV changed since verifier")
+            clips.append({k: row[k] for k in (
+                "episode", "lineId", "sceneId", "speaker", "voiceIdentity", "delivery",
+                "en", "ja", "candidateVoice", "language", "scriptSha256", "sha256", "seconds")
+            } | {"url": f.as_uri()})
+        result.append({"id": eid, "title": ep["title"], "scriptSha256": ep["scriptSha256"],
+                       "mangaVersion": m["version"], "scenes": scenes, "clips": clips})
+    require(bool(result) and (not ids or len(result) == len(ids)), "No eligible selection")
+    return {"schema": 1, "status": STATUS, "modelPins": checked["artifactSha256"],
+            "episodes": result, "excluded": excluded,
+            "crossBatchVoiceReuse": checked["crossBatchVoiceReuse"]}
+
+
+def safe_json(value):
+    return (json.dumps(value, ensure_ascii=False)
+            .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
+
+
+HTML = '''<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src file: blob:; img-src file: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>BPC 非公開音声検品</title>
+<style>body{font:16px system-ui,sans-serif;max-width:900px;margin:auto;padding:20px;color:#ecedea;background:#20252b}section{border:1px solid #626871;border-radius:8px;padding:16px}button,input,textarea{font:inherit;margin:.3rem;padding:.45rem}textarea{width:95%;min-height:5rem}audio{width:100%}img{max-width:100%;max-height:70vh;object-fit:contain}label{display:block;margin:.6rem 0}button:disabled{opacity:.5}p{line-height:1.6}</style>
+</head><body><h1>非公開・音声検品</h1><p>候補の試聴、原稿・漫画との照合、手動の下書き。ここでの記録は最終承認ではありません。実際の聴取と独立検品を省略しないでください。</p>
+<label>検品担当 <input id="reviewer" autocomplete="off"></label>
+<button id="export">検品下書きJSONを保存</button>
+<label>下書きを再開（ローカルファイルのみ） <input id="resume" type="file" accept="application/json,.json"></label>
+<p id="progress" role="status" aria-live="polite"></p><p id="msg" role="status" aria-live="polite"></p>
+<section><h2 id="title"></h2><p id="meta"></p><audio id="audio" controls preload="none"></audio>
+<label>原稿を見る前に、聞こえた英文を記録 <textarea id="heard"></textarea></label>
+<button id="reveal" disabled>原稿・漫画を表示</button>
+<div id="context" hidden><p id="en" lang="en"></p><p id="ja"></p><p id="narration"></p><div id="panels"></div>
+<label><input id="pronunciation" type="checkbox">発音・明瞭さを確認</label>
+<label><input id="naturalness" type="checkbox">自然な間・演技を確認</label>
+<label><input id="identity" type="checkbox">配役・声の一貫性を確認</label>
+<label><input id="sync" type="checkbox">正本の台詞と漫画の場面を確認</label>
+<label><input id="attested" type="checkbox">実音を聞き、上記と照合した（自動判定ではない）</label>
+<label>検品メモ（要修正の場合は必須） <textarea id="notes"></textarea></label>
+<button id="accept">合格候補の下書き</button><button id="reject">要修正の下書き</button></div>
+<button id="prev">前の台詞</button><button id="next">次の台詞</button>
+</section><script id="bundle" type="application/json">__DATA__</script><script>__JS__</script></body></html>'''
+
+JS = r'''"use strict";
+const get = id => document.getElementById(id);
+const data = JSON.parse(get("bundle").textContent);
+const lines = data.episodes.flatMap(ep => ep.clips.map(c => ({...c, ep, scene: ep.scenes[c.sceneId]})));
+const key = c => c.episode + ":" + c.lineId;
+const checks = ["pronunciation", "naturalness", "identity", "sync"];
+const reviews = new Map();
+const audio = get("audio");
+let idx = 0, played = false, revealed = false, playing = false, prior = 0, total = 0;
+function say(s){get("msg").textContent=s}
+function progress(){
+  const n = [...reviews.values()].filter(r=>r.recommendation==="accept").length;
+  get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+n+"・要修正 "+(reviews.size-n)+"・残 "+(lines.length-reviews.size);
+}
+function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,panelSha256:c.scene.panels.map(p=>p.sha256)}}
+function openLine(){
+  audio.pause(); played=false; revealed=false; playing=false; prior=0; total=0;
+  const c=lines[idx]; audio.src=c.url; audio.playbackRate=1;
+  get("title").textContent=c.episode+" · "+c.lineId;
+  get("meta").textContent=[c.ep.title,c.speaker,c.voiceIdentity,c.delivery,c.candidateVoice,c.language].join(" · ");
+  const others=(data.crossBatchVoiceReuse[c.candidateVoice]||[]).filter(x=>x!==c.voiceIdentity);
+  if(others.length)get("meta").textContent+=" · 同一候補声の他役（要比較） "+others.join(" / ");
+  get("heard").value=""; get("notes").value="";get("reveal").disabled=true;
+  get("context").hidden=true; get("panels").replaceChildren();
+  for(const k of [...checks,"attested"]) get(k).checked=false;
+  get("prev").disabled=idx===0;get("next").disabled=idx===lines.length-1;progress();
+  say(reviews.has(key(c))?"下書き済み。再検品で上書きできます。":"最初から最後まで音声を聞いてください。");
+}
+audio.addEventListener("playing",()=>{playing=true;prior=audio.currentTime});
+audio.addEventListener("pause",()=>{playing=false});
+audio.addEventListener("seeking",()=>{playing=false;played=false;total=0;get("reveal").disabled=true});
+audio.addEventListener("seeked",()=>{prior=audio.currentTime;playing=!audio.paused});
+audio.addEventListener("ratechange",()=>{if(audio.playbackRate!==1){total=0;played=false;get("reveal").disabled=true}});
+audio.addEventListener("timeupdate",()=>{let dt=audio.currentTime-prior;if(playing&&audio.playbackRate===1&&dt>0&&dt<1.5)total+=dt;prior=audio.currentTime});
+audio.addEventListener("ended",()=>{const d=audio.duration;played=Number.isFinite(d)&&d>0&&total>=Math.max(d-.35,d*.9);get("reveal").disabled=!played;say(played?"聞こえた内容を記録し、原稿を開いてください。":"通し再生を確認できませんでした。もう一度再生してください。")});
+get("reveal").onclick=()=>{
+  if(!played||!get("heard").value.trim()){say("通し再生と聞き取った内容の記入が必要です。聞き取れない場合はその旨を記録してください。");return}
+  if(revealed)return;revealed=true;
+  const c=lines[idx]; get("en").textContent=c.en;get("ja").textContent=c.ja;get("narration").textContent=c.scene.text;
+  for(const p of c.scene.panels){const img=document.createElement("img");img.src=p.url;img.alt=p.alt;get("panels").append(img)}
+  get("context").hidden=false;
+};
+function record(recommendation){
+  const c=lines[idx], reviewer=get("reviewer").value.trim(), heard=get("heard").value.trim(), notes=get("notes").value.trim();
+  const flags=Object.fromEntries(checks.map(k=>[k,get(k).checked]));
+  const panelOK=[...get("panels").children].length===c.scene.panels.length&&[...get("panels").children].every(im=>im.complete&&im.naturalWidth>0);
+  if(!played||!revealed||!reviewer||!heard||!get("attested").checked||
+     (recommendation==="accept"&&(!checks.every(k=>flags[k])||!panelOK))||
+     (recommendation==="revise"&&!notes)){say("実聴、検品担当、聞き取り、確認項目、画像表示、または修正メモが未完です。");return}
+  reviews.set(key(c),{...proof(c),reviewer,heard,notes,checks:flags,attested:true,recommendation,playbackObservedSeconds:Math.round(total*100)/100,reviewedAt:new Date().toISOString()});
+  if(idx<lines.length-1){idx++;openLine()}else{progress();say("下書き保存。最終承認ではありません。")}
+}
+get("accept").onclick=()=>record("accept");
+get("reject").onclick=()=>record("revise");
+get("next").onclick=()=>{if(idx<lines.length-1){idx++;openLine()}};
+get("prev").onclick=()=>{if(idx>0){idx--;openLine()}};
+get("export").onclick=()=>{
+  const doc={schema:1,status:data.status,modelPins:data.modelPins,productionApproved:false,records:[...reviews.values()]};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)+"\n"],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download="bpc-private-listening-draft.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+};
+const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+get("resume").onchange=async event=>{
+  try{
+    const f=event.target.files[0];if(!f||f.size>20000000)throw Error("Invalid file");
+    const d=JSON.parse(await f.text());
+    if(d.schema!==1||d.status!==data.status||d.productionApproved!==false||!same(d.modelPins,data.modelPins)||!Array.isArray(d.records))throw Error("Draft schema or model differs");
+    const staged=new Map(), avail=new Map(lines.map(c=>[key(c),c]));
+    for(const r of d.records){
+      const c=avail.get(key(r));
+      if(!c||staged.has(key(r))||!Object.entries(proof(c)).every(([k,v])=>same(r[k],v))||
+         !["accept","revise"].includes(r.recommendation)||typeof r.reviewer!=="string"||!r.reviewer.trim()||
+         typeof r.heard!=="string"||!r.heard.trim()||typeof r.notes!=="string"||r.attested!==true||
+         !Number.isFinite(r.playbackObservedSeconds)||r.playbackObservedSeconds<=0||!r.checks||
+         !checks.every(k=>typeof r.checks[k]==="boolean")||(r.recommendation==="accept"&&!checks.every(k=>r.checks[k]))||
+         (r.recommendation==="revise"&&!r.notes.trim()))throw Error("Stale, duplicated or incomplete draft");
+      staged.set(key(r),r);
+    }
+    reviews.clear();for(const [k,r] of staged)reviews.set(k,r);
+    const first=lines.findIndex(c=>!reviews.has(key(c)));idx=first<0?0:first;openLine();say("一致する下書きを復元しました。最終承認ではありません。");
+  }catch(e){say("復元できません: "+e.message)}
+  event.target.value="";
+};
+audio.addEventListener("error",()=>say("ローカル候補にアクセスできません。元の非公開ファイルを確認してください。"));
+openLine();'''
+
+
+def render(data):
+    return HTML.replace("__DATA__", safe_json(data), 1).replace("__JS__", JS, 1)
+
+
+def self_test():
+    fixture = {"schema": 1, "status": STATUS, "episodes": [], "modelPins": {},
+               "probe": "</script><img src=x>&"}
+    text = render(fixture)
+    assert "</script><img src=x>" not in text and json.loads(safe_json(fixture)) == fixture
+    assert "connect-src 'none'" in text and "productionApproved:false" in text
+    with tempfile.TemporaryDirectory() as d:
+        p = Path(d)
+        assert private(p) == p
+        for bad in (ROOT / "rewrite" / "bad.html", p / "missing.html"):
+            try:
+                private(bad)
+            except ValueError:
+                pass
+            else:
+                raise AssertionError("Unsafe/missing path accepted")
+    # Parse JavaScript without executing browser or generating a media file.
+    subprocess.run(["node", "-e", "new Function(require('fs').readFileSync(0,'utf8'))"],
+                   input=JS, text=True, check=True)
+    print("PASS private workbench escaping/path/JS syntax; no audio heard or approved")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("folders", nargs="*", type=Path)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--episode", action="append", default=[])
+    parser.add_argument("--limit", type=int, default=93)
+    parser.add_argument("--self-test", action="store_true")
+    args = parser.parse_args()
+    if args.self_test:
+        self_test()
+        return
+    require(args.folders and args.output and 1 <= args.limit <= 332
+            and len(args.episode) <= args.limit, "Folders, output and valid limit required")
+    output = private(args.output, exists=False)
+    parent = private(output.parent)
+    require(output.suffix == ".html" and not output.exists() and not output.is_symlink()
+            and all(output.parent != folder.absolute() for folder in args.folders)
+            and parent.is_dir() and stat.S_IMODE(parent.stat().st_mode) & 0o077 == 0,
+            "Output must be a new HTML file in a separate private 0700 directory")
+    data = packets(args.folders, args.episode, args.limit)
+    with open(output, "x", encoding="utf-8",
+              opener=lambda path, flags: os.open(path, flags | os.O_NOFOLLOW, 0o600)) as f:
+        f.write(render(data))
+    print(json.dumps({"status": STATUS, "episodes": len(data["episodes"]),
+                      "lines": sum(len(e["clips"]) for e in data["episodes"]),
+                      "excludedNoApprovedManga": data["excluded"],
+                      "productionApproved": False}, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()

@@ -298,3 +298,16 @@ R75ではMA10・MA11・MA12を同じキューで処理し、正本照合を通�
 
 ### R89　読書画面の実ブラウザ回帰を既存CIへ
 既存の読み取り専用 `tests/mina-generated.mjs` / `tests/mina-browser.py` に、332話の静的回帰および14代表話のChromium/WebKit実DOM・画像デコード・章境界・読了/和訳保存・旧保存キー保持・拡大画面操作の検査を追加。既存の計測/除外検査、本番反映後の別契約検査は維持する。詳細 [R89検証記録](r89-validation.md)。実行成否は該当commitのCIを参照。合格漫画・音声・完成公開は増加なし。
+
+
+### R90　3地域の正本改善と非公開聴取作業台
+
+NZ12話・TW6話・OMAN4話を再編集（287場面・689対訳、44地文・7対訳の改稿、既存音声候補のあるTW03/05を保全）。[R90編集と検証記録](r90-review.md)。
+
+候補音声の実聴取用に `scripts/make-backpackers-listening-workbench.py` を追加。Python 3.11以降・Nodeと、正本照合済み候補の実ディレクトリが必要。システム一時領域内の0700ディレクトリを用い、候補がある既存合格漫画の話だけを表示する。実聴・独立検品の記録は下書きのみ、公開承認には使わない。
+
+```sh
+TMPDIR=/mnt/data python3 scripts/make-backpackers-listening-workbench.py /mnt/data/bpc-private-auditions/VERIFIED_BATCH --output /mnt/data/bpc-private-review/listening.html --episode sg-01 --episode sg-02
+```
+
+例のフォルダ名は実在するものに置き換える。読み込む候補と出力先は別々の非公開フォルダにする。音声を取得・聴取できる環境でのみ使用する。

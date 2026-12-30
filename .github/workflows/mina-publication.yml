@@ -62,6 +62,7 @@ jobs:
         if: steps.risk.outputs.level == '4'
         run: |
           node scripts/check-backpackers-rewrite.mjs .
+          python3 scripts/make-backpackers-listening-workbench.py --self-test
           node tests/mina-generated.mjs
           node tests/mina-tag.cjs
       - name: Prepare pinned Playwright 1.62.0 on Ubuntu 24.04

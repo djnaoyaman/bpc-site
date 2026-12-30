@@ -10258,66 +10258,66 @@
     "th-06": {
       "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",
       "manga": {
-        "version": "th-06-manga-v1",
+        "version": "th-06-manga-v6",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T21:48:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "R18の候補7枚を通読・コマ別に照合し、左手首が逆の第1コマを新規生成で修正。8コマ独立の1536×1024、R16の人物・ペン線・暖色と深い黒の陰影・工員の衣服と背景の密度を維持。ノックの青布はすべて左手首、レンの茶のザック、ラットの作業着、朝の食事と仕事、夕方の再会を検品。市場の細部・食卓は創作で実在店を再現しない。全巻校了・新録音は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 1,2,3,5。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第4コマ 手帳の横の朝食、足元のザック、頭巾の船員のタオルを基準に。第5コマ ザックを足元に戻し食卓の丸魚と帽子の船員のタオルを修正。",
+        "checkedAt": "2026-12-31T05:49:12+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R106 独立原寸検品と監督の通読。朝の濡れた床から暮れ方の水面へ。第4コマを継承。ノックの左手の青布、ザックの側袋の留め具と布、手帳と卓上の配置を通して確認。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-06-manga-v1/panel-01.webp",
-            "sha256": "c2378b7f352a99de6f0c3357fdcb385231e97904c587647ad1552f65578ccc17",
+            "path": "rewrite/versions/th-06-manga-v6/panel-01.webp",
+            "sha256": "4bd1d97323015729c954c15837a7b7743a206e32c89632ac3c7781f31a4a651d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-06-manga-v1/panel-02.webp",
-            "sha256": "00d976d291d54f9bd2d919f7c531446e575465face1aa2de50f5c7def051b5cb",
+            "path": "rewrite/versions/th-06-manga-v6/panel-02.webp",
+            "sha256": "5cc2f37d4fe37a70fb2313e7f44ec955fd93c8911a287e5e3e7008341b812e5d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-06-manga-v1/panel-03.webp",
-            "sha256": "f238b61e3fd8dd881f7d58a18d68c6d2445dd0aa955778304d1265e83edfed1b",
+            "path": "rewrite/versions/th-06-manga-v6/panel-03.webp",
+            "sha256": "d38fb6d60425db99206ae3d1bf7b4aad22754cce8cfc5f5eb7cfd1fc90f7872e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-06-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/th-06-manga-v6/panel-04.webp",
             "sha256": "22e8c7f3e7f84d662b43bd7cd1fe633be59c8204dd8c40c21c8dbcc207ca351d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-06-manga-v1/panel-05.webp",
-            "sha256": "de0b23ba172061a5b684296aa9182a2410fe6ca7c1a8850bed946fcb0fb341e7",
+            "path": "rewrite/versions/th-06-manga-v6/panel-05.webp",
+            "sha256": "3a52f61989cff75c77772bf4abeb886a1ff43bc5d2be53cbf5888100f930f655",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-06-manga-v1/panel-06.webp",
-            "sha256": "3f9e82828b9f4ff0695eee3c930c57bfca7bd355adbe0c32ce4f036d66b88517",
+            "path": "rewrite/versions/th-06-manga-v6/panel-06.webp",
+            "sha256": "4f30b68c97fcf95ec6298cd051777877f969dfa8c86eeb8bba6661dd1496cb83",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-06-manga-v1/panel-07.webp",
-            "sha256": "4f50a4142034aa1f0c642111e47cab2d54124434d5dfeaae2ceb1fec5edcf8cc",
+            "path": "rewrite/versions/th-06-manga-v6/panel-07.webp",
+            "sha256": "b8c076c805285e03c1694c041397d02e89431592843ece5553c4ba7b9ae6652f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-06-manga-v1/panel-08.webp",
-            "sha256": "ea393848bd12c582f74a77936bbd058891458928eb56e5384f7b4cb3f7732252",
+            "path": "rewrite/versions/th-06-manga-v6/panel-08.webp",
+            "sha256": "8b6db3449dd864f9f49d23c807ce7975e0729a8c13228bdfd0ab140d23106d5e",
             "width": 1536,
             "height": 1024
           }
@@ -10368,9 +10368,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-06-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-30T21:48:00+09:00",
+          "version": "th-06-manga-v6",
+          "status": "pass",
+          "checkedAt": "2026-12-31T05:49:12+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -10381,11 +10381,13 @@
             7,
             8
           ],
-          "notes": "R18の候補7枚を通読・コマ別に照合し、左手首が逆の第1コマを新規生成で修正。8コマ独立の1536×1024、R16の人物・ペン線・暖色と深い黒の陰影・工員の衣服と背景の密度を維持。ノックの青布はすべて左手首、レンの茶のザック、ラットの作業着、朝の食事と仕事、夕方の再会を検品。市場の細部・食卓は創作で実在店を再現しない。全巻校了・新録音は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 1,2,3,5。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第4コマ 手帳の横の朝食、足元のザック、頭巾の船員のタオルを基準に。第5コマ ザックを足元に戻し食卓の丸魚と帽子の船員のタオルを修正。",
+          "notes": "朝の濡れた床から暮れ方の水面へ。第4コマを継承。ノックの左手の青布、ザックの側袋の留め具と布、手帳と卓上の配置を通して確認。",
           "references": [
-            "comic-art-direction.md R16/R19",
-            "th-02-manga-v1 / th-03-manga-v1 / th-04-manga-v1 / th-05-manga-v1",
-            "R18候補とR19第1コマ"
+            "th-06-manga-v1",
+            "th-05",
+            "th-07",
+            "comic-art-direction.md R106",
+            "vermeer-08-p03"
           ],
           "axes": {
             "linework": "pass",
@@ -10393,40 +10395,40 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "花市場の濡れた床とノック左手首青布、レンのザック。"
+              "notes": "朝市の足元の反射と、二人が避けて歩く濡れた通路を確認。"
             },
             {
               "panel": 2,
-              "notes": "船員の食卓にレンが立って尋ねる。ノックの左の青布。"
+              "notes": "空席を示す掌と背の側袋を分離。側袋の蓋の中央に丸い留め具が一つ。"
             },
             {
               "panel": 3,
-              "notes": "別の仕分け役が地図を示しノックは控えを持つ。"
+              "notes": "控えはノックの左手、地図上の道筋を指す手は向かいの男性から伸びる。"
             },
             {
               "panel": 4,
-              "notes": "左手首の青布、手帳のスケッチ、茶のザックは足元。 R98 手帳の横の朝食、足元のザック、頭巾の船員のタオルを基準に。"
+              "notes": "初版の手帳の尖塔を保持。鞄は下端で切れ、肩には戻らない。"
             },
             {
               "panel": 5,
-              "notes": "食事、船員の話と笑顔、同じ衣服。 R98 ザックを足元に戻し食卓の丸魚と帽子の船員のタオルを修正。"
+              "notes": "手帳の鉛筆と青布、船員の肩のタオルが笑いの動きの中でつながる。"
             },
             {
               "panel": 6,
-              "notes": "ラットの作業着と手帳、配達員の台車、移動の話。"
+              "notes": "ラットの記録と配達員の開いた手を分け、レンの側袋の留め具を一つに統一。"
             },
             {
               "panel": 7,
-              "notes": "レンはザックを背に、ノック左青布、短い会話。"
+              "notes": "誘いに添えた掌が花台に溶けず、脇の補強布に二重の枠がない。"
             },
             {
               "panel": 8,
-              "notes": "川面、夕暮れ、二人の全身と衣服を維持。"
+              "notes": "夕空の下、朝とは違う二人の歩幅。腕と鞄の輪郭を逆光に残す。"
             }
           ]
         }
@@ -10444,6 +10446,183 @@
             5
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 1,2,3,5。全コマの再検品ではなく変更箇所の検査。"
+        }
+      ],
+      "previousManga": [
+        {
+          "version": "th-06-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-30T21:48:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "R18の候補7枚を通読・コマ別に照合し、左手首が逆の第1コマを新規生成で修正。8コマ独立の1536×1024、R16の人物・ペン線・暖色と深い黒の陰影・工員の衣服と背景の密度を維持。ノックの青布はすべて左手首、レンの茶のザック、ラットの作業着、朝の食事と仕事、夕方の再会を検品。市場の細部・食卓は創作で実在店を再現しない。全巻校了・新録音は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 1,2,3,5。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第4コマ 手帳の横の朝食、足元のザック、頭巾の船員のタオルを基準に。第5コマ ザックを足元に戻し食卓の丸魚と帽子の船員のタオルを修正。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-06-manga-v1/panel-01.webp",
+              "sha256": "c2378b7f352a99de6f0c3357fdcb385231e97904c587647ad1552f65578ccc17",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-06-manga-v1/panel-02.webp",
+              "sha256": "00d976d291d54f9bd2d919f7c531446e575465face1aa2de50f5c7def051b5cb",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-06-manga-v1/panel-03.webp",
+              "sha256": "f238b61e3fd8dd881f7d58a18d68c6d2445dd0aa955778304d1265e83edfed1b",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-06-manga-v1/panel-04.webp",
+              "sha256": "22e8c7f3e7f84d662b43bd7cd1fe633be59c8204dd8c40c21c8dbcc207ca351d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-06-manga-v1/panel-05.webp",
+              "sha256": "de0b23ba172061a5b684296aa9182a2410fe6ca7c1a8850bed946fcb0fb341e7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-06-manga-v1/panel-06.webp",
+              "sha256": "3f9e82828b9f4ff0695eee3c930c57bfca7bd355adbe0c32ce4f036d66b88517",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-06-manga-v1/panel-07.webp",
+              "sha256": "4f50a4142034aa1f0c642111e47cab2d54124434d5dfeaae2ceb1fec5edcf8cc",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-06-manga-v1/panel-08.webp",
+              "sha256": "ea393848bd12c582f74a77936bbd058891458928eb56e5384f7b4cb3f7732252",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "朝の花市場で船員の食卓へ向かうレンとノック。"
+              },
+              {
+                "panel": 2,
+                "alt": "レンが船員たちに空席を使ってよいか聞く。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "仕分けをする男性がノックの控えと地図を確かめる。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "ノックが食べ歩きの手掛かりを手帳に描く。"
+              },
+              {
+                "panel": 5,
+                "alt": "食卓で船員の冗談を聞いて笑うレンとノック。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "ラットと配達員が仕事について話し、ノックとレンが聞く。"
+              },
+              {
+                "panel": 7,
+                "alt": "ノックにまた会いたいと話すレン。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "夕方の川辺で再会し歩くレンとノック。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-06-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-30T21:48:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "R18の候補7枚を通読・コマ別に照合し、左手首が逆の第1コマを新規生成で修正。8コマ独立の1536×1024、R16の人物・ペン線・暖色と深い黒の陰影・工員の衣服と背景の密度を維持。ノックの青布はすべて左手首、レンの茶のザック、ラットの作業着、朝の食事と仕事、夕方の再会を検品。市場の細部・食卓は創作で実在店を再現しない。全巻校了・新録音は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 1,2,3,5。全コマの再検品ではなく変更箇所の検査。 R98 再検品。第4コマ 手帳の横の朝食、足元のザック、頭巾の船員のタオルを基準に。第5コマ ザックを足元に戻し食卓の丸魚と帽子の船員のタオルを修正。",
+            "references": [
+              "comic-art-direction.md R16/R19",
+              "th-02-manga-v1 / th-03-manga-v1 / th-04-manga-v1 / th-05-manga-v1",
+              "R18候補とR19第1コマ"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "花市場の濡れた床とノック左手首青布、レンのザック。"
+              },
+              {
+                "panel": 2,
+                "notes": "船員の食卓にレンが立って尋ねる。ノックの左の青布。"
+              },
+              {
+                "panel": 3,
+                "notes": "別の仕分け役が地図を示しノックは控えを持つ。"
+              },
+              {
+                "panel": 4,
+                "notes": "左手首の青布、手帳のスケッチ、茶のザックは足元。 R98 手帳の横の朝食、足元のザック、頭巾の船員のタオルを基準に。"
+              },
+              {
+                "panel": 5,
+                "notes": "食事、船員の話と笑顔、同じ衣服。 R98 ザックを足元に戻し食卓の丸魚と帽子の船員のタオルを修正。"
+              },
+              {
+                "panel": 6,
+                "notes": "ラットの作業着と手帳、配達員の台車、移動の話。"
+              },
+              {
+                "panel": 7,
+                "notes": "レンはザックを背に、ノック左青布、短い会話。"
+              },
+              {
+                "panel": 8,
+                "notes": "川面、夕暮れ、二人の全身と衣服を維持。"
+              }
+            ]
+          },
+          "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc"
         }
       ]
     },
@@ -10996,7 +11175,138 @@
           },
           "scriptSha256": "674f8e0f6f50b16372bd1eb0963836c10ff73fc9a812c8431be1b90bd7a9d17d"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-08-audio-kokoro-v1-707e6ade85ea41f2",
+        "format": "lines",
+        "verified": true,
+        "review": "R106 独立二者の全10台詞の実聴原票を照合し、監督が全行を再聴。パットの船着き場の仕事への返答、ラットと店主の応酬、電話のリナとレンを確認。最後の both を含め二人の意志が聞き取れ、受話後の第8コマには台詞を足さない。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-08-l01",
+            "sceneId": "th-08-s01",
+            "speaker": "レン",
+            "en": "Do you miss working at the pier?",
+            "ja": "船着き場で働いていた頃が懐かしいですか？",
+            "seconds": 1.962667,
+            "sha256": "f6ba457c9e73006bc548a67302ebbc79b7a248972a8b1256fbbc682aed79662b",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l01.wav"
+          },
+          {
+            "lineId": "th-08-l02",
+            "sceneId": "th-08-s01",
+            "speaker": "パット",
+            "en": "The people, yes. The work, not so much.",
+            "ja": "人はね。仕事そのものはそうでもない。",
+            "seconds": 3.027333,
+            "sha256": "263f84352402bd0f065b7a05460720c6c2f0ae50ce55cadb17cf5000545425b6",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l02.wav"
+          },
+          {
+            "lineId": "th-08-l03",
+            "sceneId": "th-08-s02",
+            "speaker": "ノック",
+            "en": "Have we got enough to ask for the crates back?",
+            "ja": "箱を返してもらうのに、これで十分かな？",
+            "seconds": 2.318667,
+            "sha256": "ee3070cd272d454f19dbd865e33759f1a57b8a6e44ca62e45866fcc7cf682a87",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l03.wav"
+          },
+          {
+            "lineId": "th-08-l04",
+            "sceneId": "th-08-s02",
+            "speaker": "ラット",
+            "en": "Enough to make a start. Let's ask the people responsible.",
+            "ja": "話を始めるには十分。担当の人たちに相談しましょう。",
+            "seconds": 3.924625,
+            "sha256": "9d2c7ebad29456e33f40f8015ae774748a25a89f7b275c742e7e853671b78d97",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l04.wav"
+          },
+          {
+            "lineId": "th-08-l05",
+            "sceneId": "th-08-s03",
+            "speaker": "ラット",
+            "en": "I don't want your customers to go without plates.",
+            "ja": "そっちのお客さんのお皿がなくなったら困るもの。",
+            "seconds": 2.985292,
+            "sha256": "d24aeb80d560e835e92aa6e543cc18cd38d0a3eecdaf6fb1751b0f086a422c23",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l05.wav"
+          },
+          {
+            "lineId": "th-08-l06",
+            "sceneId": "th-08-s03",
+            "speaker": "店主",
+            "en": "Then lend us a hand when we get busy.",
+            "ja": "じゃあ、うちが忙しい時に手を貸してよ。",
+            "seconds": 2.132625,
+            "sha256": "47c72ed17351506916b13a55c8071518a1b6c4173d1f2f6a07214e0882079a81",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l06.wav"
+          },
+          {
+            "lineId": "th-08-l07",
+            "sceneId": "th-08-s04",
+            "speaker": "リナ",
+            "en": "You went away to travel, remember?",
+            "ja": "旅をしに出たんでしょ、覚えてる？",
+            "seconds": 2.036,
+            "sha256": "3d5ba8ddb29f8bcd609924babdcff19114e5199f6f10125ec43e151a3b2f7dfe",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l07.wav"
+          },
+          {
+            "lineId": "th-08-l08",
+            "sceneId": "th-08-s04",
+            "speaker": "レン",
+            "en": "I know. I've asked Nok to take me to the night market tomorrow.",
+            "ja": "分かってる。明日はノックに夜市へ連れてってもらうんだ。",
+            "seconds": 4.224,
+            "sha256": "e3599493e76c9961b5f4265b49f26b1b9c437e78f99108e3c298546c215dd790",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l08.wav"
+          },
+          {
+            "lineId": "th-08-l09",
+            "sceneId": "th-08-s05",
+            "speaker": "レン",
+            "en": "When will we see each other again?",
+            "ja": "今度、いつ会えるかな？",
+            "seconds": 2.154667,
+            "sha256": "24653678a2de283af5658e1140ddce5848d49eebefcff8c26012e2c9165bc1cc",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l09.wav"
+          },
+          {
+            "lineId": "th-08-l10",
+            "sceneId": "th-08-s05",
+            "speaker": "リナ",
+            "en": "I don't know yet. But when we do, I want it to be because we both want to.",
+            "ja": "まだ分からない。でも、お互いに会いたいって思ったときに会おうよ。",
+            "seconds": 4.372625,
+            "sha256": "103c2b0f169919f9d04cc4cc3f3310fbe674a25d43a995e4be5edbfb8f054c18",
+            "path": "rewrite/versions/th-08-audio-kokoro-v1-707e6ade85ea41f2/th-08-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T05:49:12+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-08-l01",
+            "th-08-l02",
+            "th-08-l03",
+            "th-08-l04",
+            "th-08-l05",
+            "th-08-l06",
+            "th-08-l07",
+            "th-08-l08",
+            "th-08-l09",
+            "th-08-l10"
+          ],
+          "mediaSha256": "45b7cb7113bad6f49a5c89663ca144881faff7513c8124ed0b0d32962aaddd76"
+        }
+      }
     },
     "th-09": {
       "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da",
@@ -11353,7 +11663,138 @@
           },
           "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-09-audio-kokoro-v1-32caa6f96a304a0b",
+        "format": "lines",
+        "verified": true,
+        "review": "R106 独立二者の全10台詞の実聴原票を照合し、監督が全行を再聴。宿の延泊、屋台での冗談、電話を受けて店へ戻る場面を確認。ノックの Early の間とデザートの提案を区別し、最後の包みの受け渡しには声を重ねない。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-09-l01",
+            "sceneId": "th-09-s01",
+            "speaker": "レン",
+            "en": "Could I stay one more night? How much would that be?",
+            "ja": "もう一泊できますか？ いくらになります？",
+            "seconds": 3.456,
+            "sha256": "aa4eec96d42e27e6888cd9d91dd839efc34cac752d1a48e5f9a0635c3920ddeb",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l01.wav"
+          },
+          {
+            "lineId": "th-09-l02",
+            "sceneId": "th-09-s01",
+            "speaker": "マイ",
+            "en": "Same price as yesterday. You can keep your bunk.",
+            "ja": "昨日と同じよ。そのベッドのままで大丈夫。",
+            "seconds": 2.778,
+            "sha256": "7645f9805d68b0467bcf05e52a627a6f70ffd75c3ef384f0a17ea3f5576ef1a3",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l02.wav"
+          },
+          {
+            "lineId": "th-09-l03",
+            "sceneId": "th-09-s02",
+            "speaker": "レン",
+            "en": "I think I ordered too much.",
+            "ja": "頼みすぎたみたい。",
+            "seconds": 1.984,
+            "sha256": "47debffc891d168d6b792462a0b1054a011cc5b8fbfb57f71f8ede3c63a7df49",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l03.wav"
+          },
+          {
+            "lineId": "th-09-l04",
+            "sceneId": "th-09-s02",
+            "speaker": "ノック",
+            "en": "That's why you bring a friend.",
+            "ja": "だから友達を連れてくるんだよ。",
+            "seconds": 1.535292,
+            "sha256": "3bade00d20f85a1915897b310de56e3ff314f1069bd9fb54ed43c6e42bd44884",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l04.wav"
+          },
+          {
+            "lineId": "th-09-l05",
+            "sceneId": "th-09-s03",
+            "speaker": "レン",
+            "en": "What time do you have to be back tomorrow?",
+            "ja": "明日は何時に戻らないといけない？",
+            "seconds": 2.517333,
+            "sha256": "ca891c70d163510845feb791ca9e6f41c631f7fabec728e93560f7f1bcaafb08",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l05.wav"
+          },
+          {
+            "lineId": "th-09-l06",
+            "sceneId": "th-09-s03",
+            "speaker": "ノック",
+            "en": "Early. But we can have breakfast before you leave.",
+            "ja": "早いよ。でも君が出発する前に朝ごはんは食べられる。",
+            "seconds": 2.510667,
+            "sha256": "07c635a91d0d542239b18508565dfa984f322c1caa404f39dcd4a11bd1b257cd",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l06.wav"
+          },
+          {
+            "lineId": "th-09-l07",
+            "sceneId": "th-09-s04",
+            "speaker": "レン",
+            "en": "Should we head back to Rat's shop now?",
+            "ja": "今からラットの店に戻る？",
+            "seconds": 2.368,
+            "sha256": "407e2fbb0ab10c4502b19381575f9e744438508d659cc59485f5c14910ab73bf",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l07.wav"
+          },
+          {
+            "lineId": "th-09-l08",
+            "sceneId": "th-09-s04",
+            "speaker": "ノック",
+            "en": "Yes. I don't think this is a conversation to have on the phone.",
+            "ja": "うん。電話で済ませる話じゃないと思う。",
+            "seconds": 3.454,
+            "sha256": "c0b3cc2f234c9a19a0a0acb9bf4cbe5ae55d4e44355da0668bbc0da3a84c37a4",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l08.wav"
+          },
+          {
+            "lineId": "th-09-l09",
+            "sceneId": "th-09-s04",
+            "speaker": "レン",
+            "en": "We haven't even finished our food.",
+            "ja": "まだ食べ終わってもないのにね。",
+            "seconds": 2.261333,
+            "sha256": "5c68a8a09e95c556e6d52897feadd12d12a15343d67187f1d4f35c2391a10afd",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l09.wav"
+          },
+          {
+            "lineId": "th-09-l10",
+            "sceneId": "th-09-s04",
+            "speaker": "ノック",
+            "en": "Pack it up. Rat won't mind us bringing dessert.",
+            "ja": "包んでもらおう。ラットもデザートなら歓迎するよ。",
+            "seconds": 2.500667,
+            "sha256": "8695a7965fc9a5336b06041f11e6bb34ef041531356d8522b8288e6af03fee94",
+            "path": "rewrite/versions/th-09-audio-kokoro-v1-32caa6f96a304a0b/th-09-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T05:49:12+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-09-l01",
+            "th-09-l02",
+            "th-09-l03",
+            "th-09-l04",
+            "th-09-l05",
+            "th-09-l06",
+            "th-09-l07",
+            "th-09-l08",
+            "th-09-l09",
+            "th-09-l10"
+          ],
+          "mediaSha256": "6fbe43ae825f8c392a1072899415df8bdbf596d395d028304570c2f84d38b9f8"
+        }
+      }
     },
     "th-10": {
       "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",
@@ -26665,6 +27106,246 @@
             {
               "panel": 11,
               "notes": "耳の紙が開口から出て、角をつまんだ一瞬。フラップの動作は本文。10の耳・線・髪を照合。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-06": {
+      "scriptSha256": "4ba99bff4a9a50c5dfe3b61307b8ac21d3bd79722fb08a360155131414aeb78b",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "宿の中庭。レンが切符を二枚並べ、リナは手帳を抱えたまま立っている。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "リナが開いた手帳を、レンの指が上から下へたどる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "テーブルに両手をつくリナの前で、レンが切符の端に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "宿の受付で黒電話の受話器を耳に当て、二枚の切符を前に話すレン。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "バスの後ろの席から、みかんの入った紙袋がレンのところへ戻ってくる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンと巻き毛の旅人が並んで腰を下ろし、モンテ・アルバンの大広場を見渡す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "賭けの相手にしていた赤い帽子の人が目の前に戻り、二人が吹き出す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "帰りのバスでレンが地図を指す。隣の旅人はみかんを一房口に運ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "下の寝台から見上げるレンに、上段の同室者が腕を重ねて笑いかける。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "夜の受付に紙ナプキンを置き、レンが携帯電話でリナを夕食に誘う。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "携帯に届いた花屋の写真。曲がった矢印の先に、寝癖のついた一人ともう一人が並ぶ。"
+            }
+          ]
+        ],
+        "version": "mx-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T05:49:12+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R106 独立原寸検品と監督の通読。切符を二席分買った朝から、ようやく自分の言葉で誘う夜まで。11場面20台詞と隣接話を照合。受付の二度の電話と、無言の返信を区別。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-01.webp",
+            "sha256": "89f14b30fa79c7243fdefa0cc34b48f86c6d64adc1f22a72dc3bba6c3bcb55f8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-02.webp",
+            "sha256": "49fc664e3eeb2ead10465c17d2aa94fc20a61b719c464093c8beed246840cd3b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-03.webp",
+            "sha256": "569a434a6e08b91bbc8ff4bfae8b55064d74bb07ae723f77cb8a5051da496203",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-04.webp",
+            "sha256": "e9b5151efed93f721a724aa6a8b234fef9813fb5dc616d05923e3e77780fa5ef",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-05.webp",
+            "sha256": "170017ea864771d3b3e4f5f5cc51cc891a09366b92ee22c18874bfa259698de8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-06.webp",
+            "sha256": "22e74676bd593dbb84d6f405e50c459fd21d64dbb9c2a33ac734cd77e8037d78",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-07.webp",
+            "sha256": "6048fe95116609cffd27c00350813d05945a39594a1fb20efda530df283b01f4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-08.webp",
+            "sha256": "2bb4cb1decfdaf73c79639301c1ae3a4abfa6b502a184416202ef910382c6cc1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-09.webp",
+            "sha256": "77b290cd1bada64af27fac1d3a77d6ee4519b565e5bacd8316cc66456ed60718",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-10.webp",
+            "sha256": "9d98664a784825bcb45be1f7f2614ec43e41ba3ea45171439efcd05843f0a350",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/mx-06-manga-v1/panel-11.webp",
+            "sha256": "12e2d8a4dafcbdd9c3d7e81c9fb9d0c21abf8b5a0b6c1726a347d4fff2a1efcc",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T05:49:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "切符を二席分買った朝から、ようやく自分の言葉で誘う夜まで。11場面20台詞と隣接話を照合。受付の二度の電話と、無言の返信を区別。",
+          "references": [
+            "mx-05",
+            "mx-07",
+            "th-08-manga-v5",
+            "comic-art-direction.md R106",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "二つのカップの間に切符を置く。腕時計はリナの左、胸元の白い粒は四つ。"
+            },
+            {
+              "panel": 2,
+              "notes": "数字を読むために拡大を求めず、時刻と映像の経過時間の取り違えは本文で伝える。"
+            },
+            {
+              "panel": 3,
+              "notes": "奥で朝食の皿を下げる人と手前の沈黙を同時に見せ、リナはまだ立っている。"
+            },
+            {
+              "panel": 4,
+              "notes": "手帳から受付の鍵棚に背景が替わる。受話器のコードが指先や切符と交差しない。"
+            },
+            {
+              "panel": 5,
+              "notes": "背もたれを挟んだ前後の腕と袋の口、振り向くレンの視線が合う。"
+            },
+            {
+              "panel": 6,
+              "notes": "二人の背と石段、山並みを黒の濃度で分ける。地形は物語上の遠景。"
+            },
+            {
+              "panel": 7,
+              "notes": "大広場の遠景から手前の赤い帽子へ切り返し、隣の旅人の草色のシャツと巻き毛を維持。"
+            },
+            {
+              "panel": 8,
+              "notes": "行きと同じ窓側の席。地図を持つ指と道をたどる指、紙袋の皮を確認。"
+            },
+            {
+              "panel": 9,
+              "notes": "草色のシャツの旅人と別人。上段の柵に乗せた肘と下段からの視線を対応させる。"
+            },
+            {
+              "panel": 10,
+              "notes": "朝の固定電話と夜の携帯を区別。花器と鍵棚が残る受付で目を伏せて笑う。"
+            },
+            {
+              "panel": 11,
+              "notes": "白い矢印の終点と二人の小さな人影を確認。通話が終わった後の一枚に台詞なし。"
             }
           ]
         }

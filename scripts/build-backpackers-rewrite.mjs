@@ -15,6 +15,7 @@ if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseM
 const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
+ 'mx-06',
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
  'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06','ma-07','ma-10','ma-11','ma-12',
@@ -38,6 +39,7 @@ for(const [countryId,count] of [['sg',12],['th',12],['kh',12],['in',14],['vn',12
   if(id==='th-02')versions.push(4);
   if(id==='th-09')versions.push(7);
   if(id==='th-08')versions.push(5);
+  if(id==='th-06')versions.push(6);
   let panelCount=8;
   if((countryId==='vn'&&number!==7)||(countryId==='np'&&![4,5,9,10].includes(number))||(countryId==='in'&&number<=5))panelCount=9;
   if(id==='vn-12'||id==='np-12')panelCount=10;

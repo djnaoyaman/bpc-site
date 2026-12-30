@@ -221,6 +221,19 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(release.manga.assets[4].sha256,'9e543648e94b9f3667b320ef884b7ec1f5d16d71466adaebe51bf00c34a0754a');
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
   }
+  if(id==='th-06'&&qa.version==='th-06-manga-v6'){
+   const first=release.previousManga.find(a=>a.version==='th-06-manga-v1');
+   assert.equal(first.scriptSha256,release.scriptSha256);
+   assert.deepEqual(first.scenes,release.manga.scenes);
+   assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==first.assets[k].sha256).map(a=>a.panel),[1,2,3,5,6,7,8]);
+   assert.equal(ep.scenes.at(-1).lines.length,0);
+  }
+  if(id==='mx-06'&&qa.version==='mx-06-manga-v1'){
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:11},(_,k)=>[k+1]));
+   assert.equal(ep.scenes.flatMap(s=>s.lines).length,20);
+   assert.deepEqual(ep.scenes[9].lines.map(l=>l.speaker),['レン','リナ','レン']);
+   assert.equal(ep.scenes[10].lines.length,0);
+  }
   if(id==='th-08'&&['th-08-manga-v1','th-08-manga-v5'].includes(qa.version)){
    if(qa.version==='th-08-manga-v5'){
     const first=release.previousManga.find(a=>a.version==='th-08-manga-v1');
@@ -271,6 +284,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   if(id==='th-05'&&release.audio.version==='th-05-audio-kokoro-v1-460d90c2ccd2a357'){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),['レン','パット','ノック','パット','ラット','パット','レン','パット','レン','パット']);
    assert.equal(mediaDigest(release),'e0466bedfae4bd74f37527432f0c67f3de38bc8634ec2a1463fabe5705551f98','TH05 reviewed text, panels and ten recordings');
+  }
+  if(id==='th-09'&&release.audio.version==='th-09-audio-kokoro-v1-32caa6f96a304a0b'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "マイ", "レン", "ノック", "レン", "ノック", "レン", "ノック", "レン", "ノック"]);
+   assert.equal(mediaDigest(release),'6fbe43ae825f8c392a1072899415df8bdbf596d395d028304570c2f84d38b9f8','th-09 reviewed text, panels and ten recordings');
+  }
+  if(id==='th-08'&&release.audio.version==='th-08-audio-kokoro-v1-707e6ade85ea41f2'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "パット", "ノック", "ラット", "ラット", "店主", "リナ", "レン", "レン", "リナ"]);
+   assert.equal(mediaDigest(release),'45b7cb7113bad6f49a5c89663ca144881faff7513c8124ed0b0d32962aaddd76','th-08 reviewed text, panels and ten recordings');
   }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);

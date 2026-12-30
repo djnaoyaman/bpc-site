@@ -88,16 +88,30 @@ with tempfile.TemporaryDirectory() as tmp:
             }""")
             page.locator("#audio").evaluate("a=>{a.muted=true}")
             page.click("#playtest")
-            page.wait_for_function("document.getElementById('audio').ended",timeout=8000)
+            # Do not use wait_for_function: it evaluates source strings under the page CSP.
+            for _ in range(160):
+                if page.locator("#audio").evaluate("a=>a.ended"):
+                    break
+                page.wait_for_timeout(50)
+            else:
+                raise AssertionError((engine, "muted test did not finish", page.inner_text("#msg"),errors))
             assert page.is_disabled("#reveal")
             page.locator("#audio").evaluate("a=>{a.muted=false}")
             page.click("#playtest")
-            page.wait_for_function("!document.getElementById('reveal').disabled",timeout=8000)
+            for _ in range(160):
+                if page.is_enabled("#reveal"):
+                    break
+                page.wait_for_timeout(50)
+            else:
+                state = page.locator("#audio").evaluate("a=>[a.ended,a.duration,a.currentTime,a.muted,a.error?.code]")
+                raise AssertionError((engine, "playback did not unlock", state, page.inner_text("#msg"), errors))
             page.click("#reveal")
             assert page.locator("#context").is_hidden()
             page.fill("#heard", "SILENT TEST ONLY")
             page.click("#reveal")
-            page.wait_for_function("document.querySelector('#panels img')?.naturalWidth>0",timeout=8000)
+            panel = page.locator("#panels img").first
+            panel.wait_for(state="visible",timeout=8000)
+            assert panel.evaluate("async im=>{await im.decode();return im.naturalWidth>0}")
             assert page.locator("#heard").evaluate("e=>e.readOnly")
             assert page.locator("#en").text_content()==by_id["sg-02"]["scenes"][0]["lines"][0]["en"]
             page.click("#next")

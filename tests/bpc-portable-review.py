@@ -1,0 +1,108 @@
+"""Offline handoff regression. Public approved panels and SILENCE only.
+No audition candidate, reviewer response, approval or release file is created.
+"""
+import base64
+import hashlib
+import io
+import json
+from pathlib import Path
+import runpy
+import tempfile
+import wave
+from playwright.sync_api import sync_playwright
+
+root = Path(__file__).resolve().parents[1]
+wb = runpy.run_path(str(root / "scripts/make-backpackers-listening-workbench.py"))
+release = json.loads((root / "editorial/rewrite/release-manifest.json").read_text())["episodes"]
+data = json.loads((root / "rewrite/data.mjs").read_text().split("export default ", 1)[1].strip().removesuffix(";"))
+by_id = {e["id"]: e for e in data["episodes"]}
+buf = io.BytesIO()
+with wave.open(buf, "wb") as w:
+    w.setnchannels(1)
+    w.setsampwidth(2)
+    w.setframerate(24000)
+    w.writeframes(bytes(48000))
+silence = buf.getvalue()
+
+with tempfile.TemporaryDirectory() as tmp:
+    folder = Path(tmp).resolve()
+    packet = dict(schema=1, status=wb["STATUS"], modelPins={}, episodes=[], crossBatchVoiceReuse={})
+    panels = lines = 0
+    for eid in ["sg-02", "sg-01", "th-09"]:
+        ep, manga = by_id[eid], release[eid]["manga"]
+        assert release[eid]["scriptSha256"] == ep["scriptSha256"] and ep["media"]["manga"]
+        scenes, clips = {}, []
+        assets = {a["panel"]: a for a in manga["assets"]}
+        for j, (scene, art) in enumerate(zip(ep["scenes"], manga["scenes"], strict=True), 1):
+            sid = f"{eid}-s{j:02}"
+            images = []
+            for p in art:
+                a = assets[p["panel"]]
+                images.append(dict(url=(root/a["path"]).as_uri(), sha256=a["sha256"], alt=p["alt"]))
+                panels += 1
+            scenes[sid] = dict(text=scene["text"], panels=images)
+            for row in scene["lines"]:
+                line = f"{eid}-l{len(clips)+1:02}"
+                f = folder / (line + ".wav")
+                f.write_bytes(silence)
+                clips.append(dict(**row, episode=eid, sceneId=sid, lineId=line, url=f.as_uri(),
+                                  sha256=hashlib.sha256(silence).hexdigest(), seconds=1,
+                                  scriptSha256=ep["scriptSha256"], voiceIdentity="SILENT FIXTURE",
+                                  delivery="TEST", language="TEST", candidateVoice="NONE"))
+                lines += 1
+        packet["episodes"].append(dict(id=eid, title=ep["title"], scenes=scenes, clips=clips,
+                                        mangaVersion=manga["version"], scriptSha256=ep["scriptSha256"]))
+    packed = wb["portable_copy"](packet, [folder])
+    for ep in packed["episodes"]:
+        for item in ep["clips"] + [p for s in ep["scenes"].values() for p in s["panels"]]:
+            raw = base64.b64decode(item["url"].split(",", 1)[1], validate=True)
+            assert hashlib.sha256(raw).hexdigest() == item["sha256"]
+    f.write_bytes(b"invalidated test input")
+    try:
+        wb["portable_copy"](packet, [folder])
+    except ValueError as exc:
+        assert "Changed media" in str(exc)
+    else:
+        raise AssertionError("accepted changed bytes")
+    for p in folder.glob("*.wav"):
+        p.unlink()
+    html = wb["render"](packed)
+    assert "file:" not in html and "connect-src 'none'" in html
+    output = folder / "offline.html"
+    output.write_text(html)
+    with sync_playwright() as pw:
+        for engine in ("chromium", "webkit"):
+            browser = getattr(pw, engine).launch()
+            page = browser.new_page(offline=True, service_workers="block")
+            errors = []
+            page.on("pageerror", lambda e: errors.append(str(e)))
+            page.goto(output.as_uri())
+            assert page.locator("#title").text_content().startswith("sg-02")
+            assert page.locator("#context").is_hidden()
+            # Exercise only the player and the reveal lock. Never attest or submit.
+            page.evaluate("""() => {
+                const t = document.createElement("button");
+                t.id = "playtest"; t.textContent = "Test";
+                t.onclick = () => document.getElementById("audio").play();
+                document.body.prepend(t);
+            }""")
+            page.locator("#audio").evaluate("a=>{a.muted=true}")
+            page.click("#playtest")
+            page.wait_for_function("document.getElementById('audio').ended",timeout=8000)
+            assert page.is_disabled("#reveal")
+            page.locator("#audio").evaluate("a=>{a.muted=false}")
+            page.click("#playtest")
+            page.wait_for_function("!document.getElementById('reveal').disabled",timeout=8000)
+            page.click("#reveal")
+            assert page.locator("#context").is_hidden()
+            page.fill("#heard", "SILENT TEST ONLY")
+            page.click("#reveal")
+            page.wait_for_function("document.querySelector('#panels img')?.naturalWidth>0",timeout=8000)
+            assert page.locator("#heard").evaluate("e=>e.readOnly")
+            assert page.locator("#en").text_content()==by_id["sg-02"]["scenes"][0]["lines"][0]["en"]
+            page.click("#next")
+            assert page.locator("#heard").is_editable() and not page.input_value("#heard")
+            assert page.is_disabled("#reveal") and page.locator("#context").is_hidden()
+            assert not errors, errors
+            print(f"PASS BPC offline {engine}: {lines} silence mappings, {panels} panel hashes, changed bytes rejected, mute and transcript locks. NO LISTENING.",flush=True)
+            browser.close()

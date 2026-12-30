@@ -1,5 +1,6 @@
 // Build the alternate revised manuscript, preserving every canonical comic and audio ID.
 import fs from 'node:fs';
+import {checkAudioApproval} from './backpackers-audio-approval.mjs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
@@ -290,6 +291,7 @@ const clean=targets.map(e=>{
  // Only explicitly verified, versioned assets earn a count; stale approvals fail the build.
  if(release){
   if(row.status!=='script'||release.scriptSha256!==scriptSha256)throw Error('Stale or invalid release '+e.id);
+  checkAudioApproval(e.id,release);
   const approved=(a,kind)=>{
    if(!a)return false;
    if(a.verified!==true||!/^[a-z0-9][a-z0-9._-]*$/i.test(a.version||'')||!a.checkedAt||!Array.isArray(a.assets)||!a.assets.length||

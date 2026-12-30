@@ -137,11 +137,13 @@ def validate(data, docs):
                  and isinstance(r['notes'], str), 'Heard text differs')
             played = r['playbackObservedSeconds']
             need(type(played) in (int,float) and math.isfinite(played)
-                 and played >= max(c['seconds']-.35,c['seconds']*.9)-.00501, 'Insufficient playback')
+                 and max(c['seconds']-.35,c['seconds']*.9)-.00501 <= played <= c['seconds']+.00501,
+                 'Invalid observed playback')
             need(datetime.fromisoformat(r['reviewedAt'].replace('Z','+00:00')).tzinfo is not None, 'Invalid review time')
             who(r['reviewer'])
             rows[k] = r
         need(rows.keys() == clips.keys(), 'Incomplete coverage')
+        need(len({who(r['reviewer']) for r in rows.values()}) == 1, 'Mixed reviewers within a draft')
         passed.append(rows)
     for k in clips:
         need(who(passed[0][k]['reviewer']) != who(passed[1][k]['reviewer']), 'Same reviewer on both drafts')
@@ -215,7 +217,16 @@ def main():
                 need(sha(dest.read_bytes()) == c['sha256'],'Copied audio differs')
                 assets.append({k:c[k] for k in ('lineId','sceneId','speaker','en','ja','seconds','sha256')} | {'path':rel})
                 evidence.append({'lineId':line,'voiceIdentity':c['voiceIdentity'],'candidateVoice':c['candidateVoice'],'delivery':c['delivery'],'reviews':[r[(eid,line)] for r in reviews]})
+            # Bind the proposal to exactly these bytes and panel order, without granting approval.
+            binding = json.dumps({'release': manifest[eid], 'audio': {'version':version,'assets':assets}},
+                                 ensure_ascii=False).encode()
+            digest = subprocess.check_output(['node','--input-type=module','-e',
+                "import {mediaDigest} from './scripts/backpackers-audio-approval.mjs';"
+                "import fs from 'node:fs';const {release,audio}=JSON.parse(fs.readFileSync(0,'utf8'));"
+                "process.stdout.write(mediaDigest({...release,audio}));"], input=binding, cwd=ROOT).decode()
+            need(re.fullmatch(r'[0-9a-f]{64}',digest), 'Invalid proposed media digest')
             changes[eid] = {'expectedScriptSha256':ep['scriptSha256'],'expectedMangaVersion':ep['mangaVersion'],
+                'expectedMediaSha256':digest,
                 'proposedAudio':{'version':version,'format':'lines','verified':False,
                 'review':'Private stage only; actual independent listening and rights gate still required.',
                 'source':'Kokoro-82M v1.0 candidate; model Apache-2.0 / wrapper MIT.','assets':assets},'reviewEvidence':evidence}
@@ -225,7 +236,8 @@ def main():
              'productionApproved':False,'episodes':changes,'instructions':[
              'Not a mergeable release manifest; keep this review evidence private.',
              'Release operator must confirm genuine independent listening, stable cast, rights and approved costs; review records alone do not prove this.',
-             'Check remote main and competing runs, copy only new verified version paths, then construct the actual audio entry with verified=true and checkedAt of approval.',
+             'Check remote main and competing runs. Copy only newly approved version paths. Replace the private placeholder review with a public summary. Set verified and checkedAt only after final approval.',
+             'Bind the final public audio entry to the reviewed mangaVersion and scriptSha256. No raw review notes or reviewer identities in the public manifest.',
              'Regenerate and run full checks and Pages deployment; mark published only after real public playback and reader/navigation checks.']}
         write(tmp/'release-preparation.json',(json.dumps(doc,ensure_ascii=False,indent=2)+'\n').encode())
         no_replace(tmp,output)
@@ -244,7 +256,7 @@ def self_test():
     a={'schema':1,'status':STATUS,'modelPins':d['modelPins'],'productionApproved':False,'records':[r]}
     b=copy.deepcopy(a); b['records'][0]['reviewer']='Fixture B'
     validate(d,[a,b])
-    for key,val in [('reviewer','Ｆixture A'),('sha256','e'*64),('panelSha256',['e'*64]),('scriptSha256','e'*64),('mangaVersion','old'),('attested',False),('recommendation','revise'),('heard','Something else'),('playbackObservedSeconds',.1),('checks',dict.fromkeys(CHECKS,False))]:
+    for key,val in [('reviewer','Ｆixture A'),('sha256','e'*64),('panelSha256',['e'*64]),('scriptSha256','e'*64),('mangaVersion','old'),('attested',False),('recommendation','revise'),('heard','Something else'),('playbackObservedSeconds',.1),('playbackObservedSeconds',1.1),('checks',dict.fromkeys(CHECKS,False))]:
         bad=copy.deepcopy(b);bad['records'][0][key]=val
         try: validate(d,[a,bad])
         except ValueError: continue
@@ -253,6 +265,16 @@ def self_test():
         try: validate(d,[a,bad])
         except ValueError: continue
         raise AssertionError('Accepted invalid draft')
+    multi = copy.deepcopy(d)
+    multi['episodes'][0]['clips'].append({**c,'lineId':'sg-01-l02'})
+    docs = copy.deepcopy([a,b])
+    for doc in docs:
+        doc['records'].append({**doc['records'][0],'lineId':'sg-01-l02'})
+    validate(multi,docs)
+    docs[1]['records'][1]['reviewer']='Fixture C'
+    try: validate(multi,docs)
+    except ValueError: pass
+    else: raise AssertionError('Mixed draft accepted')
     with tempfile.TemporaryDirectory() as dirname:
         base=Path(dirname).resolve();f=base/'a.json';write(f,b'{}');assert read(f)==b'{}'
         try: write(f,b'overwrite')

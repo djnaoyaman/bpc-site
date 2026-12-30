@@ -32,3 +32,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BASE_SHA: ${{ github.event.before }}
         run: python tests/bpc-live-reader.py
+      - name: Test offline BPC review handoff with silence and public panels
+        run: python tests/bpc-portable-review.py

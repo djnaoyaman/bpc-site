@@ -1,12 +1,33 @@
 // Verify complete corpus, language fields and original-publication invariants.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {checkAudioApproval,mediaDigest} from './backpackers-audio-approval.mjs';
 import path from 'node:path';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
 import data from '../rewrite/data.mjs';
 import {episodes,dialogue,phrases} from '../data/content.mjs';
+// In-memory validation fixture only. Never write mock review data to the manifest.
+{
+ const line='test-01-l01',version='test-01-audio-v1';
+ const fake={scriptSha256:'1'.repeat(64),manga:{verified:true,version:'test',artDirection:{status:'pass',version:'test'},
+  scenes:[[{panel:1}]],assets:[{panel:1,sha256:'2'.repeat(64)}]},
+  audio:{version,verified:true,format:'lines',review:'Synthetic unit test',checkedAt:'2026-01-01T00:00:00Z',
+   approval:{independentListeners:2,cast:true,rights:true,pronunciation:true,performance:true,sync:true,lines:[line]},
+   assets:[{lineId:line,sceneId:'test-01-s01',path:'rewrite/versions/'+version+'/'+line+'.wav',sha256:'3'.repeat(64),seconds:1}]}};
+ fake.audio.approval.mediaSha256=mediaDigest(fake);
+ checkAudioApproval('test-01',fake);
+ for(const change of [
+  r=>r.audio.review=true,r=>r.audio.review='Private stage only',r=>r.audio.approval.independentListeners=1,
+  r=>r.audio.approval.rights=false,r=>r.audio.approval.lines=[],r=>r.manga.assets[0].sha256='4'.repeat(64),
+  r=>r.scriptSha256='5'.repeat(64),r=>r.audio.assets[0].sha256='6'.repeat(64),
+  r=>{r.audio.assets[0].path+='#bad';r.audio.approval.mediaSha256=mediaDigest(r)}
+ ]){
+  const stale=structuredClone(fake);change(stale);
+  assert.throws(()=>checkAudioApproval('test-01',stale),/audio/);
+ }
+}
 const stats=JSON.parse(fs.readFileSync(new URL('../rewrite/status.json',import.meta.url),'utf8'));
 // Browser modules must be cache-keyed by their bytes, not the last manual release label.
 const rewriteFile=file=>fs.readFileSync(new URL('../rewrite/'+file,import.meta.url));
@@ -185,11 +206,18 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    return {...panel,path:asset.path.slice('rewrite/'.length),width:asset.width,height:asset.height};
   })),'Published panel descriptions and artwork match the review '+id);
  }
+ checkAudioApproval(id,release);
  if(release.audio){
   release.audio.assets.forEach(hashFile);
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);
-  assert.deepEqual(ep.recording.lines.map(l=>l.path),release.audio.assets.map(a=>a.path.slice('rewrite/'.length)),id);
+  const dialogueRows=ep.scenes.flatMap((s,i)=>s.lines.map(l=>({...l,sceneId:id+'-s'+String(i+1).padStart(2,'0')})));
+  assert.equal(dialogueRows.length,release.audio.assets.length,id);
+  assert.deepEqual(ep.recording.lines,release.audio.assets.map((a,i)=>{
+   const {lineId,sceneId,path,seconds,speaker,en,ja}=a;
+   assert.deepEqual({sceneId,speaker,en,ja},dialogueRows[i],id+' '+lineId);
+   return {lineId,sceneId,path:path.slice('rewrite/'.length),seconds};
+  }),id);
  }else assert.equal(ep.recording,undefined,id);
 }
 const costume=JSON.parse(fs.readFileSync(new URL('../editorial/rewrite/costume-studies.json',import.meta.url),'utf8'));

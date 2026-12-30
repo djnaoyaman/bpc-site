@@ -5,6 +5,9 @@ Reads local candidate batches and current manuscript/publication manifest.
 Creates a single private HTML draft-review interface, never changes release state.
 """
 import argparse
+import base64
+import copy
+from urllib.parse import unquote, urlsplit
 import hashlib
 import json
 import os
@@ -113,6 +116,42 @@ def packets(folders, ids, limit):
             "crossBatchVoiceReuse": checked["crossBatchVoiceReuse"]}
 
 
+def portable_copy(data, folders):
+    """Copy only the selected lines and panels without sharing local paths."""
+    out = copy.deepcopy(data)
+    budget = 64 * 1024 * 1024
+    allowed = {private(p) for p in folders}
+
+    def pack(item, mime):
+        nonlocal budget
+        u = urlsplit(item["url"])
+        path = Path(unquote(u.path))
+        require(u.scheme == "file" and not (u.netloc or u.query or u.fragment)
+                and path.resolve() == path and path.is_file(), "Invalid local asset")
+        if mime == "audio/wav":
+            require(path.parent in allowed and path.name == item["lineId"] + ".wav",
+                    "Unexpected candidate source")
+        else:
+            require(ROOT / "rewrite" / "versions" in path.parents and path.suffix == ".webp",
+                    "Unexpected art source")
+        require(0 < path.stat().st_size <= min(budget, 12 * 1024 * 1024),
+                "Media limit exceeded. Select fewer episodes.")
+        raw = path.read_bytes()
+        budget -= len(raw)
+        require(budget >= 0 and hashlib.sha256(raw).hexdigest() == item["sha256"],
+                "Changed media during private export")
+        item["url"] = "data:" + mime + ";base64," + base64.b64encode(raw).decode("ascii")
+
+    for ep in out["episodes"]:
+        for clip in ep["clips"]:
+            pack(clip, "audio/wav")
+        for scene in ep["scenes"].values():
+            for panel in scene["panels"]:
+                pack(panel, "image/webp")
+    out["portable"] = True
+    return out
+
+
 def safe_json(value):
     return (json.dumps(value, ensure_ascii=False)
             .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
@@ -150,6 +189,7 @@ const key = c => c.episode + ":" + c.lineId;
 const checks = ["pronunciation", "naturalness", "identity", "sync"];
 const reviews = new Map();
 const audio = get("audio");
+let blindText = "";
 let idx = 0, played = false, revealed = false, playing = false, prior = 0, total = 0;
 function say(s){get("msg").textContent=s}
 function progress(){
@@ -159,37 +199,39 @@ function progress(){
 }
 function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,panelSha256:c.scene.panels.map(p=>p.sha256)}}
 function openLine(){
-  audio.pause(); played=false; revealed=false; playing=false; prior=0; total=0;
+  audio.pause(); blindText=""; played=false; revealed=false; playing=false; prior=0; total=0;
   const c=lines[idx]; audio.src=c.url; audio.playbackRate=1;
   get("title").textContent=c.episode+" · "+c.lineId;
   get("meta").textContent=[c.ep.title,c.speaker,c.voiceIdentity,c.delivery,c.candidateVoice,c.language].join(" · ");
   const others=(data.crossBatchVoiceReuse[c.candidateVoice]||[]).filter(x=>x!==c.voiceIdentity);
   if(others.length)get("meta").textContent+=" · 同一候補声の他役（要比較） "+others.join(" / ");
-  get("heard").value=""; get("notes").value="";get("reveal").disabled=true;
+  get("heard").readOnly=false;get("heard").value=""; get("notes").value="";get("reveal").disabled=true;
   get("context").hidden=true; get("panels").replaceChildren();
   for(const k of [...checks,"attested"]) get(k).checked=false;
   get("prev").disabled=idx===0;get("next").disabled=idx===lines.length-1;progress();
   say(reviews.has(key(c))?"下書き済み。再検品で上書きできます。":"最初から最後まで音声を聞いてください。");
 }
-audio.addEventListener("playing",()=>{playing=true;prior=audio.currentTime});
+audio.addEventListener("playing",()=>{if(audio.currentTime<0.02)total=0;playing=true;prior=audio.currentTime});
 audio.addEventListener("pause",()=>{playing=false});
 audio.addEventListener("seeking",()=>{playing=false;played=false;total=0;get("reveal").disabled=true});
 audio.addEventListener("seeked",()=>{prior=audio.currentTime;playing=!audio.paused});
+audio.addEventListener("volumechange",()=>{if(audio.muted||audio.volume===0){total=0;played=false;get("reveal").disabled=true}});
 audio.addEventListener("ratechange",()=>{if(audio.playbackRate!==1){total=0;played=false;get("reveal").disabled=true}});
-audio.addEventListener("timeupdate",()=>{let dt=audio.currentTime-prior;if(playing&&audio.playbackRate===1&&dt>0&&dt<1.5)total+=dt;prior=audio.currentTime});
-audio.addEventListener("ended",()=>{const d=audio.duration;played=Number.isFinite(d)&&d>0&&total>=Math.max(d-.35,d*.9);get("reveal").disabled=!played;say(played?"聞こえた内容を記録し、原稿を開いてください。":"通し再生を確認できませんでした。もう一度再生してください。")});
+audio.addEventListener("timeupdate",()=>{let dt=audio.currentTime-prior;if(playing&&!audio.muted&&audio.volume>0&&audio.playbackRate===1&&dt>0&&dt<1.5)total+=dt;prior=audio.currentTime});
+audio.addEventListener("ended",()=>{const d=audio.duration;played=Number.isFinite(d)&&d>0&&total<=d+.005&&total>=Math.max(d-.35,d*.9);get("reveal").disabled=!played;say(played?"聞こえた内容を記録し、原稿を開いてください。":"通し再生を確認できませんでした。もう一度再生してください。")});
 get("reveal").onclick=()=>{
   if(!played||!get("heard").value.trim()){say("通し再生と聞き取った内容の記入が必要です。聞き取れない場合はその旨を記録してください。");return}
-  if(revealed)return;revealed=true;
+  if(revealed)return;
+  blindText=get("heard").value.trim();get("heard").readOnly=true;revealed=true;
   const c=lines[idx]; get("en").textContent=c.en;get("ja").textContent=c.ja;get("narration").textContent=c.scene.text;
   for(const p of c.scene.panels){const img=document.createElement("img");img.src=p.url;img.alt=p.alt;get("panels").append(img)}
   get("context").hidden=false;
 };
 function record(recommendation){
-  const c=lines[idx], reviewer=get("reviewer").value.trim(), heard=get("heard").value.trim(), notes=get("notes").value.trim();
+  const c=lines[idx], reviewer=get("reviewer").value.trim(), heard=blindText, notes=get("notes").value.trim();
   const flags=Object.fromEntries(checks.map(k=>[k,get(k).checked]));
   const panelOK=[...get("panels").children].length===c.scene.panels.length&&[...get("panels").children].every(im=>im.complete&&im.naturalWidth>0);
-  if(!played||!revealed||!reviewer||!heard||!get("attested").checked||
+  if(!played||!revealed||!reviewer||!heard||get("heard").value.trim()!==heard||!get("attested").checked||
      (recommendation==="accept"&&(!checks.every(k=>flags[k])||!panelOK))||
      (recommendation==="revise"&&!notes)){say("実聴、検品担当、聞き取り、確認項目、画像表示、または修正メモが未完です。");return}
   reviews.set(key(c),{...proof(c),reviewer,heard,notes,checks:flags,attested:true,recommendation,playbackObservedSeconds:Math.round(total*100)/100,reviewedAt:new Date().toISOString()});
@@ -246,7 +288,11 @@ openLine();'''
 
 
 def render(data):
-    return HTML.replace("__DATA__", safe_json(data), 1).replace("__JS__", JS, 1)
+    template = HTML
+    if data.get("portable"):
+        template = template.replace("file: blob:", "data:").replace(
+            "非公開・音声検品</h1>", "非公開・音声検品</h1><p>音声と原画を内蔵しています。外部への共有・公開は禁止です。</p>")
+    return template.replace("__JS__", JS, 1).replace("__DATA__", safe_json(data), 1)
 
 
 def self_test():
@@ -277,6 +323,8 @@ def main():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--episode", action="append", default=[])
     parser.add_argument("--limit", type=int, default=93)
+    parser.add_argument("--portable", action="store_true",
+                        help="Embed verified WAV and WebP bytes for an offline private handoff")
     parser.add_argument("--self-test", action="store_true")
     args = parser.parse_args()
     if args.self_test:
@@ -291,12 +339,21 @@ def main():
             and parent.is_dir() and stat.S_IMODE(parent.stat().st_mode) & 0o077 == 0,
             "Output must be a new HTML file in a separate private 0700 directory")
     data = packets(args.folders, args.episode, args.limit)
+    if args.portable:
+        require(args.episode, "Portable copies require explicit episode IDs")
+        data = portable_copy(data, args.folders)
+    text = render(data)
     with open(output, "x", encoding="utf-8",
               opener=lambda path, flags: os.open(path, flags | os.O_NOFOLLOW, 0o600)) as f:
-        f.write(render(data))
+        f.write(text)
+        f.flush()
+        os.fsync(f.fileno())
+    digest = hashlib.sha256(text.encode("utf-8")).hexdigest()
+    require(sha(output) == digest, "Written private workbench differs")
     print(json.dumps({"status": STATUS, "episodes": len(data["episodes"]),
                       "lines": sum(len(e["clips"]) for e in data["episodes"]),
                       "excludedNoApprovedManga": data["excluded"],
+                      "portable": args.portable, "workbenchSha256": digest,
                       "productionApproved": False}, ensure_ascii=False))
 
 

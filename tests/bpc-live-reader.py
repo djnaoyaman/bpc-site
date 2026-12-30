@@ -165,6 +165,15 @@ with sync_playwright() as pw:
                 media=[r for u,r in responses.items() if u==src]
                 assert media and media[-1].status in (200,206),(eid,src)
                 assert media[-1].headers.get('content-type','').split(';')[0].startswith('audio/'),(eid,media[-1].headers)
+                # Media elements may request one byte range. Check the complete object separately.
+                asset=manifest[eid]['audio']['assets'][j]
+                assert asset['lineId']==clips[j]['lineId'] and asset['path']=='rewrite/'+clips[j]['path']
+                full=context.request.get(src,max_redirects=0,timeout=20000)
+                try:
+                    assert full.status==200 and full.url==src and 'content-range' not in full.headers,(eid,j)
+                    assert hashlib.sha256(full.body()).hexdigest()==asset['sha256'],(eid,j,'audio SHA')
+                finally:
+                    full.dispose()
                 played+=1
         page.goto(READ+'#sg-01',wait_until='domcontentloaded')
         page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-01']['title'])
@@ -175,5 +184,5 @@ with sync_playwright() as pw:
         page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-01']['title'])
         assert page.url==READ+'#sg-01'
         assert not errors,errors
-        print(f'PASS public BPC {engine}: exact {SHA}, 332 IDs, {len(selection)} episode DOMs, {panels} decoded panels, {lines_checked} audio mappings, {played} actual media play tests (NOT audible review)',flush=True)
+        print(f'PASS public BPC {engine}: exact {SHA}, 332 IDs, {len(selection)} episode DOMs, {panels} decoded panels, {lines_checked} audio mappings, {played} actual media play + full SHA tests (NOT audible review)',flush=True)
         context.close(); browser.close()

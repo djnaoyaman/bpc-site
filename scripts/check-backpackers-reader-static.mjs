@@ -36,7 +36,9 @@ for(const [i,r] of data.episodes.entries()){
  const spoken=[...h.matchAll(/<div class="dialogue"><span class="speaker">(.*?)<\/span><p lang="en">(.*?)<\/p><p lang="ja" class="translation" hidden>(.*?)<\/p>/gs)].map(x=>x.slice(1));assert.deepEqual(spoken,r.scenes.flatMap(s=>s.lines.map(l=>[l.speaker,l.en,l.ja].map(htmlEscape))),id+' speaker and bilingual text');
  if(r.art){const rendered=[...h.matchAll(/<img src="\.\/([^\"]+)" alt="([^\"]*)" [^>]*?width="(\d+)" height="(\d+)"/g)].map(x=>[x[1],x[2],Number(x[3]),Number(x[4])]);assert.deepEqual(rendered,r.art.scenes.flat().map(p=>[htmlEscape(p.path),htmlEscape(p.alt),p.width,p.height]),id+' rendered panel URL, alt, size');}
  const pc=(r.art?.scenes||r.artProof?.scenes||[]).flat().length;assert.equal(count(h,/<button class="panel-open"/g),pc,id+' render panels');panels+=pc;
+ assert.equal(count(h,/class="listen-bar"/g),Number(r.media.audio),id+' playlist limited to verified recordings');
  if(r.media.audio){
+  assert.equal(n,r.recording.lines.length,id+' continuous playback covers every line');
   assert.ok(h.includes('合成音声（Kokoro）'),id+' synthetic voice credit');
   assert.deepEqual([...h.matchAll(/<audio controls preload="none" src="\.\/([^"]+)"/g)].map(x=>x[1]),r.recording.lines.map(l=>l.path),id+' audio order');
  }

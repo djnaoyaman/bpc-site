@@ -63,3 +63,15 @@ html:has(.panel-dialog[open]){overflow:hidden}
 @media(min-width:651px){.study-image{aspect-ratio:3/2;overflow:hidden}.study-image img{width:100%;height:100%;object-fit:contain}}
 
 .filter>.unread-filter{display:inline-flex;align-items:center;gap:7px;min-height:44px;cursor:pointer;font-size:14px;color:var(--muted)}.unread-filter input{accent-color:#4c5b48}
+
+.listen-bar{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;padding:8px 12px;background:#202222;color:#fffdf7;border-bottom:3px solid #cda05a;font-size:14px}
+.listen-bar button{border:0;border-radius:5px;background:#f1ca84;color:#202222;font-weight:700;cursor:pointer;padding:6px 12px;min-height:44px}
+.listen-bar output{flex:1;font-variant-numeric:tabular-nums;line-height:1.35;overflow-wrap:anywhere}
+.listen-bar label{display:flex;align-items:center;gap:5px;min-height:44px;cursor:pointer}
+.listen-bar input{margin:0;width:18px;height:18px;accent-color:#f1ca84}
+.listen-bar :focus-visible{outline:2px solid white;outline-offset:3px}
+.dialogue.speaking{border-color:#855213;background:#fff1cc;box-shadow:inset 0 0 0 1px #af813c}
+.manuscript:has(.listen-bar) .scenes :focus{scroll-margin-top:112px}
+@media(max-width:480px){.listen-bar{margin-inline:-12px;gap:4px 8px;padding:6px 9px;font-size:13px}}
+@media(max-height:380px){.listen-bar{position:static}}
+@media print{.listen-bar{display:none}}

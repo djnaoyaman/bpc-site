@@ -166,6 +166,7 @@ with sync_playwright() as pw:
             clips=ep.get('recording',{}).get('lines',[])
             players=page.locator('.dialogue audio')
             assert players.count()==len(clips),eid
+            assert page.locator('.listen-bar').count()==int(eid in audio_ids),eid
             if eid not in audio_ids:
                 assert not clips,eid
                 continue
@@ -173,6 +174,35 @@ with sync_playwright() as pw:
             actual=players.evaluate_all('''ns=>ns.map(a=>{const d=a.closest('.dialogue');return [a.getAttribute('src'),a.getAttribute('aria-label'),d.querySelector('.speaker').textContent,d.querySelector('p[lang=en]').textContent,d.querySelector('p[lang=ja]').textContent,a.controls]})''')
             assert actual==[['./'+c['path'],l['speaker']+'の英語音声',l['speaker'],l['en'],l['ja'],True]
                             for c,l in zip(clips,lines)],eid
+            if eid=='th-05':
+                # Capture the real, user-initiated continuous player and observe actual playback.
+                page.evaluate("""() => {
+                  window.queueStarts=[];
+                  const original=HTMLMediaElement.prototype.play;
+                  HTMLMediaElement.prototype.play=function(){
+                    if(!this.isConnected && this.tagName==='AUDIO'){
+                      this.muted=true;
+                      if(!window.queuePlayer){
+                        window.queuePlayer=this;
+                        this.addEventListener('playing',()=>queueStarts.push(this.currentSrc));
+                      }
+                    }
+                    return original.apply(this,arguments);
+                  };
+                  window.restorePlay=()=>{HTMLMediaElement.prototype.play=original};
+                }""")
+                button=page.locator('.listen-bar button')
+                button.click()
+                page.wait_for_function("window.queuePlayer?.currentTime>0 && document.querySelector('.dialogue.speaking')")
+                button.click()
+                assert page.evaluate('queuePlayer.paused')
+                button.click()
+                page.wait_for_function("src=>queuePlayer.src===src && queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[1].matches('.speaking')",arg=READ+clips[1]["path"],timeout=20000)
+                assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips[:2]]
+                button.click()
+                assert page.evaluate('queuePlayer.paused')
+                page.evaluate('restorePlay()')
+                print(f'PASS playlist {engine}: first two English lines, pause/resume, active dialogue',flush=True)
             lines_checked+=len(clips)
             indices=range(len(clips)) if eid in changed_audio else sorted({0,len(clips)-1})
             for j in indices:

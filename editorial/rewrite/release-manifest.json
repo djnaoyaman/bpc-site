@@ -10984,7 +10984,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "a5f6dbbe4b20029226c576161b8dce44f867a874358daa959585d256e4fb5313",
@@ -11306,7 +11306,10 @@
           ],
           "mediaSha256": "45b7cb7113bad6f49a5c89663ca144881faff7513c8124ed0b0d32962aaddd76"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T05:55:38+09:00",
+      "publicCommit": "1a18ac8a54392f83a3028191c3fc180531809b7e",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-08"
     },
     "th-09": {
       "scriptSha256": "924f9decaeaac40768d0b86de606fd0f5fedff47c533dd586da944d675a555da",
@@ -11486,7 +11489,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "th-09-manga-v1",
@@ -11794,7 +11797,10 @@
           ],
           "mediaSha256": "6fbe43ae825f8c392a1072899415df8bdbf596d395d028304570c2f84d38b9f8"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T05:55:38+09:00",
+      "publicCommit": "1a18ac8a54392f83a3028191c3fc180531809b7e",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-09"
     },
     "th-10": {
       "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",

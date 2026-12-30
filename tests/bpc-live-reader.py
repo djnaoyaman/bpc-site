@@ -174,10 +174,10 @@ with sync_playwright() as pw:
             actual=players.evaluate_all('''ns=>ns.map(a=>{const d=a.closest('.dialogue');return [a.getAttribute('src'),a.getAttribute('aria-label'),d.querySelector('.speaker').textContent,d.querySelector('p[lang=en]').textContent,d.querySelector('p[lang=ja]').textContent,a.controls]})''')
             assert actual==[['./'+c['path'],l['speaker']+'の英語音声',l['speaker'],l['en'],l['ja'],True]
                             for c,l in zip(clips,lines)],eid
-            if eid=='th-05':
+            if eid in {'sg-01','th-05'} or (eid in changed_audio and len(clips)>=2):
                 # Capture the real, user-initiated continuous player and observe actual playback.
                 page.evaluate("""() => {
-                  window.queueStarts=[];
+                  window.queuePlayer=null; window.queueStarts=[];
                   const original=HTMLMediaElement.prototype.play;
                   HTMLMediaElement.prototype.play=function(){
                     if(!this.isConnected && this.tagName==='AUDIO'){
@@ -202,7 +202,7 @@ with sync_playwright() as pw:
                 button.click()
                 assert page.evaluate('queuePlayer.paused')
                 page.evaluate('restorePlay()')
-                print(f'PASS playlist {engine}: first two English lines, pause/resume, active dialogue',flush=True)
+                print(f'PASS playlist {engine} {eid}: first two English lines, pause/resume, active dialogue',flush=True)
             lines_checked+=len(clips)
             indices=range(len(clips)) if eid in changed_audio else sorted({0,len(clips)-1})
             for j in indices:

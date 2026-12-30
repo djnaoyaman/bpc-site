@@ -326,7 +326,8 @@ const clean=targets.map(e=>{
     if(!a.review||a.format!=='lines')throw Error('Missing reviewed line recording '+e.id);
     let n=0;
     const expected=row.scenes.flatMap((s,j)=>s.lines.map(l=>({lineId:e.id+'-l'+String(++n).padStart(2,'0'),sceneId:e.id+'-s'+String(j+1).padStart(2,'0'),...l})));
-    if(a.assets.length!==expected.length||new Set(a.assets.map(x=>x.path)).size!==expected.length)throw Error('Recording coverage '+e.id);
+    if(a.assets.length!==expected.length||new Set(a.assets.map(x=>x.path)).size!==expected.length||
+       new Set(a.assets.map(x=>x.sha256)).size!==expected.length)throw Error('Recording coverage '+e.id);
     const lines=a.assets.map((x,i)=>{
      const l=expected[i];
      if(!/\.(mp3|wav|ogg|m4a)$/.test(x.path)||x.lineId!==l.lineId||x.sceneId!==l.sceneId||x.speaker!==l.speaker||x.en!==l.en||x.ja!==l.ja||!Number.isFinite(x.seconds)||x.seconds<0.2)throw Error('Recording line mismatch '+e.id+' '+l.lineId);

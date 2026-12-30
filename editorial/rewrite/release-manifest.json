@@ -877,7 +877,116 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 2,3,4,6。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "sg-01-audio-kokoro-v1-14ceb08ed13b9d5d",
+        "format": "lines",
+        "verified": true,
+        "review": "独立した二担当の全行聴取・台詞と原画の照合に続き、監督が全8本を再聴。レン、マヤ、隣客を聞き分けられる。カヤの発音、隣客の短い間、最後の返答の間を確認。コーヒーを差し出す第5コマは注文と甘さの確認の後。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "sg-01-l01",
+            "sceneId": "sg-01-s01",
+            "speaker": "レン",
+            "en": "What would you recommend for breakfast?",
+            "ja": "朝ごはんなら何がおすすめですか？",
+            "seconds": 2.321333,
+            "sha256": "833ef47fa098ec7e8a69fc2b58a8ef54f157f371a7e2ff1c739b7a4c7d809510",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l01.wav"
+          },
+          {
+            "lineId": "sg-01-l02",
+            "sceneId": "sg-01-s01",
+            "speaker": "マヤ",
+            "en": "Have you ever tried kaya toast?",
+            "ja": "カヤトーストは食べたことある？",
+            "seconds": 1.798,
+            "sha256": "392de976984614f0ea3a71c0822b06dd2d3a31ccf40101b37b4b11a5846ace3b",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l02.wav"
+          },
+          {
+            "lineId": "sg-01-l03",
+            "sceneId": "sg-01-s02",
+            "speaker": "レン",
+            "en": "Do I dip the toast in the eggs?",
+            "ja": "トーストを卵につけるんですか？",
+            "seconds": 2.197333,
+            "sha256": "ab395b9088a4cc79092b60fd64b8ab323268b2ad37bc1ba961604e5e002bb97d",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l03.wav"
+          },
+          {
+            "lineId": "sg-01-l04",
+            "sceneId": "sg-01-s02",
+            "speaker": "隣の客",
+            "en": "That's how I like it. Give it a try.",
+            "ja": "僕はそうするよ。試してみて。",
+            "seconds": 2.174667,
+            "sha256": "de06282a86a1f02240b6d07e3cdf6cf1b7258561993627a1330ba7a2f1c82ffb",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l04.wav"
+          },
+          {
+            "lineId": "sg-01-l05",
+            "sceneId": "sg-01-s03",
+            "speaker": "レン",
+            "en": "Could I have the same coffee as that gentleman, please?",
+            "ja": "あの方と同じコーヒーをお願いします。",
+            "seconds": 3.516,
+            "sha256": "dcb63156c056e51d8412fb519a7cbe8a254633250219d1b02662a3f27f6733e2",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l05.wav"
+          },
+          {
+            "lineId": "sg-01-l06",
+            "sceneId": "sg-01-s03",
+            "speaker": "マヤ",
+            "en": "Sure. Would you like it less sweet?",
+            "ja": "いいですよ。甘さは控えめにする？",
+            "seconds": 1.959292,
+            "sha256": "9e1244c752b4dfd4f4e02be9cac44cf8adee4d0bda6c57e188f6b293d4bcfb23",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l06.wav"
+          },
+          {
+            "lineId": "sg-01-l07",
+            "sceneId": "sg-01-s04",
+            "speaker": "マヤ",
+            "en": "Where are you heading today?",
+            "ja": "今日はどこへ行くの？",
+            "seconds": 1.351292,
+            "sha256": "e9a6c6ad678f80726d2a1b43458e7712c88cbcca7e5641f5a803a3825e3020c8",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l07.wav"
+          },
+          {
+            "lineId": "sg-01-l08",
+            "sceneId": "sg-01-s04",
+            "speaker": "レン",
+            "en": "I haven't decided yet. That's the best part.",
+            "ja": "まだ決めてない。それが楽しみなんです。",
+            "seconds": 3.157333,
+            "sha256": "8207ee4a6579cd6378c1d075370d3eb7d8ecf03e1b3f1b47d220355baa6b01b0",
+            "path": "rewrite/versions/sg-01-audio-kokoro-v1-14ceb08ed13b9d5d/sg-01-l08.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T01:43:09+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "sg-01-l01",
+            "sg-01-l02",
+            "sg-01-l03",
+            "sg-01-l04",
+            "sg-01-l05",
+            "sg-01-l06",
+            "sg-01-l07",
+            "sg-01-l08"
+          ],
+          "mediaSha256": "fb86c138e310bbdcc89ece09ed19d016d88f5d2bddcf6c9c5be320c469a567ae"
+        }
+      }
     },
     "sg-02": {
       "scriptSha256": "bec5f6b6a80b82e04cf8789b4c5759b0d95c80c659f6893c62bf4c23a7e46f81",
@@ -885,9 +994,9 @@
         "version": "sg-02-manga-v8",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T22:52:48+09:00",
+        "checkedAt": "2026-12-31T01:43:09+09:00",
         "source": "BPCの既刊・人物設定と第6版に基づくオリジナル。第5コマは左手を修正した新規作画。残り7コマは同じ原稿の第6版から継承。",
-        "review": "R99 第6版の解剖上の差戻しを解消。第6版から第5コマの左掌を修正。独立した2担当が8コマを照合。見送りの動作は第3場面冒頭。赤茶の袖、時計、ザックを車内から追い、別れた後の雨と朝食の店まで確認。修正コマは独立検品後の原画から可逆変換し画素差0。音声は別判定。",
+        "review": "R99 第6版の解剖上の差戻しを解消。第6版から第5コマの左掌を修正。独立した2担当が8コマを照合。見送りの動作は第3場面冒頭。赤茶の袖、時計、ザックを車内から追い、別れた後の雨と朝食の店まで確認。修正コマは独立検品後の原画から可逆変換し画素差0。音声は別判定。 R102 再検品。レンの右側袋。1・8はファスナー、2・5は蓋。1の革帯と8の引手も照合し、同じ面の開閉仕様を統一する。",
         "assets": [
           {
             "panel": 1,
@@ -993,8 +1102,8 @@
         "artDirection": {
           "revision": "noir-r16",
           "version": "sg-02-manga-v8",
-          "status": "pass",
-          "checkedAt": "2026-12-30T22:52:48+09:00",
+          "status": "recheck",
+          "checkedAt": "2026-12-31T01:43:09+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -1005,7 +1114,7 @@
             7,
             8
           ],
-          "notes": "第6版から第5コマの左掌を修正。独立した2担当が8コマを照合。見送りの動作は第3場面冒頭。赤茶の袖、時計、ザックを車内から追い、別れた後の雨と朝食の店まで確認。",
+          "notes": "第6版から第5コマの左掌を修正。独立した2担当が8コマを照合。見送りの動作は第3場面冒頭。赤茶の袖、時計、ザックを車内から追い、別れた後の雨と朝食の店まで確認。 R102 再検品。レンの右側袋。1・8はファスナー、2・5は蓋。1の革帯と8の引手も照合し、同じ面の開閉仕様を統一する。",
           "references": [
             "sg-02-manga-v4/panel-02",
             "sg-02-manga-v4/panel-03",
@@ -1024,7 +1133,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "pass"
+            "continuity": "recheck"
           },
           "panelNotes": [
             {
@@ -8911,9 +9020,9 @@
         "version": "th-02-manga-v1",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-27T12:53:00+09:00",
+        "checkedAt": "2026-12-31T01:43:09+09:00",
         "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照し、架空の場面を描写。",
-        "review": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。",
+        "review": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。 R102 再検品。ノックの青布が2の左手首から3の右手首へ移る。1の鞄を探る人物、6から7の卓面も再照合。",
         "assets": [
           {
             "panel": 1,
@@ -9019,8 +9128,8 @@
         "artDirection": {
           "revision": "noir-r16",
           "version": "th-02-manga-v1",
-          "status": "pass",
-          "checkedAt": "2026-12-27T12:53:00+09:00",
+          "status": "recheck",
+          "checkedAt": "2026-12-31T01:43:09+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -9031,7 +9140,7 @@
             7,
             8
           ],
-          "notes": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。",
+          "notes": "R16の独立8コマ。既刊ウェイクの端正な長い顔、右白袖口、左暗朱、v3の四方向の形状（長い布の折り・大きな肩・細い脚・鋭い靴）を照合して第2話の確定ルックとして採用。立つ3と座る4で肩と左の赤を継続。ノックの青い左手首と髪、ラットの前掛けと結い髪、レンの黒紺・茶ザック。重く締まった明暗と青灰・黄土の場面別配分、道具の寄り/全身登場/会話/夜を確認。5のウェイクの後ろ姿の左右矛盾、6のラットの別屋台混入を修正。全巻最終校了と音声は未了。 R102 再検品。ノックの青布が2の左手首から3の右手首へ移る。1の鞄を探る人物、6から7の卓面も再照合。",
           "references": [
             "comic-art-direction.md",
             "data/noir-art.mjs：既刊レン",
@@ -9045,7 +9154,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "pass"
+            "continuity": "recheck"
           },
           "panelNotes": [
             {

@@ -1,4 +1,4 @@
-import data from './data.mjs?v=2e84c2e00a195601';
+import data from './data.mjs?v=f51ccac10e22319d';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -6,7 +6,7 @@ const full=eps.filter(r=>r.status==='script').length, outline=eps.length-full;
 const recheck=eps.filter(r=>r.artReview?.status==='recheck').length;
 const manga=eps.filter(r=>r.media?.manga).length, audio=eps.filter(r=>r.media?.audio).length, complete=eps.filter(r=>r.media?.published).length;
 const original=r=>'../journeys/'+r.countryId+'/'+r.id+'/';
-const status=r=>r.media?.published?'完成版':r.media?.manga?'新漫画・脚本':r.artReview?.status==='recheck'?'漫画再検品中':r.media?.audio?'新音声・脚本':r.status==='script'?'日英脚本':'構成稿';
+const status=r=>r.media?.published?'完成版':r.media?.manga&&r.media?.audio?'新漫画・音声':r.media?.manga?'新漫画・脚本':r.artReview?.status==='recheck'?'漫画再検品中':r.media?.audio?'新音声・脚本':r.status==='script'?'日英脚本':'構成稿';
 const flag=r=>'<span class="status '+r.status+'">'+status(r)+'</span>';
 // This draft reader keeps its own on-device progress. Never overwrite original comic bookmarks.
 const progressKey='bpc.rewrite.reader.v1';
@@ -53,7 +53,7 @@ function source(r){
 }
 function renderIndex(){
  document.title='バックパッカーズシンドローム 改稿版 | Road Talk';
- main.innerHTML='<section class="intro"><p class="kicker">BACKPACKERS SYNDROME</p><h1 tabindex="-1">もう一度、<br>あの街へ。</h1><p class="lead">物語を旅そのものへ戻す。'+(outline?'全'+eps.length+'話の新構成を公開しています。':'全'+eps.length+'話の日英読書脚本を読めます。')+'</p><div class="metrics"><div><strong>'+full+'</strong><span>話の脚本初稿</span></div><div><strong>'+manga+'</strong><span>話の美術合格</span></div><div><strong>'+audio+'</strong><span>話の新音声</span></div></div>'+resume()+'<div class="intro-links">'+(audio?'<a class="primary" href="#'+eps.find(r=>r.media.audio).id+'">漫画と英語音声を楽しむ</a>':'')+'<a class="primary" href="#sg-01">第1話から改稿脚本を読む</a><a href="../journeys/">既存のカラー漫画を読む</a></div><p class="notice">改稿版は'+(outline?'構成稿と日英脚本の制作途中です。':'全話の脚本初稿を収載しています。読み直し・深化を継続中です。')+(recheck?'新漫画のうち '+recheck+' 話は美術再検品中です。':'')+'新脚本と漫画・音声が揃い、本番検証済みの完成話は '+complete+' / '+eps.length+' 話。既存の漫画・音声とは別の版です。</p></section><section class="contents" aria-labelledby="contents-heading"><h2 id="contents-heading">全31地域編</h2><div class="filter"><label for="search">地域・題名・話数・台詞で探す</label><input type="search" id="search" autocomplete="off" placeholder="第116話、エジプト 1、coffee など" value="'+e(search)+'">'+((manga||recheck||audio||outline)?'<fieldset><legend>読める版で絞る</legend>'+stageOptions.map(([id,label])=>'<label><input type="radio" name="stage" value="'+id+'"'+(stage===id?' checked':'')+'>'+label+'</label>').join('')+'</fieldset>':'')+'<label class="unread-filter"><input type="checkbox" id="unread-only"'+(unreadOnly?' checked':'')+'>未読の脚本だけ</label></div><p id="matches" role="status"></p><div id="arc-list"></div></section>';
+ main.innerHTML='<section class="intro"><p class="kicker">BACKPACKERS SYNDROME</p><h1 tabindex="-1">もう一度、<br>あの街へ。</h1><p class="lead">物語を旅そのものへ戻す。'+(outline?'全'+eps.length+'話の新構成を公開しています。':'全'+eps.length+'話の日英読書脚本を読めます。')+'</p><div class="metrics"><div><strong>'+full+'</strong><span>話の脚本初稿</span></div><div><strong>'+manga+'</strong><span>話の美術合格</span></div><div><strong>'+audio+'</strong><span>話の新音声</span></div></div>'+resume()+'<div class="intro-links">'+eps.filter(r=>r.media.audio).slice(0,4).map(r=>'<a class="primary" href="#'+e(r.id)+'">第'+r.number+'話を読んで聴く</a>').join('')+(eps[0].media.audio?'':'<a class="primary" href="#sg-01">第1話から改稿脚本を読む</a>')+'<a href="../journeys/">既存のカラー漫画を読む</a></div><p class="notice">改稿版は'+(outline?'構成稿と日英脚本の制作途中です。':'全話の脚本初稿を収載しています。読み直し・深化を継続中です。')+(recheck?'新漫画のうち '+recheck+' 話は美術再検品中です。':'')+'新脚本と漫画・音声が揃い、本番検証済みの完成話は '+complete+' / '+eps.length+' 話。既存の漫画・音声とは別の版です。</p></section><section class="contents" aria-labelledby="contents-heading"><h2 id="contents-heading">全31地域編</h2><div class="filter"><label for="search">地域・題名・話数・台詞で探す</label><input type="search" id="search" autocomplete="off" placeholder="第116話、エジプト 1、coffee など" value="'+e(search)+'">'+((manga||recheck||audio||outline)?'<fieldset><legend>読める版で絞る</legend>'+stageOptions.map(([id,label])=>'<label><input type="radio" name="stage" value="'+id+'"'+(stage===id?' checked':'')+'>'+label+'</label>').join('')+'</fieldset>':'')+'<label class="unread-filter"><input type="checkbox" id="unread-only"'+(unreadOnly?' checked':'')+'>未読の脚本だけ</label></div><p id="matches" role="status"></p><div id="arc-list"></div></section>';
  document.querySelector('#search').addEventListener('input',ev=>{search=ev.target.value;renderResults()});
  document.querySelector('#unread-only').addEventListener('change',ev=>{unreadOnly=ev.target.checked;renderResults()});
  document.querySelectorAll('[name=stage]').forEach(el=>el.addEventListener('change',ev=>{stage=ev.target.value;renderResults()}));
@@ -318,7 +318,7 @@ function route(focus=false){
  }
  if(!focus)return;
 
- const linkSelectors={resume:'.resume-link',intro:'.intro-links .primary'};
+ const linkSelectors={resume:'.resume-link',intro:'.intro-links .primary[href="#'+(map.has(previousLink?.id)?CSS.escape(previousLink.id):'')+'"]'};
  const returnLink=previousLink?.kind==='episode'
   ?main.querySelector('.episodes a[href="#'+CSS.escape(previousLink.id)+'"]')
   :previousLink&&main.querySelector(linkSelectors[previousLink.kind]);

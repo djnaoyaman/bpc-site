@@ -241,6 +241,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
  checkAudioApproval(id,release);
  if(release.audio){
   release.audio.assets.forEach(hashFile);
+  assert.equal(new Set(release.audio.assets.map(c=>c.sha256)).size,release.audio.assets.length,'Duplicate recording '+id);
+  if(id==='sg-01'&&release.audio.version==='sg-01-audio-kokoro-v1-14ceb08ed13b9d5d'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "マヤ", "レン", "隣の客", "レン", "マヤ", "マヤ", "レン"]);
+   assert.equal(mediaDigest(release),'fb86c138e310bbdcc89ece09ed19d016d88f5d2bddcf6c9c5be320c469a567ae','SG01 reviewed breakfast scene, panels and eight recordings');
+  }
   if(id==='th-05'&&release.audio.version==='th-05-audio-kokoro-v1-460d90c2ccd2a357'){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),['レン','パット','ノック','パット','ラット','パット','レン','パット','レン','パット']);
    assert.equal(mediaDigest(release),'e0466bedfae4bd74f37527432f0c67f3de38bc8634ec2a1463fabe5705551f98','TH05 reviewed text, panels and ten recordings');

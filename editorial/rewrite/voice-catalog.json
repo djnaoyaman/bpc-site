@@ -840,7 +840,7 @@
       "auditionCues": [
         {
           "episode": "au-01",
-          "scriptSha256": "39f5698a3d83a41302cbd2702e995fe53e0e73714e425217806669cb5350cab2",
+          "scriptSha256": "bec74148223c85685c23804ebb8856bdcfcf4b3d8fd83bf092413779995f6cfa",
           "lineId": "au-01-l05",
           "sceneId": "au-01-s03",
           "speaker": "ネル",
@@ -851,7 +851,7 @@
         },
         {
           "episode": "au-08",
-          "scriptSha256": "5c266858ce3c55efb27243e4ed750c59a5ffe77bf12dc6dc290fe1969eca9d5e",
+          "scriptSha256": "aac25215f3eb98bd012cd24effe18edeb62de2fc9630ff9ddce8efef47427400",
           "lineId": "au-08-l31",
           "sceneId": "au-08-s13",
           "speaker": "ネル",
@@ -1365,7 +1365,7 @@
       "auditionCues": [
         {
           "episode": "uz-01",
-          "scriptSha256": "e729ae0dcfe15e569e67239f5ab552a0953ebaaabdfe5d876b3518177acfa14e",
+          "scriptSha256": "c8604bfd252828bd928892575f3eebb2cdf0a14c4a83aefb319095f82d1ac421",
           "lineId": "uz-01-l07",
           "sceneId": "uz-01-s04",
           "speaker": "ナヴォ",
@@ -1376,7 +1376,7 @@
         },
         {
           "episode": "neva-07",
-          "scriptSha256": "443a0615b25074b048798abd52b29a18323258905dc5bdc60885e7c4dbaacb04",
+          "scriptSha256": "13355a9528549d551dff14e370b7c635d7246b7e81e8732eb375cb36b34666ce",
           "lineId": "neva-07-l20",
           "sceneId": "neva-07-s08",
           "speaker": "ナヴォ",
@@ -1555,7 +1555,7 @@
         },
         {
           "episode": "neva-08",
-          "scriptSha256": "6210d69b746469543b9a78fd427cea33f7bfd911d6cbc5a51fdc640bacbcc5cd",
+          "scriptSha256": "e5d556b97bda3f413421bb9baf137ffb0e6293f0938642edd95ddd460d350e12",
           "lineId": "neva-08-l27",
           "sceneId": "neva-08-s12",
           "speaker": "ヴェーラ",
@@ -2867,7 +2867,7 @@
       "auditionCues": [
         {
           "episode": "au-01",
-          "scriptSha256": "39f5698a3d83a41302cbd2702e995fe53e0e73714e425217806669cb5350cab2",
+          "scriptSha256": "bec74148223c85685c23804ebb8856bdcfcf4b3d8fd83bf092413779995f6cfa",
           "lineId": "au-01-l16",
           "sceneId": "au-01-s07",
           "speaker": "カメラの男",
@@ -2878,7 +2878,7 @@
         },
         {
           "episode": "au-07",
-          "scriptSha256": "50626aae4a3420998c32cfab960778266e1c83c2fd2418f2441b364a6f697801",
+          "scriptSha256": "a4a3216162fb8795c2412484a773949504a7dcf61c55d59066bf024f431937c7",
           "lineId": "au-07-l31",
           "sceneId": "au-07-s13",
           "speaker": "二針",
@@ -3073,7 +3073,7 @@
       "auditionCues": [
         {
           "episode": "neva-05",
-          "scriptSha256": "ce8f7018d2ae1e75ae1e7ce9b42dab868fe43da3ee27e9d91ecdc5603970d3ce",
+          "scriptSha256": "89dcc64a7dc652a670231cbfb07b07d716fd9f49eb0daa3eabd3467d76785f70",
           "lineId": "neva-05-l02",
           "sceneId": "neva-05-s01",
           "speaker": "ミハイル",
@@ -3084,7 +3084,7 @@
         },
         {
           "episode": "neva-08",
-          "scriptSha256": "6210d69b746469543b9a78fd427cea33f7bfd911d6cbc5a51fdc640bacbcc5cd",
+          "scriptSha256": "e5d556b97bda3f413421bb9baf137ffb0e6293f0938642edd95ddd460d350e12",
           "lineId": "neva-08-l01",
           "sceneId": "neva-08-s01",
           "speaker": "ミハイル",
@@ -3479,7 +3479,7 @@
       "auditionCues": [
         {
           "episode": "uz-03",
-          "scriptSha256": "f288c29281caf2d7a6ac019eff014c7bb90bd06f50a075975f798bd6ede42511",
+          "scriptSha256": "77318c004612b02b2b3afec51f290dbcd5b0b25007f332999bbb4e5c3b596fe8",
           "lineId": "uz-03-l01",
           "sceneId": "uz-03-s01",
           "speaker": "無地屋",
@@ -3490,7 +3490,7 @@
         },
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l28",
           "sceneId": "uz-07-s14",
           "speaker": "無地屋",
@@ -3560,7 +3560,7 @@
       "auditionCues": [
         {
           "episode": "uz-04",
-          "scriptSha256": "f4bc3e9e6f7da98f95968bf3d820deacd32441de6c0c97c35f84183ee4a78ad5",
+          "scriptSha256": "3805165269cf08c2aec83e9e2d59d2bb85f442826cf3a98402ff59807f79d218",
           "lineId": "uz-04-l01",
           "sceneId": "uz-04-s01",
           "speaker": "ミナ",
@@ -3571,7 +3571,7 @@
         },
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l12",
           "sceneId": "uz-07-s06",
           "speaker": "ミナ",
@@ -4032,7 +4032,7 @@
       "auditionCues": [
         {
           "episode": "neva-02",
-          "scriptSha256": "d662819ae83b54ff0852a86aa05679fb86b1ad13f8cbb1dffa747608b61c9ca2",
+          "scriptSha256": "31f7693877124fda913f46418ebf212457b8103efd19ab7c101bc6306b22df3f",
           "lineId": "neva-02-l06",
           "sceneId": "neva-02-s03",
           "speaker": "空席卿",
@@ -4221,7 +4221,7 @@
       "auditionCues": [
         {
           "episode": "au-03",
-          "scriptSha256": "613ed76d8a817c675e4994802ef94e71a8e7744547ce2f40c1b39abaaa2ef35e",
+          "scriptSha256": "f93b07e7072bb94a1ea74a0e3f5f1ebdd8cdac9ee987a9be0ed6d43cdfe5f28e",
           "lineId": "au-03-l13",
           "sceneId": "au-03-s06",
           "speaker": "父",
@@ -4232,7 +4232,7 @@
         },
         {
           "episode": "au-08",
-          "scriptSha256": "5c266858ce3c55efb27243e4ed750c59a5ffe77bf12dc6dc290fe1969eca9d5e",
+          "scriptSha256": "aac25215f3eb98bd012cd24effe18edeb62de2fc9630ff9ddce8efef47427400",
           "lineId": "au-08-l21",
           "sceneId": "au-08-s09",
           "speaker": "父",
@@ -4683,7 +4683,7 @@
       "auditionCues": [
         {
           "episode": "uz-04",
-          "scriptSha256": "f4bc3e9e6f7da98f95968bf3d820deacd32441de6c0c97c35f84183ee4a78ad5",
+          "scriptSha256": "3805165269cf08c2aec83e9e2d59d2bb85f442826cf3a98402ff59807f79d218",
           "lineId": "uz-04-l05",
           "sceneId": "uz-04-s03",
           "speaker": "アレックス",
@@ -4694,7 +4694,7 @@
         },
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l07",
           "sceneId": "uz-07-s04",
           "speaker": "アレックス",
@@ -4800,7 +4800,7 @@
       "auditionCues": [
         {
           "episode": "au-01",
-          "scriptSha256": "39f5698a3d83a41302cbd2702e995fe53e0e73714e425217806669cb5350cab2",
+          "scriptSha256": "bec74148223c85685c23804ebb8856bdcfcf4b3d8fd83bf092413779995f6cfa",
           "lineId": "au-01-l02",
           "sceneId": "au-01-s01",
           "speaker": "旅人",
@@ -4811,7 +4811,7 @@
         },
         {
           "episode": "au-08",
-          "scriptSha256": "5c266858ce3c55efb27243e4ed750c59a5ffe77bf12dc6dc290fe1969eca9d5e",
+          "scriptSha256": "aac25215f3eb98bd012cd24effe18edeb62de2fc9630ff9ddce8efef47427400",
           "lineId": "au-08-l01",
           "sceneId": "au-08-s01",
           "speaker": "旅人",
@@ -5991,7 +5991,7 @@
       "auditionCues": [
         {
           "episode": "neva-03",
-          "scriptSha256": "dc621e096af305e0a6d86f58978444a06dba3977e6e8ce36e9e2f22d5762a7df",
+          "scriptSha256": "b4a726be69c6ed75319a0ba92264906f60ad66ddab570db36ee48a5f951ab6a4",
           "lineId": "neva-03-l05",
           "sceneId": "neva-03-s03",
           "speaker": "客",
@@ -6002,7 +6002,7 @@
         },
         {
           "episode": "neva-04",
-          "scriptSha256": "d653d12a9e284b905880c1c30f45c6c700427b5f4fc1faaad766882fb100fc6d",
+          "scriptSha256": "0a614f510ae044dc40059d4d92773b89633dd9087111d2a1d96d2297573451d6",
           "lineId": "neva-04-l32",
           "sceneId": "neva-04-s15",
           "speaker": "客",
@@ -6655,7 +6655,7 @@
       "auditionCues": [
         {
           "episode": "neva-02",
-          "scriptSha256": "d662819ae83b54ff0852a86aa05679fb86b1ad13f8cbb1dffa747608b61c9ca2",
+          "scriptSha256": "31f7693877124fda913f46418ebf212457b8103efd19ab7c101bc6306b22df3f",
           "lineId": "neva-02-l27",
           "sceneId": "neva-02-s13",
           "speaker": "椅子の作り手",
@@ -6913,7 +6913,7 @@
       "auditionCues": [
         {
           "episode": "au-05",
-          "scriptSha256": "4203297316f89154a26738ed47141042137b9700910f841c60b0ad5561076a58",
+          "scriptSha256": "a9a69bcf35eaaffa0f09293122783af650a76e6f7d85c8f9434417b5caf6fb26",
           "lineId": "au-05-l15",
           "sceneId": "au-05-s07",
           "speaker": "客",
@@ -6924,7 +6924,7 @@
         },
         {
           "episode": "au-07",
-          "scriptSha256": "50626aae4a3420998c32cfab960778266e1c83c2fd2418f2441b364a6f697801",
+          "scriptSha256": "a4a3216162fb8795c2412484a773949504a7dcf61c55d59066bf024f431937c7",
           "lineId": "au-07-l11",
           "sceneId": "au-07-s05",
           "speaker": "客",
@@ -7243,7 +7243,7 @@
       "auditionCues": [
         {
           "episode": "neva-02",
-          "scriptSha256": "d662819ae83b54ff0852a86aa05679fb86b1ad13f8cbb1dffa747608b61c9ca2",
+          "scriptSha256": "31f7693877124fda913f46418ebf212457b8103efd19ab7c101bc6306b22df3f",
           "lineId": "neva-02-l02",
           "sceneId": "neva-02-s01",
           "speaker": "案内係",
@@ -7254,7 +7254,7 @@
         },
         {
           "episode": "neva-05",
-          "scriptSha256": "ce8f7018d2ae1e75ae1e7ce9b42dab868fe43da3ee27e9d91ecdc5603970d3ce",
+          "scriptSha256": "89dcc64a7dc652a670231cbfb07b07d716fd9f49eb0daa3eabd3467d76785f70",
           "lineId": "neva-05-l30",
           "sceneId": "neva-05-s14",
           "speaker": "案内係",
@@ -8270,7 +8270,7 @@
       "auditionCues": [
         {
           "episode": "uz-01",
-          "scriptSha256": "e729ae0dcfe15e569e67239f5ab552a0953ebaaabdfe5d876b3518177acfa14e",
+          "scriptSha256": "c8604bfd252828bd928892575f3eebb2cdf0a14c4a83aefb319095f82d1ac421",
           "lineId": "uz-01-l06",
           "sceneId": "uz-01-s03",
           "speaker": "パン屋",
@@ -8281,7 +8281,7 @@
         },
         {
           "episode": "uz-08",
-          "scriptSha256": "3e59171af6ff31481547c409759c2ed1182aebfb53a9504fc90bcf66a9bad55d",
+          "scriptSha256": "c41b74d97bce342e3f54fcaf53b4c87062a1dbfe47f69dfafc2ac25383651749",
           "lineId": "uz-08-l30",
           "sceneId": "uz-08-s14",
           "speaker": "パン屋",
@@ -8956,7 +8956,7 @@
       "auditionCues": [
         {
           "episode": "au-05",
-          "scriptSha256": "4203297316f89154a26738ed47141042137b9700910f841c60b0ad5561076a58",
+          "scriptSha256": "a9a69bcf35eaaffa0f09293122783af650a76e6f7d85c8f9434417b5caf6fb26",
           "lineId": "au-05-l21",
           "sceneId": "au-05-s09",
           "speaker": "青年",
@@ -8967,7 +8967,7 @@
         },
         {
           "episode": "au-05",
-          "scriptSha256": "4203297316f89154a26738ed47141042137b9700910f841c60b0ad5561076a58",
+          "scriptSha256": "a9a69bcf35eaaffa0f09293122783af650a76e6f7d85c8f9434417b5caf6fb26",
           "lineId": "au-05-l29",
           "sceneId": "au-05-s13",
           "speaker": "青年",
@@ -10115,7 +10115,7 @@
       "auditionCues": [
         {
           "episode": "au-04",
-          "scriptSha256": "59643a65158d18ee7c6ec9693e7b4d4ae52959be81192e97b00c0a1449b6c1bd",
+          "scriptSha256": "e83301e77026cf8e755f04c80d4f1ca87e120be58c3615f3f2986948e2823830",
           "lineId": "au-04-l02",
           "sceneId": "au-04-s01",
           "speaker": "叔母",
@@ -10126,7 +10126,7 @@
         },
         {
           "episode": "au-04",
-          "scriptSha256": "59643a65158d18ee7c6ec9693e7b4d4ae52959be81192e97b00c0a1449b6c1bd",
+          "scriptSha256": "e83301e77026cf8e755f04c80d4f1ca87e120be58c3615f3f2986948e2823830",
           "lineId": "au-04-l04",
           "sceneId": "au-04-s01",
           "speaker": "叔母",
@@ -10801,7 +10801,7 @@
       "auditionCues": [
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l17",
           "sceneId": "uz-07-s09",
           "speaker": "見学者",
@@ -10812,7 +10812,7 @@
         },
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l01",
           "sceneId": "uz-07-s01",
           "speaker": "見学者",
@@ -11090,7 +11090,7 @@
       "auditionCues": [
         {
           "episode": "au-01",
-          "scriptSha256": "39f5698a3d83a41302cbd2702e995fe53e0e73714e425217806669cb5350cab2",
+          "scriptSha256": "bec74148223c85685c23804ebb8856bdcfcf4b3d8fd83bf092413779995f6cfa",
           "lineId": "au-01-l22",
           "sceneId": "au-01-s09",
           "speaker": "男",
@@ -11101,7 +11101,7 @@
         },
         {
           "episode": "au-01",
-          "scriptSha256": "39f5698a3d83a41302cbd2702e995fe53e0e73714e425217806669cb5350cab2",
+          "scriptSha256": "bec74148223c85685c23804ebb8856bdcfcf4b3d8fd83bf092413779995f6cfa",
           "lineId": "au-01-l24",
           "sceneId": "au-01-s10",
           "speaker": "男",
@@ -11380,7 +11380,7 @@
       "auditionCues": [
         {
           "episode": "uz-03",
-          "scriptSha256": "f288c29281caf2d7a6ac019eff014c7bb90bd06f50a075975f798bd6ede42511",
+          "scriptSha256": "77318c004612b02b2b3afec51f290dbcd5b0b25007f332999bbb4e5c3b596fe8",
           "lineId": "uz-03-l08",
           "sceneId": "uz-03-s04",
           "speaker": "仲間",
@@ -11391,7 +11391,7 @@
         },
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l15",
           "sceneId": "uz-07-s08",
           "speaker": "仲間",
@@ -11816,7 +11816,7 @@
       "auditionCues": [
         {
           "episode": "uz-01",
-          "scriptSha256": "e729ae0dcfe15e569e67239f5ab552a0953ebaaabdfe5d876b3518177acfa14e",
+          "scriptSha256": "c8604bfd252828bd928892575f3eebb2cdf0a14c4a83aefb319095f82d1ac421",
           "lineId": "uz-01-l04",
           "sceneId": "uz-01-s02",
           "speaker": "野菜売り",
@@ -11827,7 +11827,7 @@
         },
         {
           "episode": "uz-08",
-          "scriptSha256": "3e59171af6ff31481547c409759c2ed1182aebfb53a9504fc90bcf66a9bad55d",
+          "scriptSha256": "c41b74d97bce342e3f54fcaf53b4c87062a1dbfe47f69dfafc2ac25383651749",
           "lineId": "uz-08-l29",
           "sceneId": "uz-08-s13",
           "speaker": "野菜売り",
@@ -12410,7 +12410,7 @@
       "auditionCues": [
         {
           "episode": "uz-05",
-          "scriptSha256": "6cc531724bab1c7dad330cc47b897a2b7e5ec0cd81de271c9ba40ae04d2cef06",
+          "scriptSha256": "b074478b58c1a21ef3c803fec6e5338d56093969ceaf15bb2a93859d73068255",
           "lineId": "uz-05-l21",
           "sceneId": "uz-05-s10",
           "speaker": "宿の人",
@@ -12785,7 +12785,7 @@
       "auditionCues": [
         {
           "episode": "neva-08",
-          "scriptSha256": "6210d69b746469543b9a78fd427cea33f7bfd911d6cbc5a51fdc640bacbcc5cd",
+          "scriptSha256": "e5d556b97bda3f413421bb9baf137ffb0e6293f0938642edd95ddd460d350e12",
           "lineId": "neva-08-l07",
           "sceneId": "neva-08-s04",
           "speaker": "果物売り",
@@ -13785,7 +13785,7 @@
       "auditionCues": [
         {
           "episode": "uz-03",
-          "scriptSha256": "f288c29281caf2d7a6ac019eff014c7bb90bd06f50a075975f798bd6ede42511",
+          "scriptSha256": "77318c004612b02b2b3afec51f290dbcd5b0b25007f332999bbb4e5c3b596fe8",
           "lineId": "uz-03-l11",
           "sceneId": "uz-03-s05",
           "speaker": "売り手",
@@ -14385,7 +14385,7 @@
       "auditionCues": [
         {
           "episode": "uz-01",
-          "scriptSha256": "e729ae0dcfe15e569e67239f5ab552a0953ebaaabdfe5d876b3518177acfa14e",
+          "scriptSha256": "c8604bfd252828bd928892575f3eebb2cdf0a14c4a83aefb319095f82d1ac421",
           "lineId": "uz-01-l02",
           "sceneId": "uz-01-s01",
           "speaker": "男",
@@ -14410,7 +14410,7 @@
       "auditionCues": [
         {
           "episode": "uz-02",
-          "scriptSha256": "5c50be840db23165031bdeb73b1219eec8be93d3cb174646a78aa929f200a18f",
+          "scriptSha256": "adca7b309b9357ced3e000575a59ee7c58bd555e125cb41dd9188b41f30db1e4",
           "lineId": "uz-02-l10",
           "sceneId": "uz-02-s05",
           "speaker": "案内の人",
@@ -14585,7 +14585,7 @@
       "auditionCues": [
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l21",
           "sceneId": "uz-07-s11",
           "speaker": "女の子",
@@ -14710,7 +14710,7 @@
       "auditionCues": [
         {
           "episode": "au-08",
-          "scriptSha256": "5c266858ce3c55efb27243e4ed750c59a5ffe77bf12dc6dc290fe1969eca9d5e",
+          "scriptSha256": "aac25215f3eb98bd012cd24effe18edeb62de2fc9630ff9ddce8efef47427400",
           "lineId": "au-08-l33",
           "sceneId": "au-08-s14",
           "speaker": "新入り",
@@ -15160,7 +15160,7 @@
       "auditionCues": [
         {
           "episode": "au-01",
-          "scriptSha256": "39f5698a3d83a41302cbd2702e995fe53e0e73714e425217806669cb5350cab2",
+          "scriptSha256": "bec74148223c85685c23804ebb8856bdcfcf4b3d8fd83bf092413779995f6cfa",
           "lineId": "au-01-l04",
           "sceneId": "au-01-s02",
           "speaker": "通りすがり",
@@ -15635,7 +15635,7 @@
       "auditionCues": [
         {
           "episode": "uz-07",
-          "scriptSha256": "614e4296e87cc1749fd73acec87a28abd4978fe70345acba447d2e4eb4d6d3a2",
+          "scriptSha256": "c6daa7957b2d16d51625408133a9d5cc174ec8ab58e16e8765b3c8361c19d0e7",
           "lineId": "uz-07-l22",
           "sceneId": "uz-07-s11",
           "speaker": "母親",

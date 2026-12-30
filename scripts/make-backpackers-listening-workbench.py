@@ -139,7 +139,7 @@ HTML = '''<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <label><input id="attested" type="checkbox">実音を聞き、上記と照合した（自動判定ではない）</label>
 <label>検品メモ（要修正の場合は必須） <textarea id="notes"></textarea></label>
 <button id="accept">合格候補の下書き</button><button id="reject">要修正の下書き</button></div>
-<button id="prev">前の台詞</button><button id="next">次の台詞</button>
+<button id="prev">前の台詞</button><button id="next">次の台詞</button><button id="pending">次の未検品台詞</button>
 </section><script id="bundle" type="application/json">__DATA__</script><script>__JS__</script></body></html>'''
 
 JS = r'''"use strict";
@@ -155,6 +155,7 @@ function say(s){get("msg").textContent=s}
 function progress(){
   const n = [...reviews.values()].filter(r=>r.recommendation==="accept").length;
   get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+n+"・要修正 "+(reviews.size-n)+"・残 "+(lines.length-reviews.size);
+  get("pending").disabled = !lines.some((c, i)=>i!==idx&&!reviews.has(key(c)));
 }
 function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,panelSha256:c.scene.panels.map(p=>p.sha256)}}
 function openLine(){
@@ -198,6 +199,11 @@ get("accept").onclick=()=>record("accept");
 get("reject").onclick=()=>record("revise");
 get("next").onclick=()=>{if(idx<lines.length-1){idx++;openLine()}};
 get("prev").onclick=()=>{if(idx>0){idx--;openLine()}};
+get("pending").onclick=()=>{
+  const next=lines.findIndex((c,i)=>i>idx&&!reviews.has(key(c)));
+  const pending=next<0?lines.findIndex((c,i)=>i<idx&&!reviews.has(key(c))):next;
+  if(pending>=0){idx=pending;openLine()}
+};
 get("export").onclick=()=>{
   const doc={schema:1,status:data.status,modelPins:data.modelPins,productionApproved:false,records:[...reviews.values()]};
   const url=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)+"\n"],{type:"application/json"}));
@@ -205,8 +211,10 @@ get("export").onclick=()=>{
 };
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 get("resume").onchange=async event=>{
+  const input=event.target;
+  input.disabled=true;
   try{
-    const f=event.target.files[0];if(!f||f.size>20000000)throw Error("Invalid file");
+    const f=input.files[0];if(!f||f.size>20000000)throw Error("Invalid file");
     const d=JSON.parse(await f.text());
     if(d.schema!==1||d.status!==data.status||d.productionApproved!==false||!same(d.modelPins,data.modelPins)||!Array.isArray(d.records))throw Error("Draft schema or model differs");
     const staged=new Map(), avail=new Map(lines.map(c=>[key(c),c]));
@@ -220,10 +228,18 @@ get("resume").onchange=async event=>{
          (r.recommendation==="revise"&&!r.notes.trim()))throw Error("Stale, duplicated or incomplete draft");
       staged.set(key(r),r);
     }
-    reviews.clear();for(const [k,r] of staged)reviews.set(k,r);
-    const first=lines.findIndex(c=>!reviews.has(key(c)));idx=first<0?0:first;openLine();say("一致する下書きを復元しました。最終承認ではありません。");
+    for(const [k,r] of staged){
+      if(reviews.has(k)&&!same(reviews.get(k),r))throw Error("同じ台詞の下書きが競合しています（"+k+"）");
+    }
+    const before=reviews.size;
+    for(const [k,r] of staged)reviews.set(k,r);
+    const first=lines.findIndex(c=>!reviews.has(key(c)));
+    if(before===0&&first>=0&&!played&&!revealed&&!playing&&!get("heard").value.trim()){
+      idx=first;openLine();
+    }else{progress()}
+    say((reviews.size-before)+"件の下書きを追加しました。全"+reviews.size+"件。最終承認ではありません。");
   }catch(e){say("復元できません: "+e.message)}
-  event.target.value="";
+  finally{input.value="";input.disabled=false}
 };
 audio.addEventListener("error",()=>say("ローカル候補にアクセスできません。元の非公開ファイルを確認してください。"));
 openLine();'''

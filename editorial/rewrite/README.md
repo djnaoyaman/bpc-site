@@ -311,3 +311,26 @@ TMPDIR=/mnt/data python3 scripts/make-backpackers-listening-workbench.py /mnt/da
 ```
 
 例のフォルダ名は実在するものに置き換える。読み込む候補と出力先は別々の非公開フォルダにする。音声を取得・聴取できる環境でのみ使用する。
+
+
+### R92　合格漫画のある話から音声を安全に復旧・公開準備
+
+最優先は漫画・音声の完成形を現行URLで公開すること。脚本の改変・候補の作り直しより、現行正本と一致する既存WAVの実聴・独立検品を優先する。93話・1666台詞（約80分28秒）が対象で、まずSG01/02の16台詞（39.787秒）から始める。[R92制作記録](r92-review.md)。
+
+ローカル実行環境が復旧し、Libraryから正規の候補ZIPを取得できた場合に以下を使用する。追加の外部サービス、外部への候補送信、再課金は不要。例のZIPパスは実在するものに置換する。出力は未作成の一時領域とし、異常ZIPや現行脚本との差異を検出したら停止する。
+
+```sh
+python3 scripts/recover-backpackers-neural-zip.py /path/to/BPC-R65-private-auditions-and-art-20261229.zip /tmp/bpc-r92-restored sg-01 sg-02
+mkdir -m 700 /tmp/bpc-r92-review
+python3 scripts/make-backpackers-listening-workbench.py /tmp/bpc-r92-restored/batch-001 --output /tmp/bpc-r92-review/listening.html --episode sg-01 --episode sg-02
+```
+
+復元コマンドの出力の `batches` に記録された実際のフォルダを使う。バッチ全体の原本を保って照合する。作業台は同一の候補・漫画を二担当が別々に通しで視聴し、独立に下書きを保存するためのもの。検品の真正性、権利、配役、発音、演技、同期は自動判定しない。
+
+二つの独立下書きが揃った場合のみ、次のコマンドで版別WAVと正式公開用の提案データを非公開一時領域に準備する。
+
+```sh
+python3 scripts/prepare-backpackers-reviewed-audio.py /tmp/bpc-r92-restored/batch-001 --episode sg-01 --episode sg-02 --draft /tmp/bpc-r92-review/review-a.json --draft /tmp/bpc-r92-review/review-b.json --expected-head "$(git rev-parse HEAD)" --output /tmp/bpc-r92-review/staged
+```
+
+これは公開操作ではない。提案の `verified=false` と `productionApproved=false` を維持し、単独担当が本物の独立実聴・権利・正本・競合を確認後に正式なmanifestと新規版別素材だけをコミットする。合格済み音声の公開後に実サイトで再生・漫画同期を確認し、完成公開状態を追記する。2スクリプトはLinuxの安全なローカル一時領域を前提とし、CIには合成データによる自己検査を追加する。今回の実ZIP・実音での実行結果は未確認。

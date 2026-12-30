@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""Stage reviewed BPC WAVs privately; validate records, not genuine listening.
+Never modify the repository, approve audio, upload, or mark a release published.
+"""
+import argparse
+import ctypes
+from datetime import datetime
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import re
+import runpy
+import shutil
+import stat
+import subprocess
+import tempfile
+import unicodedata
+from urllib.parse import urlsplit, unquote
+
+ROOT = Path(__file__).resolve().parent.parent
+STATUS = 'PRIVATE_LISTENING_DRAFT_NOT_APPROVAL'
+STAGE = 'PRIVATE_AUDIO_RELEASE_PREPARATION_NOT_APPROVAL'
+CHECKS = {'pronunciation', 'naturalness', 'identity', 'sync'}
+
+
+def need(ok, msg):
+    if not ok:
+        raise ValueError(msg)
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def unique(pairs):
+    d = {}
+    for k, v in pairs:
+        need(k not in d, 'Duplicate JSON key: ' + k)
+        d[k] = v
+    return d
+
+
+def parse(raw):
+    return json.loads(raw, object_pairs_hook=unique,
+                      parse_constant=lambda s: (_ for _ in ()).throw(ValueError(s)))
+
+
+def private(p, exists=True):
+    p = p.absolute()
+    need(p.resolve() == p and Path(tempfile.gettempdir()).resolve() in p.parents
+         and ROOT not in p.parents, 'Unsafe private path: ' + str(p))
+    need(not exists or p.exists(), 'Missing path: ' + str(p))
+    return p
+
+
+def parent(p):
+    p = private(p)
+    s = p.stat()
+    need(p.is_dir() and s.st_uid == os.getuid() and not (s.st_mode & 0o077),
+         'User-owned private directory required')
+    return p
+
+
+def read(p, max_bytes=20_000_000):
+    p = private(p)
+    parent(p.parent)
+    s = p.lstat()
+    need(stat.S_ISREG(s.st_mode) and s.st_uid == os.getuid() and s.st_nlink == 1,
+         'Invalid private source')
+    with os.fdopen(os.open(p, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK), 'rb') as f:
+        ss = os.fstat(f.fileno())
+        need((ss.st_dev, ss.st_ino) == (s.st_dev, s.st_ino), 'Source changed')
+        raw = f.read(max_bytes + 1)
+    need(0 < len(raw) <= max_bytes, 'Invalid source size')
+    return raw
+
+
+def write(p, raw):
+    with os.fdopen(os.open(p, os.O_CREAT | os.O_EXCL | os.O_WRONLY | os.O_NOFOLLOW, 0o600), 'wb') as f:
+        f.write(raw)
+        f.flush()
+        os.fsync(f.fileno())
+
+
+def no_replace(src, dst):
+    fn = getattr(ctypes.CDLL(None, use_errno=True), 'renameat2', None)
+    need(fn is not None, 'Atomic no-replace directory rename unavailable')
+    fn.argtypes = (ctypes.c_int, ctypes.c_char_p, ctypes.c_int, ctypes.c_char_p, ctypes.c_uint)
+    fn.restype = ctypes.c_int
+    if fn(-100, os.fsencode(src), -100, os.fsencode(dst), 1):
+        eno = ctypes.get_errno()
+        raise OSError(eno, os.strerror(eno), str(dst))
+
+
+def heard(s):
+    return ' '.join(re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", unicodedata.normalize('NFKC', s).casefold().replace('’', "'").replace('‘', "'")))
+
+
+def who(s):
+    need(isinstance(s, str) and 0 < len(s.strip()) <= 120
+         and not any(unicodedata.category(c).startswith('C') for c in s), 'Invalid reviewer')
+    s = ''.join(c for c in unicodedata.normalize('NFKC', s).casefold() if c.isalnum())
+    need(s, 'Missing reviewer')
+    return s
+
+
+def exact(ep, c):
+    return {k: c[k] for k in ('episode','lineId','sceneId','sha256','scriptSha256')} | {
+        'mangaVersion': ep['mangaVersion'],
+        'panelSha256': [p['sha256'] for p in ep['scenes'][c['sceneId']]['panels']]}
+
+
+def validate(data, docs):
+    need(data['schema'] == 1 and data['status'] == STATUS and len(docs) == 2, 'Two independent drafts required')
+    clips = {}
+    for ep in data['episodes']:
+        for c in ep['clips']:
+            k = c['episode'], c['lineId']
+            need(k not in clips and k[0] == ep['id'], 'Duplicate/mismatched clip')
+            clips[k] = ep, c
+    need(clips, 'No clips')
+    passed = []
+    for d in docs:
+        need(d['schema'] == 1 and d['status'] == STATUS and d['productionApproved'] is False
+             and d['modelPins'] == data['modelPins'] and isinstance(d['records'], list), 'Draft/model differs')
+        rows = {}
+        for r in d['records']:
+            k = r['episode'], r['lineId']
+            need(k in clips and k not in rows, 'Unknown/duplicate draft line')
+            ep, c = clips[k]
+            need(all(r.get(key) == val for key,val in exact(ep,c).items()), 'Stale script/audio/panel')
+            need(r.get('recommendation') == 'accept' and r.get('attested') is True
+                 and set(r['checks']) == CHECKS and all(v is True for v in r['checks'].values()), 'Review incomplete')
+            need(isinstance(r['heard'], str) and heard(r['heard']) and heard(r['heard']) == heard(c['en'])
+                 and isinstance(r['notes'], str), 'Heard text differs')
+            played = r['playbackObservedSeconds']
+            need(type(played) in (int,float) and math.isfinite(played)
+                 and played >= max(c['seconds']-.35,c['seconds']*.9)-.00501, 'Insufficient playback')
+            need(datetime.fromisoformat(r['reviewedAt'].replace('Z','+00:00')).tzinfo is not None, 'Invalid review time')
+            who(r['reviewer'])
+            rows[k] = r
+        need(rows.keys() == clips.keys(), 'Incomplete coverage')
+        passed.append(rows)
+    for k in clips:
+        need(who(passed[0][k]['reviewer']) != who(passed[1][k]['reviewer']), 'Same reviewer on both drafts')
+    return passed
+
+
+def head(expected):
+    need(re.fullmatch(r'[0-9a-f]{40}', expected), 'Pinned commit required')
+    def git(*args):
+        return subprocess.check_output(['git','-C',str(ROOT),*args]).decode().strip()
+    need(git('rev-parse','HEAD') == expected and not git('status','--porcelain','--untracked-files=all'), 'Checkout changed/dirty')
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('folders', nargs='*', type=Path)
+    p.add_argument('--output', type=Path)
+    p.add_argument('--episode', action='append', default=[])
+    p.add_argument('--draft', action='append', type=Path, default=[])
+    p.add_argument('--expected-head')
+    p.add_argument('--self-test', action='store_true')
+    a = p.parse_args()
+    if a.self_test:
+        need(not a.folders and not a.output and not a.expected_head and not a.episode and not a.draft, 'Self-test takes no inputs')
+        self_test()
+        return
+    need(a.folders and a.output and a.expected_head and 1 <= len(a.episode) <= 332
+         and len(set(a.episode)) == len(a.episode) and len(a.draft) == 2, 'Explicit selection, two drafts, output, SHA required')
+    folders = [parent(f) for f in a.folders]
+    drafts = [private(f) for f in a.draft]
+    need(len(set(folders)) == len(folders) and len(set(drafts)) == 2
+         and all(f not in d.parents for d in drafts for f in folders), 'Duplicate/unsafe input')
+    output = private(a.output, False)
+    need(not output.exists() and all(f not in output.parents for f in folders), 'New separate stage required')
+    dest_parent = parent(output.parent)
+    head(a.expected_head)
+    subprocess.run(['node',str(ROOT/'scripts/check-backpackers-rewrite.mjs'),str(ROOT)],check=True,capture_output=True)
+    manifest_path = ROOT/'editorial/rewrite/release-manifest.json'
+    manifest_raw = manifest_path.read_bytes()
+    manifest = parse(manifest_raw)['episodes']
+    wb = runpy.run_path(str(ROOT/'scripts/make-backpackers-listening-workbench.py'))
+    def packets():
+        return wb['packets'](folders,a.episode,len(a.episode))
+    data = packets()
+    raws = [read(d) for d in drafts]
+    reviews = validate(data,[parse(raw) for raw in raws])
+    tmp = Path(tempfile.mkdtemp(prefix='.bpc-audio-stage-',dir=dest_parent))
+    changes, paths = {}, set()
+    try:
+        for ep in data['episodes']:
+            eid = ep['id']
+            need(re.fullmatch(r'[a-z]+-\d{2}',eid) and manifest[eid]['scriptSha256'] == ep['scriptSha256']
+                 and manifest[eid].get('audio') is None and manifest[eid].get('published') is not True,'Existing/stale release')
+            seed = [ep['scriptSha256'],ep['mangaVersion'],data['modelPins'],[c['sha256'] for c in ep['clips']]]
+            version = eid+'-audio-kokoro-v1-'+sha(json.dumps(seed,sort_keys=True).encode())[:16]
+            need(not (ROOT/'rewrite/versions'/version).exists(),'Version already exists')
+            assets, evidence = [], []
+            for c in ep['clips']:
+                line = c['lineId']
+                u = urlsplit(c['url'])
+                src = private(Path(unquote(u.path)))
+                need(u.scheme == 'file' and not (u.netloc or u.query or u.fragment) and src.parent in folders
+                     and re.fullmatch(r'[a-z]+-\d{2}-l\d{2,3}',line) and src.name == line+'.wav','Invalid WAV path')
+                raw = read(src,4_000_000)
+                rel = 'rewrite/versions/'+version+'/'+line+'.wav'
+                need(rel not in paths and sha(raw) == c['sha256'],'Duplicate/changed audio')
+                paths.add(rel)
+                dest = tmp/rel
+                dest.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
+                write(dest,raw)
+                need(sha(dest.read_bytes()) == c['sha256'],'Copied audio differs')
+                assets.append({k:c[k] for k in ('lineId','sceneId','speaker','en','ja','seconds','sha256')} | {'path':rel})
+                evidence.append({'lineId':line,'voiceIdentity':c['voiceIdentity'],'candidateVoice':c['candidateVoice'],'delivery':c['delivery'],'reviews':[r[(eid,line)] for r in reviews]})
+            changes[eid] = {'expectedScriptSha256':ep['scriptSha256'],'expectedMangaVersion':ep['mangaVersion'],
+                'proposedAudio':{'version':version,'format':'lines','verified':False,
+                'review':'Private stage only; actual independent listening and rights gate still required.',
+                'source':'Kokoro-82M v1.0 candidate; model Apache-2.0 / wrapper MIT.','assets':assets},'reviewEvidence':evidence}
+        need(packets()==data and manifest_path.read_bytes()==manifest_raw and [read(d) for d in drafts]==raws,'Inputs changed during staging')
+        head(a.expected_head)
+        doc = {'schema':1,'status':STAGE,'baseCommit':a.expected_head,'releaseManifestSha256':sha(manifest_raw),'modelPins':data['modelPins'],'draftSha256':[sha(r) for r in raws],
+             'productionApproved':False,'episodes':changes,'instructions':[
+             'Not a mergeable release manifest; keep this review evidence private.',
+             'Release operator must confirm genuine independent listening, stable cast, rights and approved costs; review records alone do not prove this.',
+             'Check remote main and competing runs, copy only new verified version paths, then construct the actual audio entry with verified=true and checkedAt of approval.',
+             'Regenerate and run full checks and Pages deployment; mark published only after real public playback and reader/navigation checks.']}
+        write(tmp/'release-preparation.json',(json.dumps(doc,ensure_ascii=False,indent=2)+'\n').encode())
+        no_replace(tmp,output)
+    finally:
+        if tmp.exists():
+            shutil.rmtree(tmp)
+    print(json.dumps({'status':STAGE,'episodes':len(changes),'lines':len(paths),'productionApproved':False},ensure_ascii=False))
+
+
+def self_test():
+    import copy
+    c={'episode':'sg-01','lineId':'sg-01-l01','sceneId':'sg-01-s01','sha256':'a'*64,'scriptSha256':'b'*64,'en':'Where should I stand?','seconds':1.0}
+    ep={'id':'sg-01','mangaVersion':'v7','clips':[c],'scenes':{'sg-01-s01':{'panels':[{'sha256':'c'*64}]}}}
+    d={'schema':1,'status':STATUS,'modelPins':{'model':'d'*64},'episodes':[ep]}
+    r=exact(ep,c)|{'reviewer':'Fixture A','heard':c['en'],'notes':'','checks':dict.fromkeys(CHECKS,True),'attested':True,'recommendation':'accept','playbackObservedSeconds':1.0,'reviewedAt':'2026-01-01T00:00:00Z'}
+    a={'schema':1,'status':STATUS,'modelPins':d['modelPins'],'productionApproved':False,'records':[r]}
+    b=copy.deepcopy(a); b['records'][0]['reviewer']='Fixture B'
+    validate(d,[a,b])
+    for key,val in [('reviewer','Ｆixture A'),('sha256','e'*64),('panelSha256',['e'*64]),('scriptSha256','e'*64),('mangaVersion','old'),('attested',False),('recommendation','revise'),('heard','Something else'),('playbackObservedSeconds',.1),('checks',dict.fromkeys(CHECKS,False))]:
+        bad=copy.deepcopy(b);bad['records'][0][key]=val
+        try: validate(d,[a,bad])
+        except ValueError: continue
+        raise AssertionError('Accepted invalid '+key)
+    for bad in [{**b,'records':[]},{**b,'records':b['records']*2},{**b,'modelPins':{}},{**b,'productionApproved':True}]:
+        try: validate(d,[a,bad])
+        except ValueError: continue
+        raise AssertionError('Accepted invalid draft')
+    with tempfile.TemporaryDirectory() as dirname:
+        base=Path(dirname).resolve();f=base/'a.json';write(f,b'{}');assert read(f)==b'{}'
+        try: write(f,b'overwrite')
+        except FileExistsError: pass
+        else: raise AssertionError('Overwrite accepted')
+        link=base/'link';link.symlink_to(f)
+        try: read(link)
+        except ValueError: pass
+        else: raise AssertionError('Symlink accepted')
+        src,dst=base/'src',base/'dst';src.mkdir();dst.mkdir()
+        try: no_replace(src,dst)
+        except FileExistsError: pass
+        else: raise AssertionError('Directory overwrite accepted')
+        dst.rmdir();no_replace(src,dst);assert dst.is_dir() and not src.exists()
+    try: parse('{"x":1,"x":2}')
+    except ValueError: pass
+    else: raise AssertionError('Duplicate JSON accepted')
+    print('PASS synthetic private-stage validation; no audio heard or approved')
+
+
+if __name__=='__main__':
+    main()

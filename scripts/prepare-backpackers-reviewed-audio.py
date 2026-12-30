@@ -115,7 +115,31 @@ def exact(ep, c):
         'panelSha256': [p['sha256'] for p in ep['scenes'][c['sceneId']]['panels']]}
 
 
+def require_fields(docs):
+    # Diagnose both originals before media processing. Never fill in missing data.
+    header = {'schema','status','productionApproved','modelPins','records'}
+    row = {'episode','lineId','sceneId','sha256','scriptSha256','mangaVersion',
+           'afterDialogue','panelSha256','recommendation','attested','checks',
+           'heard','notes','playbackObservedSeconds','reviewedAt','reviewer'}
+    errors = []
+    for n, doc in enumerate(docs, 1):
+        missing = header.difference(doc if isinstance(doc, dict) else {})
+        if missing:
+            errors.append(f"draft {n} missing " + ", ".join(sorted(missing)))
+            continue
+        if not isinstance(doc['records'], list) or not doc['records']:
+            errors.append(f"draft {n} needs a non-empty records list")
+            continue
+        for i, item in enumerate(doc['records'], 1):
+            missing = row.difference(item if isinstance(item, dict) else {})
+            if missing:
+                errors.append(f"draft {n} record {i} missing " + ", ".join(sorted(missing)))
+                break
+    need(not errors, 'Use original independent listening workbench exports. Do not convert notes. ' + ' / '.join(errors))
+
+
 def validate(data, docs):
+    require_fields(docs)
     need(data['schema'] == 1 and data['status'] == STATUS and len(docs) == 2, 'Two independent drafts required')
     clips = {}
     for ep in data['episodes']:
@@ -165,21 +189,36 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('folders', nargs='*', type=Path)
     p.add_argument('--output', type=Path)
+    p.add_argument('--check-drafts', action='store_true',
+                   help='Validate two original listening exports against private WAVs and current manga without staging')
     p.add_argument('--episode', action='append', default=[])
     p.add_argument('--draft', action='append', type=Path, default=[])
     p.add_argument('--expected-head')
     p.add_argument('--self-test', action='store_true')
     a = p.parse_args()
     if a.self_test:
-        need(not a.folders and not a.output and not a.expected_head and not a.episode and not a.draft, 'Self-test takes no inputs')
+        need(not a.check_drafts and not a.folders and not a.output and not a.expected_head and not a.episode and not a.draft, 'Self-test takes no inputs')
         self_test()
         return
-    need(a.folders and a.output and a.expected_head and 1 <= len(a.episode) <= 332
-         and len(set(a.episode)) == len(a.episode) and len(a.draft) == 2, 'Explicit selection, two drafts, output, SHA required')
+    need(a.folders and (a.check_drafts != bool(a.output)) and a.expected_head and 1 <= len(a.episode) <= 332
+         and len(set(a.episode)) == len(a.episode) and len(a.draft) == 2, 'Explicit selection, two drafts, either output or --check-drafts, SHA required')
     folders = [parent(f) for f in a.folders]
     drafts = [private(f) for f in a.draft]
     need(len(set(folders)) == len(folders) and len(set(drafts)) == 2
          and all(f not in d.parents for d in drafts for f in folders), 'Duplicate/unsafe input')
+    if a.check_drafts:
+        head(a.expected_head)
+        originals = [read(d) for d in drafts]
+        docs = [parse(raw) for raw in originals]
+        require_fields(docs)
+        wb = runpy.run_path(str(ROOT/'scripts/make-backpackers-listening-workbench.py'))
+        data = wb['packets'](folders,a.episode,len(a.episode))
+        checked = validate(data,docs)
+        need([read(d) for d in drafts] == originals, 'Draft changed during check')
+        head(a.expected_head)
+        print(json.dumps({'status':STATUS, 'productionApproved':False, 'staged':False,
+                          'lines':len(checked[0]), 'draftSha256':[sha(b) for b in originals]}))
+        return
     output = private(a.output, False)
     need(not output.exists() and all(f not in output.parents for f in folders), 'New separate stage required')
     dest_parent = parent(output.parent)
@@ -269,6 +308,20 @@ def self_test():
         try: validate(d,[a,bad])
         except ValueError: continue
         raise AssertionError('Accepted invalid draft')
+    for bad in [{}, {**b,'records':[None]}, {**b,'records':[{}]}]:
+        try: validate(d,[bad,bad])
+        except ValueError as err:
+            assert 'draft 1' in str(err) and 'draft 2' in str(err)
+            continue
+        raise AssertionError('Accepted missing fields')
+    for key in ('attested','checks','playbackObservedSeconds','heard'):
+        bad=copy.deepcopy(b)
+        del bad['records'][0][key]
+        try: validate(d,[a,bad])
+        except ValueError as err:
+            assert key in str(err)
+            continue
+        raise AssertionError('Accepted missing '+key)
     multi = copy.deepcopy(d)
     multi['episodes'][0]['clips'].append({**c,'lineId':'sg-01-l02'})
     docs = copy.deepcopy([a,b])

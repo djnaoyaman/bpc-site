@@ -221,7 +221,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(release.manga.assets[4].sha256,'9e543648e94b9f3667b320ef884b7ec1f5d16d71466adaebe51bf00c34a0754a');
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
   }
-  if(id==='th-08'&&qa.version==='th-08-manga-v1'){
+  if(id==='th-08'&&['th-08-manga-v1','th-08-manga-v5'].includes(qa.version)){
+   if(qa.version==='th-08-manga-v5'){
+    const first=release.previousManga.find(a=>a.version==='th-08-manga-v1');
+    assert.equal(first.scriptSha256,release.scriptSha256);
+    assert.deepEqual(first.scenes,release.manga.scenes);
+    assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==first.assets[k].sha256).map(a=>a.panel),[1,2,3,5,6,7,8]);
+    assert.equal(ep.scenes.flatMap(s=>s.lines).length,10);
+   }
    assert.deepEqual(ep.art.scenes[4].map(p=>[p.panel,!!p.afterDialogue]),[[7,false],[8,true]]);
    assert.deepEqual(ep.scenes[4].lines.map(l=>l.speaker),['レン','リナ']);
   }

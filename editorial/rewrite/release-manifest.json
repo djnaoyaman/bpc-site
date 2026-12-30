@@ -10628,66 +10628,66 @@
     "th-08": {
       "scriptSha256": "674f8e0f6f50b16372bd1eb0963836c10ff73fc9a812c8431be1b90bd7a9d17d",
       "manga": {
-        "version": "th-08-manga-v1",
+        "version": "th-08-manga-v5",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T19:42:30+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "R16基準の独立8コマ1536×1024。パットの灰色の髪・細い眼鏡・赤茶の仕事着、ノックの左青布とオリーブ、ラットの生成り袖と前掛け、レンの黒藍の旅装・茶ザックを既刊とR19代表コマで照合。第3コマに未返却の青い箱を描いた初候補、第8コマの通話終了後も携帯が耳にあった候補を不採用とし、修正画に入れ替えた。子どもへの模型の受け渡し、別々の記録、借りた皿、川での通話と宿、木片と通話終了の順序を確認。実在の店・人物の再現ではない。新録音・全巻校了・完全版公開は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7,8。全コマの再検品ではなく変更箇所の検査。\nR96 再検品　第8コマ。机上のレンの手首から先が途切れて見える。修正と独立再検品が必要。",
+        "checkedAt": "2026-12-31T04:45:47+09:00",
+        "source": "BPCオリジナル原画。第4コマは初版を保ち、他7点は新版を可逆変換。",
+        "review": "独立した原寸検品後、監督が前後話と通読。模型の台から二種類の印、借りた皿へと手元を追う。夕方の川辺から宿の机に移り、リナの声が途切れて初めて電話と木片を並べる。机に隠れる袖から両手までのつながりを修正。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/th-08-manga-v1/panel-01.webp",
-            "sha256": "981e118dbd5afa02766f716b06ade0f0912c9b696da12c075355380c196ae20a",
+            "path": "rewrite/versions/th-08-manga-v5/panel-01.webp",
+            "sha256": "f45c97a67887c7bfa4b450211ea6a11154d7489ecb450d08a54f9d480b718a3e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/th-08-manga-v1/panel-02.webp",
-            "sha256": "dc27651cf061b19ec71247b389801b95abb42ad178dcc142957a0716cd184416",
+            "path": "rewrite/versions/th-08-manga-v5/panel-02.webp",
+            "sha256": "a18fac8d9204d4b0b911382477e9044e638a82c84159a5db1258ed0b4c0daefb",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/th-08-manga-v1/panel-03.webp",
-            "sha256": "c2b2c54bc069e440872c47b5515f5f6d00e729c44c488f9983aa1259f4effac7",
+            "path": "rewrite/versions/th-08-manga-v5/panel-03.webp",
+            "sha256": "aa8797b9d7fd195a921e975464ee08c74aff6cb551ded9c9267bdbe30fd12e0e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/th-08-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/th-08-manga-v5/panel-04.webp",
             "sha256": "314df33f5df526f5fc81f6958ecd1ceadef0fd18e291080842bf92b743265016",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/th-08-manga-v1/panel-05.webp",
-            "sha256": "5fce57b0dc7626e6eb2a1607ac94e54e0932ebea21ebe34f2c7ebbffbfe48fd5",
+            "path": "rewrite/versions/th-08-manga-v5/panel-05.webp",
+            "sha256": "162883c485e46ff8327e72bee05c8363222b9f6f5c10e39a7dc1cda940431777",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/th-08-manga-v1/panel-06.webp",
-            "sha256": "605e394329fb42efc5d7ddca1c484252b8027cfb6ee21bda9895014447e7f453",
+            "path": "rewrite/versions/th-08-manga-v5/panel-06.webp",
+            "sha256": "06f11682e1d8a9a5ad8fa1d1f004a0dfdd565e6d8ec0a66afabaeb598357dfff",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/th-08-manga-v1/panel-07.webp",
-            "sha256": "c2d854e813af73c1dd62fbfc4fc014e0e96ee85f479b498148d3a981f3e6b350",
+            "path": "rewrite/versions/th-08-manga-v5/panel-07.webp",
+            "sha256": "0528303e60db935d24ed5bef0d13666f3af295901650f967f921f1da16719915",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/th-08-manga-v1/panel-08.webp",
-            "sha256": "6b1469e76eeee3fd054b7b717540b0456d1713f0b44942137d62049dcbc16520",
+            "path": "rewrite/versions/th-08-manga-v5/panel-08.webp",
+            "sha256": "d63154c7012cf3e74fec49f427997ed228fff38ee019c71e03d79bf61bfc785d",
             "width": 1536,
             "height": 1024
           }
@@ -10739,9 +10739,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "th-08-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-30T19:42:30+09:00",
+          "version": "th-08-manga-v5",
+          "status": "pass",
+          "checkedAt": "2026-12-31T04:45:47+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -10752,16 +10752,19 @@
             7,
             8
           ],
-          "notes": "R16基準の独立8コマ1536×1024。パットの灰色の髪・細い眼鏡・赤茶の仕事着、ノックの左青布とオリーブ、ラットの生成り袖と前掛け、レンの黒藍の旅装・茶ザックを既刊とR19代表コマで照合。第3コマに未返却の青い箱を描いた初候補、第8コマの通話終了後も携帯が耳にあった候補を不採用とし、修正画に入れ替えた。子どもへの模型の受け渡し、別々の記録、借りた皿、川での通話と宿、木片と通話終了の順序を確認。実在の店・人物の再現ではない。新録音・全巻校了・完全版公開は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7,8。全コマの再検品ではなく変更箇所の検査。\nR96 再検品 #8 (6b1469e76eee) 机上でレンの手前の前腕が途切れて見える。第7コマと照合し、手首と手、机の重なりを修正。",
+          "notes": "模型の台から二種類の印、借りた皿へと手元を追う。夕方の川辺から宿の机に移り、リナの声が途切れて初めて電話と木片を並べる。机に隠れる袖から両手までのつながりを修正。",
           "references": [
             "comic-art-direction.md R16/R19/R20",
             "th-06-manga-v1 / th-07-manga-v1 / th-04-manga-v1",
-            "既刊タイ th-08-03.webp パットの顔"
+            "既刊タイ th-08-03.webp パットの顔",
+            "th-08-manga-v1",
+            "comic-art-direction.md R105",
+            "th-07 / th-09-manga-v7"
           ],
           "axes": {
             "linework": "pass",
             "palette": "pass",
-            "anatomy": "recheck",
+            "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
             "continuity": "pass"
@@ -10769,15 +10772,15 @@
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "保護者と児童に模型を引き渡す。ノック左の青布、パットの眼鏡・髪・赤茶服。"
+              "notes": "模型の台に子どもの両手がかかり、保護者は一歩後ろ。パットの細い眼鏡と赤茶のシャツ。"
             },
             {
               "panel": 2,
-              "notes": "子どもが帰った後の工房、同じ模型や工具とパット・レンの衣服。"
+              "notes": "窓の奥に雨。桟橋のノックは右腕を出し、手前のレンの鞄には二本の帯。"
             },
             {
               "panel": 3,
-              "notes": "二つの印の紙、船員が控えを示す。未返却の箱を除去し、ノックの青い布は左手首。"
+              "notes": "二種類の印をラットが並べる。船員の控えとノックの左手首の青布が離れる。"
             },
             {
               "panel": 4,
@@ -10785,19 +10788,19 @@
             },
             {
               "panel": 5,
-              "notes": "皿の受渡し、店主とラットの別の顔、袖・前掛け。"
+              "notes": "皿を渡す店主と受け取るラット。腕を組むノックの左手首に青布。"
             },
             {
               "panel": 6,
-              "notes": "夕暮れの川、携帯電話、茶ザック、レン一人。"
+              "notes": "夕暮れの川べりの段に座るレン。鞄の右下の補強布と二帯。"
             },
             {
               "panel": 7,
-              "notes": "宿で通話中のレン、木片の形と手、同じ携帯とザック。"
+              "notes": "宿のランプの下で木片の傾きとレンの視線が合う。電話は右耳。"
             },
             {
               "panel": 8,
-              "notes": "電話を机に置いた後、同じ木片、宿の静かな夜、手と髪の整合。 R96 再検品 #8 (6b1469e76eee) 机上でレンの手前の前腕が途切れて見える。第7コマと照合し、手首と手、机の重なりを修正。"
+              "notes": "机の縁を越える両手。電話と木片を離して置き、格子窓と花、マグとランプを前コマから引き継ぐ。"
             }
           ]
         }
@@ -10814,6 +10817,184 @@
             8
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7,8。全コマの再検品ではなく変更箇所の検査。"
+        }
+      ],
+      "previousManga": [
+        {
+          "version": "th-08-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-30T19:42:30+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "R16基準の独立8コマ1536×1024。パットの灰色の髪・細い眼鏡・赤茶の仕事着、ノックの左青布とオリーブ、ラットの生成り袖と前掛け、レンの黒藍の旅装・茶ザックを既刊とR19代表コマで照合。第3コマに未返却の青い箱を描いた初候補、第8コマの通話終了後も携帯が耳にあった候補を不採用とし、修正画に入れ替えた。子どもへの模型の受け渡し、別々の記録、借りた皿、川での通話と宿、木片と通話終了の順序を確認。実在の店・人物の再現ではない。新録音・全巻校了・完全版公開は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7,8。全コマの再検品ではなく変更箇所の検査。\nR96 再検品　第8コマ。机上のレンの手首から先が途切れて見える。修正と独立再検品が必要。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/th-08-manga-v1/panel-01.webp",
+              "sha256": "981e118dbd5afa02766f716b06ade0f0912c9b696da12c075355380c196ae20a",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/th-08-manga-v1/panel-02.webp",
+              "sha256": "dc27651cf061b19ec71247b389801b95abb42ad178dcc142957a0716cd184416",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/th-08-manga-v1/panel-03.webp",
+              "sha256": "c2b2c54bc069e440872c47b5515f5f6d00e729c44c488f9983aa1259f4effac7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/th-08-manga-v1/panel-04.webp",
+              "sha256": "314df33f5df526f5fc81f6958ecd1ceadef0fd18e291080842bf92b743265016",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/th-08-manga-v1/panel-05.webp",
+              "sha256": "5fce57b0dc7626e6eb2a1607ac94e54e0932ebea21ebe34f2c7ebbffbfe48fd5",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/th-08-manga-v1/panel-06.webp",
+              "sha256": "605e394329fb42efc5d7ddca1c484252b8027cfb6ee21bda9895014447e7f453",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/th-08-manga-v1/panel-07.webp",
+              "sha256": "c2d854e813af73c1dd62fbfc4fc014e0e96ee85f479b498148d3a981f3e6b350",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/th-08-manga-v1/panel-08.webp",
+              "sha256": "6b1469e76eeee3fd054b7b717540b0456d1713f0b44942137d62049dcbc16520",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "パットが模型の船を子どもに手渡す。ノック、レン、ラット、子どもの保護者が見守る。"
+              },
+              {
+                "panel": 2,
+                "alt": "子どもが帰った後、パットがレンに昔の船着き場の仲間について話す。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "ラットが異なる印の記録を並べ、船員が控えを示す。"
+              },
+              {
+                "panel": 4,
+                "alt": "ラットとノックが届け先を確かめ、レンとパットが見守る。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "近所の店主がラットに皿を手渡す。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "夕暮れの川辺でレンがリナと通話する。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "宿で小さな木片を手に、レンがリナと通話する。"
+              },
+              {
+                "panel": 8,
+                "alt": "通話を終えたレンが携帯を置き、木片を見つめる。",
+                "afterDialogue": true
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "th-08-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-30T19:42:30+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "R16基準の独立8コマ1536×1024。パットの灰色の髪・細い眼鏡・赤茶の仕事着、ノックの左青布とオリーブ、ラットの生成り袖と前掛け、レンの黒藍の旅装・茶ザックを既刊とR19代表コマで照合。第3コマに未返却の青い箱を描いた初候補、第8コマの通話終了後も携帯が耳にあった候補を不採用とし、修正画に入れ替えた。子どもへの模型の受け渡し、別々の記録、借りた皿、川での通話と宿、木片と通話終了の順序を確認。実在の店・人物の再現ではない。新録音・全巻校了・完全版公開は未了。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7,8。全コマの再検品ではなく変更箇所の検査。\nR96 再検品 #8 (6b1469e76eee) 机上でレンの手前の前腕が途切れて見える。第7コマと照合し、手首と手、机の重なりを修正。",
+            "references": [
+              "comic-art-direction.md R16/R19/R20",
+              "th-06-manga-v1 / th-07-manga-v1 / th-04-manga-v1",
+              "既刊タイ th-08-03.webp パットの顔"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "recheck",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "保護者と児童に模型を引き渡す。ノック左の青布、パットの眼鏡・髪・赤茶服。"
+              },
+              {
+                "panel": 2,
+                "notes": "子どもが帰った後の工房、同じ模型や工具とパット・レンの衣服。"
+              },
+              {
+                "panel": 3,
+                "notes": "二つの印の紙、船員が控えを示す。未返却の箱を除去し、ノックの青い布は左手首。"
+              },
+              {
+                "panel": 4,
+                "notes": "ラットが控えを見ながら指す。ノック左青布、細縁眼鏡のパット、レンのザック。"
+              },
+              {
+                "panel": 5,
+                "notes": "皿の受渡し、店主とラットの別の顔、袖・前掛け。"
+              },
+              {
+                "panel": 6,
+                "notes": "夕暮れの川、携帯電話、茶ザック、レン一人。"
+              },
+              {
+                "panel": 7,
+                "notes": "宿で通話中のレン、木片の形と手、同じ携帯とザック。"
+              },
+              {
+                "panel": 8,
+                "notes": "電話を机に置いた後、同じ木片、宿の静かな夜、手と髪の整合。 R96 再検品 #8 (6b1469e76eee) 机上でレンの手前の前腕が途切れて見える。第7コマと照合し、手首と手、机の重なりを修正。"
+              }
+            ]
+          },
+          "scriptSha256": "674f8e0f6f50b16372bd1eb0963836c10ff73fc9a812c8431be1b90bd7a9d17d"
         }
       ]
     },

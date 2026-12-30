@@ -199,6 +199,13 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.ok(Object.values(qa.axes).some(value=>value!=='pass'),'Missing review concern '+id);
   }
   assert.deepEqual(ep.art.afterDialogueScenes,release.manga.afterDialogueScenes,'Dialogue timing '+id);
+  if(id==='sg-02'&&qa.version==='sg-02-manga-v9'){
+   const prev=release.previousManga.find(x=>x.version==='sg-02-manga-v8');
+   assert.equal(prev.scriptSha256,release.scriptSha256);
+   assert.deepEqual(release.manga.scenes,prev.scenes);
+   assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==prev.assets[k].sha256).map(a=>a.panel),[1,2,5,7]);
+   assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
+  }
   if(id==='sg-02'&&qa.version==='sg-02-manga-v8'){
    const v6=release.previousManga.find(x=>x.version==='sg-02-manga-v6');
    assert.equal(v6.scriptSha256,release.scriptSha256,'Same Singapore text for the hand repair');

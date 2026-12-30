@@ -337,7 +337,9 @@ const clean=targets.map(e=>{
    }
    return true;
   };
-  for(const previous of release.previousManga||[]){
+  const archive=release.previousManga||[];
+  if(new Set(archive.map(x=>x.version)).size!==archive.length)throw Error('Duplicate archived manga version '+e.id);
+  for(const previous of archive){
    if(!previous.version||previous.version===release.manga?.version||!previous.assets?.length||!previous.review)throw Error('Invalid prior manga '+e.id);
    for(const x of previous.assets){
     if(!x.path?.startsWith('rewrite/versions/'+previous.version+'/'))throw Error('Invalid prior manga path '+e.id);

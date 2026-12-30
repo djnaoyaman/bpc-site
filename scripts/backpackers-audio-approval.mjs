@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 
 export function mediaDigest(release) {
  const binding = [release.scriptSha256,release.manga.version,release.manga.afterDialogueScenes??[],
-  release.manga.scenes.map(scene=>scene.map(p=>p.panel)),
+  release.manga.scenes.map(scene=>scene.map(p=>[p.panel,!!p.afterDialogue])),
   release.manga.assets.map(p=>[p.panel,p.sha256]),release.audio.version,
   release.audio.assets.map(c=>[c.lineId,c.sceneId,c.path,c.sha256,c.seconds])];
  return createHash('sha256').update(JSON.stringify(binding)).digest('hex');

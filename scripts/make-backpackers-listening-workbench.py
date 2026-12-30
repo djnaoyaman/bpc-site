@@ -47,8 +47,8 @@ def approved_manga(ep, m):
             and m["artDirection"]["version"] == m["version"]
             and ep.get("artReview", {}).get("status") == "pass"
             and m.get("afterDialogueScenes", []) == ep["art"].get("afterDialogueScenes", [])
-            and [[(p["panel"], p["alt"]) for p in s] for s in m["scenes"]]
-            == [[(p["panel"], p["alt"]) for p in s] for s in ep["art"]["scenes"]])
+            and [[(p["panel"], p["alt"], p.get("afterDialogue", False)) for p in s] for s in m["scenes"]]
+            == [[(p["panel"], p["alt"], p.get("afterDialogue", False)) for p in s] for s in ep["art"]["scenes"]])
 
 
 def packets(folders, ids, limit):
@@ -103,6 +103,8 @@ def packets(folders, ids, limit):
                         and f.is_file() and sha(f) == a["sha256"], "Art digest/path mismatch")
                 scenes[f"{eid}-s{i:02}"]["panels"].append(
                     {"url": f.as_uri(), "alt": panel["alt"], "sha256": a["sha256"]})
+                if panel.get("afterDialogue"):
+                    scenes[f"{eid}-s{i:02}"].setdefault("trailingPanels", []).append(a["panel"])
                 ordered.append(a["panel"])
         require(ordered == sorted(assets) == m["artDirection"]["panelsReviewed"]
                 and len(assets) == len(m["assets"]),
@@ -206,7 +208,7 @@ function progress(){
   get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+n+"・要修正 "+(reviews.size-n)+"・残 "+(lines.length-reviews.size);
   get("pending").disabled = !lines.some((c, i)=>i!==idx&&!reviews.has(key(c)));
 }
-function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,panelSha256:c.scene.panels.map(p=>p.sha256)}}
+function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,...(c.scene.trailingPanels?{trailingPanels:c.scene.trailingPanels}:{}),panelSha256:c.scene.panels.map(p=>p.sha256)}}
 function openLine(){
   audio.pause(); blindText=""; played=false; revealed=false; playing=false; prior=0; total=0;
   const c=lines[idx]; audio.src=c.url; audio.playbackRate=1;
@@ -238,6 +240,7 @@ get("reveal").onclick=()=>{
   if(revealed)return;
   blindText=get("heard").value.trim();get("heard").readOnly=true;revealed=true;
   const c=lines[idx]; get("en").textContent=c.en;get("ja").textContent=c.ja;get("narration").textContent=c.scene.text+(c.scene.afterDialogue?" 【この絵は場面の最後の台詞の後に表示】":"");
+  if(c.scene.trailingPanels)get("narration").textContent+=" 【第"+c.scene.trailingPanels.join("・")+"コマは最後の台詞の後に表示】";
   for(const p of c.scene.panels){const img=document.createElement("img");img.src=p.url;img.alt=p.alt;get("panels").append(img)}
   get("context").hidden=false;
 };

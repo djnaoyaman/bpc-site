@@ -97,7 +97,7 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.
 samples = set(audio_ids[:1]+audio_ids[-1:])
-selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06'} | changed_manga | changed_audio | samples,
+selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07'} | changed_manga | changed_audio | samples,
                    key=lambda i:byid[i]['number'])
 with sync_playwright() as pw:
     for engine in ('chromium','webkit'):
@@ -145,10 +145,15 @@ with sync_playwright() as pw:
                 if ep['artReview']['status']=='recheck':
                     assert page.locator('.episode-heading .status').inner_text()=='漫画再検品中',eid
                     assert not ep['media']['manga'] and not ep['media']['published'],eid
-                timing=page.locator('.scenes .scene').evaluate_all("""ns=>ns.flatMap((s,i)=>
-                    s.lastElementChild.matches('.art-panels')&&s.querySelector('.dialogue')?[i+1]:[])""")
-                assert timing==ep['art'].get('afterDialogueScenes',[]),eid
-                if eid=='sg-01' and 3 in timing:
+                timing=page.locator('.scenes .scene').evaluate_all("""ns=>ns.map(s=>
+                    Array.from(s.children, n=>n.matches('.art-panels') ? n.querySelectorAll('img').length :
+                        n.matches('.dialogue') ? 'line' : 'text'))""")
+                for j, group in enumerate(ep['art']['scenes']):
+                    late=len(group) if j+1 in ep['art'].get('afterDialogueScenes',[]) else sum(bool(p.get('afterDialogue')) for p in group)
+                    early=len(group)-late
+                    expected=([early] if early else [])+['text']+['line']*len(ep['scenes'][j]['lines'])+([late] if late else [])
+                    assert timing[j]==expected,(eid,j,timing[j],expected)
+                if eid=='sg-01' and 3 in ep['art'].get('afterDialogueScenes',[]):
                     assert page.locator('.scenes .scene').nth(2).locator('.dialogue').count()==2
                 groups=page.locator('.scenes .scene').evaluate_all("""ns=>ns.map(s=>
                     Array.from(s.querySelectorAll('.art-panel img'), i=>i.getAttribute('src')))""")

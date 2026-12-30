@@ -309,6 +309,13 @@ const clean=targets.map(e=>{
       throw Error('Invalid post-dialogue panel selection '+e.id);
      art.afterDialogueScenes=after;
     }
+    for(const [j,panels] of art.scenes.entries()){
+     const split=panels.findIndex(p=>p.afterDialogue!==undefined);
+     if(split<0)continue;
+     if(split===0||!row.scenes[j].lines.length||art.afterDialogueScenes?.includes(j+1)||
+        panels.slice(split).some(p=>p.afterDialogue!==true))
+      throw Error('Expected a trailing group of post-dialogue panels '+e.id);
+    }
     const qa=a.artDirection;
     artReview={status:qa.status,revision:qa.revision};
     return qa.status==='pass';

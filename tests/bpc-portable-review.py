@@ -39,7 +39,7 @@ with tempfile.TemporaryDirectory() as tmp:
             assert not eligible and not ep["media"]["published"], eid
             assert not wb["approved_manga"]({**ep, "media": {"manga": True}}, manga), eid
     # Always test three publicly approved stories. Never turn a held panel into a pass.
-    priority = ["sg-02", "sg-01", "th-09", "th-12", "th-10", "th-11", "th-06"]
+    priority = ["sg-02", "sg-01", "th-09", "th-12", "th-10", "th-11", "th-06", "th-04", "th-05", "th-07"]
     priority.extend(i for i in by_id if i not in priority and by_id[i]["media"]["manga"]
                     and len(by_id[i]["art"]["scenes"]) >= 8
                     and sum(len(s["lines"]) for s in by_id[i]["scenes"]) >= 10)

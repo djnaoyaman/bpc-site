@@ -214,7 +214,12 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false],[6,true]]);
    assert.equal(ep.scenes[2].lines.at(-1).en,"I'll take care of it. Please give us some room.");
   }
-  if(id==='sg-01'&&qa.version==='sg-01-manga-v7'){
+  if(id==='sg-01'&&['sg-01-manga-v7','sg-01-manga-v9'].includes(qa.version)){
+   if(qa.version==='sg-01-manga-v9'){
+    const v7=release.previousManga.find(x=>x.version==='sg-01-manga-v7');
+    assert.equal(v7.scriptSha256,release.scriptSha256);
+    assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==v7.assets[k].sha256).map(a=>a.panel),[4,5,7]);
+   }
    assert.deepEqual(ep.art.afterDialogueScenes,[3],'Serve after the coffee order');
    assert.deepEqual(ep.art.scenes[2].map(p=>p.panel),[5]);
    assert.ok(ep.scenes[4].text.includes('最後のひとさじ'));
@@ -236,6 +241,10 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
  checkAudioApproval(id,release);
  if(release.audio){
   release.audio.assets.forEach(hashFile);
+  if(id==='th-05'&&release.audio.version==='th-05-audio-kokoro-v1-460d90c2ccd2a357'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),['レン','パット','ノック','パット','ラット','パット','レン','パット','レン','パット']);
+   assert.equal(mediaDigest(release),'e0466bedfae4bd74f37527432f0c67f3de38bc8634ec2a1463fabe5705551f98','TH05 reviewed text, panels and ten recordings');
+  }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);
   const dialogueRows=ep.scenes.flatMap((s,i)=>s.lines.map(l=>({...l,sceneId:id+'-s'+String(i+1).padStart(2,'0')})));

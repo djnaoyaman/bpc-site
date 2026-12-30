@@ -4,65 +4,65 @@
     "sg-01": {
       "scriptSha256": "16b430553d9dffaec81377989b8fc3f3f2564bbad27d91e0942462f49cd8dbbc",
       "manga": {
-        "version": "sg-01-manga-v7",
+        "version": "sg-01-manga-v9",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-30T20:48:00+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "東京の夜の工房から朝の空港へ。卓の部品箱と一つのザック、隣の客と卵、肩紐を外してまた背負う癖を通読。右の欠け輪と胸元の折布、駒と銀のケースを再確認。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 2,3,4,6。全コマの再検品ではなく変更箇所の検査。\n3→4で眼鏡の男性の腕時計が左腕から右腕に移り、文字盤の色も変化。第4コマ再作画。\nR53 再作画後の全話照合合格。旧版保存。\nR96 場面修正　第7コマを会話の後、第5場面の冒頭へ移動。絵と台詞は不変。 R97 再検品。第4コマ 隣客の胸ペンがこのコマだけ現れる。前後に合わせて除去し、卓の境界を確認。 第5コマ 注文の台詞05〜06を読み終えてから配膳を見せる。第3場面の表示順を変更。 第7コマ 第4コマのとろりとした半熟卵の黄身と白身を維持。炒り卵のように見える粒を修正。",
+        "checkedAt": "2026-12-30T23:47:06+09:00",
+        "source": "BPC original artwork. Panels 1–3, 6, 8 retained from v7. Lossless WebP for panels 4, 5, 7.",
+        "review": "全8枚を独立検品と再照合。食卓、二杯の前後関係、匙を確認。台詞06の後に給仕。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-01.webp",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-01.webp",
             "sha256": "615d7e74186fd61cf97a8821bbc924bad4d2a636c6c9df04d652543206023f73",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-02.webp",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-02.webp",
             "sha256": "725813bb1f4d235e7884afba27ab11831c0367ac7e7966aa591660b097ae20c8",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-03.webp",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-03.webp",
             "sha256": "c921c5bac29f1708e1fcba4811210f37a9d00f144ee8bf6b0a058eaac3823ae3",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-04.webp",
-            "sha256": "63b126c68f98f3e6aca9f9045708169d0f300775901d29ac0f75291d7af446f3",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-04.webp",
+            "sha256": "d41aa3fbb22b92204d2dd8d21fa809646f4f23ef614e1e399a157cf415975850",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-05.webp",
-            "sha256": "7e9cc4847dcc5cbb8150ef9912a89f461348f0d173431c113b90c3e74a016f97",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-05.webp",
+            "sha256": "ef4da874bee2a1028273231f04fc22bcc3c73a6ae5ed4ff35f92487496acefdf",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-06.webp",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-06.webp",
             "sha256": "a9985fa9bfcbdda65f5b201c88962ecdefcc6d51433c5f6e99f32fd5c05a76e2",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-07.webp",
-            "sha256": "dc5a1e56d6558baf20f06b2c7d1f46601882b4ce2af1a0c33ffb5b992a33d3a9",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-07.webp",
+            "sha256": "5e77953eb7ac521c7fd9c44da6dacf3c384e799dc750435b69c42017bab71ce9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sg-01-manga-v7/panel-08.webp",
+            "path": "rewrite/versions/sg-01-manga-v9/panel-08.webp",
             "sha256": "67af424020e5215f9bca1fb341a16ce88c2541ba47a82b07548e8bc5927924f6",
             "width": 1536,
             "height": 1024
@@ -114,9 +114,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sg-01-manga-v7",
-          "status": "recheck",
-          "checkedAt": "2026-12-30T20:48:00+09:00",
+          "version": "sg-01-manga-v9",
+          "status": "pass",
+          "checkedAt": "2026-12-30T23:47:06+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -127,7 +127,7 @@
             7,
             8
           ],
-          "notes": "東京の夜の工房から朝の空港へ。卓の部品箱と一つのザック、隣の客と卵、肩紐を外してまた背負う癖を通読。右の欠け輪と胸元の折布、駒と銀のケースを再確認。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 2,3,4,6。全コマの再検品ではなく変更箇所の検査。\nR53 全8枚原寸再点検・現行SHA照合。3→4で眼鏡の男性の腕時計が左腕から右腕に移り、文字盤の色も変化。第4コマ再作画。 既存絵を保全し、合格集計から除外。\nR53 旧版8コマを原寸再審、修正コマを前後と独立原寸再照合して合格。眼鏡の男性の右手首の時計を除去し、左手首は組んだ手の陰に保持。卵、ザック、食卓と顔・衣装の前後一致を原寸再確認。\nR96 第7コマを第5場面の冒頭へ。レンが卵を口に運ぶ動作は第4場面の行き先の会話の後。画像、順序、原稿は不変。 R97 再検品。第4コマ 隣客の胸ペンがこのコマだけ現れる。前後に合わせて除去し、卓の境界を確認。 第5コマ 注文の台詞05〜06を読み終えてから配膳を見せる。第3場面の表示順を変更。 第7コマ 第4コマのとろりとした半熟卵の黄身と白身を維持。炒り卵のように見える粒を修正。",
+          "notes": "第3コマのレンの視線から第4コマの手元へ切り返す。別卓の間に床が通り、客が見守る中でレンが食べ方をまねる。青い襟の縁と琥珀色の駒は影に沈まない。",
           "references": [
             "sg-01-manga-v5/panel-02",
             "sg-01-manga-v5/panel-03",
@@ -137,7 +137,8 @@
             "data/noir-art.mjs：既刊レン・マヤ",
             "lib/villains.mjs：スプール既刊",
             "rewrite/versions/sg-01-costume-study-v3/model.webp：四方向",
-            "sg-01-manga-v4：旧版比較"
+            "sg-01-manga-v4：旧版比較",
+            "sg-01-manga-v7：食卓と手元の比較"
           ],
           "axes": {
             "linework": "pass",
@@ -145,7 +146,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
@@ -162,11 +163,11 @@
             },
             {
               "panel": 4,
-              "notes": "半熟の黄身が糸を引く。切り卵は不採用。ザックは椅子の背へ。 R53: 眼鏡の男性の右手首の時計を除去し、左手首は組んだ手の陰に保持。卵、ザック、食卓と顔・衣装の前後一致を原寸再確認。 R97 隣客の胸ペンがこのコマだけ現れる。前後に合わせて除去し、卓の境界を確認。"
+              "notes": "隣客の胸にペンなし。二卓の間に床が見え、客は右を向き、レンは左下の黄身を見ている。"
             },
             {
               "panel": 5,
-              "notes": "マヤの既刊結い髪と前掛け、コーヒーと残りのトースト、背景からスプールを除去。 R97 注文の台詞05〜06を読み終えてから配膳を見せる。第3場面の表示順を変更。"
+              "notes": "手前の二杯目に湯気。奥の空のカップと分かれ、マヤの袖と髪は第2コマから続く。"
             },
             {
               "panel": 6,
@@ -174,7 +175,7 @@
             },
             {
               "panel": 7,
-              "notes": "レンの横顔と黒い陰影、残った卵を食べる。追うのでなく自分の食事を選択した瞬間。 R97 第4コマのとろりとした半熟卵の黄身と白身を維持。炒り卵のように見える粒を修正。"
+              "notes": "匙の柄と指が分かれ、黄身ののった匙が唇に達する直前。"
             },
             {
               "panel": 8,
@@ -677,6 +678,190 @@
             ]
           },
           "scriptSha256": "4fccdf1085aff092be64d3f5d96d8c57c65c859d0c919a6aad8e440e07722d5c"
+        },
+        {
+          "version": "sg-01-manga-v7",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-30T20:48:00+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "東京の夜の工房から朝の空港へ。卓の部品箱と一つのザック、隣の客と卵、肩紐を外してまた背負う癖を通読。右の欠け輪と胸元の折布、駒と銀のケースを再確認。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 2,3,4,6。全コマの再検品ではなく変更箇所の検査。\n3→4で眼鏡の男性の腕時計が左腕から右腕に移り、文字盤の色も変化。第4コマ再作画。\nR53 再作画後の全話照合合格。旧版保存。\nR96 場面修正　第7コマを会話の後、第5場面の冒頭へ移動。絵と台詞は不変。 R97 再検品。第4コマ 隣客の胸ペンがこのコマだけ現れる。前後に合わせて除去し、卓の境界を確認。 第5コマ 注文の台詞05〜06を読み終えてから配膳を見せる。第3場面の表示順を変更。 第7コマ 第4コマのとろりとした半熟卵の黄身と白身を維持。炒り卵のように見える粒を修正。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-01.webp",
+              "sha256": "615d7e74186fd61cf97a8821bbc924bad4d2a636c6c9df04d652543206023f73",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-02.webp",
+              "sha256": "725813bb1f4d235e7884afba27ab11831c0367ac7e7966aa591660b097ae20c8",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-03.webp",
+              "sha256": "c921c5bac29f1708e1fcba4811210f37a9d00f144ee8bf6b0a058eaac3823ae3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-04.webp",
+              "sha256": "63b126c68f98f3e6aca9f9045708169d0f300775901d29ac0f75291d7af446f3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-05.webp",
+              "sha256": "7e9cc4847dcc5cbb8150ef9912a89f461348f0d173431c113b90c3e74a016f97",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-06.webp",
+              "sha256": "a9985fa9bfcbdda65f5b201c88962ecdefcc6d51433c5f6e99f32fd5c05a76e2",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-07.webp",
+              "sha256": "dc5a1e56d6558baf20f06b2c7d1f46601882b4ce2af1a0c33ffb5b992a33d3a9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sg-01-manga-v7/panel-08.webp",
+              "sha256": "67af424020e5215f9bca1fb341a16ce88c2541ba47a82b07548e8bc5927924f6",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "東京の工房で鍵を差し出すレン。背中にザック、卓には開いた部品箱。"
+              },
+              {
+                "panel": 2,
+                "alt": "朝のチャンギのカフェでマヤがメニューを示し、奥をスプールが通りかかる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "眼鏡の隣客がカヤトーストを半熟卵につける。"
+              },
+              {
+                "panel": 4,
+                "alt": "椅子にザックを戻したレンが、黄身の滴るトーストを持ち上げる。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "マヤがレンにコーヒーを出す。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "スプールが琥珀の駒を止め、灰色の客が傷のある銀色のケースを持ち上げる。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "レンがひとりで残った卵を口に運ぶ。"
+              },
+              {
+                "panel": 8,
+                "alt": "マヤが街への方向を示し、レンがザックを背負って歩き出す。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sg-01-manga-v7",
+            "status": "recheck",
+            "checkedAt": "2026-12-30T20:48:00+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "東京の夜の工房から朝の空港へ。卓の部品箱と一つのザック、隣の客と卵、肩紐を外してまた背負う癖を通読。右の欠け輪と胸元の折布、駒と銀のケースを再確認。\nR53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 2,3,4,6。全コマの再検品ではなく変更箇所の検査。\nR53 全8枚原寸再点検・現行SHA照合。3→4で眼鏡の男性の腕時計が左腕から右腕に移り、文字盤の色も変化。第4コマ再作画。 既存絵を保全し、合格集計から除外。\nR53 旧版8コマを原寸再審、修正コマを前後と独立原寸再照合して合格。眼鏡の男性の右手首の時計を除去し、左手首は組んだ手の陰に保持。卵、ザック、食卓と顔・衣装の前後一致を原寸再確認。\nR96 第7コマを第5場面の冒頭へ。レンが卵を口に運ぶ動作は第4場面の行き先の会話の後。画像、順序、原稿は不変。 R97 再検品。第4コマ 隣客の胸ペンがこのコマだけ現れる。前後に合わせて除去し、卓の境界を確認。 第5コマ 注文の台詞05〜06を読み終えてから配膳を見せる。第3場面の表示順を変更。 第7コマ 第4コマのとろりとした半熟卵の黄身と白身を維持。炒り卵のように見える粒を修正。",
+            "references": [
+              "sg-01-manga-v5/panel-02",
+              "sg-01-manga-v5/panel-03",
+              "sg-01-manga-v5/panel-05",
+              "sg-01-manga-v5/panel-07",
+              "comic-art-direction.md",
+              "data/noir-art.mjs：既刊レン・マヤ",
+              "lib/villains.mjs：スプール既刊",
+              "rewrite/versions/sg-01-costume-study-v3/model.webp：四方向",
+              "sg-01-manga-v4：旧版比較"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "鍵を持つ指と受け手の隙間。卓の鞄を金属の部品箱へ変更。"
+              },
+              {
+                "panel": 2,
+                "notes": "新規再生成。マヤの髪・前掛け、レンの髪と黒紺、奥のスプールの大きな青い右肩弧、葡萄色の折布と靴・パンツまで確認。"
+              },
+              {
+                "panel": 3,
+                "notes": "隣客をスプールでない眼鏡の中年客に修正、笑顔と朝の光。二枚のトーストと卵。"
+              },
+              {
+                "panel": 4,
+                "notes": "半熟の黄身が糸を引く。切り卵は不採用。ザックは椅子の背へ。 R53: 眼鏡の男性の右手首の時計を除去し、左手首は組んだ手の陰に保持。卵、ザック、食卓と顔・衣装の前後一致を原寸再確認。 R97 隣客の胸ペンがこのコマだけ現れる。前後に合わせて除去し、卓の境界を確認。"
+              },
+              {
+                "panel": 5,
+                "notes": "マヤの既刊結い髪と前掛け、コーヒーと残りのトースト、背景からスプールを除去。 R97 注文の台詞05〜06を読み終えてから配膳を見せる。第3場面の表示順を変更。"
+              },
+              {
+                "panel": 6,
+                "notes": "既刊スプールの髭なしの顔、黒灰の髪、右肩の立体的な弧・琥珀の留め具、右指先の駒、灰色の客の銀ケースを修正・照合。"
+              },
+              {
+                "panel": 7,
+                "notes": "レンの横顔と黒い陰影、残った卵を食べる。追うのでなく自分の食事を選択した瞬間。 R97 第4コマのとろりとした半熟卵の黄身と白身を維持。炒り卵のように見える粒を修正。"
+              },
+              {
+                "panel": 8,
+                "notes": "マヤが方向を示す。出発するレンの茶ザック、同じカフェの窓の光。余分な人物を除去。"
+              }
+            ]
+          },
+          "afterDialogueScenes": [
+            3
+          ],
+          "scriptSha256": "16b430553d9dffaec81377989b8fc3f3f2564bbad27d91e0942462f49cd8dbbc"
         }
       ],
       "scriptRevisions": [
@@ -9456,7 +9641,138 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-05-audio-kokoro-v1-460d90c2ccd2a357",
+        "format": "lines",
+        "verified": true,
+        "review": "独立した二担当の初聴、全文と絵の照合、監督の全10本の再聴を経て承認。パットの記録と記憶の対比、レンの削りすぎた後の弱い語尾、ノックとラットの依頼の声を区別。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-05-l01",
+            "sceneId": "th-05-s01",
+            "speaker": "レン",
+            "en": "Did you make all of these yourself?",
+            "ja": "これ、全部ご自分で作ったんですか？",
+            "seconds": 2.24,
+            "sha256": "8690e6f5b4185af06352f225522cabb06b4f834d21f0f916b2cf312cb856637c",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l01.wav"
+          },
+          {
+            "lineId": "th-05-l02",
+            "sceneId": "th-05-s01",
+            "speaker": "パット",
+            "en": "Most of them. This one's my granddaughter's.",
+            "ja": "ほとんどね。これは孫娘の作品だ。",
+            "seconds": 3.049958,
+            "sha256": "753ca5c0a827ee72590db223e31828872307286f3ad9ee758611d09414441af7",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l02.wav"
+          },
+          {
+            "lineId": "th-05-l03",
+            "sceneId": "th-05-s02",
+            "speaker": "ノック",
+            "en": "May I check the notes you kept that morning?",
+            "ja": "その朝に書いた記録を見せてもらえますか？",
+            "seconds": 2.298625,
+            "sha256": "d3aa798d48f90c0dbf12fc6ebf688ecc91f36f22e6a1449e7189f1bfbb61b7e2",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l03.wav"
+          },
+          {
+            "lineId": "th-05-l04",
+            "sceneId": "th-05-s02",
+            "speaker": "パット",
+            "en": "Certainly. But don't confuse what I wrote with what I remember.",
+            "ja": "もちろん。でも書いたことと覚えていることを混ぜないようにね。",
+            "seconds": 3.913333,
+            "sha256": "028c7dfe8736f644852a0cc63ef4282cb721e8a169e6b51e9e8841c1a16eebc5",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l04.wav"
+          },
+          {
+            "lineId": "th-05-l05",
+            "sceneId": "th-05-s03",
+            "speaker": "ラット",
+            "en": "Would you be willing to talk to the other workers with us?",
+            "ja": "私たちと一緒に、ほかの作業員にも話を聞いていただけますか？",
+            "seconds": 3.264,
+            "sha256": "b4951732d21123e7109a84e5ad1aa1f6912bd2fe51dbee42fd7067af7b9adc6f",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l05.wav"
+          },
+          {
+            "lineId": "th-05-l06",
+            "sceneId": "th-05-s03",
+            "speaker": "パット",
+            "en": "I will, as long as they speak for themselves.",
+            "ja": "いいとも。ただし、みんな自分のことは自分で話すんだ。",
+            "seconds": 3.049958,
+            "sha256": "4178098a65a724dfee33585686e57b28ba2c6b55041cbba41ba383a7b7fb4255",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l06.wav"
+          },
+          {
+            "lineId": "th-05-l07",
+            "sceneId": "th-05-s04",
+            "speaker": "レン",
+            "en": "I think I've taken off too much.",
+            "ja": "削りすぎたみたいです。",
+            "seconds": 2.197333,
+            "sha256": "e96dd56f029c2b1907d75bc6324d3d30d1bab05d37e45aad527cba621afb7cf4",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l07.wav"
+          },
+          {
+            "lineId": "th-05-l08",
+            "sceneId": "th-05-s04",
+            "speaker": "パット",
+            "en": "Then make something smaller. It doesn't have to be a boat.",
+            "ja": "ならもっと小さなものを作りなさい。舟でなくてもいい。",
+            "seconds": 3.668625,
+            "sha256": "480c53d09b3963025fb4d3358b88def6a0d30044a1438e911f2f073b740dc23e",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l08.wav"
+          },
+          {
+            "lineId": "th-05-l09",
+            "sceneId": "th-05-s04",
+            "speaker": "レン",
+            "en": "What would you make out of a piece this size?",
+            "ja": "この大きさなら、何を作りますか？",
+            "seconds": 2.351333,
+            "sha256": "350ac934551f9bd9ab644a5d9a16db933924e53353a0288479b27f8653ca3893",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l09.wav"
+          },
+          {
+            "lineId": "th-05-l10",
+            "sceneId": "th-05-s04",
+            "speaker": "パット",
+            "en": "Leave it in your pocket for now. You'll think of something.",
+            "ja": "とりあえずポケットに入れておきなさい。そのうち何か思いつくさ。",
+            "seconds": 3.401292,
+            "sha256": "0caeed3f2fea3af9ec0ce7dc9106e67315d4668a11322ad0233f813e0b92b544",
+            "path": "rewrite/versions/th-05-audio-kokoro-v1-460d90c2ccd2a357/th-05-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-30T23:47:06+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-05-l01",
+            "th-05-l02",
+            "th-05-l03",
+            "th-05-l04",
+            "th-05-l05",
+            "th-05-l06",
+            "th-05-l07",
+            "th-05-l08",
+            "th-05-l09",
+            "th-05-l10"
+          ],
+          "mediaSha256": "e0466bedfae4bd74f37527432f0c67f3de38bc8634ec2a1463fabe5705551f98"
+        }
+      }
     },
     "th-06": {
       "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",

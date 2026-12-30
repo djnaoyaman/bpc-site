@@ -328,6 +328,7 @@ const clean=targets.map(e=>{
    }
   }
   const manga=approved(release.manga,'manga'), audio=approved(release.audio,'audio');
+  if(artReview?.status==='recheck'&&audio)throw Error('Audio requires a fresh panel review '+e.id);
   const published=release.published===true;
   if(published&&(!manga||!audio||!release.publicCheckedAt||!/^[a-f0-9]{40}$/.test(release.publicCommit||'')||!release.publicUrl||
    release.publicUrl!=='https://djnaoyaman.github.io/bpc-site/rewrite/#'+e.id))throw Error('Incomplete public review '+e.id);

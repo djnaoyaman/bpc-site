@@ -30,7 +30,19 @@ with tempfile.TemporaryDirectory() as tmp:
     folder = Path(tmp).resolve()
     packet = dict(schema=1, status=wb["STATUS"], modelPins={}, episodes=[], crossBatchVoiceReuse={})
     panels = lines = 0
-    for eid in ["sg-02", "sg-01", "th-09"]:
+    # Check all real eligibility decisions, including the original priority IDs.
+    for eid, ep in by_id.items():
+        manga = release.get(eid, {}).get("manga", {})
+        eligible = wb["approved_manga"](ep, manga)
+        assert eligible == ep["media"]["manga"], eid
+        if ep.get("artReview", {}).get("status") == "recheck":
+            assert not eligible and not ep["media"]["published"], eid
+            assert not wb["approved_manga"]({**ep, "media": {"manga": True}}, manga), eid
+    # Always test three publicly approved stories. Never turn a held panel into a pass.
+    priority = ["sg-02", "sg-01", "th-09", "th-12", "th-10", "th-11"]
+    selected = [i for i in priority if by_id[i]["media"]["manga"]][:3]
+    assert len(selected) == 3
+    for eid in selected:
         ep, manga = by_id[eid], release[eid]["manga"]
         assert release[eid]["scriptSha256"] == ep["scriptSha256"] and ep["media"]["manga"]
         scenes, clips = {}, []
@@ -54,6 +66,7 @@ with tempfile.TemporaryDirectory() as tmp:
                 lines += 1
         packet["episodes"].append(dict(id=eid, title=ep["title"], scenes=scenes, clips=clips,
                                         mangaVersion=manga["version"], scriptSha256=ep["scriptSha256"]))
+    assert panels >= 24 and lines >= 26
     packed = wb["portable_copy"](packet, [folder])
     for ep in packed["episodes"]:
         for item in ep["clips"] + [p for s in ep["scenes"].values() for p in s["panels"]]:
@@ -87,7 +100,7 @@ with tempfile.TemporaryDirectory() as tmp:
             page.goto(output.as_uri())
             assert page.url==output.as_uri()
             assert page.evaluate("document.querySelector('meta[http-equiv]').content.includes(\"connect-src 'none'\")")
-            assert page.locator("#title").text_content().startswith("sg-02")
+            assert page.locator("#title").text_content().startswith(selected[0])
             assert page.locator("#context").is_hidden()
             # Exercise only the player and the reveal lock. Never attest or submit.
             page.evaluate("""() => {
@@ -123,7 +136,7 @@ with tempfile.TemporaryDirectory() as tmp:
             panel.wait_for(state="visible",timeout=8000)
             assert panel.evaluate("async im=>{await im.decode();return im.naturalWidth>0}")
             assert page.locator("#heard").evaluate("e=>e.readOnly")
-            assert page.locator("#en").text_content()==by_id["sg-02"]["scenes"][0]["lines"][0]["en"]
+            assert page.locator("#en").text_content()==by_id[selected[0]]["scenes"][0]["lines"][0]["en"]
             page.click("#next")
             assert page.locator("#heard").is_editable() and not page.input_value("#heard")
             assert page.is_disabled("#reveal") and page.locator("#context").is_hidden()

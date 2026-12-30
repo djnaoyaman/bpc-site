@@ -97,7 +97,7 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.
 samples = set(audio_ids[:1]+audio_ids[-1:])
-selection = sorted({'sg-01','sg-02'} | changed_manga | changed_audio | samples,
+selection = sorted({'sg-01','sg-02','th-08','th-09'} | changed_manga | changed_audio | samples,
                    key=lambda i:byid[i]['number'])
 with sync_playwright() as pw:
     for engine in ('chromium','webkit'):
@@ -141,7 +141,13 @@ with sync_playwright() as pw:
             i=ep['number']-1
             prev_next=[x['id'] for x in entries[max(0,i-1):i]+entries[i+1:i+2]]
             assert page.locator('.prev-next a').evaluate_all("ns=>ns.map(n=>n.getAttribute('href'))")==['#'+x for x in prev_next],eid
-            if ep['media']['manga']:
+            if ep.get('art'):
+                if ep['artReview']['status']=='recheck':
+                    assert page.locator('.episode-heading .status').inner_text()=='漫画再検品中',eid
+                    assert not ep['media']['manga'] and not ep['media']['published'],eid
+                groups=page.locator('.scenes .scene').evaluate_all("""ns=>ns.map(s=>
+                    Array.from(s.querySelectorAll('.art-panel img'), i=>i.getAttribute('src')))""")
+                assert groups==[['./'+p['path'] for p in s] for s in ep['art']['scenes']],eid
                 art=[a for scene in ep['art']['scenes'] for a in scene]
                 actual=page.locator('.art-panel img').evaluate_all('''async ns=>Promise.all(ns.map(async n=>{
                   n.loading='eager';await n.decode();return [n.getAttribute('src'),n.getAttribute('alt'),n.naturalWidth,n.naturalHeight]}))''')

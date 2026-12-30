@@ -193,6 +193,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   assert.equal(ep.media.manga,qa.status==='pass',id);
   assert.ok(['pass','recheck'].includes(qa.status)&&qa.notes?.trim()&&qa.checkedAt&&qa.references?.length,id);
   assert.deepEqual(ep.artReview,{status:qa.status,revision:qa.revision},id);
+  if(qa.status==='recheck')assert.ok(!ep.media.audio&&!ep.media.published,'Pending art cannot authorize audio '+id);
+  if(id==='sg-01'&&qa.version==='sg-01-manga-v7'){
+   assert.ok(ep.scenes[4].text.includes('最後のひとさじ'));
+   assert.deepEqual(ep.art.scenes.slice(3).map(s=>s.map(p=>p.panel)),[[6],[7,8]],'Breakfast after conversation');
+  }
   assert.deepEqual(qa.panelsReviewed,release.manga.assets.map(a=>a.panel),id);
   if(qa.status==='pass'){
    assert.ok(['linework','palette','anatomy','identity','composition','continuity'].every(k=>qa.axes[k]==='pass'),id);

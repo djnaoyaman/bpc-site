@@ -40,6 +40,16 @@ def sha(path):
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
+def approved_manga(ep, m):
+    return (ep["media"]["manga"] and m.get("verified") is True
+            and m.get("format") == "panels"
+            and m.get("artDirection", {}).get("status") == "pass"
+            and m["artDirection"]["version"] == m["version"]
+            and ep.get("artReview", {}).get("status") == "pass"
+            and [[(p["panel"], p["alt"]) for p in s] for s in m["scenes"]]
+            == [[(p["panel"], p["alt"]) for p in s] for s in ep["art"]["scenes"]])
+
+
 def packets(folders, ids, limit):
     folders = [private(p) for p in folders]
     for folder in folders:
@@ -68,10 +78,7 @@ def packets(folders, ids, limit):
     for eid in ids or sorted(verified, key=lambda x: (verified[x]["seconds"], eps[x]["number"])):
         ep = eps[eid]
         m = release.get(eid, {}).get("manga", {})
-        eligible = (ep["media"]["manga"] and m.get("verified") is True
-                    and m.get("format") == "panels"
-                    and m.get("artDirection", {}).get("status") == "pass"
-                    and m["artDirection"]["version"] == m["version"])
+        eligible = approved_manga(ep, m)
         if not eligible:
             require(not ids, "Requested episode lacks approved manga: " + eid)
             excluded.append(eid)

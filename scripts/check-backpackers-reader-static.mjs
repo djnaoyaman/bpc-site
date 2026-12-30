@@ -29,6 +29,10 @@ for(const [i,r] of data.episodes.entries()){
  assert.equal(r.media.manga,!!(m?.manga?.verified&&m?.manga?.artDirection?.status==='pass'),id+' manga manifest'); assert.equal(r.media.audio,!!m?.audio?.verified,id+' audio manifest');assert.equal(r.media.published,!!m?.published,id+' publication manifest');if(m)assert.equal(r.scriptSha256,m.scriptSha256,id+' manifest digest');
  if(r.art){const ma=m.manga,ps=r.art.scenes.flat();assert.equal(ps.length,ma.assets.length,id+' manga count');for(const [j,p] of ps.entries()){const exp=ma.assets[j];assert.deepEqual([p.panel,'rewrite/'+p.path,p.width,p.height],[exp.panel,exp.path,exp.width,exp.height],id+' panel '+j);assert.ok(fs.existsSync(file('rewrite/'+p.path)),id+' panel file '+j);mangaLinks++;}}
  api.renderEpisode(r);const h=main.innerHTML;const nav=h.match(/<nav class="prev-next"[^>]*>(.*?)<\/nav>/s)?.[1]||'';
+ const following=data.episodes.find(x=>x.number>r.number&&x.media.published);
+ const nextEdition=h.match(/class="edition-link" href="#([^"]+)"/)?.[1];
+ assert.equal(nextEdition,following?.id,id+' next published edition');
+ assert.equal(h.includes('href="#complete"'),status.completePublished>0,id+' directory');
  const hrefs=[...nav.matchAll(/href="#([^"]+)"/g)].map(x=>x[1]);assert.deepEqual(hrefs,[data.episodes[i-1]?.id,data.episodes[i+1]?.id].filter(Boolean),id+' nav');navlinks+=hrefs.length;
  const label=r.media.published?'完成版':r.media.manga&&r.media.audio?'新漫画・音声':r.media.manga?'新漫画・脚本':r.artReview?.status==='recheck'?'漫画再検品中':r.media.audio?'新音声・脚本':r.status==='script'?'日英脚本':'構成稿';assert.equal(h.match(/<span class="status [^"]+">([^<]+)<\/span>/)?.[1],label,id+' label');
  for(const re of [/<div class="dialogue">/g,/<p lang="en">/g,/<p lang="ja" class="translation" hidden>/g])assert.equal(count(h,re),n,id+' dialogue/translation');dialogues+=n;
@@ -47,6 +51,11 @@ for(const [i,r] of data.episodes.entries()){
  for(const q of [id,String(i+1),'第'+(i+1)+'話',r.countryId+' '+r.chapterNumber,arc.name+'編 第'+r.chapterNumber+'話']){assert.deepEqual(data.episodes.filter(api.searchMatch(q)).map(x=>x.id),[id],id+' search '+q);searchTests++;}
 }
 for(const k in status)assert.equal(actual[k],status[k],k+' status.json');
+if(status.completePublished){
+ api.renderIndex();assert.ok(main.innerHTML.includes('href="#complete"'));
+ api.renderIndex(true);
+ assert.deepEqual([...main.innerHTML.matchAll(/class="edition-link" href="#([^"]+)"/g)].map(m=>m[1]),data.episodes.filter(r=>manifest[r.id]?.published).map(r=>r.id));
+}
 const filterCounts={};for(const [stage] of api.stageOptions){api.changeStage(stage);api.renderIndex();const ids=[...elem.innerHTML.matchAll(/href="#([^"]+)"/g)].map(x=>x[1]);assert.deepEqual(ids,data.episodes.filter(api.stageMatch).map(x=>x.id),stage+' filter');filterCounts[stage]=ids.length;}
 assert.deepEqual([...new Set(localStorage.writes)],['bpc.rewrite.reader.v1']);assert.equal(localStorage.v['bpc.bookmarks'],'untouched');
 console.log(JSON.stringify({actual,searchTests,originalLinks,mangaLinks,navlinks,dialogues,panels,filterCounts,storageWrites:localStorage.writes.length,scope:'static reader only; no real browser, visual, or audio verification'},null,2));

@@ -75,3 +75,18 @@ html:has(.panel-dialog[open]){overflow:hidden}
 @media(max-width:480px){.listen-bar{margin-inline:-12px;gap:4px 8px;padding:6px 9px;font-size:13px}}
 @media(max-height:380px){.listen-bar{position:static}}
 @media print{.listen-bar{display:none}}
+
+/* Completed editions stay separate from the chronological pager. */
+.editions{margin:32px 0}
+.editions h2{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;font-size:21px;line-height:1.5}
+.editions h2 span,.edition-link small{color:var(--accent);font-size:13px;font-weight:600}
+.edition-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.edition-link{display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;gap:4px 10px;padding:15px;border-block:1px solid var(--line);border-left:4px solid var(--accent);background:#fffdf8;text-decoration:none}
+.edition-link strong{font-size:18px;line-height:1.55;text-wrap:pretty}
+.edition-link span{grid-area:1/2/3/3;align-self:center;color:var(--accent);font-size:22px}
+.edition-link:hover{background:#fff5df}
+.edition-link:focus-visible,.edition-nav a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.edition-nav{text-align:center;margin:24px 0 0}
+.edition-nav .edition-link{text-align:left;margin-bottom:10px}
+.edition-nav>a:last-child{display:inline-block;padding:10px}
+@media print{.edition-nav{display:none}}

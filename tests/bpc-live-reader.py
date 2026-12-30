@@ -125,6 +125,11 @@ with sync_playwright() as pw:
                 break
         assert exact,'Browser received stale or mismatched deployed core files'
         assert page.locator('.episodes a').count()==332
+        editions=[e['id'] for e in entries if e['media']['published']]
+        if editions:
+            page.locator('.intro-links [href="#complete"]').click()
+            page.locator('.edition-grid').wait_for()
+            assert page.locator('.edition-grid a').evaluate_all("ns=>ns.map(n=>n.hash.slice(1))")==editions
         panels=played=lines_checked=0
         for eid in selection:
             ep=byid[eid]
@@ -141,6 +146,8 @@ with sync_playwright() as pw:
             i=ep['number']-1
             prev_next=[x['id'] for x in entries[max(0,i-1):i]+entries[i+1:i+2]]
             assert page.locator('.prev-next a').evaluate_all("ns=>ns.map(n=>n.getAttribute('href'))")==['#'+x for x in prev_next],eid
+            following=[x for x in editions if byid[x]['number']>ep['number']][:1]
+            assert page.locator('.edition-nav .edition-link').evaluate_all("ns=>ns.map(n=>n.hash.slice(1))")==following,eid
             if ep.get('art'):
                 if ep['artReview']['status']=='recheck':
                     assert page.locator('.episode-heading .status').inner_text()=='漫画再検品中',eid

@@ -9630,7 +9630,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "c645f1fd51aaa6243b4162ec5f5e16d6d196010594776d1c9ffaccf83c0e48a8",
@@ -9772,7 +9772,10 @@
           ],
           "mediaSha256": "e0466bedfae4bd74f37527432f0c67f3de38bc8634ec2a1463fabe5705551f98"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-30T23:52:44+09:00",
+      "publicCommit": "a5cfeb5abb67f98976ffdeb8c154945b6fce4872",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-05"
     },
     "th-06": {
       "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",

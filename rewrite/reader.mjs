@@ -1,4 +1,4 @@
-import data from './data.mjs?v=6d54f4f9e301df17';
+import data from './data.mjs?v=2e84c2e00a195601';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));

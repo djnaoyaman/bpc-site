@@ -1959,3 +1959,8 @@ main c8d28d4e317730be944d0cbc96448610bf500516、Pages dynamic 52510397100、MINA
 - 声はレン am_michael、パット bm_george、ノック am_puck、ラット af_nova に固定。VOICE はノアの3台詞を別声で揃える。SG02 は02・03・05の演技と08の兼役、SG01 は04修正を含む全8本を新しい絵で、TH09 は絵の復帰後に再検。QA は TH04 第5台詞の job の聞き取りと TH07 第5台詞の Nok の綴り差を区別し、旧票を変更せず再確認する。
 - [配布版](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.1)のモデル・声のハッシュと[利用条件](https://github.com/thewh1teagle/kokoro-onnx#license)、[原配布元](https://huggingface.co/hexgrad/Kokoro-82M/tree/main/voices)の4声を照合。モデルと標準音声は Apache-2.0。BPCの許諾済み創作台詞からの合成結果だけを掲載。声データ、モデル、実行系、内部検品資料は配布しない。追加費用なし。
 - ART-A（アジア・アフリカ、トルコを含む）は SG01 新3枚と既存5枚を照合し再合格。ART-B（欧米・オセアニア、ネヴァを含む）は MX01・02 保留。差戻しは美術ガイドR100。漫画掲載95、合格89、再検6。Python、ImageMagick、Nodeで原画・音源・生成結果を照合。目次から音声付きの話へ直接移動できるようにし、合成音声を明記。
+
+### R100　本番検証後の確定
+
+- 第17話「古い船の模型」[本番](https://djnaoyaman.github.io/bpc-site/rewrite/#th-05)。a5cfeb5abb67f98976ffdeb8c154945b6fce4872 の[Pages dynamic](https://github.com/djnaoyaman/bpc-site/actions/runs/52773821015)成功後、[Chromium と幅390pxの WebKit](https://github.com/djnaoyaman/bpc-site/actions/runs/52773822987/job/163345108074)で各332 ID、11話の表示と前後ナビ、88枚のデコード、全10台詞の再生進行と配信ファイル全体の SHA を確認。自動再生テストは消音。別途監督が実サイトの第1台詞を操作し、和訳と再生進行を目視。配信された WAV 10本を取得して全台詞を再聴。読書画面5ファイル、SG01・TH05の16枚、10音源の全31件が手元の版と一致。完成公開1話を計上。素材は変更なし。
+- SG01 v9 の8枚と第4台詞修正版を含む8本の非公開試聴台を再構築。新しい独立実聴の対象とし、音声合格には含めない。

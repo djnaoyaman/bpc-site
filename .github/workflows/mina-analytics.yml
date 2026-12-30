@@ -5,11 +5,15 @@ on:
     branches: [main]
 permissions:
   contents: read
+  actions: read
 jobs:
   verify:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -22,3 +26,9 @@ jobs:
       - run: python -m playwright install --with-deps chromium webkit
       - run: MINA_BROWSER=chromium python tests/mina-browser.py
       - run: MINA_BROWSER=webkit python tests/mina-browser.py
+      - name: Verify BPC reader on the exact published SHA and real media playback
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.before }}
+        run: python tests/bpc-live-reader.py

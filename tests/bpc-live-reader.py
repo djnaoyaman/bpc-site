@@ -1,0 +1,179 @@
+"""BPC public reader smoke/regression on the exact deployed SHA.
+Technical playback is not an independent listening review.
+"""
+import hashlib
+import json
+import os
+import re
+import subprocess
+import time
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
+from playwright.sync_api import sync_playwright
+
+ROOT = Path(__file__).resolve().parent.parent
+REPO = 'djnaoyaman/bpc-site'
+ORIGIN = 'https://djnaoyaman.github.io'
+READ = ORIGIN + '/bpc-site/rewrite/'
+SHA = os.environ['GITHUB_SHA']
+assert os.environ['GITHUB_REPOSITORY'] == REPO
+assert os.environ['GITHUB_EVENT_NAME'] == 'push'
+assert re.fullmatch(r'[0-9a-f]{40}', SHA)
+manifest_path = 'editorial/rewrite/release-manifest.json'
+manifest = json.loads((ROOT/manifest_path).read_text(encoding='utf-8'))['episodes']
+previous = {}
+base = os.environ.get('BASE_SHA', '')
+if re.fullmatch(r'[0-9a-f]{40}', base):
+    try:
+        previous = json.loads(subprocess.check_output(
+            ['git', 'show', base+':'+manifest_path], cwd=ROOT, text=True))['episodes']
+    except (subprocess.CalledProcessError, ValueError, KeyError):
+        pass  # missing base means check all releases
+local_data = (ROOT/'rewrite/data.mjs').read_text(encoding='utf-8')
+entries = json.loads(local_data.split('export default ',1)[1].strip().removesuffix(';'))['episodes']
+byid = {e['id']:e for e in entries}
+assert len(entries) == len(byid) == 332
+core_paths = {'/bpc-site/rewrite/':'rewrite/index.html',
+              '/bpc-site/rewrite/reader.mjs':'rewrite/reader.mjs',
+              '/bpc-site/rewrite/data.mjs':'rewrite/data.mjs',
+              '/bpc-site/rewrite/reader.css':'rewrite/reader.css'}
+core_hash = {url: hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
+             for url,p in core_paths.items()}
+api = 'https://api.github.com/repos/'+REPO+'/actions/runs?event=dynamic&branch=main&per_page=20'
+req = Request(api,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                           'Accept':'application/vnd.github+json'})
+for _ in range(30):
+    with urlopen(req,timeout=15) as f:
+        pages = [x for x in json.load(f)['workflow_runs'] if x['name']=='pages build and deployment']
+    if any(x['head_sha']==SHA for x in pages):
+        assert pages[0]['head_sha']==SHA, 'This deploy was superseded'
+        if pages[0]['status']=='completed':
+            assert pages[0]['conclusion']=='success', pages[0]['html_url']
+            print('Exact Pages deployment', SHA, pages[0]['html_url'],flush=True)
+            break
+    time.sleep(10)
+else:
+    raise SystemExit('Pages deployment not complete for '+SHA)
+
+def permitted(route):
+    u = urlsplit(route.request.url)
+    # Allow the specific BPC site and its already published logo. Block analytics and other network.
+    if u.scheme=='https' and u.netloc=='djnaoyaman.github.io' and (
+        u.path.startswith('/bpc-site/') or u.path=='/bpc-images/assets/road-talk.svg'):
+        route.continue_()
+    else:
+        route.abort()
+
+def exercise(page, locator, seconds):
+    # A trusted click starts actual HTMLMediaElement playback from Pages. Muted; no audible claim.
+    locator.evaluate('''(a,seconds)=>{
+      const t=document.createElement('button'); t.id='public-qa-play'; t.textContent='QA play';
+      t.style.cssText='position:fixed;left:4px;bottom:4px;z-index:2147483647';
+      t.addEventListener('click',()=>{a.muted=true;let timer;
+        t.result=Promise.race([
+          (async()=>{await a.play();while(a.currentTime<Math.min(.08,seconds*.4)&&!a.error&&!a.ended) await new Promise(r=>setTimeout(r,20));
+           return {duration:a.duration,time:a.currentTime,error:a.error?.code||0,src:a.currentSrc};})(),
+          new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('media timeout')),12000)})
+        ]).catch(e=>({error:String(e)})).finally(()=>{clearTimeout(timer);a.pause()});
+      },{once:true});document.body.append(t);
+    }''', seconds)
+    trigger=page.locator('#public-qa-play')
+    try:
+        trigger.click(timeout=3000)
+        result=trigger.evaluate('t=>t.result',timeout=15000)
+    finally:
+        if trigger.count():
+            trigger.evaluate('t=>t.remove()')
+    assert result['error']==0 and abs(result['duration']-seconds)<=max(.25,seconds*.04), result
+    assert result['time']>=min(.08,seconds*.4), result
+    return result['src']
+
+changed_manga = {i for i,x in manifest.items() if x.get('manga') and
+                 x.get('manga')!=previous.get(i,{}).get('manga')}
+changed_audio = {i for i,x in manifest.items() if x.get('audio') and
+                 (x.get('audio')!=previous.get(i,{}).get('audio') or
+                  x.get('published')!=previous.get(i,{}).get('published'))}
+audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
+# Every changed release, plus first/last existing audio; complete mappings are already checked offline.
+samples = set(audio_ids[:1]+audio_ids[-1:])
+selection = sorted({'sg-01','sg-02'} | changed_manga | changed_audio | samples,
+                   key=lambda i:byid[i]['number'])
+with sync_playwright() as pw:
+    for engine in ('chromium','webkit'):
+        browser = getattr(pw,engine).launch()
+        context=browser.new_context(service_workers='block',
+                                    viewport={'width':390 if engine=='webkit' else 1280,'height':844},
+                                    has_touch=engine=='webkit')
+        context.route('**/*',permitted)
+        page=context.new_page()
+        responses={}
+        errors=[]
+        page.on('response', lambda r: responses.__setitem__(r.url,r))
+        page.on('pageerror',lambda e: errors.append(str(e)))
+        exact=False
+        for delay in (0,5,10,20,30):
+            time.sleep(delay)
+            responses.clear()
+            response=page.goto(READ,wait_until='load',timeout=30000)
+            assert response and response.status==200 and page.url==READ
+            page.locator('#search').wait_for(timeout=12000)
+            metas={urlsplit(u).path:r for u,r in responses.items() if urlsplit(u).path in core_hash}
+            if all(p in metas and metas[p].status==200 and
+                   hashlib.sha256(metas[p].body()).hexdigest()==h for p,h in core_hash.items()):
+                exact=True
+                break
+        assert exact,'Browser received stale or mismatched deployed core files'
+        assert page.locator('.episodes a').count()==332
+        panels=played=lines_checked=0
+        for eid in selection:
+            ep=byid[eid]
+            page.goto(READ+'#'+eid,wait_until='domcontentloaded',timeout=30000)
+            page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=ep['title'])
+            assert page.url==READ+'#'+eid
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+2'),eid
+            assert page.locator('.scene-narration').all_text_contents()==[s['text'] for s in ep['scenes']],eid
+            lines=[l for scene in ep['scenes'] for l in scene['lines']]
+            shown=page.locator('.dialogue').evaluate_all("""ns=>ns.map(n=>[
+              n.querySelector('.speaker').textContent,n.querySelector('p[lang=en]').textContent,
+              n.querySelector('p[lang=ja]').textContent])""")
+            assert shown==[[l['speaker'],l['en'],l['ja']] for l in lines],eid
+            i=ep['number']-1
+            prev_next=[x['id'] for x in entries[max(0,i-1):i]+entries[i+1:i+2]]
+            assert page.locator('.prev-next a').evaluate_all("ns=>ns.map(n=>n.getAttribute('href'))")==['#'+x for x in prev_next],eid
+            if ep['media']['manga']:
+                art=[a for scene in ep['art']['scenes'] for a in scene]
+                actual=page.locator('.art-panel img').evaluate_all('''async ns=>Promise.all(ns.map(async n=>{
+                  n.loading='eager';await n.decode();return [n.getAttribute('src'),n.getAttribute('alt'),n.naturalWidth,n.naturalHeight]}))''')
+                assert actual==[['./'+a['path'],a['alt'],a['width'],a['height']] for a in art],eid
+                panels+=len(art)
+            clips=ep.get('recording',{}).get('lines',[])
+            players=page.locator('.dialogue audio')
+            assert players.count()==len(clips),eid
+            if eid not in audio_ids:
+                assert not clips,eid
+                continue
+            assert len(lines)==len(clips)>0,eid
+            actual=players.evaluate_all('''ns=>ns.map(a=>{const d=a.closest('.dialogue');return [a.getAttribute('src'),a.getAttribute('aria-label'),d.querySelector('.speaker').textContent,d.querySelector('p[lang=en]').textContent,d.querySelector('p[lang=ja]').textContent,a.controls]})''')
+            assert actual==[['./'+c['path'],l['speaker']+'の英語音声',l['speaker'],l['en'],l['ja'],True]
+                            for c,l in zip(clips,lines)],eid
+            lines_checked+=len(clips)
+            indices=range(len(clips)) if eid in changed_audio else sorted({0,len(clips)-1})
+            for j in indices:
+                src=exercise(page,players.nth(j),clips[j]['seconds'])
+                assert src==READ+clips[j]['path'],(eid,src)
+                media=[r for u,r in responses.items() if u==src]
+                assert media and media[-1].status in (200,206),(eid,src)
+                assert media[-1].headers.get('content-type','').split(';')[0].startswith('audio/'),(eid,media[-1].headers)
+                played+=1
+        page.goto(READ+'#sg-01',wait_until='domcontentloaded')
+        page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-01']['title'])
+        page.locator('.prev-next a').last.click()
+        page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-02']['title'])
+        assert page.url==READ+'#sg-02'
+        page.locator('.prev-next a').first.click()
+        page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-01']['title'])
+        assert page.url==READ+'#sg-01'
+        assert not errors,errors
+        print(f'PASS public BPC {engine}: exact {SHA}, 332 IDs, {len(selection)} episode DOMs, {panels} decoded panels, {lines_checked} audio mappings, {played} actual media play tests (NOT audible review)',flush=True)
+        context.close(); browser.close()

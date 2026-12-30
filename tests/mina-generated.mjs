@@ -30,6 +30,9 @@ function checkHtml(file){
 }
 
 try{
+    const reader=spawnSync(process.execPath,[path.join(root,'scripts/check-backpackers-reader-static.mjs')],{encoding:'utf8',cwd:root});
+    assert.equal(reader.status,0,reader.stderr);
+    console.log(reader.stdout);
     assert(routes.length>=510);
     assert.equal(new Set(routes).size,routes.length);
     for(const file of publicFiles)checkHtml(file);

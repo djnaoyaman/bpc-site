@@ -12827,7 +12827,138 @@
           },
           "scriptSha256": "47b595658e753a89b0551baedbcb04c40526db601aaa4a338c1f05e09114a96a"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-11-audio-kokoro-v1-3256e68d311a97ca",
+        "format": "lines",
+        "verified": true,
+        "review": "R107 独立二者の全10台詞の実聴原票を照合し、監督が全行を再聴。ラットが食事を勧め、ノックが桟橋に残る気持ちを話す。マイの念押しとレンの約束の後、手帳の絵は無言。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-11-l01",
+            "sceneId": "th-11-s01",
+            "speaker": "ラット",
+            "en": "The first meal is on me.",
+            "ja": "最初の食事は私のおごりよ。",
+            "seconds": 2.112,
+            "sha256": "70bdeb810a0a5d607bce15929178bc602746ccc0f7c971a8679d0f892eef2095",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l01.wav"
+          },
+          {
+            "lineId": "th-11-l02",
+            "sceneId": "th-11-s01",
+            "speaker": "レン",
+            "en": "Then let me help with the dishes afterwards.",
+            "ja": "じゃあ、食後の洗い物は手伝わせて。",
+            "seconds": 2.709333,
+            "sha256": "54381c9efb3711e7deefcea523920114574559500ef97dd4c011e2f856e85b64",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l02.wav"
+          },
+          {
+            "lineId": "th-11-l03",
+            "sceneId": "th-11-s01",
+            "speaker": "ラット",
+            "en": "All right, but eat while it's hot. The dishes can wait.",
+            "ja": "分かった。でも温かいうちに食べて。皿は逃げないよ。",
+            "seconds": 3.713333,
+            "sha256": "88c466d1beeee87efc3dc0fce28b9736eec4477b18816a202f3745ddef618afb",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l03.wav"
+          },
+          {
+            "lineId": "th-11-l04",
+            "sceneId": "th-11-s01",
+            "speaker": "レン",
+            "en": "That's a deal I can live with.",
+            "ja": "それなら喜んで。",
+            "seconds": 2.090667,
+            "sha256": "d24a000f3921ee61ae71716098cf86db27df9424191a70ece2a79a7f6360e7c3",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l04.wav"
+          },
+          {
+            "lineId": "th-11-l05",
+            "sceneId": "th-11-s02",
+            "speaker": "ノック",
+            "en": "I can't go this week, but I'll get there one day.",
+            "ja": "今週は無理だけど、そのうちきっと行くよ。",
+            "seconds": 2.570625,
+            "sha256": "924d709443152b00141669789cc91ef9578bbeec0a90524b78a868d3607348d8",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l05.wav"
+          },
+          {
+            "lineId": "th-11-l06",
+            "sceneId": "th-11-s02",
+            "speaker": "レン",
+            "en": "Send me a photo when you get there. Even if I'm already somewhere else.",
+            "ja": "着いたら写真を送って。僕がもう別の場所にいてもね。",
+            "seconds": 4.430667,
+            "sha256": "4ee980d19545db397ee8e8107be428712a9969f811505565fefbcccb04abeb98",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l06.wav"
+          },
+          {
+            "lineId": "th-11-l07",
+            "sceneId": "th-11-s03",
+            "speaker": "ノック",
+            "en": "I'm not ready to leave the pier yet.",
+            "ja": "まだ船着き場の仕事を辞める気にはなれないな。",
+            "seconds": 1.825333,
+            "sha256": "29bd0572875719f19217d6178b03de66dd53c3c7f2995f818d15cc81bf741f57",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l07.wav"
+          },
+          {
+            "lineId": "th-11-l08",
+            "sceneId": "th-11-s03",
+            "speaker": "レン",
+            "en": "Then you don't have to decide right now.",
+            "ja": "じゃあ、今すぐ決めなくてもいいんじゃない？",
+            "seconds": 2.581333,
+            "sha256": "90a29d4e5134aa4334f30fee76db09a653bf89e21b22a9e020119dfe473bb633",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l08.wav"
+          },
+          {
+            "lineId": "th-11-l09",
+            "sceneId": "th-11-s04",
+            "speaker": "マイ",
+            "en": "Give me a little notice next time, will you?",
+            "ja": "次は少し早めに知らせてね。",
+            "seconds": 2.460625,
+            "sha256": "8afa61c903c4470c877c1a39621062321716dc7fa6f921fa70ecb3e53badaab6",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l09.wav"
+          },
+          {
+            "lineId": "th-11-l10",
+            "sceneId": "th-11-s04",
+            "speaker": "レン",
+            "en": "I will. I don't want to miss another breakfast here.",
+            "ja": "そうする。ここの朝ごはんを逃したくないから。",
+            "seconds": 3.155958,
+            "sha256": "2089f48b66e02157be0222f40118fc5f83994d0fe5dc551b186b24532ce33f5c",
+            "path": "rewrite/versions/th-11-audio-kokoro-v1-3256e68d311a97ca/th-11-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T07:04:43+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-11-l01",
+            "th-11-l02",
+            "th-11-l03",
+            "th-11-l04",
+            "th-11-l05",
+            "th-11-l06",
+            "th-11-l07",
+            "th-11-l08",
+            "th-11-l09",
+            "th-11-l10"
+          ],
+          "mediaSha256": "679c75b1c539ad662f5ef80624d6764622bc11bcc42a6623614224d801015f26"
+        }
+      }
     },
     "th-12": {
       "scriptSha256": "6281a65c3c1d2d9aa06bb0b24f43300feb8886c63834a8d87c9e3cbff2289738",
@@ -28528,6 +28659,725 @@
             {
               "panel": 12,
               "notes": "無言。丸い太枠が卓に移り、イネスの掌に短い工具。両手で鞄を上げたリナと対照的な真顔。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-02": {
+      "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンが青い扉の鍵穴をのぞき込む。洗濯物の揺れる二階から宿の女性が見下ろしている。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "開いた工具箱の前で、レンは腰の工具袋を押さえる。鍵に手をかけた修理屋が振り返る。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "中から見た真鍮の取っ手と鍵を回す手。扉の隙間にレンの笑顔がのぞく。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "両手にシャツを一枚ずつ掲げるレンに、宿の女性は彼が着ている黒いシャツを指す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "木漏れ日の卓を囲む三人。旅人からレンの手に絵入りの案内が渡る。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "菓子店のカウンターでレンが指を二本立てる。切り分けた菓子の横には紙袋が一つ。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "白い花を背に店主が通りを指す。紙袋を抱えたレンは耳から携帯を離す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "噴水のそばで抱き合う二人。仕事鞄を置いたリナの髪がレンの鼻に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "二人の間に口を開けたザック。リナが補修布の縁を指し、レンが携帯から目を上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "日暮れの噴水の縁でリナが腕時計を見る。隣のレンは案内を膝に広げ、携帯に返事を打つ。"
+            }
+          ]
+        ],
+        "version": "mx-02-manga-v6",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T07:04:43+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R107 独立原寸検品と監督の通読。宿の扉から花屋と噴水へ。案内の紙と菓子の袋を追い、二人の再会と手帳を見るまでの順を確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-01.webp",
+            "sha256": "2e425186b7a39b268c5110310c865a5aec21b22bc980b17524a2bf602a645da7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-02.webp",
+            "sha256": "1dba6c841042ab6595d58fb9b3dfbc6e83536d7a2e25579d9fb173efbf1f36e2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-03.webp",
+            "sha256": "22244c31f46de72f2fc129b1d23ba1c10906f7c1cc92af3c21b67061dd26aed3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-04.webp",
+            "sha256": "01d901c956048636368d5c2e33160d21ddb80de890ca4b8285630364174b4441",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-05.webp",
+            "sha256": "e368829457f18d79ceb5214b2ba1bbdc768ae8db7b2ad8cda5f65ed7e326afeb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-06.webp",
+            "sha256": "730e724976ef00e541d4802594bd8f5019d2ee0e6c2caaf88c38b165abfb07a3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-07.webp",
+            "sha256": "c5f42f6c75db15d23e6ede209d9909b83a9fb0dda2b2f625c0fb3182179330eb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-08.webp",
+            "sha256": "e6e8fc4afddfc564bed132794f7adcd612acb55e2aeea0e62878652f33d71e81",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-09.webp",
+            "sha256": "e7057bd871650c8d74c86ba7ee09cf8efd7203799fb6f87daaa3b9f9268d1d12",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-02-manga-v6/panel-10.webp",
+            "sha256": "a79aee1ddf30960f98f7fa7c220330f0adc46714f0bd655445c04ace8a124627",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-02-manga-v6",
+          "status": "pass",
+          "checkedAt": "2026-12-31T07:04:43+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "宿の扉から花屋と噴水へ。案内の紙と菓子の袋を追い、二人の再会と手帳を見るまでの順を確認。",
+          "references": [
+            "mx-01",
+            "mx-03",
+            "sg-12",
+            "comic-art-direction.md R107",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "鍵穴へ目を寄せるレンの横顔、戸に触る手、上階から覗く受付と白い洗濯物の高低差が明確。"
+            },
+            {
+              "panel": 2,
+              "notes": "腰の工具袋を押さえる手、修理屋の右手と鍵、洗濯籠を移す奥の受付係。工具箱との遠近も読める。"
+            },
+            {
+              "panel": 3,
+              "notes": "室内からの逆向き。取っ手と鍵の金色、指二本、細い明かりの向こうの笑顔で開扉が伝わる。"
+            },
+            {
+              "panel": 4,
+              "notes": "水滴の付いた青と生成り二枚を握る両手、受付の指先が着用中の黒に向く。"
+            },
+            {
+              "panel": 5,
+              "notes": "俯瞰でカップ三客と中庭の案内の受け渡しを分離。紙の絵は末尾の膝の上に繋がる。"
+            },
+            {
+              "panel": 6,
+              "notes": "白花の青いリボン、半分の菓子と一つの袋。二帯、右下近くの赤茶の四角と淡色の縫いを確認。"
+            },
+            {
+              "panel": 7,
+              "notes": "左の携帯と胸の袋。二帯の先が各一本、布は底近く。指の先と青いリボンで同じ花屋と分かる。"
+            },
+            {
+              "panel": 8,
+              "notes": "髪が鼻に触れ、抱き合う二人の間に紙袋。橙の襟の内側に白い四粒が並ぶ。左下に仕事鞄。"
+            },
+            {
+              "panel": 9,
+              "notes": "開いた蓋の下の受け金具二つ。右の人差し指が補修布上辺に触れ、レンの手と携帯は離れる。縦4粒。"
+            },
+            {
+              "panel": 10,
+              "notes": "無言。夕光、左時計、膝の案内と携帯。各一枚の丸い革端、右下のほぼ正方形の布、縦4粒。横長の鞄がMX03冒頭に続く。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-08": {
+      "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "門灯の下、リナは片手を靴に添え、もう片方の人差し指を立ててレンを見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "灯りを挟んで二人の横顔が向き合う。リナが目を細め、レンの口元も緩む。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "織物の前で両手を後ろに組むレン。その隣の客も上体を反らし、赤い筋を遠くから見る。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "赤い糸のほつれを間近で見るレンの後ろで、係の人が資料を指さす。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "布の前で、つばの広い帽子をかぶった男性がレンに顔を向けて笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンの前の皿は緑のソースでいっぱい。隣の男性が小さな器を取り上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "笑い合う二人の前に、店員の手が三枚目の小皿を置く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "広場で膝に手帳を広げ、ザックのしわを描くレン。脇のポケットから水の瓶がのぞく。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "回廊の前でリナが両手で仕事鞄を背中に隠し、通り過ぎかけたレンを見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "夕日を背に電話を聞くレン。隣でリナが眉を寄せて顔をのぞき込む。"
+            }
+          ]
+        ],
+        "version": "mx-08-manga-v3",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T07:04:43+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R107 独立原寸検品と監督の通読。靴紐を結び終えた姿勢を引き継ぎ、二人が別々に過ごした一日を空の小皿三枚と背に回した鞄でつなぐ。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-01.webp",
+            "sha256": "7e4b590926a4150aa8519a93386bf50f7300c0ee839bf247ccff54490c2a387e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-02.webp",
+            "sha256": "3ff6cc85f615b9653557f043602c76cbdf3871be62ca724685ce8e3ab937ef3e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-03.webp",
+            "sha256": "d0fe20f518514ddd1d95317dd3488e30ca6c55bdcbce2c0da5b5466fb3323246",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-04.webp",
+            "sha256": "0e0cbd45f186d3f3dcf22e167cf59845d6451a9d93f37533736eab3641ce64db",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-05.webp",
+            "sha256": "6d51f7210e135ca054da64f7377caefb07b4d6deb27b8f907bf687fe31b2125a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-06.webp",
+            "sha256": "a14900c21877aefc89cadfc17d75323d1c0e5b858df0acf8878ed3b9c9483eb7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-07.webp",
+            "sha256": "0038f1e7e6444bb6dbe9cf2f479f5cf326fad62cb2cd834514b3fdcbc8cb364b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-08.webp",
+            "sha256": "ed5c89ce5dc48d0642db7120ab1f6b15a26a9b68e2af1ac5f7329024bc844f44",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-09.webp",
+            "sha256": "0427caf59414880af13fc4204d10a74b925b9c3f76b7d480b86a58a337db6ff3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-08-manga-v3/panel-10.webp",
+            "sha256": "e0a970e8f6d88f86c72265468a13a6643fcf3b8e7eef213eeaafbcfcff136b1d",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-08-manga-v3",
+          "status": "pass",
+          "checkedAt": "2026-12-31T07:04:43+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "靴紐を結び終えた姿勢を引き継ぎ、二人が別々に過ごした一日を空の小皿三枚と背に回した鞄でつなぐ。",
+          "references": [
+            "mx-07",
+            "mx-09",
+            "mx-02",
+            "comic-art-direction.md R107",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "宿の門の光。前話の右の靴紐を結び直し、左手を靴に、右の指を一本立てる。レンの右手に鞄。"
+            },
+            {
+              "panel": 2,
+              "notes": "ランプ下で頬の斜線と口角が効く。低い結び髪、耳飾りと横顔が前話に続く。"
+            },
+            {
+              "panel": 3,
+              "notes": "朝の回廊の遠近と布端の影。レンの両手は後ろ、灰髪の客も引いた姿勢。黒いパンツを確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "赤糸のほつれへ顔を寄せ、係員は奥で資料を指す。近い織り目と奥の指を分離。"
+            },
+            {
+              "panel": 5,
+              "notes": "灰髪、白い口髭と砂色のシャツを維持。新しい帽子の紺の帯へ視線が届く。"
+            },
+            {
+              "panel": 6,
+              "notes": "格子光のカウンター。別の赤い服の客が緑の小皿を持ち、レンの皿だけにソース。"
+            },
+            {
+              "panel": 7,
+              "notes": "無言。白袖の手が三枚目を置く。空皿の重複なし。店を出た後の傷みは次の絵で見せる。"
+            },
+            {
+              "panel": 8,
+              "notes": "図の右下に縫い目のある四角、左上に瓶の口とポケット。矢印二本の向きが実物の斜めじわに沿う。鉛筆と携帯が分離。"
+            },
+            {
+              "panel": 9,
+              "notes": "リナの銀の時計は左だけ。両腕の間に隙間があり、別々の持ち手をつかむ。襟元の四粒も見える。"
+            },
+            {
+              "panel": 10,
+              "notes": "無言。左の電話、レンの硬い口元とリナの眉、夕日に延びる柱の影で車発見への転調が明瞭。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-09": {
+      "scriptSha256": "24c8e441a950e54c01f2aed07c4cc755cd4039c21451b81a2e3f00f3774eb9d0",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ルペが壁の差し込み口を指さす。レンが寄せた木の椅子には充電中の携帯が載っている。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "湯気の立つカップの横からルペが新しい献立を差し出す。紙の下半分が空いている。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが手のひらに小さな鉛筆削りを載せる。ルペが短い鉛筆を持って身を寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンと鞄を抱くリナの間で、三つ編みのイネスが紙に二段に分けて書き込む。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "電話を耳に当てたイネスの向こう、通路の反対側で口ひげの男性が手を上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "手前のイネスは眉を寄せて電話を続け、奥の卓ではレンとリナが向き合う。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "客で埋まった店を出て、レンは柱の陰で携帯を耳に当てる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "石彫りのある入口の前で、携帯を口元に移したレンが空を仰いで笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "銅鍋が並ぶ市場の通路でレンが振り向く。すぐ隣にリナの笑顔がある。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "椅子を上げた店内で配達員とイネスとルペが卓を囲む。手袋の横に折った紙がある。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "夕闇のベンチで、レンとリナの手の間に白い充電器がのぞく。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "店のガラスに携帯を構えたリナとレンが映る。背後を玉ねぎの大袋が横切る。"
+            }
+          ],
+          [
+            {
+              "panel": 13,
+              "alt": "ルペが鉛筆削りを手に見守る中、配達員が手袋に載せた紙に短い鉛筆で書き足す。"
+            }
+          ]
+        ],
+        "version": "mx-09-manga-v3",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T07:04:43+09:00",
+        "source": "BPC既刊の人物設定を参照した本作独自の原画。全コマ1536×1024。",
+        "review": "R107 独立原寸検品と監督の通読。朝の充電から閉店後の聞き取りまで。携帯をしまった後の手の動きと窓に映った二人の左右、配達員の書き足しを確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-01.webp",
+            "sha256": "b92c1890c0f235b18279cb8cfab85322058d02f1d45eb150a280307691156bc6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-02.webp",
+            "sha256": "8bb849f890d48b2bb6a28efaa81a4e904269dcf44cf20cc032d9430b15da0dc3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-03.webp",
+            "sha256": "6c19b99c68852f97e17e974132a61cd0ed609cea278dc697092874531a2df78a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-04.webp",
+            "sha256": "91586129308f470defdd9c6306268e7a6ffb674ce72a6c038ae7cc06c4e8d9d1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-05.webp",
+            "sha256": "974ceff509738fbb1d474c6cdd0121809f135743de09656fd7d37ceb6f5c53d4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-06.webp",
+            "sha256": "4b55614d8311c327077ec445478f0815662c94a247777f696e7ecd2d8111cfd1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-07.webp",
+            "sha256": "6acae59dc56be518b95b0f64dc64ee4767031438592c6346c4610af1da8007ac",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-08.webp",
+            "sha256": "d905c2391b0a932f715fd4b0228089b6fb16b6eeda80e1e95ff7126a3878bfed",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-09.webp",
+            "sha256": "8e72cecea23db32d75c0fbe0508ef3f4c9f5dd2c630eb0ab369cce69c4af6418",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-10.webp",
+            "sha256": "09c9fb34636159ffa2da9da73279e4f9a39d1cb4a0f310a336acaa2de9131431",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-11.webp",
+            "sha256": "3bed1582a90a74ba7fb899bac24d57313df8456d17080f0035975a068b247985",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-12.webp",
+            "sha256": "485e22b16ef8cd389c63b29857c2c9b73f6a2d08fbd3307abf3ce834ed45859a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 13,
+            "path": "rewrite/versions/mx-09-manga-v3/panel-13.webp",
+            "sha256": "6a57d7996644a16223162f9451c6821f9b47edb5cefdd4db83787564dd3c072b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-09-manga-v3",
+          "status": "pass",
+          "checkedAt": "2026-12-31T07:04:43+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "notes": "朝の充電から閉店後の聞き取りまで。携帯をしまった後の手の動きと窓に映った二人の左右、配達員の書き足しを確認。",
+          "references": [
+            "mx-08",
+            "mx-03",
+            "comic-art-direction.md R107",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "ルペの指、差込口、線、椅子の携帯が一続き。店舗奥の梁と椅子の方向、朝の斜光を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "献立上下の花枠、上の湯気の椀と左右の筆跡、下の余白が別に見える。コーヒーと両者の握る手が分かれる。"
+            },
+            {
+              "panel": 3,
+              "notes": "開いた掌に一穴の削り器。ルペの鉛筆と視線に受け渡しが繋がる。"
+            },
+            {
+              "panel": 4,
+              "notes": "紙に二段の筆跡、伏せた携帯、閉じた手帳。三つ編みのイネスと、左腕に時計を着け仕事鞄を抱くリナを区別。"
+            },
+            {
+              "panel": 5,
+              "notes": "イネスが右耳で電話。通路越しの口髭の男性が挙手。卓の相談相手二人は画外。"
+            },
+            {
+              "panel": 6,
+              "notes": "手前に通話中の横髪と三つ編み。奥にレンとリナ、カウンターのルペ。左時計と橙が目印。"
+            },
+            {
+              "panel": 7,
+              "notes": "電源線を抜いた携帯が耳元。戸口の笑顔の向こうに満員の卓と棚に伸ばす左腕。"
+            },
+            {
+              "panel": 8,
+              "notes": "携帯を口元に移し笑いが広がる。見上げた入口と電線が外への転換を示す。"
+            },
+            {
+              "panel": 9,
+              "notes": "無言。市場の抜けと鍋の反射を挟み、振り向く先にリナ。左手首と縦4粒が見える。"
+            },
+            {
+              "panel": 10,
+              "notes": "配達員、イネス、ルペの三人。逆さの椅子、卓の手袋と折った紙。録音機材は見えない。"
+            },
+            {
+              "panel": 11,
+              "notes": "手が上下から重なり、中央に充電器、リナの手前の左腕に時計。レン左、リナ右。"
+            },
+            {
+              "panel": 12,
+              "notes": "無言。ガラスの反射線と手前の器の奥で並びが反転。携帯と時計、目、4粒、玉ねぎの袋を確認。"
+            },
+            {
+              "panel": 13,
+              "notes": "配達員の手袋に載る紙に短い行と書き足す鉛筆の先。ルペの指の黒さと削りくずが電灯の下で見える。"
             }
           ]
         }

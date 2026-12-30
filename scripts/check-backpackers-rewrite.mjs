@@ -243,6 +243,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     assert.match(ep.art.scenes[8][0].alt,/緑.*炭酸水.*青/);
    }else assert.equal(ep.scenes[0].lines.length,0);
   }
+  if(['mx-02-manga-v6','mx-08-manga-v3','mx-09-manga-v3'].includes(qa.version)){
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:id==='mx-09'?13:10},(_,k)=>[k+1]));
+   assert.deepEqual(ep.scenes.flatMap((s,k)=>s.lines.length?[]:[k+1]),id==='mx-09'?[9,12,13]:id==='mx-08'?[7,10]:[10]);
+   assert.equal(ep.scenes.flatMap(s=>s.lines).length,id==='mx-02'?21:23);
+  }
   if(id==='th-06'&&qa.version==='th-06-manga-v6'){
    const first=release.previousManga.find(a=>a.version==='th-06-manga-v1');
    assert.equal(first.scriptSha256,release.scriptSha256);
@@ -318,6 +323,10 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   if(id==='sg-02'&&release.audio.version==='sg-02-audio-kokoro-v1-bdbbf12ca9233d56'){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "ノア", "ノア", "レン", "ノア", "レン", "レン", "通りすがり"]);
    assert.equal(mediaDigest(release),'3cdcf7a2060b88c1443a4d4973ec2353eb292837c643cd97635055a357b516d8','sg-02 reviewed text, panels and eight recordings');
+  }
+  if(id==='th-11'&&release.audio.version==='th-11-audio-kokoro-v1-3256e68d311a97ca'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["ラット", "レン", "ラット", "レン", "ノック", "レン", "ノック", "レン", "マイ", "レン"]);
+   assert.equal(mediaDigest(release),'679c75b1c539ad662f5ef80624d6764622bc11bcc42a6623614224d801015f26','th-11 reviewed text, panels and ten recordings');
   }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);

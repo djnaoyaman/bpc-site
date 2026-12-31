@@ -1,4 +1,4 @@
-import data from './data.mjs?v=ded5c66af77ac60d';
+import data from './data.mjs?v=8f7f6fd430ba3143';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -240,7 +240,7 @@ function bindListening(){
   const row=rows[index],ticket=++request;
   running=true;
   button.textContent='一時停止';
-  status.textContent=(index+1)+' / '+clips.length+'　'+row.querySelector('.speaker').textContent;
+  status.textContent=(index+1)+' / '+clips.length+'　'+(row.querySelector('.offscreen-cue')||row.querySelector('.speaker')).textContent;
   if(track.src!==clips[index].src)track.src=clips[index].src;
   track.play().then(()=>{
    if(disposed||ticket!==request)return;
@@ -301,7 +301,9 @@ function renderEpisode(r){
   offset===0||'、。！？'.includes(full[offset-1])?'<span class="title-phrase">'+part+'</span>':part);
  const audioControl=l=>{
   const clip=r.recording?.lines[lineNumber++];
-  return clip?'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
+  const offscreen=clip&&r.recording.offscreenLines?.includes(clip.lineId);
+  const cue=offscreen?'<small class="offscreen-cue">'+e(l.speaker)+'の声（画面外）</small>':'';
+  return clip?cue+'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
  };
  main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1 tabindex="-1">'+heading+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳<span aria-hidden="true"> '+(translate?'ON':'OFF')+'</span></button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+'<span aria-hidden="true">'+(approved?'を隠す':'を表示')+'</span></button>':'')+'</div>'+(artPass?'<p class="notice">新脚本と美術基準に対応した検品済み漫画です。'+(r.media.audio?'英語の合成音声（Kokoro）を通して聴けます。各台詞の下では一つずつ再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':approved?'<p class="notice">新しい美術基準で再検品中の漫画です。旧版の画像は保持しています。完成数には含みません。</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?(r.media.published?'漫画・英語音声付き。':'改稿脚本（深化・素材制作中）。')+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header>'+(r.media.audio?'<div class="listen-bar" role="group" aria-label="英語の連続再生"><button type="button">通して聴く</button><output aria-live="polite">全'+lines+'台詞</output><label><input type="checkbox" checked> 台詞を追う</label></div>':'')+'<div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+artPanels(art,j,approved,true)+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">読了<span aria-hidden="true">'+(readIds.has(r.id)?'済み · 取り消す':'にする')+'</span></button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav>'+editionNav(r)+'<p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
  bindPanelViewer();

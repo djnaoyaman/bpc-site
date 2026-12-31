@@ -346,6 +346,12 @@ const clean=targets.map(e=>{
      return {lineId:l.lineId,sceneId:l.sceneId,path:x.path.slice('rewrite/'.length),seconds:x.seconds};
     });
     recording={format:'lines',lines};
+    if(a.offscreenLines!==undefined){
+     const cues=a.offscreenLines;
+     if(!Array.isArray(cues)||new Set(cues).size!==cues.length||
+        cues.some(key=>!lines.some(l=>l.lineId===key)))throw Error('Invalid offscreen speaker '+e.id);
+     recording.offscreenLines=cues;
+    }
    }
    return true;
   };

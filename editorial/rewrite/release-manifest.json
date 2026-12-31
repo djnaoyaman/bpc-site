@@ -10398,7 +10398,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "ea20e35eaaa110080262db4bcc97fba6e52b0c3e5091ef68018fa0f08d2c3c12",
@@ -10718,7 +10718,10 @@
           ],
           "mediaSha256": "7e8e85c4526e2cf9189854c30247c4782f7a0388b2a6052589b6d4c6ff1a8f72"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T11:01:35+09:00",
+      "publicCommit": "51289347fa162e76d9b1988fccd5a1c8ca5cf309",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-04"
     },
     "th-05": {
       "scriptSha256": "ecfca8e3c8429c793969d34d97a10a58f7276000de4cd2a00ba24a453b6d7953",
@@ -31337,7 +31340,284 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "mx-05-audio-kokoro-v1-773883def8ea5786",
+        "format": "lines",
+        "verified": true,
+        "review": "R111 独立二者の全行実聴原票を照合し、監督も全行再聴。第115話。配達員が料金と荷を問い、イネスが画面外から応じる。声と話者名が一致。Which van と否定、最後の鍵を受け取るなという念押しが明瞭。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-05-l01",
+            "sceneId": "mx-05-s01",
+            "speaker": "リナ",
+            "en": "Should I leave the recorder in my bag?",
+            "ja": "録音機は鞄にしまっておきましょうか？",
+            "seconds": 2.115292,
+            "sha256": "cf39c46cd200fffde87b62c9f7678f3d27dc050821ad685f0eb3d31083df9e4c",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l01.wav"
+          },
+          {
+            "lineId": "mx-05-l02",
+            "sceneId": "mx-05-s01",
+            "speaker": "配達員",
+            "en": "Yes, please. I'll write it down myself after work.",
+            "ja": "ええ。仕事が済んだら自分で書いておきます。",
+            "seconds": 3.465333,
+            "sha256": "b82a0182e953211a20f5a7513ddd5372b0adb876ceebe81966ddc152fea9bf6b",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l02.wav"
+          },
+          {
+            "lineId": "mx-05-l03",
+            "sceneId": "mx-05-s02",
+            "speaker": "配達員",
+            "en": "In three minutes another hour gets added to the bill. I don't have the money for that.",
+            "ja": "あと三分で料金が一時間分増えるんだ。その分は払えないよ。",
+            "seconds": 5.274,
+            "sha256": "b4c9b6de9079399fd4085d39533e3812da2e30efc6e33c92fe4af87ec5ce8562",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l03.wav"
+          },
+          {
+            "lineId": "mx-05-l04",
+            "sceneId": "mx-05-s02",
+            "speaker": "レン",
+            "en": "Do you want me to tell the driver he can go?",
+            "ja": "運転手さんに、もう出ていいって伝えてこようか？",
+            "seconds": 2.666667,
+            "sha256": "c915b5fde37dc76cb4b50c9d2ffb50893976a581143ae535ab48ee79b1377c74",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l04.wav"
+          },
+          {
+            "lineId": "mx-05-l05",
+            "sceneId": "mx-05-s02",
+            "speaker": "配達員",
+            "en": "Please. Tell him I'll come by his shop for the receipt.",
+            "ja": "頼む。領収書はあとで店に取りに行くって伝えて。",
+            "seconds": 3.705333,
+            "sha256": "9156109bc59796de14d07b234b98cea3d8cc60c4bbc70ad5c03e24c9386b598c",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l05.wav"
+          },
+          {
+            "lineId": "mx-05-l06",
+            "sceneId": "mx-05-s03",
+            "speaker": "運転手",
+            "en": "Did he get his load back?",
+            "ja": "あいつ、荷物は戻ったのか？",
+            "seconds": 1.918,
+            "sha256": "68b51d923a6ccc0456dad8f3d49743cbe0a574d5f6aeafba9aa2aa14bf95bf9b",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l06.wav"
+          },
+          {
+            "lineId": "mx-05-l07",
+            "sceneId": "mx-05-s03",
+            "speaker": "レン",
+            "en": "No. He says you can go. He'll be by for the receipt.",
+            "ja": "まだです。もう出てくださいって。領収書は取りに行くそうです。",
+            "seconds": 3.480625,
+            "sha256": "ad354f67b2eb2f47da5f6e1833f24a24e0c19c62d869c74a3959af03549c0f1c",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l07.wav"
+          },
+          {
+            "lineId": "mx-05-l08",
+            "sceneId": "mx-05-s03",
+            "speaker": "運転手",
+            "en": "Tell him I stopped the clock when you waved. I'm not charging him for my lunch break.",
+            "ja": "君が手を振ったとこで時計は止めたって言っといて。俺の昼休みまで払わせるわけにいかないだろ。",
+            "seconds": 5.353958,
+            "sha256": "c7fccbd19884a0a5ad62b6045db0727617d237e4b1f385a09ff53f74f5a7c407",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l08.wav"
+          },
+          {
+            "lineId": "mx-05-l09",
+            "sceneId": "mx-05-s04",
+            "speaker": "イネス",
+            "en": "Leave this one here. I'll get someone to look at that wheel.",
+            "ja": "これはここに置いといて。車輪を見てもらうよ。",
+            "seconds": 3.184,
+            "sha256": "28bd93e49cf792de2542e71b4888e3e424f37acaba8b7a3779f3999dfca8eb51",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l09.wav"
+          },
+          {
+            "lineId": "mx-05-l10",
+            "sceneId": "mx-05-s04",
+            "speaker": "ルペ",
+            "en": "Here, put this on it so nobody takes it by mistake.",
+            "ja": "ほら、間違えて持っていかないようにこれを付けて。",
+            "seconds": 3.264,
+            "sha256": "c5e20693b8cf796e1a5a9c688f049459d10ca34226cf8db0fa911701f3b99cf4",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l10.wav"
+          },
+          {
+            "lineId": "mx-05-l11",
+            "sceneId": "mx-05-s05",
+            "speaker": "レン",
+            "en": "How long will that last you?",
+            "ja": "それでどれくらいもちそう？",
+            "seconds": 1.941333,
+            "sha256": "58b79b0091720169bba3910e28884897de45f1f5526ad86f83e5025acef896e8",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l11.wav"
+          },
+          {
+            "lineId": "mx-05-l12",
+            "sceneId": "mx-05-s05",
+            "speaker": "ルペ",
+            "en": "Through breakfast tomorrow. Then I'll have to change the menu.",
+            "ja": "明日の朝までね。その先は献立を変えなきゃ。",
+            "seconds": 3.536667,
+            "sha256": "1978d094fc1b49a765665e2151d49337c0adcbc06e1adbd8c5e350cca830246e",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l12.wav"
+          },
+          {
+            "lineId": "mx-05-l13",
+            "sceneId": "mx-05-s06",
+            "speaker": "ドリフト",
+            "en": "You could be earning money again in ten minutes.",
+            "ja": "あと十分で、また稼げるのよ。",
+            "seconds": 2.345958,
+            "sha256": "adc08768b7b535c6eb7232955e9b9dfefc362e019fa9bb2a8ff880a106710bf1",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l13.wav"
+          },
+          {
+            "lineId": "mx-05-l14",
+            "sceneId": "mx-05-s06",
+            "speaker": "配達員",
+            "en": "How much will I owe you at the end of the day?",
+            "ja": "今日の仕事が終わった時点で、全部でいくら払うんですか？",
+            "seconds": 3.082667,
+            "sha256": "e4e640507effa6d40805ef86541b9fc7ead1eec3f0438f750aaba4ace3fc47a3",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l14.wav"
+          },
+          {
+            "lineId": "mx-05-l15",
+            "sceneId": "mx-05-s07",
+            "speaker": "配達員",
+            "en": "You've left the late fee blank. If I'm an hour late, what do I pay? Could you write it down?",
+            "ja": "延滞料が空欄です。一時間遅れたらいくらですか。書いてもらえますか？",
+            "seconds": 5.613292,
+            "sha256": "facc8fa431e31d3cd7e2122850874ecdfc3a54f22a65e8eab97d9349fe2ea37e",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l15.wav"
+          },
+          {
+            "lineId": "mx-05-l16",
+            "sceneId": "mx-05-s07",
+            "speaker": "ドリフト",
+            "en": "Of course. Remind me, how much longer can you afford to wait?",
+            "ja": "もちろん。ところで、あとどれだけ待てるんだったかしら。",
+            "seconds": 3.701333,
+            "sha256": "81efae9feb34f44c5a12d9e6a7e223d2a6347a1374b4baa3c8b05696950f6850",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l16.wav"
+          },
+          {
+            "lineId": "mx-05-l17",
+            "sceneId": "mx-05-s08",
+            "speaker": "イネス",
+            "en": "Can we see the van itself?",
+            "ja": "車そのものを見せてもらえる？",
+            "seconds": 1.866,
+            "sha256": "b8a001f7ecd8a81ab0a0c1e4f6a8a6f11491bac131b78a898f2d5327ae2f431f",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l17.wav"
+          },
+          {
+            "lineId": "mx-05-l18",
+            "sceneId": "mx-05-s08",
+            "speaker": "ドリフト",
+            "en": "It's out on a job. I can show you another one.",
+            "ja": "今、仕事に出てるの。別の車なら見せられるわ。",
+            "seconds": 2.772625,
+            "sha256": "216106d0d9354f308457e032a9de09d5b0fb5f11b4830215ffca063174c313c8",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l18.wav"
+          },
+          {
+            "lineId": "mx-05-l19",
+            "sceneId": "mx-05-s08",
+            "speaker": "配達員",
+            "en": "Then where's my load?",
+            "ja": "じゃあ、僕が預けた荷はどこにあるんです？",
+            "seconds": 1.714667,
+            "sha256": "23004eaf05c10c78cd01050f26d6ed45215ec53c63b60945918743094e36d3e9",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l19.wav"
+          },
+          {
+            "lineId": "mx-05-l20",
+            "sceneId": "mx-05-s08",
+            "speaker": "ドリフト",
+            "en": "We loaded it up for you. You were in such a hurry.",
+            "ja": "積み替えておいたのよ。あんなに急いでたじゃない。",
+            "seconds": 2.731333,
+            "sha256": "78ece34ea3349653f2401786c338b0081f1cdb10848950a1a3408b98e9c49d00",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l20.wav"
+          },
+          {
+            "lineId": "mx-05-l21",
+            "sceneId": "mx-05-s08",
+            "speaker": "配達員",
+            "en": "Which van? I never asked you to load it.",
+            "ja": "どの車に？ 積んでくれなんて頼んでませんよ。",
+            "seconds": 3.18,
+            "sha256": "ba4d10527bf8f986d59aa2802fce005de76b1a7ffcdf7db567f4c986f7059c2f",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l21.wav"
+          },
+          {
+            "lineId": "mx-05-l22",
+            "sceneId": "mx-05-s09",
+            "speaker": "配達員",
+            "en": "Can I count on you to check the van if we get to see it?",
+            "ja": "車を見られることになったら、点検を頼んでいい？",
+            "seconds": 3.519292,
+            "sha256": "0e40689830f8eff39107b24bb441fdc7f98135925df538addfbfea93fb5d616b",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l22.wav"
+          },
+          {
+            "lineId": "mx-05-l23",
+            "sceneId": "mx-05-s09",
+            "speaker": "イネス",
+            "en": "I'll come and check it. Don't take the keys till then.",
+            "ja": "私が見に行くよ。それまで鍵は受け取らないで。",
+            "seconds": 2.858667,
+            "sha256": "a9a5f66c9f5877196609b2ff7aae5fdf5f0de481fa65e4a3b12aef9b8d48d39d",
+            "path": "rewrite/versions/mx-05-audio-kokoro-v1-773883def8ea5786/mx-05-l23.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T11:00:22+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-05-l01",
+            "mx-05-l02",
+            "mx-05-l03",
+            "mx-05-l04",
+            "mx-05-l05",
+            "mx-05-l06",
+            "mx-05-l07",
+            "mx-05-l08",
+            "mx-05-l09",
+            "mx-05-l10",
+            "mx-05-l11",
+            "mx-05-l12",
+            "mx-05-l13",
+            "mx-05-l14",
+            "mx-05-l15",
+            "mx-05-l16",
+            "mx-05-l17",
+            "mx-05-l18",
+            "mx-05-l19",
+            "mx-05-l20",
+            "mx-05-l21",
+            "mx-05-l22",
+            "mx-05-l23"
+          ],
+          "mediaSha256": "51120a30800dac3ab2cb7c45d82a1fb93d1a69bf258b5c6d4448386f9b33ee4e"
+        },
+        "offscreenLines": [
+          "mx-05-l23"
+        ]
+      }
     },
     "mx-07": {
       "scriptSha256": "d0a616864964870d6e11da6b49ec39e41a4a5c83b5432ea733c6f8934eddeb5b",

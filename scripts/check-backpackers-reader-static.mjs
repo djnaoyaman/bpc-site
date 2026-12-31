@@ -41,6 +41,12 @@ for(const [i,r] of data.episodes.entries()){
  if(r.art){const rendered=[...h.matchAll(/<img src="\.\/([^\"]+)" alt="([^\"]*)" [^>]*?width="(\d+)" height="(\d+)"/g)].map(x=>[x[1],x[2],Number(x[3]),Number(x[4])]);assert.deepEqual(rendered,r.art.scenes.flat().map(p=>[htmlEscape(p.path),htmlEscape(p.alt),p.width,p.height]),id+' rendered panel URL, alt, size');}
  const pc=(r.art?.scenes||r.artProof?.scenes||[]).flat().length;assert.equal(count(h,/<button class="panel-open"/g),pc,id+' render panels');panels+=pc;
  assert.equal(count(h,/class="listen-bar"/g),Number(r.media.audio),id+' playlist limited to verified recordings');
+ const offscreen=[...h.matchAll(/<small class="offscreen-cue">(.*?)<\/small><audio controls preload="none" src="\.\/([^"]+)"/g)].map(x=>x.slice(1));
+ const expectedCues=(m?.audio?.assets||[]).filter(l=>m.audio.offscreenLines?.includes(l.lineId)).map(l=>[htmlEscape(l.speaker)+'の声（画面外）',l.path.slice(8)]);
+ assert.deepEqual(offscreen,expectedCues,id+' offscreen speakers and clip paths');
+ if(id==='mx-05'&&m?.audio?.version==='mx-05-audio-kokoro-v1-773883def8ea5786'){
+  assert.deepEqual(offscreen,[['イネスの声（画面外）',r.recording.lines[22].path]]);
+ }
  if(r.media.audio){
   assert.equal(n,r.recording.lines.length,id+' continuous playback covers every line');
   assert.ok(h.includes('合成音声（Kokoro）'),id+' synthetic voice credit');

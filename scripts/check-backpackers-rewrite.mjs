@@ -269,6 +269,13 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     assert.match(ep.art.scenes[8][0].alt,/緑.*炭酸水.*青/);
    }else assert.equal(ep.scenes[0].lines.length,0);
   }
+  const r115 = {"pe-01-manga-v1": [[3, 2, 2, 0, 4, 2, 2, 2, 2, 2, 0], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11]], "3e9a77429718d772d8c793e7d9c79b5fad9f120c7bb71522c16dcd00d189169a"], "pe-03-manga-v1": [[2, 2, 3, 2, 2, 0, 2, 2, 2, 2, 2], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11]], "e61e93c12f68dadd279b488da15867edecc14eda7a55f967d38423c7fe8032a8"]};
+  if(Object.hasOwn(r115,qa.version)){
+   const [lines,order,panels] = r115[qa.version];
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),lines,id+' dialogue timing');
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),order);
+   assert.equal(createHash('sha256').update(release.manga.assets.map(a=>a.sha256).join('')).digest('hex'),panels,id+' reviewed panel order');
+  }
   const r114 = {"eg-01-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 2, 2, 0], [[1], [2, 3], [4], [5], [6], [7], [8], [9], [10], [11]], "675caa9e9cc1c420d0ff382ce10b34118ff5cc0f7e4e6474120711b26d1a4bab"], "pe-02-manga-v1": [[2, 2, 2, 2, 3, 4, 4, 2, 2, 0], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10]], "85b5613db9ea7d9d271be5f515467af6c9c3a52b8ab76dd102ed47a065519490"]};
   if(Object.hasOwn(r114,qa.version)){
    const [lines,order,panels] = r114[qa.version];

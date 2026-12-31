@@ -10283,7 +10283,138 @@
           },
           "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-02-audio-kokoro-v1-0e4600872a43d5f1",
+        "format": "lines",
+        "verified": true,
+        "review": "R115 独立二者の全行実聴原票を照合し、監督も全行再聴。第14話「ひとつ多い行き先」。ウェイクの低い申し出とノックが控えを手放さない返事、ラットが包みを結びながら食事へ話を変える間を確認。改訂07は now の後に一拍あり、two と eaten を聞き取れる。最後の休暇の問いから無言の控えに移る。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-02-l01",
+            "sceneId": "th-02-s01",
+            "speaker": "ラット",
+            "en": "The crate was supposed to arrive yesterday.",
+            "ja": "木箱は昨日届くはずだったの。",
+            "seconds": 2.88,
+            "sha256": "c7e68334e4e04bfc30967737f893f2cf97fb274799d96c271d75a149fc18de29",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l01.wav"
+          },
+          {
+            "lineId": "th-02-l02",
+            "sceneId": "th-02-s01",
+            "speaker": "レン",
+            "en": "Do you have a copy of the receipt?",
+            "ja": "受取票の控えはありますか？",
+            "seconds": 2.154667,
+            "sha256": "a7d222d3abe41ea58c91d92ee1d83e67b658fdca66b18d534adef02ae59b4f7f",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l02.wav"
+          },
+          {
+            "lineId": "th-02-l03",
+            "sceneId": "th-02-s01",
+            "speaker": "ラット",
+            "en": "I've already invited people over for the opening. I can't serve dinner on empty shelves.",
+            "ja": "もう開店日に来てくれる人に声をかけちゃってるの。空っぽの棚じゃ夕食は出せないよ。",
+            "seconds": 5.364667,
+            "sha256": "c5df49eea33edad96455890ab1e55959f7ad3f06ab2ebfd05f7475eb2620c5f4",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l03.wav"
+          },
+          {
+            "lineId": "th-02-l04",
+            "sceneId": "th-02-s01",
+            "speaker": "ノック",
+            "en": "Let's find out where it went before you spend any more money.",
+            "ja": "これ以上お金を使う前に、どこへ行ったか調べよう。",
+            "seconds": 3.155333,
+            "sha256": "a1a44acfc2ba57102de6bf87629b5f043986cdf7fc674b9f81b3218a17140120",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l04.wav"
+          },
+          {
+            "lineId": "th-02-l05",
+            "sceneId": "th-02-s02",
+            "speaker": "ウェイク",
+            "en": "Let me handle this. You look tired.",
+            "ja": "ここは私に任せて。お疲れのようですね。",
+            "seconds": 2.731333,
+            "sha256": "67402b72dcaf86b1fe8afafecfde3b397f998b500d07a8aff9dd0559c2b2ce35",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l05.wav"
+          },
+          {
+            "lineId": "th-02-l06",
+            "sceneId": "th-02-s02",
+            "speaker": "ノック",
+            "en": "I'd rather keep the receipt. It's in my name.",
+            "ja": "控えは自分で持っていたい。僕の名前が入ってるから。",
+            "seconds": 2.392667,
+            "sha256": "d7814869ce7ac1d05b38160609dea0dc898a1c0d6b5c50b2c8e1c3661fb9d93e",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l06.wav"
+          },
+          {
+            "lineId": "th-02-l07",
+            "sceneId": "th-02-s03",
+            "speaker": "ラット",
+            "en": "Leave it with us for now. Have you two eaten?",
+            "ja": "ひとまず私たちに任せて。二人とも食事は済んだ？",
+            "seconds": 4.154,
+            "sha256": "93af0459b5a21444710cf048e03a43bfb77d788653d02ddf2b20adadb7d1ad0f",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l07.wav"
+          },
+          {
+            "lineId": "th-02-l08",
+            "sceneId": "th-02-s03",
+            "speaker": "レン",
+            "en": "Not since I got here. What are we having?",
+            "ja": "着いてからまだ。何を食べるんですか？",
+            "seconds": 2.816,
+            "sha256": "3336f24fa26d6fb60fa82cdb742b179eaea1e6add5562c857a3588086d64af5e",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l08.wav"
+          },
+          {
+            "lineId": "th-02-l09",
+            "sceneId": "th-02-s04",
+            "speaker": "ノック",
+            "en": "It's good to talk about something other than work.",
+            "ja": "仕事以外の話をするの、いいね。",
+            "seconds": 2.490625,
+            "sha256": "aae7950f858b548c5667d9dcad65f8275364565566a5bf636f9d6546e6c70f39",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l09.wav"
+          },
+          {
+            "lineId": "th-02-l10",
+            "sceneId": "th-02-s04",
+            "speaker": "レン",
+            "en": "Tell me what you'd do with a whole week off.",
+            "ja": "一週間休めたら何をするか聞かせてよ。",
+            "seconds": 2.924667,
+            "sha256": "36ddead7f147efc549bfd697afd2ffde8d8cc17318031a525596ed9358ef5fb0",
+            "path": "rewrite/versions/th-02-audio-kokoro-v1-0e4600872a43d5f1/th-02-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T14:42:26+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-02-l01",
+            "th-02-l02",
+            "th-02-l03",
+            "th-02-l04",
+            "th-02-l05",
+            "th-02-l06",
+            "th-02-l07",
+            "th-02-l08",
+            "th-02-l09",
+            "th-02-l10"
+          ],
+          "mediaSha256": "0c303126d7324e443c3789c1e961fcef9067bfa3044967538647b6535a8878ac"
+        }
+      }
     },
     "th-03": {
       "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",

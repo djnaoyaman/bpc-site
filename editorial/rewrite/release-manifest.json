@@ -32441,7 +32441,284 @@
           ],
           "review": "R110 通話を受けるイネスから画外のレンとルペへ移る。別の配達員の返事と後の三人の話を区別。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "mx-09-audio-kokoro-v1-711453e5c772a050",
+        "format": "lines",
+        "verified": true,
+        "review": "R117 独立二者の未改変原票と監督の全行実聴。帰宅バスの配達員と店に戻る配達員を別の声で照合。ハルの傘の話から写真を催促する軽口、ルペとイネスを名指しする控えめな頼み、画面外のリナの返事、ベンチで手のふさがったレンの間。最後の写真と手袋は無言。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-09-l01",
+            "sceneId": "mx-09-s01",
+            "speaker": "レン",
+            "en": "Is there somewhere I can charge my phone?",
+            "ja": "携帯を充電できるところはありますか？",
+            "seconds": 2.816,
+            "sha256": "6afe1b6d19e9bd9490e4a1c819cbdb6099c38ee4fce788cce4053aeb13061cbe",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l01.wav"
+          },
+          {
+            "lineId": "mx-09-l02",
+            "sceneId": "mx-09-s01",
+            "speaker": "ルペ",
+            "en": "By the wall. Pull up a chair so the cord won't trip anyone.",
+            "ja": "壁際よ。みんなが線に足を引っかけないように椅子を寄せてね。",
+            "seconds": 3.540625,
+            "sha256": "150a5d981c6d9294e4e2551aa7884056f54455de8b5ded0508f431b4295c5180",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l02.wav"
+          },
+          {
+            "lineId": "mx-09-l03",
+            "sceneId": "mx-09-s02",
+            "speaker": "ルペ",
+            "en": "Hold on. Let me check tomorrow's orders first.",
+            "ja": "待って。先に明日の注文を確かめさせて。",
+            "seconds": 2.783333,
+            "sha256": "e8a48fe03999ba5cb7a767f4da1bdc348333528d1249548b66e8f284b5730cac",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l03.wav"
+          },
+          {
+            "lineId": "mx-09-l04",
+            "sceneId": "mx-09-s02",
+            "speaker": "レン",
+            "en": "I'll be right here. My phone's only at two percent.",
+            "ja": "ここで待ってます。携帯、まだ二パーセントなんで。",
+            "seconds": 3.466,
+            "sha256": "6c4d04b5d221d43e1bcd56fed65aaf7848e429e543044f2ad44c263ceda6dd6f",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l04.wav"
+          },
+          {
+            "lineId": "mx-09-l05",
+            "sceneId": "mx-09-s03",
+            "speaker": "ルペ",
+            "en": "Do you always carry one of these?",
+            "ja": "いつもこんなものを持ち歩いてるの？",
+            "seconds": 1.863292,
+            "sha256": "f0c644f1cbc7100479020e2be5f43ed295bd165fa7a7b85bff3a8371802ca27a",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l05.wav"
+          },
+          {
+            "lineId": "mx-09-l06",
+            "sceneId": "mx-09-s03",
+            "speaker": "レン",
+            "en": "I draw a lot of things I can't explain.",
+            "ja": "言葉で説明できないものを、よく絵に描くんです。",
+            "seconds": 2.709333,
+            "sha256": "92706e1a3b99b7fe72ae902cbade2a2575b64b7758bba2b614c4bf12e0e9e729",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l06.wav"
+          },
+          {
+            "lineId": "mx-09-l07",
+            "sceneId": "mx-09-s04",
+            "speaker": "イネス",
+            "en": "Lupe's driver was telling me what happened. Then his boss walked in and he went quiet.",
+            "ja": "ルペのとこの配達員、事情を話してくれたんだけど、上司が入ってきた途端に黙っちゃって。",
+            "seconds": 4.8,
+            "sha256": "322cdcb1e5cabd760bb144c5e4b3a3be6a90bf8f856cd2b2ad84d59944d892ee",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l07.wav"
+          },
+          {
+            "lineId": "mx-09-l08",
+            "sceneId": "mx-09-s04",
+            "speaker": "リナ",
+            "en": "Where would he feel comfortable talking?",
+            "ja": "どこならその人、安心して話せそう？",
+            "seconds": 2.115292,
+            "sha256": "89835161873dc49e7f28f35544995557de530bb04e5c8e3e66ea821fdd6cd947",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l08.wav"
+          },
+          {
+            "lineId": "mx-09-l09",
+            "sceneId": "mx-09-s05",
+            "speaker": "レン",
+            "en": "Could we use this table after you close? What time do you need it back?",
+            "ja": "閉店後、この卓をお借りしてもいいですか？　何時までに片づければいいですか？",
+            "seconds": 4.346625,
+            "sha256": "206d86f3e69b04ce230e2687aeb43995c9c6821b7b60a4799183f7617770aad3",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l09.wav"
+          },
+          {
+            "lineId": "mx-09-l10",
+            "sceneId": "mx-09-s05",
+            "speaker": "ルペ",
+            "en": "You're welcome to use it, as long as I'm free to wash the floor by eight.",
+            "ja": "八時までに床を洗い始められるなら、遠慮なく使っていいよ。",
+            "seconds": 4.330667,
+            "sha256": "b0aac77498dddd943ef3c6e9f78bda93540493d3fd8db8bf10feaa465458e17e",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l10.wav"
+          },
+          {
+            "lineId": "mx-09-l11",
+            "sceneId": "mx-09-s06",
+            "speaker": "イネス",
+            "en": "Stay on the bus. Can you call me in the morning?",
+            "ja": "そのまま乗ってて。朝、電話をくれる？",
+            "seconds": 2.727333,
+            "sha256": "1b9b763b91e836e222b76e838dac9d318f7db4a2b0c4b180ccfa6bbf352ec469",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l11.wav"
+          },
+          {
+            "lineId": "mx-09-l12",
+            "sceneId": "mx-09-s06",
+            "speaker": "帰宅中の配達員",
+            "en": "Sure. I'll send you a photo of my copy tonight.",
+            "ja": "分かった。今夜、こっちの控えを撮って送るね。",
+            "seconds": 3.044,
+            "sha256": "d8c09deeaac7687887b371cd708fc8c42638b0ec3bb3e8f3bd59392263f084ae",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l12.wav"
+          },
+          {
+            "lineId": "mx-09-l13",
+            "sceneId": "mx-09-s07",
+            "speaker": "ハル",
+            "en": "That little girl's umbrella came back today. You remember the one I showed you?",
+            "ja": "あの子の傘、今日またうちに来たよ。こないだ見せたやつ、覚えてる？",
+            "seconds": 3.625,
+            "sha256": "105388f3e9e414b230db4a780d119b1695cc55d3cfa1c2cb66c9ecda77877183",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l13.wav"
+          },
+          {
+            "lineId": "mx-09-l14",
+            "sceneId": "mx-09-s08",
+            "speaker": "レン",
+            "en": "The one in the vise? I remember that click. Did it break again?",
+            "ja": "万力に挟んでたやつ？　あのカチッて音、覚えてるよ。また壊れた？",
+            "seconds": 4.637333,
+            "sha256": "98b7f989e9281319055e72639089d3c452be1a393f92853af7883c48a16da1d0",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l14.wav"
+          },
+          {
+            "lineId": "mx-09-l15",
+            "sceneId": "mx-09-s08",
+            "speaker": "ハル",
+            "en": "No. She came to show me she could open it herself. Your turn. Where's that photo?",
+            "ja": "いや、自分で開けられるようになったのを見せに来たんだ。次はお前の番だぞ。例の写真は？",
+            "seconds": 4.79,
+            "sha256": "af975b2c59078aaf06c44f3ee112b16f89b143d36e1a1c6c545314ed75bc4aa5",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l15.wav"
+          },
+          {
+            "lineId": "mx-09-l16",
+            "sceneId": "mx-09-s08",
+            "speaker": "レン",
+            "en": "Of the bag? I sent you a sketch yesterday.",
+            "ja": "ザックの？ 昨日、図を送ったろ。",
+            "seconds": 3.431292,
+            "sha256": "0e0247044ca2bc14e92b174e028363d493a2941f1d8719741b4287b700114a5a",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l16.wav"
+          },
+          {
+            "lineId": "mx-09-l17",
+            "sceneId": "mx-09-s08",
+            "speaker": "ハル",
+            "en": "You and Lina, you idiot.",
+            "ja": "お前とリナだよ、ばか。",
+            "seconds": 1.396,
+            "sha256": "adff1890c8bc00ed22ee74f30464616f7f7a9e42b96c4d77e29ff62b5254f2fe",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l17.wav"
+          },
+          {
+            "lineId": "mx-09-l18",
+            "sceneId": "mx-09-s10",
+            "speaker": "配達員",
+            "en": "Could it just be the three of us? Lupe, Ines and me?",
+            "ja": "ルペとイネスと僕の三人だけでいいですか？",
+            "seconds": 4.98,
+            "sha256": "c8a399dbebf31034f01f1650e4fd39aa7ff67e44386975309aa49d743fa4e16e",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l18.wav"
+          },
+          {
+            "lineId": "mx-09-l19",
+            "sceneId": "mx-09-s10",
+            "speaker": "リナ",
+            "en": "Of course. We'll be out front.",
+            "ja": "もちろん。私たちは店の前にいるね。",
+            "seconds": 2.013958,
+            "sha256": "b8f8ed646a86969acb573f1759e634850ece5f0c08545ae52ec51a6e97a220db",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l19.wav"
+          },
+          {
+            "lineId": "mx-09-l20",
+            "sceneId": "mx-09-s11",
+            "speaker": "リナ",
+            "en": "Actually, I was after your cable.",
+            "ja": "ほんとは充電ケーブルを借りたかったの。",
+            "seconds": 2.168,
+            "sha256": "a84782d9f9b07e2481c6563dda0371077ee90a839648ba65d989e670d0fc1cb3",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l20.wav"
+          },
+          {
+            "lineId": "mx-09-l21",
+            "sceneId": "mx-09-s11",
+            "speaker": "レン",
+            "en": "It's in my pocket. Can it wait? My hands are full.",
+            "ja": "ポケットにあるよ。ちょっと待てる？ 両手がふさがってて。",
+            "seconds": 3.64,
+            "sha256": "420acad898107defd222c12d884a60ae7f7938dbee6152a42920e1950bd2c8ac",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l21.wav"
+          },
+          {
+            "lineId": "mx-09-l22",
+            "sceneId": "mx-09-s11",
+            "speaker": "リナ",
+            "en": "Did you just turn your phone off on purpose?",
+            "ja": "今、わざと携帯の電源を切った？",
+            "seconds": 2.202,
+            "sha256": "537ac7c098d4bcb51d2340859abae84d3c5bb7031cdb8d97023f0c9d4a921ec0",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l22.wav"
+          },
+          {
+            "lineId": "mx-09-l23",
+            "sceneId": "mx-09-s11",
+            "speaker": "レン",
+            "en": "Haru can wait five minutes.",
+            "ja": "ハルには五分だけ待ってもらおう。",
+            "seconds": 2.154667,
+            "sha256": "f3da775559b48358023ce150a4bc064d4168366b32bd853dda0eb53d949bd3df",
+            "path": "rewrite/versions/mx-09-audio-kokoro-v1-711453e5c772a050/mx-09-l23.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T16:44:37+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-09-l01",
+            "mx-09-l02",
+            "mx-09-l03",
+            "mx-09-l04",
+            "mx-09-l05",
+            "mx-09-l06",
+            "mx-09-l07",
+            "mx-09-l08",
+            "mx-09-l09",
+            "mx-09-l10",
+            "mx-09-l11",
+            "mx-09-l12",
+            "mx-09-l13",
+            "mx-09-l14",
+            "mx-09-l15",
+            "mx-09-l16",
+            "mx-09-l17",
+            "mx-09-l18",
+            "mx-09-l19",
+            "mx-09-l20",
+            "mx-09-l21",
+            "mx-09-l22",
+            "mx-09-l23"
+          ],
+          "mediaSha256": "72127a74bb02fe8f158029890fc4bf68d85db4da9957415a36ba5633513151f3"
+        },
+        "offscreenLines": [
+          "mx-09-l19"
+        ]
+      }
     },
     "mx-04": {
       "scriptSha256": "330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6",

@@ -229,7 +229,9 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(release.manga.assets[4].sha256,'9e543648e94b9f3667b320ef884b7ec1f5d16d71466adaebe51bf00c34a0754a');
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
   }
+  if(qa.version==='eg-04-manga-v1')assert.deepEqual(ep.art.afterDialogueScenes,[2],'Show lemon after the choice');
   const revisedPanels={
+   'in-14-manga-v2':['in-14-manga-v1',[5]],
    'th-12-manga-v7':['th-12-manga-v1',[2,3,4,5,7,8]],
    'kh-01-manga-v3':['kh-01-manga-v1',[1,2,3]],
    'kh-04-manga-v3':['kh-04-manga-v1',[1,3,5]],

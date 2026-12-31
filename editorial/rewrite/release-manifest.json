@@ -14650,7 +14650,138 @@
           },
           "scriptSha256": "6281a65c3c1d2d9aa06bb0b24f43300feb8886c63834a8d87c9e3cbff2289738"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-12-audio-kokoro-v1-5795d1e6c4496ac1",
+        "format": "lines",
+        "verified": true,
+        "review": "R121 独立二者と監督が全10行を実聴。初日の満室を告げるためらい、翌朝の宿主の弾む声、地図の前でレンが道順を考えてから今日は出なくていいと気づく間を確認。最後の夜の机は無言。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx (MIT). Original English dialogue and stock synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-12-l01",
+            "sceneId": "th-12-s01",
+            "speaker": "主人",
+            "en": "I'm sorry. We're fully booked tonight.",
+            "ja": "ごめんなさい。今夜は満室です。",
+            "seconds": 3.3937916666666665,
+            "sha256": "5c7596b97ae03c7e73ea7d650884e7cd4c4990bacce4b939a2f67bd6dad6c00f",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l01.wav"
+          },
+          {
+            "lineId": "th-12-l02",
+            "sceneId": "th-12-s01",
+            "speaker": "レン",
+            "en": "Is there anywhere nearby with a spare bed?",
+            "ja": "近くに空いているベッドはありますか？",
+            "seconds": 2.688,
+            "sha256": "1a2ff4e27769bbb76153106ff97133a9e95fff7ae827cf47c3e8f790dec5c809",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l02.wav"
+          },
+          {
+            "lineId": "th-12-l03",
+            "sceneId": "th-12-s02",
+            "speaker": "主人",
+            "en": "You came back! We have room today.",
+            "ja": "戻ってきたんだ！ 今日は空いてるよ。",
+            "seconds": 2.8995416666666665,
+            "sha256": "7b418d232bed47f67e91ad771223d8d472df02d26a2a5a4bcfbf61d0ea314df7",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l03.wav"
+          },
+          {
+            "lineId": "th-12-l04",
+            "sceneId": "th-12-s02",
+            "speaker": "レン",
+            "en": "I'd like to stay for two nights if that's possible.",
+            "ja": "できれば二泊したいです。",
+            "seconds": 2.986667,
+            "sha256": "e55b2e18584174cfe74691bcba0d21af4326ce4e2376df436496b03c996246c0",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l04.wav"
+          },
+          {
+            "lineId": "th-12-l05",
+            "sceneId": "th-12-s03",
+            "speaker": "レン",
+            "en": "What's that green paste made of?",
+            "ja": "あの緑のペーストは何からできてるの？",
+            "seconds": 2.005333,
+            "sha256": "d60d57337bd4b0cd9c047fddb96bca2e7ec23b455442bc1293db12e282f76ad5",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l05.wav"
+          },
+          {
+            "lineId": "th-12-l06",
+            "sceneId": "th-12-s03",
+            "speaker": "旅人",
+            "en": "Let's ask the vendor. I haven't tried it either.",
+            "ja": "店の人に聞こうよ。私もまだ食べたことないんだ。",
+            "seconds": 2.663958,
+            "sha256": "378687dfc3e502e13f5eb574fcaeb0a5beaa0fc11f2733f4db2e7cbf992fda0c",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l06.wav"
+          },
+          {
+            "lineId": "th-12-l07",
+            "sceneId": "th-12-s04",
+            "speaker": "旅人",
+            "en": "Are you going to Cambodia next?",
+            "ja": "次はカンボジアに行くの？",
+            "seconds": 1.886667,
+            "sha256": "f0bcf1d7e17f42f4bf876cfc612b888f9a563d010b6c1a021a5bd572d489372f",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l07.wav"
+          },
+          {
+            "lineId": "th-12-l08",
+            "sceneId": "th-12-s04",
+            "speaker": "レン",
+            "en": "Yes. I'll need to work out the route first. But I don't have to go today.",
+            "ja": "うん。まず行き方を調べなくちゃ。でも今日出る必要はないんだ。",
+            "seconds": 4.740667,
+            "sha256": "a0392555d7c344cb0fa7874bf56ad57c450044357d205a5e7f01af7cde391c63",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l08.wav"
+          },
+          {
+            "lineId": "th-12-l09",
+            "sceneId": "th-12-s04",
+            "speaker": "旅人",
+            "en": "Let me know if you find a good way there. I'm heading that way later.",
+            "ja": "いい行き方が見つかったら教えて。私もそのうちそっちへ行くから。",
+            "seconds": 3.806667,
+            "sha256": "f216d5c8d366eedef6ea7e06892fdc16dfac5d4b3e3fa964ecb6302f75a75cdf",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l09.wav"
+          },
+          {
+            "lineId": "th-12-l10",
+            "sceneId": "th-12-s04",
+            "speaker": "レン",
+            "en": "Sure. I'll send you what I find.",
+            "ja": "もちろん。調べたことを送るよ。",
+            "seconds": 2.44,
+            "sha256": "a67adfb9c2f805bc9009855c310d698d8532cb3e25b1e84d8d0f482ac91049f4",
+            "path": "rewrite/versions/th-12-audio-kokoro-v1-5795d1e6c4496ac1/th-12-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T21:30:51+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-12-l01",
+            "th-12-l02",
+            "th-12-l03",
+            "th-12-l04",
+            "th-12-l05",
+            "th-12-l06",
+            "th-12-l07",
+            "th-12-l08",
+            "th-12-l09",
+            "th-12-l10"
+          ],
+          "mediaSha256": "c63cee66cf2b6f7bfcaa7193de1d89c3816d2a2f9a4d04075f41bcd801875361"
+        }
+      }
     },
     "kh-01": {
       "scriptSha256": "dcf79770d2ef2adf23b6dafa81c4e7b9075f92dd789598ad04e6f9e0b9dcaf99",
@@ -20582,65 +20713,65 @@
     "in-14": {
       "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592",
       "manga": {
-        "version": "in-14-manga-v1",
+        "version": "in-14-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-28T09:59:29+09:00",
+        "checkedAt": "2026-12-31T21:30:51+09:00",
         "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "寺院の内と外で靴と荷物の有無を切り替える。夜の列車の青緑をサヴィタの服に残し、葉の光と靴の砂から前日までの旅が戻ってくる。",
+        "review": "R121 05の靴ひもの先を二本に修正。寺院でザックを預け、葉書を出す頃には再び肩に掛けている。全8枚を独立原寸確認し、監督が通読。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/in-14-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-01.webp",
             "sha256": "d47a80a4972253ba6422b9dd2d3e210511d94e904c43b1bd91db78ad2ffda99d",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/in-14-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-02.webp",
             "sha256": "780459b9686ca09357c5b280e1a24bab8a8430c6e79182e4c72e35dc44325b7e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/in-14-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-03.webp",
             "sha256": "735460502890d64d0487b284e05f5c40cd325c0dd91c0ff454c9f038f579a2b9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/in-14-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-04.webp",
             "sha256": "2e846a5b26f1e24737707d6a257ba195fe6a691243943f0ee22605cc9a6366be",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/in-14-manga-v1/panel-05.webp",
-            "sha256": "87098656c4c568729463bc69e223161f45f0ba7a2d6dd95a55d31637717fe4fc",
+            "path": "rewrite/versions/in-14-manga-v2/panel-05.webp",
+            "sha256": "383e46c4615be067c67d60b94b3230569dbe8e6acda14fc25922e6675a7652a9",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/in-14-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-06.webp",
             "sha256": "11ba2ca69f60754c1f52cf642c8760a157cfcae03e9450b2d71a92d58c792155",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/in-14-manga-v1/panel-07.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-07.webp",
             "sha256": "3c412d69fb1021fca3a2ff2a3acc0b4b33cecf46bbfdf935c02ee3e0808e492e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/in-14-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/in-14-manga-v2/panel-08.webp",
             "sha256": "2807a95487618a8e39ec5b79d7704e5892cbd170d1d57cdc479380b8ca060d42",
             "width": 1536,
             "height": 1024
@@ -20698,9 +20829,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "in-14-manga-v1",
+          "version": "in-14-manga-v2",
           "status": "pass",
-          "checkedAt": "2026-12-28T09:59:29+09:00",
+          "checkedAt": "2026-12-31T21:30:51+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -20743,7 +20874,7 @@
             },
             {
               "panel": 5,
-              "notes": "靴底の溝は途切れず、砂は下向きの履き口から出る。"
+              "notes": "靴ひもの金具は二つ。靴の履き口から砂が落ち、奥の茶屋にサヴィタが待つ。"
             },
             {
               "panel": 6,
@@ -20760,7 +20891,189 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "in-14-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-28T09:59:29+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "寺院の内と外で靴と荷物の有無を切り替える。夜の列車の青緑をサヴィタの服に残し、葉の光と靴の砂から前日までの旅が戻ってくる。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/in-14-manga-v1/panel-01.webp",
+              "sha256": "d47a80a4972253ba6422b9dd2d3e210511d94e904c43b1bd91db78ad2ffda99d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/in-14-manga-v1/panel-02.webp",
+              "sha256": "780459b9686ca09357c5b280e1a24bab8a8430c6e79182e4c72e35dc44325b7e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/in-14-manga-v1/panel-03.webp",
+              "sha256": "735460502890d64d0487b284e05f5c40cd325c0dd91c0ff454c9f038f579a2b9",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/in-14-manga-v1/panel-04.webp",
+              "sha256": "2e846a5b26f1e24737707d6a257ba195fe6a691243943f0ee22605cc9a6366be",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/in-14-manga-v1/panel-05.webp",
+              "sha256": "87098656c4c568729463bc69e223161f45f0ba7a2d6dd95a55d31637717fe4fc",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/in-14-manga-v1/panel-06.webp",
+              "sha256": "11ba2ca69f60754c1f52cf642c8760a157cfcae03e9450b2d71a92d58c792155",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/in-14-manga-v1/panel-07.webp",
+              "sha256": "3c412d69fb1021fca3a2ff2a3acc0b4b33cecf46bbfdf935c02ee3e0808e492e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/in-14-manga-v1/panel-08.webp",
+              "sha256": "2807a95487618a8e39ec5b79d7704e5892cbd170d1d57cdc479380b8ca060d42",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "レンは靴を手に裸足で敷石に踏み出す。背中には何もない"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "菩提樹の葉の向こうにマハーボーディ寺院の塔がそびえる"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "手を開いたレンに、サヴィタが片手を上げる"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "木漏れ日のなか、レンは片足を浮かせて立とうとする"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "逆さに持った靴から細い砂が落ち、向こうの茶屋にはサヴィタの姿"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "葉書に青いペンで親指の絵を描くレンと、茶を飲むサヴィタ"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "ザックが戻った茶屋の席。缶の写真を横に手帳を調べるレン"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "かがんで靴ひもを結ぶレンの傍らでサヴィタが待つ"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "in-14-manga-v1",
+            "status": "pass",
+            "checkedAt": "2026-12-28T09:59:29+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "寺院の内と外で靴と荷物の有無を切り替える。夜の列車の青緑をサヴィタの服に残し、葉の光と靴の砂から前日までの旅が戻ってくる。",
+            "references": [
+              "in-13-manga-v1",
+              "sg-12-manga-v3"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "靴を手で持つ段階。背負い紐も携帯も見せず、足の傾きで荷の軽さを描く。"
+              },
+              {
+                "panel": 2,
+                "notes": "葉先を見上げる目の高さに置き、塔の細部は距離に合わせて刻む。"
+              },
+              {
+                "panel": 3,
+                "notes": "弁当箱とザックなしで互いを見つける。開いた手が重ならない。"
+              },
+              {
+                "panel": 4,
+                "notes": "本人の左足をわずかに浮かせる。石に置く手と軸足で支える。"
+              },
+              {
+                "panel": 5,
+                "notes": "靴底の溝は途切れず、砂は下向きの履き口から出る。"
+              },
+              {
+                "panel": 6,
+                "notes": "缶の写真に先立ち絵の親指を確認。青い筆記具を使う。"
+              },
+              {
+                "panel": 7,
+                "notes": "卓上の携帯と手帳は別。補修布のある鞄が宿から戻ったあとの時点。"
+              },
+              {
+                "panel": 8,
+                "notes": "履物を戻した二人の高低差。出発を急がせない立ち姿で結ぶ。"
+              }
+            ]
+          },
+          "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592"
+        }
+      ]
     },
     "vn-01": {
       "scriptSha256": "4707af2df0ef0ecff8e3beaa517f93d38185541c410c0f77d8005648f5fe08a7",
@@ -36939,7 +37252,7 @@
         "version": "eg-04-manga-v1",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T18:48:45+09:00",
+        "checkedAt": "2026-12-31T21:29:29+09:00",
         "source": "本作の人物設定と既刊を参照したオリジナル原画。",
         "review": "R118 独立原寸検品と監督の通読。窓の光が寝顔を朝と夜で入れ替える。降りるか迷うレンの腕、座席のザックと家で待つ二脚を、旅先の窓と携帯の枠でつなぐ。",
         "assets": [
@@ -37011,7 +37324,7 @@
           "revision": "noir-r16",
           "version": "eg-04-manga-v1",
           "status": "pass",
-          "checkedAt": "2026-12-31T18:48:45+09:00",
+          "checkedAt": "2026-12-31T21:29:29+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -37046,7 +37359,7 @@
             },
             {
               "panel": 2,
-              "notes": "膝の上で豆の二山を離す。右の山だけレモンの滴を受ける。"
+              "notes": "大学生の申し出にレンが半分だけと答えた後、右側の豆にレモンの滴が落ちる。"
             },
             {
               "panel": 3,
@@ -37077,7 +37390,10 @@
               "notes": "駅の灯に車窓が沈み、青年が肩を起こす側に回る。"
             }
           ]
-        }
+        },
+        "afterDialogueScenes": [
+          2
+        ]
       },
       "published": false
     },
@@ -37365,9 +37681,9 @@
         "version": "eg-08-manga-v1",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T18:48:45+09:00",
+        "checkedAt": "2026-12-31T21:29:29+09:00",
         "source": "本作の人物設定と既刊を参照したオリジナル原画。",
-        "review": "R118 独立原寸検品と監督の通読。四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。",
+        "review": "R118 独立原寸検品と監督の通読。四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。 R121 再検品。旧版を保全し、戸口と針の位置を前後話と再照合する。",
         "assets": [
           {
             "panel": 1,
@@ -37436,8 +37752,8 @@
         "artDirection": {
           "revision": "noir-r16",
           "version": "eg-08-manga-v1",
-          "status": "pass",
-          "checkedAt": "2026-12-31T18:48:45+09:00",
+          "status": "recheck",
+          "checkedAt": "2026-12-31T21:29:29+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -37449,7 +37765,7 @@
             8,
             9
           ],
-          "notes": "四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。",
+          "notes": "継ぎ右上の無地に針が入る。前話の指が抜ける戸口は右下に離れており同じ裂け目を追えない。01と08を再制作。05は匙を置いたあとの手、09は返答後の二本指を確認。",
           "references": [
             "sg-06",
             "comic-art-direction.md R118",
@@ -37463,7 +37779,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "pass"
+            "continuity": "recheck"
           },
           "panelNotes": [
             {
@@ -39029,7 +39345,288 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "pe-05-audio-kokoro-v1-f70652349ba08a4a",
+        "format": "lines",
+        "verified": true,
+        "review": "R121 独立二者が全23行を実聴し、監督が再聴。エレナが喉に手を当てた直後の間と、カストディアンが助手の言葉を引く声を確認。時計と倉庫の回想には現在のカフェの声を重ねる。砂糖を定規にする最後の一枚は無言。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx (MIT). Original English dialogue and stock synthetic voices.",
+        "assets": [
+          {
+            "lineId": "pe-05-l01",
+            "sceneId": "pe-05-s01",
+            "speaker": "エレナ",
+            "en": "Can you give me a few seconds of quiet?",
+            "ja": "ちょっとだけ静かにしてくれる？",
+            "seconds": 2.054,
+            "sha256": "cecf20fcdbb397cbfeae55845071d4302da418add5c6cedd056c1123cc9d5b87",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l01.wav"
+          },
+          {
+            "lineId": "pe-05-l02",
+            "sceneId": "pe-05-s01",
+            "speaker": "レン",
+            "en": "Should I ask them to stop grinding coffee?",
+            "ja": "豆を挽くのも待ってもらう？",
+            "seconds": 2.816,
+            "sha256": "f16b0ab3a3eabfcbe721757fbcbbec0b49425df5242f14f0c930bd7a1da98162",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l02.wav"
+          },
+          {
+            "lineId": "pe-05-l03",
+            "sceneId": "pe-05-s02",
+            "speaker": "エレナ",
+            "en": "You can even hear me swallow. I was so scared to open that case.",
+            "ja": "今の、ごくんって、私だ。あの箱、開けるのが怖くてさ。",
+            "seconds": 3.785333,
+            "sha256": "71e4cb7dcf621809db64611a6a51d412808909c360ffeecb6d3541ceb107f35b",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l03.wav"
+          },
+          {
+            "lineId": "pe-05-l04",
+            "sceneId": "pe-05-s02",
+            "speaker": "イネス",
+            "en": "That's one thing off your mind. What's next?",
+            "ja": "これで一つ安心だね。次はどうする？",
+            "seconds": 2.496,
+            "sha256": "f159933a95f21806503479022a4ad26d2f42c9c3806ea40078c33aa0429a8336",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l04.wav"
+          },
+          {
+            "lineId": "pe-05-l05",
+            "sceneId": "pe-05-s03",
+            "speaker": "エレナ",
+            "en": "I keep skipping the same line. Will you read it out loud?",
+            "ja": "何度読んでも同じ行を飛ばしちゃう。声に出して読んでくれる？",
+            "seconds": 3.263292,
+            "sha256": "c3d27f5329de56ed33323c9e24f076ba69ec57ae43aade585c20485935830acc",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l05.wav"
+          },
+          {
+            "lineId": "pe-05-l06",
+            "sceneId": "pe-05-s03",
+            "speaker": "レン",
+            "en": "It says you signed for a projector and a pair of speakers.",
+            "ja": "映写機一台とスピーカー二台を受け取ったって、君の署名がある。",
+            "seconds": 3.601333,
+            "sha256": "0fa67deaea0ad384d120ef801d3a31a06b4c6856b0c30c32c80a5c9adcb8298a",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l06.wav"
+          },
+          {
+            "lineId": "pe-05-l07",
+            "sceneId": "pe-05-s04",
+            "speaker": "カストディアン",
+            "en": "Who was there when you brought these back?",
+            "ja": "これを返した時、誰が立ち会いましたか。",
+            "seconds": 2.464,
+            "sha256": "8aab12abded0a364b686bbc7e5915e8c3af8ff2efbd4517263553c82b50f5d24",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l07.wav"
+          },
+          {
+            "lineId": "pe-05-l08",
+            "sceneId": "pe-05-s04",
+            "speaker": "エレナ",
+            "en": "Your assistant. He gave me this slip. Look at the date.",
+            "ja": "そちらの助手です。これがその時の控え。日付を見てください。",
+            "seconds": 3.354667,
+            "sha256": "339eacb1665441e45738221e7d60cfa72fd995342680be3d9da095f5afe6baec",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l08.wav"
+          },
+          {
+            "lineId": "pe-05-l09",
+            "sceneId": "pe-05-s05",
+            "speaker": "カストディアン",
+            "en": "Someone once brought back a broken camera. By the time I opened the case, he was gone.",
+            "ja": "前に壊れたカメラが戻ってきてね。箱を開けた時には借りた人はもういなかった。",
+            "seconds": 5.609958,
+            "sha256": "72ef17119e0b4bd2aa6f46f484ad3716d036916f4da1a49d67aa627ba979fa71",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l09.wav"
+          },
+          {
+            "lineId": "pe-05-l10",
+            "sceneId": "pe-05-s05",
+            "speaker": "エレナ",
+            "en": "Did you have to answer for it?",
+            "ja": "あなたが責任を問われたの？",
+            "seconds": 1.631333,
+            "sha256": "d78abb5d7f3fe7930202b0230cf463a69bf87f357a6c839cb5ba17504c5a8113",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l10.wav"
+          },
+          {
+            "lineId": "pe-05-l11",
+            "sceneId": "pe-05-s05",
+            "speaker": "カストディアン",
+            "en": "For six months. I still don't know who dropped it.",
+            "ja": "半年もね。いまだに誰が落としたか分かりません。",
+            "seconds": 3.145292,
+            "sha256": "ea0d6b89a6f9aef99408b00a8bbfe44b8dfa4ed7024fac30cdfa7ebd1d40fd96",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l11.wav"
+          },
+          {
+            "lineId": "pe-05-l12",
+            "sceneId": "pe-05-s06",
+            "speaker": "レン",
+            "en": "Was anyone there when you opened the case?",
+            "ja": "箱を開けた時、ほかに誰かいましたか？",
+            "seconds": 2.642667,
+            "sha256": "2aedae28eb115e7edd02730fb9ef94147c2d82f124dce6025e730a298e7ea237",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l12.wav"
+          },
+          {
+            "lineId": "pe-05-l13",
+            "sceneId": "pe-05-s06",
+            "speaker": "カストディアン",
+            "en": "The boy you met yesterday. He'd only been with us a week.",
+            "ja": "昨日のあの子ですよ。入ってまだ一週間だったのにね。",
+            "seconds": 3.840667,
+            "sha256": "e07e351b01715a1a387c077a62332a766b03968a5de2c5f6094c2c7bf424cddc",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l13.wav"
+          },
+          {
+            "lineId": "pe-05-l14",
+            "sceneId": "pe-05-s07",
+            "speaker": "カストディアン",
+            "en": "I kept hoping he'd say, “I heard it hit the floor.”",
+            "ja": "あの子が「床に落ちる音がしました」って言ってくれないかと、ずっと待ってましたよ。",
+            "seconds": 3.475333,
+            "sha256": "7e147f12442c99aeb83adf4eed3051842847b796c7c8b74a481ca5e4968ee02a",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l14.wav"
+          },
+          {
+            "lineId": "pe-05-l15",
+            "sceneId": "pe-05-s07",
+            "speaker": "エレナ",
+            "en": "If he'd told you what you wanted to hear, would you trust those numbers now?",
+            "ja": "あの子があなたの望みどおりに答えてたら、今ここにある番号を信用できた？",
+            "seconds": 3.953958,
+            "sha256": "6acd993d3990b52d218d5aa726c4a8f880ed5a296e0d787d890345c32ee79222",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l15.wav"
+          },
+          {
+            "lineId": "pe-05-l16",
+            "sceneId": "pe-05-s08",
+            "speaker": "担当者",
+            "en": "All three numbers match. I'll write down who took them back and when.",
+            "ja": "三つとも番号が合いました。受取人と返却日を記入しますね。",
+            "seconds": 4.038667,
+            "sha256": "59ebc6b523432eb341936f6ae42da214ce1c62e8b965abea7180899fb78ab2c9",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l16.wav"
+          },
+          {
+            "lineId": "pe-05-l17",
+            "sceneId": "pe-05-s08",
+            "speaker": "エレナ",
+            "en": "On my copy too, please. There's room here, under his numbers.",
+            "ja": "私の控えにもお願いします。ここ、あの子が書いた番号の下が空いてます。",
+            "seconds": 3.76,
+            "sha256": "183bed3e24e071f7aa86ed721559e3e08fe79ca3b89061d2d5c0142d3cfc21f7",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l17.wav"
+          },
+          {
+            "lineId": "pe-05-l18",
+            "sceneId": "pe-05-s09",
+            "speaker": "カストディアン",
+            "en": "Leave that with me, too. I'll tell you when you can show the film.",
+            "ja": "それも預けてください。上映していい日を知らせます。",
+            "seconds": 4.089958,
+            "sha256": "a83410103ea26677d895a2e05e1128821a7affcc411bab88461f557595faf1b3",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l18.wav"
+          },
+          {
+            "lineId": "pe-05-l19",
+            "sceneId": "pe-05-s09",
+            "speaker": "エレナ",
+            "en": "Which item on that list is my film?",
+            "ja": "その一覧のどこに、私の映画が載っているんですか？",
+            "seconds": 2.193333,
+            "sha256": "c70c939ad0ea9ab72b7d7d429d968913525a18a00a9009ffbf2ea9e5bb3c6d51",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l19.wav"
+          },
+          {
+            "lineId": "pe-05-l20",
+            "sceneId": "pe-05-s10",
+            "speaker": "カストディアン",
+            "en": "I can't promise you a projector for that night.",
+            "ja": "その晩に映写機を出せる保証はありませんよ。",
+            "seconds": 3.007292,
+            "sha256": "a77c3b879eeb681ca23314e56312e1d3d5a5473b23967ecbc24160cc40a86107",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l20.wav"
+          },
+          {
+            "lineId": "pe-05-l21",
+            "sceneId": "pe-05-s10",
+            "speaker": "エレナ",
+            "en": "Then I'll find another one. I'm moving the screening.",
+            "ja": "では別のを探します。上映場所も変えます。",
+            "seconds": 3.006,
+            "sha256": "d113301bdb236f628a23c70fc50aa5fc7b1e80659b462ca69eb5efe6364545a2",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l21.wav"
+          },
+          {
+            "lineId": "pe-05-l22",
+            "sceneId": "pe-05-s11",
+            "speaker": "エレナ",
+            "en": "Would you check the picture for me when we get the new projector?",
+            "ja": "別の映写機が来たら、映り具合を見てくれる？",
+            "seconds": 3.305958,
+            "sha256": "c6b661045e3545708e07840829f52edcbcfa7b1825fab2d965f736664c1d51af",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l22.wav"
+          },
+          {
+            "lineId": "pe-05-l23",
+            "sceneId": "pe-05-s11",
+            "speaker": "レン",
+            "en": "Sure. And next time, let's drink our coffee while it's still hot.",
+            "ja": "もちろん。今度はコーヒーが熱いうちに飲もうね。",
+            "seconds": 4.242,
+            "sha256": "db785e08d4d0e8a8650b30220b190c62a6ea0afb54ffa0559f053f18d1fcfa72",
+            "path": "rewrite/versions/pe-05-audio-kokoro-v1-f70652349ba08a4a/pe-05-l23.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T21:28:27+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "pe-05-l01",
+            "pe-05-l02",
+            "pe-05-l03",
+            "pe-05-l04",
+            "pe-05-l05",
+            "pe-05-l06",
+            "pe-05-l07",
+            "pe-05-l08",
+            "pe-05-l09",
+            "pe-05-l10",
+            "pe-05-l11",
+            "pe-05-l12",
+            "pe-05-l13",
+            "pe-05-l14",
+            "pe-05-l15",
+            "pe-05-l16",
+            "pe-05-l17",
+            "pe-05-l18",
+            "pe-05-l19",
+            "pe-05-l20",
+            "pe-05-l21",
+            "pe-05-l22",
+            "pe-05-l23"
+          ],
+          "mediaSha256": "e3f1397038157af4c036774256f920b7e522b8512d084b0e0ce575203da71605"
+        },
+        "offscreenLines": [
+          "pe-05-l10",
+          "pe-05-l12",
+          "pe-05-l13",
+          "pe-05-l15",
+          "pe-05-l23"
+        ]
+      }
     }
   }
 }

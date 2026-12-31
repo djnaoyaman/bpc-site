@@ -16315,7 +16315,7 @@
         "verified": true,
         "checkedAt": "2026-12-27T23:09:31+09:00",
         "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "R16とKH01–04の線・顔・布・光に照らし独立8コマ。チェンダの灰色短髪、赤茶・生成り、レンの旅装、運転手の濃青緑と赤白クロマー、整備士の炭灰、赤い車を固定。修理待ちの時間・語学・布選び・上映会の不穏な知らせの流れを通読。初候補の車体の色、運転手と整備士の服、織物売りの衣装、購入した布の持ち主、町から見える遠景を再制作して改善。地理の景色は架空の街路、特定の実在施設ではない。",
+        "review": "R16とKH01–04の線・顔・布・光に照らし独立8コマ。チェンダの灰色短髪、赤茶・生成り、レンの旅装、運転手の濃青緑と赤白クロマー、整備士の炭灰、赤い車を固定。修理待ちの時間・語学・布選び・上映会の不穏な知らせの流れを通読。初候補の車体の色、運転手と整備士の服、織物売りの衣装、購入した布の持ち主、町から見える遠景を再制作して改善。地理の景色は架空の街路、特定の実在施設ではない。 R122 青を選び巻き方を尋ねた後に05を置く。",
         "assets": [
           {
             "panel": 1,
@@ -16400,7 +16400,8 @@
             },
             {
               "panel": 5,
-              "alt": "チェンダがレンに濃い青の格子のクロマーを巻く。"
+              "alt": "チェンダがレンに濃い青の格子のクロマーを巻く。",
+              "afterDialogue": true
             }
           ],
           [
@@ -17222,7 +17223,207 @@
           },
           "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d"
         }
-      ]
+      ],
+      "audio": {
+        "version": "kh-08-audio-kokoro-v1-4f10a8545a5c5dfa",
+        "format": "lines",
+        "verified": true,
+        "review": "R122 独立二者と監督が全行実聴。雨上がりの別れ。上映を惜しむ声から地図の丼の冗談へ。川へ曲がる道の問い、プノンペンの地名、レンの伝言とレイの返答の切替を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx (MIT). Original English dialogue and stock synthetic voices.",
+        "assets": [
+          {
+            "lineId": "kh-08-l01",
+            "sceneId": "kh-08-s01",
+            "speaker": "チェンダ",
+            "en": "I wish I could stay for the screening.",
+            "ja": "上映までいられたらよかったな。",
+            "seconds": 2.24,
+            "sha256": "61c89aee9828753a651cb142ff76c61f6e48b3d045b3561d7a26a6d88dbe3635",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l01.wav"
+          },
+          {
+            "lineId": "kh-08-l02",
+            "sceneId": "kh-08-s01",
+            "speaker": "レン",
+            "en": "I'd love to have you there, but your friend is waiting.",
+            "ja": "一緒に見たかったけど、友達が待ってるんだもんね。",
+            "seconds": 3.23,
+            "sha256": "614f6b77b52aba39bb624eaebf236ffeb55fb4defaabc68124f99b1ff0e0bd61",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l02.wav"
+          },
+          {
+            "lineId": "kh-08-l03",
+            "sceneId": "kh-08-s02",
+            "speaker": "チェンダ",
+            "en": "Will you let me know how it goes?",
+            "ja": "上映がどうだったか教えてくれる？",
+            "seconds": 1.941333,
+            "sha256": "41b071d2833bf47a7dd41311c53061d76a2348e0c3355d7a72d6390ee1aaba35",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l03.wav"
+          },
+          {
+            "lineId": "kh-08-l04",
+            "sceneId": "kh-08-s02",
+            "speaker": "レン",
+            "en": "Of course. And let me know when you get there.",
+            "ja": "もちろん。君も着いたら連絡してね。",
+            "seconds": 2.767958,
+            "sha256": "32bf3014955f94373f3b0e37015249f7f58eebc0bd9266578569ade561e467eb",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l04.wav"
+          },
+          {
+            "lineId": "kh-08-l05",
+            "sceneId": "kh-08-s02",
+            "speaker": "チェンダ",
+            "en": "You can walk to the river without me now, right?",
+            "ja": "もう私がいなくても川まで歩いて行けるよね？",
+            "seconds": 2.39,
+            "sha256": "e738eeec1fbf446cd2a9f5e2954a2a59cdce0efc572888fe4d9a8f1d8c2600eb",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l05.wav"
+          },
+          {
+            "lineId": "kh-08-l06",
+            "sceneId": "kh-08-s02",
+            "speaker": "レン",
+            "en": "As long as I remember which noodle shop to turn at.",
+            "ja": "どの麺の店を曲がればいいか覚えていればね。",
+            "seconds": 3.349333,
+            "sha256": "189130a1a1252923cc3f402bcfb08abb5ede63e6965a6b2e89320b3caac68f16",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l06.wav"
+          },
+          {
+            "lineId": "kh-08-l07",
+            "sceneId": "kh-08-s03",
+            "speaker": "レン",
+            "en": "I wish we'd had a few more days together.",
+            "ja": "もう何日か一緒にいられたらよかったな。",
+            "seconds": 2.688,
+            "sha256": "629a3595a7351e282e64eb7b3d1c2a0e3292ff5a0750b6ee2a1e9c8a0770c5af",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l07.wav"
+          },
+          {
+            "lineId": "kh-08-l08",
+            "sceneId": "kh-08-s03",
+            "speaker": "チェンダ",
+            "en": "So do I. That's why I think we'll remember these ones.",
+            "ja": "私も。だから、この数日をきっと覚えてると思うよ。",
+            "seconds": 3.312,
+            "sha256": "5b8a90ebdcc8381bfe087520ab9237eb057d00935be9c772516794072b8e2146",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l08.wav"
+          },
+          {
+            "lineId": "kh-08-l09",
+            "sceneId": "kh-08-s03",
+            "speaker": "レン",
+            "en": "I'll miss the way you laugh at me.",
+            "ja": "僕を見て笑うその顔が恋しくなるね。",
+            "seconds": 2.176,
+            "sha256": "ff72bdf6efd3e5b382d6488fe1b1d3a612276645ae8d0e46b23f2ec489bd8dbe",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l09.wav"
+          },
+          {
+            "lineId": "kh-08-l10",
+            "sceneId": "kh-08-s04",
+            "speaker": "レン",
+            "en": "Maybe I'll see you in Phnom Penh someday.",
+            "ja": "いつかプノンペンで会えるかもね。",
+            "seconds": 2.645333,
+            "sha256": "930742a7a563ac065b5ea387a50af9467f73b966335ced7d72148899e73fad79",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l10.wav"
+          },
+          {
+            "lineId": "kh-08-l11",
+            "sceneId": "kh-08-s04",
+            "speaker": "チェンダ",
+            "en": "You know where to find me. Just ask first!",
+            "ja": "連絡先は知ってるでしょ。先に聞いてね！",
+            "seconds": 2.54,
+            "sha256": "af581b5298d7332a37a95b6341957e24747ed8eb4279f95e2fccda34d11f8561",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l11.wav"
+          },
+          {
+            "lineId": "kh-08-l12",
+            "sceneId": "kh-08-s05",
+            "speaker": "チェンダ",
+            "en": "Those are supposed to be noodles!",
+            "ja": "それ、麺のつもりなんだけど！",
+            "seconds": 2.03,
+            "sha256": "140ad9cd78ebe149221574467070eaa1c7343a8db2c38db11ddca493b84f3c2e",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l12.wav"
+          },
+          {
+            "lineId": "kh-08-l13",
+            "sceneId": "kh-08-s05",
+            "speaker": "レン",
+            "en": "How come you got more than I did?",
+            "ja": "なんで君の方が一本多いの？",
+            "seconds": 2.218667,
+            "sha256": "fb1652799f92da68c41f6e1ab457b7a80b026a0bb33f8d078404ff2e867de88d",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l13.wav"
+          },
+          {
+            "lineId": "kh-08-l14",
+            "sceneId": "kh-08-s06",
+            "speaker": "レン（メッセージ）",
+            "en": "Have a good trip. I'll save the best part of the story for when we meet again.",
+            "ja": "いい旅を。とっておきの話は次に会うときまで取っておくよ。",
+            "seconds": 4.8,
+            "sha256": "c57d977003353c653d0bfab56ad53a5cb078eb68b83d8771e7e208f6c251ed5d",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l14.wav"
+          },
+          {
+            "lineId": "kh-08-l15",
+            "sceneId": "kh-08-s07",
+            "speaker": "スレイ・レイ",
+            "en": "We can make a small preview if everyone's happy with it.",
+            "ja": "みんなが納得すれば短い予告を作れるよ。",
+            "seconds": 3.262,
+            "sha256": "d40ee310ff4e28610c0c667cca99a9b8ff9a71d368fc4d0551c47aa324a5f24a",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l15.wav"
+          },
+          {
+            "lineId": "kh-08-l16",
+            "sceneId": "kh-08-s07",
+            "speaker": "レン",
+            "en": "That would mean a lot to her.",
+            "ja": "彼女、きっとすごく喜ぶよ。",
+            "seconds": 1.877333,
+            "sha256": "0b7b22fada5cda7739c1f9c621e0946a8f3660ae653bbe3034f9c38002432bba",
+            "path": "rewrite/versions/kh-08-audio-kokoro-v1-4f10a8545a5c5dfa/kh-08-l16.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T22:49:28+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "kh-08-l01",
+            "kh-08-l02",
+            "kh-08-l03",
+            "kh-08-l04",
+            "kh-08-l05",
+            "kh-08-l06",
+            "kh-08-l07",
+            "kh-08-l08",
+            "kh-08-l09",
+            "kh-08-l10",
+            "kh-08-l11",
+            "kh-08-l12",
+            "kh-08-l13",
+            "kh-08-l14",
+            "kh-08-l15",
+            "kh-08-l16"
+          ],
+          "mediaSha256": "0e7bce57cbc761a85352eb34dae8df3ecb194a9538ec9d5e4ca8a5713604fadf"
+        },
+        "offscreenLines": [
+          "kh-08-l13"
+        ]
+      }
     },
     "kh-09": {
       "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
@@ -37594,7 +37795,233 @@
           2
         ]
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "eg-04-audio-kokoro-v1-d20ef5d0ae284423",
+        "format": "lines",
+        "verified": true,
+        "review": "R122 独立二者と監督が全行実聴。レモンを半分だけと頼んだ直後に搾る。録り直した want to の明瞭さ、椅子の写真を見たレンのためらい、ルクソールで青年が起こす軽口を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx (MIT). Original English dialogue and stock synthetic voices.",
+        "assets": [
+          {
+            "lineId": "eg-04-l01",
+            "sceneId": "eg-04-s01",
+            "speaker": "大学生",
+            "en": "Are you going all the way to Luxor?",
+            "ja": "ルクソールまで行くんですか？",
+            "seconds": 2.346667,
+            "sha256": "a7a55f9ba6177a22f89745804154e80362aab027faef38f836fb878d4167aaf3",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l01.wav"
+          },
+          {
+            "lineId": "eg-04-l02",
+            "sceneId": "eg-04-s01",
+            "speaker": "レン",
+            "en": "Yes. My friend has a show there.",
+            "ja": "はい。友達がそこで芝居をするんです。",
+            "seconds": 2.319292,
+            "sha256": "f5df978a49b6264b9c9c7e9eec2a4a1cc9b134b0ef3cf725cc75dacc73caf19a",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l02.wav"
+          },
+          {
+            "lineId": "eg-04-l03",
+            "sceneId": "eg-04-s02",
+            "speaker": "大学生",
+            "en": "More lemon? My mother always packs extra.",
+            "ja": "レモン、もう少し搾ります？　母がいつも余分に入れてくれるんです。",
+            "seconds": 3.340333333333333,
+            "sha256": "d35100400b1830de903a6550be7f891f8696aeb919460cbb8482352c8602ea57",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l03.wav"
+          },
+          {
+            "lineId": "eg-04-l04",
+            "sceneId": "eg-04-s02",
+            "speaker": "レン",
+            "en": "Just on this half. I want to try it both ways.",
+            "ja": "こっちの半分にだけ。食べ比べてみたいな。",
+            "seconds": 3.66,
+            "sha256": "6158dd6b969fc3ef818c4d5f76ca83ae10e3f7f5ee5f5c54251d6a21b7a0ba63",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l04.wav"
+          },
+          {
+            "lineId": "eg-04-l05",
+            "sceneId": "eg-04-s03",
+            "speaker": "マリアム",
+            "en": "What made you start traveling in the first place?",
+            "ja": "そもそも、何がきっかけで旅を始めたの？",
+            "seconds": 2.394,
+            "sha256": "0c514a9ddd2d7fc022a06f1863f2a82190deaddbd4d0bd23db3e5eb898892a51",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l05.wav"
+          },
+          {
+            "lineId": "eg-04-l06",
+            "sceneId": "eg-04-s03",
+            "speaker": "レン",
+            "en": "I botched a repair in Tokyo. I wanted to see how other people would do it.",
+            "ja": "東京で修理をしくじってさ。ほかの人ならどう直すか見てみたかったんだ。",
+            "seconds": 5.115333,
+            "sha256": "67c5b3d77ffc59cf991fa0f92ea881cb01fa2c7c130bf8288ff8e0a5a428694e",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l06.wav"
+          },
+          {
+            "lineId": "eg-04-l07",
+            "sceneId": "eg-04-s04",
+            "speaker": "マリアム",
+            "en": "Want me to call the hotel and tell them you'll be arriving a day late?",
+            "ja": "宿に電話して、着くのが一日遅れるって伝えとこうか？",
+            "seconds": 3.826667,
+            "sha256": "5b4daf0b81316dd4fd2525dc040b44d1e4dabb57d3aa9149ff14dfec19b331af",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l07.wav"
+          },
+          {
+            "lineId": "eg-04-l08",
+            "sceneId": "eg-04-s04",
+            "speaker": "レン",
+            "en": "I was secretly hoping you'd talk me out of getting off.",
+            "ja": "本当は、降りるのを止めてくれないかなって思ってた。",
+            "seconds": 3.621292,
+            "sha256": "7ff06f43306af5ce68cc3a3f587820ace6ba433820d6ed184b66a8656593d310",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l08.wav"
+          },
+          {
+            "lineId": "eg-04-l09",
+            "sceneId": "eg-04-s05",
+            "speaker": "大学生",
+            "en": "Wake me if we're getting close, will you?",
+            "ja": "そろそろ着きそうになったら、起こしてくれませんか？",
+            "seconds": 2.682667,
+            "sha256": "11905f440e4deb613340a72efe7f1dae6c6c3b41cdf6fb72dbfee99473cab368",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l09.wav"
+          },
+          {
+            "lineId": "eg-04-l10",
+            "sceneId": "eg-04-s05",
+            "speaker": "レン",
+            "en": "Sure. As long as I'm still awake.",
+            "ja": "もちろん。僕がまだ起きていればね。",
+            "seconds": 2.514,
+            "sha256": "bf8773ec63751000183b2d64718f122380e85f6e3201e8e0b6488de86a28f500",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l10.wav"
+          },
+          {
+            "lineId": "eg-04-l11",
+            "sceneId": "eg-04-s06",
+            "speaker": "大学生",
+            "en": "She put my chair back. See it by the fridge?",
+            "ja": "僕の椅子、戻してくれてる。冷蔵庫の横、見えます？",
+            "seconds": 3.0486666666666666,
+            "sha256": "44a5d86ef91d5a4e0f0efed7c37e534ee2331b0c43728cc10046436ddb429c6b",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l11.wav"
+          },
+          {
+            "lineId": "eg-04-l12",
+            "sceneId": "eg-04-s06",
+            "speaker": "レン",
+            "en": "I wonder who's sitting in mine these days.",
+            "ja": "僕の椅子には今、誰が座ってるんだろう。",
+            "seconds": 2.624,
+            "sha256": "4403c27d871e0b99767a7caaa8d900d75f575c8cd7e6464c183ddb607b95e924",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l12.wav"
+          },
+          {
+            "lineId": "eg-04-l13",
+            "sceneId": "eg-04-s07",
+            "speaker": "レン",
+            "en": "Tell me when the next stop's safely behind us, will you?",
+            "ja": "次の駅を無事に通り過ぎたら、教えてくれる？",
+            "seconds": 3.669333,
+            "sha256": "3b158dd1eced1f01466d6fc2cda987ffdca2abb71c941ec7f34b4cafaf1bb4cc",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l13.wav"
+          },
+          {
+            "lineId": "eg-04-l14",
+            "sceneId": "eg-04-s07",
+            "speaker": "マリアム",
+            "en": "I'll let you know when it's too late to get off.",
+            "ja": "もう降りられなくなったら教えてあげる。",
+            "seconds": 2.191958,
+            "sha256": "53271563b8e6f452ddd9dcc64591c679c4cd3de9c7a028eea873c232a4cd1eff",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l14.wav"
+          },
+          {
+            "lineId": "eg-04-l15",
+            "sceneId": "eg-04-s08",
+            "speaker": "大学生",
+            "en": "Could we drop my mother off right outside the theater?",
+            "ja": "劇場の入口のすぐ前で母を車から降ろせますか？",
+            "seconds": 3.264,
+            "sha256": "380fe4c5741cae0c42c6c5112a1d875cb9138b47675de15ccd1bb9a6e4d00955",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l15.wav"
+          },
+          {
+            "lineId": "eg-04-l16",
+            "sceneId": "eg-04-s08",
+            "speaker": "マリアム",
+            "en": "I'll check when we get there and send you the address and a photo of the entrance.",
+            "ja": "着いたら確かめて、住所と入口の写真を送るね。",
+            "seconds": 4.35,
+            "sha256": "1938c67952908ccd2ee59e4b9c84ed60cf2aace5f3b3b9867742d74b26d3aba4",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l16.wav"
+          },
+          {
+            "lineId": "eg-04-l17",
+            "sceneId": "eg-04-s09",
+            "speaker": "大学生",
+            "en": "We're in Luxor. How did I end up on wake-up duty?",
+            "ja": "ルクソールですよ。いつの間に僕が起こす係になったんですか？",
+            "seconds": 3.474,
+            "sha256": "0ff37d800b59e8774585749bcd9245f2ccb52eedf5704f133ab9f531c11e4f41",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l17.wav"
+          },
+          {
+            "lineId": "eg-04-l18",
+            "sceneId": "eg-04-s09",
+            "speaker": "レン",
+            "en": "Next time, breakfast is on me. Best alarm clock I've ever had.",
+            "ja": "次は朝ごはんをおごるよ。こんなに頼れる目覚ましは初めてだ。",
+            "seconds": 4.586667,
+            "sha256": "e826ab0568c95510590f9e90622487d2ef29574441af332ae622c303553e8036",
+            "path": "rewrite/versions/eg-04-audio-kokoro-v1-d20ef5d0ae284423/eg-04-l18.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T22:49:28+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-04-l01",
+            "eg-04-l02",
+            "eg-04-l03",
+            "eg-04-l04",
+            "eg-04-l05",
+            "eg-04-l06",
+            "eg-04-l07",
+            "eg-04-l08",
+            "eg-04-l09",
+            "eg-04-l10",
+            "eg-04-l11",
+            "eg-04-l12",
+            "eg-04-l13",
+            "eg-04-l14",
+            "eg-04-l15",
+            "eg-04-l16",
+            "eg-04-l17",
+            "eg-04-l18"
+          ],
+          "mediaSha256": "394464a00e805976849b0404fee8e51e68e8fa7578134db3eae8a6055b75c26d"
+        },
+        "offscreenLines": [
+          "eg-04-l09",
+          "eg-04-l11",
+          "eg-04-l12",
+          "eg-04-l13",
+          "eg-04-l14"
+        ]
+      }
     },
     "eg-05": {
       "scriptSha256": "037c807c3f4dacf434931ffd69500dea2123df5c91de23735c8b2d7de61649e6",
@@ -39829,6 +40256,225 @@
       "publicCheckedAt": "2026-12-31T21:40:20+09:00",
       "publicCommit": "deb6953e9729e17d734e8d89e9a3acbd48accdbb",
       "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-05"
+    },
+    "eg-09": {
+      "scriptSha256": "69109f109da44f2df0bf39734db284aafcbe368cb9c9909e5ae2271ce6f83d61",
+      "published": false,
+      "manga": {
+        "version": "eg-09-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T22:51:17+09:00",
+        "source": "BPC独自の新規作画。既刊・人物設定を参照した架空の場面。",
+        "review": "R122 全10枚を独立原寸検品。修正後の幕は金の戸口の左に継ぎ、縫い目は下端。ザックの留め帯、左の小鞄と青い万力の連続性を確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-01.webp",
+            "sha256": "c82a0832762857a06b9368ffdb4a7ca5ebff5e103ca25fe092d96c27416a828a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-02.webp",
+            "sha256": "2336a556e919471a04c1c4743cd5918af1997d99c3527ae9e6c8fee2427223e4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-03.webp",
+            "sha256": "60a194a2cd31951a699e261e5c03feddec2701469b4aae680c3f9ccba1b00e61",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-04.webp",
+            "sha256": "03e271c0ab7e296f448069c8ce289eb9f9ecc7b4d5a7301404e508f22d3180fb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-05.webp",
+            "sha256": "6e4209b8d8283a2e959fccfa9086ff8eb687b567076ae2e5dfca38c740bfe162",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-06.webp",
+            "sha256": "ea7f0e7861d134848bad2cb3c8c564b0890a1b7c86635ec0a6b6755d47714a6f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-07.webp",
+            "sha256": "e6453e676d19b9be1562651aab2bc17f0638bbba7842ed858ba8e4b18270fe78",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-08.webp",
+            "sha256": "6f8e48096b42ea64abf1cc476ad18dc2e2e2beee58bfc4c0cb31836df58294c0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-09.webp",
+            "sha256": "da9fa013a8d0292671d78aab255374469df2992bf87d3a21d9d6b177ec74ae30",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/eg-09-manga-v1/panel-10.webp",
+            "sha256": "0ac9d5ebb5df43214037daf80d78b6711c9a2c5434d8eedac2bbf66005154e3b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "縫い上げた幕を囲む劇団。金の戸口の左に古い継ぎがある"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "稽古を終えて外へ。指をほぐしながら工房の話を聞くマリアム"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "神殿に顔を向けるレンのザックの側袋。左腰に鞄を下げたマリアムが先に行く"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "川沿いで歩調を合わせる二人。マリアムの左腰の鞄とレンのザック"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "携帯から顔を上げ、芝居の後の食事に誘うレン"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "両手で茶を包むマリアムと、飲み終えたレン。対岸へ船が進む"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "閉じた手帳と紙袋。レンの掌に落花生を一粒"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "左の肩紐から膝の脇へ鞄を下げるマリアム。レンは柱の土産と財布を手にする"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "携帯の縦写真に丸椅子と箱三つ。パン屋の前で左腰に鞄を下げて笑うマリアム"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "楽屋の脇で開いた動画。青い万力に挟んだ傘の骨とハルの黒ずんだ親指"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T22:51:17+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "劇団の輪から川沿いの二人へ。左腰の鞄とザックの側袋、パン屋の縦写真から横にした工房動画への切替を確認。",
+          "references": [
+            "eg-04-manga-v1",
+            "eg-06-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "劇団が幕を囲み、ユースフが右手を挙げる。古継ぎは戸口の左、縫い線は戸口下端。105・106修正版と主要配置は整合。"
+            },
+            {
+              "panel": 2,
+              "notes": "劇場を出た二人。マリアムの右手、左肩紐、レンの両肩のザックを確認。"
+            },
+            {
+              "panel": 3,
+              "notes": "神殿と川沿い。マリアムの左腰の蓋付き鞄、レンの側袋を確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "川沿いの後姿。03と同じ左腰の鞄とザック側袋を確認。"
+            },
+            {
+              "panel": 5,
+              "notes": "川辺で携帯を持つレンとマリアム。表情と携帯を持つ手を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "マリアムが茶を両手に持ち、レンの前には飲み終えたグラス。"
+            },
+            {
+              "panel": 7,
+              "notes": "閉じた手帳、落花生の紙袋と一粒を受け渡す手。"
+            },
+            {
+              "panel": 8,
+              "notes": "土産の柱と財布。左肩から左腰の鞄が見え、09と繋がる。"
+            },
+            {
+              "panel": 9,
+              "notes": "携帯画面に丸椅子と三つの箱。パンと左腰の鞄が見える。荷札の文字は判読できない。"
+            },
+            {
+              "panel": 10,
+              "notes": "イヤホンを着けたレンの携帯に傘の骨、青い万力、黒ずんだ親指。"
+            }
+          ]
+        }
+      }
     }
   }
 }

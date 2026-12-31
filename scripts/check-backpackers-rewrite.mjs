@@ -238,6 +238,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.match(ep.scenes[4].lines[1].en,/blue one/);
    assert.match(ep.art.scenes[4][1].alt,/青いペン/);
   }
+  if(qa.version==='kh-05-manga-v1'){
+   assert.deepEqual(ep.art.scenes[3].map(p=>[p.panel,!!p.afterDialogue]),[[4,false],[5,true]]);
+   assert.match(ep.scenes[3].lines.at(-1).en,/teach me how to wear it/);
+  }
+  if(qa.version==='eg-09-manga-v1'){
+   assert.deepEqual(ep.art.scenes.map(scene=>scene.map(p=>p.panel)),Array.from({length:10},(_,i)=>[i+1]));
+   assert.deepEqual(ep.scenes.map(scene=>scene.lines.length),Array(10).fill(2));
+  }
   const revisedPanels={
    'in-14-manga-v2':['in-14-manga-v1',[5]],
    'th-12-manga-v7':['th-12-manga-v1',[2,3,4,5,7,8]],

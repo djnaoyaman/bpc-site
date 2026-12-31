@@ -9678,7 +9678,248 @@
           },
           "scriptSha256": "d475c77a96203de541bef629e9a667fbcc10ab80439f8b0d8cd686ddb205c809"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-01-audio-kokoro-v1-d59d220f0133e031",
+        "format": "lines",
+        "verified": true,
+        "review": "R113 独立二者の全行実聴原票を照合し、監督も全行再聴。第13話。冒頭の picture は語尾が弱いが判別可。川の対岸を尋ねるレンと係員の応答、新聞の試合結果をめぐる score の落ち、ラットの皿への思い、再録した末尾の want to を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-01-l01",
+            "sceneId": "th-01-s01",
+            "speaker": "レン",
+            "en": "Is this the pier in the picture?",
+            "ja": "写真の船着き場って、ここ？",
+            "seconds": 1.962667,
+            "sha256": "634ee691839f852f1cb193f6b2e7f199a86962ec57768b8350eddc4c4f11ba8e",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l01.wav"
+          },
+          {
+            "lineId": "th-01-l02",
+            "sceneId": "th-01-s01",
+            "speaker": "ノック",
+            "en": "Yes. But wait until the sun's a little lower.",
+            "ja": "そう。だけど、もう少し日が傾くまで待ってみて。",
+            "seconds": 2.308667,
+            "sha256": "08ae5145db086fa5988ec83e2b7045bf3d1a3959fd3fe10f129b4c6cf09b7729",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l02.wav"
+          },
+          {
+            "lineId": "th-01-l03",
+            "sceneId": "th-01-s02",
+            "speaker": "レン",
+            "en": "Sorry, does this boat cross the river?",
+            "ja": "すみません。この船は対岸へ渡りますか？",
+            "seconds": 2.453333,
+            "sha256": "2d8bfafb6de8c7809d3f534ccd5a73cb86839b46ba44c94c084e7eb17bbcdea5",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l03.wav"
+          },
+          {
+            "lineId": "th-01-l04",
+            "sceneId": "th-01-s02",
+            "speaker": "係員",
+            "en": "Yes. Please wait until it's ready to board.",
+            "ja": "渡りますよ。乗船の案内まで待ってくださいね。",
+            "seconds": 3.374,
+            "sha256": "f8075c362c1db05328bb8fe4587453ed3ead574cf05432edf215e1d742abad92",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l04.wav"
+          },
+          {
+            "lineId": "th-01-l05",
+            "sceneId": "th-01-s03",
+            "speaker": "レン",
+            "en": "Thanks! I thought we'd lost it.",
+            "ja": "ありがとう！　もう駄目かと思った。",
+            "seconds": 1.92,
+            "sha256": "9a933f7dc2f6e263372cbf568cf4024d37be3a696094fa2d3869482e913333fa",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l05.wav"
+          },
+          {
+            "lineId": "th-01-l06",
+            "sceneId": "th-01-s03",
+            "speaker": "ノック",
+            "en": "So did I. That's my third one this year.",
+            "ja": "僕も。これ、今年に入って三本目なんだ。",
+            "seconds": 2.308667,
+            "sha256": "e8a338a83ec644e763f59027d736037cfe140b4e06a45f347b36c737aad17ef3",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l06.wav"
+          },
+          {
+            "lineId": "th-01-l07",
+            "sceneId": "th-01-s04",
+            "speaker": "ノック",
+            "en": "I've never been to Chiang Mai. Have you?",
+            "ja": "チェンマイに行ったことないんだ。君は？",
+            "seconds": 2.188,
+            "sha256": "b4a58c4ee1bcadbad9d084c17e3363c90e7e3e81ecd1d9e2b847e15d222e79d0",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l07.wav"
+          },
+          {
+            "lineId": "th-01-l08",
+            "sceneId": "th-01-s04",
+            "speaker": "レン",
+            "en": "Not yet. We seem to have quite a lot in common.",
+            "ja": "僕もまだ。似たところが結構あるね。",
+            "seconds": 3.093333,
+            "sha256": "15f039a43e9c8ad8f661e89615547736c9451e37b97b3f927d43f35f527d6a1f",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l08.wav"
+          },
+          {
+            "lineId": "th-01-l09",
+            "sceneId": "th-01-s04",
+            "speaker": "ノック",
+            "en": "I'd have to get someone to cover my shifts.",
+            "ja": "行くんなら、誰かに仕事を代わってもらわないと。",
+            "seconds": 2.189333,
+            "sha256": "e46983e237872fae0e766818e0d265011d0a0cae3c8581c5ff16335da333a9ee",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l09.wav"
+          },
+          {
+            "lineId": "th-01-l10",
+            "sceneId": "th-01-s04",
+            "speaker": "ノック",
+            "en": "You're the first person I've told. My friends think I never leave the river.",
+            "ja": "初めて人に話したよ。仲間は僕がこの川から離れないと思ってる。",
+            "seconds": 4.272,
+            "sha256": "409bf0360e554e03e36a878a0921600e299e5707bdc94432cccf92082cf189b8",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l10.wav"
+          },
+          {
+            "lineId": "th-01-l11",
+            "sceneId": "th-01-s04",
+            "speaker": "レン",
+            "en": "Well, I wouldn't mind staying around here myself.",
+            "ja": "そうか。僕だってここにしばらくいてもいいな。",
+            "seconds": 3.072,
+            "sha256": "f40d487fe99acb18cfb1c144ea7a5adda35eb0506cb2195c686da49d698e5d29",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l11.wav"
+          },
+          {
+            "lineId": "th-01-l12",
+            "sceneId": "th-01-s05",
+            "speaker": "レン",
+            "en": "Who won?",
+            "ja": "どっちが勝ったの？",
+            "seconds": 1.021333,
+            "sha256": "59e4f41a2ef69b998f3c4c0c26251357486bc1383260207287486b555dedaf80",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l12.wav"
+          },
+          {
+            "lineId": "th-01-l13",
+            "sceneId": "th-01-s05",
+            "speaker": "ノック",
+            "en": "No idea. She just sold the score.",
+            "ja": "さあね。今、点数のところが売れちゃった。",
+            "seconds": 2.115292,
+            "sha256": "30b79092838d712ed640f39da39f5baa5fdbcacd43b94f3f3af89034b3423425",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l13.wav"
+          },
+          {
+            "lineId": "th-01-l14",
+            "sceneId": "th-01-s06",
+            "speaker": "レン",
+            "en": "What's she looking for?",
+            "ja": "彼女、何を探してるの？",
+            "seconds": 1.472,
+            "sha256": "381dca493582eb94151472eebf3e00f6a27dad122e22365d98e50bf2881fe866",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l14.wav"
+          },
+          {
+            "lineId": "th-01-l15",
+            "sceneId": "th-01-s06",
+            "speaker": "ノック",
+            "en": "A blue wooden crate. Her new shop can't open without it.",
+            "ja": "青い木箱さ。あれがないと新しい店を開けられない。",
+            "seconds": 3.318625,
+            "sha256": "6ed02f60ce4b4121058534a329e3c5d050262c92fe43ca8cdcfc22494b548604",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l15.wav"
+          },
+          {
+            "lineId": "th-01-l16",
+            "sceneId": "th-01-s07",
+            "speaker": "ラット",
+            "en": "I keep thinking I can hear the plates rattling.",
+            "ja": "さっきから、お皿の鳴る音が聞こえる気がするの。",
+            "seconds": 3.050667,
+            "sha256": "e4e57ed38f3f5ed317a6f4e370b35315e3f19c159ea552a6d3014601eca18b8a",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l16.wav"
+          },
+          {
+            "lineId": "th-01-l17",
+            "sceneId": "th-01-s07",
+            "speaker": "レン",
+            "en": "Is that what's in the crate?",
+            "ja": "あの箱の中身、皿なんですか？",
+            "seconds": 1.792,
+            "sha256": "bf8e86b5443d7d235c96e8194b6e496c612df6fa80d7552c408c0be38b30f69b",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l17.wav"
+          },
+          {
+            "lineId": "th-01-l18",
+            "sceneId": "th-01-s07",
+            "speaker": "ラット",
+            "en": "Every plate I own.",
+            "ja": "うちの皿、全部よ。",
+            "seconds": 1.92,
+            "sha256": "5460098f050b19890c4deec6758bf960bfd294aa6e8f62b2df95eb83800cb802",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l18.wav"
+          },
+          {
+            "lineId": "th-01-l19",
+            "sceneId": "th-01-s08",
+            "speaker": "レン",
+            "en": "What time do you start tomorrow?",
+            "ja": "明日、仕事は何時から？",
+            "seconds": 2.154667,
+            "sha256": "afd9a3eb761df6207dd3ab2ea8a69df2a2be8f50397f69ad6f79755bb0cc9204",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l19.wav"
+          },
+          {
+            "lineId": "th-01-l20",
+            "sceneId": "th-01-s08",
+            "speaker": "ノック",
+            "en": "Early. You sure you want to know?",
+            "ja": "早いよ。ほんとに聞きたい？",
+            "seconds": 1.816667,
+            "sha256": "6bb22affcfb84854d3c47f89e9094a289f2487aa2103c714c8b3df2ca3a30dc2",
+            "path": "rewrite/versions/th-01-audio-kokoro-v1-d59d220f0133e031/th-01-l20.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T12:47:41+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-01-l01",
+            "th-01-l02",
+            "th-01-l03",
+            "th-01-l04",
+            "th-01-l05",
+            "th-01-l06",
+            "th-01-l07",
+            "th-01-l08",
+            "th-01-l09",
+            "th-01-l10",
+            "th-01-l11",
+            "th-01-l12",
+            "th-01-l13",
+            "th-01-l14",
+            "th-01-l15",
+            "th-01-l16",
+            "th-01-l17",
+            "th-01-l18",
+            "th-01-l19",
+            "th-01-l20"
+          ],
+          "mediaSha256": "110d5a108994c912f4c0d9dd984a7bcbba43eb5b35cc6e25fa77d542d60b0058"
+        }
+      }
     },
     "th-02": {
       "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126",

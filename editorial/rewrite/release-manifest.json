@@ -14939,7 +14939,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "kh-04-manga-v1",
@@ -15318,7 +15318,10 @@
           ],
           "mediaSha256": "80a1e5c1efdb51519a27a281725018e5a88c016cf8cb0c114df1b992119729d7"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T11:57:47+09:00",
+      "publicCommit": "19ccde944ee1845143e180fcc53b59ade52d026b",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-04"
     },
     "kh-05": {
       "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
@@ -19330,7 +19333,215 @@
           ],
           "review": "R54 GPT-6.3 Astra 原画・台本照合。荷物の置き場所を尋ねる自然な和訳に整える。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "in-13-audio-kokoro-v1-066ff0c582046b2c",
+        "format": "lines",
+        "verified": true,
+        "review": "R112 独立二者の全行実聴原票を照合し、監督も全行再聴。第49話。サンダルの冗談、写真のリナとハルの爪、ブッダガヤで探すものを訊かれたレンがためらう間、朝食前の約束まで確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "in-13-l01",
+            "sceneId": "in-13-s01",
+            "speaker": "レン",
+            "en": "Is there room for my pack under there?",
+            "ja": "その下、僕のザックも入りますか？",
+            "seconds": 2.368,
+            "sha256": "97507c4b66266ee81e7ac0ebbb1ca5aaa7a7813a86f699db580f3c5a9c789c84",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l01.wav"
+          },
+          {
+            "lineId": "in-13-l02",
+            "sceneId": "in-13-s01",
+            "speaker": "サヴィタ",
+            "en": "Only if you can get my sandals out first.",
+            "ja": "先に私のサンダルを出してくれたらね。",
+            "seconds": 2.473958,
+            "sha256": "97e372af5b67d4670eb4c83fa0614c2aabad7f50270e8ad1f98ac0190f18b4d0",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l02.wav"
+          },
+          {
+            "lineId": "in-13-l03",
+            "sceneId": "in-13-s02",
+            "speaker": "サヴィタ",
+            "en": "There goes my chance of getting off at the next stop.",
+            "ja": "これじゃ次の駅で降りられないわね。",
+            "seconds": 2.751292,
+            "sha256": "bd832902b2198cb4d7063cc97ec72302df021e896a8205292eacc5024885ce0c",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l03.wav"
+          },
+          {
+            "lineId": "in-13-l04",
+            "sceneId": "in-13-s02",
+            "speaker": "レン",
+            "en": "Are you really getting off that soon?",
+            "ja": "本当にもう降りるんですか？",
+            "seconds": 2.218667,
+            "sha256": "c6e3bcb588c11e09bfb93f988f5c6686beb9b5b3644e823ad19362ee1e444e4e",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l04.wav"
+          },
+          {
+            "lineId": "in-13-l05",
+            "sceneId": "in-13-s02",
+            "speaker": "サヴィタ",
+            "en": "No, I'm Savita. You've got me till morning.",
+            "ja": "ううん、私、サヴィタ。朝までお付き合い願いますよ。",
+            "seconds": 2.788667,
+            "sha256": "c2e046da0c0ffb61e00fb72113a03f299c5e4244a021a8110d5075152046ea7a",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l05.wav"
+          },
+          {
+            "lineId": "in-13-l06",
+            "sceneId": "in-13-s03",
+            "speaker": "レン",
+            "en": "What goes in the middle one, then?",
+            "ja": "じゃあ、真ん中には何が入るんです？",
+            "seconds": 2.154667,
+            "sha256": "ad22c8509751c33efde03b26b1d9e52cee716da48f9284edf42866b8a9d4e91d",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l06.wav"
+          },
+          {
+            "lineId": "in-13-l07",
+            "sceneId": "in-13-s03",
+            "speaker": "サヴィタ",
+            "en": "Anything I see out the window that I'd like for lunch.",
+            "ja": "窓から見て、お昼に食べたいなと思ったものよ。",
+            "seconds": 2.793958,
+            "sha256": "5254d4a1a293b505572b8bd9f3f37d07a267db9153fb2fb433ae345036d3ccd9",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l07.wav"
+          },
+          {
+            "lineId": "in-13-l08",
+            "sceneId": "in-13-s04",
+            "speaker": "サヴィタ",
+            "en": "Which of your friends lives back home?",
+            "ja": "この中で、あなたの地元にいるのは誰？",
+            "seconds": 2.047292,
+            "sha256": "967fd0aeeee14d4d19168ab9cc60eb18ed5cee2deda154030c8fc41205461d4a",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l08.wav"
+          },
+          {
+            "lineId": "in-13-l09",
+            "sceneId": "in-13-s04",
+            "speaker": "レン",
+            "en": "Neither of them. I keep hoping Lina will come to Tokyo.",
+            "ja": "どっちも違います。リナが東京に来てくれたらなって、ずっと思ってるんです。",
+            "seconds": 3.914,
+            "sha256": "01d38259b5f109a16fa8b071e3b67d10fef769cc7358d9c117b608ae5191a58e",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l09.wav"
+          },
+          {
+            "lineId": "in-13-l10",
+            "sceneId": "in-13-s05",
+            "speaker": "レン",
+            "en": "He caught his thumb in a drawer the day before I left.",
+            "ja": "僕が出発する前の日に、引き出しに親指を挟んじゃって。",
+            "seconds": 3.413333,
+            "sha256": "c3971aaaf73e6339eaeb856ea2ce942472a27e3beb409b6212234824e074dfd0",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l10.wav"
+          },
+          {
+            "lineId": "in-13-l11",
+            "sceneId": "in-13-s05",
+            "speaker": "サヴィタ",
+            "en": "Look how far you've traveled down that nail.",
+            "ja": "あの爪の上だけでも、ずいぶん遠くまで来たのね。",
+            "seconds": 2.217958,
+            "sha256": "8d7e11c60280d87ec014072f974d0468060a28a8e7702cc2802febf4507e6d61",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l11.wav"
+          },
+          {
+            "lineId": "in-13-l12",
+            "sceneId": "in-13-s06",
+            "speaker": "サヴィタ",
+            "en": "Have you set anything aside for the journey home?",
+            "ja": "帰りの旅費は別に取ってある？",
+            "seconds": 2.559292,
+            "sha256": "12403a5867a5050cdda935a1dd8fbee0b2e76e47f5c0ad876a40427da63fd71b",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l12.wav"
+          },
+          {
+            "lineId": "in-13-l13",
+            "sceneId": "in-13-s06",
+            "speaker": "レン",
+            "en": "Enough to get me home. Maybe not enough for dinner when I get there.",
+            "ja": "家までは帰れます。その晩のごはんまではどうかな。",
+            "seconds": 4.202667,
+            "sha256": "e97690a3ed931a64c3199d1bc44b1a0ab6778fb5aa932e6113b1f46a20cb3b1d",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l13.wav"
+          },
+          {
+            "lineId": "in-13-l14",
+            "sceneId": "in-13-s07",
+            "speaker": "サヴィタ",
+            "en": "What are you hoping to find in Bodh Gaya?",
+            "ja": "ブッダガヤに何を探しに行くの？",
+            "seconds": 2.229333,
+            "sha256": "618e400e0e5aae16d354a940aae6f715072507b0c7bda81e892016a065870be6",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l14.wav"
+          },
+          {
+            "lineId": "in-13-l15",
+            "sceneId": "in-13-s07",
+            "speaker": "レン",
+            "en": "I used to have a good answer to that.",
+            "ja": "前はちゃんと答えられたんですけどね。",
+            "seconds": 2.325333,
+            "sha256": "80fa2088dd8d7ea1371fc3bf0e08d1dc6469eb9f204a96814b248438f0b8e940",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l15.wav"
+          },
+          {
+            "lineId": "in-13-l16",
+            "sceneId": "in-13-s08",
+            "speaker": "サヴィタ",
+            "en": "Will you wake me if I sleep through breakfast too?",
+            "ja": "朝ごはんまで寝過ごしそうになったら、起こしてね。",
+            "seconds": 2.387333,
+            "sha256": "9c9ab27a91fb31230daae69960145f51d3cdb51f24397126b19556b55368eb3a",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l16.wav"
+          },
+          {
+            "lineId": "in-13-l17",
+            "sceneId": "in-13-s08",
+            "speaker": "レン",
+            "en": "I was just going to ask you the same favor.",
+            "ja": "僕も今、それをお願いしようと思ってました。",
+            "seconds": 2.837333,
+            "sha256": "59096cbdd4fbcf8cb0484b41e2a356ab125e84281e6e22c646f8f69756b6fec8",
+            "path": "rewrite/versions/in-13-audio-kokoro-v1-066ff0c582046b2c/in-13-l17.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T11:57:47+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "in-13-l01",
+            "in-13-l02",
+            "in-13-l03",
+            "in-13-l04",
+            "in-13-l05",
+            "in-13-l06",
+            "in-13-l07",
+            "in-13-l08",
+            "in-13-l09",
+            "in-13-l10",
+            "in-13-l11",
+            "in-13-l12",
+            "in-13-l13",
+            "in-13-l14",
+            "in-13-l15",
+            "in-13-l16",
+            "in-13-l17"
+          ],
+          "mediaSha256": "acffa1fd9bc4bf5f3eb5b7dbf85553b9514f7e21019a417f1a792aec2a743ae3"
+        }
+      }
     },
     "in-14": {
       "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592",

@@ -15876,70 +15876,6 @@
     "kh-08": {
       "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d",
       "manga": {
-        "version": "kh-08-manga-v1",
-        "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-31T07:17:51+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "KH07の雨を路面の反射に、白壁の中庭を朝の木漏れ日に移した。チェンダの生成りの房と右手、レンの肩紐、地図の向きと手帳にしまう動作を順に照合。笑いの寄りから無人の道の引きへ転じ、席を作る二人の距離で返す。 R107 再検品。第5コマで地図の表の川が見えている。チェンダの指の先に裏面の二つの丼を寄せ、三本と四本の麺が読めてから笑う構図に。第8コマで表を見せる。",
-        "assets": [
-          {
-            "panel": 1,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-01.webp",
-            "sha256": "6b41056694f8df1e2ef6ecbd5b63c081d31052237887636ca9de2677806c955d",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 2,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-02.webp",
-            "sha256": "defe8b23fa763fd084b19c8e65bd2de2cd7c38d36366651b0841360dcfb50633",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 3,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-03.webp",
-            "sha256": "cfd6f1710e5f53b3a64e4157da4344dcc86de5f9832778f902ea24c579f4aa91",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 4,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-04.webp",
-            "sha256": "8cfe6b8fed383105a029d7dc3a8b3fedac9ef0c3d984be6cf4a91450e3e8c036",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 5,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-05.webp",
-            "sha256": "41181fce0e32cf8cb99c860293f7a4601e59f861935705719bf5a47d1613413f",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 6,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-06.webp",
-            "sha256": "9244f8b1cad69655f352b23093c052403aff567433d388dc2bed04cacb9f4118",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 7,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-07.webp",
-            "sha256": "89f88d00c3301b90bb03cf78975594ecb5444519f420cfe48f507c329dcfe8a4",
-            "width": 1536,
-            "height": 1024
-          },
-          {
-            "panel": 8,
-            "path": "rewrite/versions/kh-08-manga-v1/panel-08.webp",
-            "sha256": "46a1ddd83cc43ed2c0c38c2e393658211b180759e232b08becff7d9dd19271f6",
-            "width": 1536,
-            "height": 1024
-          }
-        ],
         "scenes": [
           [
             {
@@ -15968,7 +15904,7 @@
           [
             {
               "panel": 5,
-              "alt": "開いた車窓から地図を指さし、チェンダが目をつぶって大笑いする。"
+              "alt": "車の窓からチェンダが指さした地図の裏に、麺が三本と四本の丼が並ぶ。"
             }
           ],
           [
@@ -15990,11 +15926,75 @@
             }
           ]
         ],
+        "version": "kh-08-manga-v2",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T12:04:29+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R112 独立原寸検品と監督の通読。雨あとの路面と中庭の反射を照合。地図の受け渡しと料理の絵、別れたあとの長い影から夜の手帳へ。ザックの下ポケットと金具を終幕まで維持。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-01.webp",
+            "sha256": "f22e4dbddcba4ef0894e887e9698e8ec4d521be8b383ec57178d3ccab8d609f5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-02.webp",
+            "sha256": "d51e6a3caca3f315fb15b36527e3506b1b9bc6925aa01ec9e6617dca7946f5b6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-03.webp",
+            "sha256": "117acb2284193e09a63de639fe1486c62e5d5c3a3f27a6ad19b1836973b8f516",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-04.webp",
+            "sha256": "f6caafc08c37bc9c1736d02d855dd9c0e61fea6532c51275e015ba9b605d5830",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-05.webp",
+            "sha256": "0b236407f2e89c565e11929052ccf2e7d78379c17e9fc26217a7250870a6cf4b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-06.webp",
+            "sha256": "a58cb291f802228bae82dba95120d51e9d1b460cb48c86d15df3b106917c0195",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-07.webp",
+            "sha256": "fe5cade966032c6e04c068e1e6dd5302b67c2114fcbe5bba7e60567766e2543c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/kh-08-manga-v2/panel-08.webp",
+            "sha256": "92a78ec4d1da511374ceab74eb465718f62a8d58ec6e1314c4153636c297fb3b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "kh-08-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-31T07:17:51+09:00",
+          "version": "kh-08-manga-v2",
+          "status": "pass",
+          "checkedAt": "2026-12-31T12:04:29+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -16005,11 +16005,11 @@
             7,
             8
           ],
-          "notes": "KH07の雨を路面の反射に、白壁の中庭を朝の木漏れ日に移した。チェンダの生成りの房と右手、レンの肩紐、地図の向きと手帳にしまう動作を順に照合。笑いの寄りから無人の道の引きへ転じ、席を作る二人の距離で返す。 R107 第5コマで地図の表の川が見えている。チェンダの指の先に裏面の二つの丼を寄せ、三本と四本の麺が読めてから笑う構図に。第8コマで表を見せる。",
+          "notes": "雨あとの路面と中庭の反射を照合。地図の受け渡しと料理の絵、別れたあとの長い影から夜の手帳へ。ザックの下ポケットと金具を終幕まで維持。",
           "references": [
-            "kh-07-manga-v1/panel-04",
-            "kh-06-manga-v1/panel-06",
-            "kh-07-manga-v1/panel-06"
+            "sg-06",
+            "comic-art-direction.md R112",
+            "vermeer-08-p03"
           ],
           "axes": {
             "linework": "pass",
@@ -16017,45 +16017,228 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "朝の明部を窓外に置き、袖の濃紺と割れたパンの明暗で視線を卓へ導く。ザックはまだ床。"
+              "notes": "丸卓の縁と濡れた敷石の光を分け、パンを割る両手と足元の荷を確認。"
             },
             {
               "panel": 2,
-              "notes": "肩越しに見る鞄。紙が少しのぞく。食卓の器の柄とチェンダの左肩の房を追う。"
+              "notes": "肩にかけた布の縞が残り、鞄の口から折り紙の白い角が見える。"
             },
             {
               "panel": 3,
-              "notes": "二つのカップと手の接点、肩に掛けたザックの縁を確認。湯気を戸口の影で見せた。"
+              "notes": "胸元の一杯を持ったまま、もう一杯をレンに手渡す。背には朝のザック。"
             },
             {
               "panel": 4,
-              "notes": "乗る前の受け渡し。紙を間に手が離れる直前。後ろの窓枠と灰色の車体を次につなぐ。"
+              "notes": "銀色の車の側面を背にして地図の左右を二人で持つ。"
             },
             {
               "panel": 5,
-              "notes": "窓から指を出して笑う瞬間。カメラには地図の道の側が見える。裏の丼と麺の数は本文で伝える。"
+              "notes": "車窓から伸ばす指の下に、三本と四本の麺が別々の丼に入る。"
             },
             {
               "panel": 6,
-              "notes": "人物を画面左下まで引き、道の奥行きと伸びた影で車の消えた時間を取る。手帳を膝に置く。"
+              "notes": "車の去った道の奥行きと手帳にかがむレンの影で距離を出す。"
             },
             {
               "panel": 7,
-              "notes": "二人が別々の椅子を動かす。レイの短い髪と首元の黄、椅子の列が白壁へ向かう遠近を確認。"
+              "notes": "黄色のスカーフと白壁の葉影。座面の向きを合わせて並べる二人を確認。"
             },
             {
               "panel": 8,
-              "notes": "ザックを下ろして紙を手帳へ。鎧戸の影を寝具と壁に落とし、路面の光を室内までつなぐ。"
+              "notes": "手帳に畳んだ地図を戻す。窓下のザックの下ポケットと留め金が残る。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "kh-08-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T07:17:51+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "KH07の雨を路面の反射に、白壁の中庭を朝の木漏れ日に移した。チェンダの生成りの房と右手、レンの肩紐、地図の向きと手帳にしまう動作を順に照合。笑いの寄りから無人の道の引きへ転じ、席を作る二人の距離で返す。 R107 再検品。第5コマで地図の表の川が見えている。チェンダの指の先に裏面の二つの丼を寄せ、三本と四本の麺が読めてから笑う構図に。第8コマで表を見せる。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-01.webp",
+              "sha256": "6b41056694f8df1e2ef6ecbd5b63c081d31052237887636ca9de2677806c955d",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-02.webp",
+              "sha256": "defe8b23fa763fd084b19c8e65bd2de2cd7c38d36366651b0841360dcfb50633",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-03.webp",
+              "sha256": "cfd6f1710e5f53b3a64e4157da4344dcc86de5f9832778f902ea24c579f4aa91",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-04.webp",
+              "sha256": "8cfe6b8fed383105a029d7dc3a8b3fedac9ef0c3d984be6cf4a91450e3e8c036",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-05.webp",
+              "sha256": "41181fce0e32cf8cb99c860293f7a4601e59f861935705719bf5a47d1613413f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-06.webp",
+              "sha256": "9244f8b1cad69655f352b23093c052403aff567433d388dc2bed04cacb9f4118",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-07.webp",
+              "sha256": "89f88d00c3301b90bb03cf78975594ecb5444519f420cfe48f507c329dcfe8a4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/kh-08-manga-v1/panel-08.webp",
+              "sha256": "46a1ddd83cc43ed2c0c38c2e393658211b180759e232b08becff7d9dd19271f6",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "雨上がりの朝。食堂の丸卓でチェンダがパンを割る。向かいのレンの足元には茶色のザック。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "出発の支度をしたチェンダが小さな鞄を開け直す。中に折り畳んだ紙が見える。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "宿の前でチェンダが湯気の立つカップをレンに手渡す。もう一つは自分の胸元にある。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "銀色の車の横で二人の手が一枚の地図の両端を持つ。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "開いた車窓から地図を指さし、チェンダが目をつぶって大笑いする。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "車が消えた通り。縁石に座って手帳に書き込むレンから長い影が伸びる。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "雨に濡れた中庭の白壁の前で、黄色のスカーフを巻いたレイとレンが木の椅子を並べる。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "鎧戸のすきまから光が差す宿のベッド。レンが折った地図を茶色の手帳にはさむ。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "kh-08-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-31T07:17:51+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "KH07の雨を路面の反射に、白壁の中庭を朝の木漏れ日に移した。チェンダの生成りの房と右手、レンの肩紐、地図の向きと手帳にしまう動作を順に照合。笑いの寄りから無人の道の引きへ転じ、席を作る二人の距離で返す。 R107 第5コマで地図の表の川が見えている。チェンダの指の先に裏面の二つの丼を寄せ、三本と四本の麺が読めてから笑う構図に。第8コマで表を見せる。",
+            "references": [
+              "kh-07-manga-v1/panel-04",
+              "kh-06-manga-v1/panel-06",
+              "kh-07-manga-v1/panel-06"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "朝の明部を窓外に置き、袖の濃紺と割れたパンの明暗で視線を卓へ導く。ザックはまだ床。"
+              },
+              {
+                "panel": 2,
+                "notes": "肩越しに見る鞄。紙が少しのぞく。食卓の器の柄とチェンダの左肩の房を追う。"
+              },
+              {
+                "panel": 3,
+                "notes": "二つのカップと手の接点、肩に掛けたザックの縁を確認。湯気を戸口の影で見せた。"
+              },
+              {
+                "panel": 4,
+                "notes": "乗る前の受け渡し。紙を間に手が離れる直前。後ろの窓枠と灰色の車体を次につなぐ。"
+              },
+              {
+                "panel": 5,
+                "notes": "窓から指を出して笑う瞬間。カメラには地図の道の側が見える。裏の丼と麺の数は本文で伝える。"
+              },
+              {
+                "panel": 6,
+                "notes": "人物を画面左下まで引き、道の奥行きと伸びた影で車の消えた時間を取る。手帳を膝に置く。"
+              },
+              {
+                "panel": 7,
+                "notes": "二人が別々の椅子を動かす。レイの短い髪と首元の黄、椅子の列が白壁へ向かう遠近を確認。"
+              },
+              {
+                "panel": 8,
+                "notes": "ザックを下ろして紙を手帳へ。鎧戸の影を寝具と壁に落とし、路面の光を室内までつなぐ。"
+              }
+            ]
+          },
+          "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d"
+        }
+      ]
     },
     "kh-09": {
       "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
@@ -19322,7 +19505,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "5b4541c9d0cbb764ed5fbe5ebbcc34c5e99b315252d7aebef4b84d4799666d9b",
@@ -19541,7 +19724,10 @@
           ],
           "mediaSha256": "acffa1fd9bc4bf5f3eb5b7dbf85553b9514f7e21019a417f1a792aec2a743ae3"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T12:04:28+09:00",
+      "publicCommit": "fdca6cff3df8ffa24cb3921326619ababcc72d44",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#in-13"
     },
     "in-14": {
       "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592",
@@ -32484,6 +32670,502 @@
             {
               "panel": 10,
               "notes": "折り目の上下に四項ずつ。黒い角頭の鍵は右の署名入り受取票の上。左の最終項はまだ読める。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "eg-02": {
+      "scriptSha256": "231a2d3755faf86c9acf559142c03f901a0fbd6a7295321eff561ba620c59b79",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "カイロの布店で、職人が赤い三角をつまみ、頭上の大花を見上げたレンたちに腰掛けを勧める。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "マリアムが青い幕の右裾の継ぎを携帯で職人に見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが録音画面を向けると、職人が親指を立てる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "巻布を立てる人の前で戸が動き、マリアムがレンの手首を引く。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "職人は針を脇に置き、紺の台布の上で赤い花弁の縁を指先で折り込む。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "職人は端切れを手で押さえ、もう片方の手で花を一輪縫った小品を示す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "窓の光を通した六弁の赤い花。黄色い芯の右下に、細い三日月の影が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "白布を両腕で測るマリアムの向こうで、レンが窓に小品をかざしている。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "店を出た二人が片耳ずつイヤホンをつける。レンの手には紙包みと携帯がある。"
+            }
+          ]
+        ],
+        "version": "eg-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T12:04:29+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R112 独立原寸検品と監督の通読。カイロの幕の柄と職人の手を追い、紺地の作業布と持ち帰る小品を区別。店で録音に同意する仕草が路上の二人の片耳へつながる。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-01.webp",
+            "sha256": "f2e7152f712f9cfd380e40f2074c48a0ce0ec85cc925218fe964be1ee75b9c13",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-02.webp",
+            "sha256": "5d3a262c392c1d588927894453da2126190169895fd0087b5457eaf0885608a6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-03.webp",
+            "sha256": "b75222ee4ab0b87b6b11f32d4e4c9ea3978e85428322bd3413f634595600379a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-04.webp",
+            "sha256": "5fe2497b4e99d3219342efd4329fea779a7b87b529dae24a8676c18579bfda01",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-05.webp",
+            "sha256": "65a243b4aaecf641ddf9b7c3417f948e9aada0fce3a2e4e820055ef044fdc6ed",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-06.webp",
+            "sha256": "8f443982aa7e3dc92c2b7bfa4498492a4d55151048810e73eea37d31f9a7c229",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-07.webp",
+            "sha256": "ffdb08febbe91eda8c6cab2867d4d44795c4396df93eb3efcfc8477fdb48d429",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-08.webp",
+            "sha256": "ef471fbb5ad5c822877377f252e7825196a1813adb430eb4206a381cecc03ccb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-02-manga-v1/panel-09.webp",
+            "sha256": "8d7b484d72cc13ada82a2b21eef800b52b928a53ed2110f9910335833406011e",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T12:04:29+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "カイロの幕の柄と職人の手を追い、紺地の作業布と持ち帰る小品を区別。店で録音に同意する仕草が路上の二人の片耳へつながる。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R112",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "大柄な天幕から小さな赤い三角へ視線が下り、職人の掌が腰掛けを示す。"
+            },
+            {
+              "panel": 2,
+              "notes": "マリアムが縦に持った携帯を職人の側に寄せる。紺の作業布は手前。"
+            },
+            {
+              "panel": 3,
+              "notes": "レンが向ける携帯に職人が親指で応える。針山と赤い布の位置が続く。"
+            },
+            {
+              "panel": 4,
+              "notes": "巻いた布を運ぶ人と戸の回転する範囲を分け、マリアムが手首を引く。"
+            },
+            {
+              "panel": 5,
+              "notes": "針を布の脇へ置いた状態で指が花弁の縁だけを内側に折る。"
+            },
+            {
+              "panel": 6,
+              "notes": "台上の赤い三片と、職人が立てて見せる白地の一輪を区別。"
+            },
+            {
+              "panel": 7,
+              "notes": "窓の光で赤い六弁の縫い目と黄色の芯の右下の影が浮く。"
+            },
+            {
+              "panel": 8,
+              "notes": "白布を測る両腕を手前に置き、奥では窓に小品を透かした姿勢を保つ。"
+            },
+            {
+              "panel": 9,
+              "notes": "街路に戻り、片耳ずつのイヤホン、包んだ小品と電話が両手に収まる。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-11": {
+      "scriptSha256": "1335a16ff7783cab19919abe29796df223f92093d1c3eccc95c50da9a270ad29",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "配達員の耳元でドリフトがささやく。卓上には車の鍵が二本、左腰には空の輪が残る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "鍵を掌に載せたドリフトを見上げ、イネスが片手を上げて口を開く。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "配達員が強く押しつけた鉛筆の先で紙が破れる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "イネスがドリフトの前で紙の余白に二本の線を引く。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ドリフトの左腰で鍵が揺れ、夜渡りが車へ向かう背中を追いかける。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "車のライトが迫り、イネスが両手を上げ、夜渡りが箱に手を伸ばした作業員を支える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "椅子の作業員が夜渡りの腕をつかむ。夜渡りは靴の紐に目を落とす。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "作業員の足元に座り込んだ夜渡り。荷札付きの袋のそばで律が電話をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "イネスが見守る中、電話を耳に当てたドリフトが赤鉛筆で帳面に線を引く。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "イネスが荷の載った台車の車輪を調べ、夜渡りが格子溝の先の封鎖を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "手の甲に絆創膏を貼ったレンが、ほつれた手袋を前にリナに話す。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "ルペが豆を量り、配達員が記録に書き足す。後ろでは律とレンが椅子を探している。"
+            }
+          ],
+          [
+            {
+              "panel": 13,
+              "alt": "湯気の立つ茶碗を手にしたイネスが、長椅子の端を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 14,
+              "alt": "眠った配達員の左の手袋を、イネスがそっと押し戻す。"
+            }
+          ]
+        ],
+        "version": "mx-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T12:04:29+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R112 独立原寸検品と監督の通読。第120話の受取票の一本目から二本目へ。ドリフトの張った肩、段のある裾、左腰の輪を正面と背面で追う。夜渡りの荷と手袋、最後の卓での左手を確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-01.webp",
+            "sha256": "5e2246ba9345d25121ab69e2546938ef9443283b3de67894aaeebd857889e091",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-02.webp",
+            "sha256": "cd4b25387ed2bf454621db2cc8efd68a31ae0a7948fc3dc6ea3e2cadc88f7df8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-03.webp",
+            "sha256": "7ab8da47af9524f3559e364e082aeac88d68a9487fee47f5e05ad9facecf5e07",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-04.webp",
+            "sha256": "f4e25e8762758676e76b4f4d6e1d969bf586576c4a3407d8d6a6edd6e893bc99",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-05.webp",
+            "sha256": "ae9c8cc9009e28ce58f96c88c0b4af3306149c22fd261132a4b2acfd8254a2ab",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-06.webp",
+            "sha256": "d9f05e9f54dfb22dcccdd346852768b9288dbb4ccf50747d95858f09148fb092",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-07.webp",
+            "sha256": "5cdb93e570e0effb54a5768047df911770dbae67db62868e422de30df0ac9764",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-08.webp",
+            "sha256": "013952cf014a5522f08cd48ae189696aba31850a7eb81cdc201d7b75d09b27ef",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-09.webp",
+            "sha256": "1d36bed6a2c10c4ec48a2327a5f164a396000b5ae2688086176c291ca189f854",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-10.webp",
+            "sha256": "6b917f999cf3cc5923e596b66fa5b429feb5fcce674a3be1b51d1b863ff2995e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-11.webp",
+            "sha256": "04a5639be6a91e6a78a93df8c471ad340a064146caeece9b1fd2b6d22129a745",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-12.webp",
+            "sha256": "b6a8fa79020cdee83eb40b7a06ad27db9578178bfb9cf0341dacaed3250f3bb3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 13,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-13.webp",
+            "sha256": "30224a9dc7cc53200671899b5685abdcfb6d270554bd3fd14feae6ed8efe9ada",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 14,
+            "path": "rewrite/versions/mx-11-manga-v1/panel-14.webp",
+            "sha256": "f800ed13ff0c5b33e6cf8225d45187420129a24b20c414b9e636f733d9e49d4a",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T12:04:29+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "notes": "第120話の受取票の一本目から二本目へ。ドリフトの張った肩、段のある裾、左腰の輪を正面と背面で追う。夜渡りの荷と手袋、最後の卓での左手を確認。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R112",
+            "vermeer-08-p03",
+            "mx-10",
+            "mx-05"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "折った質問紙と署名のある控えに鍵が一本ずつ。黄褐色の腰帯には空の輪。"
+            },
+            {
+              "panel": 2,
+              "notes": "ドリフトの掌に移った鍵を見上げるイネスの開いた手が割って入る。"
+            },
+            {
+              "panel": 3,
+              "notes": "指の節から鉛筆の先へ重みがかかり、破れた紙が持ち上がる。"
+            },
+            {
+              "panel": 4,
+              "notes": "余白に引いた二本線と、手前から見るドリフトの襟と肩の段差を確認。"
+            },
+            {
+              "panel": 5,
+              "notes": "左腰に戻った鍵と背面の斜めの裾、追う夜渡りのザック側面を照合。"
+            },
+            {
+              "panel": 6,
+              "notes": "前照灯を背にしたイネスの両手と、箱へ伸びた作業員の腕を分離。"
+            },
+            {
+              "panel": 7,
+              "notes": "作業員が腕をつかみ、夜渡りが目を落とす先に椅子と靴紐を置く。"
+            },
+            {
+              "panel": 8,
+              "notes": "床に座った夜渡りと椅子の作業員の目線の段差。後方に通話する律。"
+            },
+            {
+              "panel": 9,
+              "notes": "耳に当てた電話と赤鉛筆が別の手にあり、腰には鍵が残る。"
+            },
+            {
+              "panel": 10,
+              "notes": "格子溝の手前で台車の輪を止め、封鎖を指す腕の先に横木がある。"
+            },
+            {
+              "panel": 11,
+              "notes": "素顔のレンの手の甲に絆創膏。脱いだ手袋とリナの視線が重なる。"
+            },
+            {
+              "panel": 12,
+              "notes": "配達員が書き込む熱心な横顔の後ろで、律とレンが椅子を探す。"
+            },
+            {
+              "panel": 13,
+              "notes": "茶碗を片手にしたイネスの指が、まだ画面外の長椅子の端へ向かう。"
+            },
+            {
+              "panel": 14,
+              "notes": "眠った配達員の左手に手袋を戻す。卓上の茶碗と花が前の場面をつなぐ。"
             }
           ]
         }

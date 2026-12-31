@@ -269,6 +269,61 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     assert.match(ep.art.scenes[8][0].alt,/緑.*炭酸水.*青/);
    }else assert.equal(ep.scenes[0].lines.length,0);
   }
+  const r112 = {
+  "kh-08-manga-v2": [
+    [
+      2,
+      4,
+      3,
+      2,
+      2,
+      1,
+      2,
+      0
+    ],
+    "2cd13c96493c52d80eb60217d22caebc892bb9657d6c3d6a71654d7cd7cfdacc"
+  ],
+  "eg-02-manga-v1": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "a3eb2e9f2369a1077663f98097fa7d0084bae7f09abe267c77d713fd1049fb84"
+  ],
+  "mx-11-manga-v1": [
+    [
+      2,
+      2,
+      3,
+      3,
+      0,
+      2,
+      2,
+      2,
+      0,
+      4,
+      3,
+      2,
+      3,
+      0
+    ],
+    "4880c84cdfddccc8d7091784e6f605f7d2c0f144f6ee8de49503432b8b306565"
+  ]
+};
+  if(Object.hasOwn(r112,qa.version)){
+   const [lines,panels] = r112[qa.version];
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),lines,id+' dialogue timing');
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),lines.map((_,k)=>[k+1]));
+   assert.equal(createHash('sha256').update(release.manga.assets.map(a=>a.sha256).join('')).digest('hex'),panels,id+' reviewed panel order');
+   if(id==='kh-08')assert.ok(release.previousManga.some(p=>p.version==='kh-08-manga-v1'&&p.scriptSha256===release.scriptSha256));
+  }
   if(id==='mx-10'&&qa.version==='mx-10-manga-v1'){
    assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:10},(_,k)=>[k+1]));
    assert.deepEqual(ep.scenes.flatMap((s,k)=>s.lines.length?[]:[k+1]),[6,10]);

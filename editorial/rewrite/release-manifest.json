@@ -29771,7 +29771,248 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "mx-03-audio-kokoro-v1-852b6a2b20fc1599",
+        "format": "lines",
+        "verified": true,
+        "review": "R111 独立二者の全行実聴原票を照合し、監督も全行再聴。第113話。リナの笑い声をめぐるやりとりと三本目の手、隣の店への配達、翌朝のイネスの呼びかけへの応答を確認。17の引用は控えめだが朝食の提案まで明瞭。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-03-l01",
+            "sceneId": "mx-03-s02",
+            "speaker": "レン",
+            "en": "Is one of those enough for two?",
+            "ja": "それ一枚で二人分ありますか？",
+            "seconds": 2.069333,
+            "sha256": "5005a16f95168d68fd3b112d795ef8f2a60951d126f6174ced00b6de8e15dfd9",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l01.wav"
+          },
+          {
+            "lineId": "mx-03-l02",
+            "sceneId": "mx-03-s02",
+            "speaker": "ルペ",
+            "en": "Depends. Did she tell you about the one she ate yesterday?",
+            "ja": "どうかね。昨日この子が一枚食べた話、聞いた？",
+            "seconds": 3.529333,
+            "sha256": "9e657d0b96852cf3451df6c75461ff36f81ff52d4af50d761db8d7e5c5d3077a",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l02.wav"
+          },
+          {
+            "lineId": "mx-03-l03",
+            "sceneId": "mx-03-s03",
+            "speaker": "リナ",
+            "en": "So how did Sam fix your bag in the end?",
+            "ja": "それで、サムはどうやってザックを直してくれたの？",
+            "seconds": 2.221958,
+            "sha256": "f485d9c57a4d6894f58172bf4acebb0e05c8dbf05a1831ef38448772d23692fa",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l03.wav"
+          },
+          {
+            "lineId": "mx-03-l04",
+            "sceneId": "mx-03-s03",
+            "speaker": "レン",
+            "en": "He spotted the marks from my pliers. Then he showed me his.",
+            "ja": "まず僕がつけたペンチの跡を見破った。それから、自分のペンチを見せてくれたんだ。",
+            "seconds": 4.053333,
+            "sha256": "7a7c76f21eca9a2fbe196f8e1a3c560dc11e0451909ac03a3b4841eb4ceca896",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l04.wav"
+          },
+          {
+            "lineId": "mx-03-l05",
+            "sceneId": "mx-03-s04",
+            "speaker": "リナ",
+            "en": "Of all those places, which one did you miss most?",
+            "ja": "その中で、どの場所が一番恋しかった？",
+            "seconds": 2.902,
+            "sha256": "579cd9b4745756b18ba02a2d59490e837889acc5ed360f617ff64a453ea7d847",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l05.wav"
+          },
+          {
+            "lineId": "mx-03-l06",
+            "sceneId": "mx-03-s04",
+            "speaker": "レン",
+            "en": "I missed you more than I missed any of them.",
+            "ja": "どの町よりも、君に会いたかったよ。",
+            "seconds": 2.922667,
+            "sha256": "e77ea9a92e8421c20b73c6245da7aa1fdddec43cc73f4b397f3af083f92cc865",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l06.wav"
+          },
+          {
+            "lineId": "mx-03-l07",
+            "sceneId": "mx-03-s05",
+            "speaker": "リナ",
+            "en": "I missed you too. Here, I saved you a scene. It took me a whole week to get it right.",
+            "ja": "私も。ねえ、見せたくて取っておいた場面があるの。これだけで一週間かかったんだよ。",
+            "seconds": 4.894667,
+            "sha256": "433af0f5f6df81e68069e277c523e1853117b7d304b15a84d9a45ed752ccdad7",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l07.wav"
+          },
+          {
+            "lineId": "mx-03-l08",
+            "sceneId": "mx-03-s05",
+            "speaker": "レン",
+            "en": "A week? What were you filming?",
+            "ja": "一週間も？ 何を撮ってたの？",
+            "seconds": 2.162667,
+            "sha256": "116b2197e8159f0346fbe0ba4a8714301d49b88cbbcbe5e1e9bd6a18c55e9ad6",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l08.wav"
+          },
+          {
+            "lineId": "mx-03-l09",
+            "sceneId": "mx-03-s06",
+            "speaker": "レン",
+            "en": "Was that the laugh you sent me?",
+            "ja": "送ってくれた笑い声、今の？",
+            "seconds": 1.984,
+            "sha256": "ccb92bb62fa0de19c3df143a9b0d75f334dfaa4e79429475dd95f510e8259328",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l09.wav"
+          },
+          {
+            "lineId": "mx-03-l10",
+            "sceneId": "mx-03-s06",
+            "speaker": "リナ",
+            "en": "No, I'm the one laughing in the clip I sent you. I got my bag caught on a chair.",
+            "ja": "ううん、送ったのは私の笑い声。鞄を椅子に引っかけちゃって。",
+            "seconds": 4.681333,
+            "sha256": "e9fb2b05a7f226a8e370b7b145860791e04919de9ca8cdeb06ae1194e6c8abd2",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l10.wav"
+          },
+          {
+            "lineId": "mx-03-l11",
+            "sceneId": "mx-03-s07",
+            "speaker": "リナ",
+            "en": "Watch the hands. Who's pulling the string?",
+            "ja": "手を見て。紐を引っ張ってるのは誰でしょう？",
+            "seconds": 2.441333,
+            "sha256": "d01d2cbe6f49f3a8f818284609210d8d975c8c9fa552c81534c896ad0133c6bd",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l11.wav"
+          },
+          {
+            "lineId": "mx-03-l12",
+            "sceneId": "mx-03-s07",
+            "speaker": "レン",
+            "en": "I thought they were both hers until the third one showed up.",
+            "ja": "三本目が出てくるまで、両方とも本人の手だと思ってた。",
+            "seconds": 3.59,
+            "sha256": "e4bf0eef05bd7d3d1d34536af376e70f22ab4df4c4bee2930c78a0068f0f4f9f",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l12.wav"
+          },
+          {
+            "lineId": "mx-03-l13",
+            "sceneId": "mx-03-s08",
+            "speaker": "ルペ",
+            "en": "Did you bring my order round the back?",
+            "ja": "うちの荷物、裏に回してくれたの？",
+            "seconds": 1.9,
+            "sha256": "66706f6fb0b6d4b764fd3de8ad78b9e48f1a2843eb423e96b09e1b7c1e7ff006",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l13.wav"
+          },
+          {
+            "lineId": "mx-03-l14",
+            "sceneId": "mx-03-s08",
+            "speaker": "配達員",
+            "en": "No. I only had an order for the next stall.",
+            "ja": "いえ。僕が預かったのは隣の分だけです。",
+            "seconds": 2.453333,
+            "sha256": "8b0be2a3ae595f3cdb4b507a555ef36179f5d339ca32979cc9d728ba4560c913",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l14.wav"
+          },
+          {
+            "lineId": "mx-03-l15",
+            "sceneId": "mx-03-s09",
+            "speaker": "レン",
+            "en": "Will you have enough for tomorrow?",
+            "ja": "明日の分は足りますか？",
+            "seconds": 2.005333,
+            "sha256": "c5bb66f8622444a419ea3f257221f35ace754058d0e45f2f58e23c778c246c1d",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l15.wav"
+          },
+          {
+            "lineId": "mx-03-l16",
+            "sceneId": "mx-03-s09",
+            "speaker": "ルペ",
+            "en": "I've got enough for tomorrow. After that I'll have to ask the stall next door for a loan.",
+            "ja": "明日の分はあるよ。それが終わったら隣の店に豆を借りないとね。",
+            "seconds": 5.244,
+            "sha256": "4ff1c505eb4c75c20a27d5412f9439e33b1ddfab556ad9cc8d422f29805e4757",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l16.wav"
+          },
+          {
+            "lineId": "mx-03-l17",
+            "sceneId": "mx-03-s10",
+            "speaker": "レン",
+            "en": "I'd like to say 'Same time tomorrow' too. Could we come for breakfast instead?",
+            "ja": "僕も「明日も同じ時間に」って言いたいんですけど、朝でもいいですか？",
+            "seconds": 5.034667,
+            "sha256": "430b2b1b5a2885c2cecd79ec47abec6fbf7e23e405c88778e0a8a773da2ecf82",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l17.wav"
+          },
+          {
+            "lineId": "mx-03-l18",
+            "sceneId": "mx-03-s10",
+            "speaker": "ルペ",
+            "en": "Before the lunch rush. And come hungry this time.",
+            "ja": "お昼の混む前ね。今度はお腹を空かせておいで。",
+            "seconds": 2.942,
+            "sha256": "81fdf8e6324f4e1900664a61b854b78f5192cfb7e8c596fe2a804f3ff3a69956",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l18.wav"
+          },
+          {
+            "lineId": "mx-03-l19",
+            "sceneId": "mx-03-s11",
+            "speaker": "イネス",
+            "en": "I hope you're a bit quicker when we make lunch.",
+            "ja": "お昼の支度はもう少し手早く頼むよ。",
+            "seconds": 2.453333,
+            "sha256": "c689b370402fe42f554669a3f1c54b0a1055e3df51de4f85537042c7d575e869",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l19.wav"
+          },
+          {
+            "lineId": "mx-03-l20",
+            "sceneId": "mx-03-s11",
+            "speaker": "レン",
+            "en": "Ines! Did you two plan this behind my back?",
+            "ja": "イネス！ 二人でこっそり仕組んだの？",
+            "seconds": 3.181958,
+            "sha256": "a203a2efd0e1fbab39c67ec727ce894cd13ac62a25f3a84361de1539353f49b4",
+            "path": "rewrite/versions/mx-03-audio-kokoro-v1-852b6a2b20fc1599/mx-03-l20.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T10:48:08+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-03-l01",
+            "mx-03-l02",
+            "mx-03-l03",
+            "mx-03-l04",
+            "mx-03-l05",
+            "mx-03-l06",
+            "mx-03-l07",
+            "mx-03-l08",
+            "mx-03-l09",
+            "mx-03-l10",
+            "mx-03-l11",
+            "mx-03-l12",
+            "mx-03-l13",
+            "mx-03-l14",
+            "mx-03-l15",
+            "mx-03-l16",
+            "mx-03-l17",
+            "mx-03-l18",
+            "mx-03-l19",
+            "mx-03-l20"
+          ],
+          "mediaSha256": "54d9d18a08af157020b6e84e8da71baac0df999d452217970a3ef85f2f2a82ec"
+        }
+      }
     },
     "mx-02": {
       "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",

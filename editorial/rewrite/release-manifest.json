@@ -31340,7 +31340,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-05-audio-kokoro-v1-773883def8ea5786",
         "format": "lines",
@@ -31617,7 +31617,10 @@
         "offscreenLines": [
           "mx-05-l23"
         ]
-      }
+      },
+      "publicCheckedAt": "2026-12-31T11:07:49+09:00",
+      "publicCommit": "182b6ee0de217c6ca1da0941ceadbbf577afa064",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-05"
     },
     "mx-07": {
       "scriptSha256": "d0a616864964870d6e11da6b49ec39e41a4a5c83b5432ea733c6f8934eddeb5b",

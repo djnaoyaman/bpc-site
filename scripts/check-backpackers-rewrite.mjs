@@ -378,6 +378,10 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["リナ", "配達員", "配達員", "レン", "配達員", "運転手", "レン", "運転手", "イネス", "ルペ", "レン", "ルペ", "ドリフト", "配達員", "配達員", "ドリフト", "イネス", "ドリフト", "配達員", "ドリフト", "配達員", "配達員", "イネス"]);
    assert.equal(mediaDigest(release),'51120a30800dac3ab2cb7c45d82a1fb93d1a69bf258b5c6d4448386f9b33ee4e','mx-05 reviewed text, panels and 23 recordings');
   }
+  if(id==='kh-04'&&release.audio.version==='kh-04-audio-kokoro-v1-04fc5f510afe3f58'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["ヴァンナック", "レン", "スレイ・レイ", "レン", "ヴァンナック", "スレイ・レイ", "ヴァンナック", "レン", "スレイ・レイ", "リライト", "ヴァンナック", "リライト", "ヴァンナック", "リライト", "チェンダ", "レン"]);
+   assert.equal(mediaDigest(release),'80a1e5c1efdb51519a27a281725018e5a88c016cf8cb0c114df1b992119729d7','kh-04 reviewed text, panels and 16 recordings');
+  }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);
   const dialogueRows=ep.scenes.flatMap((s,i)=>s.lines.map(l=>({...l,sceneId:id+'-s'+String(i+1).padStart(2,'0')})));

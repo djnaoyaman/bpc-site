@@ -15121,7 +15121,204 @@
           },
           "scriptSha256": "9fa303b94e17c48692359378a73f12a9e0f5bb6d75cbf50a5e2c25e4872fbc70"
         }
-      ]
+      ],
+      "audio": {
+        "version": "kh-04-audio-kokoro-v1-04fc5f510afe3f58",
+        "format": "lines",
+        "verified": true,
+        "review": "R112 独立二者の全行実聴原票を照合し、監督も全行再聴。第28話。修正した13行目の問いと契約を突きつける返事の間、作業記録を示す場面から帰路に移る声を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "kh-04-l01",
+            "sceneId": "kh-04-s01",
+            "speaker": "ヴァンナック",
+            "en": "We made this together. Now only the company's name is on it.",
+            "ja": "みんなで作った作品なのに、今は会社の名前しか載ってない。",
+            "seconds": 4.308,
+            "sha256": "e38edad9ae1b05e02c40a904d6613d6a468a5e63b691b0d6baf87b2bffff2fd2",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l01.wav"
+          },
+          {
+            "lineId": "kh-04-l02",
+            "sceneId": "kh-04-s01",
+            "speaker": "レン",
+            "en": "Do you want your name back on the film?",
+            "ja": "自分の名前も映画に戻したい？",
+            "seconds": 2.261333,
+            "sha256": "305576acf70bda92c1c0a7b2c7dea01e2763ea81e3b16fd220379ca7d450616d",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l02.wav"
+          },
+          {
+            "lineId": "kh-04-l03",
+            "sceneId": "kh-04-s02",
+            "speaker": "スレイ・レイ",
+            "en": "The credits should tell people who actually did the work.",
+            "ja": "名義は、実際に仕事をした人が誰か伝えるものだと思う。",
+            "seconds": 2.665,
+            "sha256": "d50bcc63a0ec72c6c2b59c1aa49886dd351d9375a0259ba411ccab1258300910",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l03.wav"
+          },
+          {
+            "lineId": "kh-04-l04",
+            "sceneId": "kh-04-s02",
+            "speaker": "レン",
+            "en": "Let's ask each person how they'd like to be credited.",
+            "ja": "みんなにどんな名前で載りたいか聞こう。",
+            "seconds": 3.562667,
+            "sha256": "ffbea8ffa5f2cfaf52ad72fb9cff66594d271a91fddf1724ad0134d99a235ff9",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l04.wav"
+          },
+          {
+            "lineId": "kh-04-l05",
+            "sceneId": "kh-04-s02",
+            "speaker": "ヴァンナック",
+            "en": "And if they don't want a name on screen, that's their choice too.",
+            "ja": "画面に名前を出したくない人がいたら、それも本人の選択だね。",
+            "seconds": 4.33,
+            "sha256": "c69416e7c687aa57a27812786390cda207658177d85bcf2cf4238fe4c35d0507",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l05.wav"
+          },
+          {
+            "lineId": "kh-04-l06",
+            "sceneId": "kh-04-s02",
+            "speaker": "スレイ・レイ",
+            "en": "Exactly. Let's make a version we can all stand behind.",
+            "ja": "そう。みんなが納得できる版にしよう。",
+            "seconds": 3.43,
+            "sha256": "00e60d744e87e1b9dbc35190f56614c6f437704835dd108a2a8e8e5e51c2877d",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l06.wav"
+          },
+          {
+            "lineId": "kh-04-l07",
+            "sceneId": "kh-04-s03",
+            "speaker": "ヴァンナック",
+            "en": "If people think the company made it, how will they ever find the people who did?",
+            "ja": "会社が作ったと思われたら、実際に作った人たちをどうやって見つけるんだろう？",
+            "seconds": 4.908,
+            "sha256": "92dfb8226177da09758de0f1d6247ae50569703f7603965de51174857b7d296d",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l07.wav"
+          },
+          {
+            "lineId": "kh-04-l08",
+            "sceneId": "kh-04-s03",
+            "speaker": "レン",
+            "en": "You've got a record of the work. Don't let anyone take that away from you.",
+            "ja": "仕事の記録が手元にある。誰にもそれを奪わせないで。",
+            "seconds": 4.430667,
+            "sha256": "9e17c6f11da3d63edec21fa97fab348b80aa3a476c979d9d2d44ab0038793bd3",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l08.wav"
+          },
+          {
+            "lineId": "kh-04-l09",
+            "sceneId": "kh-04-s03",
+            "speaker": "スレイ・レイ",
+            "en": "We'll keep the originals here and make our case together.",
+            "ja": "原本はここに置いて、私たちで一緒に説明しよう。",
+            "seconds": 2.91,
+            "sha256": "8e64cc62e6b9cc775bb72bbb7fc2a3a70552eb209c4b2a7d404976b3414dd60c",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l09.wav"
+          },
+          {
+            "lineId": "kh-04-l10",
+            "sceneId": "kh-04-s04",
+            "speaker": "リライト",
+            "en": "One name is easier to promote. People remember it.",
+            "ja": "名前が一つなら宣伝しやすい。覚えてもらえる。",
+            "seconds": 3.384,
+            "sha256": "aa3457935c76bcb1310a98677fd496c3019971283905c689c0366d05b481d442",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l10.wav"
+          },
+          {
+            "lineId": "kh-04-l11",
+            "sceneId": "kh-04-s04",
+            "speaker": "ヴァンナック",
+            "en": "But we don't all work for your company.",
+            "ja": "でも僕らは全員、あなたの会社で働いてるわけじゃない。",
+            "seconds": 2.569333,
+            "sha256": "dce092fa112af7435790b8be171ecdf764848a4e219b02b166a01368e83f4953",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l11.wav"
+          },
+          {
+            "lineId": "kh-04-l12",
+            "sceneId": "kh-04-s05",
+            "speaker": "リライト",
+            "en": "You could be working somewhere twice this size by next month.",
+            "ja": "来月にはこの倍の広さの場所で仕事ができるかもしれないわよ。",
+            "seconds": 3.144667,
+            "sha256": "a271dfb0ac46de9b4961500929065d635bc15331a96936a78c9f65b0006b215a",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l12.wav"
+          },
+          {
+            "lineId": "kh-04-l13",
+            "sceneId": "kh-04-s05",
+            "speaker": "ヴァンナック",
+            "en": "With my own name on the door?",
+            "ja": "入口に僕自身の名前を出せるなら？",
+            "seconds": 2.563333,
+            "sha256": "38392f2495654212c9b8a3041b48a8d5ee6040bc187ada5a5f654a9722b8fd8f",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l13.wav"
+          },
+          {
+            "lineId": "kh-04-l14",
+            "sceneId": "kh-04-s05",
+            "speaker": "リライト",
+            "en": "Names don't pay the rent. Contracts do.",
+            "ja": "名前じゃ家賃は払えない。契約で払うのよ。",
+            "seconds": 2.919292,
+            "sha256": "05c551ca55a16269a3c6f311eb1702cfea0839f9594c2a8c63d69b8211c02bb5",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l14.wav"
+          },
+          {
+            "lineId": "kh-04-l15",
+            "sceneId": "kh-04-s06",
+            "speaker": "チェンダ",
+            "en": "Can you manage the walk back?",
+            "ja": "帰り道、歩いて大丈夫？",
+            "seconds": 1.887333,
+            "sha256": "3ac16346136d2dfb13b74e1b9b6e36c4753abc7ef74f1a07caed820b6d378ed7",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l15.wav"
+          },
+          {
+            "lineId": "kh-04-l16",
+            "sceneId": "kh-04-s06",
+            "speaker": "レン",
+            "en": "If we go slowly. Thanks for waiting.",
+            "ja": "ゆっくりなら。待っててくれてありがとう。",
+            "seconds": 2.740667,
+            "sha256": "2db242b91d45a6649cf961e55d12b3d0b426346622795a5201a994ae916d57d3",
+            "path": "rewrite/versions/kh-04-audio-kokoro-v1-04fc5f510afe3f58/kh-04-l16.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T11:50:17+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "kh-04-l01",
+            "kh-04-l02",
+            "kh-04-l03",
+            "kh-04-l04",
+            "kh-04-l05",
+            "kh-04-l06",
+            "kh-04-l07",
+            "kh-04-l08",
+            "kh-04-l09",
+            "kh-04-l10",
+            "kh-04-l11",
+            "kh-04-l12",
+            "kh-04-l13",
+            "kh-04-l14",
+            "kh-04-l15",
+            "kh-04-l16"
+          ],
+          "mediaSha256": "80a1e5c1efdb51519a27a281725018e5a88c016cf8cb0c114df1b992119729d7"
+        }
+      }
     },
     "kh-05": {
       "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",

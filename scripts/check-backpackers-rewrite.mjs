@@ -503,6 +503,22 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["ラット", "レン", "ラット", "ノック", "ウェイク", "ノック", "ラット", "レン", "ノック", "レン"]);
    assert.equal(mediaDigest(release),'0c303126d7324e443c3789c1e961fcef9067bfa3044967538647b6535a8878ac','th-02 reviewed text, panels and 10 recordings');
   }
+  if(id==='th-06'&&release.audio.version==='th-06-audio-kokoro-v1-33902399798479f1'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "船員", "船員", "レン", "レン", "ノック", "船員", "レン", "ノック", "レン"]);
+   assert.equal(mediaDigest(release),'829112e6a38fcec4e8ae4098c4651f99f9f3d29af91fc5249b29286b18e9ab2a','th-06 reviewed text, panels and 10 recordings');
+  }
+  if(id==='kh-01'&&release.audio.version==='kh-01-audio-kokoro-v1-20669be3147b3dc6'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "案内人", "レン", "案内人", "レン", "レン", "受付係", "スレイ・レイ", "レン", "スレイ・レイ", "レン", "レン", "スレイ・レイ", "レン", "スレイ・レイ", "レン"]);
+   assert.equal(mediaDigest(release),'e402eb24d7808da7ac0b438f9dd07b4e60bf5196d8edd65c2ccd4ba21136a3e5','kh-01 reviewed text, panels and 16 recordings');
+  }
+  if(id==='ma-08'&&release.audio.version==='ma-08-audio-kokoro-v1-0592ca8b7b998d51'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["イドリス", "サミア", "イドリス", "サミア", "レン", "サミア", "レン", "イドリス", "サミア", "イドリス", "サミア", "レン", "サミア", "サミア", "イドリス", "サミア", "レン", "サミア", "イドリス", "サミア", "イドリス"]);
+   assert.equal(mediaDigest(release),'d5144014538ef6900ac5e65ee03349acb0993559a2ef935fd34d036c172fac1a','ma-08 reviewed text, panels and 21 recordings');
+  }
+  if(id==='mx-01'&&release.audio.version==='mx-01-audio-kokoro-v1-5a9c6d0078c2311c'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["リナ", "レン", "リナ", "レン", "リナ", "店員", "レン", "楽器店員", "レン", "マリアム", "レン", "レン", "リナ", "リナ", "レン", "青年", "レン", "青年", "レン", "レン", "青年"]);
+   assert.equal(mediaDigest(release),'dacf0d19180da9eb11f5579a356d685761af09f1cc6a6ba1f96b1295d6978cf8','mx-01 reviewed text, panels and 21 recordings');
+  }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);
   const dialogueRows=ep.scenes.flatMap((s,i)=>s.lines.map(l=>({...l,sceneId:id+'-s'+String(i+1).padStart(2,'0')})));

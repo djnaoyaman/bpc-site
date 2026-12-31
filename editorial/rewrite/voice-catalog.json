@@ -10006,7 +10006,7 @@
       "auditionCues": [
         {
           "episode": "kh-05",
-          "scriptSha256": "cadde0e2db999a3b3ceed2e22f268a3faf17261c36e4c0dc88d1fe61bd9c163d",
+          "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
           "lineId": "kh-05-l01",
           "sceneId": "kh-05-s01",
           "speaker": "運転手",
@@ -10017,7 +10017,7 @@
         },
         {
           "episode": "kh-05",
-          "scriptSha256": "cadde0e2db999a3b3ceed2e22f268a3faf17261c36e4c0dc88d1fe61bd9c163d",
+          "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
           "lineId": "kh-05-l08",
           "sceneId": "kh-05-s03",
           "speaker": "運転手",
@@ -13610,7 +13610,7 @@
       "auditionCues": [
         {
           "episode": "th-06",
-          "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",
+          "scriptSha256": "ed7d0ddede5439c3322b3816c1cdaa9a8bb40bcddf8879f2e19801176c6ebea2",
           "lineId": "th-06-l03",
           "sceneId": "th-06-s02",
           "speaker": "船員",
@@ -13635,7 +13635,7 @@
       "auditionCues": [
         {
           "episode": "th-06",
-          "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",
+          "scriptSha256": "ed7d0ddede5439c3322b3816c1cdaa9a8bb40bcddf8879f2e19801176c6ebea2",
           "lineId": "th-06-l02",
           "sceneId": "th-06-s01",
           "speaker": "船員",
@@ -13660,7 +13660,7 @@
       "auditionCues": [
         {
           "episode": "th-06",
-          "scriptSha256": "ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc",
+          "scriptSha256": "ed7d0ddede5439c3322b3816c1cdaa9a8bb40bcddf8879f2e19801176c6ebea2",
           "lineId": "th-06-l07",
           "sceneId": "th-06-s03",
           "speaker": "船員",
@@ -13835,14 +13835,14 @@
       "auditionCues": [
         {
           "episode": "mx-09",
-          "scriptSha256": "24c8e441a950e54c01f2aed07c4cc755cd4039c21451b81a2e3f00f3774eb9d0",
+          "scriptSha256": "bfd4e69dfe3fada0dcece67934c347ef8b6fc8a168037cc13564747ab89d57a9",
           "lineId": "mx-09-l12",
           "sceneId": "mx-09-s06",
           "speaker": "帰宅中の配達員",
           "sourceIdentity": "帰宅バスの別の配達員",
           "delivery": "direct",
           "en": "Sure. I'll send you a photo of my copy tonight.",
-          "ja": "分かった。僕の控えの写真は今夜送るよ。"
+          "ja": "分かった。今夜、こっちの控えを撮って送るね。"
         }
       ],
       "voiceStatus": "unassigned",

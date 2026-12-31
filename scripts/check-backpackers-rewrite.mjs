@@ -230,6 +230,9 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
   }
   const revisedPanels={
+   'th-12-manga-v7':['th-12-manga-v1',[2,3,4,5,7,8]],
+   'kh-01-manga-v3':['kh-01-manga-v1',[1,2,3]],
+   'kh-04-manga-v3':['kh-04-manga-v1',[1,3,5]],
    'th-04-manga-v2':['th-04-manga-v1',[1]],
    'th-07-manga-v3':['th-07-manga-v1',[1,7,8]],
    'th-10-manga-v5':['th-10-manga-v1',[1,2,3,4,5,6,7]],
@@ -273,7 +276,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   }
   if(id==='th-06'&&qa.version==='th-06-manga-v6'){
    const first=release.previousManga.find(a=>a.version==='th-06-manga-v1');
-   assert.equal(first.scriptSha256,release.scriptSha256);
+   const revision=release.scriptRevisions.find(x=>x.previousScriptSha256===first.scriptSha256);
+   assert.equal(first.scriptSha256,'ba5db3394e07fd9931839e1270ab91377bcc32157b561c37d98da38c4147a7fc');
+   assert.equal(revision.scriptSha256,release.scriptSha256);
+   assert.deepEqual(revision.panels,[2,3]);
+   assert.match(ep.scenes[1].text,/頭巾の船員.*もう一人の船員/);
    assert.deepEqual(first.scenes,release.manga.scenes);
    assert.deepEqual(release.manga.assets.filter((a,k)=>a.sha256!==first.assets[k].sha256).map(a=>a.panel),[1,2,3,5,6,7,8]);
    assert.equal(ep.scenes.at(-1).lines.length,0);

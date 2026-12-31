@@ -178,7 +178,7 @@ HTML = '''<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <button id="export">検品下書きJSONを保存</button>
 <label>下書きを再開（ローカルファイルのみ） <input id="resume" type="file" accept="application/json,.json"></label>
 <p id="progress" role="status" aria-live="polite"></p><p id="msg" role="status" aria-live="polite"></p>
-<section><h2 id="title"></h2><p id="meta"></p><audio id="audio" controls preload="none"></audio>
+<section><h2 id="title"></h2><p id="meta"></p><audio id="audio" controls preload="none"></audio><p id="measured" role="status"></p>
 <label>原稿を見る前に、聞こえた英文を記録 <textarea id="heard"></textarea></label>
 <button id="reveal" disabled>原稿・漫画を表示</button>
 <div id="context" hidden><p id="en" lang="en"></p><p id="ja"></p><p id="narration"></p><div id="panels"></div>
@@ -209,7 +209,16 @@ function progress(){
   get("pending").disabled = !lines.some((c, i)=>i!==idx&&!reviews.has(key(c)));
 }
 function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,...(c.scene.trailingPanels?{trailingPanels:c.scene.trailingPanels}:{}),panelSha256:c.scene.panels.map(p=>p.sha256)}}
+function validTime(t,d){
+  return Number.isFinite(t)&&Number.isFinite(d)&&d>0&&t>0&&
+    t>=Math.max(d-.35,d*.9)-.00501&&t<=d+.00501;
+}
+function clearPass(){
+  played=false; total=0; get("reveal").disabled=true;
+  get("measured").textContent="再生未確認。等速で最初から最後まで聴いてください。";
+}
 function openLine(){
+  clearPass();
   audio.pause(); blindText=""; played=false; revealed=false; playing=false; prior=0; total=0;
   const c=lines[idx]; audio.src=c.url; audio.playbackRate=1;
   get("title").textContent=c.episode+" · "+c.lineId;
@@ -222,19 +231,21 @@ function openLine(){
   get("prev").disabled=idx===0;get("next").disabled=idx===lines.length-1;progress();
   say(reviews.has(key(c))?"下書き済み。再検品で上書きできます。":"最初から最後まで音声を聞いてください。");
 }
-audio.addEventListener("playing",()=>{if(audio.currentTime<0.02)total=0;playing=true;prior=audio.currentTime});
+audio.addEventListener("playing",()=>{if(audio.currentTime<0.02||played)clearPass();playing=true;prior=audio.currentTime});
 audio.addEventListener("pause",()=>{observeTime();playing=false});
-audio.addEventListener("seeking",()=>{playing=false;played=false;total=0;get("reveal").disabled=true});
+audio.addEventListener("seeking",()=>{playing=false;clearPass()});
 audio.addEventListener("seeked",()=>{prior=audio.currentTime;playing=!audio.paused});
-audio.addEventListener("volumechange",()=>{if(audio.muted||audio.volume===0){total=0;played=false;get("reveal").disabled=true}});
-audio.addEventListener("ratechange",()=>{if(audio.playbackRate!==1){total=0;played=false;get("reveal").disabled=true}});
+audio.addEventListener("volumechange",()=>{if(audio.muted||audio.volume===0)clearPass()});
+audio.addEventListener("ratechange",()=>{if(audio.playbackRate!==1)clearPass()});
 function observeTime(){
   const dt=audio.currentTime-prior;
   if(playing&&!audio.muted&&audio.volume>0&&audio.playbackRate===1&&dt>0&&dt<1.5)total+=dt;
   prior=audio.currentTime;
 }
 audio.addEventListener("timeupdate",observeTime);
-audio.addEventListener("ended",()=>{observeTime();playing=false;const d=audio.duration;played=Number.isFinite(d)&&d>0&&total<=d+.005&&total>=Math.max(d-.35,d*.9);get("reveal").disabled=!played;say(played?"聞こえた内容を記録し、原稿を開いてください。":"通し再生を確認できませんでした。もう一度再生してください。")});
+audio.addEventListener("ended",()=>{observeTime();playing=false;const d=audio.duration;played=Number.isFinite(d)&&d>0&&total<=d+.005&&total>=Math.max(d-.35,d*.9)&&validTime(Math.round(total*100)/100,lines[idx].seconds);
+  get("measured").textContent=played?"通し再生を確認　"+total.toFixed(2)+" 秒":"再生計測が不足しています。消音・速度・再生位置を確認し、冒頭から聴き直してください。";
+  get("reveal").disabled=!played;say(played?"聞こえた内容を記録し、原稿を開いてください。":"通し再生を確認できませんでした。もう一度再生してください。")});
 get("reveal").onclick=()=>{
   if(!played||!get("heard").value.trim()){say("通し再生と聞き取った内容の記入が必要です。聞き取れない場合はその旨を記録してください。");return}
   if(revealed)return;
@@ -248,7 +259,7 @@ function record(recommendation){
   const c=lines[idx], reviewer=get("reviewer").value.trim(), heard=blindText, notes=get("notes").value.trim();
   const flags=Object.fromEntries(checks.map(k=>[k,get(k).checked]));
   const panelOK=[...get("panels").children].length===c.scene.panels.length&&[...get("panels").children].every(im=>im.complete&&im.naturalWidth>0);
-  if(!played||!revealed||!reviewer||!heard||get("heard").value.trim()!==heard||!get("attested").checked||
+  if(!played||!audio.ended||!validTime(Math.round(total*100)/100,c.seconds)||!revealed||!reviewer||!heard||get("heard").value.trim()!==heard||!get("attested").checked||
      (recommendation==="accept"&&(!checks.every(k=>flags[k])||!panelOK))||
      (recommendation==="revise"&&!notes)){say("実聴、検品担当、聞き取り、確認項目、画像表示、または修正メモが未完です。");return}
   reviews.set(key(c),{...proof(c),reviewer,heard,notes,checks:flags,attested:true,recommendation,playbackObservedSeconds:Math.round(total*100)/100,reviewedAt:new Date().toISOString()});
@@ -282,7 +293,7 @@ get("resume").onchange=async event=>{
       if(!c||staged.has(key(r))||!Object.entries(proof(c)).every(([k,v])=>same(r[k],v))||
          !["accept","revise"].includes(r.recommendation)||typeof r.reviewer!=="string"||!r.reviewer.trim()||
          typeof r.heard!=="string"||!r.heard.trim()||typeof r.notes!=="string"||r.attested!==true||
-         !Number.isFinite(r.playbackObservedSeconds)||r.playbackObservedSeconds<=0||!r.checks||
+         !validTime(r.playbackObservedSeconds,c.seconds)||!r.checks||
          !checks.every(k=>typeof r.checks[k]==="boolean")||(r.recommendation==="accept"&&!checks.every(k=>r.checks[k]))||
          (r.recommendation==="revise"&&!r.notes.trim()))throw Error("Stale, duplicated or incomplete draft");
       staged.set(key(r),r);

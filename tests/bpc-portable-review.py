@@ -160,6 +160,8 @@ with tempfile.TemporaryDirectory() as tmp:
             else:
                 state = page.locator("#audio").evaluate("a=>[a.ended,a.duration,a.currentTime,a.muted,a.error?.code]")
                 raise AssertionError((engine, "playback did not unlock", state, page.inner_text("#msg"), errors))
+            assert "通し再生を確認" in page.inner_text("#measured")
+            assert page.evaluate("validTime(1,1) && !validTime(.01,1) && !validTime(1.1,1)")
             page.click("#reveal")
             assert page.locator("#context").is_hidden()
             page.fill("#heard", "SILENT TEST ONLY")
@@ -170,6 +172,7 @@ with tempfile.TemporaryDirectory() as tmp:
             assert page.locator("#heard").evaluate("e=>e.readOnly")
             assert page.locator("#en").text_content()==by_id[selected[0]]["scenes"][0]["lines"][0]["en"]
             page.click("#next")
+            assert "再生未確認" in page.inner_text("#measured")
             assert page.locator("#heard").is_editable() and not page.input_value("#heard")
             assert page.is_disabled("#reveal") and page.locator("#context").is_hidden()
             assert not errors, errors

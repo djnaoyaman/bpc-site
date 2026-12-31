@@ -10,7 +10,7 @@ import time
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import Error as PlaywrightError, sync_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = 'djnaoyaman/bpc-site'
@@ -170,6 +170,26 @@ with sync_playwright() as pw:
                   n.loading='eager';await n.decode();return [n.getAttribute('src'),n.getAttribute('alt'),n.naturalWidth,n.naturalHeight]}))''')
                 assert actual==[['./'+a['path'],a['alt'],a['width'],a['height']] for a in art],eid
                 panels+=len(art)
+                if eid in changed_manga:
+                    assets=manifest[eid]['manga']['assets']
+                    assert len(assets)==len(art),eid
+                    for a,asset in zip(art,assets):
+                        assert asset['path']=='rewrite/'+a['path'],(eid,a['path'])
+                        url=READ+a['path']
+                        r=responses.get(url)
+                        assert r and r.status==200,(eid,url)
+                        try:
+                            raw=r.body()
+                        except PlaywrightError:
+                            # WebKit may evict decoded resources from its inspector cache.
+                            full=context.request.get(url,max_redirects=0,timeout=20000)
+                            try:
+                                assert full.status==200 and full.url==url,(eid,url)
+                                raw=full.body()
+                            finally:
+                                full.dispose()
+                        assert hashlib.sha256(raw).hexdigest()==asset['sha256'],(eid,url,'panel SHA')
+                    print(f'PASS manga SHA {engine} {eid} {len(assets)} panels',flush=True)
                 if eid=='pe-09':
                     page.locator('.scenes .panel-open').nth(5).click()
                     dialog=page.locator('dialog.panel-dialog[open]')

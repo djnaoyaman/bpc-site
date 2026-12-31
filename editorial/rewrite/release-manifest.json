@@ -38262,6 +38262,774 @@
         }
       },
       "published": false
+    },
+    "pe-06": {
+      "scriptSha256": "0ba105fe6f7ca9eab2baf21917eda56aa086419f8808765d69899cd107c47dd4",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "伏せた皿の裏に小さな紙。流しの前でリナがレンに芋を差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "芋の皮をむくレンの前で、リナが猫の幅を両手で示す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "リナが瓶の蓋を指す。パンを切っていた旅人がひと切れを差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "冷蔵庫の袋を振り返るレン。まな板に角切りの芋と丸い小芋三つが並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "調理台の下からレンが顔を出し、笑ったリナの手から鍋に芋が落ちる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "湯気の上がる鍋で芋を崩すリナが、レンを見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "短い匙を胸元に引くレン。鍋が吹き、リナが長い匙のそばに鍋敷きを置く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "リナがレンの右手の甲の古傷にそっと触れる。襟元に鞄の紐の赤い跡が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "薄茶の縫い目を残し、赤茶の継ぎに濃い青の糸を通す。リナの靴下の爪先がザックを支える。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "椅子に座ったリナが今度は両腕をいっぱいに広げる。レンの膝にはザックがある。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "イネスが芋を転がす横で、リナの匙にもう一つの芋。レンの皿は空になった。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "流しで皿を持つレンの肘の下からリナがのぞき、泥のついた袋にレンが手を入れる。"
+            }
+          ]
+        ],
+        "version": "pe-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T20:55:29+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R120 独立原寸検品と監督通読。皿の上の紙から、名前を並べた芋の袋へ。椅子の猫の大きさを測るリナの腕が、翌日の誘いでひと回り大きく開く。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "2e76b75566bda4319c5899d90479d692d5017cf409beab426b3dc590370c8cb8",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fd8919021ecb5dfcaab4b8e65797ad7d1814085e31b79158ea4533537028c711",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1e1b845c774835969b70d03fd3628e4b834ff627acfd9e6c703e92eaa732c788",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "5fef52411419076e4ce16a3d89eeef04958bbe09a0cf18df3be9d41213140ebe",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b6b784b63702de3223c18bb64cd82adcede53a55fa6dcac6d07c481e40dd18b6",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "01e1da7a3782f3b360331454f8f3988d773985c8680ec2e40bf3495eb0c77a2f",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d304b3e9534032de345d30671e0a878a06a250d5e2e3e74af0eb9ed243e12c6f",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1a1bf9850c13d81490a3583afbf7b831f5c86d58b1b262488176242ad84dc3d3",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "e02fb1fb9dd1221f65606d314349600600fb8396c48248406d62c2a3f4ecb663",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-09.webp"
+          },
+          {
+            "panel": 10,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "e243b29048c19c16d000cd67d78295d27a97afc6862e01b679a2ebcd3fb34d66",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-10.webp"
+          },
+          {
+            "panel": 11,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ff5e7ef1ef1e2f97acb991f334ef14f4893bc225953afb4b9a20dde76ec670f6",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-11.webp"
+          },
+          {
+            "panel": 12,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "666b3360eb8b7f475c4b4ca5b330c822ce0d2c8533e296981c4403a25e9ada58",
+            "path": "rewrite/versions/pe-06-manga-v1/panel-12.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "pe-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T20:55:29+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "皿の上の紙から、名前を並べた芋の袋へ。椅子の猫の大きさを測るリナの腕が、翌日の誘いでひと回り大きく開く。",
+          "references": [
+            "comic-art-direction.md R120",
+            "vermeer-08-p03",
+            "pe-07"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "伏せた皿の紙と差し出す芋、両者の左腕の時計。夕空と室内灯の位置が読める。"
+            },
+            {
+              "panel": 2,
+              "notes": "リナの両腕の幅、左腕時計と四つの白玉、レンの皮むき。四行の会話に対応。"
+            },
+            {
+              "panel": 3,
+              "notes": "瓶の蓋を指すリナ、パンを差し出す旅人、香辛料を分けて描く。"
+            },
+            {
+              "panel": 4,
+              "notes": "前QAの扉側に出た余分な前腕がなくなり、右腕だけが台を支える。左腕は隠れ、姿勢に破綻なし。芋三つと角切り、粒、袋の二段の印が見える。"
+            },
+            {
+              "panel": 5,
+              "notes": "机下のレンと落ちる芋を受ける鍋。指は柱と床で分離し、12の挨拶へつながる。"
+            },
+            {
+              "panel": 6,
+              "notes": "匙と芋を崩す手、二人の視線と両者の左時計。"
+            },
+            {
+              "panel": 7,
+              "notes": "吹きこぼれる鍋と泡、長い木匙と鍋敷き、レンの短い匙が分かれる。芯付きの塊は見えない。"
+            },
+            {
+              "panel": 8,
+              "notes": "右手甲の古傷と指先、リナの露出した肩の赤みを別々に描く。"
+            },
+            {
+              "panel": 9,
+              "notes": "二帯のザック、薄茶糸と青糸、赤茶の継ぎ、底を支える靴下の先を確認。"
+            },
+            {
+              "panel": 10,
+              "notes": "02より広い両腕、左腕時計、四つの白玉。手指は揃い気味だが指の分離は読める。"
+            },
+            {
+              "panel": 11,
+              "notes": "三人と二皿の芋、リナの匙の芋、中央の空皿を確認。"
+            },
+            {
+              "panel": 12,
+              "notes": "リナの右手首に時計はなく左手は隠れる。レンの左時計と皿、二人の表情、泥を伴う袋の印が見える。無言を維持。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "pe-08": {
+      "scriptSha256": "4bcf4d17b8c7e0f766d049c6ca25828e0c0ff51bf8d134d78c8a25e48c27b0fe",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "雨上がりの坂でレンがリナの茶色い撮影鞄を受け止める。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "店員が注文を取り、レンは窓際の席でリナに身を乗り出す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "パンの先をつまんだリナが左手でカップの取っ手に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "パンをくわえたリナの前でレンが右手だけで手帳を開く。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "砂糖の袋を二本立て、パン屑を一列に並べる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "テーブルの下で二人の指がそっと離れる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "リナがパン屑を二山に分け、編集のタイミングを説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "リナが携帯を両手に取って笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "リナがパン屑のそばのレンの指先を携帯で撮る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "空のカップに口をつけたレンにリナが携帯を向ける。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "店を出た二人。リナがパンの端でレンの言葉を遮る。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "濡れた石畳の先へ二人がつないだ手を上げる。"
+            }
+          ]
+        ],
+        "version": "pe-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T20:55:29+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R120 独立原寸検品と監督通読。雨に濡れた坂の反射を店内へ引き込み、卓上のパン屑に寄ったあと、手をつなぐ二人を再び石畳へ返す。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d5bbbe43307837a9287bf44bd61e2652ee5e27d4b561259b030c4d59f28a45f4",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d1ac79450c4abd57d2c085181b8673b3b33518a5b49e9544310b50a3d7320510",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fbc3d69575d7240595226df5c19b3d8e2aef8052e568fc48456c4cbb58ef131b",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1c57070813b3101918fb919906ad9770b287312dcefc646528517e0e7dcca135",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d8efb325a62572540a19e57c561031b72a792c08abc30386bc311757aab54b82",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1e6f4b8597fd44a12dda3391c29723287567bdf170d7abb91f15205081d5649e",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "63dab0f93c727a590b6703821b8392113566a0c5f2994083ab257863c602288e",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "4dbdaedfd9b72ff5819ed800357a609fdd8537c1b93e78566272061bc34520e4",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "61b2fbc28764dfd54874f436de5041a27e2b2b79bc85ce085bfcd30b8c7e9677",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-09.webp"
+          },
+          {
+            "panel": 10,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "e661e6b30f4d7accc7bda9781c2f4a526f99b8d5d000529452d489c6ca188713",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-10.webp"
+          },
+          {
+            "panel": 11,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d04bdc50a87ed255359eb77bcdd542ed7bbfcd99142bbba01624f4bc30df058a",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-11.webp"
+          },
+          {
+            "panel": 12,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "89192627dc486ff0787b292bd3725f670b7d31e7e013cc0c8c0911054a664fc0",
+            "path": "rewrite/versions/pe-08-manga-v1/panel-12.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "pe-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T20:55:29+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "雨に濡れた坂の反射を店内へ引き込み、卓上のパン屑に寄ったあと、手をつなぐ二人を再び石畳へ返す。",
+          "references": [
+            "comic-art-direction.md R120",
+            "vermeer-08-p03",
+            "pe-07"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "鞄の二帯、レンの両手とリナの開いた右手、雨上がりの床。"
+            },
+            {
+              "panel": 2,
+              "notes": "店員の注文と二人の視線。パンが届く前。"
+            },
+            {
+              "panel": 3,
+              "notes": "左手のカップと尖ったパン。砂糖二本と両者の時計。"
+            },
+            {
+              "panel": 4,
+              "notes": "パンをくわえ笑うリナ、片手で手帳を繰るレン。卓下の手は画角外。"
+            },
+            {
+              "panel": 5,
+              "notes": "閉じた手帳、砂糖二本と間のパン屑、時計のある左手。"
+            },
+            {
+              "panel": 6,
+              "notes": "卓下でレンの時計付き左手からリナの指が離れる。"
+            },
+            {
+              "panel": 7,
+              "notes": "二山、手帳、匙ではなく指で示す動き。砂糖二本は容器内で05と位置が変わるが移動可能。"
+            },
+            {
+              "panel": 8,
+              "notes": "リナの携帯入力、黒いコーヒー。パンの表面は07の割れ目と少し異なる。"
+            },
+            {
+              "panel": 9,
+              "notes": "携帯内の二山と指、長い影。レンのカップは空に見える。"
+            },
+            {
+              "panel": 10,
+              "notes": "空のカップを口に当てるレンと撮影するリナ。"
+            },
+            {
+              "panel": 11,
+              "notes": "パンを口へ運ぶ右手と左時計。鞄は二本の留め具を持つ。"
+            },
+            {
+              "panel": 12,
+              "notes": "後ろ姿、つないだ手、二人の左時計と濡れた坂。背面腰の不自然な金枠はなくなった。三つ目の角を指す仕草は引きでは判別困難。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "pe-05": {
+      "scriptSha256": "8cdc39536e3a51b3fe34ca83ed4db1c2ff7458d6def27eecc94e02b610680591",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "右手の甲に絆創膏があるレンとエレナの間に青布と小箱。窓の外の青戸には白い犬がいる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "イネスの前に原稿。エレナが録音機を持ち、喉に手を当てる。奥で店員が豆を継ぎ足す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "左卓の手書き原稿に二つのマイクが開いた録音機。エレナは右の一覧を指さす。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "カストディアンが膝を開いて通路を塞ぐ。三つの銀飾りが見え、右手を膝から垂らしている。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "生成りの襟の担当者が電話をかける。男の親指が胸の一番下の鍵を押す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "東京の工房でレンが時計の風防に指をかざし、光の角度を変える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "倉庫に入った助手が見たのは、男がカメラの箱を開けたところだった。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "カストディアンが親指を握り込む。左卓に録音機と原稿、右卓に会社の書類。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "青花のカップの間で卓の溝を越えた手が左の原稿を押さえる。録音機に赤いボタン。右にはチェック用紙。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "男が膝と黒い靴を揃えて通路を開ける。店員が水を置き、エレナは紙を手にしている。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "エレナが青布と紐の入った箱の蓋に、手前の角が丸く潰れた小箱の絵を挟む。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "卓の溝には砂糖が二本。青花のカップのそばで、残る一本を定規にエレナが原稿に線を引く。"
+            }
+          ]
+        ],
+        "version": "pe-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T20:56:49+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R120 独立原寸検品と監督通読。机二つの細い溝を挟んで書類と録音機を分ける。鍵の跡を隠す拳が、原稿に触れる手へ変わる。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d02578f867660065b550c5d538a1b990dbc7d161e49f2ae8bb28e1d3ddaaa880",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "0ba3dd9285d104f36c6dd92453509647bbf9b8ba249121bab8dc50190810dcce",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b83055b867510c4f3107550fb5ab0d036e669b7226359b71b122b4bbc5a769da",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c0144ba78e13141bb899c1f30c9da22a3cf89d38d81938209b825abd3f66643f",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f97c6188e22a3aaf28f3cad775bbc7ab2abbe447e35a6ac62981de8f49343dec",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "bf6c26d0493db07e96d2fc600f4f4bd19949eca4bcb37e82f63bc06fca3f46fd",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d6feae111f1246a3ee8db13b5eae1d563a5181e9656bc8ff2359a9768a5c09d4",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d19185a7a9d4e4e2eba90c1d6f39544fa8e63fdc63ede618cf4485264feccf6f",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "6841a84ef4aba17bde0d6c9a8139de42ed49deab6701d326e70ae7a152e7f7ab",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-09.webp"
+          },
+          {
+            "panel": 10,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "a80269ee8665e7ba9c98da4b1fdaadf6a15aa0d0d245a49eee85272a9cf82093",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-10.webp"
+          },
+          {
+            "panel": 11,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "111234ab2d01d399f4e78290d7b93424086eee8481299ade79eafed30bb6e0d2",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-11.webp"
+          },
+          {
+            "panel": 12,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "77c655e45bacfffc0ce3999ab2db9232bd7b3f1035612a4b5121dc13454223f2",
+            "path": "rewrite/versions/pe-05-manga-v1/panel-12.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "pe-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T20:56:49+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "机二つの細い溝を挟んで書類と録音機を分ける。鍵の跡を隠す拳が、原稿に触れる手へ変わる。",
+          "references": [
+            "comic-art-direction.md R120",
+            "vermeer-08-p03",
+            "pe-07"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窓の青戸と犬、左原稿と右書類、間の青布と箱、右手の絆創膏。録音機の表示と丸ボタンは小さい。"
+            },
+            {
+              "panel": 2,
+              "notes": "イネスの編み髪と濃藍、エレナの喉に触れる右手、左手の録音機と双マイク、背後の豆。"
+            },
+            {
+              "panel": 3,
+              "notes": "原稿左の録音機と右の貸出一覧。窓の下にボタンがあり、赤丸の両側も暗い小円が見える。"
+            },
+            {
+              "panel": 4,
+              "notes": "高襟と張った肩、胸の三鍵、開いた裾と両足。録音機は左原稿側。"
+            },
+            {
+              "panel": 5,
+              "notes": "親指が三番目の小鍵に触れる。遠景の会社担当者は電話中。"
+            },
+            {
+              "panel": 6,
+              "notes": "時計の風防を見つめる回想。傷が光で消える時間経過は一枚では確認不能。"
+            },
+            {
+              "panel": 7,
+              "notes": "倉庫の助手と壊れたカメラを回想として示す。声は脚本上カフェの人物。"
+            },
+            {
+              "panel": 8,
+              "notes": "担当者が書き込み、カストディアンの手が鍵から離れる。録音機のボタンと左の原稿。"
+            },
+            {
+              "panel": 9,
+              "notes": "手が二卓の溝を越えて原稿を押さえ、右の紙と区別。録音機の表示・三ボタン・赤丸と左右小円。右カップの取っ手は画角外。"
+            },
+            {
+              "panel": 10,
+              "notes": "膝を揃えたカストディアンと水を置く店員。録音機の赤丸の左右に小円。"
+            },
+            {
+              "panel": 11,
+              "notes": "箱の蓋裏の絵、青布、白い紐を分ける。角の潰れは小さく、押して丸める動きは静止画で確定しにくい。"
+            },
+            {
+              "panel": 12,
+              "notes": "砂糖三本と原稿、鉛筆先が横向きの袋に沿う。カップは黒い液面で新しい泡模様はない。無言。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

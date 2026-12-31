@@ -97,7 +97,7 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.
 samples = set(audio_ids[:1]+audio_ids[-1:])
-selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07'} | changed_manga | changed_audio | samples,
+selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07','pe-07','pe-09'} | changed_manga | changed_audio | samples,
                    key=lambda i:byid[i]['number'])
 with sync_playwright() as pw:
     for engine in ('chromium','webkit'):
@@ -170,6 +170,28 @@ with sync_playwright() as pw:
                   n.loading='eager';await n.decode();return [n.getAttribute('src'),n.getAttribute('alt'),n.naturalWidth,n.naturalHeight]}))''')
                 assert actual==[['./'+a['path'],a['alt'],a['width'],a['height']] for a in art],eid
                 panels+=len(art)
+                if eid=='pe-09':
+                    page.locator('.scenes .panel-open').nth(5).click()
+                    dialog=page.locator('dialog.panel-dialog[open]')
+                    view=dialog.locator('.panel-viewport')
+                    img=view.locator('img')
+                    img.wait_for()
+                    assert img.get_attribute('src')=='./'+art[5]['path']
+                    dialog.locator('.panel-zoom').click()
+                    assert view.evaluate('''v=>{
+                      const box=v.getBoundingClientRect(), p=v.querySelector('img').getBoundingClientRect();
+                      const x=p.left+p.width*.54, y=p.top+p.height*.89;
+                      return p.width>1.9*v.clientWidth && x>box.left+16 && x<box.right-16 &&
+                             y>box.top+16 && y<box.bottom-16;
+                    }'''), 'notebook tear outside magnified panel'
+                    dialog.locator('.panel-next').click()
+                    img.wait_for()
+                    assert img.get_attribute('src')=='./'+art[6]['path']
+                    assert dialog.locator('.panel-zoom').get_attribute('aria-pressed')=='false'
+                    assert view.evaluate('v=>v.scrollLeft===0 && v.scrollTop===0')
+                    dialog.locator('.panel-close').click()
+                    dialog.wait_for(state='hidden')
+                    print(f'PASS notebook zoom and reset {engine} {eid}',flush=True)
             clips=ep.get('recording',{}).get('lines',[])
             players=page.locator('.dialogue audio')
             assert players.count()==len(clips),eid

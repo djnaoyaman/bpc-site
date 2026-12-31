@@ -104,7 +104,7 @@ function artPanels(art,scene,approved,after=false){
   return '<figure class="proof-panel" style="--panel-ratio:'+art.width/art.columns+'/'+art.height/art.rows+'">'+panelButton(panel,'<img src="./'+e(art.path)+'" alt="'+e(panel.alt)+'" loading="lazy" decoding="async" width="'+art.width+'" height="'+art.height+'" style="--panel-w:'+art.columns*100+'%;--panel-h:'+art.rows*100+'%;--panel-x:'+(-100*column)+'%;--panel-y:'+(-100*row)+'%">')+'</figure>';
  }).join('')+'</div>';
 }
-function bindPanelViewer(){
+function bindPanelViewer(episodeId){
  const panels=[...main.querySelectorAll('.panel-open')];
  if(!panels.length)return;
  const dialog=document.createElement('dialog');
@@ -130,7 +130,20 @@ function bindPanelViewer(){
  function setZoom(enabled){
   zoom.setAttribute('aria-pressed',String(enabled));
   viewport.classList.toggle('is-zoomed',enabled);
-  viewport.scrollTo(0,0);
+  positionZoom();
+ }
+ function positionZoom(){
+  const image=viewport.querySelector('figure img');
+  if(!image||!viewport.classList.contains('is-zoomed')){
+   viewport.scrollTo(0,0);
+   return;
+  }
+  // The torn arrow is at the foot of the notebook. Keep it in view even in landscape.
+  const notebook=episodeId==='pe-09'&&index===5;
+  const x=notebook?0.54:0.5;
+  const y=notebook?0.89:0.5;
+  viewport.scrollTo(viewport.scrollWidth*x-viewport.clientWidth/2,
+                    viewport.scrollHeight*y-viewport.clientHeight/2);
  }
  async function showPanel(position){
   if(position<0||position>=panels.length)return;
@@ -163,6 +176,7 @@ function bindPanelViewer(){
   feedback.hidden=true;
   figure.append(image);
   viewport.append(figure);
+  positionZoom();
  }
  panels.forEach((panel,position)=>panel.addEventListener('click',()=>{
   opener=panel;
@@ -306,7 +320,7 @@ function renderEpisode(r){
   return clip?cue+'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
  };
  main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1 tabindex="-1">'+heading+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳<span aria-hidden="true"> '+(translate?'ON':'OFF')+'</span></button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+'<span aria-hidden="true">'+(approved?'を隠す':'を表示')+'</span></button>':'')+'</div>'+(artPass?'<p class="notice">新脚本と美術基準に対応した検品済み漫画です。'+(r.media.audio?'英語の合成音声（Kokoro）を通して聴けます。各台詞の下では一つずつ再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':approved?'<p class="notice">新しい美術基準で再検品中の漫画です。旧版の画像は保持しています。完成数には含みません。</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?(r.media.published?'漫画・英語音声付き。':'改稿脚本（深化・素材制作中）。')+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p></header>'+(r.media.audio?'<div class="listen-bar" role="group" aria-label="英語の連続再生"><button type="button">通して聴く</button><output aria-live="polite">全'+lines+'台詞</output><label><input type="checkbox" checked> 台詞を追う</label></div>':'')+'<div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map(l=>'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+artPanels(art,j,approved,true)+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">読了<span aria-hidden="true">'+(readIds.has(r.id)?'済み · 取り消す':'にする')+'</span></button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav>'+editionNav(r)+'<p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';
- bindPanelViewer();
+ bindPanelViewer(r.id);
  bindListening();
  document.querySelector('#proof-toggle')?.addEventListener('click',ev=>{
   const visible=ev.currentTarget.getAttribute('aria-pressed')==='true';

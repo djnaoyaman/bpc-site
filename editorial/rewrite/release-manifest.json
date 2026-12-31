@@ -32429,7 +32429,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "24c8e441a950e54c01f2aed07c4cc755cd4039c21451b81a2e3f00f3774eb9d0",
@@ -32718,7 +32718,10 @@
         "offscreenLines": [
           "mx-09-l19"
         ]
-      }
+      },
+      "publicCheckedAt": "2026-12-31T16:53:38+09:00",
+      "publicCommit": "b48f2290563c38f858f257c335a074014c640e8b",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-09"
     },
     "mx-04": {
       "scriptSha256": "330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6",

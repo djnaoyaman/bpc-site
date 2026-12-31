@@ -527,6 +527,7 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(mediaDigest(release),'dacf0d19180da9eb11f5579a356d685761af09f1cc6a6ba1f96b1295d6978cf8','mx-01 reviewed text, panels and 21 recordings');
   }
   if(id==='mx-09'&&release.audio.version==='mx-09-audio-kokoro-v1-711453e5c772a050'){
+   assert.deepEqual(release.audio.offscreenLines,['mx-09-l19']);
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "ルペ", "ルペ", "レン", "ルペ", "レン", "イネス", "リナ", "レン", "ルペ", "イネス", "帰宅中の配達員", "ハル", "レン", "ハル", "レン", "ハル", "配達員", "リナ", "リナ", "レン", "リナ", "レン"]);
    assert.equal(mediaDigest(release),'72127a74bb02fe8f158029890fc4bf68d85db4da9957415a36ba5633513151f3','mx-09 reviewed text, panels and 23 recordings');
   }

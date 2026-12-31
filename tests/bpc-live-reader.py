@@ -181,6 +181,14 @@ with sync_playwright() as pw:
             actual=players.evaluate_all('''ns=>ns.map(a=>{const d=a.closest('.dialogue');return [a.getAttribute('src'),a.getAttribute('aria-label'),d.querySelector('.speaker').textContent,d.querySelector('p[lang=en]').textContent,d.querySelector('p[lang=ja]').textContent,a.controls]})''')
             assert actual==[['./'+c['path'],l['speaker']+'の英語音声',l['speaker'],l['en'],l['ja'],True]
                             for c,l in zip(clips,lines)],eid
+            # An off-panel reply must stay attached to its own audio control.
+            offscreen=set(manifest[eid]['audio'].get('offscreenLines', []))
+            displayed=page.locator('.dialogue .offscreen-cue').evaluate_all('''ns=>ns.map(n=>[
+                n.textContent, n.nextElementSibling?.getAttribute('src'), n.getClientRects().length>0])''')
+            assert displayed==[[l['speaker']+'の声（画面外）','./'+c['path'],True]
+                               for c,l in zip(clips,lines) if c['lineId'] in offscreen],eid
+            if offscreen:
+                print(f'PASS offscreen {engine} {eid} {sorted(offscreen)}',flush=True)
             if eid in {'sg-01','th-05'} or (eid in changed_audio and len(clips)>=2):
                 # Capture the real, user-initiated continuous player and observe actual playback.
                 page.evaluate("""() => {

@@ -338,6 +338,17 @@ const clean=targets.map(e=>{
      art.afterDialogueScenes=after;
     }
     for(const [j,panels] of art.scenes.entries()){
+     // beforeLine counts dialogue turns within this scene, starting at one.
+     let previous=0;
+     for(const panel of panels){
+      const cue=panel.beforeLine;
+      if(cue!==undefined&&(!Number.isInteger(cue)||cue<1||cue>row.scenes[j].lines.length||
+         panel.afterDialogue!==undefined||art.afterDialogueScenes?.includes(j+1)))
+       throw Error('Invalid panel cue '+e.id);
+      const slot=panel.afterDialogue?Infinity:(cue??0);
+      if(slot<previous)throw Error('Panel cues out of order '+e.id);
+      previous=slot;
+     }
      const split=panels.findIndex(p=>p.afterDialogue!==undefined);
      if(split<0)continue;
      if(split===0||!row.scenes[j].lines.length||art.afterDialogueScenes?.includes(j+1)||

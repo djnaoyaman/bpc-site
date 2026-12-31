@@ -17040,7 +17040,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "kh-08-manga-v1",
@@ -17423,7 +17423,10 @@
         "offscreenLines": [
           "kh-08-l13"
         ]
-      }
+      },
+      "publicCheckedAt": "2026-12-31T23:00:06+09:00",
+      "publicCommit": "3f304806a99d70410cb47356b1d2dccb9fb1020c",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-08"
     },
     "kh-09": {
       "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
@@ -37795,7 +37798,7 @@
           2
         ]
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "eg-04-audio-kokoro-v1-d20ef5d0ae284423",
         "format": "lines",
@@ -38021,7 +38024,10 @@
           "eg-04-l13",
           "eg-04-l14"
         ]
-      }
+      },
+      "publicCheckedAt": "2026-12-31T23:00:06+09:00",
+      "publicCommit": "3f304806a99d70410cb47356b1d2dccb9fb1020c",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#eg-04"
     },
     "eg-05": {
       "scriptSha256": "037c807c3f4dacf434931ffd69500dea2123df5c91de23735c8b2d7de61649e6",
@@ -40471,6 +40477,229 @@
             {
               "panel": 10,
               "notes": "イヤホンを着けたレンの携帯に傘の骨、青い万力、黒ずんだ親指。"
+            }
+          ]
+        }
+      }
+    },
+    "pe-10": {
+      "scriptSha256": "6f703bad25f40a16ea3208a8993295ecaac51236ece1656320fbc5b6554f9c53",
+      "published": false,
+      "manga": {
+        "version": "pe-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T22:55:12+09:00",
+        "source": "BPC独自の新規作画。既刊・人物設定を参照した架空の場面。",
+        "review": "R122 原寸検品二回。改めた04・07の洗濯物、08のリナの携帯と時計、09の黒帯の両端を確認した。08をリナの返事、09をイネスの返事の直前に配置。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-01.webp",
+            "sha256": "4a677b0e120a55a8fb70e923403a8cf8b41c57192f41ff367d8cd0cedbcd1eba",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-02.webp",
+            "sha256": "ca75236ae441a6746209665b85f57749cb682cd89dc2b285ab07579574b2a8ba",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-03.webp",
+            "sha256": "9030521715f6951b8a3a9ce99663c4c1c1586572319087dddd1b28dd152eb28b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-04.webp",
+            "sha256": "602248aa6a603bf72cd4677bcda132c54e3411b183d260b91f45557a77f6a192",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-05.webp",
+            "sha256": "b65a7ac9dd5297102f6da98b6207b2e89b97d44cff170af5d663c735fe777473",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-06.webp",
+            "sha256": "2fd74bc64a7ad30d0b4c623cf2b94d87906759e1220947203ed83a8e1a2c2f5e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-07.webp",
+            "sha256": "2d23fd980e527e6aa3d433eb7d5ea94e175d8a1a0d59a42469a98a154fbd89e4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-08.webp",
+            "sha256": "7ccc6a1d621a40c0669c4263c912e5d78bc0c501895d7229256268821a74207e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-09.webp",
+            "sha256": "ffa6e6fabf1405099f48776b87273e4a9342afad2e990c8db1268adbb83d549a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/pe-10-manga-v1/panel-10.webp",
+            "sha256": "a2790c2d2f1bc74c157c1ceabb87e45178dd34ebb611388ccbd94a7ea72a427c",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "パン屋の前で二本目の指を立てるレンをトマスが見やる。向かいの窓から女性が顔を出す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "宿でレンは携帯を見つめる。皿の横にパンがもう一つ。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "トマスが割ったパンの大きい方を差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "トマスの後ろで赤縞と黒縞の靴下が二足、シャツの両側に干されている。レンがケーブルを握ったまま電話に出る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンが手を開く。指の付け根に横筋が残っている。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "取材中のリナの向かいで女性が鞄を膝に抱え込む。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "トマスは赤い縞の一足を手に、レンが指す黒い縞のもう一足を見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "左の腕時計がのぞく手に頬を預けたリナが右手で電話を持つ。画面には空席。",
+              "beforeLine": 2
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "白壁に映る木の男が頭を下げる。右端から娘の指が赤い帽子を持ち上げる。",
+              "beforeLine": 2
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "機材を運ぶ二人の足元で、水たまりに二つの窓が光る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "pe-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T22:55:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "朝のパン屋から宿、通話相手の編集卓へ。左時計と右腕の絆創膏、赤縞と黒縞の靴下、ケーブルの圧痕を追い、空席と帽子をそれぞれの返答に合わせる。",
+          "references": [
+            "comic-art-direction.md R122",
+            "vermeer-08-p03",
+            "pe-07",
+            "pe-09"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "面前のパン、窓の住人、二本目を立てた右手。トマスの視線がレンを向く。"
+            },
+            {
+              "panel": 2,
+              "notes": "一個目の屑と二個目の袋、右手の携帯、左時計が揃う。"
+            },
+            {
+              "panel": 3,
+              "notes": "二片のうち大きい方をレンへ差し出す。手前が遠近で強く拡大。マグの取っ手の向きは変わる。"
+            },
+            {
+              "panel": 4,
+              "notes": "充電器はトマス。レンの電話は左、三色の端子は右。赤縞と黒縞の二足が干されている。L009まで維持。"
+            },
+            {
+              "panel": 5,
+              "notes": "L009の非難が終わってから、開いた右掌と圧痕、黄白赤の三端子。絆創膏は他カットより手首寄り。"
+            },
+            {
+              "panel": 6,
+              "notes": "取材相手が鞄を抱え、リナの前に携帯と録音機。通話の途中に挟む過去の場面。地の文と併読する。"
+            },
+            {
+              "panel": 7,
+              "notes": "赤縞一足はトマスの手、黒縞一足は紐。04よりつま先の縫い目が弱い。レンの右手はケーブルと指差し、左は時計と通話。S08の問いまではこの画を残す。"
+            },
+            {
+              "panel": 8,
+              "notes": "編集卓のモニターに空席が見える。リナの右手に電話、左時計、橙のシャツ、四粒の飾り。L023中に出すと答えが先に見える。"
+            },
+            {
+              "panel": 9,
+              "notes": "両黒帯の内側に左の木像、右から赤い帽子を持ち上げる指。イネスの三つ編み、レンの右前腕の絆創膏、映写機とスピーカー。左から像を置く手は映っていないが、持ち上げる瞬間に対応。L025中には拡大解除の結果を見せない。"
+            },
+            {
+              "panel": 10,
+              "notes": "台詞なし。機材ケース二つ、石畳の水面に二つの窓。腰から下と反射を上下の寄りとして読む。単一遠近では水たまりが高く見えうる。"
             }
           ]
         }

@@ -157,8 +157,17 @@ with sync_playwright() as pw:
                         n.matches('.dialogue') ? 'line' : 'text'))""")
                 for j, group in enumerate(ep['art']['scenes']):
                     late=len(group) if j+1 in ep['art'].get('afterDialogueScenes',[]) else sum(bool(p.get('afterDialogue')) for p in group)
-                    early=len(group)-late
-                    expected=([early] if early else [])+['text']+['line']*len(ep['scenes'][j]['lines'])+([late] if late else [])
+                    early=len(group)-late-sum('beforeLine' in p for p in group)
+                    expected=([early] if early else [])+['text']
+                    for k in range(1,len(ep['scenes'][j]['lines'])+1):
+                        cue=sum(p.get('beforeLine')==k for p in group)
+                        if cue:
+                            expected.append(cue)
+                        expected.append('line')
+                    if late:
+                        expected.append(late)
+                    if eid=='pe-10' and j in (7,8):
+                        assert expected==['text','line',1,'line']
                     assert timing[j]==expected,(eid,j,timing[j],expected)
                 if eid=='sg-01' and 3 in ep['art'].get('afterDialogueScenes',[]):
                     assert page.locator('.scenes .scene').nth(2).locator('.dialogue').count()==2

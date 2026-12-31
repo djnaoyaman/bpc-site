@@ -47,8 +47,8 @@ def approved_manga(ep, m):
             and m["artDirection"]["version"] == m["version"]
             and ep.get("artReview", {}).get("status") == "pass"
             and m.get("afterDialogueScenes", []) == ep["art"].get("afterDialogueScenes", [])
-            and [[(p["panel"], p["alt"], p.get("afterDialogue", False)) for p in s] for s in m["scenes"]]
-            == [[(p["panel"], p["alt"], p.get("afterDialogue", False)) for p in s] for s in ep["art"]["scenes"]])
+            and [[(p["panel"], p["alt"], p.get("afterDialogue", False), p.get("beforeLine")) for p in s] for s in m["scenes"]]
+            == [[(p["panel"], p["alt"], p.get("afterDialogue", False), p.get("beforeLine")) for p in s] for s in ep["art"]["scenes"]])
 
 
 def packets(folders, ids, limit):
@@ -103,6 +103,8 @@ def packets(folders, ids, limit):
                         and f.is_file() and sha(f) == a["sha256"], "Art digest/path mismatch")
                 scenes[f"{eid}-s{i:02}"]["panels"].append(
                     {"url": f.as_uri(), "alt": panel["alt"], "sha256": a["sha256"]})
+                if "beforeLine" in panel:
+                    scenes[f"{eid}-s{i:02}"].setdefault("panelCues", []).append([a["panel"],panel["beforeLine"]])
                 if panel.get("afterDialogue"):
                     scenes[f"{eid}-s{i:02}"].setdefault("trailingPanels", []).append(a["panel"])
                 ordered.append(a["panel"])
@@ -181,7 +183,7 @@ HTML = '''<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <section><h2 id="title"></h2><p id="meta"></p><audio id="audio" controls preload="none"></audio><p id="measured" role="status"></p>
 <label>原稿を見る前に、聞こえた英文を記録 <textarea id="heard"></textarea></label>
 <button id="reveal" disabled>原稿・漫画を表示</button>
-<div id="context" hidden><p id="en" lang="en"></p><p id="ja"></p><p id="narration"></p><div id="panels"></div>
+<div id="context" hidden><p id="en" lang="en"></p><p id="ja"></p><p id="narration"></p><div id="lead"></div><div id="panels"></div>
 <label><input id="pronunciation" type="checkbox">発音・明瞭さを確認</label>
 <label><input id="naturalness" type="checkbox">自然な間・演技を確認</label>
 <label><input id="identity" type="checkbox">配役・声の一貫性を確認</label>
@@ -208,7 +210,7 @@ function progress(){
   get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+n+"・要修正 "+(reviews.size-n)+"・残 "+(lines.length-reviews.size);
   get("pending").disabled = !lines.some((c, i)=>i!==idx&&!reviews.has(key(c)));
 }
-function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,...(c.scene.trailingPanels?{trailingPanels:c.scene.trailingPanels}:{}),panelSha256:c.scene.panels.map(p=>p.sha256)}}
+function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,...(c.scene.trailingPanels?{trailingPanels:c.scene.trailingPanels}:{}),...(c.scene.panelCues?{panelCues:c.scene.panelCues}:{}),panelSha256:c.scene.panels.map(p=>p.sha256)}}
 function validTime(t,d){
   return Number.isFinite(t)&&Number.isFinite(d)&&d>0&&t>0&&
     t>=Math.max(d-.35,d*.9)-.00501&&t<=d+.00501;
@@ -226,7 +228,7 @@ function openLine(){
   const others=(data.crossBatchVoiceReuse[c.candidateVoice]||[]).filter(x=>x!==c.voiceIdentity);
   if(others.length)get("meta").textContent+=" · 同一候補声の他役（要比較） "+others.join(" / ");
   get("heard").readOnly=false;get("heard").value=""; get("notes").value="";get("reveal").disabled=true;
-  get("context").hidden=true; get("panels").replaceChildren();
+  get("context").hidden=true; get("panels").replaceChildren(); get("lead").replaceChildren();
   for(const k of [...checks,"attested"]) get(k).checked=false;
   get("prev").disabled=idx===0;get("next").disabled=idx===lines.length-1;progress();
   say(reviews.has(key(c))?"下書き済み。再検品で上書きできます。":"最初から最後まで音声を聞いてください。");
@@ -251,6 +253,19 @@ get("reveal").onclick=()=>{
   if(revealed)return;
   blindText=get("heard").value.trim();get("heard").readOnly=true;revealed=true;
   const c=lines[idx]; get("en").textContent=c.en;get("ja").textContent=c.ja;get("narration").textContent=c.scene.text+(c.scene.afterDialogue?" 【この絵は場面の最後の台詞の後に表示】":"");
+  if(c.scene.panelCues){
+    const pos=c.ep.clips.filter(x=>x.sceneId===c.sceneId).findIndex(x=>x.lineId===c.lineId)+1;
+    for(const [panel,turn] of c.scene.panelCues){
+      get("narration").textContent+=" 【第"+panel+"コマはこの場面の"+turn+"番目の台詞の直前に表示】";
+      if(pos<turn&&panel>1){
+        const prev=Object.values(c.ep.scenes).flatMap(s=>s.panels)[panel-2];
+        const img=document.createElement("img");img.src=prev.url;img.alt=prev.alt;
+        get("narration").textContent+=" 【現在は第"+(panel-1)+"コマまで。次の絵は比較用】";
+        img.style.maxWidth="100%";get("lead").append(img);
+        break;
+      }
+    }
+  }
   if(c.scene.trailingPanels)get("narration").textContent+=" 【第"+c.scene.trailingPanels.join("・")+"コマは最後の台詞の後に表示】";
   for(const p of c.scene.panels){const img=document.createElement("img");img.src=p.url;img.alt=p.alt;get("panels").append(img)}
   get("context").hidden=false;
@@ -258,7 +273,7 @@ get("reveal").onclick=()=>{
 function record(recommendation){
   const c=lines[idx], reviewer=get("reviewer").value.trim(), heard=blindText, notes=get("notes").value.trim();
   const flags=Object.fromEntries(checks.map(k=>[k,get(k).checked]));
-  const panelOK=[...get("panels").children].length===c.scene.panels.length&&[...get("panels").children].every(im=>im.complete&&im.naturalWidth>0);
+  const panelOK=[...get("lead").children].every(im=>im.complete&&im.naturalWidth>0)&&[...get("panels").children].length===c.scene.panels.length&&[...get("panels").children].every(im=>im.complete&&im.naturalWidth>0);
   if(!played||!audio.ended||!validTime(Math.round(total*100)/100,c.seconds)||!revealed||!reviewer||!heard||get("heard").value.trim()!==heard||!get("attested").checked||
      (recommendation==="accept"&&(!checks.every(k=>flags[k])||!panelOK))||
      (recommendation==="revise"&&!notes)){say("実聴、検品担当、聞き取り、確認項目、画像表示、または修正メモが未完です。");return}
@@ -290,7 +305,7 @@ get("resume").onchange=async event=>{
     const staged=new Map(), avail=new Map(lines.map(c=>[key(c),c]));
     for(const r of d.records){
       const c=avail.get(key(r));
-      if(!c||staged.has(key(r))||!Object.entries(proof(c)).every(([k,v])=>same(r[k],v))||
+      if(!c||staged.has(key(r))||!same(r.panelCues,c.scene.panelCues)||!Object.entries(proof(c)).every(([k,v])=>same(r[k],v))||
          !["accept","revise"].includes(r.recommendation)||typeof r.reviewer!=="string"||!r.reviewer.trim()||
          typeof r.heard!=="string"||!r.heard.trim()||typeof r.notes!=="string"||r.attested!==true||
          !validTime(r.playbackObservedSeconds,c.seconds)||!r.checks||

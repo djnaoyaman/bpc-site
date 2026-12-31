@@ -19,7 +19,7 @@ import {episodes,dialogue,phrases} from '../data/content.mjs';
  fake.audio.approval.mediaSha256=mediaDigest(fake);
  checkAudioApproval('test-01',fake);
  for(const change of [
-  r=>r.manga.scenes[0][0].afterDialogue=true,r=>r.manga.afterDialogueScenes=[1],r=>r.audio.review=true,r=>r.audio.review='Private stage only',r=>r.audio.approval.independentListeners=1,
+  r=>r.manga.scenes[0][0].beforeLine=2,r=>r.manga.scenes[0][0].afterDialogue=true,r=>r.manga.afterDialogueScenes=[1],r=>r.audio.review=true,r=>r.audio.review='Private stage only',r=>r.audio.approval.independentListeners=1,
   r=>r.audio.approval.rights=false,r=>r.audio.approval.lines=[],r=>r.manga.assets[0].sha256='4'.repeat(64),
   r=>r.scriptSha256='5'.repeat(64),r=>r.audio.assets[0].sha256='6'.repeat(64),
   r=>{r.audio.assets[0].path+='#bad';r.audio.approval.mediaSha256=mediaDigest(r)}
@@ -245,6 +245,15 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   if(qa.version==='eg-09-manga-v1'){
    assert.deepEqual(ep.art.scenes.map(scene=>scene.map(p=>p.panel)),Array.from({length:10},(_,i)=>[i+1]));
    assert.deepEqual(ep.scenes.map(scene=>scene.lines.length),Array(10).fill(2));
+  }
+  if(qa.version==='pe-10-manga-v1'){
+   const cues=s=>s.map(g=>g.map(p=>[p.panel,p.beforeLine??0]));
+   assert.deepEqual(cues(ep.art.scenes),cues(release.manga.scenes));
+   assert.deepEqual(cues(ep.art.scenes),Array.from({length:10},(_,i)=>[[i+1,i===7||i===8?2:0]]));
+   assert.equal(ep.scenes.slice(0,7).flatMap(s=>s.lines).length,22);
+   assert.deepEqual(ep.scenes.slice(7).map(s=>s.lines.length),[2,2,0]);
+   assert.match(ep.scenes[7].lines[1].en,/empty chair/);
+   assert.match(ep.scenes[8].lines[1].en,/lift the brim/);
   }
   const revisedPanels={
    'in-14-manga-v2':['in-14-manga-v1',[5]],

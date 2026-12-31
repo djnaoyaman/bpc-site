@@ -15,7 +15,7 @@ if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseM
 const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
- 'mx-01','mx-02','mx-03','mx-04','mx-05','mx-06','mx-07','mx-08','mx-09','mx-10','mx-11','mx-12','eg-02','kh-08','ma-08',
+ 'mx-01','mx-02','mx-03','mx-04','mx-05','mx-06','mx-07','mx-08','mx-09','mx-10','mx-11','mx-12','eg-02','kh-08','ma-08','pe-02',
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
  'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06','ma-07','ma-10','ma-11','ma-12',
@@ -116,6 +116,11 @@ for(const [id,release] of Object.entries(releaseManifest.episodes)){
     scenes.flat().length!==assets.length||
     scenes.flat().some((panel,index)=>panel?.panel!==index+1||!nonempty(panel.alt))){
   throw Error('Invalid reviewed panel mapping '+id+' '+manga.version);
+ }
+ // The phone image and the reveal belong to the same exchange.
+ if(manga.version==='eg-01-manga-v1'&&(id!=='eg-01'||scenes.length!==10||
+    scenes.some((scene,k)=>scene.length!==(k===1?2:1)))){
+  throw Error('Missing Giza photograph or reveal '+id);
  }
  if(dedicatedPanelEpisodes.has(id)&&scenes.some(scene=>scene.length!==1)){
   throw Error('Expected one reviewed panel per scene '+id+' '+manga.version);

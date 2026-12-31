@@ -33895,6 +33895,466 @@
         }
       },
       "published": false
+    },
+    "eg-01": {
+      "scriptSha256": "7fe88d7ec31d19ce892bb94794a98175e6c6a646a599105bdca7dc4aa563b7b8",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンとマリアムが水を前に、屋上の青いシャツの下を見る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "携帯の写真には洗濯物が並び、青いシャツの左袖がピラミッドの頂を隠している。"
+            },
+            {
+              "panel": 3,
+              "alt": "主人が椅子を引くと、風が袖を上げて頂が現れる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "マリアムが衣装袋を足元に引き寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "食堂の主人が揉み手に転じ、卓をたたいたマリアムの前でレンが水を吹く。遠い屋根越しに頂が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "携帯の舞台写真。青布の戸の向こうから父が娘を迎える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "パンから豆を落とすレンと、パンで豆をすくうマリアム。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "開いた戸から砂が流れ、マリアムが刺繍の袖ごと衣装袋を膝に上げる。向こうの屋上で青シャツがはためく。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "古い集合写真を横向きに見せるマリアム。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "画面の端に青幕と白髪。横からスプーンが伸びる。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "レンが宿で目覚ましを合わせる。"
+            }
+          ]
+        ],
+        "version": "eg-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T13:43:15+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R114 独立原寸検品と監督の通読。食堂の格子の影と写真の中の影を分け、袖が風を受けて頂が現れる時間を二枚で見せる。マリアムの低い結び髪と赤茶の襟は第100話につながる。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-01.webp",
+            "sha256": "01e479722aef6830cac0e65d6b171436ce48cc7307fdfdd5865ebde0b845d5bf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-02.webp",
+            "sha256": "f9cfd0d826ffb4609b16757ed9bae4000665ac01bdfa984cda57fd4ec4857b7d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-03.webp",
+            "sha256": "9b69145ba994d8f0d478613a66b50753616bff5bf57ca76372e463dd75e159f3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-04.webp",
+            "sha256": "1862d505d46e92746c0ab3b76d27c795c497befe0a5b308d2ddf279174b8a3e0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-05.webp",
+            "sha256": "5dd676ab3e1565c214b50678084a6b73b1ef1dd8355141d83a3ad44d4fd76070",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-06.webp",
+            "sha256": "d40cac456dd9741c3b0d110b6b1bf3fe9c4a4ddc352387770eea0c6c013bfd65",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-07.webp",
+            "sha256": "e746b4e6eba2a65b73be1e5431b87a61cb361920f616e2f440b84ea968715550",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-08.webp",
+            "sha256": "07522d25a9549e527ab97d633d2f44637c2a97dff1625f2044283c863d04c1b9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-09.webp",
+            "sha256": "7bffbfcdb220b5abfdd759d9da17e52710b6196108e0cd8ff08fc272aaf9a3fa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-10.webp",
+            "sha256": "624b8db74beefe71c2fab21bf127a98ca1cdc4b60b271b858f3db9ff3509bbb5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/eg-01-manga-v1/panel-11.webp",
+            "sha256": "551d88d1f9b637a1b2daea85bac9d2eec4387eb6e2bae7dabc4e6f6da79f7db2",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T13:43:15+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "食堂の格子の影と写真の中の影を分け、袖が風を受けて頂が現れる時間を二枚で見せる。マリアムの低い結び髪と赤茶の襟は第100話につながる。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R114",
+            "vermeer-08-p03",
+            "eg-02",
+            "ma-12"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "卓上の水と二人の視線。奥の屋根に小さな頂。"
+            },
+            {
+              "panel": 2,
+              "notes": "携帯の横長の枠内では青い左袖が頂を隠す。"
+            },
+            {
+              "panel": 3,
+              "notes": "椅子を引く主人の手と持ち上がる袖の間から頂がのぞく。"
+            },
+            {
+              "panel": 4,
+              "notes": "マリアムの金の耳輪、足元に抱き寄せる衣装袋。"
+            },
+            {
+              "panel": 5,
+              "notes": "差し出した主人の両手、卓をたたく手、レンの口から飛ぶ水。"
+            },
+            {
+              "panel": 6,
+              "notes": "縦の写真。客席を指で覆い、青い幕の間に父と娘を残す。"
+            },
+            {
+              "panel": 7,
+              "notes": "豆がレンのパンを抜ける。マリアムのパンにはくぼみ。"
+            },
+            {
+              "panel": 8,
+              "notes": "風で髪が流れる。膝の上の袋と刺繍の白い肘。"
+            },
+            {
+              "panel": 9,
+              "notes": "集合写真を横向きに持ち、皿のそばで画面を指す。"
+            },
+            {
+              "panel": 10,
+              "notes": "子供が青幕を上げる。写真の外では匙が残りの豆をすくう。"
+            },
+            {
+              "panel": 11,
+              "notes": "宿の窓の夜色と照明を分け、両手の間に目覚ましを残す。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "pe-02": {
+      "scriptSha256": "c92c199914cf123ff2308f10323ae1f4d90bf34540dc42db34b7d90e49f8feb5",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "青い戸口に白い犬が眠る。サン・ブラスの狭い坂でレンが壁に寄る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "両手を広げたレンをすり抜けて白い犬が職人の足元へ向かう。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "手帳をのぞく二人の前に、布を首に巻いたエレナが三脚を担いで現れる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "職人が机の上の小さな木像をそっと傾ける。木の男は帽子を取ってお辞儀している。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "職人は木像の足を直す。エレナの三脚は壁際に置いたまま。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "一台の携帯に職人とレンが左右から耳を寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "包み紙に描いた横長の枠の両端を黒く塗り、エレナが上映時の見え方を説明する。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "横長の携帯画面で左から木像を支える手と、右から帽子をつまむ手が向かい合う。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "首に巻いた布の結び目が二つに増え、レンは二本の指を立てる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "椅子の脚と差し金、開いた紙の折り跡を見比べるレン。"
+            }
+          ]
+        ],
+        "version": "pe-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T13:43:15+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R114 独立原寸検品と監督の通読。坂の強い斜光を彫刻刀と木屑に引き継ぐ。枠から消えた手を紙と映像で対比し、二つの結び目から椅子の寸法へつなぐ。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-01.webp",
+            "sha256": "70b8a82986a9a159aeb44257e2b01d52f8eb08764f7f5edcc1ad90c0eaafbb97",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-02.webp",
+            "sha256": "5b501c59bc9f4a62e20f627aa01100b64e9398972574633101db7e807448a1c1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-03.webp",
+            "sha256": "39146d571407760f3b97cab61e144abdc9330a90465780b3e160351b3c193294",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-04.webp",
+            "sha256": "835443af3b076c893567a03a2573f01efd6cbd4c9fab6362c1da0d3d89e0436b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-05.webp",
+            "sha256": "222c0402c45d318d42f1cdf455ca9d2c0ae8c74d3c8e856b85a92eb86582b058",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-06.webp",
+            "sha256": "e20e439b35a2e1477f72ea194ba457081288851329ebf87a7ff633bf6daf0c01",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-07.webp",
+            "sha256": "15a64935a8d59abd14e802deaf8626f72746fcdd011f48352b7f7973ee5fdf06",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-08.webp",
+            "sha256": "1059c437e0920cad12ee78bc065e0a743c24f3dd2a927cc487cfd2e18a977b16",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-09.webp",
+            "sha256": "9b38aef253f9771de2d2f97e83df07f309f68bc1339a94031264893487f2fbc4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/pe-02-manga-v1/panel-10.webp",
+            "sha256": "c5a484b82880f9422405ec519027a0e40087f4598380fac4b48aff74e060cc29",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "pe-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T13:43:15+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "坂の強い斜光を彫刻刀と木屑に引き継ぐ。枠から消えた手を紙と映像で対比し、二つの結び目から椅子の寸法へつなぐ。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R114",
+            "vermeer-08-p03",
+            "mx-12",
+            "mx-11"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "花と格子の右に青い戸。白い犬はまだ丸まっている。"
+            },
+            {
+              "panel": 2,
+              "notes": "開いた両腕を抜けた白い犬の鼻先に職人の靴。"
+            },
+            {
+              "panel": 3,
+              "notes": "見開きの道と仔犬三匹。三脚は肩、赤い布は一結び。"
+            },
+            {
+              "panel": 4,
+              "notes": "木像の帽子と小指の間に光。レンの右手に絆創膏。"
+            },
+            {
+              "panel": 5,
+              "notes": "三脚は壁際。職人の刃が木の靴底に当たる。"
+            },
+            {
+              "panel": 6,
+              "notes": "一台の携帯をはさんで二人の目が閉じる。"
+            },
+            {
+              "panel": 7,
+              "notes": "エレナは左手で紙を押さえ、右手の鉛筆で枠の端を示す。"
+            },
+            {
+              "panel": 8,
+              "notes": "青灰の映像では木像を持つ手と帽子の手が両端に残る。"
+            },
+            {
+              "panel": 9,
+              "notes": "結び目は二つ。レンは右手で二を示し、エレナは椅子を見る。"
+            },
+            {
+              "panel": 10,
+              "notes": "無言。椅子の脚と差し金に寄り、折った紙と手帳を分ける。"
+            }
+          ]
+        }
+      },
+      "published": false
     }
   }
 }

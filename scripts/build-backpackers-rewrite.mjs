@@ -94,7 +94,16 @@ function registerPanels(id,art){
   if(!Number.isInteger(asset.width)||!Number.isInteger(asset.height)||asset.width<900||asset.height<600){
    throw Error('Panel dimensions '+id+' '+asset.path);
   }
-  registerStoryArt(id,asset,asset.panel,art.version);
+  // Preserve the original panel identity when a reviewed insert shifts later positions.
+  let identity=asset.panel;
+  if(id==='in-14'&&art.version==='in-14-manga-v3'){
+   const old=releaseManifest.episodes[id].previousManga.find(m=>m.version==='in-14-manga-v2');
+   identity=index===5?'tea-table':index>5?index:index+1;
+   if(old?.assets.length!==8||art.assets.length!==9||
+      asset.sha256!==(index===5?'6caf8f828fb972d8a3ca44e1f54e3fb87e5a4debf6fc579956c209111a808c18':old.assets[identity-1].sha256))
+    throw Error('Unexpected panel at the tea table '+art.version);
+  }
+  registerStoryArt(id,asset,identity,art.version);
  }
 }
 for(const [id,release] of Object.entries(releaseManifest.episodes)){
@@ -122,8 +131,8 @@ for(const [id,release] of Object.entries(releaseManifest.episodes)){
     scenes.some((scene,k)=>scene.length!==(k===1?2:1)))){
   throw Error('Missing Giza photograph or reveal '+id);
  }
- if(dedicatedPanelEpisodes.has(id)&&scenes.some(scene=>scene.length!==1)){
-  throw Error('Expected one reviewed panel per scene '+id+' '+manga.version);
+ if(dedicatedPanelEpisodes.has(id)&&scenes.some((scene,k)=>scene.length!==(id==='in-14'&&manga.version==='in-14-manga-v3'&&k===4?2:1))){
+  throw Error('Unexpected reviewed panel count for scene '+id+' '+manga.version);
  }
  if(!qa||qa.revision!==ART_DIRECTION||qa.version!==manga.version||!['pass','recheck'].includes(qa.status)||
     !nonempty(qa.checkedAt)||!nonempty(qa.notes)||!Array.isArray(qa.references)||!qa.references.length||

@@ -230,6 +230,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(ep.art.scenes[2].map(p=>[p.panel,!!p.afterDialogue]),[[5,false]]);
   }
   if(qa.version==='eg-04-manga-v1')assert.deepEqual(ep.art.afterDialogueScenes,[2],'Show lemon after the choice');
+  if(qa.version==='in-14-manga-v3'){
+   const old=release.previousManga.find(x=>x.version==='in-14-manga-v2');
+   assert.equal(old.scriptSha256,release.scriptSha256);
+   assert.deepEqual(release.manga.assets.filter(x=>x.panel!==6).map(x=>x.sha256),old.assets.map(x=>x.sha256));
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),[[1],[2],[3],[4],[5,6],[7],[8],[9]]);
+   assert.match(ep.scenes[4].lines[1].en,/blue one/);
+   assert.match(ep.art.scenes[4][1].alt,/青いペン/);
+  }
   const revisedPanels={
    'in-14-manga-v2':['in-14-manga-v1',[5]],
    'th-12-manga-v7':['th-12-manga-v1',[2,3,4,5,7,8]],
@@ -1024,11 +1032,12 @@ for(const id of [
  assert.ok(manga,'Missing reviewed manga '+id);
  const ep=scripts.find(e=>e.id===id);
  assert.equal(manga.scenes.length,ep.scenes.length,'Reviewed scene count '+id);
+ const tea=id==='in-14'&&manga.version==='in-14-manga-v3';
  for(const [index,scene] of manga.scenes.entries()){
-  assert.deepEqual(scene.map(p=>p.panel),[index+1],'Reviewed panel order '+id+' scene '+(index+1));
+  assert.deepEqual(scene.map(p=>p.panel),tea&&index===4?[5,6]:[index+1+Number(tea&&index>4)],'Reviewed panel order '+id+' scene '+(index+1));
  }
- assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length,'Distinct reviewed panels '+id);
- assert.equal(new Set(manga.scenes.flat().map(p=>p.alt.normalize("NFKC").trim())).size,ep.scenes.length,"Distinct panel descriptions "+id);
+ assert.equal(new Set(manga.assets.map(asset=>asset.sha256)).size,ep.scenes.length+Number(tea),'Distinct reviewed panels '+id);
+ assert.equal(new Set(manga.scenes.flat().map(p=>p.alt.normalize("NFKC").trim())).size,ep.scenes.length+Number(tea),"Distinct panel descriptions "+id);
 }
 // R54: current-script revisions are bound to actual review panels, not new art.
 for(const [id,panels] of [

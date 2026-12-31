@@ -11602,7 +11602,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "86853de45d8adf532f608b5298985bd5b8a43ffe8f1fb368c2bee6f59f11c8c0",
@@ -11934,7 +11934,10 @@
           ],
           "mediaSha256": "829112e6a38fcec4e8ae4098c4651f99f9f3d29af91fc5249b29286b18e9ab2a"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T16:03:56+09:00",
+      "publicCommit": "936347fe47525563d2b731fcdf41b729dfc25007",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-06"
     },
     "th-07": {
       "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2",
@@ -14693,7 +14696,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "3aa6f833dcf397c429eddeb4bbe1dffc00b3b9e6423df5ecf2d5b4340bbcf052",
@@ -15085,7 +15088,10 @@
           ],
           "mediaSha256": "e402eb24d7808da7ac0b438f9dd07b4e60bf5196d8edd65c2ccd4ba21136a3e5"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T16:03:56+09:00",
+      "publicCommit": "936347fe47525563d2b731fcdf41b729dfc25007",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-01"
     },
     "kh-02": {
       "scriptSha256": "00ebe21f8a630a7c7b401e6bf690f6862c3aaf52f133c4fbacfb132e4bfc23dd",
@@ -30947,7 +30953,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-01-audio-kokoro-v1-5a9c6d0078c2311c",
         "format": "lines",
@@ -31199,7 +31205,10 @@
           ],
           "mediaSha256": "dacf0d19180da9eb11f5579a356d685761af09f1cc6a6ba1f96b1295d6978cf8"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T16:03:56+09:00",
+      "publicCommit": "936347fe47525563d2b731fcdf41b729dfc25007",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-01"
     },
     "mx-03": {
       "scriptSha256": "243b4fed2188db4853e8ed193532b23482608b8dbd290c0dd369bae188b930fa",
@@ -34350,7 +34359,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "ma-08-audio-kokoro-v1-0592ca8b7b998d51",
         "format": "lines",
@@ -34602,7 +34611,10 @@
           ],
           "mediaSha256": "d5144014538ef6900ac5e65ee03349acb0993559a2ef935fd34d036c172fac1a"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T16:03:56+09:00",
+      "publicCommit": "936347fe47525563d2b731fcdf41b729dfc25007",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#ma-08"
     },
     "mx-12": {
       "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
@@ -35796,6 +35808,414 @@
             {
               "panel": 11,
               "notes": "閉じた門を背に車窓を挟んで握り直す。リナの白い玉は四つ。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "eg-03": {
+      "scriptSha256": "38e960e476fd369b2d1de16e4dd176ac40c266edd625f0f063b6315cb8030da6",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ユースフが足台を左手で押さえ、マリアムが高い棚に残った四角い跡と紙の端をのぞき込む。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "棚の前で、マリアムとユースフの手が、書き込みの途切れた搬出控えを受け渡す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "青い印と空の署名欄がある紙をレンが持ち、ユースフが手帳の寸法を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "マリアムが棚をたたき、ユースフの髪に埃が降る。レンが控えと手帳を持ったまま見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンが腕時計をしたユースフの左手のささくれを毛抜きでつまみ、マリアムが髪の埃を払う。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ユースフが代金を数え、マリアムはもう一通の封筒を手にする。レンは財布に手を掛ける。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "財布の横に置いた劇団の写真に子どもと床屋が写り、隣の携帯には青い幕の継ぎが大きく映る。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "木箱に紙コップが三つ。二人が掲げた白布の上で、ユースフが両手で窓を作る。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "レンが白布をしまうとマリアムが端をつかみ、彼を見上げる。奥ではユースフが携帯を見ている。"
+            }
+          ]
+        ],
+        "version": "eg-03-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T15:57:21+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R116 独立原寸検品と監督の通読。棚に消えた長方形、控えの空欄、青幕の継ぎを順に追える。左からの斜光は棚板の奥で落ちる。手の寄りから三人の距離が戻る横長の第六場面まで、手帳、封筒、財布を区別。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f75810e9d4f33995a2bf6075d1384b028c4c2cd959298c4b1c0fe448a18f4674",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "aeef727f77581b4126083d335e24d0d8737240bf7dbf4967cdf067cb59c0e649",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "158386b41a1eab4c47e5c30e05d2ed9afe725b1f11fc7bfb177640800b4462fd",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3f1eec296ed475f0788d80b6f5ecd4e0b0327389f3bbed388760b100dabb6dc9",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "26e30137033bb66961a3c994cc86188a85023a5710f3e1ae163c19f34d902299",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1774,
+            "height": 887,
+            "sha256": "90b85b38655872b84e092da5cc6b0aeb7e0b35bf5d3b1e42d82609906d889975",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "e97e3c5f01d2b928fffe87a8c384eab162e481f7d9117c087d6dd4e169207a9f",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "7aa494030d663c7012cb03bde54a020c1f4fa1bdd92f11e99f2e222582a2af47",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "13d4b6ca73bb73ef8c58891660a2c0bd7f9b4674ba5c7417195d223df56aff52",
+            "path": "rewrite/versions/eg-03-manga-v1/panel-09.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T15:57:21+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "棚に消えた長方形、控えの空欄、青幕の継ぎを順に追える。左からの斜光は棚板の奥で落ちる。手の寄りから三人の距離が戻る横長の第六場面まで、手帳、封筒、財布を区別。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R116",
+            "vermeer-08-p03",
+            "eg-01",
+            "eg-02"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "高窓の格子と棚の影を分け、足台を支える左手から空いた棚へ視線が上がる。"
+            },
+            {
+              "panel": 2,
+              "notes": "紙を斜めに渡す二人の袖口と、下段の縄の撚りを描き分ける。"
+            },
+            {
+              "panel": 3,
+              "notes": "青い印の下の余白へ、手帳の矩形を指す手が対応。定規は卓上。"
+            },
+            {
+              "panel": 4,
+              "notes": "髪にかかる埃の粒が暗い棚板に抜ける。控えはレンの手元に残る。"
+            },
+            {
+              "panel": 5,
+              "notes": "左手首の時計と掌の向き、毛抜きの先を確認。背のポケットは鉛筆二本。"
+            },
+            {
+              "panel": 6,
+              "notes": "横長の棚を切らず三人を隔てる。封筒の紙の明度を離し、卓上の携帯を黒く置く。"
+            },
+            {
+              "panel": 7,
+              "notes": "小写真の青い背景が画面の糸の四角へつながる。革財布と端末に質感差。"
+            },
+            {
+              "panel": 8,
+              "notes": "白布の弛みと指で作る枠が干渉しない。木箱のカップは三つ。"
+            },
+            {
+              "panel": 9,
+              "notes": "布をしまうレンと端をつまむマリアムの視線が交差。三つのカップは左手前に残る。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "eg-06": {
+      "scriptSha256": "91461c06d1fc89309bf39bc8bd7d0fce6376c0f3c80dcd53e8727cc3707e9fff",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "東岸の階段で、携帯を下げたマリアムがレンを振り返る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "赤い船灯の手前で、紙箱の実を追う隣客とレンが一緒に傾く。レンはザックを膝へ。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "西岸で、レンが旅の二人を包みを持つマリアムの友人に紹介する。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "五人の食卓で携帯を見るマリアム。友人の手が包みの紐に戻る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "茶を二杯運ぶレンと、欄干で向き合うマリアム。窓の奥に友人がいる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "川沿いの外卓で、アスワン行きを調べるレンに眼鏡の旅行者が声をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "窓の向こうで二人が刺繍袖の白い糸を見つめる。レンは外から見守る。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "三人が船着き場に戻り、マリアムが通話しながら街灯の下で手を振る。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "帰りの船の四人。レンが携帯を下ろし、マリアムが肘でつつく。岸には友人が残る。"
+            }
+          ]
+        ],
+        "version": "eg-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T15:57:21+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R116 独立原寸検品と監督の通読。船灯の反射と窓枠で岸と船、外卓と室内を区別。包みを触る手から刺繍に伸びる手へつなぐ。帰路は四人の船と岸の友人が水面を挟む。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "52c7faae5ae44a40c382dbe69d431155e0cddb631bb7f7f4d77d62aa3bbbc662",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c7f5c799cf0efb735236ac47da94f04c49a34f6b830ba38abbb5ac97a8e42be5",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "9a19f97af11c7d9ab269acbe58fef70191b76d1388412699851026c42636823f",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "09be7c21e39def815b82346e09415a23c8832284c18cf975a477a76a6c88a76e",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "4db65c62179b943722391c8a9fc4165ad2b2ba394844ffbfef7839f292610f4d",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "c34efeee265aa8c59e11673bfd6bd3871a3a60a09bffd104e67d486d3b11dde6",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "2f04969bf06d8659b6afb5bdb49696769d3dc8aa0fa03f27d7fe3f793788c7de",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "2ec138a59d1c08fab28e5768c846eb896a761f3b93f27ad316a4be6a28623d46",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "211e5ac8638480ad1584a3feb9f8a8ef1a492af004862482849f2bfedce434d6",
+            "path": "rewrite/versions/eg-06-manga-v1/panel-09.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T15:57:21+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "船灯の反射と窓枠で岸と船、外卓と室内を区別。包みを触る手から刺繍に伸びる手へつなぐ。帰路は四人の船と岸の友人が水面を挟む。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R116",
+            "vermeer-08-p03",
+            "eg-01",
+            "eg-02"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "階段の収束と低い船着き場の高さに合わせ、背の二帯と振り返る横顔を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "赤い灯を奥に置き、箱の実に二人が傾く。膝上のザックが手前。"
+            },
+            {
+              "panel": 3,
+              "notes": "桟橋の五人に重ならないレンの掌が包みの持ち主を指す。"
+            },
+            {
+              "panel": 4,
+              "notes": "俯瞰に変えても眼鏡の客と黄土の袖は卓の対角。紐に戻る指が読める。"
+            },
+            {
+              "panel": 5,
+              "notes": "二杯のグラスを逆光で分ける。欄干の二人の間に窓内の友人と包み。"
+            },
+            {
+              "panel": 6,
+              "notes": "下からの端末光は顎に留め、左奥の眼鏡と船灯の反射を分離。"
+            },
+            {
+              "panel": 7,
+              "notes": "両端を持った袖の重みと白糸を中央に寄せる。窓越しのレンは手前の暗部。"
+            },
+            {
+              "panel": 8,
+              "notes": "右耳に携帯を当て、上げた左手の指が空に抜ける。岸の柱と綱で足場を確認。"
+            },
+            {
+              "panel": 9,
+              "notes": "肘と下げた端末を左右に置き、客二人を後席に残す。離れた岸に友人と白い結び目が見える。"
             }
           ]
         }

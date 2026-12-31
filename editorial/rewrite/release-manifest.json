@@ -9362,7 +9362,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "th-01-manga-v1",
@@ -9919,7 +9919,10 @@
           ],
           "mediaSha256": "110d5a108994c912f4c0d9dd984a7bcbba43eb5b35cc6e25fa77d542d60b0058"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T12:53:25+09:00",
+      "publicCommit": "2fc69437863cebc478f88b5539a8c2f57a74ddab",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-01"
     },
     "th-02": {
       "scriptSha256": "4a18eeb44ed458747597f749b6da2e4bd11673fc45e3dd970df72c272bac5126",
@@ -33407,6 +33410,486 @@
             {
               "panel": 14,
               "notes": "眠った配達員の左手に手袋を戻す。卓上の茶碗と花が前の場面をつなぐ。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "ma-08": {
+      "scriptSha256": "6d9f0b360d20feb4923a987359718776492df96b8b49c8fe68f957fd1e9d7013",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "イドリスが椅子を引き、サミアが上着を座面に置く。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "サミアが袖をまくる。イドリスの前に青と緑の陶片。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンの紙には余分な菱形が一つ。サミアの紙は青い星。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "二人が緑の陶片を板に並べる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "サミアがレシートに鉛筆で線を引く。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "サミアが鉛筆の消しゴムでレンの指をつつく。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "右の緑が板からはみ出す。レンは端材箱を寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "二人が同じ一片をつまんだまま見つめ合う。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "サミアは紙を受け取り、立ちかけたレンはザックの持ち手をつかむ。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "上着を着たサミアが席を移り、両手の指で枠を作る。"
+            }
+          ]
+        ],
+        "version": "ma-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T12:53:25+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R113 独立原寸検品と監督の通読。夜の店の灯と戸口の青を照合。紙から陶片に変わる厚み、伸びた手を見つめる間と、席を替えて星を囲む両手を追った。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-01.webp",
+            "sha256": "52e0da45cf0a910b5a2a46fda7e9da873d62be42df5ddf3c3d23404e59412dba",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-02.webp",
+            "sha256": "cb593d78db863f999f0ee68f635374215e013f03f4e3268ed3df769cd386d09f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-03.webp",
+            "sha256": "04104eabbdd6b7118a0008c107281e1ab6ef63b8ab97fb49aa194db49eccd2c5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-04.webp",
+            "sha256": "0061c52e1bf97303475b384a38f913248626f392d5d6226b54cac43a9d6238c0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-05.webp",
+            "sha256": "f82da5b37ac04b3bca661cb0dda071ed3c939fee80fd6d5c5c6daa2d8679b250",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-06.webp",
+            "sha256": "9d2765b2b2824fb593f7e9fd762d3c5b866a33e8fc0ab429f188d1f71c0f5f07",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-07.webp",
+            "sha256": "70bae7d7a7c3a3e9ee98e85ad0af5568826a22f898c2d77b0391fd1be1039653",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-08.webp",
+            "sha256": "38ca318a3147143563f9b8b7a9c1753c8294c3fff2f2c7cb083ca38b04e15099",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-09.webp",
+            "sha256": "0ddd88c77e02a07c3271ae8b89fd97635cf52fd8ce136ef315af43c229b10946",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-08-manga-v1/panel-10.webp",
+            "sha256": "5fb0f3725ed46268c3fc85c5acc1a88107304534059e4fa6c7f7d6abcab6cb84",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T12:53:25+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "夜の店の灯と戸口の青を照合。紙から陶片に変わる厚み、伸びた手を見つめる間と、席を替えて星を囲む両手を追った。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R113",
+            "vermeer-08-p03",
+            "ma-11",
+            "ma-07"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "イドリスが椅子を引く。サミアの上着は座面、手前の鞄に二帯と下の留め具。"
+            },
+            {
+              "panel": 2,
+              "notes": "上着を背に移し袖をまくる。陶片を置く両手の間を空ける。"
+            },
+            {
+              "panel": 3,
+              "notes": "左の余分な菱形と右の紙の八芒。笑いをこらえる顔を隠さない。"
+            },
+            {
+              "panel": 4,
+              "notes": "紙は外側へ。板の厚さと緑の六芒に落ちる影。"
+            },
+            {
+              "panel": 5,
+              "notes": "レシートに鉛筆で欄を引く。左の星の隙間は残る。"
+            },
+            {
+              "panel": 6,
+              "notes": "鉛筆の尻がレンの指に触れ、二人の視線が合う。"
+            },
+            {
+              "panel": 7,
+              "notes": "星は板を越す。手を出した先は陶片を収めた箱の縁。"
+            },
+            {
+              "panel": 8,
+              "notes": "一片をつまむ両側の指、下端の青、奥に退く二人。"
+            },
+            {
+              "panel": 9,
+              "notes": "紙を受け取るサミアと鞄を取るレン。右下の補修と二帯が見える。"
+            },
+            {
+              "panel": 10,
+              "notes": "サミアが上着を着て隣から眺める。両手で対角を囲んだ板を次の見本と区別。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-12": {
+      "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンとリナが一本ずつ指を立て、ルペが二脚の椅子から玉ねぎの袋をどける。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "帳面に二列の印をつけるイネスに、ルペが壁際の椅子のそばのコンセントを指さす。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが包みを預かる間に、イネスが手帳の余白に切れ目が三本あるパンを描く。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "青緑の車の窓から、包みを抱えたイネスがもう一度レンを呼び止める。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "短いドライバーと両手の絵のある紙袋を見つめ、レンが電話を耳に当てる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "ルペの前でレンがトラユーダの縁を両手で支えて持ち上げ、リナが見守る。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "膝にチーズを落としたレンが、ルペの描く花屋までの道を手帳に写す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "宿のカウンターでレンとリナがザックの継ぎの脇に出た糸に指を寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "広場の噴水の前で、レンが足を止めてリナに両手を開き、返事を待つ。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "噴水のそばで、菓子の袋を手から離したリナとレンが強く抱きしめ合う。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "隣の席が空いた車の中で、菓子の袋を膝に抱えたレンが窓に映る髪を直す。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "すれ違うバスの窓に山が映る。レンの指がイネスの描いたパンの下の道をたどる。"
+            }
+          ]
+        ],
+        "version": "mx-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T12:53:25+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R113 独立原寸検品と監督の通読。市場の鉄骨、車と噴水の反射光を比較。手の絆創膏、リナの首飾り、鞄の側袋と縫い目を追い、最後の無言二場面で手帳のパンへ戻る。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-01.webp",
+            "sha256": "fa43b11f0080b7c3983cc8dd4b14c97bd185428720bf34ded0d0a91e75929039",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-02.webp",
+            "sha256": "a99721c3d4e3cca3b5223c62c530d69c2c870c0947e76d8e2c1377aa728528f3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-03.webp",
+            "sha256": "920a2fbc40a069fa06ba6b06e0a2e6484676049b908641a02e14ea16adce2b07",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-04.webp",
+            "sha256": "2b5e1b16d6bace9b332e1bf8b5e33e90aaa02a2718d4add4df797684605c3091",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-05.webp",
+            "sha256": "de20a65f35c0015a770f1cb1204472db75987d81f307e465415ee8db9367baaa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-06.webp",
+            "sha256": "151d98a2029a604802291e00e470e8089d42c0da4808c26d6698cc119a7a8685",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-07.webp",
+            "sha256": "15c17609be7549d6cba3e4ba096dee2df18951b0bf1c336af4b58dcf06b3ff0e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-08.webp",
+            "sha256": "9e8d29159bb232a6a381c5d5e9a2b8ac9a2da5e00dd976b1084a10b247c5e99c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-09.webp",
+            "sha256": "44d98e3b294ce8743975eb7991d455700b45c6c5547a2d394b110c2029fa09ac",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-10.webp",
+            "sha256": "24615153135f69757ca12fb732e5bcd2342ba36932b0f2942d99940fa8b27430",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-11.webp",
+            "sha256": "83cf14f80e76bdbafd88a72072738cfa5c44fb25fa1420d4d739e36cd9b9991f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/mx-12-manga-v1/panel-12.webp",
+            "sha256": "f598aeb96781a78e7db912a8fed13d0978138501869f2f5d6831101aa5331869",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T12:53:25+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "市場の鉄骨、車と噴水の反射光を比較。手の絆創膏、リナの首飾り、鞄の側袋と縫い目を追い、最後の無言二場面で手帳のパンへ戻る。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R113",
+            "vermeer-08-p03",
+            "mx-11",
+            "mx-01"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "ルペが持ち上げる網袋と椅子。二人の指が一本ずつ上がる。"
+            },
+            {
+              "panel": 2,
+              "notes": "時差を書き分ける帳面と壁の差し口を示す指が離れる。"
+            },
+            {
+              "panel": 3,
+              "notes": "三本の切れ目のパンをイネスの右手が描く。包みはレン。"
+            },
+            {
+              "panel": 4,
+              "notes": "市松の車の窓が開く。イネスの手に戻った包みと編み髪。"
+            },
+            {
+              "panel": 5,
+              "notes": "短い赤い柄と紙の両手。レンの右手に絆創膏。"
+            },
+            {
+              "panel": 6,
+              "notes": "両手で支えた一切れ。リナの白い四粒が暗い襟に浮く。"
+            },
+            {
+              "panel": 7,
+              "notes": "俯瞰で花の印と手帳の角を比較。左の時計と膝のチーズ。"
+            },
+            {
+              "panel": 8,
+              "notes": "二本の帯、補修布の縁、向かい合う指の間の糸とリナの胸元。"
+            },
+            {
+              "panel": 9,
+              "notes": "側袋のボタンと縦の留め具。開いた掌と腕組みの間に噴水。"
+            },
+            {
+              "panel": 10,
+              "notes": "抱き合う二人の背中。リナの左時計、紙袋と仕事鞄は噴水の縁。"
+            },
+            {
+              "panel": 11,
+              "notes": "無言。空席と窓の横顔、耳へ上げた右手、割った菓子。"
+            },
+            {
+              "panel": 12,
+              "notes": "無言。バスの窓の山影とパンの下の道を指でたどる手帳。"
             }
           ]
         }

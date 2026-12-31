@@ -214,7 +214,17 @@ with sync_playwright() as pw:
                 button.click()
                 page.wait_for_function("src=>queuePlayer.src===src && queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[1].matches('.speaking')",arg=READ+clips[1]["path"],timeout=20000)
                 assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips[:2]]
-                button.click()
+                if eid in changed_audio and eid in {'th-03','eg-06'}:
+                    # Follow each real transition, including the ticket counter to telephone handoff.
+                    for j in range(2,len(clips)):
+                        page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",
+                                               arg=j,timeout=20000)
+                        assert page.evaluate('queuePlayer.currentSrc')==READ+clips[j]['path'],(eid,j)
+                    page.wait_for_function("()=>queuePlayer.ended && !document.querySelector('.dialogue.speaking') && document.querySelector('.listen-bar button').textContent==='もう一度聴く'",timeout=20000)
+                    assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips],eid
+                    print(f'PASS end-to-end {engine} {eid} {len(clips)} English lines and active dialogue',flush=True)
+                else:
+                    button.click()
                 assert page.evaluate('queuePlayer.paused')
                 page.evaluate('restorePlay()')
                 print(f'PASS playlist {engine} {eid}: first two English lines, pause/resume, active dialogue',flush=True)

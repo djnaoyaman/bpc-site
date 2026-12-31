@@ -15,7 +15,7 @@ if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseM
 const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
- 'mx-01','mx-02','mx-03','mx-04','mx-05','mx-06','mx-07','mx-08','mx-09','mx-10','mx-11','mx-12','eg-02','eg-03','eg-06','kh-08','ma-08','pe-01','pe-02','pe-03',
+ 'mx-01','mx-02','mx-03','mx-04','mx-05','mx-06','mx-07','mx-08','mx-09','mx-10','mx-11','mx-12','eg-02','eg-03','eg-04','eg-05','eg-06','eg-08','kh-08','ma-08','pe-01','pe-02','pe-03','pe-04',
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
  'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06','ma-07','ma-10','ma-11','ma-12',

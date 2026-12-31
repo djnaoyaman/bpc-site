@@ -10420,7 +10420,7 @@
       "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#th-02"
     },
     "th-03": {
-      "scriptSha256": "4ae89eb10a5310dc2fd129590a5066ab5f96782a6218067a4b6bb494544b4aad",
+      "scriptSha256": "6a61e6995eb7102dc6bcaf32d020d5fe0bf6d083f6428c7d7ce501d4e01b947d",
       "manga": {
         "version": "th-03-manga-v1",
         "format": "panels",
@@ -10596,7 +10596,142 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "th-03-audio-kokoro-v1-16392c058ef4f384",
+        "format": "lines",
+        "verified": true,
+        "review": "R118 独立二者の未改変原票と監督の全行実聴。駅員の問いとレンの返事を窓口でつなぎ、04から駅外の電話。ラットの気遣いとノックの証言を別の声で確認。控えと地図の後、階段は無言。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-03-l01",
+            "sceneId": "th-03-s01",
+            "speaker": "レン",
+            "en": "Would I have to change trains?",
+            "ja": "途中で乗り換えが必要ですか？",
+            "seconds": 2.154667,
+            "sha256": "2eca296786a18179391eb87df2ddb1d886b2394083eb179a70065452cff2a3e8",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l01.wav"
+          },
+          {
+            "lineId": "th-03-l02",
+            "sceneId": "th-03-s01",
+            "speaker": "駅員",
+            "en": "Tell me which train you're thinking of taking.",
+            "ja": "どの列車に乗るつもりか教えてください。",
+            "seconds": 2.421333,
+            "sha256": "62981840613f09a7f8909244185ba07781763dab4545339c01c884796e5e8a1c",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l02.wav"
+          },
+          {
+            "lineId": "th-03-l03",
+            "sceneId": "th-03-s01",
+            "speaker": "レン",
+            "en": "I'll come back when I've made up my mind.",
+            "ja": "予定が決まったらまた来ます。",
+            "seconds": 2.752,
+            "sha256": "cd49474d108710ea404417b10f7ad9ecf42823bc9565c7eee122d056927a6883",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l03.wav"
+          },
+          {
+            "lineId": "th-03-l04",
+            "sceneId": "th-03-s02",
+            "speaker": "ラット",
+            "en": "Are you sure you can spare another day?",
+            "ja": "本当にもう一日、時間を取れるの？",
+            "seconds": 2.662667,
+            "sha256": "907bd8347a6694ed32b91b9042da3f815d125753164b805b580742ed333aef09",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l04.wav"
+          },
+          {
+            "lineId": "th-03-l05",
+            "sceneId": "th-03-s02",
+            "speaker": "レン",
+            "en": "If I leave tonight, I know I'll spend the whole ride wondering what happened.",
+            "ja": "今夜出たら、列車の中でずっと箱のことを考えちゃうと思う。",
+            "seconds": 4.734625,
+            "sha256": "2a646b92bec610d39ebbc442755f3c033545a969a29b31152ba07f0a6f818264",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l05.wav"
+          },
+          {
+            "lineId": "th-03-l06",
+            "sceneId": "th-03-s02",
+            "speaker": "ラット",
+            "en": "Then come for a visit, not a shift. You owe yourself a holiday.",
+            "ja": "じゃあ遊びにおいで。働きに来なくていい。自分にも休みをあげなさい。",
+            "seconds": 4.212,
+            "sha256": "05cec18bdc56b72e59818669b8cc9f59635d88096edb34a96699038e7b045d65",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l06.wav"
+          },
+          {
+            "lineId": "th-03-l07",
+            "sceneId": "th-03-s03",
+            "speaker": "ノック",
+            "en": "I saw two crates. I didn't see who changed the label.",
+            "ja": "箱は二つ見た。誰が荷札を変えたかは見てない。",
+            "seconds": 2.974,
+            "sha256": "07198b26865acf113af73b36b44e5b05d23d210560cec63ed49ef12ca5215d21",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l07.wav"
+          },
+          {
+            "lineId": "th-03-l08",
+            "sceneId": "th-03-s03",
+            "speaker": "レン",
+            "en": "Got it. Let's write down only what you saw.",
+            "ja": "分かった。君が見たことだけ書こう。",
+            "seconds": 3.051333,
+            "sha256": "71a397d474339b0e5a417f83033e7009277cb3ffdbd7ae2933556c70ac93ff16",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l08.wav"
+          },
+          {
+            "lineId": "th-03-l09",
+            "sceneId": "th-03-s04",
+            "speaker": "ラット",
+            "en": "Now we know it's not just a missing crate.",
+            "ja": "これで、単に箱が行方不明になっただけじゃないと分かったね。",
+            "seconds": 2.934667,
+            "sha256": "b68304adafd31f71a556f302c8ee1068929463865586549cfc9682356da7cdcb",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l09.wav"
+          },
+          {
+            "lineId": "th-03-l10",
+            "sceneId": "th-03-s04",
+            "speaker": "レン",
+            "en": "Do you want me to help you check with the other shop?",
+            "ja": "もう一軒の店への確認も手伝おうか？",
+            "seconds": 2.88,
+            "sha256": "49a97db15a89e7c578561bae8ddd546a0b6665a90571ab0c906f7f322414d16e",
+            "path": "rewrite/versions/th-03-audio-kokoro-v1-16392c058ef4f384/th-03-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T18:48:01+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-03-l01",
+            "th-03-l02",
+            "th-03-l03",
+            "th-03-l04",
+            "th-03-l05",
+            "th-03-l06",
+            "th-03-l07",
+            "th-03-l08",
+            "th-03-l09",
+            "th-03-l10"
+          ],
+          "mediaSha256": "f9e5871e5b6623d6381663df8b3ddb75c848ddd17849d990251c39f6588f4f55"
+        },
+        "offscreenLines": [
+          "th-03-l04",
+          "th-03-l06"
+        ]
+      }
     },
     "th-04": {
       "scriptSha256": "195214d995883157be62a99fdfb05001a3f6ca85ae0b47e56cbba3a0f05c1375",
@@ -36496,6 +36631,1110 @@
             {
               "panel": 9,
               "notes": "肘と下げた端末を左右に置き、客二人を後席に残す。離れた岸に友人と白い結び目が見える。"
+            }
+          ]
+        }
+      },
+      "published": false,
+      "audio": {
+        "version": "eg-06-audio-kokoro-v1-5acb630a9afe65cf",
+        "format": "lines",
+        "verified": true,
+        "review": "R118 独立二者の未改変原票と監督の全行実聴。02の動詞 lives は三人称現在。街灯の冗談、招待への詫び、旅仲間からの着信と合流、帰りの船でアスワン行きを笑う二人の間を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "eg-06-l01",
+            "sceneId": "eg-06-s01",
+            "speaker": "レン",
+            "en": "Are we going to eat on the other side of the river?",
+            "ja": "対岸までごはんを食べに行くの？",
+            "seconds": 3.029333,
+            "sha256": "54e249d497467d7faa45f228f99ab7983336d523103872414288e84dee5c366e",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l01.wav"
+          },
+          {
+            "lineId": "eg-06-l02",
+            "sceneId": "eg-06-s01",
+            "speaker": "マリアム",
+            "en": "Yes. A friend of mine lives over there.",
+            "ja": "そう。向こう岸に友達が住んでるの。",
+            "seconds": 2.6273333333333335,
+            "sha256": "84ae6fe34151b47a0fa442bf742000b7e38f2bccf73cb3e95f0a3d877b0263fe",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l02.wav"
+          },
+          {
+            "lineId": "eg-06-l03",
+            "sceneId": "eg-06-s02",
+            "speaker": "レン",
+            "en": "Where should we meet if we get separated?",
+            "ja": "はぐれたら、どこで待ち合わせようか？",
+            "seconds": 2.709333,
+            "sha256": "37e0c34bbe0f12bd43e0c1b29573db5bd960cdb55fc62d4a9c1c654384724039",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l03.wav"
+          },
+          {
+            "lineId": "eg-06-l04",
+            "sceneId": "eg-06-s02",
+            "speaker": "マリアム",
+            "en": "Right where we get off. How about that streetlight? I don't think it'll sail away.",
+            "ja": "降りた所よ。あの街灯はどう？　あれなら船出しないでしょ。",
+            "seconds": 4.617333,
+            "sha256": "8a4b641fe68baaf419da621527a221c06751f3d441584c492caeeb6624a39462",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l04.wav"
+          },
+          {
+            "lineId": "eg-06-l05",
+            "sceneId": "eg-06-s03",
+            "speaker": "レン",
+            "en": "Do you think the restaurant could fit two more in?",
+            "ja": "お店、あと二人入れそうかな？",
+            "seconds": 2.88,
+            "sha256": "a190f7318159ff2fe5dfad5b363a36944927c15708dc358edf4baae9741a8371",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l05.wav"
+          },
+          {
+            "lineId": "eg-06-l06",
+            "sceneId": "eg-06-s03",
+            "speaker": "友人",
+            "en": "Let me call the place. I'm sure we can work something out.",
+            "ja": "店に電話してみるね。きっと何とかなるよ。",
+            "seconds": 3.168,
+            "sha256": "6fa7bb2db053c4aa8e1432c0ceaed68aef29ad07459a067a42d8c51be5c03689",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l06.wav"
+          },
+          {
+            "lineId": "eg-06-l07",
+            "sceneId": "eg-06-s04",
+            "speaker": "旅行者",
+            "en": "Can you get the curtain back in time?",
+            "ja": "幕は間に合いそうなの？",
+            "seconds": 2.345958,
+            "sha256": "481af1e31864a393395609a18bef194e56b2460063ad7554e9ebf1f42a01a4ad",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l07.wav"
+          },
+          {
+            "lineId": "eg-06-l08",
+            "sceneId": "eg-06-s04",
+            "speaker": "マリアム",
+            "en": "I don't know yet. But at least I know where to ask.",
+            "ja": "まだ分からない。でも少なくとも、聞く場所は分かったわ。",
+            "seconds": 2.756667,
+            "sha256": "3525ef242b9dfc40d3c020fc51e344e1fd5e79b706ca2d0b41fe266b96de2054",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l08.wav"
+          },
+          {
+            "lineId": "eg-06-l09",
+            "sceneId": "eg-06-s05",
+            "speaker": "レン",
+            "en": "I got carried away. I should've checked with you before inviting them.",
+            "ja": "つい調子に乗っちゃった。誘う前に君に聞くべきだったね。",
+            "seconds": 4.266667,
+            "sha256": "00a740d092a67612b3cd08635c76a7eeabf1775754c152436870bc89b6723d5a",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l09.wav"
+          },
+          {
+            "lineId": "eg-06-l10",
+            "sceneId": "eg-06-s05",
+            "speaker": "マリアム",
+            "en": "Give us half an hour. We have a year's worth of gossip to catch up on.",
+            "ja": "三十分ちょうだい。一年分のうわさ話がたまってるの。",
+            "seconds": 4.009958,
+            "sha256": "deac900a8b19e90af5e6ce62a26adc93a0b8d40f81a4f15f7d99316f0f277cf9",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l10.wav"
+          },
+          {
+            "lineId": "eg-06-l11",
+            "sceneId": "eg-06-s06",
+            "speaker": "旅行者",
+            "en": "Are you coming to Aswan with me now?",
+            "ja": "あれ、あなたも一緒にアスワンに行くの？",
+            "seconds": 2.348667,
+            "sha256": "22165ab59d26c33409fd8a69a18901d2c7fca2918e265d10f364065835e0a33f",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l11.wav"
+          },
+          {
+            "lineId": "eg-06-l12",
+            "sceneId": "eg-06-s06",
+            "speaker": "レン",
+            "en": "For about ten seconds there, I was.",
+            "ja": "今の十秒くらいは、行く気だった。",
+            "seconds": 2.410667,
+            "sha256": "5cc95bda70d2b044b0aead382c7ca0447d31b0326a2e4b6bf5a921f46bbaf248",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l12.wav"
+          },
+          {
+            "lineId": "eg-06-l13",
+            "sceneId": "eg-06-s07",
+            "speaker": "旅行者",
+            "en": "Want me to send you a picture from Aswan?",
+            "ja": "アスワンに着いたら写真を送ろうか？",
+            "seconds": 2.442667,
+            "sha256": "353860beee4096058c40456b1b0d324dfb8d8941c8f743a3183d4876c20c94ba",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l13.wav"
+          },
+          {
+            "lineId": "eg-06-l14",
+            "sceneId": "eg-06-s07",
+            "speaker": "レン",
+            "en": "Give me a couple of days. I'm still tempted.",
+            "ja": "二、三日待って。まだぐらついてるんだ。",
+            "seconds": 3.050667,
+            "sha256": "dc642953fa716ea16fa45c426b4bb3ec9b502b643c0311325f5ac542ec4452a0",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l14.wav"
+          },
+          {
+            "lineId": "eg-06-l15",
+            "sceneId": "eg-06-s08",
+            "speaker": "旅仲間",
+            "en": "I'm at the other landing. Go ahead if you need to.",
+            "ja": "別の船着き場に来ちゃった。急ぐなら先に行ってて。",
+            "seconds": 3.119333,
+            "sha256": "17169310f202cf9a4da7446847ad417fd553f6e779111fa13002965aa0eac5a5",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l15.wav"
+          },
+          {
+            "lineId": "eg-06-l16",
+            "sceneId": "eg-06-s08",
+            "speaker": "マリアム",
+            "en": "Stay where you are. I'm waving under the streetlight. Can you see me?",
+            "ja": "そこにいて。街灯の下で手を振ってるんだけど、見える？",
+            "seconds": 3.860625,
+            "sha256": "e2a96a29774641dca6a1cbdaa646e758078d62a1a5e0a1f359f71f1413e6fb67",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l16.wav"
+          },
+          {
+            "lineId": "eg-06-l17",
+            "sceneId": "eg-06-s09",
+            "speaker": "マリアム",
+            "en": "How far south did you get while I was talking?",
+            "ja": "私が話してる間にどこまで南に行ったの？",
+            "seconds": 2.716625,
+            "sha256": "7f9cfadbcad8d799498a308930077c7be3c81a50c834c88aaa0786503f6f0ec6",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l17.wav"
+          },
+          {
+            "lineId": "eg-06-l18",
+            "sceneId": "eg-06-s09",
+            "speaker": "レン",
+            "en": "Aswan and back. How many months did you catch up on?",
+            "ja": "アスワンまで往復。そっちは何か月分話せた？",
+            "seconds": 3.733333,
+            "sha256": "581b50f66ba1c7ad67d98f81ced575c1697a9f069f0ab4eca6b4ab91654229f0",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l18.wav"
+          },
+          {
+            "lineId": "eg-06-l19",
+            "sceneId": "eg-06-s09",
+            "speaker": "マリアム",
+            "en": "Two. She'll have to come and see me for the rest.",
+            "ja": "二か月分。続きはあの子に会いに来てもらうわ。",
+            "seconds": 2.575958,
+            "sha256": "d96b2b61f782e89951a6a236de375d003c17ac9d83babdcd377f4687c9ab0bc1",
+            "path": "rewrite/versions/eg-06-audio-kokoro-v1-5acb630a9afe65cf/eg-06-l19.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T18:48:01+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-06-l01",
+            "eg-06-l02",
+            "eg-06-l03",
+            "eg-06-l04",
+            "eg-06-l05",
+            "eg-06-l06",
+            "eg-06-l07",
+            "eg-06-l08",
+            "eg-06-l09",
+            "eg-06-l10",
+            "eg-06-l11",
+            "eg-06-l12",
+            "eg-06-l13",
+            "eg-06-l14",
+            "eg-06-l15",
+            "eg-06-l16",
+            "eg-06-l17",
+            "eg-06-l18",
+            "eg-06-l19"
+          ],
+          "mediaSha256": "1991a04d01dfcdf845cf919e6302d8140bebbe096f552bcc8a3abce2fa508b27"
+        },
+        "offscreenLines": [
+          "eg-06-l13",
+          "eg-06-l15"
+        ]
+      }
+    },
+    "eg-04": {
+      "scriptSha256": "db79a68cfe8964215d1d8de507124c1cbd2d62678f1265ecb23a71d5cea0c9fa",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "パン袋と弁当の汁、窓辺で眠るマリアム"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "フールの片側にレモンを搾る"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "旅のきっかけを問うマリアム"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "途中駅で荷棚のザックに手をかける"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "道順の紙を挟んだザックを膝に抱え、走る男を見送る"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "母の食卓と冷蔵庫の横の椅子"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "工房の丸椅子の上の箱と青い万力"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "弁当箱の蓋を台に連絡先を書く"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ルクソールの駅で青年がレンを起こす"
+            }
+          ]
+        ],
+        "version": "eg-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T18:48:45+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R118 独立原寸検品と監督の通読。窓の光が寝顔を朝と夜で入れ替える。降りるか迷うレンの腕、座席のザックと家で待つ二脚を、旅先の窓と携帯の枠でつなぐ。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b875e90e7da13fdcdd630d330cbd3be2140b56846b18ae093b7970d857586cab",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3f8d9255afa14f4eae32b88fd44a9db550b9dd272f2938a15e22af90f9af1918",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "0309a2349cdb1518bf40d28efb3bd38ce67a4f01bbec46061a63bec63b9b6118",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3697ffdf81b6cc5eedebd8abadd72dfce62d415617aaf8346b6fe55264ff7586",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "a80f2efbf07d436825f5a4229e080c672b3d2ca26a3928bd2ac48267c6ba2f40",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "050f360948408d27f2349379dfc7c1901f466e507d98f482dbcbb160b81e2554",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d48521d9a1482bd40f7b1c63473e20566564f0dc3f8e73dd2b1e991c0225770f",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "666336117c5f7f0364027cabee9e562c2cd493c494751303c6d08209aa33fada",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "33872244cf35be0ef5ac905e740876a57c44f648dfc7a2d87f04f3660f55e631",
+            "path": "rewrite/versions/eg-04-manga-v1/panel-09.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T18:48:45+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "窓の光が寝顔を朝と夜で入れ替える。降りるか迷うレンの腕、座席のザックと家で待つ二脚を、旅先の窓と携帯の枠でつなぐ。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R118",
+            "vermeer-08-p03",
+            "eg-03",
+            "eg-06"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窓の緑に眠る横顔を重ね、弁当箱の角から汁が落ちる。"
+            },
+            {
+              "panel": 2,
+              "notes": "膝の上で豆の二山を離す。右の山だけレモンの滴を受ける。"
+            },
+            {
+              "panel": 3,
+              "notes": "横に並んだ二人の視線がすれ違い、格子の影が袖に続く。"
+            },
+            {
+              "panel": 4,
+              "notes": "座席から体を伸ばす両腕の先に茶のザック。金属の棚と革の質感差。"
+            },
+            {
+              "panel": 5,
+              "notes": "走る男を窓の向こうへ送り、ザックは膝まで下がる。"
+            },
+            {
+              "panel": 6,
+              "notes": "横画面。冷蔵庫の横、椅子の背に午後の光が当たる。"
+            },
+            {
+              "panel": 7,
+              "notes": "縦画面。箱の角が丸い座面から出る。奥に青い万力。"
+            },
+            {
+              "panel": 8,
+              "notes": "青年の左手が弁当箱の上の紙を押さえ、顔は斜光の中に残る。"
+            },
+            {
+              "panel": 9,
+              "notes": "駅の灯に車窓が沈み、青年が肩を起こす側に回る。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "eg-05": {
+      "scriptSha256": "037c807c3f4dacf434931ffd69500dea2123df5c91de23735c8b2d7de61649e6",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "戸口で返事を待つマリアム"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "卓上のカメラに目を落とすサルマ。紙袋に丸と三角、扉に丸ノブ"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "丸と三角を見つめるマリアムの前でレンがカメラをしまう。扉は丸ノブ"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "送信を止める指。卓上の紙袋には上の丸を消した跡と下の三角。奥に丸ノブ"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "扉をたたくマリアムに膝で応える"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "手紙を覆う掌と花柄の缶"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "流しで重なった茶碗"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "縁に油を一滴"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "大きな花柄の缶を閉じ、三角だけを写した控えを手渡すサルマ。扉に丸ノブ"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "青緑の扉のある踊り場から下り、笑って振り返るマリアム"
+            }
+          ]
+        ],
+        "version": "eg-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T18:48:45+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R118 独立原寸検品と監督の通読。玄関で返事を待つ間と台所で待つ間。残す印を手から手へ渡し、手紙の内容を見せずにサルマが預けた範囲を描く。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3bba37cf5fad223196257f03c7d6daff0abf5e79030bc1e44f62db0e436262d8",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b50b91d045567b654299ac3dafbed52f9c9c246896cffaf3b50af7d86e82d1c8",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "12383d442680957a4a7c47b4c84f453ff80a3fca86e94b9856fa6f8c4fa7399a",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "67d9d8b3025715a7bb9b61e4d602f75e3afd36706a58e739a8f9b870f6c1fee5",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b488c37f0c3282bc6d1dabc622f836832207b92f08831f5c85e8b33543604023",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "34b9a49cc04d3a00c661528e09c8b55167fb4784bd668771931720d6f2317ee9",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "59a205b0493de3b4947cc9969d10f515176b15cfab116644f087dd6c0b335bc8",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "9b6c50bdae5a0e43d13d6abd63ebc3fda573c00eac954e59427004de33639d6c",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "e084178395e0a8d86c116f9dc476699df4911937ae5ac0a37a9170c71222d697",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-09.webp"
+          },
+          {
+            "panel": 10,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "0560617165e16c397edf250e7bd395cd8b314e5156ffaf314f615edf2ed683fd",
+            "path": "rewrite/versions/eg-05-manga-v1/panel-10.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T18:48:45+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "玄関で返事を待つ間と台所で待つ間。残す印を手から手へ渡し、手紙の内容を見せずにサルマが預けた範囲を描く。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R118",
+            "vermeer-08-p03",
+            "eg-03",
+            "eg-06"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "打つ前の拳と扉に隙間。丸ノブの光を一粒に絞る。"
+            },
+            {
+              "panel": 2,
+              "notes": "レンズを伏せる視線。窓枠の影が袋の丸と三角を横切らない。"
+            },
+            {
+              "panel": 3,
+              "notes": "カメラが鞄に収まり、二人の間に印のある袋と端末が残る。"
+            },
+            {
+              "panel": 4,
+              "notes": "伸びた指が送信を止める。袋には丸の跡と下の三角。"
+            },
+            {
+              "panel": 5,
+              "notes": "手前の膝と奥の扉で返事を取り合い、椅子の背で距離を出す。"
+            },
+            {
+              "panel": 6,
+              "notes": "持ち上がる茶と紙を覆う手に別々の影。缶に封筒を残す。"
+            },
+            {
+              "panel": 7,
+              "notes": "重なった器と流しに落ちる水。後ろのマリアムが笑う。"
+            },
+            {
+              "panel": 8,
+              "notes": "青い二本の縁を寄りで残し、注ぐ瓶の先を分離。"
+            },
+            {
+              "panel": 9,
+              "notes": "缶の蓋を閉じ、三角だけの控えが卓を渡る。"
+            },
+            {
+              "panel": 10,
+              "notes": "振り返った顔の後ろは青緑の扉。階段の奥行きと足の接地を確認。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "eg-08": {
+      "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "右裾の古い四角い継ぎの脇で裂け目を測るユースフ"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "厨房奥で黄土色のシャツの旅仲間が夕食を詰め、皿を洗うレンに宿主が語りかける"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "白い布を挟んで離れて座る二人のもとへ夕食を運ぶ"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "工具箱の前でユースフが匙を差し出す"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "匙を置きかけたマリアムに右手を上げて話すユースフ"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "薄い布を通した光が靴先へ届く"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "照明に固定した水色の布が床に青い筋を落とす。箱を打ったレンに片足を浮かせて振り返るマリアム"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "古い継ぎの隣で縫う針先をレンが斜めから照らす"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "電話で二脚と答えながら夜の川沿いを帰るレン"
+            }
+          ]
+        ],
+        "version": "eg-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T18:48:45+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R118 独立原寸検品と監督の通読。四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "37abffcedec1d799b032afdc8bf5990bf52fb3fb028efedbb19fc78ba9b1caeb",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "916944ddbabe45a0850a334acb31d2e156c252671af9da78928542df56623d72",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1a9842febf5ba267ece724b19221609f016a6321c6a122459acaf318735cc487",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "ade49d48efaf65df43b30b7685351209ff77c48054cfcd7b4b1e0617b2bae3af",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "7dd42af47d34dfe01c51c6d3a7d127b17030f507a4609e014a4319ca306c2d6a",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "e31aadb3dab88b26868003ace3803efaf4df930811622828c5550ce362dfd762",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "24122afa263be43a4011d3226fa9b94c1656ae79a7f567312980311ce884acf4",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "d59481a26debe8946113117589fa8daa3a572771be562bb91cae030fcb4fbdcb",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "f7fe7121de8384379b8573a015d5cf4e4e3b750cf3364d88eb1221ca6a6f6253",
+            "path": "rewrite/versions/eg-08-manga-v1/panel-09.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T18:48:45+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "notes": "四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R118",
+            "vermeer-08-p03",
+            "eg-03",
+            "eg-06"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "針目と白い裂け目を分け、時計と胸の鉛筆を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "鍋と流しの間、黄土の袖の旅仲間が奥で夕食を詰める。"
+            },
+            {
+              "panel": 3,
+              "notes": "工具箱と袋で傾きが違う両腕。白布の両端に離れた二人。"
+            },
+            {
+              "panel": 4,
+              "notes": "床に座り、匙を差す手と頭をかく手がぶつからない。"
+            },
+            {
+              "panel": 5,
+              "notes": "ユースフの上がった右手へ、マリアムが匙を下げる。"
+            },
+            {
+              "panel": 6,
+              "notes": "薄布を通る青い線を板目に沿わせ、靴の縁を拾う。"
+            },
+            {
+              "panel": 7,
+              "notes": "布の両端が支持棒に留まり、片足を浮かせた靴と光の筋が交差。"
+            },
+            {
+              "panel": 8,
+              "notes": "手持ち灯の斜光が四角の脇を照らし、針と指を分離。"
+            },
+            {
+              "panel": 9,
+              "notes": "逆光の指二本。電話を持った手と川面の光を離す。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "pe-04": {
+      "scriptSha256": "d9fec57ba1fef9ecc3c0a10477ced2a026346b3f48e9f0f8460ade65b65e1bed",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "イネスが片耳を押さえ、門の下へ続く白線を見ながら電話を聞く。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "白線を越えた助手の背後に車が迫る。カストディアンの背を前にイネスがレンを止める。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "カストディアンが運転席の窓を平手で叩く。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "左の脇扉にカストディアンとイネス。助手は夜渡りの手袋を追い、白線の先の明るい事務所でエレナが待つ。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "荷台で傾いた木箱にコードが引っかかり、揺れる作業灯が事務所のガラスを照らす。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "書類の間から転がった短い鉛筆を助手とエレナが指で止める。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "エレナが同じ角の潰れ方を描き分けた二枚を見せる。カストディアンは胸の銀の三つとは別に大きな鍵を握る。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "携帯を手にしたレンの肘をイネスが引く。エレナが二人に声をかける。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "エレナが手のひらを開く。汗で番地がにじんでいる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "夕暮れの台所の戸口で、エレナと友人が同じ節を口ずさむ。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "夜の坂道で、レンが絆創膏のない左手で携帯を耳に当てる。手首に内時計の留め具が見える。"
+            }
+          ]
+        ],
+        "version": "pe-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T18:48:45+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+        "review": "R118 独立原寸検品と監督の通読。門の白線は助手を逃がす道。深緑の高い襟と張り出した肩を背中から追い、手にした鍵と胸の留め具を分ける。終盤の手の開きと電話の左右を確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1ac911a7b071301cc79cf2934aec2a6098643bd2735efcd0e7d8d0a234177f47",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-01.webp"
+          },
+          {
+            "panel": 2,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "69eeb0d25c52e5b70f2d5685c915b422d245104d763259b0078da539d99ef459",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-02.webp"
+          },
+          {
+            "panel": 3,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "de30c4764491f0dd3cd0167d3633fd87cfeaaa02d2061c3603220fde177fad51",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-03.webp"
+          },
+          {
+            "panel": 4,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "1b7c55c9ee62ffe9a288afd1629ce350c6c2ce9c6058b6bfffb31c14e09358ce",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-04.webp"
+          },
+          {
+            "panel": 5,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "9fe04ef6037f1fc149a6c59d52e35ca9bf7c2b48c7319f80c4b27a8950a611df",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-05.webp"
+          },
+          {
+            "panel": 6,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "3fe63b38b940cf21f04acaf6ea6b963eb685391b5e1bd252dc7f731f4d414d94",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-06.webp"
+          },
+          {
+            "panel": 7,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "7b8d072f2d15a80989c44e26e90c384bce90b0c93b0cd2eb229108f4e1d81f30",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-07.webp"
+          },
+          {
+            "panel": 8,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "fa44219e1edf8fd8b7c9da57017bb95fb27998f27e216a9256948e1f0cffa277",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-08.webp"
+          },
+          {
+            "panel": 9,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "29bbcef2e8adb5460694e907b23d558101c6d601da8e6a8f7973e35354c798e4",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-09.webp"
+          },
+          {
+            "panel": 10,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "b53af6ab3ac2d7e3d6769f608265f138a4b84c7f047dcc631ce5943745f1de59",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-10.webp"
+          },
+          {
+            "panel": 11,
+            "width": 1536,
+            "height": 1024,
+            "sha256": "bd430bcf237e2aadb979093541e34254beda5a537f104344b2565bd656f02286",
+            "path": "rewrite/versions/pe-04-manga-v1/panel-11.webp"
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "pe-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T18:48:45+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "門の白線は助手を逃がす道。深緑の高い襟と張り出した肩を背中から追い、手にした鍵と胸の留め具を分ける。終盤の手の開きと電話の左右を確認。",
+          "references": [
+            "sg-06",
+            "comic-art-direction.md R118",
+            "vermeer-08-p03",
+            "pe-03",
+            "pe-03-costume-study-v2"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "門の切れ目に白線を置き、三つ編みのイネスが耳を塞ぐ。"
+            },
+            {
+              "panel": 2,
+              "notes": "コート背中の絞りと肩の張り。ザックをつかむ腕の先に助手がいる。"
+            },
+            {
+              "panel": 3,
+              "notes": "運転席に平手を当て、胸に小さな銀の鍵が三つ並ぶ。"
+            },
+            {
+              "panel": 4,
+              "notes": "白線で誘導する夜渡りの手袋と、脇扉の二人、窓のエレナを分ける。"
+            },
+            {
+              "panel": 5,
+              "notes": "木箱の傾きに対し灯の線は張り、青い包みは荷台に残る。"
+            },
+            {
+              "panel": 6,
+              "notes": "書類の重なりに小さな鉛筆。二人の指先と視線が集まる。"
+            },
+            {
+              "panel": 7,
+              "notes": "二枚の角、手の大鍵と胸の小鍵を同時に読める。"
+            },
+            {
+              "panel": 8,
+              "notes": "イネスがつかむのは袖。右腕の絆創膏と左手の電話を確認。"
+            },
+            {
+              "panel": 9,
+              "notes": "開いた掌が手前に出て、汗とインクの跡を点で残す。"
+            },
+            {
+              "panel": 10,
+              "notes": "台所の湯気の隣で二人の顎が上がる。坂の夕景に距離を取る。"
+            },
+            {
+              "panel": 11,
+              "notes": "絆創膏のない左手に電話、内時計の留め具。街灯の列で坂を下げる。"
             }
           ]
         }

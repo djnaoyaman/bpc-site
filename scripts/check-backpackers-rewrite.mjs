@@ -269,6 +269,13 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     assert.match(ep.art.scenes[8][0].alt,/緑.*炭酸水.*青/);
    }else assert.equal(ep.scenes[0].lines.length,0);
   }
+  const r118 = {"eg-04-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 2, 2], [[1], [2], [3], [4], [5], [6], [7], [8], [9]], "ac74f9578848675ad0e06e571afda5669caaad483dfd9da76d9ead023a0d23d2"], "eg-05-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 2, 2, 2], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10]], "dfd03282ed68b251ae3958f59fd476e974b256dde7ca94a8998ca58c7f5c5f67"], "eg-08-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 2, 2], [[1], [2], [3], [4], [5], [6], [7], [8], [9]], "d3a3ef0c58f744e5fc05b216477fe0610cd55f5ad844d24504ea12189293bd32"], "pe-04-manga-v1": [[3, 3, 2, 3, 2, 2, 4, 1, 2, 0, 2], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11]], "5cb5de78765d5fdb400f8ffffdeb710c1a8c55e1b2b4dc138f673d5eb1b9b8de"]};
+  if(Object.hasOwn(r118,qa.version)){
+   const [lines,order,panels] = r118[qa.version];
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),lines,id+' dialogue timing');
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),order);
+   assert.equal(createHash('sha256').update(release.manga.assets.map(a=>a.sha256).join('')).digest('hex'),panels,id+' reviewed panel order');
+  }
   const r116 = {"eg-03-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 2, 2], [[1], [2], [3], [4], [5], [6], [7], [8], [9]], "3b4da405e9ed42af15319769d17cf9c8106d01822a5914472f38a0b73789786f"], "eg-06-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 2, 3], [[1], [2], [3], [4], [5], [6], [7], [8], [9]], "dc61d4852f1f0508cc4f77ab0d584978fcb193ce6918d62df0d389ac0c136fbf"]};
   if(Object.hasOwn(r116,qa.version)){
    const [lines,order,panels] = r116[qa.version];
@@ -530,6 +537,16 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(release.audio.offscreenLines,['mx-09-l19']);
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "ルペ", "ルペ", "レン", "ルペ", "レン", "イネス", "リナ", "レン", "ルペ", "イネス", "帰宅中の配達員", "ハル", "レン", "ハル", "レン", "ハル", "配達員", "リナ", "リナ", "レン", "リナ", "レン"]);
    assert.equal(mediaDigest(release),'72127a74bb02fe8f158029890fc4bf68d85db4da9957415a36ba5633513151f3','mx-09 reviewed text, panels and 23 recordings');
+  }
+  if(id==='th-03'&&release.audio.version==='th-03-audio-kokoro-v1-16392c058ef4f384'){
+   assert.deepEqual(release.audio.offscreenLines,["th-03-l04", "th-03-l06"]);
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "駅員", "レン", "ラット", "レン", "ラット", "ノック", "レン", "ラット", "レン"]);
+   assert.equal(mediaDigest(release),'f9e5871e5b6623d6381663df8b3ddb75c848ddd17849d990251c39f6588f4f55','th-03 reviewed text, panels and 10 recordings');
+  }
+  if(id==='eg-06'&&release.audio.version==='eg-06-audio-kokoro-v1-5acb630a9afe65cf'){
+   assert.deepEqual(release.audio.offscreenLines,["eg-06-l13", "eg-06-l15"]);
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "マリアム", "レン", "マリアム", "レン", "友人", "旅行者", "マリアム", "レン", "マリアム", "旅行者", "レン", "旅行者", "レン", "旅仲間", "マリアム", "マリアム", "レン", "マリアム"]);
+   assert.equal(mediaDigest(release),'1991a04d01dfcdf845cf919e6302d8140bebbe096f552bcc8a3abce2fa508b27','eg-06 reviewed text, panels and 19 recordings');
   }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);

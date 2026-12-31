@@ -269,6 +269,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     assert.match(ep.art.scenes[8][0].alt,/緑.*炭酸水.*青/);
    }else assert.equal(ep.scenes[0].lines.length,0);
   }
+  if(id==='mx-10'&&qa.version==='mx-10-manga-v1'){
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:10},(_,k)=>[k+1]));
+   assert.deepEqual(ep.scenes.flatMap((s,k)=>s.lines.length?[]:[k+1]),[6,10]);
+   assert.equal(ep.scenes.flatMap(s=>s.lines).length,25);
+   assert.match(ep.art.scenes[5][0].alt,/二人乗り.*トラック/);
+   assert.match(ep.art.scenes[9][0].alt,/署名.*受取票.*鍵が一本/);
+   assert.equal(release.manga.assets[9].sha256,'8f09e20c061bfabeeb8a65af95b3410e1d0a882982bdd3147485fa2829cecf82');
+  }
   if(['mx-02-manga-v6','mx-08-manga-v3','mx-09-manga-v3'].includes(qa.version)){
    assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>p.panel)),Array.from({length:id==='mx-09'?13:10},(_,k)=>[k+1]));
    assert.deepEqual(ep.scenes.flatMap((s,k)=>s.lines.length?[]:[k+1]),id==='mx-09'?[9,12,13]:id==='mx-08'?[7,10]:[10]);
@@ -361,6 +369,10 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   if(id==='mx-03'&&release.audio.version==='mx-03-audio-kokoro-v1-852b6a2b20fc1599'){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "ルペ", "リナ", "レン", "リナ", "レン", "リナ", "レン", "レン", "リナ", "リナ", "レン", "ルペ", "配達員", "レン", "ルペ", "レン", "ルペ", "イネス", "レン"]);
    assert.equal(mediaDigest(release),'54d9d18a08af157020b6e84e8da71baac0df999d452217970a3ef85f2f2a82ec','mx-03 reviewed text, panels and 20 recordings');
+  }
+  if(id==='th-04'&&release.audio.version==='th-04-audio-kokoro-v1-b11d69b54500000c'){
+   assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "マイ", "ノック", "レン", "ノック", "レン", "レン", "ハル", "マイ", "ノック"]);
+   assert.equal(mediaDigest(release),'7e8e85c4526e2cf9189854c30247c4782f7a0388b2a6052589b6d4c6ff1a8f72','th-04 reviewed text, panels and 10 recordings');
   }
   assert.ok(ep.media.audio&&ep.recording?.format==='lines',id);
   assert.deepEqual(ep.recording.lines.map(l=>l.lineId),ep.scenes.flatMap(s=>s.lines).map((l,i)=>id+'-l'+String(i+1).padStart(2,'0')),id);

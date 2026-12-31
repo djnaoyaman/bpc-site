@@ -10587,7 +10587,138 @@
           },
           "scriptSha256": "195214d995883157be62a99fdfb05001a3f6ca85ae0b47e56cbba3a0f05c1375"
         }
-      ]
+      ],
+      "audio": {
+        "version": "th-04-audio-kokoro-v1-b11d69b54500000c",
+        "format": "lines",
+        "verified": true,
+        "review": "R111 独立二者の全行実聴原票を照合し、監督も全行再聴。第16話。共同台所から工房への電話、マイの紹介とノックが自分から聞く決心まで。二人の Pat の語尾と、夜の無言の場面への切り替えを確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "th-04-l01",
+            "sceneId": "th-04-s01",
+            "speaker": "レン",
+            "en": "Is there anything here I can use for cooking?",
+            "ja": "ここで料理に使っていいものはありますか？",
+            "seconds": 3.093333,
+            "sha256": "fd2632d0fe382bde7aec811219ee5295d895e69f18f123cdc896298f100b0f68",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l01.wav"
+          },
+          {
+            "lineId": "th-04-l02",
+            "sceneId": "th-04-s01",
+            "speaker": "マイ",
+            "en": "This shelf is for everyone. The other shelves are private.",
+            "ja": "この棚は共用。ほかは各自のものだよ。",
+            "seconds": 3.079292,
+            "sha256": "84eb1a328a7adcec9fef74927aac0ef8f8bce89878c6e676de0d6ea35edbeed3",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l02.wav"
+          },
+          {
+            "lineId": "th-04-l03",
+            "sceneId": "th-04-s02",
+            "speaker": "ノック",
+            "en": "Have you ever felt like starting over somewhere else?",
+            "ja": "どこか別の場所で一からやり直したいと思ったことある？",
+            "seconds": 2.639958,
+            "sha256": "d6c283c2f446f8b63c72a1c52dced57a2df9c37cc3ed6c9e7474ff646f49877e",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l03.wav"
+          },
+          {
+            "lineId": "th-04-l04",
+            "sceneId": "th-04-s02",
+            "speaker": "レン",
+            "en": "Yes. But I didn't stop caring about the people at home.",
+            "ja": "あるよ。でも故郷の仲間がどうでもよくなったわけじゃない。",
+            "seconds": 3.437958,
+            "sha256": "7254a95b1cc5fac1bd718b761b6c6c8382724c21f273f4bfb029b3ffbae28373",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l04.wav"
+          },
+          {
+            "lineId": "th-04-l05",
+            "sceneId": "th-04-s02",
+            "speaker": "ノック",
+            "en": "I think I'd miss the smell of the river before I'd miss the job.",
+            "ja": "仕事が恋しくなるより先に、川の匂いが恋しくなるかもな。",
+            "seconds": 3.21,
+            "sha256": "8a06df4b5eabf507157d49ff2582a3e28a5c1a44c756f37f1c52a69006463464",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l05.wav"
+          },
+          {
+            "lineId": "th-04-l06",
+            "sceneId": "th-04-s02",
+            "speaker": "レン",
+            "en": "Maybe you need a break, not a new life.",
+            "ja": "新しい人生より、まず休みが必要なのかもね。",
+            "seconds": 2.709333,
+            "sha256": "1cf94eba5b17d969db48eded83519429bf4d1481b41111a34f68f29c6d8a9535",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l06.wav"
+          },
+          {
+            "lineId": "th-04-l07",
+            "sceneId": "th-04-s03",
+            "speaker": "レン",
+            "en": "How's the workshop doing without me?",
+            "ja": "僕がいない工房はどう？",
+            "seconds": 2.453333,
+            "sha256": "4c4922b5781d764993a61e780506b4ea9def4649c6ec5b9c9cc933009544ece8",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l07.wav"
+          },
+          {
+            "lineId": "th-04-l08",
+            "sceneId": "th-04-s03",
+            "speaker": "ハル",
+            "en": "Still standing. Don't spend your whole trip checking up on us.",
+            "ja": "ちゃんとやってる。旅の間ずっとこっちの心配ばかりするなよ。",
+            "seconds": 3.536,
+            "sha256": "b673158c26135bb38e1d4b04d0ad2f1638116fc2514f9e1360b6ab82942f7446",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l08.wav"
+          },
+          {
+            "lineId": "th-04-l09",
+            "sceneId": "th-04-s04",
+            "speaker": "マイ",
+            "en": "Would you like me to introduce you to Pat?",
+            "ja": "パットに紹介してあげようか？",
+            "seconds": 2.176,
+            "sha256": "c3d6fce5f685bcba2077de90db3554fca5299049ec705fb876573e2eb034befe",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l09.wav"
+          },
+          {
+            "lineId": "th-04-l10",
+            "sceneId": "th-04-s04",
+            "speaker": "ノック",
+            "en": "Yes, please. I'd like to ask Pat myself.",
+            "ja": "お願い。自分から聞きたいんだ。",
+            "seconds": 2.351333,
+            "sha256": "d29e343ae3d1d2c8a7b9a96fdb96d4057ac755f063878282ebfe4a8094a50117",
+            "path": "rewrite/versions/th-04-audio-kokoro-v1-b11d69b54500000c/th-04-l10.wav"
+          }
+        ],
+        "checkedAt": "2026-12-31T10:54:39+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "th-04-l01",
+            "th-04-l02",
+            "th-04-l03",
+            "th-04-l04",
+            "th-04-l05",
+            "th-04-l06",
+            "th-04-l07",
+            "th-04-l08",
+            "th-04-l09",
+            "th-04-l10"
+          ],
+          "mediaSha256": "7e8e85c4526e2cf9189854c30247c4782f7a0388b2a6052589b6d4c6ff1a8f72"
+        }
+      }
     },
     "th-05": {
       "scriptSha256": "ecfca8e3c8429c793969d34d97a10a58f7276000de4cd2a00ba24a453b6d7953",
@@ -29771,7 +29902,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-03-audio-kokoro-v1-852b6a2b20fc1599",
         "format": "lines",
@@ -30012,7 +30143,10 @@
           ],
           "mediaSha256": "54d9d18a08af157020b6e84e8da71baac0df999d452217970a3ef85f2f2a82ec"
         }
-      }
+      },
+      "publicCheckedAt": "2026-12-31T10:55:24+09:00",
+      "publicCommit": "1214abcc0dc91a1505b5de56f9c117dfdf9ec437",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-03"
     },
     "mx-02": {
       "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
@@ -31438,6 +31572,227 @@
             {
               "panel": 11,
               "notes": "立ち上がりまたほどいた紐。片方の靴紐をまたほどいたリナが立つ。レンは鞄を持ったまま左手を広げる。"
+            }
+          ]
+        }
+      },
+      "published": false
+    },
+    "mx-10": {
+      "scriptSha256": "44c1b57c40060598176bb844c3eaf6e2303c0dfb0a1eec102ccf1694cbdbd83e",
+      "manga": {
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンがトラックの絵のある写真をめくりかけ、律が眼鏡の上から目を覆う。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "律が手帳を指し、注文控えの写真一枚に手を伸ばす。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "イネスが見守る中、配達員が手袋の横で署名入りの受取票を確かめる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "電話中の律を背に、配達員が質問の紙をイネスに見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "店を出た律が、追いついたレンの声に振り向く。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "写真の裏に青いペンで描かれた二人乗りのトラック。窓から大きな手が伸びる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "ルペがたたんだ前掛けに帳面を置き、リナの前で配達員に控えを渡す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "配達員が小部屋を指し、レンは折り畳み椅子を抱えている。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "青灰色の肩がのぞく中、夜渡りが壁際に椅子を移し、律が入口を見張る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "質問の紙と手袋の横で、署名のある受取票に車の鍵が一本置かれる。"
+            }
+          ]
+        ],
+        "version": "mx-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2026-12-31T10:54:40+09:00",
+        "source": "本作の人物設定と既刊を参照したオリジナル原画。1536×1024。",
+        "review": "R111 独立原寸検品と監督の通読。第119話の手袋と質問紙から第121話冒頭の二本目の鍵まで。写真の裏の子供の絵、椅子を寄せる動作、二枚の紙と一本目の鍵の位置を照合。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-01.webp",
+            "sha256": "a9b1a6cbe0f84a2e068710060bc76107d12c4b65900893e7541a7bc0c265d10e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-02.webp",
+            "sha256": "e20819f43e25957e997caf0053e8ba84b3a2019ad39df4a95e064b7e2b22434e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-03.webp",
+            "sha256": "04bad8a740c56e4e4824bca13a68f7c22cd0eb8139b73b1b55e84dc7d6d28c40",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-04.webp",
+            "sha256": "f7b85c80d496d4865057c4f35b5e77a525d6249c20af343727a6d32049ae317e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-05.webp",
+            "sha256": "bf9937ac356d48e620c73e4ebf2e70e70259c285eacf04b9addcddd5081352a2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-06.webp",
+            "sha256": "1c2cdc22e70d6dbef355fe2d6041a6846aaa315439c661796af1992c16188734",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-07.webp",
+            "sha256": "138bf84da59bfff88ae611d0327078be8024341f5f6cecd66d693439a9903ec7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-08.webp",
+            "sha256": "5fd7239e6de77d0cc0e566ef213b3cc7093a8cb8307ca0f7ce02eefc694b162e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-09.webp",
+            "sha256": "741ee626886797238e2b9b386a14e35cc8db70f7187e214f53989ef92da8f3c1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/mx-10-manga-v1/panel-10.webp",
+            "sha256": "8f09e20c061bfabeeb8a65af95b3410e1d0a882982bdd3147485fa2829cecf82",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "mx-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2026-12-31T10:54:40+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "第119話の手袋と質問紙から第121話冒頭の二本目の鍵まで。写真の裏の子供の絵、椅子を寄せる動作、二枚の紙と一本目の鍵の位置を照合。",
+          "references": [
+            "mx-09",
+            "mx-05",
+            "comic-art-direction.md R111",
+            "vermeer-08-p03"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "眼鏡の上に律の手。レンが起こす一枚の裏に小さな車があり、伏せたほかの写真はそのまま。"
+            },
+            {
+              "panel": 2,
+              "notes": "手帳と許諾を得た一枚の間を律の指がつなぐ。手前の束は裏向き。"
+            },
+            {
+              "panel": 3,
+              "notes": "帳面と署名の入った二列の受取票を分離。配達員が向きを戻し、イネスが隣から見る。"
+            },
+            {
+              "panel": 4,
+              "notes": "横の折り目で四項ずつに分かれる質問。配達員とイネスの視線が合い、律が奥で通話。"
+            },
+            {
+              "panel": 5,
+              "notes": "格子の影が路地の奥へ細くなる。追うレンの開いた手に赤いコートの律が振り向く。"
+            },
+            {
+              "panel": 6,
+              "notes": "写真の裏に描かれた大きな手、二人の顔と二つの煙が最初の写真の意味を変える。"
+            },
+            {
+              "panel": 7,
+              "notes": "帳面の下にたたんだ前掛け。ルペの手から配達員へ控えが渡り、リナの手は卓に残る。"
+            },
+            {
+              "panel": 8,
+              "notes": "椅子を畳んだレン、配達員の指が示す戸口、奥の律で小部屋の位置を示す。"
+            },
+            {
+              "panel": 9,
+              "notes": "人目を避けた後のフードと手袋。椅子を壁に寄せて通路を空ける。青灰の肩が左手前へ入る。"
+            },
+            {
+              "panel": 10,
+              "notes": "折り目の上下に四項ずつ。黒い角頭の鍵は右の署名入り受取票の上。左の最終項はまだ読める。"
             }
           ]
         }

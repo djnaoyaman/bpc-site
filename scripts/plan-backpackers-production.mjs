@@ -87,14 +87,21 @@ export function productionPlan(sources,boards,release,auditions,digest,exists,re
  // A recent, explicitly reconciled repair may replace a stale/missing audition summary.
  // Never use this advisory queue as a release gate, work reservation, or listening record.
  if(ready.schema!==1||!Array.isArray(ready.episodes))throw Error('Invalid completion-ready inventory');
- const readyIds=new Set(), validReady=[], heldReady=[], staleReady=[], completedReady=[];
+ const readyIds=new Set(), validReady=[], heldArt=[], heldReady=[], staleReady=[], completedReady=[];
  const byId=new Map(jobs.map(j=>[j.id,j]));
  for(const item of ready.episodes){
   const j=byId.get(item.id), r=release.episodes[item.id];
   if(!j||readyIds.has(item.id))throw Error('Unknown/duplicate ready candidate '+item.id);
   readyIds.add(item.id);
   if(item.held!==undefined&&typeof item.held!=='boolean')throw Error('Invalid candidate hold '+item.id);
-  if(j.scriptSha256!==item.scriptSha256||r?.manga?.version!==item.mangaVersion||j.pairs!==item.lines||!j.mangaManifestPass){staleReady.push(item.id);continue;}
+  if(j.scriptSha256!==item.scriptSha256||r?.manga?.version!==item.mangaVersion||j.pairs!==item.lines){staleReady.push(item.id);continue;}
+  if(!j.mangaManifestPass){
+   if(item.held&&r?.manga?.artDirection?.status==='recheck'){
+    heldArt.push(item.id);
+    j.tasks=['repair-current-panels','independent-visual-review','await-audio-review','browser-and-release-verification'];
+   }else staleReady.push(item.id);
+   continue;
+  }
   if(j.audioManifestPass){completedReady.push(item.id);continue;}
   // A hold applies only to this current script, manga version and line count.
   if(item.held){
@@ -121,9 +128,9 @@ export function productionPlan(sources,boards,release,auditions,digest,exists,re
  }
  const firstArt=pick(artPriority);
  const art=jobs.filter(j=>!j.mangaManifestPass&&!firstArt.includes(j.id)).map(j=>j.id);
- const candidateAudio=jobs.filter(j=>!j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
- const render=jobs.filter(j=>!j.mangaManifestPass&&!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
- return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},pendingPublicChecks,completionBatches,lanes:{verifyPublicFirst,repairedCandidateFirst:readyFirst,heldReadyCandidates:heldReady,staleReadyCandidates:staleReady,completedReadyCandidates:completedReady,listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
+ const candidateAudio=jobs.filter(j=>!heldArt.includes(j.id)&&!j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ const render=jobs.filter(j=>!heldArt.includes(j.id)&&!j.mangaManifestPass&&!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},pendingPublicChecks,completionBatches,lanes:{verifyPublicFirst,heldAudioDuringArtRepair:heldArt,repairedCandidateFirst:readyFirst,heldReadyCandidates:heldReady,staleReadyCandidates:staleReady,completedReadyCandidates:completedReady,listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
 }
 // Regression cases exercise existing data without touching the source or manifests.
 export function selfTestProductionPlan(sources,boards,release,auditions,digest,exists,ready={schema:1,episodes:[]}){
@@ -161,6 +168,10 @@ export function selfTestProductionPlan(sources,boards,release,auditions,digest,e
  tests.push('all manga-only episodes in active or held lanes exactly once');
  if(valid.counts.rawAuditionSummary!==valid.counts.privateAuditionCandidate+valid.counts.staleAuditionCandidate)throw Error('Quarantine count mismatch');
  tests.push('candidate inventory conservation');
+ const waiting=valid.jobs.filter(j=>!j.mangaManifestPass&&release.episodes[j.id]?.manga?.artDirection?.status==='recheck'&&ready.episodes.some(e=>e.id===j.id&&e.held&&e.mangaVersion===release.episodes[j.id].manga.version&&e.scriptSha256===j.scriptSha256&&e.lines===j.pairs));
+ const audioQueue=[...actual,...lanes.listenAndSyncRemaining,...lanes.renderPrivateRemaining];
+ if(waiting.length!==lanes.heldAudioDuringArtRepair.length||waiting.some(j=>!lanes.heldAudioDuringArtRepair.includes(j.id)||audioQueue.includes(j.id)||j.tasks.includes('listen')||j.tasks.includes('render-private')||![...lanes.drawFirst,...lanes.drawRemaining].includes(j.id)))throw Error('Audio hold lost during art repair');
+ tests.push('current audio stays out of both queues while matching panels need repair');
  const gap=valid.jobs.find(j=>!j.publicManifestPass);
  const activeRepairs=lanes.repairedCandidateFirst;
  if(gap&&activeRepairs.includes(gap.id)&&activeRepairs[0]!==gap.id)throw Error('Skipped opening gap');

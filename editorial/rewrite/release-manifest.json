@@ -19132,14 +19132,14 @@
           ]
         ],
         "verified": true,
-        "checkedAt": "2027-01-01T20:12:13+09:00",
+        "checkedAt": "2027-01-01T20:28:27+09:00",
         "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
-        "review": "R131 独立原寸検品。家主が壁際を指す。低い髷と前掛け、腰の格子布を第30・31・35話と照合。奥の試写は第35話につながる桟橋。第17行は家主の口元が見える。第7場では友人が両足を浮かせ、男性が椅子に耳を寄せる。",
+        "review": "第6場の家主と通路、試写の桟橋は一致。映写機のレンズがスクリーンと反対の窓を向き、光が右へ伸びている。第6場の光源を再検品。",
         "artDirection": {
           "revision": "noir-r16",
           "version": "kh-10-manga-v2",
-          "status": "pass",
-          "checkedAt": "2027-01-01T20:12:13+09:00",
+          "status": "recheck",
+          "checkedAt": "2027-01-01T20:28:27+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -19150,7 +19150,7 @@
             7,
             8
           ],
-          "notes": "家主が壁際を指す。低い髷と前掛け、腰の格子布を第30・31・35話と照合。奥の試写は第35話につながる桟橋。第17行は家主の口元が見える。第7場では友人が両足を浮かせ、男性が椅子に耳を寄せる。",
+          "notes": "第6場の家主と通路、試写の桟橋は一致。映写機のレンズがスクリーンと反対の窓を向き、光が右へ伸びている。第6場の光源を再検品。",
           "references": [
             "kh-06-manga-v1/panel-04",
             "kh-06-manga-v1/panel-05",
@@ -19167,7 +19167,7 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "pass"
+            "continuity": "recheck"
           },
           "panelNotes": [
             {
@@ -19192,7 +19192,7 @@
             },
             {
               "panel": 6,
-              "notes": "旧画は短髪の白髪、赤茶シャツと肩掛け。新画は低い髷、淡色の袖、濃い前掛け、腰に格子布の家主が口を開いて左手で壁側を示す。第30話04・05、第31話03、第35話08に対応。寺院から桟橋に替わった試写も第35話02と合う。親子の通路とレンの持つ椅子を維持。変更画素は横座標2～660の範囲。"
+              "notes": "旧画は短髪の白髪、赤茶シャツと肩掛け。新画は低い髷、淡色の袖、濃い前掛け、腰に格子布の家主が口を開いて左手で壁側を示す。第30話04・05、第31話03、第35話08に対応。寺院から桟橋に替わった試写も第35話02と合う。親子の通路とレンの持つ椅子を維持。変更画素は横座標2～660の範囲。 追加検査で映写方向の逆転を確認。光源を客席側へ移すか機材と右向きの光を画角から外す。"
             },
             {
               "panel": 7,
@@ -46600,6 +46600,258 @@
         "afterDialogueScenes": [
           7
         ]
+      },
+      "audio": {
+        "version": "eg-10-audio-kokoro-v1-2dab1b6bfdd3de27",
+        "format": "lines",
+        "verified": true,
+        "review": "二者の初聴と監督の全21行実聴で第9行の like to と第10行のギザの記憶を確認。旅仲間とレンの拍手の冗談、大学生と母の席、ユースフの取り置き、満席の客への断りを五役で照合。第15行まで言い終えてから二本の指と解けた靴紐を見せ、包みを開けずに無言の第11場へ移る。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "eg-10-l01",
+            "sceneId": "eg-10-s01",
+            "speaker": "旅仲間",
+            "en": "One at a time, please. I'm saving my arms for the applause.",
+            "ja": "一脚ずつお願い。拍手する力は残しておきたいの。",
+            "seconds": 4.090625,
+            "sha256": "7146a0196681316386aeeafbb75d2da83a8d8af9987ac43f0c69cd9bd0d22d8b",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l01.wav"
+          },
+          {
+            "lineId": "eg-10-l02",
+            "sceneId": "eg-10-s01",
+            "speaker": "レン",
+            "en": "I'll take the heavy ones. You can clap for both of us.",
+            "ja": "重いのは僕が持つよ。拍手は二人分頼んだ。",
+            "seconds": 3.624,
+            "sha256": "1c392105f100bd524dcde013e3934b9aa0279894337aa8aec941a59d634281d0",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l02.wav"
+          },
+          {
+            "lineId": "eg-10-l03",
+            "sceneId": "eg-10-s02",
+            "speaker": "旅仲間",
+            "en": "Can you see the blue bit at the bottom from there?",
+            "ja": "そこから、下の方の青いところまで見える？",
+            "seconds": 2.794667,
+            "sha256": "0968382eaab7af89cb5d57545ce74aaeee29520fb32e763f4ffc65456fdcf802",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l03.wav"
+          },
+          {
+            "lineId": "eg-10-l04",
+            "sceneId": "eg-10-s02",
+            "speaker": "レン",
+            "en": "Yes. But let's leave a little more space in this row.",
+            "ja": "見えるよ。でもこの列はもう少し間を空けよう。",
+            "seconds": 3.203292,
+            "sha256": "0b1f52fc2c232e0023d82e358733fd205f01fdd0f9d1569e31041cebcae3a768",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l04.wav"
+          },
+          {
+            "lineId": "eg-10-l05",
+            "sceneId": "eg-10-s03",
+            "speaker": "旅仲間",
+            "en": "Is that gap for the actors to come through?",
+            "ja": "そこ、役者さんが通るから空けてるの？",
+            "seconds": 2.645333,
+            "sha256": "e65fc3e449cd020129a469774275ae610bf178afc27c2ce43ca84f7189abf849",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l05.wav"
+          },
+          {
+            "lineId": "eg-10-l06",
+            "sceneId": "eg-10-s03",
+            "speaker": "レン",
+            "en": "For the audience, too. Try getting to the door from the middle seat.",
+            "ja": "お客さんも通るよ。真ん中の席から入口まで行ってみて。",
+            "seconds": 4.106667,
+            "sha256": "bffa93ef83315665d6ab9c95c424636ad2e99628df19e8caff7f53a834c425db",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l06.wav"
+          },
+          {
+            "lineId": "eg-10-l07",
+            "sceneId": "eg-10-s04",
+            "speaker": "大学生",
+            "en": "My sister couldn't make it, but Mum's coming. She's just outside.",
+            "ja": "妹は来られなかったけど、母が来てます。すぐそこに。",
+            "seconds": 4.103292,
+            "sha256": "f8a91ce6804da23b61ae98c01d388a6675768dc8bb682d92901f0c3ebcc37fdf",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l07.wav"
+          },
+          {
+            "lineId": "eg-10-l08",
+            "sceneId": "eg-10-s04",
+            "speaker": "レン",
+            "en": "Were you able to drop her off by the entrance?",
+            "ja": "お母さん、入口のそばで車を降りられた？",
+            "seconds": 2.858667,
+            "sha256": "267ec16e96be4be531619b7d5c9674a94f845d316609abb4129475109c8388bd",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l08.wav"
+          },
+          {
+            "lineId": "eg-10-l09",
+            "sceneId": "eg-10-s05",
+            "speaker": "ユースフ",
+            "en": "Mariam saved you that one. She said you like to see the whole room.",
+            "ja": "あれ、マリアムが君に取っといたよ。客席まで見渡せるのが好きだって。",
+            "seconds": 3.581625,
+            "sha256": "a9217c114e105b0e5280b464f82ee70e5fb3c3d428763dc41a523657041039cc",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l09.wav"
+          },
+          {
+            "lineId": "eg-10-l10",
+            "sceneId": "eg-10-s05",
+            "speaker": "レン",
+            "en": "She remembered what I said in Giza?",
+            "ja": "ギザで言ったこと、覚えててくれたんだ。",
+            "seconds": 2.453333,
+            "sha256": "4c32953ef47948aef14ebbc7f7f34a5d4c02a69790396d3671d03bb168eca8a4",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l10.wav"
+          },
+          {
+            "lineId": "eg-10-l11",
+            "sceneId": "eg-10-s06",
+            "speaker": "大学生",
+            "en": "Can she see the stage from here without having to lean forward?",
+            "ja": "ここから身を乗り出さずに舞台が見えますか？",
+            "seconds": 3.605333,
+            "sha256": "7d4257fc2717556628c553216c0a488184a0b05751fbec81c612188c5bf92b0e",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l11.wav"
+          },
+          {
+            "lineId": "eg-10-l12",
+            "sceneId": "eg-10-s06",
+            "speaker": "レン",
+            "en": "Sit down and try it. How much of the stage can you see?",
+            "ja": "ちょっと座ってみて。舞台、どこまで見える？",
+            "seconds": 3.797333,
+            "sha256": "e5d65f6e9880b1406de252072856cb4bb18fda81c95d2e7cebc9dba85b3bd172",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l12.wav"
+          },
+          {
+            "lineId": "eg-10-l13",
+            "sceneId": "eg-10-s07",
+            "speaker": "大学生",
+            "en": "Would you mind standing where the actor comes in?",
+            "ja": "役者が出てくるところに立ってもらえますか？",
+            "seconds": 2.965333,
+            "sha256": "c59325a02ab4b6722c67bd6091c06a7b5cd56e8e51c46be5af16299cc07c3cec",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l13.wav"
+          },
+          {
+            "lineId": "eg-10-l14",
+            "sceneId": "eg-10-s07",
+            "speaker": "レン",
+            "en": "Here? How many fingers am I holding up?",
+            "ja": "ここ？　指、何本立ててるか分かる？",
+            "seconds": 2.861958,
+            "sha256": "0775903d40511e40b31fc19b969cbf86678a6a62a24eda9bc80ee3cf8bc0d318",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l14.wav"
+          },
+          {
+            "lineId": "eg-10-l15",
+            "sceneId": "eg-10-s07",
+            "speaker": "大学生",
+            "en": "Two. And I can see the loose lace on your shoe.",
+            "ja": "二本。靴ひもがほどけてるのまで見えますよ。",
+            "seconds": 3.028625,
+            "sha256": "245a893d6c91c9b18c1e106a0b213e60a3f9dacca26780d335656300a3ba4fd9",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l15.wav"
+          },
+          {
+            "lineId": "eg-10-l16",
+            "sceneId": "eg-10-s08",
+            "speaker": "客",
+            "en": "Can I still come in, or is it full?",
+            "ja": "まだ入れますか？　もう満席ですか？",
+            "seconds": 2.492,
+            "sha256": "5f6d49966d546680c58c785deb456eb01c0fda424752ade530fcc40572c3653c",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l16.wav"
+          },
+          {
+            "lineId": "eg-10-l17",
+            "sceneId": "eg-10-s08",
+            "speaker": "レン",
+            "en": "I'm afraid we're at capacity. I can give you the address for the next show.",
+            "ja": "申し訳ありません、満席なんです。次の公演の場所ならご案内できます。",
+            "seconds": 4.659333,
+            "sha256": "1c7c89346983383019064914c564210070e6b7ec0e49e555b1fe9e58c633edfa",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l17.wav"
+          },
+          {
+            "lineId": "eg-10-l18",
+            "sceneId": "eg-10-s09",
+            "speaker": "旅仲間",
+            "en": "Want me to take over at the door?",
+            "ja": "入口、代わろうか？",
+            "seconds": 2.133333,
+            "sha256": "cf9d1442369b73608b7c49bbdb2e65dca72bcfc3f667c79f3469e89822645095",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l18.wav"
+          },
+          {
+            "lineId": "eg-10-l19",
+            "sceneId": "eg-10-s09",
+            "speaker": "レン",
+            "en": "Thanks. I almost gave away the seat Mariam saved for me.",
+            "ja": "ありがとう。マリアムが取ってくれた席、さっき譲りかけたんだ。",
+            "seconds": 3.803333,
+            "sha256": "321bcd625d2b7d43e817b9cab49a5f8f313a091e985bf1550b0c06659f2f0e87",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l19.wav"
+          },
+          {
+            "lineId": "eg-10-l20",
+            "sceneId": "eg-10-s10",
+            "speaker": "大学生",
+            "en": "My mother wanted you to have this after the show.",
+            "ja": "母が、芝居のあとにこれを食べてって。",
+            "seconds": 3.008,
+            "sha256": "ad83f4b1b13d090b0c6bc7b790afaa02917364e7f61632877921675955424df1",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l20.wav"
+          },
+          {
+            "lineId": "eg-10-l21",
+            "sceneId": "eg-10-s10",
+            "speaker": "レン",
+            "en": "Will you two stay and share it with me?",
+            "ja": "二人とも、あとで一緒に食べていかない？",
+            "seconds": 2.389333,
+            "sha256": "10047cd4fcf76bb5da4007534cc2fce08074a55971303851edc4ae1a4a0923a0",
+            "path": "rewrite/versions/eg-10-audio-kokoro-v1-2dab1b6bfdd3de27/eg-10-l21.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T20:28:27+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-10-l01",
+            "eg-10-l02",
+            "eg-10-l03",
+            "eg-10-l04",
+            "eg-10-l05",
+            "eg-10-l06",
+            "eg-10-l07",
+            "eg-10-l08",
+            "eg-10-l09",
+            "eg-10-l10",
+            "eg-10-l11",
+            "eg-10-l12",
+            "eg-10-l13",
+            "eg-10-l14",
+            "eg-10-l15",
+            "eg-10-l16",
+            "eg-10-l17",
+            "eg-10-l18",
+            "eg-10-l19",
+            "eg-10-l20",
+            "eg-10-l21"
+          ],
+          "mediaSha256": "e1fc000e37229bd663781b018ad1199f3412ba374f72bb350a50fe1da064ae10"
+        }
       }
     },
     "eg-11": {

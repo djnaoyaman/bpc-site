@@ -276,6 +276,9 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    }else assert.match(ep.art.scenes.at(-1)[0].alt,/戸口の左に古い継ぎ/);
   }
   if(qa.version==='kh-10-manga-v2'){
+   assert.equal(qa.status,'recheck','Projector points away from the screen in panel 06');
+   assert.equal(qa.axes.continuity,'recheck');
+   assert.match(qa.notes,/映写機/);
    const old=release.previousManga.find(m=>m.version==='kh-10-manga-v1');
    assert.equal(old.scriptSha256,release.scriptSha256);
    assert.deepEqual(old.scenes,release.manga.scenes);

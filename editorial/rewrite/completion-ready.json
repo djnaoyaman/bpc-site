@@ -59,13 +59,6 @@
       "held": true
     },
     {
-      "id": "eg-10",
-      "scriptSha256": "e61ff92fd9b8409c4c37b3db4d76c2c31a854eaea6ae1dbf922a69b03dcf9dad",
-      "mangaVersion": "eg-10-manga-v1",
-      "lines": 21,
-      "held": true
-    },
-    {
       "id": "eg-11",
       "scriptSha256": "d2b64ab82af3f9020d7da21cf5388def4cb3a4965af7137220bb30828c3d0457",
       "mangaVersion": "eg-11-manga-v1",

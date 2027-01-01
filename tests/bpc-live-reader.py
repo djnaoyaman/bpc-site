@@ -322,7 +322,7 @@ def verify_reader(engine):
                     page.wait_for_function("src=>queuePlayer.currentSrc===src && queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[3].matches('.speaking')",arg=READ+clips[3]['path'],timeout=20000)
                     button.click()
                     print(f'PASS beforeLine break {engine} {eid} after 3, resumed on 4',flush=True)
-                elif eid in changed_audio and eid in {'th-03','eg-06','eg-08','kh-07','kh-03'}:
+                elif eid in changed_audio and (eid in {'th-03','eg-06','eg-08','kh-07','kh-03'} or manifest[eid].get('audio')!=previous.get(eid,{}).get('audio')):
                     # Follow each real transition, including the ticket counter to telephone handoff.
                     for j in range(2,len(clips)):
                         page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",

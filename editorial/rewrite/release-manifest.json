@@ -17457,7 +17457,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "3fe863e89907b75a321b895e2fb56c95f9b886ef22fa6481dd4297f39af72665",
@@ -17669,7 +17669,10 @@
         "offscreenLines": [
           "kh-06-l04"
         ]
-      }
+      },
+      "publicCommit": "1eb64ec6ff8b67f58d0ab01f55cd9e769f3f12f6",
+      "publicCheckedAt": "2027-01-01T20:10:22+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-06"
     },
     "kh-07": {
       "scriptSha256": "88e36d0ae7a2f724c17ef384ab3ba9b7236e4bc0f57ed631643192f291d09a2e",
@@ -18802,7 +18805,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "167c5f997113ba93f1362d1e38f08ac6a929395fe9440e30e3c0c163a5274fb9",
@@ -19010,7 +19013,10 @@
           ],
           "mediaSha256": "fb38b7c527a1885fac4a71a31c4ca4e6c2caa7064d883319fcba8921608d4fa3"
         }
-      }
+      },
+      "publicCommit": "1eb64ec6ff8b67f58d0ab01f55cd9e769f3f12f6",
+      "publicCheckedAt": "2027-01-01T20:10:22+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-09"
     },
     "kh-10": {
       "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
@@ -34175,7 +34181,262 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "mx-02-audio-kokoro-v1-44886fd11078c3cd",
+        "format": "lines",
+        "verified": true,
+        "review": "全21行を二者と監督が実聴。噴水のそばからかけた電話はリナの声。第19行の新録は呼びかけの後、一拍で髪に気づく。最後は返事を打つ無言の画まで。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-02-l01",
+            "sceneId": "mx-02-s01",
+            "speaker": "レン",
+            "en": "I can't seem to get the door open.",
+            "ja": "どうやっても扉が開かないんです。",
+            "seconds": 2.304,
+            "sha256": "de01f826afdfaf68f580011ff8ef2fe6983a9f50576c04f68673d4303082f5d2",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l01.wav"
+          },
+          {
+            "lineId": "mx-02-l02",
+            "sceneId": "mx-02-s01",
+            "speaker": "受付係",
+            "en": "Try pulling it toward you as you turn the key.",
+            "ja": "鍵を回しながら手前に引いてみて。",
+            "seconds": 2.618625,
+            "sha256": "28bcc11918bc40c7bf568a19514b7337eec00eff71e57b93095b908a176960b0",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l02.wav"
+          },
+          {
+            "lineId": "mx-02-l03",
+            "sceneId": "mx-02-s02",
+            "speaker": "修理屋",
+            "en": "You look like you'd rather be doing this yourself.",
+            "ja": "どうも自分でやりたそうな顔だね。",
+            "seconds": 2.368667,
+            "sha256": "f00ee3294a2ad6ec3f581e5eef7cda647e5ebe948c93cd00faf1978b4acb6c41",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l03.wav"
+          },
+          {
+            "lineId": "mx-02-l04",
+            "sceneId": "mx-02-s02",
+            "speaker": "レン",
+            "en": "I run a repair shop. My hands are itching to help.",
+            "ja": "修理工房をやってるんです。手を出したくてうずうずして。",
+            "seconds": 3.733333,
+            "sha256": "39a390d93600e41efcb35052be15e99c9278bbe4c3ca8ac2062abf2366e4748c",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l04.wav"
+          },
+          {
+            "lineId": "mx-02-l05",
+            "sceneId": "mx-02-s03",
+            "speaker": "修理屋",
+            "en": "How does that feel?",
+            "ja": "手応えはどうだい？",
+            "seconds": 1.268,
+            "sha256": "188b3931e03dcc24bf65ef5d971e55a4adbdc27c369043f01cc341bcc5385e64",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l05.wav"
+          },
+          {
+            "lineId": "mx-02-l06",
+            "sceneId": "mx-02-s03",
+            "speaker": "レン",
+            "en": "Any chance you could come to Tokyo? Our shop door sticks too.",
+            "ja": "東京まで来てもらえませんかね。うちの工房の扉も引っかかるんです。",
+            "seconds": 4.11,
+            "sha256": "eb32e5ea0be9fd96af0f4c522b7e9f84043feb000570050a0d3925f55f1284ab",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l06.wav"
+          },
+          {
+            "lineId": "mx-02-l07",
+            "sceneId": "mx-02-s04",
+            "speaker": "レン",
+            "en": "Excuse me. Which one would you wear on a first date?",
+            "ja": "すみません。初めてのデートなら、どっちを着ていきます？",
+            "seconds": 3.605333,
+            "sha256": "c8a3552861d9a37506df45e80a2a793988c1ca564ec3bc584beaf3e40355319f",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l07.wav"
+          },
+          {
+            "lineId": "mx-02-l08",
+            "sceneId": "mx-02-s04",
+            "speaker": "受付係",
+            "en": "The one you've got on. The other two are still wet.",
+            "ja": "今着てるやつね。あとの二枚、まだ濡れてるわよ。",
+            "seconds": 2.476458,
+            "sha256": "0630eba7c19fc018b2f6d1dbb0e1d800d7d847ddccd287abab9a1ea2d798cb2a",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l08.wav"
+          },
+          {
+            "lineId": "mx-02-l09",
+            "sceneId": "mx-02-s05",
+            "speaker": "旅人",
+            "en": "If tomorrow's no good, there are other dates on the back.",
+            "ja": "明日が無理なら、裏にほかの日程もあるよ。",
+            "seconds": 2.963333,
+            "sha256": "5e02550bf15cb68f618181205941721201461dcf456b17cf3faa9420a3ae3e2c",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l09.wav"
+          },
+          {
+            "lineId": "mx-02-l10",
+            "sceneId": "mx-02-s05",
+            "speaker": "レン",
+            "en": "Thanks. I'd better ask my friend before I book anything for the two of us.",
+            "ja": "ありがとう。二人分取るなら、先に友達に聞いてみないとね。",
+            "seconds": 4.376625,
+            "sha256": "3496b86b24b3180282e96ac391bd396c4e00a3aeeb68a0dfd5a4d1bccd79fdd1",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l10.wav"
+          },
+          {
+            "lineId": "mx-02-l11",
+            "sceneId": "mx-02-s06",
+            "speaker": "レン",
+            "en": "Could you cut one in half for me?",
+            "ja": "一つ、半分に切ってもらえますか？",
+            "seconds": 1.984,
+            "sha256": "7b2d4aaff451594c7f5e502a5d3ea30e9147c46726dd35dcba75e15295e7964a",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l11.wav"
+          },
+          {
+            "lineId": "mx-02-l12",
+            "sceneId": "mx-02-s06",
+            "speaker": "店員",
+            "en": "Sure. Two bags?",
+            "ja": "いいですよ。袋は二つ？",
+            "seconds": 2.00175,
+            "sha256": "b695812e157ba9d4e8abac917315114ff1adcb5d4f42f28d2d5cc45e1f8bba1f",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l12.wav"
+          },
+          {
+            "lineId": "mx-02-l13",
+            "sceneId": "mx-02-s06",
+            "speaker": "レン",
+            "en": "One's fine. We're going to share it.",
+            "ja": "一つで大丈夫です。一緒に食べるので。",
+            "seconds": 2.304,
+            "sha256": "0c90fe8b3a98d083c8bbf94f634d31ed37161b8097310e87b91ee94a4d83692f",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l13.wav"
+          },
+          {
+            "lineId": "mx-02-l14",
+            "sceneId": "mx-02-s07",
+            "speaker": "リナ",
+            "en": "I'm by the fountain. Can you see me?",
+            "ja": "噴水のそばにいるよ。見える？",
+            "seconds": 2.208,
+            "sha256": "89d2cafb45ca41d3bbe36fe6db72ee842676cd93d67b5565e78a0457b105bfff",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l14.wav"
+          },
+          {
+            "lineId": "mx-02-l15",
+            "sceneId": "mx-02-s07",
+            "speaker": "レン",
+            "en": "Not yet. I can hear the fountain, but only when I hold the phone to my ear.",
+            "ja": "まだ。噴水の音はするんだけど、携帯を耳に当ててる時だけ。",
+            "seconds": 5.062,
+            "sha256": "8d09c34156f93f879ac5525a5d45dbac46969141d2a1a83725944c907a398613",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l15.wav"
+          },
+          {
+            "lineId": "mx-02-l16",
+            "sceneId": "mx-02-s07",
+            "speaker": "花屋",
+            "en": "Didn't you go that way last time?",
+            "ja": "さっきもそっちへ行かなかったかい？",
+            "seconds": 2.134,
+            "sha256": "303db092e19f69a0e9060e5b7572f8ef950931c434112a528dc15dd8ec95b606",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l16.wav"
+          },
+          {
+            "lineId": "mx-02-l17",
+            "sceneId": "mx-02-s07",
+            "speaker": "レン",
+            "en": "I know, I'm hopeless. Which way is it to the fountain?",
+            "ja": "そうなんです。もうお手上げです。噴水はどっちですか？",
+            "seconds": 3.8281666666666667,
+            "sha256": "451a958c91599c339a15dd8f97a05175a2c73989f73ce4f026b457f23e843164",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l17.wav"
+          },
+          {
+            "lineId": "mx-02-l18",
+            "sceneId": "mx-02-s08",
+            "speaker": "レン",
+            "en": "There you are. I've been waiting months to do that.",
+            "ja": "やっとだ。こうしたくて、何か月も待ったよ。",
+            "seconds": 3.125,
+            "sha256": "e4d1d5959af6d0cabc7b6201ef0855fa42f8b2ad0ea784283ec98b0b5437ac4d",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l18.wav"
+          },
+          {
+            "lineId": "mx-02-l19",
+            "sceneId": "mx-02-s08",
+            "speaker": "リナ",
+            "en": "Let me look at you. Oh, Ren, your hair!",
+            "ja": "ちょっと顔を見せて。やだ、レン、その髪！",
+            "seconds": 2.807083,
+            "sha256": "337b1c4b5d7189d9a1089137df048f07a1760bd17087153f23e717f97c7a01f0",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l19.wav"
+          },
+          {
+            "lineId": "mx-02-l20",
+            "sceneId": "mx-02-s09",
+            "speaker": "リナ",
+            "en": "How long have those stitches been there?",
+            "ja": "ここの縫い目、いつからあるの？",
+            "seconds": 2.051292,
+            "sha256": "ae516f9afa69fd248fd11296f40f9eeb7820c75bf80c256fcad2a24b7fecbe09",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l20.wav"
+          },
+          {
+            "lineId": "mx-02-l21",
+            "sceneId": "mx-02-s09",
+            "speaker": "レン",
+            "en": "Since Singapore. Sam did those. How much time have you got?",
+            "ja": "シンガポールにいた頃から。サムが縫ってくれたんだ。ねえ、時間どれくらいある？",
+            "seconds": 3.995791666666667,
+            "sha256": "925bb5e36ac6f81890375c227dc88dca02be1eb1fa1dfd6cfd5b2bee03f2d9d2",
+            "path": "rewrite/versions/mx-02-audio-kokoro-v1-44886fd11078c3cd/mx-02-l21.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T20:06:32+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-02-l01",
+            "mx-02-l02",
+            "mx-02-l03",
+            "mx-02-l04",
+            "mx-02-l05",
+            "mx-02-l06",
+            "mx-02-l07",
+            "mx-02-l08",
+            "mx-02-l09",
+            "mx-02-l10",
+            "mx-02-l11",
+            "mx-02-l12",
+            "mx-02-l13",
+            "mx-02-l14",
+            "mx-02-l15",
+            "mx-02-l16",
+            "mx-02-l17",
+            "mx-02-l18",
+            "mx-02-l19",
+            "mx-02-l20",
+            "mx-02-l21"
+          ],
+          "mediaSha256": "a60a135f566e3e7ddae70859e4d61dee07ef4e215ac46174159c70a2e6d1bb53"
+        },
+        "offscreenLines": [
+          "mx-02-l14"
+        ]
+      }
     },
     "mx-08": {
       "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
@@ -46714,6 +46975,349 @@
             }
           ]
         }
+      },
+      "audio": {
+        "version": "pe-11-audio-kokoro-v1-7db5b4493269b933",
+        "format": "lines",
+        "verified": true,
+        "review": "二者と監督が全28行を実聴。第3行でイネスは案内板の傾きを見て The sign と警告してから管理者を呼びに走る。職人と娘の会話は帽子の裏の数字から客席へ。廊下で絆創膏を貼った男の返事の後は無言。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "pe-11-l01",
+            "sceneId": "pe-11-s01",
+            "speaker": "カストディアン",
+            "en": "Until the company clears this, only the crew can come in.",
+            "ja": "会社の許可が出るまで、入れるのは関係者だけです。",
+            "seconds": 3.742667,
+            "sha256": "00fafcf77ac3749c515281c5dd1b8f4ff6fb3e2885c3a4a7573210f6a6214548",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l01.wav"
+          },
+          {
+            "lineId": "pe-11-l02",
+            "sceneId": "pe-11-s01",
+            "speaker": "エレナ",
+            "en": "I booked this room. If you have a question, ask me.",
+            "ja": "ここを借りたのは私です。聞きたいことがあれば私にどうぞ。",
+            "seconds": 3.092625,
+            "sha256": "15c982cc6af3c3dca8bceac5b121961fdcc9a1e4f77b28fed48850da09d13ec6",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l02.wav"
+          },
+          {
+            "lineId": "pe-11-l03",
+            "sceneId": "pe-11-s02",
+            "speaker": "イネス",
+            "en": "The sign! I'll get the manager.",
+            "ja": "看板が！　管理の人を呼んでくる。",
+            "seconds": 2.170167,
+            "sha256": "38b83a558843d6314fc44d63f6076b1da063b3bdc47af3abf3339198a01ee439",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l03.wav"
+          },
+          {
+            "lineId": "pe-11-l04",
+            "sceneId": "pe-11-s03",
+            "speaker": "夜渡り",
+            "en": "Hold the bottom edge. I'll lower my end first.",
+            "ja": "下の縁を押さえて。こっちから下ろすよ。",
+            "seconds": 3.392,
+            "sha256": "b5ac8734de3bec7c9ced342cb49253205a147065830b609b31f6128262e924c5",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l04.wav"
+          },
+          {
+            "lineId": "pe-11-l05",
+            "sceneId": "pe-11-s03",
+            "speaker": "カストディアン",
+            "en": "Wait. Her cane's caught under the leg.",
+            "ja": "待って。脚の下に杖が挟まってる。",
+            "seconds": 2.698,
+            "sha256": "0bd17ca9249459ef0c7e88d1817f077c55f79f9ee10e39d9d6dd340bc5d8c5d7",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l05.wav"
+          },
+          {
+            "lineId": "pe-11-l06",
+            "sceneId": "pe-11-s04",
+            "speaker": "夜渡り",
+            "en": "Please leave some room by the door. Let her through first.",
+            "ja": "戸口を少し空けてください。先にこの方を通して。",
+            "seconds": 3.712,
+            "sha256": "1c0bd33581f039db7aedd79922f84ce5eb70f40c61616421a2b0b0461c630d17",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l06.wav"
+          },
+          {
+            "lineId": "pe-11-l07",
+            "sceneId": "pe-11-s04",
+            "speaker": "カストディアン",
+            "en": "What if someone gets hurt in there? I can't answer for that.",
+            "ja": "中で誰かがけがをしたら？　私には責任を負えませんよ。",
+            "seconds": 3.616,
+            "sha256": "a3dfacb3af39a98a96b334448eb010dc6d3e4b75ec23077bfe53b1cbbec11078",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l07.wav"
+          },
+          {
+            "lineId": "pe-11-l08",
+            "sceneId": "pe-11-s04",
+            "speaker": "会場管理者",
+            "en": "I look after this building. Come and tell me what worries you.",
+            "ja": "この建物の管理は私です。ご心配な点はあちらで伺います。",
+            "seconds": 3.721333,
+            "sha256": "306a14a6165a28a0e7c634539d0c0842125edb8a860e73cd590c9823bb7a0fc3",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l08.wav"
+          },
+          {
+            "lineId": "pe-11-l09",
+            "sceneId": "pe-11-s05",
+            "speaker": "エレナ",
+            "en": "This projector belongs to a friend. The film's mine. The company isn't involved.",
+            "ja": "映写機は友人のです。映画は私の。会社は今回の上映に関わっていません。",
+            "seconds": 5.331333,
+            "sha256": "a4d08abbbdb044256b2a790b0f189dcdd590df2a6596118773ff2b54c1426d7e",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l09.wav"
+          },
+          {
+            "lineId": "pe-11-l10",
+            "sceneId": "pe-11-s05",
+            "speaker": "カストディアン",
+            "en": "Then who checks the room before you leave?",
+            "ja": "では帰りに誰が部屋を点検するんです。",
+            "seconds": 2.782667,
+            "sha256": "96d0cf881a1620132880290a07541ec2f13b61867f6606f5e46f26ddcdf563b1",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l10.wav"
+          },
+          {
+            "lineId": "pe-11-l11",
+            "sceneId": "pe-11-s05",
+            "speaker": "エレナ",
+            "en": "I do, with the manager. We're starting in five minutes.",
+            "ja": "私が管理の方と一緒に。あと五分で始めます。",
+            "seconds": 3.299333,
+            "sha256": "4c2fec1d3ed20e757dfa8d970406ac2bf0ed4a9643e7dd24f7fc9a85a6dc9fff",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l11.wav"
+          },
+          {
+            "lineId": "pe-11-l12",
+            "sceneId": "pe-11-s06",
+            "speaker": "職人",
+            "en": "There are six of us in this row alone. Which one did you mean?",
+            "ja": "この列だけで職人が六人いるよ。いったい誰のことだい？",
+            "seconds": 3.837333,
+            "sha256": "62f7f2eec752d3d267fbc755721ddb4037bf8bb51294387c4307f88e9ccca63a",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l12.wav"
+          },
+          {
+            "lineId": "pe-11-l13",
+            "sceneId": "pe-11-s06",
+            "speaker": "エレナ",
+            "en": "The one who promised to tell me if he heard anything odd. Even if it was him.",
+            "ja": "変な音がしたら教えてくれるって人。自分が出した音でもね。",
+            "seconds": 4.498667,
+            "sha256": "4bd2ae7a8be509f848e5f993700ba02b2bcc2e325f64fe21b1bb38370eaf09e1",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l13.wav"
+          },
+          {
+            "lineId": "pe-11-l14",
+            "sceneId": "pe-11-s08",
+            "speaker": "レン",
+            "en": "Did we lose the picture?",
+            "ja": "映像、切れた？",
+            "seconds": 1.685333,
+            "sha256": "38980c230b597a6f7ddf7b0a20b683482707e09015ec40ee7e0689f2c85e11be",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l14.wav"
+          },
+          {
+            "lineId": "pe-11-l15",
+            "sceneId": "pe-11-s08",
+            "speaker": "イネス",
+            "en": "Sit down, Ren. Watch Elena's hand.",
+            "ja": "座って、レン。エレナの手を見て。",
+            "seconds": 2.916333,
+            "sha256": "fc8a6096f39cf96d97d37feb9b7a190d27070971ce43d62089948fbb00f87688",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l15.wav"
+          },
+          {
+            "lineId": "pe-11-l16",
+            "sceneId": "pe-11-s09",
+            "speaker": "職人",
+            "en": "That's me at the bench.",
+            "ja": "今の、俺が作業台でやってる音だ。",
+            "seconds": 1.770667,
+            "sha256": "ce7439d161520e4efeebafc649a1d1c98826a72ecbee62f75f3d32126ecaf54e",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l16.wav"
+          },
+          {
+            "lineId": "pe-11-l17",
+            "sceneId": "pe-11-s09",
+            "speaker": "観客",
+            "en": "I recognized your workshop. How could you tell it was you?",
+            "ja": "あんたの工房だとは分かったけど、どうして自分だって分かるの？",
+            "seconds": 3.189333,
+            "sha256": "f5bab1614efd9dd79fb06c689dbb01f18bc055d47fa55c18fe5766c306d99633",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l17.wav"
+          },
+          {
+            "lineId": "pe-11-l18",
+            "sceneId": "pe-11-s09",
+            "speaker": "職人",
+            "en": "I'm the only one who gives them two little nudges. One from each side.",
+            "ja": "二度押すのは俺だけだよ。こっちから一度、反対からもう一度。",
+            "seconds": 4.307958,
+            "sha256": "62eb5e69a38210546f454757c4d8fbd3f6b09124a09001dde9815b3507e20dbd",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l18.wav"
+          },
+          {
+            "lineId": "pe-11-l19",
+            "sceneId": "pe-11-s10",
+            "speaker": "職人",
+            "en": "Sorry, love. I thought I'd rubbed that out.",
+            "ja": "ごめんな。あれ、消しといたつもりだったよ。",
+            "seconds": 2.963333,
+            "sha256": "e21f94843e41298b9d09c0bed5c92df7adebfda06057ff4502b3566e41f2f395",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l19.wav"
+          },
+          {
+            "lineId": "pe-11-l20",
+            "sceneId": "pe-11-s10",
+            "speaker": "娘",
+            "en": "Dad, that's my phone number.",
+            "ja": "お父さん、あれ、私の電話番号よ。",
+            "seconds": 2.119292,
+            "sha256": "a95f52a02b4f33bebdd843b7e506a61d95ad64c8af1d3da8bda4bd7da34ef4bf",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l20.wav"
+          },
+          {
+            "lineId": "pe-11-l21",
+            "sceneId": "pe-11-s11",
+            "speaker": "娘",
+            "en": "Just the last two digits. That's how we tell who painted each hat.",
+            "ja": "下二桁だけね。どの帽子を誰が塗ったか、それで分かるの。",
+            "seconds": 4.073292,
+            "sha256": "7fe10346f1cf03c82219776ae4497ba76434065e508dd7bea9273480c96a758c",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l21.wav"
+          },
+          {
+            "lineId": "pe-11-l22",
+            "sceneId": "pe-11-s11",
+            "speaker": "職人",
+            "en": "Well, that explains why I thought we were charging too much.",
+            "ja": "どうりで、うちにしちゃえらく高いと思ったよ。",
+            "seconds": 3.498667,
+            "sha256": "7894f9b10bfb366eb02e92a2bce729d7ee4ce96bbbbba9011dbe77a090f386ba",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l22.wav"
+          },
+          {
+            "lineId": "pe-11-l23",
+            "sceneId": "pe-11-s13",
+            "speaker": "レン",
+            "en": "Anyone got a scrap of paper? I know how to fix this one.",
+            "ja": "誰か紙切れ、持ってませんか。こっちの直し方は知ってます。",
+            "seconds": 4.053333,
+            "sha256": "f266928aa00875a88505585a3d4d5028d00b0563d443ffdff1ffdd7e9eefc1ae",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l23.wav"
+          },
+          {
+            "lineId": "pe-11-l24",
+            "sceneId": "pe-11-s14",
+            "speaker": "エレナ",
+            "en": "Mind if I listen from back here this time?",
+            "ja": "今度は私も後ろで聞いていい？",
+            "seconds": 2.303292,
+            "sha256": "dd4111b44a6d969639e4a47f612e2913551a3571cb83d64016818a665227c70f",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l24.wav"
+          },
+          {
+            "lineId": "pe-11-l25",
+            "sceneId": "pe-11-s14",
+            "speaker": "職人",
+            "en": "Here, take my seat. I've warmed it up for you.",
+            "ja": "ほら、俺の席をどうぞ。温めといたよ。",
+            "seconds": 3.230625,
+            "sha256": "ba1bfa528fe3de98d1240d05ed7979ff8582239579dfbd7695b6abcecaf27a5c",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l25.wav"
+          },
+          {
+            "lineId": "pe-11-l26",
+            "sceneId": "pe-11-s16",
+            "speaker": "カストディアン",
+            "en": "I could hear that little knock all the way back here.",
+            "ja": "あんな小さな音が、こんな奥まで聞こえましたよ。",
+            "seconds": 3.358667,
+            "sha256": "c04413ec910b4f8ef7acc645f80a370d04a4c02ccbd0505aa7db84e17b2b0377",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l26.wav"
+          },
+          {
+            "lineId": "pe-11-l27",
+            "sceneId": "pe-11-s16",
+            "speaker": "エレナ",
+            "en": "And the second time?",
+            "ja": "二度目も聞こえました？",
+            "seconds": 1.239333,
+            "sha256": "9621b7081a8ad71b618397ac33ed6ea8bed0738283f914aa2af831afdf75ac57",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l27.wav"
+          },
+          {
+            "lineId": "pe-11-l28",
+            "sceneId": "pe-11-s16",
+            "speaker": "カストディアン",
+            "en": "Once they’d patched me up, I came out here to hear it again.",
+            "ja": "手当てしてもらってから、もう一度聞きたくてここまで出てきました。",
+            "seconds": 3.817958,
+            "sha256": "756d0e3d038cb865fccce6d8636f2aa4ff43e184f9344511d78c9f1effb65b1f",
+            "path": "rewrite/versions/pe-11-audio-kokoro-v1-7db5b4493269b933/pe-11-l28.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T20:06:32+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "pe-11-l01",
+            "pe-11-l02",
+            "pe-11-l03",
+            "pe-11-l04",
+            "pe-11-l05",
+            "pe-11-l06",
+            "pe-11-l07",
+            "pe-11-l08",
+            "pe-11-l09",
+            "pe-11-l10",
+            "pe-11-l11",
+            "pe-11-l12",
+            "pe-11-l13",
+            "pe-11-l14",
+            "pe-11-l15",
+            "pe-11-l16",
+            "pe-11-l17",
+            "pe-11-l18",
+            "pe-11-l19",
+            "pe-11-l20",
+            "pe-11-l21",
+            "pe-11-l22",
+            "pe-11-l23",
+            "pe-11-l24",
+            "pe-11-l25",
+            "pe-11-l26",
+            "pe-11-l27",
+            "pe-11-l28"
+          ],
+          "mediaSha256": "a6dc9854d0560801eb7e12f8c3fc44427afb336792dafaf8940af284c5be64e2"
+        },
+        "offscreenLines": [
+          "pe-11-l02",
+          "pe-11-l03",
+          "pe-11-l05",
+          "pe-11-l08",
+          "pe-11-l09",
+          "pe-11-l10",
+          "pe-11-l11",
+          "pe-11-l13",
+          "pe-11-l17",
+          "pe-11-l19",
+          "pe-11-l20",
+          "pe-11-l22"
+        ]
       }
     },
     "pe-12": {
@@ -47940,6 +48544,243 @@
             {
               "panel": 12,
               "notes": "無言。小指先が鉛筆の芯に当たり右の細い欄へ入る手前で止める。左から伸びる手の五指と右の鉛筆を握る手が分離。"
+            }
+          ]
+        }
+      }
+    },
+    "bo-03": {
+      "scriptSha256": "acf09a7b73ea2856da8bb02968dc8fe2397887aba7b6fced14fdbc74e0ccedd7",
+      "published": false,
+      "manga": {
+        "version": "bo-03-manga-v1",
+        "format": "panels",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-01.webp",
+            "sha256": "e95666c4cb7e63dacbf039c0cdd7428bddcab6107fdbeda41640b47fa439f905",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-02.webp",
+            "sha256": "0502be6585ae66c14ab6b3c79180f53b3bb0a97b79b8a4963f8113183f03f896",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-03.webp",
+            "sha256": "f028c8d745a6216ed3d9cd0d119720a8730513fac24eaabcf36b6c45b230be8f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-04.webp",
+            "sha256": "37705990eb2d7fd104c8a9b9ab45e3a2fd68425146debb8184622cc36a54eb92",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-05.webp",
+            "sha256": "15920e898fc28851347ed0a880bba7af61fffb81d6334ff09d1d942156e9ebdf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-06.webp",
+            "sha256": "e1bfaf838a5dce6d28117808777dc09839765aaf67dceba3b8c5bce5f387c66a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-07.webp",
+            "sha256": "48fbc4152466fdf01fa3930a36debceadcb2be72c7a17bca3a7466c025f1a054",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-08.webp",
+            "sha256": "68a97f6bf790c99fc2cc0527758cfdba409d471e8e6b22878a88c8098b05c649",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-09.webp",
+            "sha256": "ef767ed23df90459ad8be630d4a920cc74d024bed705a6850e7ebcb4c57e6425",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-10.webp",
+            "sha256": "b1d22124e0c0450c37ce3d545485cf881d64c1add2b94f08ba4f92cb2d4164e9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/bo-03-manga-v1/panel-11.webp",
+            "sha256": "536c90f8cf7f27e8c9dac69b8c8ad34d4892d1e6310a3e8d819892ffc09387fc",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "船上の三人がカメラをのぞく。液晶には同じ赤いバスが岸と台船に一台ずつ。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが食堂の戸を開け、店員が湖に面した二脚の椅子を示す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "膝の上で開いた紙のズボンのポケットから、パン屑がこぼれる。左手首に黒いベルトの時計。"
+            },
+            {
+              "panel": 4,
+              "alt": "トマスが曇った窓を指でなぞり、レンを振り返る。ルシアは焼いたマスにナイフを入れる。",
+              "beforeLine": 1
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "ルシアがレンズにナプキンをかけ、トマスが椅子の下をのぞく。靴の間に芋が一つ。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "二本のフォークで芋を高く掲げるトマスをレンが携帯で撮る。戸口で男が手を振る。携帯の左に時計、右に絆創膏。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "糸屋の軒先でレンが紙袋の口を開き、ルシアが糸を入れる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "湖畔でトマスがレンの携帯を指さす。岸には青と赤の舟が並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "レンがカメラを構える。両手を頭の後ろに組んだトマスの靴先が浮く。青舟の綱は金属柱の上部に結ばれている。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "ルシアが水色の袖を肩に当てる。トマスの手には塩原の案内が二枚。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "夕暮れの坂道で親指を立てるルシア。レンの携帯には湖辺で靴先を上げるトマスの足。"
+            }
+          ]
+        ],
+        "verified": true,
+        "checkedAt": "2027-01-01T20:04:42+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
+        "review": "R131 全場面を独立原寸検品。レンの左手首の黒い時計と右前腕の絆創膏を食堂から湖岸まで追い、青い舟の綱が金属柱の上で結ばれるのを確認。無言の紙のズボンの次に、曇り窓でトマスが声をかける。夕暮れの携帯の靴先まで11枚を照合。",
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-03-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T20:04:42+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "レンの左手首の黒い時計と右前腕の絆創膏を食堂から湖岸まで追い、青い舟の綱が金属柱の上で結ばれるのを確認。無言の紙のズボンの次に、曇り窓でトマスが声をかける。夕暮れの携帯の靴先まで11枚を照合。",
+          "references": [
+            "pe-09-manga-v1",
+            "bo-01-manga-v1",
+            "bo-02-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "赤いバスは湖上の台船に一台。トマスが示すカメラの写真には岸と台船に一台ずつ。レンの左手首に黒い時計。第136話と同じ三人とカメラ。"
+            },
+            {
+              "panel": 2,
+              "notes": "レンが左手で戸を開き、右肩のザックを右手で持つ。左時計、右前腕の絆創膏。店員が示す窓辺の卓に椅子が二脚、花と調味料。到着後の台詞と合う。"
+            },
+            {
+              "panel": 3,
+              "notes": "第3場の導入は無言。親指の位置から左手でポケットをつまむ。腕は絆創膏から丸い時計に直った。数字のある淡色文字盤と黒に近い濃茶の縫い目入りベルト。第136話末の紙のズボンの腰帯と裾の点模様を保ち、ポケットとパン屑が加わる。"
+            },
+            {
+              "panel": 4,
+              "notes": "同じ第3場の場内1行目、通算05行の前に切替。トマスが曇った窓を指でなぞり、ルシアは左フォークと右ナイフを魚に当てる。左に腕時計のレン。三皿三杯とカメラ。入店時の卓上の花と調味料は画面に出ない。"
+            },
+            {
+              "panel": 5,
+              "notes": "右腕を出すレンの絆創膏と、左手首の時計。カメラの上の紙とトマスの手の紙が別で、床の芋はルシアの靴の間。三人分の魚と水。カメラは卓の中央へ寄る。"
+            },
+            {
+              "panel": 6,
+              "notes": "携帯を支える左手首に黒時計、右前腕に絆創膏。指先が携帯の左右に掛かる。袖口が重なるが手の左右を判別できる。トマスの二本のフォークと芋が携帯画面にも映る。叔父の手、芋の追加皿、レンズの紙を保持。レンの魚は頭が右に直った。トマスの魚は05から反対向きだが、皿とカメラを動かし追加の皿を置いた後と読める。"
+            },
+            {
+              "panel": 7,
+              "notes": "若者二人の手が袋の口と糸巻きに分かれる。ルシアが赤い糸を入れ、左手に青と白。レンは右腕に絆創膏。紙袋の左の紐の一部は指に隠れ、二本の持ち手の取り付け方は断定できない。"
+            },
+            {
+              "panel": 8,
+              "notes": "トマスが携帯を指す。レンは左手首に時計、右前腕に絆創膏。トマスのカメラは首。青い舟の舳先から金属柱の上部へ綱、右に赤い舟。"
+            },
+            {
+              "panel": 9,
+              "notes": "青舟の綱が08と同じ金属柱の頭の直下へ続き、石畳の環はなくなった。綱の巻き方に小差。レンは左時計、右絆創膏で借りたカメラを構え、トマスの両腕が頭の後ろへ回り右靴の先が浮く。"
+            },
+            {
+              "panel": 10,
+              "notes": "緑の庇と糸棚の下でルシアが水色の袖を肩に当てる。濃色の袖がその下に出て短いことが分かる。袋にも同色の布。トマスは塩原の案内を二枚持ち、カメラは手元。レンは左時計、右絆創膏。"
+            },
+            {
+              "panel": 11,
+              "notes": "19行後の無言。向こうからルシアが親指を立てる。左に時計のレンの携帯に湖と二つの靴、奥の靴の先が上がる。トマスの手にカメラ。手帳、別の写真、音は本文が補う。"
             }
           ]
         }

@@ -73,13 +73,6 @@
       "held": true
     },
     {
-      "id": "mx-02",
-      "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
-      "mangaVersion": "mx-02-manga-v6",
-      "lines": 21,
-      "held": true
-    },
-    {
       "id": "mx-04",
       "scriptSha256": "330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6",
       "mangaVersion": "mx-04-manga-v5",
@@ -105,13 +98,6 @@
       "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
       "mangaVersion": "pe-09-manga-v2",
       "lines": 23,
-      "held": true
-    },
-    {
-      "id": "pe-11",
-      "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
-      "mangaVersion": "pe-11-manga-v1",
-      "lines": 28,
       "held": true
     },
     {

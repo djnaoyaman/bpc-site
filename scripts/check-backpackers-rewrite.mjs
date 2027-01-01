@@ -275,6 +275,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     }else assert.match(ep.art.scenes[1][0].alt,/ユースフ/);
    }else assert.match(ep.art.scenes.at(-1)[0].alt,/戸口の左に古い継ぎ/);
   }
+  if(qa.version==='bo-03-manga-v1'){
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),[2,2,2,3,2,2,2,2,2,0]);
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>[p.panel,p.beforeLine??0])),[[[1,0]],[[2,0]],[[3,0],[4,1]],[[5,0]],[[6,0]],[[7,0]],[[8,0]],[[9,0]],[[10,0]],[[11,0]]]);
+   assert.equal(createHash('sha256').update(release.manga.assets.map(a=>a.sha256).join('')).digest('hex'),'39b836c07e52d176bf43ec714efe39c82aa9d6f9073f393522fb5c2e86a10a62','bo-03 reviewed sequence');
+  }
   if(qa.version==='eg-09-manga-v1'){
    assert.deepEqual(ep.art.scenes.map(scene=>scene.map(p=>p.panel)),Array.from({length:10},(_,i)=>[i+1]));
    assert.deepEqual(ep.scenes.map(scene=>scene.lines.length),Array(10).fill(2));
@@ -664,6 +669,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(release.audio.offscreenLines,['kh-06-l04']);
    assert.deepEqual([3,10,12,13].map(i=>release.audio.assets[i].speaker),['スレイ・レイ','家主','家主','家主']);
    assert.equal(mediaDigest(release),'b82fe4d83a183c7b6eae17c9837904b9aa0a53c982c68154851aae1ef9341cc3','kh-06 reviewed panels and revised audio');
+  }
+  if(id==='pe-11'&&release.audio.version==='pe-11-audio-kokoro-v1-7db5b4493269b933'){
+   assert.deepEqual(release.audio.offscreenLines,["pe-11-l02", "pe-11-l03", "pe-11-l05", "pe-11-l08", "pe-11-l09", "pe-11-l10", "pe-11-l11", "pe-11-l13", "pe-11-l17", "pe-11-l19", "pe-11-l20", "pe-11-l22"]);
+   assert.equal(mediaDigest(release),'a6dc9854d0560801eb7e12f8c3fc44427afb336792dafaf8940af284c5be64e2','pe-11 reviewed panels and revised audio');
+  }
+  if(id==='mx-02'&&release.audio.version==='mx-02-audio-kokoro-v1-44886fd11078c3cd'){
+   assert.deepEqual(release.audio.offscreenLines,["mx-02-l14"]);
+   assert.equal(mediaDigest(release),'a60a135f566e3e7ddae70859e4d61dee07ef4e215ac46174159c70a2e6d1bb53','mx-02 reviewed panels and revised audio');
   }
   if(id==='sg-04'&&release.audio.version==='sg-04-audio-kokoro-v1-ad2ee800c581724c'){
    assert.equal(mediaDigest(release),'e61ee508a9307e64baf360a09855a5fe45a95bb5f0c55da68aba2308b830dd2b','sg-04 reviewed 8 panels and 16 clips, including revised responses 10 and 13');

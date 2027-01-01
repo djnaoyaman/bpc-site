@@ -1,4 +1,4 @@
-import data from './data.mjs?v=0e5ff6e6626d4975';
+import data from './data.mjs?v=374519b8419473d0';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -274,6 +274,14 @@ function bindListening(){
   pause();
   button.textContent='もう一度聴く';
   status.textContent='全'+clips.length+'台詞を再生しました';
+  // End on the first silent scene, even when the chapter has several.
+  const tail=rows.at(-1).closest('.scene').nextElementSibling;
+  if(follow.checked&&tail?.matches('.scene')&&!tail.querySelector('.dialogue')){
+   const start=tail.getBoundingClientRect().top;
+   const top=bar.getBoundingClientRect().height+16;
+   window.scrollBy({top:start-top,behavior:'instant'});
+   status.textContent+='。続きは絵と本文で';
+  }
  });
  track.addEventListener('pause',()=>{
   if(running&&track.paused&&!track.ended&&!track.error)pause();

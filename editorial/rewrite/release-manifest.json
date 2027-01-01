@@ -43151,6 +43151,467 @@
           ]
         }
       }
+    },
+    "eg-10": {
+      "scriptSha256": "e61ff92fd9b8409c4c37b3db4d76c2c31a854eaea6ae1dbf922a69b03dcf9dad",
+      "published": false,
+      "manga": {
+        "version": "eg-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T16:48:54+09:00",
+        "source": "宮崎さん依頼のBPC独自作画。既刊と制作班の設定を参照した架空の劇場。",
+        "review": "R128 独立原寸検品と台詞の対応を確認。入口から舞台への視線と母子の席を通読。二本指の答えは第15行後。包みと空席の位置を次話と照合。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-01.webp",
+            "sha256": "efa3ac5ada39997c7c7a44107eaa0b259d1ddb7c674a04098f6cf63afb6942fe",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-02.webp",
+            "sha256": "755673564c6d5a96c3bc9abfa13d398fed7fa8be35175c46c725460c6f428acd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-03.webp",
+            "sha256": "38456456a93fc6387ecdf1a03beb35461a2ab5dcb8964a29df775868039977f0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-04.webp",
+            "sha256": "83568e56b0d1ae2aca94afb392ac0ffdf081775773330a425cfb21eb9d241350",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-05.webp",
+            "sha256": "ff80899344d0e7c36fb6f004382b8fc797d6d918f4fb5b499eef55ba26796955",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-06.webp",
+            "sha256": "6450be97a496b4f9653047d4c6b6d3e8a6d48dfe83b2a6aa8b6fc7a13959a249",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-07.webp",
+            "sha256": "188d184354f07320b22c54c29060ac68793660a928de7340319f207c3de2f5d5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-08.webp",
+            "sha256": "ff54bb338da06d5b07c8f1c983867934073a39a29067b785331e4b3dece89799",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-09.webp",
+            "sha256": "de9571fe11a20f5014a82faedc3df9766c09bccb34b1fab7cb7867f5473fde31",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-10.webp",
+            "sha256": "df38f99babe8cd4c839631b28ce7ccdfd2b4a7e6ad8d67a833d115cb01500c87",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/eg-10-manga-v1/panel-11.webp",
+            "sha256": "657638a4d8b2b7859d99e224bdf816de4f5dbc6226a91edd46954edc54e55e83",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "劇場の脇口。荷台から運んだ椅子を一脚ずつ抱える旅仲間とレン。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "前の列から振り向く旅仲間。レンの席から青い幕の裾を確かめる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "傾いた椅子の脇から、列の間を斜めに通る道が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "列車の大学生が劇場の扉から顔をのぞかせる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "舞台袖のユースフの視線の先、奥の一脚に日が差す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "大学生が見守るなか、レンが入口脇の椅子の向きを変える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "舞台の端で二本の指を立てるレン。片足の靴ひもが床に垂れる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "満席の入口で最後の客へ小さな紙を差し出すレン。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "通りへ戻る客を見送るレン。入れ違いに青年の母がやって来る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "入口脇に並んだ母と息子。息子が紐のかかった包みを差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "後ろの隅のレンの膝に小包。入口の母子と舞台を一緒に見渡せる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T16:48:54+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "入口から舞台への視線と母子の席を通読。二本指の答えは第15行後。包みと空席の位置を次話と照合。",
+          "references": [
+            "eg-07-manga-v1",
+            "eg-09-manga-v1",
+            "eg-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "木の椅子の丸い背を手前いっぱいに取り、二人の指を枠に掛ける。"
+            },
+            {
+              "panel": 2,
+              "notes": "客席からの見通し。振り返る顔越しに青い裾と金の門が見える。"
+            },
+            {
+              "panel": 3,
+              "notes": "浮いた脚の下の影から中央席への細い通路に目が移る。"
+            },
+            {
+              "panel": 4,
+              "notes": "扉の逆光の中で大学生の目とレンの横顔が向き合う。"
+            },
+            {
+              "panel": 5,
+              "notes": "手前にユースフを置き、右手奥の入口に向けた斜光で空席を見せる。"
+            },
+            {
+              "panel": 6,
+              "notes": "椅子を回す手の位置と背の丸みが01から続く。"
+            },
+            {
+              "panel": 7,
+              "notes": "問いの答えになる右手の二本指と靴ひもを台詞15の後で示す。"
+            },
+            {
+              "panel": 8,
+              "notes": "差し出した紙がレンの指を離れる直前。赤いショールに戸口の光。"
+            },
+            {
+              "panel": 9,
+              "notes": "紙を手に去る人と、戸口へ入る母の肩を逆方向に配した。"
+            },
+            {
+              "panel": 10,
+              "notes": "腕を伸ばして振り返る青年。包みの結び目と扇形の椅子の背が重ならない。"
+            },
+            {
+              "panel": 11,
+              "notes": "包みを手前の膝に置き、左奥の母子と舞台が同じ視野に入る。"
+            }
+          ]
+        },
+        "afterDialogueScenes": [
+          7
+        ]
+      }
+    },
+    "eg-11": {
+      "scriptSha256": "d2b64ab82af3f9020d7da21cf5388def4cb3a4965af7137220bb30828c3d0457",
+      "published": false,
+      "manga": {
+        "version": "eg-11-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T16:48:54+09:00",
+        "source": "宮崎さん依頼のBPC独自作画。既刊と制作班の設定を参照した架空の劇場。",
+        "review": "R128 独立原寸検品と台詞の対応を確認。父娘の芝居から終演後の板、指先を照らす縫い目まで照合。第9コマの椅子の背と二人の視線、宿での無言の最後を確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-01.webp",
+            "sha256": "d5ec1e56131e7f780928db0f845a5a28f49ca4ecc9dd30f22211a4feaa871ebc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-02.webp",
+            "sha256": "932449be8590a3b3019e0e281d71d2fdeecfbb6a4c4cae393965d47d422b7867",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-03.webp",
+            "sha256": "12a63b9516b2b8e3182a08a50711427292347ca9d26710255c90f2fe6eb20e8c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-04.webp",
+            "sha256": "086de86b6c8bb3e5a0cebc766f5c37f2230f5c6d432d5e5646ac080aaa2d333e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-05.webp",
+            "sha256": "7bd4237059980116f06cffc83a29963449c6912fb3a67fbbaf8298d9badeb046",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-06.webp",
+            "sha256": "f2a23e993f22c2f025332e71c8e1b0f68b5d039ac2c307c7b8f65c58496eb39f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-07.webp",
+            "sha256": "d8334620cdeb38bb16ec2f6616bc38cfbdf117d7cca3b7e0fb9afb5a3a4cdb3b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-08.webp",
+            "sha256": "b9718d0360dfd6ce93825d0efd9c39ee17d9f60aea2049fbc8ee5f76256cc14c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-09.webp",
+            "sha256": "6c5444cc85a1d60395e0a0db74c5ab596e14f4553a182090f21bf78692d84e5e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/eg-11-manga-v1/panel-10.webp",
+            "sha256": "ad2fb3d095c61717bddb71f583f83afaf37ab63c9fb574b779d328ea980f93c9",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "袋を抱えた娘の前で、父親が揉み手をして勘定を求める。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "戸口に片足を浮かせる娘と、椅子の背に手を置く子ども。幕の下から青い光が差す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "袋ごと娘を抱きしめる父親。客席から拍手が起こる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "終演後、マリアムが子どもへ小さな板を差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "娘役のユースフが見えない裾をつまむ。右手首に刺繍糸。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "金の戸口の下から漏れる青い光に、子どもが指を伸ばす。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "劇場前の食卓。レンのパンの底から豆が落ち、手帳を開いたマリアムが笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "母の耳のそばで、当時の髪の長さを確かめる青年。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "曲木の空席が並ぶ劇場の後ろで、レンとマリアムが茶を飲む。足元に揃った靴。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "宿の机をたたいたレンが壁の方へ耳を澄ます。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-11-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T16:48:54+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "父娘の芝居から終演後の板、指先を照らす縫い目まで照合。第9コマの椅子の背と二人の視線、宿での無言の最後を確認。",
+          "references": [
+            "eg-07-manga-v1",
+            "eg-09-manga-v1",
+            "eg-12-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "勘定を求めて擦る両手と、袋を握り腰に手を置く娘の姿勢が対になる。"
+            },
+            {
+              "panel": 2,
+              "notes": "子どもの手と宙に浮いた靴の間に青い光。古い四角は暗いまま。"
+            },
+            {
+              "panel": 3,
+              "notes": "娘の抱えた袋が父親の腕の間に残り、手前で観客の手が上がる。"
+            },
+            {
+              "panel": 4,
+              "notes": "子どもとマリアムの指先の間に板を渡し、後ろの白い袖に影を落とす。"
+            },
+            {
+              "panel": 5,
+              "notes": "右袖をまくると刺繍糸が現れ、反対の腕には時計が残る。"
+            },
+            {
+              "panel": 6,
+              "notes": "金の戸口の下だけが発光し、指の縁に細い青を拾う。"
+            },
+            {
+              "panel": 7,
+              "notes": "こぼれる豆と受けようとする手、笑うマリアムの手帳を分離した。"
+            },
+            {
+              "panel": 8,
+              "notes": "耳の下を指す青年の手と母の輪の耳飾りの間に川面が光る。"
+            },
+            {
+              "panel": 9,
+              "notes": "前話の曲木の背、左右の渦巻きと扇形を復元。空席の列を背に茶を飲む二人。"
+            },
+            {
+              "panel": 10,
+              "notes": "台詞18から宿の机へ。指を丸め、壁へ顔を向けたまま余韻を残す。"
+            }
+          ]
+        }
+      }
     }
   }
 }

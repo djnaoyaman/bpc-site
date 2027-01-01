@@ -272,7 +272,19 @@ with sync_playwright() as pw:
                 button.click()
                 page.wait_for_function("src=>queuePlayer.src===src && queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[1].matches('.speaking')",arg=READ+clips[1]["path"],timeout=20000)
                 assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips[:2]]
-                if eid in changed_audio and eid in {'th-03','eg-06'}:
+                if eid=='sg-01':
+                    page.wait_for_function("()=>queuePlayer.ended && !document.querySelector('.dialogue.speaking') && document.querySelector('.listen-bar button').textContent==='もう一度聴く'",timeout=60000)
+                    assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips]
+                    assert page.evaluate('''() => {
+                        const last=document.querySelector('.scenes .scene:last-child');
+                        const box=last.querySelector('.scene-narration').getBoundingClientRect();
+                        const first=last.querySelector('img').getBoundingClientRect();
+                        const bar=document.querySelector('.listen-bar').getBoundingClientRect();
+                        return !last.querySelector('.dialogue') && first.top>=bar.bottom-1 && first.top<innerHeight &&
+                            box.top>=first.top && (innerWidth>480 || box.top<innerHeight);
+                    }'''), 'Closing narration missing after playback'
+                    print(f'PASS closing narration {engine} {eid}',flush=True)
+                elif eid in changed_audio and eid in {'th-03','eg-06'}:
                     # Follow each real transition, including the ticket counter to telephone handoff.
                     for j in range(2,len(clips)):
                         page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",

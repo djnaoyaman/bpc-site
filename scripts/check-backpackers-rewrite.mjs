@@ -242,6 +242,16 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(ep.art.scenes[3].map(p=>[p.panel,!!p.afterDialogue]),[[4,false],[5,true]]);
    assert.match(ep.scenes[3].lines.at(-1).en,/teach me how to wear it/);
   }
+  if(qa.version==='eg-10-manga-v1'||qa.version==='eg-11-manga-v1'){
+   const counts=id==='eg-10'?[2,2,2,2,2,2,3,2,2,2,0]:[2,2,2,2,2,2,2,2,2,0];
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),counts);
+   assert.deepEqual(ep.art.scenes.map(g=>g.map(p=>p.panel)),counts.map((_,k)=>[k+1]));
+   if(id==='eg-10'){
+    assert.deepEqual(ep.art.afterDialogueScenes,[7]);
+    assert.match(ep.scenes[6].lines[2].en,/Two.*loose lace/);
+    assert.match(ep.art.scenes[6][0].alt,/二本.*靴ひも/);
+   }else assert.match(ep.art.scenes[8][0].alt,/曲木/);
+  }
   if(qa.version==='eg-07-manga-v1'||qa.version==='eg-12-manga-v1'){
    const counts=id==='eg-07'?[2,2,2,2,2,2,1,1,2,2,2,0]:[2,2,2,2,2,0,2,2,2,2,0];
    assert.deepEqual(ep.art.scenes.map(g=>g.map(p=>p.panel)),counts.map((_,i)=>[i+1]));

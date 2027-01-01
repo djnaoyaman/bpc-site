@@ -95,7 +95,11 @@ def no_replace(src, dst):
 
 
 def heard(s):
-    return ' '.join(re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", unicodedata.normalize('NFKC', s).casefold().replace('’', "'").replace('‘', "'")))
+    normalized = unicodedata.normalize('NFKC', s).casefold().replace('’', "'").replace('‘', "'")
+    # The established character Inés is spelled Ines in the English script.
+    # Preserve the original blind record; only this exact name's orthography is equivalent.
+    normalized = re.sub(r"(?<![\w])inés(?![\w])", 'ines', normalized)
+    return ' '.join(re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", normalized))
 
 
 def who(s):

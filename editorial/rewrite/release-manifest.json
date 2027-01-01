@@ -50155,6 +50155,499 @@
           ]
         }
       }
+    },
+    "sn-01": {
+      "scriptSha256": "efda75981230ac7af22e4f74bed82cdad1c999782d4ec8f05f1828bfda75a893",
+      "published": false,
+      "manga": {
+        "version": "sn-01-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-02T00:24:43+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊人物・衣装と本作の設定を参照。",
+        "review": "独立QA R136が指摘2コマの修正版を原寸再検品し、同一SHAの既検品コマを継承。総監督内補助検査で全コマと前後原稿・既刊人物画を確認、監督が修正画を原寸確認。第183話 R135v02 05と10の指摘解消。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-01.webp",
+            "sha256": "e45d42da9259da812299ceead01151593fb6ce7a86a5e8936a313fa2096f7f0c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-02.webp",
+            "sha256": "144a020707acc9935d934503ccf0c2f8a530bf15b5a7084f057321c849552efd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-03.webp",
+            "sha256": "57c237e305af4650d4007fa0fc5d6caf5692c0df9db9e78de24865814ac9e7f0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-04.webp",
+            "sha256": "7a3af6b4f54ce7d3575c8d7c85b5a7df28f6dab5b21bb1799383edc4ea260225",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-05.webp",
+            "sha256": "d588bdbb62580eb0faf2e0818be63ce7b525253519e05c81aefb77b0fa057c6d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-06.webp",
+            "sha256": "9c2cff50e2659a15f604d284855604ebe793f96514879fe8804773324d257b88",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-07.webp",
+            "sha256": "fb0599e1e297790f8f56b510d7cdda081bb2a617847f11e4a5f8206dfdd63600",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-08.webp",
+            "sha256": "55538fa8d79ea58a74392b6e7aadca64b012a6d9675aaa4cd75c5694fa77a464",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-09.webp",
+            "sha256": "0d85a9835db5fdc0ed7d7434f80087d54bab23164a4e009bdf5b07c61a47426a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-10.webp",
+            "sha256": "6986d95dd5aeda8f386bb0357ccc8dc25c2cc771dcc8ffb079528135379c3782",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-11.webp",
+            "sha256": "b9c96dd3f58785759931b4f490d3da23ecdcbb5279182471adb733d01e014689",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/sn-01-manga-v1/panel-12.webp",
+            "sha256": "dcd5b6824b3b722ffd4eac506f05a1c7778a21ed7900536d3aaf02e1d0bb7d61",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "石段でアワが棒付きの黒い紙の手をレンの靴に近づける。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "レンが指で影を作る。開いた茶色い鞄から紙コップと紙の耳がのぞく。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "靴ひもに届かない紙の手。アワがレンを見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "バスが去り、レンは手帳に鉛筆を当ててアワを見る。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "石畳に落ちる五指の影の小指が輪に入り、右に結んだ靴ひもが見える。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夕暮れの食堂でアワ、腕時計を見るチャーリー、レンが食卓を囲む。奥に丸眼鏡の旅人。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "アワは木の洗濯ばさみを持ち、チャーリーは携帯を操作するレンに話しかける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "携帯を伏せて手帳を開いたレンが、紙に費用を書き出すチャーリーを見る。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "チャーリーは右手の五指を広げ、左手で最後の行に丸のある紙を差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "アワが灯りに黒い紙の手をかざし、卓に伸びる手の影が塩入れの影に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "廊下で靴底跡の白いシャツを広げるレンと、サンダルを指さすチャーリー。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "濡れた白いシャツを持つレンに、丸眼鏡の旅人が洗濯ばさみ二本の入った袋を渡す。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "sn-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-02T00:24:43+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "独立QA R136が指摘2コマの修正版を原寸再検品し、同一SHAの既検品コマを継承。総監督内補助検査で全コマと前後原稿・既刊人物画を確認、監督が修正画を原寸確認。第183話 R135v02 05と10の指摘解消。",
+          "references": [
+            "bo-07-manga-v1",
+            "pe-09-manga-v2"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "黒い紙の手の五指、杖の先、日なたの靴紐、腰掛けるレンの前傾。"
+            },
+            {
+              "panel": 2,
+              "notes": "旧票どおり投影直前として継承。"
+            },
+            {
+              "panel": 3,
+              "notes": "アワの耳輪と髪、紙の指先が紐を逃す距離。"
+            },
+            {
+              "panel": 4,
+              "notes": "手帳を支える左手と右の鉛筆、バスを背に視線を戻す。"
+            },
+            {
+              "panel": 5,
+              "notes": "sn-01-l10–11 紙の五指が分かれ、曲がった末端が閉じた輪の内側まで届く。実物の蝶結びから投影を離した省略表現。輪の根元は描かれていない。"
+            },
+            {
+              "panel": 6,
+              "notes": "左腕時計のチャーリー、旅人の赤い服と丸眼鏡、手前の三人。"
+            },
+            {
+              "panel": 7,
+              "notes": "アワが木の洗濯ばさみを持ち、携帯を見るレン。鞄は肩にない。"
+            },
+            {
+              "panel": 8,
+              "notes": "携帯の背面が上、紙に向くペン、目線のずれが会話に合う。"
+            },
+            {
+              "panel": 9,
+              "notes": "五指と左時計、下段だけの丸。鞄は画角外。"
+            },
+            {
+              "panel": 10,
+              "notes": "sn-01-l22–23 電球、紙の掌、卓上の掌がほぼ縦に並ぶ。一本の棒から影が広がり、指の隙間に塩入れの影が入り込む。街から食卓へ暖色が増し、顔や髪、アワの袖も前後とつながる。"
+            },
+            {
+              "panel": 11,
+              "notes": "胸に踵まで残る靴底、左腕時計とサンダルを指す右手。"
+            },
+            {
+              "panel": 12,
+              "notes": "二つの木ばさみ、両袖の滴、赤いシャツと白い口髭を確認。"
+            }
+          ]
+        }
+      }
+    },
+    "sn-02": {
+      "scriptSha256": "a34a4ace3ea8841a6713f9ecedd2379fbd3331179ede21bdd11f745bf2bd4e21",
+      "published": false,
+      "manga": {
+        "version": "sn-02-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-02T00:24:43+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊人物・衣装と本作の設定を参照。",
+        "review": "独立QA R136が指摘2コマの修正版を原寸再検品し、同一SHAの既検品コマを継承。総監督内補助検査で全コマと前後原稿・既刊人物画を確認、監督が修正画を原寸確認。第184話 R135v02 05と07の指摘解消。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-01.webp",
+            "sha256": "93c31cf7c59d9b14a911cc34112a4388123d0dc76c7fd79d9b0ffbeee7f89861",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-02.webp",
+            "sha256": "7deb00b90cca963e90ff8f9f49ea69369fde242909c02999d9ec896b2a3e0797",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-03.webp",
+            "sha256": "f4c5789db9e9dd697d46d4d5a1c80336af5ff6c21e57e104bf311553e3c2975e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-04.webp",
+            "sha256": "aec088bbfc41ac3449807c4e45553974280d0a7cfeab7648aea3792f3eddc085",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-05.webp",
+            "sha256": "cfa0fb90c0d0c059a1d75722f39b3ebfaed4fad7a9dcc04a196750141a56bdaf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-06.webp",
+            "sha256": "3a6da68b5337c3b0fabd53878037c9bb9a87e9c2f6f4edc6db56d76068063a71",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-07.webp",
+            "sha256": "43d2d5e2ea0b22508597d2bf7c158ef107e3e2923410fa6c05e1fc91992b09c3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-08.webp",
+            "sha256": "52b2aa640d3c8f8e451d65784c5c2fd896414a70f3f11a65e47f0d5634ff8542",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-09.webp",
+            "sha256": "fb1eef1a8073b2c48ba9667a48441ac02d64eda8c44b45de5ec03d87efe117a3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-10.webp",
+            "sha256": "ebe833cfe91b1bdd2009fca3bad31ffc817dbad2e9f4620c2c9ff983617aeef3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/sn-02-manga-v1/panel-11.webp",
+            "sha256": "4958a9d19f4ae3e180fbc54a81c0a7de4e30450c75a69a540f072a5822a0f0d9",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "川と鉄橋を背に、窓の外で木枠を片手で掲げ笑うイドリサ。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "窓辺で握手をほどき、黄色い鉛筆に手を伸ばすイドリサとレン。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "川岸の通りを歩く二人に床屋の男性が指を二本立てる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "閉じた店の錠の前で、名簿の先頭のチェックを鉛筆で丸く囲む。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "携帯を下ろしたレンとイドリサが花の咲く建物のバルコニーを見上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夕暮れの川辺の食堂で赤い木椅子を手にしたビンタが二人を迎える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "レンが深く頭を下げ、アワの向こうで壁際の椅子に座るビンタが手を振る。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "大皿に赤い米と魚、キャベツ、にんじんを盛ったチェブジェンを匙ですくう。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "イドリサが匙でおこげを割る隣でチャーリーがにんじんを口へ運ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "二本指を立てるイドリサをレンが見つめ、チャーリーがうなずく。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "レンは木枠を両手で縦にして戸口へ運び、奥でイドリサが笑って見守る。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "sn-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-02T00:24:43+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "独立QA R136が指摘2コマの修正版を原寸再検品し、同一SHAの既検品コマを継承。総監督内補助検査で全コマと前後原稿・既刊人物画を確認、監督が修正画を原寸確認。第184話 R135v02 05と07の指摘解消。",
+          "references": [
+            "bo-07-manga-v1",
+            "pe-09-manga-v2",
+            "sn-01-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窓に木枠、片手の把持、上がった片眉、短い巻き毛、口髭と顎髭、背後の橋の弧。"
+            },
+            {
+              "panel": 2,
+              "notes": "握手をほどいた開いた手とレンの握り、肘のそばの消しゴム付き黄鉛筆がつながる。"
+            },
+            {
+              "panel": 3,
+              "notes": "床屋の前で二本指を見せる。両肩の鞄、橋の方向と川の距離感を確認。"
+            },
+            {
+              "panel": 4,
+              "notes": "名簿下端は画外。旧票の注意を継承。"
+            },
+            {
+              "panel": 5,
+              "notes": "sn-02-l10–12 右手の携帯は角形三眼。指の掛かりと前腕の影、窓を見上げる視線、奥に縮む手すりを維持。"
+            },
+            {
+              "panel": 6,
+              "notes": "左手で持つ赤い木椅子、外柱の間の背の細い桟が五本。ビンタの黄土色の巻き袖、紺のパンツとベルト。"
+            },
+            {
+              "panel": 7,
+              "notes": "sn-02-l16–17 背が壁に沿ってビンタの背後に隠れ、赤い木の支柱が06とつながる。桟の本数は身体に隠れ未確認。挙げた五指とアワの視線の間をレンの礼が開ける。"
+            },
+            {
+              "panel": 8,
+              "notes": "魚の白身と割れた米、匙と持ち手、にんじん二切れが次に続く。"
+            },
+            {
+              "panel": 9,
+              "notes": "チャーリーの左腕時計、右手の匙ににんじん、イドリサの匙の縁でおこげが割れる。"
+            },
+            {
+              "panel": 10,
+              "notes": "折り込んだ指と親指、立てた二本指、レンへの目線。03の合図に対応。"
+            },
+            {
+              "panel": 11,
+              "notes": "レンが両手で縦長にした木枠の対角を支え、奥に手ぶらのイドリサ。01と対になり、戸口を通す落ちが読める。"
+            }
+          ]
+        }
+      }
     }
   }
 }

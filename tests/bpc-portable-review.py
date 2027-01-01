@@ -15,6 +15,12 @@ from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
 wb = runpy.run_path(str(root / "scripts/make-backpackers-listening-workbench.py"))
+heard = runpy.run_path(str(root / "scripts/prepare-backpackers-reviewed-audio.py"))["heard"]
+assert heard("I'll let Inés know.") == heard("I'll let Ines know.")
+assert heard("InéS") == heard("Ines")
+for left, right in [("Inez", "Ines"), ("in s", "Ines"), ("Inés", "Inésa"),
+                    ("She told Inés", "She tells Ines"), ("could’ve", "could have"), ("like", "liked")]:
+    assert heard(left) != heard(right), (left, right)
 release = json.loads((root / "editorial/rewrite/release-manifest.json").read_text())["episodes"]
 data = json.loads((root / "rewrite/data.mjs").read_text().split("export default ", 1)[1].strip().removesuffix(";"))
 by_id = {e["id"]: e for e in data["episodes"]}
@@ -182,7 +188,11 @@ with tempfile.TemporaryDirectory() as tmp:
             assert page.input_value("#heard")=="SILENT TEST ONLY"
             assert page.evaluate("""() => matchesScript("We’re here!", "we're HERE") &&
                 !matchesScript("like", "liked") && !matchesScript("could’ve","could have") &&
-                !matchesScript("Lina", "Lena") && !matchesScript("...", "...")""")
+                !matchesScript("Lina", "Lena") && !matchesScript("...", "...") &&
+                matchesScript("I'll let Inés know.", "I'll let Ines know.") &&
+                matchesScript("InéS", "Ines") &&
+                !matchesScript("Inez", "Ines") && !matchesScript("in s", "Ines") &&
+                !matchesScript("Inés", "Inésa") && !matchesScript("She told Inés", "She tells Ines")""")
             page.click("#next")
             assert page.evaluate("playbackTicks.length===0")
             assert not page.locator("#match").text_content()

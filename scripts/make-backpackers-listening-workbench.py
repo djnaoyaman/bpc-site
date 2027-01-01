@@ -208,7 +208,9 @@ let idx = 0, played = false, revealed = false, playing = false, prior = 0, total
 function say(s){get("msg").textContent=s}
 // Mirror heard() for English dialogue. Never change the blind text or recommendation.
 function words(value){
-  return (value.normalize("NFKC").toLowerCase().replace(/[‘’]/g,"'").match(/[a-z0-9]+(?:'[a-z0-9]+)*/g)||[]).join(" ");
+  const normalized=value.normalize("NFKC").toLowerCase().replace(/[‘’]/g,"'")
+    .replace(/(?<![\p{L}\p{N}_])inés(?![\p{L}\p{N}_])/gu,"ines");
+  return (normalized.match(/[a-z0-9]+(?:'[a-z0-9]+)*/g)||[]).join(" ");
 }
 function matchesScript(text,en){
   const value=words(text);

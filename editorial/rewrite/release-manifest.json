@@ -34554,7 +34554,281 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "mx-07-audio-kokoro-v1-4b67dc7cf27c26bd",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者の盲聴後、監督が23行を再聴。レンとリナが同じ名前を呼ぶ音、砂糖袋を挟んだ間、告白の直後にリナが選ぶ言葉の調子を確認。夜行バスの話と最初の一口の間に歌に聴き入る第5場を残す。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-07-l01",
+            "sceneId": "mx-07-s01",
+            "speaker": "リナ",
+            "en": "Stay right there. I'll come to you.",
+            "ja": "そこにいて。私がそっちに行く。",
+            "seconds": 2.25775,
+            "sha256": "c1d89866f709752a017846a8e1f457dbd85f9dab5a0305dca924051cc8713cdc",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l01.wav"
+          },
+          {
+            "lineId": "mx-07-l02",
+            "sceneId": "mx-07-s01",
+            "speaker": "レン",
+            "en": "I was beginning to think we'd be here all night.",
+            "ja": "このまま朝まで回るのかと思ったよ。",
+            "seconds": 2.837333,
+            "sha256": "a287b5b1502d4b23d058f51476515c8734b4f94535aa0648e3e1bef385fbec17",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l02.wav"
+          },
+          {
+            "lineId": "mx-07-l03",
+            "sceneId": "mx-07-s02",
+            "speaker": "レン",
+            "en": "How did you get them to stand up?",
+            "ja": "どうやって立てたの？",
+            "seconds": 2.112,
+            "sha256": "cf703fd29379b91c56dcec9e2cc0ab15a476505456b92315b2744a2fabcc30a7",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l03.wav"
+          },
+          {
+            "lineId": "mx-07-l04",
+            "sceneId": "mx-07-s02",
+            "speaker": "リナ",
+            "en": "You shake all the sugar down to one end. Here, try it.",
+            "ja": "片方に砂糖を振り寄せるの。ほら、やってみて。",
+            "seconds": 3.264667,
+            "sha256": "27fae94f16e67763ff79ce54ee3067d7ca2789d0a0d3c6027a09c0ae557c173b",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l04.wav"
+          },
+          {
+            "lineId": "mx-07-l05",
+            "sceneId": "mx-07-s03",
+            "speaker": "レン",
+            "en": "Even when we were all caught up, I'd look at Haru and wonder how I could leave him there on his own.",
+            "ja": "遅れを取り戻しても、ハルの顔を見るとさ。こいつを一人残して、僕だけ旅に出ていいのかって。",
+            "seconds": 6.229333,
+            "sha256": "862137826b80b6821a3e58f60e1e8306565ecc079f96805b32a8c6ece6e50c30",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l05.wav"
+          },
+          {
+            "lineId": "mx-07-l06",
+            "sceneId": "mx-07-s03",
+            "speaker": "リナ",
+            "en": "When you call Haru now, what does he ask you about?",
+            "ja": "今、ハルに電話すると何を聞かれるの？",
+            "seconds": 2.811166666666667,
+            "sha256": "0ba31681b68f5ffab8300f69a3d99afedfc7fbc9e32592a8d1e4e4ff5ed84080",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l06.wav"
+          },
+          {
+            "lineId": "mx-07-l07",
+            "sceneId": "mx-07-s03",
+            "speaker": "レン",
+            "en": "Lately? I ask how the repairs are going. He asks if I've seen you yet.",
+            "ja": "最近はね、僕が「修理はどうだ」って聞くと、向こうは「リナには会えたか」って。",
+            "seconds": 4.753333,
+            "sha256": "9cbe35b55a7673cbd8539c34d2f1de3c10293233418d273ee3f2aca8a1ac75d1",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l07.wav"
+          },
+          {
+            "lineId": "mx-07-l08",
+            "sceneId": "mx-07-s04",
+            "speaker": "リナ",
+            "en": "Does a song ever take you straight back to a place?",
+            "ja": "曲を聴いて、一瞬でどこかに戻ることってある？",
+            "seconds": 2.711333,
+            "sha256": "f138c9a8cfd55caef0509c5ec545d4c1cf098d3d804222e01de3f1b9066c3905",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l08.wav"
+          },
+          {
+            "lineId": "mx-07-l09",
+            "sceneId": "mx-07-s04",
+            "speaker": "レン",
+            "en": "Yes. I can even taste what I was eating.",
+            "ja": "あるよ。その時食べてたものの味までよみがえる。",
+            "seconds": 2.847958333333333,
+            "sha256": "c85a654044dec0d0aac04e676b207c2f1cb63ec4f4d0273ab505a0dd593fd5d0",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l09.wav"
+          },
+          {
+            "lineId": "mx-07-l10",
+            "sceneId": "mx-07-s04",
+            "speaker": "リナ",
+            "en": "What can you taste right now?",
+            "ja": "じゃあ今、何の味がする？",
+            "seconds": 1.593333,
+            "sha256": "cc79a9c8f6f99fd77bbf5719f63b2c06fe9c41d9d20278767fde9d857e32739f",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l10.wav"
+          },
+          {
+            "lineId": "mx-07-l11",
+            "sceneId": "mx-07-s04",
+            "speaker": "レン",
+            "en": "Sweet bread. I'm back on the night bus, sharing a roll with the guy next to me.",
+            "ja": "甘いパン。夜行バスで隣の男とパンを半分ずつ食べてる。",
+            "seconds": 5.226667,
+            "sha256": "f2c78686312e580b4c467d6af87ab0e1dc4cfffc2660954d0f5fac62ff75a82d",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l11.wav"
+          },
+          {
+            "lineId": "mx-07-l12",
+            "sceneId": "mx-07-s06",
+            "speaker": "レン",
+            "en": "I missed this. You always want me to try the first bite.",
+            "ja": "こういうのが恋しかったんだ。君はいつも最初の一口を分けてくれるだろ。",
+            "seconds": 4.200541666666667,
+            "sha256": "48bf6e1aa787189c76524ac42adb1c7bc12356170f3b4df254b420dd896a090a",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l12.wav"
+          },
+          {
+            "lineId": "mx-07-l13",
+            "sceneId": "mx-07-s06",
+            "speaker": "リナ",
+            "en": "You should see your face when you like something.",
+            "ja": "おいしい時の自分の顔、一度見てみるといいよ。",
+            "seconds": 2.264625,
+            "sha256": "c179a97c6c6a26bc158a7d78f180e377cdb6a97a3c9d89383c8bae046b3e114a",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l13.wav"
+          },
+          {
+            "lineId": "mx-07-l14",
+            "sceneId": "mx-07-s07",
+            "speaker": "レン",
+            "en": "I really like you, Lina. I want to keep seeing you even after this trip.",
+            "ja": "リナ、君が好きだ。旅が終わってからも、ずっと会いたい。",
+            "seconds": 5.123333,
+            "sha256": "150efdf85b5334a5cf0948b259db61e9c6a83258cd833507f22e7b3c133d8bb1",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l14.wav"
+          },
+          {
+            "lineId": "mx-07-l15",
+            "sceneId": "mx-07-s07",
+            "speaker": "リナ",
+            "en": "I like you too. Can we take it slowly? I want to finish filming here.",
+            "ja": "私も好きだよ。ゆっくりでいい？　ここの撮影を最後までやりたいの。",
+            "seconds": 4.17925,
+            "sha256": "07d8705237b99a8e9f2e7cfc470cba41a63ce4048993973938a0a0c5c7deedc7",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l15.wav"
+          },
+          {
+            "lineId": "mx-07-l16",
+            "sceneId": "mx-07-s07",
+            "speaker": "レン",
+            "en": "Of course. We'll take our time. Will you let me see the film when you're ready?",
+            "ja": "もちろん。ゆっくりいこう。映画が見せられるようになったら、僕にも見せてくれる？",
+            "seconds": 4.666625,
+            "sha256": "36f9831148b793d3e439da4f843490e723773a54223abb02ca314bc8fde69998",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l16.wav"
+          },
+          {
+            "lineId": "mx-07-l17",
+            "sceneId": "mx-07-s08",
+            "speaker": "リナ",
+            "en": "You'd stay through the credits just to see who opens up?",
+            "ja": "店を開ける人が見たくて、最後の字幕が終わるまで残るの？",
+            "seconds": 2.8760416666666666,
+            "sha256": "3b3fb0fe10c40f0fe404d2527d14ccf500ab8cda7ed6d97bf873113bdea6e48e",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l17.wav"
+          },
+          {
+            "lineId": "mx-07-l18",
+            "sceneId": "mx-07-s08",
+            "speaker": "レン",
+            "en": "You spent a week on that knot. I can wait two minutes.",
+            "ja": "君はあの結び目に一週間かけたんだ。僕だって二分くらい待てるよ。",
+            "seconds": 3.52,
+            "sha256": "fcd00199d7e03ccf565c0046ca5ac18f582d163e6cbb068b5b33a44d9afe07a7",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l18.wav"
+          },
+          {
+            "lineId": "mx-07-l19",
+            "sceneId": "mx-07-s08",
+            "speaker": "リナ",
+            "en": "I was going to end on the nail. I like that little squeak when she hangs up her apron.",
+            "ja": "私は釘のとこで終わろうと思ってた。小さくきゅっと鳴る音が好きで。",
+            "seconds": 4.64,
+            "sha256": "7e0defd48f868f180f50c919d92bb6b63090876ab91ad074b6331caaadc07751",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l19.wav"
+          },
+          {
+            "lineId": "mx-07-l20",
+            "sceneId": "mx-07-s09",
+            "speaker": "レン",
+            "en": "I don't want to wait until we're saying goodbye to tell you how I feel.",
+            "ja": "さっきみたいなこと、もう別れ際まで取っときたくないな。",
+            "seconds": 4.426,
+            "sha256": "1feadd664c43a331eff07b5236772727c77e195dbfe1a2d282518ac0543345c0",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l20.wav"
+          },
+          {
+            "lineId": "mx-07-l21",
+            "sceneId": "mx-07-s09",
+            "speaker": "リナ",
+            "en": "Then tell me when we're doing something ordinary, too.",
+            "ja": "じゃあ、何でもないことをしてる時にも言ってね。",
+            "seconds": 3.062667,
+            "sha256": "b622ea112f7a13e6beff873f9c3626b384dd61d3db12cf391a603f1fed4e80dc",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l21.wav"
+          },
+          {
+            "lineId": "mx-07-l22",
+            "sceneId": "mx-07-s10",
+            "speaker": "リナ",
+            "en": "Well? This is pretty ordinary.",
+            "ja": "ほら、靴紐を結ぶなんて、何でもないでしょ？",
+            "seconds": 2.102,
+            "sha256": "082fd8a52d64009be12727e71a484685407f99dd83ff87f033f14c02cf446a44",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l22.wav"
+          },
+          {
+            "lineId": "mx-07-l23",
+            "sceneId": "mx-07-s10",
+            "speaker": "レン",
+            "en": "I like you. And I think you're carrying a piano.",
+            "ja": "好きだよ。あと、この中、ピアノが入ってるだろ。",
+            "seconds": 3.178667,
+            "sha256": "5511fdcb3b72857e4359584c031b212e652a97fdc0322ecd966ad7955089dd05",
+            "path": "rewrite/versions/mx-07-audio-kokoro-v1-4b67dc7cf27c26bd/mx-07-l23.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T18:37:07+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-07-l01",
+            "mx-07-l02",
+            "mx-07-l03",
+            "mx-07-l04",
+            "mx-07-l05",
+            "mx-07-l06",
+            "mx-07-l07",
+            "mx-07-l08",
+            "mx-07-l09",
+            "mx-07-l10",
+            "mx-07-l11",
+            "mx-07-l12",
+            "mx-07-l13",
+            "mx-07-l14",
+            "mx-07-l15",
+            "mx-07-l16",
+            "mx-07-l17",
+            "mx-07-l18",
+            "mx-07-l19",
+            "mx-07-l20",
+            "mx-07-l21",
+            "mx-07-l22",
+            "mx-07-l23"
+          ],
+          "mediaSha256": "305ab9936481e9e0cb410f20738383e9169509710f9e07560773aa7d141d6ac8"
+        }
+      }
     },
     "mx-10": {
       "scriptSha256": "44c1b57c40060598176bb844c3eaf6e2303c0dfb0a1eec102ccf1694cbdbd83e",
@@ -35271,7 +35545,339 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "mx-11-audio-kokoro-v1-91a13d71c54b7df3",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者の盲聴と監督の実聴で全28行を照合。耳元で仕事を勧めるドリフトの声、イネスが車を止める叫び、作業員と夜渡りが座り込む時の息を確認。律が電話をかける第8場でリナの返答は店から。第9場の無言の電話と区別。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-11-l01",
+            "sceneId": "mx-11-s01",
+            "speaker": "ドリフト",
+            "en": "Pick either one. I've already lined up your next job.",
+            "ja": "どっちでも選んで。次の仕事も取ってあるわ。",
+            "seconds": 2.8061666666666665,
+            "sha256": "0c73c69487b4bf236ddf759006df753f96ae933cb0d966161ed1d624f8f4fbb9",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l01.wav"
+          },
+          {
+            "lineId": "mx-11-l02",
+            "sceneId": "mx-11-s01",
+            "speaker": "配達員",
+            "en": "I want the two sacks I left here. I'm not renting a van tonight.",
+            "ja": "ここに預けた二袋を返してください。今夜は車を借りません。",
+            "seconds": 3.761041666666667,
+            "sha256": "8406d8cf17e4d423461911b23d4601ce194ae6417367d0005d73de9365d0de4a",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l02.wav"
+          },
+          {
+            "lineId": "mx-11-l03",
+            "sceneId": "mx-11-s02",
+            "speaker": "ドリフト",
+            "en": "You called me once, remember? Who else picked up at that hour?",
+            "ja": "あなたも昔、電話してきたわね。あの時間にほかに誰が出てくれた？",
+            "seconds": 3.417292,
+            "sha256": "8a8a30731c9ce7a09389e7cda74446c9d3be4c1a65d008826d06ca2d67a8f0ad",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l03.wav"
+          },
+          {
+            "lineId": "mx-11-l04",
+            "sceneId": "mx-11-s02",
+            "speaker": "イネス",
+            "en": "You were the only one. I'll never forget how relieved I was. But let him finish.",
+            "ja": "あなただけだった。あの時どれだけほっとしたか、忘れないよ。でも彼の話を最後まで聞いて。",
+            "seconds": 4.605333,
+            "sha256": "615cc91e365bba5feb0c423931bbaed101e8295a0c1567af2b5d6b902dbce068",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l04.wav"
+          },
+          {
+            "lineId": "mx-11-l05",
+            "sceneId": "mx-11-s03",
+            "speaker": "配達員",
+            "en": "I'd have to work another night just to pay you for this one.",
+            "ja": "今夜の稼ぎじゃ払い切れない。あなたに払うためだけに、もう一晩働かなきゃ。",
+            "seconds": 3.661333,
+            "sha256": "3c0347bf39044421bf2b26344865e88a3cd968cbf6b7b6f0ea08beed96444a3a",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l05.wav"
+          },
+          {
+            "lineId": "mx-11-l06",
+            "sceneId": "mx-11-s03",
+            "speaker": "ドリフト",
+            "en": "Then let me give you a shorter run. I'll take the long one myself.",
+            "ja": "じゃあ近い方をあげる。遠い方は私が走るわ。",
+            "seconds": 3.68,
+            "sha256": "c1d8f852ad7a24ae3016dd26bb33b1b51b86f52c69898e506fc061f8ce2d7e47",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l06.wav"
+          },
+          {
+            "lineId": "mx-11-l07",
+            "sceneId": "mx-11-s03",
+            "speaker": "配達員",
+            "en": "That's what you said last time. You gave me both.",
+            "ja": "前もそう言って、僕に両方回したでしょう。",
+            "seconds": 2.9974166666666666,
+            "sha256": "fac815234f17eb0bd5fc9b2a009d719ca0f40bbe7be0abfdd7dfc20e85a9f8f8",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l07.wav"
+          },
+          {
+            "lineId": "mx-11-l08",
+            "sceneId": "mx-11-s04",
+            "speaker": "イネス",
+            "en": "You said both vans had been checked. Can I see the inspection record for each one?",
+            "ja": "二台とも整備済みって言ったよね。一台ずつ点検記録を見せてくれる？",
+            "seconds": 4.565333,
+            "sha256": "b6829cad357421449ddc348d22468bc9019325ea7dfb5072f03bddd88a49fb39",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l08.wav"
+          },
+          {
+            "lineId": "mx-11-l09",
+            "sceneId": "mx-11-s04",
+            "speaker": "ドリフト",
+            "en": "You can check the paperwork when he gets back.",
+            "ja": "この人が帰ってきたら書類を確かめてくれればいいわ。",
+            "seconds": 2.39,
+            "sha256": "1589947755192353dce0a1f32734c10b12a691abd60e953a466d494bd5cd40a8",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l09.wav"
+          },
+          {
+            "lineId": "mx-11-l10",
+            "sceneId": "mx-11-s04",
+            "speaker": "イネス",
+            "en": "Then neither van goes out on this job.",
+            "ja": "それなら、この仕事にはどちらも出せない。",
+            "seconds": 2.474667,
+            "sha256": "a33a80b95ca7bb58eafccab8f8ca187493bd97047714d91031ed5ef556e74d99",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l10.wav"
+          },
+          {
+            "lineId": "mx-11-l11",
+            "sceneId": "mx-11-s06",
+            "speaker": "イネス",
+            "en": "Stop the van! There's someone in the way!",
+            "ja": "車を止めて！ 前に人がいる！",
+            "seconds": 2.5507916666666666,
+            "sha256": "3392dcf97425fda80fa669da7ed25dd18ee177bc2a9ad6ac938482567d1d09dc",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l11.wav"
+          },
+          {
+            "lineId": "mx-11-l12",
+            "sceneId": "mx-11-s06",
+            "speaker": "夜渡り",
+            "en": "Over here! Lean on me.",
+            "ja": "こっちだ！ 僕につかまって。",
+            "seconds": 2.368916666666667,
+            "sha256": "c85cd3b075bb8c15416f8340428e110e6374de30b12eac0c5e4b2601ee5eefe5",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l12.wav"
+          },
+          {
+            "lineId": "mx-11-l13",
+            "sceneId": "mx-11-s07",
+            "speaker": "作業員",
+            "en": "Could you stay a minute? My legs are shaking.",
+            "ja": "少しここにいてくれますか。脚が震えて。",
+            "seconds": 3.355333,
+            "sha256": "c21be32e181d2c8b283822dce56078eecd9805ec31b50e1f9e0e20e2edb5c8fc",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l13.wav"
+          },
+          {
+            "lineId": "mx-11-l14",
+            "sceneId": "mx-11-s07",
+            "speaker": "夜渡り",
+            "en": "I'm staying. Mind if I sit down too?",
+            "ja": "ここにいるよ。僕も座っていいかな。",
+            "seconds": 2.868667,
+            "sha256": "72da951a62905944469963f52165ca2030134d28dc3bc65fad308052a1abb6f3",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l14.wav"
+          },
+          {
+            "lineId": "mx-11-l15",
+            "sceneId": "mx-11-s08",
+            "speaker": "律",
+            "en": "Can Lupe identify the other sack from her order book?",
+            "ja": "ルペの注文帳でもう一袋を見分けられるか？",
+            "seconds": 3.105333,
+            "sha256": "b1ea0935fa020982d84429725daca85ea88b2e8077aeca24d566ab67b3344644",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l15.wav"
+          },
+          {
+            "lineId": "mx-11-l16",
+            "sceneId": "mx-11-s08",
+            "speaker": "リナ",
+            "en": "We've checked. It only gives the weight, and both shops ordered the same size.",
+            "ja": "調べたよ。重さしか書いてないし、どちらの店も同じ量を頼んでる。",
+            "seconds": 4.500625,
+            "sha256": "812c3440fad73b082e6502da83f3c42bb416209962d654da88455acb4532fd49",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l16.wav"
+          },
+          {
+            "lineId": "mx-11-l17",
+            "sceneId": "mx-11-s10",
+            "speaker": "配達員",
+            "en": "Can we take this one to Lupe now?",
+            "ja": "この一袋はもうルペのところへ運んでいいですか？",
+            "seconds": 2.661292,
+            "sha256": "7587e8f6cbc76b99501ceebcada50d6c6d1fdae48b873df680bcf7255ca37b6a",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l17.wav"
+          },
+          {
+            "lineId": "mx-11-l18",
+            "sceneId": "mx-11-s10",
+            "speaker": "イネス",
+            "en": "Yes, I'll come with you. Let's check the wheels on that cart first.",
+            "ja": "うん、一緒に行くよ。まずあの台車の車輪を確かめよう。",
+            "seconds": 3.798,
+            "sha256": "ca9fce26a6eb0ffcddfe066a8d6961e3ea4b5e0cfd3b2b47fae398044f8c0b20",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l18.wav"
+          },
+          {
+            "lineId": "mx-11-l19",
+            "sceneId": "mx-11-s10",
+            "speaker": "夜渡り",
+            "en": "What about that joint in the floor? That's twice now.",
+            "ja": "床の継ぎ目はどうする？ これで二度目だ。",
+            "seconds": 3.974666666666667,
+            "sha256": "b9c18202792fd9b19b85c5af2eb6f5283058c552a4d8c6d1867217934e43f031",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l19.wav"
+          },
+          {
+            "lineId": "mx-11-l20",
+            "sceneId": "mx-11-s10",
+            "speaker": "イネス",
+            "en": "We've closed off this lane. We'll use the side door.",
+            "ja": "ここはもう通行止めにした。脇の扉から出るよ。",
+            "seconds": 3.226667,
+            "sha256": "05012f39b472509b39e6f45fde16beaa135a6a73e44d5c373005dd2cdc719ec1",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l20.wav"
+          },
+          {
+            "lineId": "mx-11-l21",
+            "sceneId": "mx-11-s11",
+            "speaker": "レン",
+            "en": "For a second there, I wanted him to let go so I could run after her.",
+            "ja": "一瞬、手を離してくれたらあいつを追えるのにって思ったんだ。",
+            "seconds": 4.608,
+            "sha256": "05e2e27e8581e5a99c8bf91fa7bfedb69de64f70e2f2e2fa7a8a799531ff4165",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l21.wav"
+          },
+          {
+            "lineId": "mx-11-l22",
+            "sceneId": "mx-11-s11",
+            "speaker": "リナ",
+            "en": "What happened when he let go?",
+            "ja": "その人が手を離した時は、どうしたの？",
+            "seconds": 1.613333,
+            "sha256": "df80c3c23b9c40b7e7c5b1301e038bf851a543e24ec546fa1516b34215bf2966",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l22.wav"
+          },
+          {
+            "lineId": "mx-11-l23",
+            "sceneId": "mx-11-s11",
+            "speaker": "レン",
+            "en": "I sat down next to him. My legs were shaking too.",
+            "ja": "隣に座った。僕も脚が震えてた。",
+            "seconds": 3.665333,
+            "sha256": "6082041511843bd36831e946f749070c727e571263a4d14f1e49b3c88873d4e7",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l23.wav"
+          },
+          {
+            "lineId": "mx-11-l24",
+            "sceneId": "mx-11-s12",
+            "speaker": "律",
+            "en": "Did anyone take that spare chair back to the depot entrance?",
+            "ja": "誰か、あの予備の椅子を荷物置き場の入口に戻したか？",
+            "seconds": 3.243333,
+            "sha256": "6d856b5506f2c114e1ff5b47fb6e13712e625a45fe30a4af35c45469fbacfd57",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l24.wav"
+          },
+          {
+            "lineId": "mx-11-l25",
+            "sceneId": "mx-11-s12",
+            "speaker": "レン",
+            "en": "I left it right where we needed it.",
+            "ja": "ちょうど必要なところに置いてきたよ。",
+            "seconds": 2.368,
+            "sha256": "a6f9fdbd493729e55191cccb891d1fce876cf8c855f4b1132e69aac86f59feb9",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l25.wav"
+          },
+          {
+            "lineId": "mx-11-l26",
+            "sceneId": "mx-11-s13",
+            "speaker": "イネス",
+            "en": "I used to think she could talk anybody into anything.",
+            "ja": "あの人が頼めば、誰でも何でも引き受けると思ってた。",
+            "seconds": 3.008,
+            "sha256": "63dbea3aca6a41a9e166cfbf6a6487b407f39770db85c5f3674aea4cfb8d8db9",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l26.wav"
+          },
+          {
+            "lineId": "mx-11-l27",
+            "sceneId": "mx-11-s13",
+            "speaker": "レン",
+            "en": "Was that the first time you heard someone turn her down?",
+            "ja": "あの人が断られたの、初めて聞いたの？",
+            "seconds": 3.477333,
+            "sha256": "849bd10cd7a5ef49901be32bad580152563b93be80dedb1e4d8597287d69f19a",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l27.wav"
+          },
+          {
+            "lineId": "mx-11-l28",
+            "sceneId": "mx-11-s13",
+            "speaker": "イネス",
+            "en": "Second. The first one's sitting right there.",
+            "ja": "二度目。一人目はそこに座ってるよ。",
+            "seconds": 2.8294166666666665,
+            "sha256": "cd0eb79c2a33d4f6513aa8a4b4b995c621d2bd7dc10b2f423afb2b8a29db0bb3",
+            "path": "rewrite/versions/mx-11-audio-kokoro-v1-91a13d71c54b7df3/mx-11-l28.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T18:37:08+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-11-l01",
+            "mx-11-l02",
+            "mx-11-l03",
+            "mx-11-l04",
+            "mx-11-l05",
+            "mx-11-l06",
+            "mx-11-l07",
+            "mx-11-l08",
+            "mx-11-l09",
+            "mx-11-l10",
+            "mx-11-l11",
+            "mx-11-l12",
+            "mx-11-l13",
+            "mx-11-l14",
+            "mx-11-l15",
+            "mx-11-l16",
+            "mx-11-l17",
+            "mx-11-l18",
+            "mx-11-l19",
+            "mx-11-l20",
+            "mx-11-l21",
+            "mx-11-l22",
+            "mx-11-l23",
+            "mx-11-l24",
+            "mx-11-l25",
+            "mx-11-l26",
+            "mx-11-l27",
+            "mx-11-l28"
+          ],
+          "mediaSha256": "3ab0e1a8440548aa2a385fb2d924a5a734098bccfe0acffd070d2de051103d53"
+        },
+        "offscreenLines": [
+          "mx-11-l16"
+        ]
+      }
     },
     "ma-08": {
       "scriptSha256": "6d9f0b360d20feb4923a987359718776492df96b8b49c8fe68f957fd1e9d7013",
@@ -38457,7 +39063,7 @@
           9
         ]
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "scenes": [
@@ -38884,7 +39490,10 @@
           "eg-08-l15",
           "eg-08-l17"
         ]
-      }
+      },
+      "publicCommit": "7d7d2a6ad8872ad5b4692bdcc60c99088c35ed14",
+      "publicCheckedAt": "2027-01-01T18:37:07+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#eg-08"
     },
     "pe-04": {
       "scriptSha256": "d9fec57ba1fef9ecc3c0a10477ced2a026346b3f48e9f0f8460ade65b65e1bed",

@@ -636,6 +636,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "駅員", "レン", "ラット", "レン", "ラット", "ノック", "レン", "ラット", "レン"]);
    assert.equal(mediaDigest(release),'f9e5871e5b6623d6381663df8b3ddb75c848ddd17849d990251c39f6588f4f55','th-03 reviewed text, panels and 10 recordings');
   }
+  if(id==='mx-11'&&release.audio.version==='mx-11-audio-kokoro-v1-91a13d71c54b7df3'){
+   assert.deepEqual(release.audio.offscreenLines,['mx-11-l16']);
+   assert.equal(release.audio.assets[15].speaker,'リナ');
+   assert.equal(mediaDigest(release),'3ab0e1a8440548aa2a385fb2d924a5a734098bccfe0acffd070d2de051103d53','mx-11 reviewed 14 panels and 28 clips');
+  }
+  if(id==='mx-07'&&release.audio.version==='mx-07-audio-kokoro-v1-4b67dc7cf27c26bd'){
+   assert.equal(mediaDigest(release),'305ab9936481e9e0cb410f20738383e9169509710f9e07560773aa7d141d6ac8','mx-07 reviewed 11 panels and 23 clips');
+  }
   if(id==='eg-08'&&release.audio.version==='eg-08-audio-kokoro-v1-af372baf8eff5d18'){
    assert.deepEqual(release.manga.afterDialogueScenes,[9]);
    assert.deepEqual(release.audio.offscreenLines,['eg-08-l11','eg-08-l15','eg-08-l17']);

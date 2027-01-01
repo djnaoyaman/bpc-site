@@ -93,9 +93,16 @@ export function productionPlan(sources,boards,release,auditions,digest,exists,re
    j.tasks=['await-audio-review','browser-and-release-verification'];
    continue;
   }
+  // The historical audition list can predate the latest synchronized take.
+  j.currentTakeReconciled=true;
+  j.tasks=['retrieve-private-candidate','listen','sync','browser-and-release-verification'];
   validReady.push(j);
  }
- const readyFirst=validReady.sort(shortestFirst).map(j=>j.id), readySet=new Set([...readyFirst,...heldReady]);
+ // The first gap matters to readers following the story in sequence.
+ // Prioritize it only within the reconciled, unheld listening candidates.
+ const firstGap=jobs.find(j=>!j.publicManifestPass);
+ const nextInStory=(a,b)=>Number(b===firstGap)-Number(a===firstGap)||shortestFirst(a,b);
+ const readyFirst=validReady.sort(nextInStory).map(j=>j.id), readySet=new Set([...readyFirst,...heldReady]);
  const firstAudio=[...readyFirst,...completionBacklog.filter(j=>j.privateAuditionCandidate&&!readySet.has(j.id)).sort(shortestFirst).map(j=>j.id)];
  const renderWithMangaFirst=completionBacklog.filter(j=>!j.privateAuditionCandidate&&!readySet.has(j.id)).sort(shortestFirst).map(j=>j.id);
  const completionBatches=[];
@@ -145,6 +152,11 @@ export function selfTestProductionPlan(sources,boards,release,auditions,digest,e
  tests.push('all manga-only episodes in active or held lanes exactly once');
  if(valid.counts.rawAuditionSummary!==valid.counts.privateAuditionCandidate+valid.counts.staleAuditionCandidate)throw Error('Quarantine count mismatch');
  tests.push('candidate inventory conservation');
+ const gap=valid.jobs.find(j=>!j.publicManifestPass);
+ const activeRepairs=lanes.repairedCandidateFirst;
+ if(gap&&activeRepairs.includes(gap.id)&&activeRepairs[0]!==gap.id)throw Error('Skipped opening gap');
+ if(ready.episodes.some(e=>e.held&&activeRepairs.includes(e.id)))throw Error('Requeued held take');
+ tests.push('earliest gap leads only when ready and unheld');
  const open=valid.jobs.find(j=>j.mangaManifestPass&&!j.audioManifestPass&&!j.privateAuditionCandidate);
  const done=valid.jobs.find(j=>j.publicManifestPass)??valid.jobs.find(j=>j.audioManifestPass);
  const item=j=>({id:j.id,scriptSha256:j.scriptSha256,mangaVersion:release.episodes[j.id].manga.version,lines:j.pairs});
@@ -152,6 +164,8 @@ export function selfTestProductionPlan(sources,boards,release,auditions,digest,e
   const fixture={schema:1,episodes:[item(open),item(done)]};
   const repaired=check(boards,release,auditions,exists,fixture);
   if(repaired.lanes.listenAndSyncFirst[0]!==open.id||repaired.lanes.renderPrivateFirst.includes(open.id)||!repaired.lanes.completedReadyCandidates.includes(done.id))throw Error('Repair precedence or completed exclusion');
+  const repairJob=repaired.jobs.find(j=>j.id===open.id), repairTasks=repairJob.tasks;
+  if(!repairJob.currentTakeReconciled||repairTasks.includes('render-private')||!repairTasks.includes('retrieve-private-candidate'))throw Error('Duplicate rendering requested for existing take');
   tests.push('current repair overrides old inventory; published repair excluded');
   const stale=clone(fixture);stale.episodes[0].mangaVersion+='-old';
   const rejected=check(boards,release,auditions,exists,stale);

@@ -6,7 +6,13 @@
       "id": "sg-03",
       "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
       "mangaVersion": "sg-03-manga-v8",
-      "lines": 16,
+      "lines": 16
+    },
+    {
+      "id": "th-07",
+      "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2",
+      "mangaVersion": "th-07-manga-v3",
+      "lines": 10,
       "held": true
     },
     {
@@ -20,15 +26,45 @@
       "id": "kh-05",
       "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
       "mangaVersion": "kh-05-manga-v1",
-      "lines": 15,
+      "lines": 15
+    },
+    {
+      "id": "in-14",
+      "scriptSha256": "155011909628f66748638252daeab72150d5e159eb09a8fc4df164949f6e6592",
+      "mangaVersion": "in-14-manga-v3",
+      "lines": 17,
       "held": true
     },
     {
       "id": "eg-07",
       "scriptSha256": "6559c9768b3e22c451879fa6b03ffcf6160710d4fce2653166bb1ce2795a0668",
       "mangaVersion": "eg-07-manga-v1",
+      "lines": 20
+    },
+    {
+      "id": "eg-08",
+      "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db",
+      "mangaVersion": "eg-08-manga-v2",
+      "lines": 18
+    },
+    {
+      "id": "eg-09",
+      "scriptSha256": "69109f109da44f2df0bf39734db284aafcbe368cb9c9909e5ae2271ce6f83d61",
+      "mangaVersion": "eg-09-manga-v1",
       "lines": 20,
       "held": true
+    },
+    {
+      "id": "eg-10",
+      "scriptSha256": "e61ff92fd9b8409c4c37b3db4d76c2c31a854eaea6ae1dbf922a69b03dcf9dad",
+      "mangaVersion": "eg-10-manga-v1",
+      "lines": 21
+    },
+    {
+      "id": "eg-11",
+      "scriptSha256": "d2b64ab82af3f9020d7da21cf5388def4cb3a4965af7137220bb30828c3d0457",
+      "mangaVersion": "eg-11-manga-v1",
+      "lines": 18
     },
     {
       "id": "eg-12",
@@ -41,35 +77,7 @@
       "id": "mx-02",
       "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
       "mangaVersion": "mx-02-manga-v6",
-      "lines": 21,
-      "held": true
-    },
-    {
-      "id": "mx-10",
-      "scriptSha256": "44c1b57c40060598176bb844c3eaf6e2303c0dfb0a1eec102ccf1694cbdbd83e",
-      "mangaVersion": "mx-10-manga-v1",
-      "lines": 25,
-      "held": true
-    },
-    {
-      "id": "pe-07",
-      "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3",
-      "mangaVersion": "pe-07-manga-v2",
-      "lines": 23,
-      "held": true
-    },
-    {
-      "id": "pe-09",
-      "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
-      "mangaVersion": "pe-09-manga-v2",
-      "lines": 23,
-      "held": true
-    },
-    {
-      "id": "eg-08",
-      "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db",
-      "mangaVersion": "eg-08-manga-v2",
-      "lines": 18
+      "lines": 21
     },
     {
       "id": "mx-04",
@@ -84,16 +92,34 @@
       "lines": 23
     },
     {
-      "id": "mx-12",
-      "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
-      "mangaVersion": "mx-12-manga-v1",
-      "lines": 24
+      "id": "mx-10",
+      "scriptSha256": "44c1b57c40060598176bb844c3eaf6e2303c0dfb0a1eec102ccf1694cbdbd83e",
+      "mangaVersion": "mx-10-manga-v1",
+      "lines": 25
     },
     {
       "id": "mx-11",
       "scriptSha256": "1335a16ff7783cab19919abe29796df223f92093d1c3eccc95c50da9a270ad29",
       "mangaVersion": "mx-11-manga-v1",
       "lines": 28
+    },
+    {
+      "id": "mx-12",
+      "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
+      "mangaVersion": "mx-12-manga-v1",
+      "lines": 24
+    },
+    {
+      "id": "pe-07",
+      "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3",
+      "mangaVersion": "pe-07-manga-v2",
+      "lines": 23
+    },
+    {
+      "id": "pe-09",
+      "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
+      "mangaVersion": "pe-09-manga-v2",
+      "lines": 23
     }
   ]
 }

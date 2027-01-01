@@ -16338,7 +16338,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "kh-03-audio-kokoro-v1-fee48f48436b306e",
         "format": "lines",
@@ -16527,7 +16527,10 @@
         "offscreenLines": [
           "kh-03-l04"
         ]
-      }
+      },
+      "publicCommit": "f1dcc70f78fe632b9afcdb4051e48db78b487ac5",
+      "publicCheckedAt": "2027-01-01T19:38:38+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-03"
     },
     "kh-04": {
       "scriptSha256": "9fa303b94e17c48692359378a73f12a9e0f5bb6d75cbf50a5e2c25e4872fbc70",

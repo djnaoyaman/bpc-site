@@ -171,7 +171,13 @@ with tempfile.TemporaryDirectory() as tmp:
             assert panel.evaluate("async im=>{await im.decode();return im.naturalWidth>0}")
             assert page.locator("#heard").evaluate("e=>e.readOnly")
             assert page.locator("#en").text_content()==by_id[selected[0]]["scenes"][0]["lines"][0]["en"]
+            assert "字句保留" in page.inner_text("#match")
+            assert page.input_value("#heard")=="SILENT TEST ONLY"
+            assert page.evaluate("""() => matchesScript("We’re here!", "we're HERE") &&
+                !matchesScript("like", "liked") && !matchesScript("could’ve","could have") &&
+                !matchesScript("Lina", "Lena") && !matchesScript("...", "...")""")
             page.click("#next")
+            assert not page.locator("#match").text_content()
             assert "再生未確認" in page.inner_text("#measured")
             assert page.locator("#heard").is_editable() and not page.input_value("#heard")
             assert page.is_disabled("#reveal") and page.locator("#context").is_hidden()

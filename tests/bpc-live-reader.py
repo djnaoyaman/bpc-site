@@ -284,6 +284,30 @@ with sync_playwright() as pw:
                             box.top>=first.top && (innerWidth>480 || box.top<innerHeight);
                     }'''), 'Closing narration missing after playback'
                     print(f'PASS closing narration {engine} {eid}',flush=True)
+                    if 3 in ep['art'].get('afterDialogueScenes',[]):
+                        option=page.locator('#read-breaks')
+                        assert not option.is_checked()
+                        follow=page.locator('.listen-bar input')
+                        follow.uncheck()
+                        assert option.is_disabled()
+                        follow.check()
+                        option.check()
+                        page.evaluate('window.queueStarts=[]')
+                        button.click()
+                        panel=page.locator('.scenes .scene').nth(2).locator('.art-panels').last
+                        page.wait_for_function("()=>queuePlayer.currentTime>0 && document.querySelector('.dialogue.speaking')")
+                        assert panel.evaluate("x=>x.inert && getComputedStyle(x).visibility==='hidden'")
+                        page.wait_for_function("()=>queuePlayer.ended && document.querySelector('.listen-bar button').textContent==='続きから再生'",timeout=60000)
+                        cut=sum(len(s['lines']) for s in ep['scenes'][:3])
+                        assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips[:cut]]
+                        assert panel.evaluate('''x=>{
+                            const gap=x.getBoundingClientRect().top-document.querySelector('.listen-bar').getBoundingClientRect().bottom;
+                            return !x.inert && getComputedStyle(x).visibility==='visible' && gap>=-1 && gap<=36;
+                        }''')
+                        button.click()
+                        page.wait_for_function("()=>queuePlayer.ended && document.querySelector('.listen-bar button').textContent==='もう一度聴く'",timeout=60000)
+                        assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips]
+                        print(f'PASS optional reading break {engine} {eid} after line {cut}, resumed to end',flush=True)
                 elif eid in changed_audio and eid in {'th-03','eg-06'}:
                     # Follow each real transition, including the ticket counter to telephone handoff.
                     for j in range(2,len(clips)):

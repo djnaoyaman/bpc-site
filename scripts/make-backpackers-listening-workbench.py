@@ -183,7 +183,7 @@ HTML = '''<!doctype html><html lang="ja"><head><meta charset="utf-8">
 <section><h2 id="title"></h2><p id="meta"></p><audio id="audio" controls preload="none"></audio><p id="measured" role="status"></p>
 <label>原稿を見る前に、聞こえた英文を記録 <textarea id="heard"></textarea></label>
 <button id="reveal" disabled>原稿・漫画を表示</button>
-<div id="context" hidden><p id="en" lang="en"></p><p id="ja"></p><p id="narration"></p><div id="lead"></div><div id="panels"></div>
+<div id="context" hidden><p id="match" role="status"></p><p id="en" lang="en"></p><p id="ja"></p><p id="narration"></p><div id="lead"></div><div id="panels"></div>
 <label><input id="pronunciation" type="checkbox">発音・明瞭さを確認</label>
 <label><input id="naturalness" type="checkbox">自然な間・演技を確認</label>
 <label><input id="identity" type="checkbox">配役・声の一貫性を確認</label>
@@ -205,9 +205,19 @@ const audio = get("audio");
 let blindText = "";
 let idx = 0, played = false, revealed = false, playing = false, prior = 0, total = 0;
 function say(s){get("msg").textContent=s}
+// Mirror heard() for English dialogue. Never change the blind text or recommendation.
+function words(value){
+  return (value.normalize("NFKC").toLowerCase().replace(/[‘’]/g,"'").match(/[a-z0-9]+(?:'[a-z0-9]+)*/g)||[]).join(" ");
+}
+function matchesScript(text,en){
+  const value=words(text);
+  return !!value && value===words(en);
+}
 function progress(){
-  const n = [...reviews.values()].filter(r=>r.recommendation==="accept").length;
-  get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+n+"・要修正 "+(reviews.size-n)+"・残 "+(lines.length-reviews.size);
+  const accepted=lines.filter(c=>reviews.get(key(c))?.recommendation==="accept");
+  const held=accepted.filter(c=>!matchesScript(reviews.get(key(c)).heard,c.en));
+  get("progress").textContent = (idx+1)+"/"+lines.length+" 台詞・合格候補 "+(accepted.length-held.length)+"・要修正 "+(reviews.size-accepted.length)+"・残 "+(lines.length-reviews.size)
+   +"・字句保留 "+held.length+(held.length?"（"+held.map(c=>c.lineId).join("、")+"）":"");
   get("pending").disabled = !lines.some((c, i)=>i!==idx&&!reviews.has(key(c)));
 }
 function proof(c){return {episode:c.episode,lineId:c.lineId,sceneId:c.sceneId,sha256:c.sha256,scriptSha256:c.scriptSha256,mangaVersion:c.ep.mangaVersion,afterDialogue:!!c.scene.afterDialogue,...(c.scene.trailingPanels?{trailingPanels:c.scene.trailingPanels}:{}),...(c.scene.panelCues?{panelCues:c.scene.panelCues}:{}),panelSha256:c.scene.panels.map(p=>p.sha256)}}
@@ -228,10 +238,10 @@ function openLine(){
   const others=(data.crossBatchVoiceReuse[c.candidateVoice]||[]).filter(x=>x!==c.voiceIdentity);
   if(others.length)get("meta").textContent+=" · 同一候補声の他役（要比較） "+others.join(" / ");
   get("heard").readOnly=false;get("heard").value=""; get("notes").value="";get("reveal").disabled=true;
-  get("context").hidden=true; get("panels").replaceChildren(); get("lead").replaceChildren();
+  get("match").textContent="";get("context").hidden=true; get("panels").replaceChildren(); get("lead").replaceChildren();
   for(const k of [...checks,"attested"]) get(k).checked=false;
   get("prev").disabled=idx===0;get("next").disabled=idx===lines.length-1;progress();
-  say(reviews.has(key(c))?"下書き済み。再検品で上書きできます。":"最初から最後まで音声を聞いてください。");
+  say(reviews.has(key(c))?(!matchesScript(reviews.get(key(c)).heard,c.en)?"字句保留の原票を保護しています。":"下書き済み。再検品で上書きできます。"):"最初から最後まで音声を聞いてください。");
 }
 audio.addEventListener("playing",()=>{if(audio.currentTime<0.02||played)clearPass();playing=true;prior=audio.currentTime});
 audio.addEventListener("pause",()=>{observeTime();playing=false});
@@ -269,6 +279,7 @@ get("reveal").onclick=()=>{
   if(c.scene.trailingPanels)get("narration").textContent+=" 【第"+c.scene.trailingPanels.join("・")+"コマは最後の台詞の後に表示】";
   for(const p of c.scene.panels){const img=document.createElement("img");img.src=p.url;img.alt=p.alt;get("panels").append(img)}
   get("context").hidden=false;
+  get("match").textContent=matchesScript(blindText,c.en)?"":"字句保留　聞き取りと原稿に違いがあります。採用を推奨しても公開は保留されます。聞き取りはそのまま残し、気づいた点をメモしてください。";
 };
 function record(recommendation){
   const c=lines[idx], reviewer=get("reviewer").value.trim(), heard=blindText, notes=get("notes").value.trim();
@@ -277,6 +288,10 @@ function record(recommendation){
   if(!played||!audio.ended||!validTime(Math.round(total*100)/100,c.seconds)||!revealed||!reviewer||!heard||get("heard").value.trim()!==heard||!get("attested").checked||
      (recommendation==="accept"&&(!checks.every(k=>flags[k])||!panelOK))||
      (recommendation==="revise"&&!notes)){say("実聴、検品担当、聞き取り、確認項目、画像表示、または修正メモが未完です。");return}
+  const previous=reviews.get(key(c));
+  if(previous && !matchesScript(previous.heard,c.en)){
+    say("字句保留の原票を保護しています。別の版の検品は新しい検品画面で行ってください。");return;
+  }
   reviews.set(key(c),{...proof(c),reviewer,heard,notes,checks:flags,attested:true,recommendation,playbackObservedSeconds:Math.round(total*100)/100,reviewedAt:new Date().toISOString()});
   if(idx<lines.length-1){idx++;openLine()}else{progress();say("下書き保存。最終承認ではありません。")}
 }

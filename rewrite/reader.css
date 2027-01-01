@@ -90,3 +90,8 @@ html:has(.panel-dialog[open]){overflow:hidden}
 .edition-nav .edition-link{text-align:left;margin-bottom:10px}
 .edition-nav>a:last-child{display:inline-block;padding:10px}
 @media print{.edition-nav{display:none}}
+
+.reading-mode{display:flex;align-items:center;gap:10px;min-height:44px;font-size:14px;line-height:1.5;cursor:pointer}
+.reading-mode input{flex:none;width:18px;height:18px;margin:0;accent-color:#855213}
+.reading-mode:has(:disabled){cursor:default;color:var(--muted)}
+@media print{.reading-mode{display:none}}

@@ -6,8 +6,7 @@
       "id": "sg-03",
       "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
       "mangaVersion": "sg-03-manga-v8",
-      "lines": 16,
-      "held": true
+      "lines": 16
     },
     {
       "id": "th-07",
@@ -47,8 +46,7 @@
       "id": "eg-08",
       "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db",
       "mangaVersion": "eg-08-manga-v2",
-      "lines": 18,
-      "held": true
+      "lines": 18
     },
     {
       "id": "eg-09",
@@ -68,22 +66,19 @@
       "id": "eg-11",
       "scriptSha256": "d2b64ab82af3f9020d7da21cf5388def4cb3a4965af7137220bb30828c3d0457",
       "mangaVersion": "eg-11-manga-v1",
-      "lines": 18,
-      "held": true
+      "lines": 18
     },
     {
       "id": "eg-12",
       "scriptSha256": "3c9555168eaae2ff29048ccfca2588633485d3070fb4cef781055947948470d2",
       "mangaVersion": "eg-12-manga-v2",
-      "lines": 18,
-      "held": true
+      "lines": 18
     },
     {
       "id": "mx-02",
       "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
       "mangaVersion": "mx-02-manga-v6",
-      "lines": 21,
-      "held": true
+      "lines": 21
     },
     {
       "id": "mx-04",
@@ -114,8 +109,7 @@
       "id": "mx-12",
       "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
       "mangaVersion": "mx-12-manga-v1",
-      "lines": 24,
-      "held": true
+      "lines": 24
     },
     {
       "id": "pe-07",
@@ -128,6 +122,18 @@
       "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
       "mangaVersion": "pe-09-manga-v2",
       "lines": 23
+    },
+    {
+      "id": "pe-11",
+      "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
+      "mangaVersion": "pe-11-manga-v1",
+      "lines": 28
+    },
+    {
+      "id": "pe-12",
+      "scriptSha256": "a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d",
+      "mangaVersion": "pe-12-manga-v1",
+      "lines": 30
     }
   ]
 }

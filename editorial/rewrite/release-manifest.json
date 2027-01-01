@@ -40222,7 +40222,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "pe-06-audio-kokoro-v1-371ed5f22f6941a3",
         "format": "lines",
@@ -40507,7 +40507,10 @@
           ],
           "mediaSha256": "ff5b7ea091b41a1885687af3ccb81a29197ca4e44b8da1da0ababc4ee864fb6e"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-01T15:02:18+09:00",
+      "publicCommit": "60e7a5d0928802d7fd06af5f68daf3037a3e6551",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-06"
     },
     "pe-08": {
       "scriptSha256": "4bcf4d17b8c7e0f766d049c6ca25828e0c0ff51bf8d134d78c8a25e48c27b0fe",
@@ -40781,7 +40784,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "scenes": [
@@ -41343,7 +41346,10 @@
           ],
           "mediaSha256": "5c7eb178debe1ce169f9be4f26746847ed7f0e589aa91b8cf9cdc30f06d8a57a"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-01T15:02:18+09:00",
+      "publicCommit": "60e7a5d0928802d7fd06af5f68daf3037a3e6551",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-08"
     },
     "pe-05": {
       "scriptSha256": "8cdc39536e3a51b3fe34ca83ed4db1c2ff7458d6def27eecc94e02b610680591",
@@ -42106,7 +42112,7 @@
     },
     "pe-10": {
       "scriptSha256": "6f703bad25f40a16ea3208a8993295ecaac51236ece1656320fbc5b6554f9c53",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "pe-10-manga-v1",
         "format": "panels",
@@ -42647,7 +42653,10 @@
           "pe-10-l25",
           "pe-10-l26"
         ]
-      }
+      },
+      "publicCheckedAt": "2027-01-01T15:02:18+09:00",
+      "publicCommit": "60e7a5d0928802d7fd06af5f68daf3037a3e6551",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-10"
     }
   }
 }

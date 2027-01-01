@@ -38,13 +38,6 @@
       "held": true
     },
     {
-      "id": "kh-07",
-      "scriptSha256": "88e36d0ae7a2f724c17ef384ab3ba9b7236e4bc0f57ed631643192f291d09a2e",
-      "mangaVersion": "kh-07-manga-v1",
-      "lines": 16,
-      "held": true
-    },
-    {
       "id": "kh-09",
       "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
       "mangaVersion": "kh-09-manga-v1",

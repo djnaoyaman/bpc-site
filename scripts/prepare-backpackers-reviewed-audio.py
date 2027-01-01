@@ -149,10 +149,10 @@ def validate(data, docs):
             k = c['episode'], c['lineId']
             need(k not in clips and k[0] == ep['id'], 'Duplicate/mismatched clip')
             # The courtyard host in KH06, KH07 and KH10 has one recurring role.
-            # A technical match to the old voice bank is not an editorial pass.
+            # Match the approved KH07 voice even when preparing just one other episode.
             if ep['id'] in {'kh-06','kh-07','kh-10'} and c.get('speaker') == '家主':
                 need(c.get('voiceIdentity') == '上映会の中庭の家主' and
-                     c.get('candidateVoice') and c['candidateVoice'] != 'bm_george', 'Recast courtyard host: ' + c['lineId'])
+                     c.get('candidateVoice') == 'af_aoede', 'Recast courtyard host: ' + c['lineId'])
             clips[k] = ep, c
     need(clips, 'No clips')
     passed = []
@@ -308,12 +308,13 @@ def self_test():
     b=copy.deepcopy(a); b['records'][0]['reviewer']='Fixture B'
     validate(d,[a,b])
     for eid in ('kh-06','kh-07','kh-10'):
-        old=copy.deepcopy(d)
-        old['episodes'][0]['id']=eid
-        old['episodes'][0]['clips'][0].update(episode=eid, speaker='家主', voiceIdentity='上映会の中庭の家主', candidateVoice='bm_george')
-        try: validate(old,[a,b])
-        except ValueError as err: assert 'Recast courtyard host' in str(err)
-        else: raise AssertionError('Retired courtyard voice accepted')
+        for other in ('bm_george', 'af_alloy', ''):
+            old=copy.deepcopy(d)
+            old['episodes'][0]['id']=eid
+            old['episodes'][0]['clips'][0].update(episode=eid, speaker='家主', voiceIdentity='上映会の中庭の家主', candidateVoice=other)
+            try: validate(old,[a,b])
+            except ValueError as err: assert 'Recast courtyard host' in str(err)
+            else: raise AssertionError('Unmatched courtyard voice accepted')
     timed=copy.deepcopy(d)
     timed['episodes'][0]['scenes'][c['sceneId']]['panelCues']=[[1,1]]
     try: validate(timed,[a,b])

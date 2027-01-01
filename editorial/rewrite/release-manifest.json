@@ -2337,7 +2337,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "sg-03-manga-v3",
@@ -3220,7 +3220,10 @@
           ],
           "mediaSha256": "df3d9a4d0afae04c79db27169fd07b3f5281baaf9213780df258930362877141"
         }
-      }
+      },
+      "publicCommit": "026442225771e1ae8a5cb104b9b3aae32918e7fe",
+      "publicCheckedAt": "2027-01-01T19:15:27+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sg-03"
     },
     "sg-04": {
       "scriptSha256": "ad4c6bac01d00d7f563d47bd6356ca51200f5c6ee2b1299c1b1e5d852f9f9740",
@@ -17453,7 +17456,204 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 1,2,7。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "kh-07-audio-kokoro-v1-881a78cacf8638b7",
+        "format": "lines",
+        "verified": true,
+        "review": "雨で上映を延期する夜の全16行と7枚を照合。家主が軒下を示し、タオルを受け取るレンが返す第6・7行、席を取ってあると伝える男性の最後の電話を独立二者と監督が実聴。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "kh-07-l01",
+            "sceneId": "kh-07-s01",
+            "speaker": "スレイ・レイ",
+            "en": "Don't touch anything electrical. Let the technician deal with it.",
+            "ja": "電気機器には触らないで。担当の技術者に任せよう。",
+            "seconds": 3.535,
+            "sha256": "e6c0b56c4d9bb261c17dd5b584f08d90e8d689e343095d435cd8c1c22e0e8b7c",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l01.wav"
+          },
+          {
+            "lineId": "kh-07-l02",
+            "sceneId": "kh-07-s01",
+            "speaker": "夜渡り",
+            "en": "Right. Where do you need me?",
+            "ja": "了解。僕はどこを手伝えばいい？",
+            "seconds": 1.792,
+            "sha256": "535143286d866b2ed0dec9824cd1782bd288f9058365c73425d63857d721bd18",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l02.wav"
+          },
+          {
+            "lineId": "kh-07-l03",
+            "sceneId": "kh-07-s02",
+            "speaker": "夜渡り",
+            "en": "This way. There's shelter just inside.",
+            "ja": "こちらへ。すぐ中に雨をしのげる場所があります。",
+            "seconds": 2.846667,
+            "sha256": "05a0d4e2d7da3eda4de0ddd4e08c8b53288a33a74a1debb877ac2a6dd0641e87",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l03.wav"
+          },
+          {
+            "lineId": "kh-07-l04",
+            "sceneId": "kh-07-s02",
+            "speaker": "男性",
+            "en": "I thought the show had already started.",
+            "ja": "もう上映が始まってると思ったんだ。",
+            "seconds": 2.686,
+            "sha256": "b9f674763be60193a0c1a4ca4173dec997f19b1d9fabaef33cb06c8b508b08bc",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l04.wav"
+          },
+          {
+            "lineId": "kh-07-l05",
+            "sceneId": "kh-07-s02",
+            "speaker": "夜渡り",
+            "en": "Not yet. Let's get you somewhere dry first.",
+            "ja": "まだです。まず濡れないところへ行きましょう。",
+            "seconds": 2.948667,
+            "sha256": "b0fc7421bb055f1c6634a2d013ac08d91182a86e3986c62731265080fe9b070c",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l05.wav"
+          },
+          {
+            "lineId": "kh-07-l06",
+            "sceneId": "kh-07-s03",
+            "speaker": "家主",
+            "en": "You can leave the chairs under the roof.",
+            "ja": "椅子は屋根の下に置いていいよ。",
+            "seconds": 1.843542,
+            "sha256": "e23b199917e88b3740e3d4f0dfb7db051d2796723e1fedd440d54cbca3c0a45f",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l06.wav"
+          },
+          {
+            "lineId": "kh-07-l07",
+            "sceneId": "kh-07-s03",
+            "speaker": "レン",
+            "en": "Thank you. We'll dry them and put everything back.",
+            "ja": "ありがとうございます。乾かして元に戻しますね。",
+            "seconds": 3.149333,
+            "sha256": "771f0f2eaa0008a868f6174604c945b0a014c18e22ba6e21a8da11ce1f374591",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l07.wav"
+          },
+          {
+            "lineId": "kh-07-l08",
+            "sceneId": "kh-07-s04",
+            "speaker": "チェンダ",
+            "en": "We can postpone it. No one's going to blame you.",
+            "ja": "延期できるよ。あなたを責める人なんていない。",
+            "seconds": 2.970667,
+            "sha256": "499e72612e83aa6ac02a0791830677bcb4551eddef977b2fe6f3783820441e9a",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l08.wav"
+          },
+          {
+            "lineId": "kh-07-l09",
+            "sceneId": "kh-07-s04",
+            "speaker": "スレイ・レイ",
+            "en": "I know. I just wish I'd planned for this.",
+            "ja": "分かってる。こうなることも考えておけばよかったな。",
+            "seconds": 2.245,
+            "sha256": "5473af846e29caa34062ec77b5d80bc1a57ff09825c428256bfe2ff906b80444",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l09.wav"
+          },
+          {
+            "lineId": "kh-07-l10",
+            "sceneId": "kh-07-s04",
+            "speaker": "レン",
+            "en": "Who hasn't heard from us yet?",
+            "ja": "まだ連絡できていないのは誰？",
+            "seconds": 2.005333,
+            "sha256": "c7a35ca8564d55f2728c8af641c3407abac0106be1e20ae1786152b698767992",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l10.wav"
+          },
+          {
+            "lineId": "kh-07-l11",
+            "sceneId": "kh-07-s04",
+            "speaker": "スレイ・レイ",
+            "en": "The family from across the river. Can you text them for me?",
+            "ja": "川向こうから来る家族。代わりにメッセージを送ってくれる？",
+            "seconds": 3.16,
+            "sha256": "0606127433eb02e5cd2818d00cc2bd3970a9abe01b1f9d86a7c85746eb4a691e",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l11.wav"
+          },
+          {
+            "lineId": "kh-07-l12",
+            "sceneId": "kh-07-s05",
+            "speaker": "スレイ・レイ",
+            "en": "I was so worried about the credits that I'd forgotten what the film was about.",
+            "ja": "クレジットの心配ばかりで、何を撮った映画か忘れそうになってた。",
+            "seconds": 3.685,
+            "sha256": "1e4fb79f1660b17016e884fce41f2c444994717ccfb41206345fa99abc0dc2f6",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l12.wav"
+          },
+          {
+            "lineId": "kh-07-l13",
+            "sceneId": "kh-07-s05",
+            "speaker": "レン",
+            "en": "Look around. You haven't forgotten.",
+            "ja": "周りを見てごらん。忘れてないよ。",
+            "seconds": 2.566667,
+            "sha256": "a1a32915361b34d12f4b33e9c2951f6313eff38d93af1eac0881ef636f02cdfe",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l13.wav"
+          },
+          {
+            "lineId": "kh-07-l14",
+            "sceneId": "kh-07-s06",
+            "speaker": "レン",
+            "en": "Should we share something hot while we wait?",
+            "ja": "待つ間、みんなで温かいものでも食べようか？",
+            "seconds": 2.496,
+            "sha256": "3a9c5c12ffbf5d48f7ebb3348c5578ef026df0f25b42004670cbec741357f183",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l14.wav"
+          },
+          {
+            "lineId": "kh-07-l15",
+            "sceneId": "kh-07-s06",
+            "speaker": "チェンダ",
+            "en": "Absolutely. I'll go and see what they've got.",
+            "ja": "大賛成。何があるか見てくるね。",
+            "seconds": 2.666667,
+            "sha256": "5e18d5e9f11f4f22c24376ad30b309694e2cd934db7433dce6216c0526cd9ad7",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l15.wav"
+          },
+          {
+            "lineId": "kh-07-l16",
+            "sceneId": "kh-07-s07",
+            "speaker": "男性",
+            "en": "Did you hear that? They've saved you a seat.",
+            "ja": "聞こえたかい。君の席も取ってあるよ。",
+            "seconds": 3.203333,
+            "sha256": "c544c382099cc5ab6d594bd7ca651e9c38e946f51fb86ef5190514801133989e",
+            "path": "rewrite/versions/kh-07-audio-kokoro-v1-881a78cacf8638b7/kh-07-l16.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T19:15:28+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "kh-07-l01",
+            "kh-07-l02",
+            "kh-07-l03",
+            "kh-07-l04",
+            "kh-07-l05",
+            "kh-07-l06",
+            "kh-07-l07",
+            "kh-07-l08",
+            "kh-07-l09",
+            "kh-07-l10",
+            "kh-07-l11",
+            "kh-07-l12",
+            "kh-07-l13",
+            "kh-07-l14",
+            "kh-07-l15",
+            "kh-07-l16"
+          ],
+          "mediaSha256": "f9acec0fd3bbf9f72bdbacbcade79a319de2511a5d8bee4be709683615aef5be"
+        }
+      }
     },
     "kh-08": {
       "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d",
@@ -37215,7 +37415,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-12-audio-kokoro-v1-121992f38e0deede",
         "format": "lines",
@@ -37504,7 +37704,10 @@
           "mx-12-l10",
           "mx-12-l12"
         ]
-      }
+      },
+      "publicCommit": "026442225771e1ae8a5cb104b9b3aae32918e7fe",
+      "publicCheckedAt": "2027-01-01T19:15:27+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-12"
     },
     "eg-01": {
       "scriptSha256": "7fe88d7ec31d19ce892bb94794a98175e6c6a646a599105bdca7dc4aa563b7b8",

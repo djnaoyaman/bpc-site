@@ -24,10 +24,45 @@
       "held": true
     },
     {
+      "id": "kh-03",
+      "scriptSha256": "b6c7c8c022a24458f6d3486fe7ba5fdcdb9bac3367f6c21b4d8760e251c7abb3",
+      "mangaVersion": "kh-03-manga-v1",
+      "lines": 15,
+      "held": true
+    },
+    {
       "id": "kh-05",
       "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
       "mangaVersion": "kh-05-manga-v1",
       "lines": 15,
+      "held": true
+    },
+    {
+      "id": "kh-06",
+      "scriptSha256": "60f0e74c5fa86676be6c7a45725c66cb8673cd758f1bb0c0e652604679f0e2f3",
+      "mangaVersion": "kh-06-manga-v1",
+      "lines": 16,
+      "held": true
+    },
+    {
+      "id": "kh-07",
+      "scriptSha256": "88e36d0ae7a2f724c17ef384ab3ba9b7236e4bc0f57ed631643192f291d09a2e",
+      "mangaVersion": "kh-07-manga-v1",
+      "lines": 16,
+      "held": true
+    },
+    {
+      "id": "kh-09",
+      "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
+      "mangaVersion": "kh-09-manga-v1",
+      "lines": 16,
+      "held": true
+    },
+    {
+      "id": "kh-10",
+      "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
+      "mangaVersion": "kh-10-manga-v1",
+      "lines": 19,
       "held": true
     },
     {

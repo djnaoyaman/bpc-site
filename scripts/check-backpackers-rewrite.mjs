@@ -641,6 +641,12 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(release.audio.assets[15].speaker,'リナ');
    assert.equal(mediaDigest(release),'3ab0e1a8440548aa2a385fb2d924a5a734098bccfe0acffd070d2de051103d53','mx-11 reviewed 14 panels and 28 clips');
   }
+  if(id==='sg-04'&&release.audio.version==='sg-04-audio-kokoro-v1-ad2ee800c581724c'){
+   assert.equal(mediaDigest(release),'e61ee508a9307e64baf360a09855a5fe45a95bb5f0c55da68aba2308b830dd2b','sg-04 reviewed 8 panels and 16 clips, including revised responses 10 and 13');
+  }
+  if(id==='kh-02'&&release.audio.version==='kh-02-audio-kokoro-v1-317eff676b4342d2'){
+   assert.equal(mediaDigest(release),'f0f2c46b0184c6943bc583588083a0e3a5402c994c5e257d9b71de3c0f92d409','kh-02 reviewed 8 panels, shared hotel clerk and 16 clips');
+  }
   if(id==='mx-07'&&release.audio.version==='mx-07-audio-kokoro-v1-4b67dc7cf27c26bd'){
    assert.equal(mediaDigest(release),'305ab9936481e9e0cb410f20738383e9169509710f9e07560773aa7d141d6ac8','mx-07 reviewed 11 panels and 23 clips');
   }

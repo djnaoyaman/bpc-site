@@ -49234,6 +49234,927 @@
           ]
         }
       }
+    },
+    "bo-04": {
+      "scriptSha256": "f3f411e4a40653aaaa602d8c0bfe0744fb1bafce6b852f019c1b72b938a7e144",
+      "published": false,
+      "manga": {
+        "version": "bo-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T23:58:12+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊人物・衣装と本作の設定を参照。",
+        "review": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第138話 R134fixv3 前回指摘解消。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-01.webp",
+            "sha256": "7ee87bcef25bca0bd62feabfae746df371b3e8e7add55b90f7105637be0d0e33",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-02.webp",
+            "sha256": "b618ce94413b85bc8fbc5c76a309a4a2439e040ad4a1f3c21016a938f756981d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-03.webp",
+            "sha256": "acac2f61306f243f19ac3ec9498e4cddbe128024658e2cd5974e62a7ed6f5b01",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-04.webp",
+            "sha256": "6e4c9bcc91b1f4538c8ff7f0ac7169c2a513ba6b854ba5af1774531ae9cd43c1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-05.webp",
+            "sha256": "50cf76138b96bde128dca1daaecb39940cdb090e461298db1e8a83f5ef151162",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-06.webp",
+            "sha256": "04a630defc2baf384307b643dcf27efa90295782367b2c46a497d76330ba3a9a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-07.webp",
+            "sha256": "f007cd5e54e1cacd98dea926bef1a49f7a0775bc80412cce5c73d0de6d215a31",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-08.webp",
+            "sha256": "9a6d08f51ebf9d0a76d222c541d26b34ddb0b26e1fc740bba233a8dde5209bd0",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-09.webp",
+            "sha256": "8538ed752cf7971f2ed238a0b3947af9e044d02019a10b9c33a452d5d587e449",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-10.webp",
+            "sha256": "97703b0a63f9a7d49e23113779c0b3a05e926e18a7fbdf74f054d36dbeebd73a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/bo-04-manga-v1/panel-11.webp",
+            "sha256": "d10e9039261b942a3d28c44a95d2bb508cae4b5b762a7420246c044fb74de8ee",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "青い窓口でレンが切符を開き、係員が手のひらを上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "幅広帽の男が白い線の走るベストから札を抜く。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "窓口の前でレンの財布とルシアの短い鉛筆が並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "札の余白に大きな５と三つの空欄。鉛筆の芯が欠ける。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンは財布を、ルシアは空の布袋を持つ。男が時計を見る。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "風に開く黄土色のコートの向こうに、払い戻し金を持つトマス。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "窓口前で男が帽子を外して汗をぬぐう。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "レンの肩越しに数字と折れ角のある札を三人が見比べる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "三人が青い窓口で札の裏に振替受付日を控える。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "トマスがレンの手に小銭を渡す。ルシアが横を向く。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "石畳の角を曲がるルシアへレンが小銭を握って駆ける。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T23:58:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第138話 R134fixv3 前回指摘解消。",
+          "references": [
+            "bo-01-manga-v1",
+            "bo-02-manga-v1",
+            "bo-03-manga-v1",
+            "pe-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窓口の航空便の表、上げた掌とガラスの映り込み、左時計・右絆創膏を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "右胸、灰髪、幅広帽、白線と一留め、折れ角が明瞭。肩の折り襟と影が研究版に近い。"
+            },
+            {
+              "panel": 3,
+              "notes": "l05–07 鉛筆の端は木と芯のみ。銀金具と消しゴムの除去確認。財布、青券とのサイズ差も明瞭。"
+            },
+            {
+              "panel": 4,
+              "notes": "芯の破片、欄外の５と三枠、右上の折れ角を確認。第139話10の札とも向きは整合。"
+            },
+            {
+              "panel": 5,
+              "notes": "l10–11 左手に開いた財布、右前腕の絆創膏、ルシアの畳んだ空袋。時計を見る男の白線上の金具は一つ。"
+            },
+            {
+              "panel": 6,
+              "notes": "l12–13 トマスの左掌に紙幣と硬貨が重なる。背の中央線、風で開く裾、両靴の接地、窓口へ向かうルシアの動線が読める。"
+            },
+            {
+              "panel": 7,
+              "notes": "汗を拭く手の甲と帽子内の白輪二本を確認。レンの左手は陰。"
+            },
+            {
+              "panel": 8,
+              "notes": "l16–17 レンの肩越しに札の表が共有され、右上の折れ、５の脇の薄い３、三枠、男の右胸の８と奥の札、留め具一つを確認。トマスの目線は下方、左手の財布は開いたまま。次の裏面に矛盾なし。"
+            },
+            {
+              "panel": 9,
+              "notes": "ペンと鉛筆の持ち主、裏面、窓口の人物と青券が対応。"
+            },
+            {
+              "panel": 10,
+              "notes": "硬貨の落ち先は左掌。ルシアが口元を緩めず次の無言場面につながる。"
+            },
+            {
+              "panel": 11,
+              "notes": "右靴底と握った硬貨、ザックの黄糸、遠景の振り向きに視線が通る。"
+            }
+          ]
+        }
+      }
+    },
+    "bo-05": {
+      "scriptSha256": "36a13a7ff8e57d31ffbc5939b0b215b920403a9b2840f2cf4fa81e9a05d27c85",
+      "published": false,
+      "manga": {
+        "version": "bo-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T23:58:12+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊人物・衣装と本作の設定を参照。",
+        "review": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第139話 R134fixv2 前回指摘解消。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-01.webp",
+            "sha256": "36e89418e575bb957e977ce4df137b6ea9e480d031c387f4fe74b42f6b593a8d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-02.webp",
+            "sha256": "111547694c65085ea6289dac9c393942cecc3f4356bc8ef53524cc3c8429c7a7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-03.webp",
+            "sha256": "ee7500d0316875c1225948ec7889f4c3b21db2eb5a133b42f738b1944e5afd02",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-04.webp",
+            "sha256": "c34a375fd3a06c4c840c4600f16ba28d2e1b5246421b100f32bbf2ed0e05c227",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-05.webp",
+            "sha256": "8dc63ea8809ad042c336eba5ccb71cd43a0f4317ca7bf68ae9dc5ebabed27c33",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-06.webp",
+            "sha256": "1cc3aeb544250d04d49e63d0218b63511338757d1755824722ab909514dd7ed6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-07.webp",
+            "sha256": "2158564b47dc1bccd4b0291737693fada00e3e2396f2f82277802fe51dbdfe76",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-08.webp",
+            "sha256": "818f2f048eb45fad50637e18c97aeec182492cd09a5028a3722186ee8fc0ea76",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-09.webp",
+            "sha256": "bfce11c84bfd2ca4a3e32d131b712b56673422cd82ffc39a267daaae5c793fdc",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-10.webp",
+            "sha256": "8bac5a27b4c0d9e3f578ca473558685e948e846a45729df81756bff74af15170",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/bo-05-manga-v1/panel-11.webp",
+            "sha256": "b8bd1bd942b75cac89c618c7a23e3aa85e1955599f21b32bb25f0273849ede33",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "日の差す宿の机でトマスが幾つもの丸をつけた地図に掌を置く。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "窓口の縁で二人が携帯を読み、開いた手帳に訂正の跡がある。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "ルシアが乾いた靴下をレンに差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンの足首を卓の下からトマスがつかみ、ルシアが笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "宿主が青い鍋の焦げた底を見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "三人の目の前に機関車と塩原の案内写真が開かれる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "布の上でルシアが硬貨を三山に分け、掌にも載せる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "二枚の機関車の写真と小さな料金欄をルシアが示す。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "トマスが携帯で問い合わせ、手元の案内を見る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "宿の電話を置く女性の手から控えが落ち、卓には数字５の札。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "廊下を奥へ行く女性と、夕光の中で携帯を開いたレン。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T23:58:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第139話 R134fixv2 前回指摘解消。",
+          "references": [
+            "bo-01-manga-v1",
+            "bo-02-manga-v1",
+            "bo-03-manga-v1",
+            "pe-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "l01–03 地図に置いた右掌と複数の丸。手前の短い鉛筆に銀金具なし。窓と机の影、カメラの位置を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "l04–05 開いた手帳右頁に二重線とそばの書き込み。語句そのものは判読できないが訂正動作の痕跡が読め、二人の視線は携帯へ。"
+            },
+            {
+              "panel": 3,
+              "notes": "右のルシアから左のレンへ靴下。左時計と右絆創膏も明瞭。"
+            },
+            {
+              "panel": 4,
+              "notes": "l08–11 03からレン左、ルシア右を維持。トマスの右手がレンの左足首へ届き、絆創膏右、時計左。笑いと奥の二段寝台が台詞へつながる。"
+            },
+            {
+              "panel": 5,
+              "notes": "無言。宿主の両手から取っ手に荷重が伝わり、鍋底と瓶が判別できる。"
+            },
+            {
+              "panel": 6,
+              "notes": "l12–13 写真は機関車側面、運転席に人、下に三列の欄。塩原の別紙と巻き癖あり。08の指先につながる。10の５、三枠と右上折れは第138話08新版と整合。"
+            },
+            {
+              "panel": 7,
+              "notes": "三山、布端の一枚、掌の二枚を分けて読める。"
+            },
+            {
+              "panel": 8,
+              "notes": "運転席の人物と料金を追う指の位置が一致。06の修正基準。"
+            },
+            {
+              "panel": 9,
+              "notes": "見えているのは紙の裏面。トマスの目線は手元へ。裏面に別写真を載せるなら06と色味を合わせる。"
+            },
+            {
+              "panel": 10,
+              "notes": "夕光、受話器と落ちる控え、５と三枠を判別。札は右上折れ。前話確定後に向き照合。"
+            },
+            {
+              "panel": 11,
+              "notes": "無言。女性が控えを広げ廊下へ移動。両手のうち左手は体の陰で未確認。携帯と前景の光は次話へつながる。"
+            }
+          ]
+        }
+      }
+    },
+    "bo-06": {
+      "scriptSha256": "702d6bdd91fd8af4855e64d298974b608f9a7237a828f0a47a722e4029e3c272",
+      "published": false,
+      "manga": {
+        "version": "bo-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T23:58:12+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊人物・衣装と本作の設定を参照。",
+        "review": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第140話 R134fixv2 漫画独立検品通過。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-01.webp",
+            "sha256": "8b95921ba37c6ddfb377aba0a4cc381141908f5c2d12dd82061569625e889a1b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-02.webp",
+            "sha256": "63ca853d6d789f7519f0a09bf0c0ecba3524958bc033d51597c472f40a31721a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-03.webp",
+            "sha256": "2d8cfc66b887845af7da9e2e6b02b43f4cd9c70eee7f8b1076694d86bb243025",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-04.webp",
+            "sha256": "c4f9a1332f73ae7a85a2067760ac9c8b658a622624977cea57b6799a6eff21a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-05.webp",
+            "sha256": "f3b9c7cf9e99420f06b31ec96b76ec3eb46031f092a3cd90f3666a45c97c5a8b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-06.webp",
+            "sha256": "171a7d9fdb65ccb67f94736abf8a9524ae13c871716526518711c817605a79f8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-07.webp",
+            "sha256": "d0c59609bcaeed52e13729e356d536663718158ab2625de65aeba99f0a5dde91",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-08.webp",
+            "sha256": "cd404c3a97ef048cd9f80dedb9923baf5c11c3adacf1764d267c97d942ce5a34",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-09.webp",
+            "sha256": "6ed89c79808bcd4044b02ec2540a771953664e527dcc005aabd36913884bf235",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-06-manga-v1/panel-10.webp",
+            "sha256": "4da29e9a736d515257342e12891f42e8584bd25ace53a7d7b0639e9bba6ec745",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "夕日の窓辺でレンが携帯を掲げ、壁にもたれて座る。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "東京の青い光が差す会議室でリナが携帯を耳元に寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが手帳の頁を指でたどり、もう一方の手には携帯。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "陽の下の物干しでリナが白いシーツを広げて笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "レンが青緑の陶片の板を携帯の横に掲げる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "膝に陶片の板を置き、袖で夕日を映す携帯を拭くレン。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "会議机でリナがカメラのレンズ蓋に鉛筆を近づける。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "廊下でトマスが鍋を抱え、芋が二つ転がる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "戸口のリナが携帯を持ち、二脚の椅子へ指を伸ばす。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "台所で肩を並べた二人が青い鍋の前で芋をむく。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T23:58:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第140話 R134fixv2 漫画独立検品通過。",
+          "references": [
+            "bo-01-manga-v1",
+            "bo-02-manga-v1",
+            "bo-03-manga-v1",
+            "pe-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "l01–02 夕方の窓と床の影。左角型時計、右腕の絆創膏、右手の携帯は三眼。"
+            },
+            {
+              "panel": 2,
+              "notes": "会議室の青い光と宿の夕日が対照的。リナの三連の首飾りと左の白文字盤が07・09へ続く。"
+            },
+            {
+              "panel": 3,
+              "notes": "l06–07 左の携帯と時計が一致。右人差し指の先に手帳の行、視線が落ちる。"
+            },
+            {
+              "panel": 4,
+              "notes": "洗濯の回想。シーツ両端をつまむ手と笑顔の関係が明瞭。"
+            },
+            {
+              "panel": 5,
+              "notes": "l10–11 右手の携帯背面の三眼、左手首の角型時計。四片の金縁、右上の青と中央金具を確認。"
+            },
+            {
+              "panel": 6,
+              "notes": "l12–14 右袖が手を覆い夕焼けを映すガラスに接する。携帯は左、板は膝で青が右上。絆創膏は袖の下。"
+            },
+            {
+              "panel": 7,
+              "notes": "リナの鉛筆先とレンズキャップ裏の間隔、カメラと携帯の支え、机の反射が自然。"
+            },
+            {
+              "panel": 8,
+              "notes": "l18–19 三眼の携帯と左角型時計。木匙、抱えた鍋と芋二つの落下を確認。鍋の両側面が腕と器で隠れ取っ手までは見えない。"
+            },
+            {
+              "panel": 9,
+              "notes": "二脚へ伸ばす指、戸口、表情は02からの変化が読める。左時計の側も一致。"
+            },
+            {
+              "panel": 10,
+              "notes": "無言。重なる肩、二本の小刀、別々に垂れる皮、青鍋、外の暗さを確認。座面右端は脚の陰で見えない。"
+            }
+          ]
+        }
+      }
+    },
+    "bo-07": {
+      "scriptSha256": "4116ec79341e2eac6ceb3af741b82a28a02792baa3e1df9f5ccd380537c85b2d",
+      "published": false,
+      "manga": {
+        "version": "bo-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T23:58:12+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊人物・衣装と本作の設定を参照。",
+        "review": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第141話 R134fixv2 漫画独立検品通過。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-01.webp",
+            "sha256": "b9eb6cf50fb874b66d0a8e82ab7a9bfc675aaa763807998f5b078da22bb5479e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-02.webp",
+            "sha256": "b3924f5a4fd9faed5b773187b72f56bad066b6ef17e8948d2beaa2c8fa883133",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-03.webp",
+            "sha256": "8ac539d228a20a3cd2fdb27e401773ca698653557ce92454d1f464d9fb05c6cd",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-04.webp",
+            "sha256": "539f7bf6acc4ed123a1ae5eb2c8d4b9cf68f9367f3958b6511d1159002e2e6e4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-05.webp",
+            "sha256": "737b19a478e5faf67dc79333f0c4176321634650d44bc1ac2a5dad13e801039d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-06.webp",
+            "sha256": "a7ea335191e58b156a39aaf062310c3a7c465155cac31b537fb5f0bb48cb0ac6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-07.webp",
+            "sha256": "d56c7f43935f32efe74ae28ad7a49ee8c28d2934ea7a12c2c8921738bd407b14",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-08.webp",
+            "sha256": "d81e422c6db6325cd9bf7c88dfb782b492817e14dcd8a80f246b3a8faf8498fb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-09.webp",
+            "sha256": "85216070e496c88f741d03b5c927ad27e83d6f86ccd27e89552ddf988a012b9d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-07-manga-v1/panel-10.webp",
+            "sha256": "5d13868710cc13bb33ad50bce148c919a4c525fd42f0d0d02df0ca31b0a7414c",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "宿の卓に五人が集い、青い鍋とパンを囲む。宿主が笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "カードを持つレンが黄色いニットの旅人の肩に手を置く。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "カメラを覗く旅人の長靴と、奥で椀を渡すルシア。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "トマスが紙に集合場所の角を描き、窓からルシアが指し示す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "六つ重ねた椀を差し出すルシアと袖をまくるトマス。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "流しでトマスがレンの濡れた袖を絞る。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "伏せた二つのグラスの横で男が紙のサイコロの絵を隠す。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "木の卓で四人がカードを持ち、六つのカップとパンが並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "赤の三と六、青の四と黄の二。カップの下に赤の七が現れる。",
+              "beforeLine": 1
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "窓に貼られた集合場所の紙。濡れた卓を前にするトマスとレン。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T23:58:12+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "独立QA R135が前回指摘の修正版を原寸検品し、同一SHAの既検品コマを継承。監督が実原画と全場面の原稿、前後話、既刊人物・衣装基準を照合。第141話 R134fixv2 漫画独立検品通過。",
+          "references": [
+            "bo-01-manga-v1",
+            "bo-02-manga-v1",
+            "bo-03-manga-v1",
+            "pe-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "宿主、五人と取り置き一椀、青い鍋とパン、室内灯を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "レンの右手が隣の女性の肩に届き、女性は山を指す。金の輪と黄色のニットを08に継ぐ。"
+            },
+            {
+              "panel": 3,
+              "notes": "長靴と写真を覗く女性、奥の六人目へ椀を渡す手が分かれる。"
+            },
+            {
+              "panel": 4,
+              "notes": "路地が左奥に抜け、右手前に格子窓のある角。紙と実景が対応。雲の紙の折り目も明瞭。"
+            },
+            {
+              "panel": 5,
+              "notes": "重ねた椀が六つ、トマスの袖、奥で青鍋を洗う格子シャツが03と連続。"
+            },
+            {
+              "panel": 6,
+              "notes": "無言。水滴は右袖から流しへ落ちる。袖をつかむ両手とレンの手を区別できる。"
+            },
+            {
+              "panel": 7,
+              "notes": "l13–18 右手の四指とグラスを透ける親指、右腕絆創膏が確認できる。左腕の時計は裏に隠れる。紙にだけ描いたサイコロと二つのグラス。"
+            },
+            {
+              "panel": 8,
+              "notes": "l19–20 旅人が手前で対面へ移り肩を引く。ルシアの伏せ札、三個ずつ計六個のカップ、左手の時計は旅人に一部隠れる。"
+            },
+            {
+              "panel": 9,
+              "notes": "赤６の上に赤３、青４と黄２、伏せたカップの赤７を確認。先に答えを見せない表示順を監督確認。"
+            },
+            {
+              "panel": 10,
+              "notes": "無言。貼り紙は04同様に左奥へ消える道、右の格子窓。6時10分の記入、角型時計、卓上の輪染みと伸びた袖、布巾の位置を確認。"
+            }
+          ]
+        }
+      }
     }
   }
 }

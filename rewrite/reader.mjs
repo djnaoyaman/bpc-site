@@ -1,4 +1,4 @@
-import data from './data.mjs?v=0658bb0b6b4f4921';
+import data from './data.mjs?v=89c65500f799a6cf';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -229,10 +229,13 @@ function bindListening(){
  const status=bar.querySelector('output'),follow=bar.querySelector('input');
  const rows=clips.map(a=>a.closest('.dialogue'));
  const linger=main.querySelector('#read-breaks');
- // A trailing group is revealed only when the last voice of that scene ends.
- const delayed=rows.flatMap((row,last)=>{
-  const panel=row.nextElementSibling;
-  return panel?.matches('.art-panels:last-child')?[{panel,last}]:[];
+ // Anchor each break to the preceding clip, even across scene boundaries.
+ // An illustration before the very first clip is already visible on entry.
+ const delayed=[];
+ rows.forEach((row,i)=>{
+  const before=row.previousElementSibling,after=row.nextElementSibling;
+  if(i&&before?.matches('.art-panels'))delayed.push({panel:before,last:i-1});
+  if(after?.matches('.art-panels:last-child'))delayed.push({panel:after,last:i});
  });
  const track=new Audio();
  track.preload='none';
@@ -291,8 +294,9 @@ function bindListening(){
   const scene=rows[index].closest('.scene');
   const next=scene.nextElementSibling;
   const quiet=rows[index+1]?.closest('.scene')!==scene&&next?.matches('.scene')&&!next.querySelector('.dialogue');
-  const panel=delayed.find(p=>p.last===index)?.panel;
-  const target=follow.checked&&linger?.checked&&((panel&&!panel.hidden&&panel)||(quiet&&next));
+  const panel=delayed.find(p=>p.last===index&&!p.panel.hidden&&p.panel.closest('.scene')===scene)?.panel;
+  const upcoming=delayed.find(p=>p.last===index&&!p.panel.hidden)?.panel;
+  const target=follow.checked&&linger?.checked&&(panel||(quiet&&next)||upcoming);
   if(++index<clips.length){
    if(!target){play();return}
    pause();
@@ -362,7 +366,7 @@ function renderEpisode(r){
   return clip?cue+'<audio controls preload="none" src="./'+e(clip.path)+'" aria-label="'+e(l.speaker)+'の英語音声"></audio>':'';
  };
  const canPause=r.media.audio&&r.scenes.some((s,j)=>s.lines.length&&(
-  art?.afterDialogueScenes?.includes(j+1)||art?.scenes[j].some(p=>p.afterDialogue)||
+  art?.afterDialogueScenes?.includes(j+1)||art?.scenes[j].some(p=>p.afterDialogue||p.beforeLine>1||(p.beforeLine===1&&r.scenes.slice(0,j).some(t=>t.lines.length)))||
   (r.scenes[j+1]?.lines.length===0&&r.scenes.slice(j+2).some(t=>t.lines.length))));
  const breaks=canPause?'<label class="reading-mode"><input id="read-breaks" type="checkbox"> 台詞を追うとき、絵や地の文を読むところで止める</label>':'';
  main.innerHTML='<article class="manuscript"><nav class="crumb" aria-label="パンくず"><a href="./">改稿版の目次</a><span>／ '+e(c.name)+'編</span></nav><header class="episode-head"><p class="kicker">CHAPTER '+String(c.chapter).padStart(2,'0')+' · 通算 '+r.number+'話</p><div class="episode-heading"><h1 tabindex="-1">'+heading+'</h1>'+flag(r)+'</div><div class="view-controls"><a href="'+original(r)+'">既存の漫画・音声へ</a>'+(r.status==='script'?'<button type="button" id="translation" aria-pressed="'+translate+'">和訳<span aria-hidden="true"> '+(translate?'ON':'OFF')+'</span></button>':'')+(art?'<button type="button" id="proof-toggle" aria-pressed="'+approved+'">'+mediaLabel+'<span aria-hidden="true">'+(approved?'を隠す':'を表示')+'</span></button>':'')+'</div>'+(artPass?'<p class="notice">新脚本と美術基準に対応した検品済み漫画です。'+(r.media.audio?'英語の合成音声（Kokoro）を通して聴けます。各台詞の下では一つずつ再生できます。':'新音声の制作は継続中です。')+(r.media.published?'':' 完成版の確認は継続中です。')+'</p>':approved?'<p class="notice">新しい美術基準で再検品中の漫画です。旧版の画像は保持しています。完成数には含みません。</p>':art?'<p class="notice">作画試作です。完成漫画には含みません。</p>':r.media.audio?'<p class="notice">台詞ごとの検品済み新音声を再生できます。</p>':'')+'<p class="notice">'+(r.status==='script'?(r.media.published?'漫画・英語音声付き。':'改稿脚本（深化・素材制作中）。')+r.scenes.length+'場面・'+lines+'台詞。':'新構成の3場面。日英の会話台本・作画・録音は未制作です。')+'</p>'+breaks+'</header>'+(r.media.audio?'<div class="listen-bar" role="group" aria-label="英語の連続再生"><button type="button">通して聴く</button><output aria-live="polite">全'+lines+'台詞</output><label><input type="checkbox" checked> 台詞を追う</label></div>':'')+'<div class="scenes">'+r.scenes.map((s,j)=>'<section class="scene">'+artPanels(art,j,approved)+'<p class="scene-narration">'+e(s.text)+'</p>'+s.lines.map((l,k)=>artPanels(art,j,approved,k+1)+'<div class="dialogue"><span class="speaker">'+e(l.speaker)+'</span><p lang="en">'+e(l.en)+'</p><p lang="ja" class="translation"'+(translate?'':' hidden')+'>'+e(l.ja)+'</p>'+audioControl(l)+'</div>').join('')+artPanels(art,j,approved,-1)+'</section>').join('')+'</div>'+source(r)+(r.status==='script'?'<div class="read-actions"><button type="button" class="read-button" id="read-toggle" aria-pressed="'+readIds.has(r.id)+'">読了<span aria-hidden="true">'+(readIds.has(r.id)?'済み · 取り消す':'にする')+'</span></button><span id="read-message" role="status">読了 '+readIds.size+' / '+full+' 話</span></div>':'')+'<nav class="prev-next" aria-label="前後の話">'+nav(eps[i-1],'前の話')+nav(eps[i+1],'次の話')+'</nav>'+editionNav(r)+'<p class="return-link"><a href="./">全31地域編の目次に戻る</a></p></article>';

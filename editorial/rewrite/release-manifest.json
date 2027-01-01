@@ -38660,7 +38660,231 @@
           },
           "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db"
         }
-      ]
+      ],
+      "audio": {
+        "version": "eg-08-audio-kokoro-v1-af372baf8eff5d18",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者と監督が全18行を実聴し、9枚と照合。宿主の皿一枚ごとの冗談、味噌のアクセント、照明とノックの掛け合いを確認。第9場の旅仲間は電話の声。二脚という返事の後に指を見せる。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "eg-08-l01",
+            "sceneId": "eg-08-s01",
+            "speaker": "ユースフ",
+            "en": "We can repair it, but it will take a few hours.",
+            "ja": "直せる。でも数時間はかかるよ。",
+            "seconds": 2.441333,
+            "sha256": "3708463cecd6393a5e89682403c8ff4fcc7b8f5b66aa05784a21e2f3212a8c6f",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l01.wav"
+          },
+          {
+            "lineId": "eg-08-l02",
+            "sceneId": "eg-08-s01",
+            "speaker": "マリアム",
+            "en": "Let's give it the time it needs.",
+            "ja": "うん。急がずにやろう。",
+            "seconds": 1.681333,
+            "sha256": "c30aae89f8772d47de8036c2d2287bb7851195bef5e6f668b47a38470f479c0e",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l02.wav"
+          },
+          {
+            "lineId": "eg-08-l03",
+            "sceneId": "eg-08-s02",
+            "speaker": "レン",
+            "en": "Sorry, could you say the name of the soup again?",
+            "ja": "すみません、このスープの名前、もう一度言ってもらえますか？",
+            "seconds": 2.89,
+            "sha256": "bcc717c2ca39c30cf29b3cece4b2cbeb6cb43023d27297a296822144fa469abe",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l03.wav"
+          },
+          {
+            "lineId": "eg-08-l04",
+            "sceneId": "eg-08-s02",
+            "speaker": "宿主",
+            "en": "I'll say it slowly. One syllable for every plate you wash.",
+            "ja": "ゆっくり言うね。お皿を一枚洗うごとに一音ずつ。",
+            "seconds": 3.766,
+            "sha256": "f16c56066382f884f0311e793820ed25177e3e2712a61428effded8cd48a73a7",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l04.wav"
+          },
+          {
+            "lineId": "eg-08-l05",
+            "sceneId": "eg-08-s03",
+            "speaker": "レン",
+            "en": "I brought dinner. Where can we eat?",
+            "ja": "夕飯を持ってきたよ。どこで食べられる？",
+            "seconds": 2.362625,
+            "sha256": "2898d35826b7d00c1be6e1253aca8468c9a402fc427d548465f72caeb88aa2a7",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l05.wav"
+          },
+          {
+            "lineId": "eg-08-l06",
+            "sceneId": "eg-08-s03",
+            "speaker": "マリアム",
+            "en": "Out in the hall. I nearly spilled my tea on the curtain once.",
+            "ja": "廊下にしましょ。前に幕にお茶をこぼしかけたの。",
+            "seconds": 3.603333,
+            "sha256": "311c8f2b2e794c17431ca0f9ea7e4edaddac04c002c857c3037d195f32a7928f",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l06.wav"
+          },
+          {
+            "lineId": "eg-08-l07",
+            "sceneId": "eg-08-s04",
+            "speaker": "ユースフ",
+            "en": "That spoon's the only tool you need right now. Eat up.",
+            "ja": "今はその匙一本で間に合うよ。さ、食べて。",
+            "seconds": 3.338667,
+            "sha256": "84e0353bec319ea234d5768512b2d8f46e89920e06de294f65f45f4ab9bd6ffe",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l07.wav"
+          },
+          {
+            "lineId": "eg-08-l08",
+            "sceneId": "eg-08-s04",
+            "speaker": "レン",
+            "en": "Half an hour practicing the name of this soup, and all I can think of is miso.",
+            "ja": "このスープの名前、三十分も練習したのに。出てくるのはみそ汁だ。",
+            "seconds": 4.727375,
+            "sha256": "75cdb46f3dba2048cb923fa134423af60dae1a25d798f5237c043f5ba79fb291",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l08.wav"
+          },
+          {
+            "lineId": "eg-08-l09",
+            "sceneId": "eg-08-s05",
+            "speaker": "マリアム",
+            "en": "I was afraid you'd say we should sell it.",
+            "ja": "売ろうって言われるのが怖かった。",
+            "seconds": 2.055292,
+            "sha256": "41915577125c857aa93de1dc4ca91d1da580719ac5fe261e96e17ee2c3b7c257",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l09.wav"
+          },
+          {
+            "lineId": "eg-08-l10",
+            "sceneId": "eg-08-s05",
+            "speaker": "ユースフ",
+            "en": "I might have. But I want a say, even if we end up disagreeing.",
+            "ja": "そう答えたかもしれないね。でも意見が分かれたって、僕にも話をさせてほしい。",
+            "seconds": 4.044625,
+            "sha256": "cec767e04b28d09382916e6bbb34bbd612ec2f076e14e94902ba58ade3166be1",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l10.wav"
+          },
+          {
+            "lineId": "eg-08-l11",
+            "sceneId": "eg-08-s06",
+            "speaker": "マリアム",
+            "en": "Will that patch show when the light comes through?",
+            "ja": "光を透かすと、当て布が目立つかな？",
+            "seconds": 2.160667,
+            "sha256": "9284d01b82de555d157e3c428994080764e72d6aff163bfdd8b8ccf44b4d1c76",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l11.wav"
+          },
+          {
+            "lineId": "eg-08-l12",
+            "sceneId": "eg-08-s06",
+            "speaker": "ユースフ",
+            "en": "A little. We can work with that instead of hiding it.",
+            "ja": "少しね。隠さず演出に使うこともできるよ。",
+            "seconds": 2.813333,
+            "sha256": "623bc639d299b3cddd1a2be17292a96174e217b0519afe4d16080a2661d7ca99",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l12.wav"
+          },
+          {
+            "lineId": "eg-08-l13",
+            "sceneId": "eg-08-s07",
+            "speaker": "マリアム",
+            "en": "Could we get that light to come on just before he knocks back?",
+            "ja": "お父さんがたたき返す直前に、この光を出せるかな？",
+            "seconds": 3.312667,
+            "sha256": "b16bf2ed0574208e0e222a8e6fb294579b546306e11f103d37dc7c1ee4d912cb",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l13.wav"
+          },
+          {
+            "lineId": "eg-08-l14",
+            "sceneId": "eg-08-s07",
+            "speaker": "ユースフ",
+            "en": "If we move the box, yes. I can do the knock from behind it.",
+            "ja": "箱をずらせばね。裏に回れば僕が音を出せる。",
+            "seconds": 3.684667,
+            "sha256": "3ad8ff6bb8e84d704a98f044a24c072ec59afaddf5cde86e87e64c6a0bb72adb",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l14.wav"
+          },
+          {
+            "lineId": "eg-08-l15",
+            "sceneId": "eg-08-s08",
+            "speaker": "マリアム",
+            "en": "Could we pause here a little longer when the light changes?",
+            "ja": "光が変わるところで、もう少し長く間を取れないかな？",
+            "seconds": 2.972625,
+            "sha256": "bf2c72b2d72dd7e2fe2769a5a93d2a26f1c3ad9f3f5001964e7deae59f3db092",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l15.wav"
+          },
+          {
+            "lineId": "eg-08-l16",
+            "sceneId": "eg-08-s08",
+            "speaker": "ユースフ",
+            "en": "Let's try it tomorrow when the others are here.",
+            "ja": "明日、みんなが来たらやってみよう。",
+            "seconds": 2.397333,
+            "sha256": "26ee1fc5f625eb2dcf97e5c285e74e9e7043f5b7f03184bd0d4bbd5cecbe6ebc",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l16.wav"
+          },
+          {
+            "lineId": "eg-08-l17",
+            "sceneId": "eg-08-s09",
+            "speaker": "旅仲間",
+            "en": "I can help before the show. How many can you carry at once?",
+            "ja": "開演前なら手伝えるよ。一度に何脚運べる？",
+            "seconds": 3.57,
+            "sha256": "44c0aa93ed5d461116d4d131494dbfc6ad00a55029101fe0d767ad229508b640",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l17.wav"
+          },
+          {
+            "lineId": "eg-08-l18",
+            "sceneId": "eg-08-s09",
+            "speaker": "レン",
+            "en": "Two, if you want me to be able to see where I'm going.",
+            "ja": "前が見えるように持つなら二脚かな。",
+            "seconds": 3.413333,
+            "sha256": "ab2a4b495759503ef7adf6d1a7be7840013456849c993b099ea48a9361b08343",
+            "path": "rewrite/versions/eg-08-audio-kokoro-v1-af372baf8eff5d18/eg-08-l18.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T18:25:55+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-08-l01",
+            "eg-08-l02",
+            "eg-08-l03",
+            "eg-08-l04",
+            "eg-08-l05",
+            "eg-08-l06",
+            "eg-08-l07",
+            "eg-08-l08",
+            "eg-08-l09",
+            "eg-08-l10",
+            "eg-08-l11",
+            "eg-08-l12",
+            "eg-08-l13",
+            "eg-08-l14",
+            "eg-08-l15",
+            "eg-08-l16",
+            "eg-08-l17",
+            "eg-08-l18"
+          ],
+          "mediaSha256": "f43ef89697feb535566816b85425a8816c277bdced67e8d3dca713ed96a59bfb"
+        },
+        "offscreenLines": [
+          "eg-08-l11",
+          "eg-08-l15",
+          "eg-08-l17"
+        ]
+      }
     },
     "pe-04": {
       "scriptSha256": "d9fec57ba1fef9ecc3c0a10477ced2a026346b3f48e9f0f8460ade65b65e1bed",
@@ -44447,6 +44671,249 @@
             {
               "panel": 12,
               "notes": "最後のひと口を横顔で見せる。窓の向こうの山は青いまま。"
+            }
+          ]
+        }
+      }
+    },
+    "bo-01": {
+      "scriptSha256": "f2e51d21b487782f1c5b086a3f40c059a6e75d58219edca056b05abb92483f48",
+      "published": false,
+      "manga": {
+        "version": "bo-01-manga-v1",
+        "format": "panels",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-01.webp",
+            "sha256": "e65f51aa30542ff56418317f3d0df83087c3252f859973042c8a3cad2597ecc5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-02.webp",
+            "sha256": "c10e17e378af2150cd564015ca75993e11e1920aa66404d49a4bdd60750ba47b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-03.webp",
+            "sha256": "822592ddcd2460d0eca012de8f177068d5e019b853f7f6cde28f3a1156468fb9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-04.webp",
+            "sha256": "05a64e9128e7ae52113e6af0105997c6c4e8f22ecc433754d2fb40754bb1ac29",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-05.webp",
+            "sha256": "5028b80603d4d58dd6cf98244224a29f3eb2dd10502a3ecd1457d698c740d3b8",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-06.webp",
+            "sha256": "3ed085c7a1d39e3655a4fab70dcc505927f5792679f469c088cb899bad8451c4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-07.webp",
+            "sha256": "381566ee3353693f5c1ce13c8415c3bd7f1a22097a7e60487ebb1bdbfd5f679c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-08.webp",
+            "sha256": "8c0f9cb447917ab3ff07469b3644aecd74e17c6f16d65c3130c1f95774b7f51c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-09.webp",
+            "sha256": "cd673d986a1668360438c6a0ec9225c18c2f1bf152d04e6f1fec4a8316193850",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-10.webp",
+            "sha256": "124aaabef0aa5a90a7e06981ec752caa38cf9a424f01865bdcacd19c3624cbff",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/bo-01-manga-v1/panel-11.webp",
+            "sha256": "dc8100940f38a19912800ce4d9f0d86f99a24fb89fc50ebb561381007897b9d1",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "到着口で係員がレンの携帯を指す。写真の地図を押さえた親指の先に黄色い屋根が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "車窓の先にラパスの谷が開き、斜面をゴンドラが上る。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "窓口の列でトマスが顎と手で地図を畳む。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "地図が広がり、レンとトマスが握手して笑う。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "スープが地図の折り目に沿って流れ、トマスがその先を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "宿の窓枠にトマスが地図を掛ける。レンの携帯の写真には、地図と階段を上る籠の男が写っている。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "手帳にはゴンドラの絵。干した地図の上の鏡に二人の顔が並ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "トマスが宿主越しにゴンドラを指す。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "夕日に染まるゴンドラをトマスがレンズで追う。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "坂道でひと息つくレンのそばで、トマスのカメラには蓋がついたまま。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "店から漏れる明かりで地図を開く二人の前を、子供を肩車した男が下る。"
+            }
+          ]
+        ],
+        "verified": true,
+        "checkedAt": "2027-01-01T18:23:15+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
+        "review": "R130 全場面を独立原寸検品。レンの右腕の絆創膏と左の時計を追い、昼の谷から夕日のゴンドラ、夜の石畳まで通読。宿の鏡と窓の奥行き、籠を背負う男と携帯の写真の対応を確認。",
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-01-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T18:23:15+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "レンの右腕の絆創膏と左の時計を追い、昼の谷から夕日のゴンドラ、夜の石畳まで通読。宿の鏡と窓の奥行き、籠を背負う男と携帯の写真の対応を確認。",
+          "references": [
+            "pe-09-manga-v1",
+            "pe-03-costume-study-v2",
+            "mx-05-costume-study-v2",
+            "pe-07-manga-v1",
+            "mx-11-manga-v1",
+            "pe-04-manga-v1",
+            "pe-12-manga-v1",
+            "bo-04-costume-study-v2"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "係員の指先と画面内の大きな爪の半月が別に見える。親指の上に黄色い屋根。レンの左時計と右の絆創膏を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "曇りを払う右手の指と拭き跡が重なる。斜面から手前へゴンドラの底が見え、車窓の奥行きがある。椅子の写真は台詞のみ。"
+            },
+            {
+              "panel": 3,
+              "notes": "左耳に青ペン、顎に紙を挟むトマスの親指が頬にかかる。レンの褐色の鞄に赤い継ぎ。頬の折れ線と地名は明瞭でない。"
+            },
+            {
+              "panel": 4,
+              "notes": "レンの左の時計側とトマスの左手が握手。互いの右手が紙の別の箇所を支え、双塔と川が開く。"
+            },
+            {
+              "panel": 5,
+              "notes": "左の椀から汁が伝い、双塔右の折り目に合流。川を横断し、紙端の小円脇で指が止まる。ペンは耳から消える。"
+            },
+            {
+              "panel": 6,
+              "notes": "旧版の鏡内の二人を解消。梁と光だけが映る。携帯内は上に階段と籠、下に地図・双塔・筋。撮り終えた写真として現場の腕と分離。窓の横桟、留め具二つ、蛇口上の雫も読める。"
+            },
+            {
+              "panel": 7,
+              "notes": "鏡に二人が初めて並ぶ。左手の時計と右手の筆記具、手帳のゴンドラが明瞭。横桟に干した地図と窓外の籠が続く。歯ブラシが前コマの二本から三本に見える。脇の小物で台詞の理解には影響しない。"
+            },
+            {
+              "panel": 8,
+              "notes": "宿主の帽子越しにトマスの左腕が伸びる。石段の男は籠を両脚の間に置き靴に手を添える。ゴンドラの乗客の影が読める。"
+            },
+            {
+              "panel": 9,
+              "notes": "暗い青の室内、夕景の窓と橙の反射。トマスは右手でカメラを握り左手で鏡筒を支える。レンの視線も上へ向く。"
+            },
+            {
+              "panel": 10,
+              "notes": "両肩の紐と背中の荷が石壁に接する。汗をかいたレンへ視線を戻すトマス。黒いレンズ蓋のつまみまで判別できる。"
+            },
+            {
+              "panel": 11,
+              "notes": "無言。消灯したゴンドラ、右奥に子を肩車した籠の男。夜の店の光が紙を照らし、双塔右の筋が川を越えて紙の下端へ続く。"
             }
           ]
         }

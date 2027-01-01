@@ -97,7 +97,7 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.
 samples = set(audio_ids[:1]+audio_ids[-1:])
-selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07','pe-07','pe-09'} | changed_manga | changed_audio | samples,
+selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07','pe-07','pe-08','pe-09','pe-10'} | changed_manga | changed_audio | samples,
                    key=lambda i:byid[i]['number'])
 with sync_playwright() as pw:
     for engine in ('chromium','webkit'):
@@ -247,7 +247,7 @@ with sync_playwright() as pw:
                                for c,l in zip(clips,lines) if c['lineId'] in offscreen],eid
             if offscreen:
                 print(f'PASS offscreen {engine} {eid} {sorted(offscreen)}',flush=True)
-            if eid in {'sg-01','th-05'} or (eid in changed_audio and len(clips)>=2):
+            if eid in {'sg-01','th-05','pe-08'} or (eid in changed_audio and len(clips)>=2):
                 # Capture the real, user-initiated continuous player and observe actual playback.
                 page.evaluate("""() => {
                   window.queuePlayer=null; window.queueStarts=[];
@@ -308,7 +308,19 @@ with sync_playwright() as pw:
                         page.wait_for_function("()=>queuePlayer.ended && document.querySelector('.listen-bar button').textContent==='もう一度聴く'",timeout=60000)
                         assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips]
                         print(f'PASS optional reading break {engine} {eid} after line {cut}, resumed to end',flush=True)
-                elif eid in changed_audio and eid in {'th-03','eg-06'}:
+                elif eid=='pe-08':
+                    # Panel 3 precedes the first reply in scene 2, following three lines.
+                    page.locator('#read-breaks').check()
+                    panel=page.locator('.scene').nth(1).locator('.art-panels').last
+                    assert panel.evaluate("p=>p.inert && getComputedStyle(p).visibility==='hidden'")
+                    page.wait_for_function("()=>queuePlayer.ended && document.querySelector('.listen-bar button').textContent==='続きから再生'",timeout=20000)
+                    assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips[:3]]
+                    assert panel.evaluate("p=>!p.inert && getComputedStyle(p).visibility==='visible'")
+                    button.click()
+                    page.wait_for_function("src=>queuePlayer.currentSrc===src && queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[3].matches('.speaking')",arg=READ+clips[3]['path'],timeout=20000)
+                    button.click()
+                    print(f'PASS beforeLine break {engine} {eid} after 3, resumed on 4',flush=True)
+                elif eid in changed_audio and eid in {'th-03','eg-06','eg-08'}:
                     # Follow each real transition, including the ticket counter to telephone handoff.
                     for j in range(2,len(clips)):
                         page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",

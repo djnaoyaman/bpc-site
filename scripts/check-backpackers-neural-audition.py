@@ -33,6 +33,9 @@ def pcm(path):
 
 def check(folders):
     ids, global_cast, verified, counts = set(), {}, [], 0
+    # Pin every batch to the same canonical snapshot. The planner orders
+    # episodes by story order, even if a manifest lists them in reverse.
+    batches = []
     for folder in folders:
         m = json.loads((folder / "manifest.json").read_text())
         require(m["schema"] == 1 and m["status"] == "private-candidate-not-for-release"
@@ -43,10 +46,19 @@ def check(folders):
         require(episodes and all(re.fullmatch(r"[a-z]+-[0-9]{2}", e) for e in episodes)
                 and len(set(episodes)) == len(episodes) and not ids.intersection(episodes), "duplicate or invalid episode")
         ids.update(episodes)
-        plan = json.loads(subprocess.check_output(["node", str(Path(__file__).with_name(
-            "plan-backpackers-recording.mjs")), *episodes]))
-        exact = [{**l, "episode": b["episode"], "scriptSha256": b["scriptSha256"]}
-                 for b in plan["batches"] for l in b["lines"]]
+        batches.append((folder, m))
+    plan = json.loads(subprocess.check_output(["node", str(Path(__file__).with_name(
+        "plan-backpackers-recording.mjs")), *sorted(ids)]))
+    by_episode = {}
+    for batch in plan["batches"]:
+        ep = batch["episode"]
+        by_episode.setdefault(ep, []).extend(
+            {**line, "episode": ep, "scriptSha256": batch["scriptSha256"]}
+            for line in batch["lines"])
+    require(set(by_episode) == ids, "missing or unexpected episode in recording plan")
+    for folder, m in batches:
+        episodes = m["episodes"]
+        exact = [line for ep, lines in by_episode.items() if ep in episodes for line in lines]
         cast = m["cast"]
         require(set(cast) == {l["voiceIdentity"] for l in exact}
                 and len(set(cast.values())) == len(cast), "batch cast mismatch/collision")

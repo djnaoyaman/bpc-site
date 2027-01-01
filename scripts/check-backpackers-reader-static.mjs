@@ -42,7 +42,7 @@ for(const [i,r] of data.episodes.entries()){
  const pc=(r.art?.scenes||r.artProof?.scenes||[]).flat().length;assert.equal(count(h,/<button class="panel-open"/g),pc,id+' render panels');panels+=pc;
  assert.equal(count(h,/class="listen-bar"/g),Number(r.media.audio),id+' playlist limited to verified recordings');
  if(!r.media.audio)assert.ok(!h.includes('id="read-breaks"'),id+' no listening control without audio');
- if(r.media.audio&&r.art?.afterDialogueScenes?.length)assert.ok(h.includes('id="read-breaks" type="checkbox">'),id+' reading break defaults to off');
+ if(r.media.audio&&(r.art?.afterDialogueScenes?.length||r.art?.scenes.flat().some(p=>p.beforeLine||p.afterDialogue)))assert.ok(h.includes('id="read-breaks" type="checkbox">'),id+' reading break defaults to off');
  const offscreen=[...h.matchAll(/<small class="offscreen-cue">(.*?)<\/small><audio controls preload="none" src="\.\/([^"]+)"/g)].map(x=>x.slice(1));
  const expectedCues=(m?.audio?.assets||[]).filter(l=>m.audio.offscreenLines?.includes(l.lineId)).map(l=>[htmlEscape(l.speaker)+'の声（画面外）',l.path.slice(8)]);
  assert.deepEqual(offscreen,expectedCues,id+' offscreen speakers and clip paths');

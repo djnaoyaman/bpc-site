@@ -636,6 +636,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "駅員", "レン", "ラット", "レン", "ラット", "ノック", "レン", "ラット", "レン"]);
    assert.equal(mediaDigest(release),'f9e5871e5b6623d6381663df8b3ddb75c848ddd17849d990251c39f6588f4f55','th-03 reviewed text, panels and 10 recordings');
   }
+  if(id==='eg-08'&&release.audio.version==='eg-08-audio-kokoro-v1-af372baf8eff5d18'){
+   assert.deepEqual(release.manga.afterDialogueScenes,[9]);
+   assert.deepEqual(release.audio.offscreenLines,['eg-08-l11','eg-08-l15','eg-08-l17']);
+   assert.equal(mediaDigest(release),'f43ef89697feb535566816b85425a8816c277bdced67e8d3dca713ed96a59bfb','eg-08 reviewed 9 panels, final phone reply and 18 clips');
+  }
   if(id==='eg-06'&&release.audio.version==='eg-06-audio-kokoro-v1-5acb630a9afe65cf'){
    assert.deepEqual(release.audio.offscreenLines,["eg-06-l13", "eg-06-l15"]);
    assert.deepEqual(release.audio.assets.map(c=>c.speaker),["レン", "マリアム", "レン", "マリアム", "レン", "友人", "旅行者", "マリアム", "レン", "マリアム", "旅行者", "レン", "旅行者", "レン", "旅仲間", "マリアム", "マリアム", "レン", "マリアム"]);

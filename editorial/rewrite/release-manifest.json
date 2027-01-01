@@ -42441,7 +42441,281 @@
           },
           "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3"
         }
-      ]
+      ],
+      "audio": {
+        "version": "pe-07-audio-kokoro-v1-7717e6e67b2ead35",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者の未改変原票と監督の最終聴取担当が全23行を実聴。第10行のshoesは語尾まで明瞭。第20行のInésとInesは同名で発音一致。コマ8→9の手帳と売り手の指先、無台詞の12・14まで同期確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T00:51:56+09:00",
+        "assets": [
+          {
+            "lineId": "pe-07-l01",
+            "sceneId": "pe-07-s01",
+            "speaker": "イネス",
+            "en": "The next time you wake me up, I want to see fish.",
+            "ja": "次に起こす時は、魚まで見えてるんでしょうね。",
+            "seconds": 2.702458,
+            "sha256": "d3cfdfbb89b5321898b5172e6bd39131c044628138b1f739cd4cb414d3edaae7",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l01.wav"
+          },
+          {
+            "lineId": "pe-07-l02",
+            "sceneId": "pe-07-s01",
+            "speaker": "レン",
+            "en": "If you spot a white dog by a blue door, wake me up. We're lost again.",
+            "ja": "青い扉に白い犬が見えたら、僕を起こして。また道を間違えてるから。",
+            "seconds": 4.9,
+            "sha256": "e2b8355a31b76a4b791d7f40dbae0ab3a56848613bc7e88e5fe911d19dc9cb44",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l02.wav"
+          },
+          {
+            "lineId": "pe-07-l03",
+            "sceneId": "pe-07-s02",
+            "speaker": "レン",
+            "en": "Are those the speakers for the screening? I can take them.",
+            "ja": "それ、上映用のスピーカー？　僕が持つよ。",
+            "seconds": 3.594,
+            "sha256": "2bb627c9d77daca55844a940045537e424de8aa0e3e1de583b5070ff775b6026",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l03.wav"
+          },
+          {
+            "lineId": "pe-07-l04",
+            "sceneId": "pe-07-s02",
+            "speaker": "イネス",
+            "en": "These? I'm on the clock, Ren. I haven't even called about the speakers yet.",
+            "ja": "これ？　私、仕事で来てるんだよ、レン。スピーカーの電話だってまだよ。",
+            "seconds": 3.681792,
+            "sha256": "875270cce21e8bce261bb2d495fef8266dfdaa66a09614e1ce21cff3e7d73a12",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l04.wav"
+          },
+          {
+            "lineId": "pe-07-l05",
+            "sceneId": "pe-07-s03",
+            "speaker": "イネス",
+            "en": "I can get us a ride back or call the shop. Take your pick.",
+            "ja": "帰りの車を手配するか、機材の店に電話するか。今できるのはどっちか一つ。選んで。",
+            "seconds": 3.473333,
+            "sha256": "5056d5404d900339fd4825821dcfe5a3285fcdcee8b8c7a15c8442abebe8f1ea",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l05.wav"
+          },
+          {
+            "lineId": "pe-07-l06",
+            "sceneId": "pe-07-s03",
+            "speaker": "レン",
+            "en": "I'll call the shop. What time do we meet you back here?",
+            "ja": "電話は僕がするよ。ここに何時に戻ればいい？",
+            "seconds": 3.402,
+            "sha256": "15848b61afa3e2144f4f29f40aef121fd4f654dad11fdc8f66e42e6782da9274",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l06.wav"
+          },
+          {
+            "lineId": "pe-07-l07",
+            "sceneId": "pe-07-s04",
+            "speaker": "リナ",
+            "en": "Can we walk to the bridge and back before lunch?",
+            "ja": "お昼までに橋まで歩いて戻ってこられますか？",
+            "seconds": 2.582,
+            "sha256": "6a8b6190d13a6c57c0dff9f0548350217f2ad116a9381a40dece20f37f20f54f",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l07.wav"
+          },
+          {
+            "lineId": "pe-07-l08",
+            "sceneId": "pe-07-s04",
+            "speaker": "店の人",
+            "en": "You can, but your lunch is ready now.",
+            "ja": "行けるけど、お昼なら今できたよ。",
+            "seconds": 2.422667,
+            "sha256": "4eb526d3455ad91034734fdab6a5bfa4fb3804f3ac5e132eedd0d067f2ec6a4b",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l08.wav"
+          },
+          {
+            "lineId": "pe-07-l09",
+            "sceneId": "pe-07-s05",
+            "speaker": "リナ",
+            "en": "Don't look away. Someone's coming up behind him.",
+            "ja": "目を離さないで。後ろから誰か上がってくる。",
+            "seconds": 2.774,
+            "sha256": "cc49a42fd3bb70bad61a7bc838795801ee7a0fe21f4b24d4559b9e4cd2fa1e2e",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l09.wav"
+          },
+          {
+            "lineId": "pe-07-l10",
+            "sceneId": "pe-07-s05",
+            "speaker": "レン",
+            "en": "I thought he was having trouble with his shoes.",
+            "ja": "靴の具合でも悪いのかと思ってたよ。",
+            "seconds": 2.558625,
+            "sha256": "eab211f1412e655677a6a9ced88405ed163f5d8d5033768c6b4688a187faaf89",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l10.wav"
+          },
+          {
+            "lineId": "pe-07-l11",
+            "sceneId": "pe-07-s06",
+            "speaker": "レン",
+            "en": "How long would you have waited for that second person?",
+            "ja": "今の二人目が来るまで、どのくらい待つつもりだった？",
+            "seconds": 3.114667,
+            "sha256": "5509d9a67e92c8fa7c05c404f89adea8b0a16aec5e2a28514029c642194c04b9",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l11.wav"
+          },
+          {
+            "lineId": "pe-07-l12",
+            "sceneId": "pe-07-s06",
+            "speaker": "リナ",
+            "en": "Long enough to need a packed lunch. Good thing we left the camera behind.",
+            "ja": "お弁当が要るくらい。カメラを置いてきてよかったね。",
+            "seconds": 4.044,
+            "sha256": "30b1f637dfb66d97a6a9beea210051a23b2a1d75ccc1bd31bdddec21e034c888",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l12.wav"
+          },
+          {
+            "lineId": "pe-07-l13",
+            "sceneId": "pe-07-s07",
+            "speaker": "レン",
+            "en": "I'm just looking today. May I still see the back?",
+            "ja": "今日は見るだけなんですが、裏も見せてもらえますか？",
+            "seconds": 3.370667,
+            "sha256": "7e03677ce6265d5bbcb17a3a8dd8f3bc871fdd711ed455e06ec906557b5f4734",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l13.wav"
+          },
+          {
+            "lineId": "pe-07-l14",
+            "sceneId": "pe-07-s07",
+            "speaker": "売り手",
+            "en": "Hold that end for me. Now turn it over slowly.",
+            "ja": "そっちの端を持って。そう、ゆっくり返してみて。",
+            "seconds": 3.395292,
+            "sha256": "0101f79c7b648ab8428306318e5b8afae28cdbaf4f77fcc756e8a12b5aa48fc7",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l14.wav"
+          },
+          {
+            "lineId": "pe-07-l15",
+            "sceneId": "pe-07-s08",
+            "speaker": "リナ",
+            "en": "Have I spelled your name right?",
+            "ja": "お名前、この綴りで合ってますか？",
+            "seconds": 1.698667,
+            "sha256": "91d6944cba44c2445c00e10247997efcd0ad9bc0416b7e78f240df01e90d70d1",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l15.wav"
+          },
+          {
+            "lineId": "pe-07-l16",
+            "sceneId": "pe-07-s08",
+            "speaker": "売り手",
+            "en": "That's my sister's name. She wove this one. I made the long one.",
+            "ja": "それは妹の名前よ。こっちは妹が織ったの。長い方は私。",
+            "seconds": 4.377333,
+            "sha256": "65ed5162c28042e6218c8d976bb9d7311da2c072eaa55728d3865ff2e6a02dc5",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l16.wav"
+          },
+          {
+            "lineId": "pe-07-l17",
+            "sceneId": "pe-07-s08",
+            "speaker": "売り手",
+            "en": "She'll be glad you liked the bend. Here, I'll show you how I put mine away.",
+            "ja": "あの曲がりが気に入ったなら妹が喜ぶよ。私の方のしまい方、見てくれる？",
+            "seconds": 5.384833,
+            "sha256": "ea615ba1bc4f1761a31719ced261f35936608802517c70db387ae5cdd36c53a7",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l17.wav"
+          },
+          {
+            "lineId": "pe-07-l18",
+            "sceneId": "pe-07-s09",
+            "speaker": "売り手",
+            "en": "You can loosen your grip a little. It's not going anywhere.",
+            "ja": "もう少し手を緩めていいよ。逃げやしないから。",
+            "seconds": 3.654,
+            "sha256": "63c865ee4472bb17f68b9e7dbca56f36bfed17a1fa0728b4c7eccb74ca41769b",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l18.wav"
+          },
+          {
+            "lineId": "pe-07-l19",
+            "sceneId": "pe-07-s09",
+            "speaker": "レン",
+            "en": "I'm usually trying to fit a whole blanket into a bag this big.",
+            "ja": "いつもこのくらいの袋に毛布を丸ごと詰め込んでるもので。",
+            "seconds": 4.074667,
+            "sha256": "a790f86a38e5223b984b29ac3e41bda26540f381e646321e044dbf0fddec672e",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l19.wav"
+          },
+          {
+            "lineId": "pe-07-l20",
+            "sceneId": "pe-07-s10",
+            "speaker": "リナ",
+            "en": "You can catch a later ride if you want. I'll let Ines know.",
+            "ja": "遅い車で帰ってもいいよ。イネスには私から言っとく。",
+            "seconds": 3.395,
+            "sha256": "c67ec6222563e1c9b6b69fc5a4f46bcd854f4a7ca9084e28061c67c3abdf79cc",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l20.wav"
+          },
+          {
+            "lineId": "pe-07-l21",
+            "sceneId": "pe-07-s10",
+            "speaker": "レン",
+            "en": "I'm dying to see what's around that bend. Can we stay here together for five more minutes?",
+            "ja": "あの角の先、見たくてたまらないよ。ここであと五分、一緒にいてくれる？",
+            "seconds": 5.649333,
+            "sha256": "a0bb56872dd083af65170516d0a379b24ded2d406020a3f238b862a288bb59f3",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l21.wav"
+          },
+          {
+            "lineId": "pe-07-l22",
+            "sceneId": "pe-07-s12",
+            "speaker": "レン",
+            "en": "You could have told us you wanted company.",
+            "ja": "一緒に食べたかったんなら、言ってよ。",
+            "seconds": 2.752,
+            "sha256": "8f68440fc7c86fecaf662bcccefd2bc33309151b949b57dc8b32011404125dbb",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l22.wav"
+          },
+          {
+            "lineId": "pe-07-l23",
+            "sceneId": "pe-07-s12",
+            "speaker": "イネス",
+            "en": "I ordered three lunches. How much clearer could I be?",
+            "ja": "三人分頼んだんだよ。これ以上どう言えっての。",
+            "seconds": 3.290667,
+            "sha256": "33fa8b178939e7ff0e0a666934357f0b3b6c75134b1b7dc602aa421972443fa4",
+            "path": "rewrite/versions/pe-07-audio-kokoro-v1-7717e6e67b2ead35/pe-07-l23.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "pe-07-l01",
+            "pe-07-l02",
+            "pe-07-l03",
+            "pe-07-l04",
+            "pe-07-l05",
+            "pe-07-l06",
+            "pe-07-l07",
+            "pe-07-l08",
+            "pe-07-l09",
+            "pe-07-l10",
+            "pe-07-l11",
+            "pe-07-l12",
+            "pe-07-l13",
+            "pe-07-l14",
+            "pe-07-l15",
+            "pe-07-l16",
+            "pe-07-l17",
+            "pe-07-l18",
+            "pe-07-l19",
+            "pe-07-l20",
+            "pe-07-l21",
+            "pe-07-l22",
+            "pe-07-l23"
+          ],
+          "mediaSha256": "2f1951e563f7858df08037814c648e56990aa1680b2bb165c46d528e8e3109d7"
+        }
+      }
     },
     "pe-09": {
       "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
@@ -48266,6 +48540,261 @@
             }
           ]
         }
+      },
+      "audio": {
+        "version": "bo-01-audio-kokoro-v1-e475182e8a6a7f3f",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者の未改変原票と監督の最終聴取担当が全21行を実聴。La Paz、Elena、Uyuniを識別。トマスはレンより明るく高め、宿主は英国調を維持。最終11コマは無台詞。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T00:51:56+09:00",
+        "assets": [
+          {
+            "lineId": "bo-01-l01",
+            "sceneId": "bo-01-s01",
+            "speaker": "レン",
+            "en": "My friend's waiting for me here. Can you tell which terminal this is?",
+            "ja": "ここで友達が待ってるんですけど、どこのターミナルか分かりますか？",
+            "seconds": 4.330667,
+            "sha256": "ba2a3a3e7ed2cd4e2c8fa902efd3c07fffcb85b31ca1101c34856f3456ca5dbf",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l01.wav"
+          },
+          {
+            "lineId": "bo-01-l02",
+            "sceneId": "bo-01-s01",
+            "speaker": "係員",
+            "en": "That's the bus terminal in La Paz. See the bit of roof sticking out past his thumb?",
+            "ja": "ラパスのバスターミナルですよ。親指の脇にちょっと屋根が見えるでしょう。",
+            "seconds": 4.261292,
+            "sha256": "9d532965e4b3c368708b028d6a14aba37e7a61d4356f0b75958db04cdfb6e023",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l02.wav"
+          },
+          {
+            "lineId": "bo-01-l03",
+            "sceneId": "bo-01-s02",
+            "speaker": "リナ",
+            "en": "Are those two chairs still in there?",
+            "ja": "あの椅子、まだ二脚とも中にあるの？",
+            "seconds": 1.859292,
+            "sha256": "d04ea9a53d57bb2afdded58f73a2d72dbb96d76b64ae100513e1cb2fc0528911",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l03.wav"
+          },
+          {
+            "lineId": "bo-01-l04",
+            "sceneId": "bo-01-s02",
+            "speaker": "レン",
+            "en": "Look between me and Elena. The taller one's leaning a little.",
+            "ja": "僕とエレナの間を見て。背が高いほう、ちょっと傾いてるでしょ。",
+            "seconds": 3.981333,
+            "sha256": "9284aae511f1d863e3ad0bfd0f4b4dac5db8b7785e72644b2303f66f4ae5b2e3",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l04.wav"
+          },
+          {
+            "lineId": "bo-01-l05",
+            "sceneId": "bo-01-s03",
+            "speaker": "レン",
+            "en": "Looks like you're winning. What did you do with the pen?",
+            "ja": "今日は地図に勝てそうだね。ペンはどうしたの？",
+            "seconds": 3.157333,
+            "sha256": "5a7ce9651d1154f880553d83d00ce2295133fee8104c579a6e8d4fb1114821c5",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l05.wav"
+          },
+          {
+            "lineId": "bo-01-l06",
+            "sceneId": "bo-01-s03",
+            "speaker": "トマス",
+            "en": "Behind my ear. Took me the whole flight to think of that.",
+            "ja": "耳の後ろ。ここに挟めばいいって、飛行機を降りる頃にやっと気づいたよ。",
+            "seconds": 3.393333,
+            "sha256": "936cb08a8acc7b492f610ae2aca446c88ac798b7d8fc7df8f0f1813dd292e425",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l06.wav"
+          },
+          {
+            "lineId": "bo-01-l07",
+            "sceneId": "bo-01-s04",
+            "speaker": "トマス",
+            "en": "Any idea where we could spend the night?",
+            "ja": "今夜泊まれるところ、心当たりある？",
+            "seconds": 1.993333,
+            "sha256": "8840fba377281142e68d0077226a5cbaa015cda5f05f97232fb8f38a1e184991",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l07.wav"
+          },
+          {
+            "lineId": "bo-01-l08",
+            "sceneId": "bo-01-s04",
+            "speaker": "レン",
+            "en": "I was going to try this hostel. Let's see if they've got two beds.",
+            "ja": "ここの宿を当たるつもりだったんだ。二人分空いてるか聞いてみよう。",
+            "seconds": 4.379333,
+            "sha256": "6dcc701ea30a5b3b899a268253aa9e3bc8bcae09681b7573ca660092fe372a1d",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l08.wav"
+          },
+          {
+            "lineId": "bo-01-l09",
+            "sceneId": "bo-01-s05",
+            "speaker": "トマス",
+            "en": "Does this road go past that hostel of yours?",
+            "ja": "この道、さっき言ってた宿の前を通る？",
+            "seconds": 2.579333,
+            "sha256": "96257e912cb167929910257f42b900b8976f27796ee7b95606860218f76b9ebd",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l09.wav"
+          },
+          {
+            "lineId": "bo-01-l10",
+            "sceneId": "bo-01-s05",
+            "speaker": "レン",
+            "en": "It does now. That's soup.",
+            "ja": "今、通ったね。それ、スープだよ。",
+            "seconds": 1.811958,
+            "sha256": "4dd61dea39f033a4ed315e50ada7192cdd585ad5af0b9e609c5939a8889fbd5d",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l10.wav"
+          },
+          {
+            "lineId": "bo-01-l11",
+            "sceneId": "bo-01-s06",
+            "speaker": "トマス",
+            "en": "I thought you were heading straight to Uyuni.",
+            "ja": "君、まっすぐウユニへ行くんじゃなかったの？",
+            "seconds": 1.90375,
+            "sha256": "316ab7159eb17fef2ce22759311d6d42aa4ba884cadf6895189cedf33b8a6d17",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l11.wav"
+          },
+          {
+            "lineId": "bo-01-l12",
+            "sceneId": "bo-01-s06",
+            "speaker": "レン",
+            "en": "I was. Mind if I come to the lake with you first?",
+            "ja": "そのつもりだった。先に僕も一緒に湖へ行っていい？",
+            "seconds": 3.368,
+            "sha256": "12ef336fe4bb53ef7ab4f1716fb71f8829bb20fd02ae2c1cc254457da6ec8bb9",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l12.wav"
+          },
+          {
+            "lineId": "bo-01-l13",
+            "sceneId": "bo-01-s07",
+            "speaker": "トマス",
+            "en": "What made you change your mind?",
+            "ja": "どうして気が変わったの？",
+            "seconds": 1.568,
+            "sha256": "9eacc3a8224adbee44b693819014521a860357c33e4f21ac9b39adc5dd771280",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l13.wav"
+          },
+          {
+            "lineId": "bo-01-l14",
+            "sceneId": "bo-01-s07",
+            "speaker": "レン",
+            "en": "Who's going to hold the other end if I don't?",
+            "ja": "僕が行かなきゃ、向こうの端は誰が持つんだよ。",
+            "seconds": 2.816,
+            "sha256": "0b3b78bbebd8b2366cba7b20243a35fa954520454e14a378e01301fb25e75432",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l14.wav"
+          },
+          {
+            "lineId": "bo-01-l15",
+            "sceneId": "bo-01-s07",
+            "speaker": "トマス",
+            "en": "Good. I was going to need both hands for dinner.",
+            "ja": "助かるよ。夕飯は両手で食べたかったんだ。",
+            "seconds": 2.664,
+            "sha256": "bec38a03c1fa5ebb7f21214adbb48c4210b40b5bd66e31d5be31147ce8e5aa53",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l15.wav"
+          },
+          {
+            "lineId": "bo-01-l16",
+            "sceneId": "bo-01-s08",
+            "speaker": "トマス",
+            "en": "Is that how people get to work here?",
+            "ja": "ここではあれで通勤する人もいるの？",
+            "seconds": 1.908,
+            "sha256": "8d724c2ad534ec93b17099f9774a72164787a345852323d7adea3820e499583e",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l16.wav"
+          },
+          {
+            "lineId": "bo-01-l17",
+            "sceneId": "bo-01-s08",
+            "speaker": "宿主",
+            "en": "I take it to work myself. Two buses if I miss the last cabin home.",
+            "ja": "私もあれで来るよ。帰りに最終を逃すと、バスを二本乗り継ぐんだ。",
+            "seconds": 4.254667,
+            "sha256": "afcae64104733477e7721cd0f6291aa77171e8bba52044fc08df7ca0ec51aa53",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l17.wav"
+          },
+          {
+            "lineId": "bo-01-l18",
+            "sceneId": "bo-01-s09",
+            "speaker": "トマス",
+            "en": "We could take a look from up there if we've got time.",
+            "ja": "時間があればあの上から見てみてもいいね。",
+            "seconds": 2.601958,
+            "sha256": "9b8a7edbde7e835f5809feb3d59bd9abfd8f1fe4f738e9c467dfa3ff85e7f482",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l18.wav"
+          },
+          {
+            "lineId": "bo-01-l19",
+            "sceneId": "bo-01-s09",
+            "speaker": "レン",
+            "en": "The ticket office will be closed by the time we get back.",
+            "ja": "今から乗ったら切符売り場が閉まっちゃうよ。",
+            "seconds": 3.626667,
+            "sha256": "9681d7414a5f3dd69ab8c7232b534968ded896e0c9ecc9c6565ac5c8d0c877cb",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l19.wav"
+          },
+          {
+            "lineId": "bo-01-l20",
+            "sceneId": "bo-01-s10",
+            "speaker": "レン",
+            "en": "You can tell me if I'm walking too fast.",
+            "ja": "歩くのが速すぎたら言ってくれよ。",
+            "seconds": 2.624,
+            "sha256": "2095582d6921d402346f53edc8cf657d1386e8704a5e167ca5971904424bd13e",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l20.wav"
+          },
+          {
+            "lineId": "bo-01-l21",
+            "sceneId": "bo-01-s10",
+            "speaker": "トマス",
+            "en": "I was about to say the same thing to you.",
+            "ja": "俺も今、君にそう言おうと思ってた。",
+            "seconds": 2.196625,
+            "sha256": "344978e1dce191de622b487a7091b98d0e122b27139b1c51a014a41fbcd7f86a",
+            "path": "rewrite/versions/bo-01-audio-kokoro-v1-e475182e8a6a7f3f/bo-01-l21.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "bo-01-l01",
+            "bo-01-l02",
+            "bo-01-l03",
+            "bo-01-l04",
+            "bo-01-l05",
+            "bo-01-l06",
+            "bo-01-l07",
+            "bo-01-l08",
+            "bo-01-l09",
+            "bo-01-l10",
+            "bo-01-l11",
+            "bo-01-l12",
+            "bo-01-l13",
+            "bo-01-l14",
+            "bo-01-l15",
+            "bo-01-l16",
+            "bo-01-l17",
+            "bo-01-l18",
+            "bo-01-l19",
+            "bo-01-l20",
+            "bo-01-l21"
+          ],
+          "mediaSha256": "85b2b31d1f896fa536c7eddb4f1996774cf055209f27c1950358ebff37766c70"
+        },
+        "offscreenLines": [
+          "bo-01-l03"
+        ]
       }
     },
     "bo-02": {

@@ -5,7 +5,7 @@ import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {validateStoryboards} from './check-backpackers-storyboards.mjs';
 
-export function productionPlan(sources,boards,release,auditions,digest,exists){
+export function productionPlan(sources,boards,release,auditions,digest,exists,ready={schema:1,episodes:[]}){
  const check=validateStoryboards(sources,boards);
  if(check.errors.length||check.episodes!==332)throw Error('Invalid scripts/storyboards: '+check.errors.join('; '));
  if(release.schema!==1||auditions.schema!==1||auditions.status!=='private-candidate-not-for-release'||!Array.isArray(auditions.episodes))throw Error('Invalid manifests');
@@ -75,23 +75,42 @@ export function productionPlan(sources,boards,release,auditions,digest,exists){
  const pick=ids=>jobs.filter(j=>ids.includes(j.id)&&!j.mangaManifestPass).sort((a,b)=>ids.indexOf(a.id)-ids.indexOf(b.id)).map(j=>j.id);
  const completionBacklog=jobs.filter(j=>j.mangaManifestPass&&!j.audioManifestPass);
  const shortestFirst=(a,b)=>a.pairs-b.pairs||a.id.localeCompare(b.id);
- const firstAudio=completionBacklog.filter(j=>j.privateAuditionCandidate).sort(shortestFirst).map(j=>j.id);
- const renderWithMangaFirst=completionBacklog.filter(j=>!j.privateAuditionCandidate).sort(shortestFirst).map(j=>j.id);
+ // A recent, explicitly reconciled repair may replace a stale/missing audition summary.
+ // Never use this advisory queue as a release gate, work reservation, or listening record.
+ if(ready.schema!==1||!Array.isArray(ready.episodes))throw Error('Invalid completion-ready inventory');
+ const readyIds=new Set(), validReady=[], staleReady=[], completedReady=[];
+ const byId=new Map(jobs.map(j=>[j.id,j]));
+ for(const item of ready.episodes){
+  const j=byId.get(item.id), r=release.episodes[item.id];
+  if(!j||readyIds.has(item.id))throw Error('Unknown/duplicate ready candidate '+item.id);
+  readyIds.add(item.id);
+  if(j.scriptSha256!==item.scriptSha256||r?.manga?.version!==item.mangaVersion||j.pairs!==item.lines||!j.mangaManifestPass){staleReady.push(item.id);continue;}
+  if(j.audioManifestPass){completedReady.push(item.id);continue;}
+  validReady.push(j);
+ }
+ const readyFirst=validReady.sort(shortestFirst).map(j=>j.id), readySet=new Set(readyFirst);
+ const firstAudio=[...readyFirst,...completionBacklog.filter(j=>j.privateAuditionCandidate&&!readySet.has(j.id)).sort(shortestFirst).map(j=>j.id)];
+ const renderWithMangaFirst=completionBacklog.filter(j=>!j.privateAuditionCandidate&&!readySet.has(j.id)).sort(shortestFirst).map(j=>j.id);
+ const completionBatches=[];
+ for(let i=0;i<readyFirst.length;i+=4){
+  const ids=readyFirst.slice(i,i+4);
+  completionBatches.push({ids,dialogueLines:ids.reduce((n,id)=>n+byId.get(id).pairs,0),status:'needs-current-private-bytes-and-two-independent-listeners'});
+ }
  const firstArt=pick(artPriority);
  const art=jobs.filter(j=>!j.mangaManifestPass&&!firstArt.includes(j.id)).map(j=>j.id);
  const candidateAudio=jobs.filter(j=>!j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
  const render=jobs.filter(j=>!j.mangaManifestPass&&!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
- return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},lanes:{listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
+ return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},completionBatches,lanes:{repairedCandidateFirst:readyFirst,staleReadyCandidates:staleReady,completedReadyCandidates:completedReady,listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
 }
 // Regression cases exercise existing data without touching the source or manifests.
-export function selfTestProductionPlan(sources,boards,release,auditions,digest,exists){
- const valid=productionPlan(sources,boards,release,auditions,digest,exists);
+export function selfTestProductionPlan(sources,boards,release,auditions,digest,exists,ready={schema:1,episodes:[]}){
+ const valid=productionPlan(sources,boards,release,auditions,digest,exists,ready);
  const clone=x=>JSON.parse(JSON.stringify(x));
  const expectError=(label,fn,pattern)=>{
   try{fn();}catch(e){if(pattern.test(String(e.message)))return label;throw e;}
   throw Error('Expected rejection: '+label);
  };
- const check=(b,r,a,x=exists)=>productionPlan(sources,b,r,a,digest,x);
+ const check=(b,r,a,x=exists,y=ready)=>productionPlan(sources,b,r,a,digest,x,y);
  const bkey=Object.keys(boards).find(k=>valid.jobs.some(j=>!j.mangaManifestPass&&j.boardFile===k));
  const rid=Object.keys(release.episodes).find(id=>release.episodes[id].manga?.assets?.length);
  const missing={...boards};delete missing[bkey];
@@ -119,6 +138,22 @@ export function selfTestProductionPlan(sources,boards,release,auditions,digest,e
  tests.push('all manga-only episodes in completion-first lanes, no duplicate');
  if(valid.counts.rawAuditionSummary!==valid.counts.privateAuditionCandidate+valid.counts.staleAuditionCandidate)throw Error('Quarantine count mismatch');
  tests.push('candidate inventory conservation');
+ const open=valid.jobs.find(j=>j.mangaManifestPass&&!j.audioManifestPass&&!j.privateAuditionCandidate);
+ const done=valid.jobs.find(j=>j.audioManifestPass);
+ const item=j=>({id:j.id,scriptSha256:j.scriptSha256,mangaVersion:release.episodes[j.id].manga.version,lines:j.pairs});
+ if(open&&done){
+  const fixture={schema:1,episodes:[item(open),item(done)]};
+  const repaired=check(boards,release,auditions,exists,fixture);
+  if(repaired.lanes.listenAndSyncFirst[0]!==open.id||repaired.lanes.renderPrivateFirst.includes(open.id)||!repaired.lanes.completedReadyCandidates.includes(done.id))throw Error('Repair precedence or completed exclusion');
+  tests.push('current repair overrides old inventory; published repair excluded');
+  const stale=clone(fixture);stale.episodes[0].mangaVersion+='-old';
+  const rejected=check(boards,release,auditions,exists,stale);
+  if(!rejected.lanes.staleReadyCandidates.includes(open.id)||!rejected.lanes.renderPrivateFirst.includes(open.id))throw Error('Stale ready metadata not isolated');
+  tests.push('old manga version cannot prioritize a repair');
+  tests.push(expectError('duplicate repair',()=>check(boards,release,auditions,exists,{schema:1,episodes:[item(open),item(open)]}),/duplicate ready candidate/));
+ }
+ if(valid.completionBatches.some(b=>b.ids.length>4)||valid.completionBatches.flatMap(b=>b.ids).join(',')!==valid.lanes.repairedCandidateFirst.join(','))throw Error('Repair batch bounds');
+ tests.push('repair batches bounded and exact');
  return {passed:tests.length,tests};
 }
 
@@ -129,7 +164,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const json=f=>JSON.parse(fs.readFileSync(path.join(dir,f),'utf8'));
  const latest=files.filter(f=>/^r\d+-neural-audition-summary\.json$/.test(f)).sort((a,b)=>Number(b.match(/^r(\d+)/)[1])-Number(a.match(/^r(\d+)/)[1]))[0];
  if(!latest)throw Error('Missing private audition summary');
- const args=[read(/^\d\d-.*\.txt$/),read(/^r\d+-storyboards\.md$/),json('release-manifest.json'),json(latest),s=>createHash('sha256').update(s).digest('hex'),p=>fs.existsSync(path.join(base,p))];
+ const args=[read(/^\d\d-.*\.txt$/),read(/^r\d+-storyboards\.md$/),json('release-manifest.json'),json(latest),s=>createHash('sha256').update(s).digest('hex'),p=>fs.existsSync(path.join(base,p)),files.includes('completion-ready.json')?json('completion-ready.json'):{schema:1,episodes:[]}];
  if(process.argv.includes('--self-test')){console.log(JSON.stringify(selfTestProductionPlan(...args),null,2));process.exit(0);}
  const plan=productionPlan(...args);
  const id=process.argv.find(x=>x.startsWith('--episode=') )?.slice(10);

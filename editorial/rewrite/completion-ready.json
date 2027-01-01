@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "meaning": "Technical readiness only; re-acquire exact private material, independent listening required. Not approval or a claim to work.",
+  "episodes": [
+    {
+      "id": "sg-03",
+      "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
+      "mangaVersion": "sg-03-manga-v8",
+      "lines": 16
+    },
+    {
+      "id": "th-10",
+      "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",
+      "mangaVersion": "th-10-manga-v5",
+      "lines": 10
+    },
+    {
+      "id": "kh-05",
+      "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
+      "mangaVersion": "kh-05-manga-v1",
+      "lines": 15
+    },
+    {
+      "id": "eg-08",
+      "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db",
+      "mangaVersion": "eg-08-manga-v2",
+      "lines": 18
+    },
+    {
+      "id": "mx-02",
+      "scriptSha256": "28869cb1d0e685ca8dd21a2e84b5a328fef25c1ee618d07170a02951d71730bd",
+      "mangaVersion": "mx-02-manga-v6",
+      "lines": 21
+    },
+    {
+      "id": "mx-10",
+      "scriptSha256": "44c1b57c40060598176bb844c3eaf6e2303c0dfb0a1eec102ccf1694cbdbd83e",
+      "mangaVersion": "mx-10-manga-v1",
+      "lines": 25
+    },
+    {
+      "id": "pe-07",
+      "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3",
+      "mangaVersion": "pe-07-manga-v2",
+      "lines": 23
+    },
+    {
+      "id": "pe-09",
+      "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
+      "mangaVersion": "pe-09-manga-v2",
+      "lines": 23
+    }
+  ]
+}

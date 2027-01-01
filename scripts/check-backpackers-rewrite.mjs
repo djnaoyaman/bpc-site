@@ -652,6 +652,11 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
   if(id==='kh-07'&&release.audio.version==='kh-07-audio-kokoro-v1-881a78cacf8638b7'){
    assert.equal(mediaDigest(release),'f9acec0fd3bbf9f72bdbacbcade79a319de2511a5d8bee4be709683615aef5be','kh-07 reviewed panels and revised audio');
   }
+  if(id==='kh-03'&&release.audio.version==='kh-03-audio-kokoro-v1-fee48f48436b306e'){
+   assert.deepEqual(release.audio.offscreenLines,['kh-03-l04']);
+   assert.equal(release.audio.assets[3].speaker,'受付係');
+   assert.equal(mediaDigest(release),'e75fb3eab8dbbe8bf2d4871f22cd5d8506eda6bc501ab157dcb87f84f9f5339b','kh-03 reviewed panels and revised audio');
+  }
   if(id==='sg-04'&&release.audio.version==='sg-04-audio-kokoro-v1-ad2ee800c581724c'){
    assert.equal(mediaDigest(release),'e61ee508a9307e64baf360a09855a5fe45a95bb5f0c55da68aba2308b830dd2b','sg-04 reviewed 8 panels and 16 clips, including revised responses 10 and 13');
   }

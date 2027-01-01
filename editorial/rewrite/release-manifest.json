@@ -16338,7 +16338,196 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "kh-03-audio-kokoro-v1-fee48f48436b306e",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者と監督が差替え後の全15行を実聴。食堂から宿へ電話する第4行は第26話と同じ受付係。第11行は辛味に顔をしかめたレンにチェンダが返す一言の余音を再確認。8枚と対応し、最後の足を休める無言の場面を保つ。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "kh-03-l01",
+            "sceneId": "kh-03-s01",
+            "speaker": "レン",
+            "en": "Is there somewhere I can sit for a while?",
+            "ja": "しばらく座っていられる場所はありますか？",
+            "seconds": 2.730667,
+            "sha256": "4981385176c5107d46fe6834da1a7911e5e2672a787a02c1e074b3498da1f6a6",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l01.wav"
+          },
+          {
+            "lineId": "kh-03-l02",
+            "sceneId": "kh-03-s01",
+            "speaker": "店主",
+            "en": "Take your time. Would you like some water?",
+            "ja": "ゆっくりしていって。お水はいりますか？",
+            "seconds": 2.365,
+            "sha256": "2f097729cbdba72fab1c0c4a6893ec3f960d05974f6c80c8133dd0089a0597d5",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l02.wav"
+          },
+          {
+            "lineId": "kh-03-l03",
+            "sceneId": "kh-03-s02",
+            "speaker": "レン",
+            "en": "Could I extend my stay by a couple of days?",
+            "ja": "あと二日ほど延泊できますか？",
+            "seconds": 2.944,
+            "sha256": "31b9cc3092fbeb5be63950d66cfdd2bcbfc14e482c06a7f261a20c5c6f3967e9",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l03.wav"
+          },
+          {
+            "lineId": "kh-03-l04",
+            "sceneId": "kh-03-s02",
+            "speaker": "受付係",
+            "en": "Let me check the bookings. I'll get back to you.",
+            "ja": "予約を確認して折り返しますね。",
+            "seconds": 2.309917,
+            "sha256": "86b6d920d450e7e85ec153b2451cbfb807fb922a40b793853fc1242ba3940cdc",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l04.wav"
+          },
+          {
+            "lineId": "kh-03-l05",
+            "sceneId": "kh-03-s03",
+            "speaker": "チェンダ",
+            "en": "Does it hurt when you put your weight on it?",
+            "ja": "足に体重をかけると痛む？",
+            "seconds": 2.069333,
+            "sha256": "cb7a7fa51331fe9ab13d5cb0863bcfde166f088e6af49f27e64c3327f9121fc4",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l05.wav"
+          },
+          {
+            "lineId": "kh-03-l06",
+            "sceneId": "kh-03-s03",
+            "speaker": "レン",
+            "en": "A little. I'd better take it easy today.",
+            "ja": "少しね。今日は無理しない方がよさそうだ。",
+            "seconds": 2.806667,
+            "sha256": "3c9cf06a7d632710febf1672a42e0bac27ff4941ffacb5942b044cbde328eaf4",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l06.wav"
+          },
+          {
+            "lineId": "kh-03-l07",
+            "sceneId": "kh-03-s03",
+            "speaker": "チェンダ",
+            "en": "Then choose a table with a view. We'll bring the town to you.",
+            "ja": "じゃあ景色のいい席を選ぼう。町の話は私たちが持ってくるから。",
+            "seconds": 3.264667,
+            "sha256": "71f698e2a33340fdf601a91f39eef64c48f00c402055a2a361fb8998adbe30e8",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l07.wav"
+          },
+          {
+            "lineId": "kh-03-l08",
+            "sceneId": "kh-03-s03",
+            "speaker": "レン",
+            "en": "You make doing nothing sound like a good plan.",
+            "ja": "君が言うと何もしないのもいい計画に聞こえるね。",
+            "seconds": 2.63,
+            "sha256": "8895f9faa82985d3adb8942ad59a898edfc516bc75493379296ee96349f4a187",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l08.wav"
+          },
+          {
+            "lineId": "kh-03-l09",
+            "sceneId": "kh-03-s04",
+            "speaker": "レン",
+            "en": "Is this meant to be eaten with the rice?",
+            "ja": "これはご飯と一緒に食べるものですか？",
+            "seconds": 2.432,
+            "sha256": "138ad8f55d37ca99d01053fb5efcc0153a14d2d75f1a9679456dbb65a1e77111",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l09.wav"
+          },
+          {
+            "lineId": "kh-03-l10",
+            "sceneId": "kh-03-s04",
+            "speaker": "店主",
+            "en": "Try a little first. You can always add more.",
+            "ja": "まず少し試してごらん。足りなければ後で足せるから。",
+            "seconds": 2.814,
+            "sha256": "acd4a12ed90a1927a3b280228da365e52f48aefb032419fbf43e2be594f7999d",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l10.wav"
+          },
+          {
+            "lineId": "kh-03-l11",
+            "sceneId": "kh-03-s04",
+            "speaker": "チェンダ",
+            "en": "Too late for that advice, I think.",
+            "ja": "その忠告、もう遅かったみたいね。",
+            "seconds": 2.046458,
+            "sha256": "c8566488056b0df40d64ecd443da8400bb174e03e191f80b1b92c824c14e31ea",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l11.wav"
+          },
+          {
+            "lineId": "kh-03-l12",
+            "sceneId": "kh-03-s05",
+            "speaker": "店主",
+            "en": "You're welcome to come back tomorrow, too.",
+            "ja": "明日も来ていいんだよ。",
+            "seconds": 2.025,
+            "sha256": "db230230e84e7dbad85dc10b110781512695c9570c0c294ad4c53cd4d467a893",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l12.wav"
+          },
+          {
+            "lineId": "kh-03-l13",
+            "sceneId": "kh-03-s05",
+            "speaker": "レン",
+            "en": "I think I've found my favorite spot in town.",
+            "ja": "この町でお気に入りの場所を見つけたみたいです。",
+            "seconds": 3.050667,
+            "sha256": "dea9ebd87cc7c015a5af8b77330bcc467c0e0d8e09033d70fb403d4b84702e3f",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l13.wav"
+          },
+          {
+            "lineId": "kh-03-l14",
+            "sceneId": "kh-03-s06",
+            "speaker": "レン",
+            "en": "Tell him there's no need to close the shop for me.",
+            "ja": "僕のために店を閉める必要はないって伝えて。",
+            "seconds": 3.093333,
+            "sha256": "b23d0dbd3021681f4bc4b09adbe1c9984ad178c93b7dd4c36a3cda18c32402f5",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l14.wav"
+          },
+          {
+            "lineId": "kh-03-l15",
+            "sceneId": "kh-03-s06",
+            "speaker": "スレイ・レイ",
+            "en": "He'll be relieved to hear that. Come after lunch tomorrow.",
+            "ja": "そう聞いたらほっとするよ。明日の昼食後においで。",
+            "seconds": 3.08,
+            "sha256": "3e8531f95d34ca297ffe39534c050385359e75a6e7fa5cf5d9fa3c4ec5830c3d",
+            "path": "rewrite/versions/kh-03-audio-kokoro-v1-fee48f48436b306e/kh-03-l15.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T19:27:57+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "kh-03-l01",
+            "kh-03-l02",
+            "kh-03-l03",
+            "kh-03-l04",
+            "kh-03-l05",
+            "kh-03-l06",
+            "kh-03-l07",
+            "kh-03-l08",
+            "kh-03-l09",
+            "kh-03-l10",
+            "kh-03-l11",
+            "kh-03-l12",
+            "kh-03-l13",
+            "kh-03-l14",
+            "kh-03-l15"
+          ],
+          "mediaSha256": "e75fb3eab8dbbe8bf2d4871f22cd5d8506eda6bc501ab157dcb87f84f9f5339b"
+        },
+        "offscreenLines": [
+          "kh-03-l04"
+        ]
+      }
     },
     "kh-04": {
       "scriptSha256": "9fa303b94e17c48692359378a73f12a9e0f5bb6d75cbf50a5e2c25e4872fbc70",
@@ -17443,7 +17632,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "98e4a451f5e90cd50739e78682faed144f806771db2715842dec96eba93e013a",
@@ -17653,7 +17842,10 @@
           ],
           "mediaSha256": "f9acec0fd3bbf9f72bdbacbcade79a319de2511a5d8bee4be709683615aef5be"
         }
-      }
+      },
+      "publicCommit": "97009f92b6d01354925ec998970dcfc984109580",
+      "publicCheckedAt": "2027-01-01T19:26:24+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-07"
     },
     "kh-08": {
       "scriptSha256": "d6e2a1b1099f97f4a77dfc85bd052c5d7183cc55b1b6f066828fae99e395341d",

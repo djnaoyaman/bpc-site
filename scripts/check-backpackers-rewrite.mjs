@@ -255,6 +255,22 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.match(ep.scenes[7].lines[1].en,/empty chair/);
    assert.match(ep.scenes[8].lines[1].en,/lift the brim/);
   }
+  if(qa.version==='eg-08-manga-v2'){
+   assert.equal(release.previousManga.find(x=>x.version==='eg-08-manga-v1').scriptSha256,release.scriptSha256);
+   assert.deepEqual(ep.art.scenes.map(scene=>scene.map(p=>p.panel)),Array.from({length:9},(_,i)=>[i+1]));
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),Array(9).fill(2));
+   assert.deepEqual(ep.art.afterDialogueScenes,[9]);
+   assert.match(ep.scenes[8].lines[1].en,/^Two,/);
+   assert.match(ep.scenes[8].lines[1].ja,/二脚かな。$/);
+  }
+  if(qa.version==='pe-08-manga-v2'){
+   const old=release.previousManga.find(x=>x.version==='pe-08-manga-v1');
+   assert.equal(old.scriptSha256,release.scriptSha256);
+   assert.deepEqual(release.manga.assets.filter(p=>p.panel!==3).map(p=>p.sha256),old.assets.map(p=>p.sha256));
+   assert.deepEqual(ep.art.scenes[1].map(p=>[p.panel,p.beforeLine??0]),[[2,0],[3,1]]);
+   assert.equal(ep.scenes[0].lines.length,3);
+   assert.equal(ep.scenes[1].lines[0].en,'Did you want this bit?');
+  }
   const revisedPanels={
    'in-14-manga-v2':['in-14-manga-v1',[5]],
    'th-12-manga-v7':['th-12-manga-v1',[2,3,4,5,7,8]],

@@ -15,7 +15,7 @@ if(releaseManifest.schema!==1||!releaseManifest.episodes||Array.isArray(releaseM
 const assetPath=/^rewrite\/versions\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
 const artByHash=new Map();
 const dedicatedPanelEpisodes=new Set([
- 'mx-01','mx-02','mx-03','mx-04','mx-05','mx-06','mx-07','mx-08','mx-09','mx-10','mx-11','mx-12','eg-02','eg-03','eg-04','eg-05','eg-06','eg-08','kh-08','ma-08','pe-01','pe-02','pe-03','pe-04','pe-07','pe-09',
+ 'mx-01','mx-02','mx-03','mx-04','mx-05','mx-06','mx-07','mx-08','mx-09','mx-10','mx-11','mx-12','eg-02','eg-03','eg-04','eg-05','eg-06','eg-08','kh-08','ma-08','pe-01','pe-02','pe-03','pe-04','pe-07','pe-08','pe-09',
  'in-12','in-13','in-14',
  'vn-01','vn-02','vn-03','vn-04','vn-05','vn-06','vn-07','vn-08','vn-09','vn-10','vn-11','vn-12',
  'tr-01','tr-02','tr-03','tr-04','tr-05','tr-06','tr-07','tr-08','tr-09','tr-10','tr-11','tr-12','ma-01','ma-02','ma-03','ma-04','ma-06','ma-07','ma-10','ma-11','ma-12',
@@ -103,6 +103,13 @@ function registerPanels(id,art){
       asset.sha256!==(index===5?'6caf8f828fb972d8a3ca44e1f54e3fb87e5a4debf6fc579956c209111a808c18':old.assets[identity-1].sha256))
     throw Error('Unexpected panel at the tea table '+art.version);
   }
+  if(id==='pe-08'&&art.version==='pe-08-manga-v2'){
+   const old=releaseManifest.episodes[id].previousManga.find(m=>m.version==='pe-08-manga-v1');
+   identity=index===2?'bread':index>2?index:index+1;
+   if(old?.assets.length!==12||art.assets.length!==13||
+      asset.sha256!==(index===2?'28a58135ae37b9ecc6a2e3126c93766354cc1b592d41d3be34a4c2859e76fe4f':old.assets[identity-1].sha256))
+    throw Error('Unexpected panel at the breakfast invitation '+art.version);
+  }
   registerStoryArt(id,asset,identity,art.version);
  }
 }
@@ -131,7 +138,9 @@ for(const [id,release] of Object.entries(releaseManifest.episodes)){
     scenes.some((scene,k)=>scene.length!==(k===1?2:1)))){
   throw Error('Missing Giza photograph or reveal '+id);
  }
- if(dedicatedPanelEpisodes.has(id)&&scenes.some((scene,k)=>scene.length!==(id==='in-14'&&manga.version==='in-14-manga-v3'&&k===4?2:1))){
+ const doubleScene=id==='in-14'&&manga.version==='in-14-manga-v3'?5:
+                   id==='pe-08'&&manga.version==='pe-08-manga-v2'?2:0;
+ if(dedicatedPanelEpisodes.has(id)&&scenes.some((scene,k)=>scene.length!==(k+1===doubleScene?2:1))){
   throw Error('Unexpected reviewed panel count for scene '+id+' '+manga.version);
  }
  if(!qa||qa.revision!==ART_DIRECTION||qa.version!==manga.version||!['pass','recheck'].includes(qa.status)||

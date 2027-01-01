@@ -38258,7 +38258,7 @@
           [
             {
               "panel": 1,
-              "alt": "右裾の古い四角い継ぎの脇で裂け目を測るユースフ"
+              "alt": "ユースフが戸口の下の裂け目を指で測る。古い継ぎは左に残る"
             }
           ],
           [
@@ -38282,7 +38282,7 @@
           [
             {
               "panel": 5,
-              "alt": "匙を置きかけたマリアムに右手を上げて話すユースフ"
+              "alt": "マリアムは匙を器に置き、両手で器を持ってユースフに向き合う"
             }
           ],
           [
@@ -38300,7 +38300,7 @@
           [
             {
               "panel": 8,
-              "alt": "古い継ぎの隣で縫う針先をレンが斜めから照らす"
+              "alt": "レンが斜めから照らし、ユースフが戸口の下端に針を通す"
             }
           ],
           [
@@ -38310,82 +38310,82 @@
             }
           ]
         ],
-        "version": "eg-08-manga-v1",
+        "version": "eg-08-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T21:29:29+09:00",
+        "checkedAt": "2027-01-01T13:52:56+09:00",
         "source": "本作の人物設定と既刊を参照したオリジナル原画。",
-        "review": "R118 独立原寸検品と監督の通読。四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。 R121 再検品。旧版を保全し、戸口と針の位置を前後話と再照合する。",
+        "review": "R123 独立原寸検品と総監督の照合。金の戸口の左に古い継ぎを残し、下端の裂け目を測った手から縫い目へ視線を戻す。二本指は最後の返答後に出す。",
         "assets": [
           {
             "panel": 1,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-01.webp",
+            "sha256": "a499503c2213c06c778026178d2f8550e9c3d64d81d5d4fc3cacd76f974d08cf",
             "width": 1536,
-            "height": 1024,
-            "sha256": "37abffcedec1d799b032afdc8bf5990bf52fb3fb028efedbb19fc78ba9b1caeb",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-01.webp"
+            "height": 1024
           },
           {
             "panel": 2,
-            "width": 1536,
-            "height": 1024,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-02.webp",
             "sha256": "916944ddbabe45a0850a334acb31d2e156c252671af9da78928542df56623d72",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-02.webp"
+            "width": 1536,
+            "height": 1024
           },
           {
             "panel": 3,
-            "width": 1536,
-            "height": 1024,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-03.webp",
             "sha256": "1a9842febf5ba267ece724b19221609f016a6321c6a122459acaf318735cc487",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-03.webp"
+            "width": 1536,
+            "height": 1024
           },
           {
             "panel": 4,
-            "width": 1536,
-            "height": 1024,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-04.webp",
             "sha256": "ade49d48efaf65df43b30b7685351209ff77c48054cfcd7b4b1e0617b2bae3af",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-04.webp"
+            "width": 1536,
+            "height": 1024
           },
           {
             "panel": 5,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-05.webp",
+            "sha256": "20289986ce1917b3e436d88dd0b7d20910276bd7fe0afd4c7633c30027d19dbe",
             "width": 1536,
-            "height": 1024,
-            "sha256": "7dd42af47d34dfe01c51c6d3a7d127b17030f507a4609e014a4319ca306c2d6a",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-05.webp"
+            "height": 1024
           },
           {
             "panel": 6,
-            "width": 1536,
-            "height": 1024,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-06.webp",
             "sha256": "e31aadb3dab88b26868003ace3803efaf4df930811622828c5550ce362dfd762",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-06.webp"
+            "width": 1536,
+            "height": 1024
           },
           {
             "panel": 7,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-07.webp",
+            "sha256": "f16f2cea9cf1fcc40bb30e02adfa3b9f6aafa2b7145d966928cb2f13505a886b",
             "width": 1536,
-            "height": 1024,
-            "sha256": "24122afa263be43a4011d3226fa9b94c1656ae79a7f567312980311ce884acf4",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-07.webp"
+            "height": 1024
           },
           {
             "panel": 8,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-08.webp",
+            "sha256": "0443a4116abbb9f8e5fe013660854951f2574672b78621c67aa205025a20273e",
             "width": 1536,
-            "height": 1024,
-            "sha256": "d59481a26debe8946113117589fa8daa3a572771be562bb91cae030fcb4fbdcb",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-08.webp"
+            "height": 1024
           },
           {
             "panel": 9,
-            "width": 1536,
-            "height": 1024,
+            "path": "rewrite/versions/eg-08-manga-v2/panel-09.webp",
             "sha256": "f7fe7121de8384379b8573a015d5cf4e4e3b750cf3364d88eb1221ca6a6f6253",
-            "path": "rewrite/versions/eg-08-manga-v1/panel-09.webp"
+            "width": 1536,
+            "height": 1024
           }
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "eg-08-manga-v1",
-          "status": "recheck",
-          "checkedAt": "2026-12-31T21:29:29+09:00",
+          "version": "eg-08-manga-v2",
+          "status": "pass",
+          "checkedAt": "2027-01-01T13:52:56+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -38397,13 +38397,14 @@
             8,
             9
           ],
-          "notes": "継ぎ右上の無地に針が入る。前話の指が抜ける戸口は右下に離れており同じ裂け目を追えない。01と08を再制作。05は匙を置いたあとの手、09は返答後の二本指を確認。",
+          "notes": "金の戸口の左に古い継ぎを残し、下端の裂け目を測った手から縫い目へ視線を戻す。二本指は最後の返答後に出す。",
           "references": [
             "sg-06",
             "comic-art-direction.md R118",
             "vermeer-08-p03",
             "eg-03",
-            "eg-06"
+            "eg-06",
+            "comic-art-direction.md R123"
           ],
           "axes": {
             "linework": "pass",
@@ -38411,12 +38412,12 @@
             "anatomy": "pass",
             "identity": "pass",
             "composition": "pass",
-            "continuity": "recheck"
+            "continuity": "pass"
           },
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "針目と白い裂け目を分け、時計と胸の鉛筆を確認。"
+              "notes": "古い継ぎの右、戸口の下端を指で測る。左時計と鉛筆。"
             },
             {
               "panel": 2,
@@ -38432,7 +38433,7 @@
             },
             {
               "panel": 5,
-              "notes": "ユースフの上がった右手へ、マリアムが匙を下げる。"
+              "notes": "匙を置き、両手で器を支える。"
             },
             {
               "panel": 6,
@@ -38440,20 +38441,226 @@
             },
             {
               "panel": 7,
-              "notes": "布の両端が支持棒に留まり、片足を浮かせた靴と光の筋が交差。"
+              "notes": "水色の光、浮いた片足。ユースフの鉛筆は時計と同じ左側の胸にある。"
             },
             {
               "panel": 8,
-              "notes": "手持ち灯の斜光が四角の脇を照らし、針と指を分離。"
+              "notes": "レンの灯りが戸口の下端を拾う。古い継ぎを左に残し、裂け目に針を入れる。"
             },
             {
               "panel": 9,
-              "notes": "逆光の指二本。電話を持った手と川面の光を離す。"
+              "notes": "電話を持つ手と二本指を分離。二脚の答えを絵で先取りしない。"
             }
           ]
-        }
+        },
+        "afterDialogueScenes": [
+          9
+        ]
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "右裾の古い四角い継ぎの脇で裂け目を測るユースフ"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "厨房奥で黄土色のシャツの旅仲間が夕食を詰め、皿を洗うレンに宿主が語りかける"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "白い布を挟んで離れて座る二人のもとへ夕食を運ぶ"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "工具箱の前でユースフが匙を差し出す"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "匙を置きかけたマリアムに右手を上げて話すユースフ"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "薄い布を通した光が靴先へ届く"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "照明に固定した水色の布が床に青い筋を落とす。箱を打ったレンに片足を浮かせて振り返るマリアム"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "古い継ぎの隣で縫う針先をレンが斜めから照らす"
+              }
+            ],
+            [
+              {
+                "panel": 9,
+                "alt": "電話で二脚と答えながら夜の川沿いを帰るレン"
+              }
+            ]
+          ],
+          "version": "eg-08-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T21:29:29+09:00",
+          "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+          "review": "R118 独立原寸検品と監督の通読。四角い継ぎを同じ側に置き、食事で三人の距離を変えた後、灯りを持つレンと縫うユースフを手元で組ませる。 R121 再検品。旧版を保全し、戸口と針の位置を前後話と再照合する。",
+          "assets": [
+            {
+              "panel": 1,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "37abffcedec1d799b032afdc8bf5990bf52fb3fb028efedbb19fc78ba9b1caeb",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-01.webp"
+            },
+            {
+              "panel": 2,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "916944ddbabe45a0850a334acb31d2e156c252671af9da78928542df56623d72",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-02.webp"
+            },
+            {
+              "panel": 3,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "1a9842febf5ba267ece724b19221609f016a6321c6a122459acaf318735cc487",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-03.webp"
+            },
+            {
+              "panel": 4,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "ade49d48efaf65df43b30b7685351209ff77c48054cfcd7b4b1e0617b2bae3af",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-04.webp"
+            },
+            {
+              "panel": 5,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "7dd42af47d34dfe01c51c6d3a7d127b17030f507a4609e014a4319ca306c2d6a",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-05.webp"
+            },
+            {
+              "panel": 6,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "e31aadb3dab88b26868003ace3803efaf4df930811622828c5550ce362dfd762",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-06.webp"
+            },
+            {
+              "panel": 7,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "24122afa263be43a4011d3226fa9b94c1656ae79a7f567312980311ce884acf4",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-07.webp"
+            },
+            {
+              "panel": 8,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "d59481a26debe8946113117589fa8daa3a572771be562bb91cae030fcb4fbdcb",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-08.webp"
+            },
+            {
+              "panel": 9,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "f7fe7121de8384379b8573a015d5cf4e4e3b750cf3364d88eb1221ca6a6f6253",
+              "path": "rewrite/versions/eg-08-manga-v1/panel-09.webp"
+            }
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "eg-08-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2026-12-31T21:29:29+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ],
+            "notes": "継ぎ右上の無地に針が入る。前話の指が抜ける戸口は右下に離れており同じ裂け目を追えない。01と08を再制作。05は匙を置いたあとの手、09は返答後の二本指を確認。",
+            "references": [
+              "sg-06",
+              "comic-art-direction.md R118",
+              "vermeer-08-p03",
+              "eg-03",
+              "eg-06"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "recheck"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "針目と白い裂け目を分け、時計と胸の鉛筆を確認。"
+              },
+              {
+                "panel": 2,
+                "notes": "鍋と流しの間、黄土の袖の旅仲間が奥で夕食を詰める。"
+              },
+              {
+                "panel": 3,
+                "notes": "工具箱と袋で傾きが違う両腕。白布の両端に離れた二人。"
+              },
+              {
+                "panel": 4,
+                "notes": "床に座り、匙を差す手と頭をかく手がぶつからない。"
+              },
+              {
+                "panel": 5,
+                "notes": "ユースフの上がった右手へ、マリアムが匙を下げる。"
+              },
+              {
+                "panel": 6,
+                "notes": "薄布を通る青い線を板目に沿わせ、靴の縁を拾う。"
+              },
+              {
+                "panel": 7,
+                "notes": "布の両端が支持棒に留まり、片足を浮かせた靴と光の筋が交差。"
+              },
+              {
+                "panel": 8,
+                "notes": "手持ち灯の斜光が四角の脇を照らし、針と指を分離。"
+              },
+              {
+                "panel": 9,
+                "notes": "逆光の指二本。電話を持った手と川面の光を離す。"
+              }
+            ]
+          },
+          "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db"
+        }
+      ]
     },
     "pe-04": {
       "scriptSha256": "d9fec57ba1fef9ecc3c0a10477ced2a026346b3f48e9f0f8460ade65b65e1bed",
@@ -39481,166 +39688,178 @@
             {
               "panel": 2,
               "alt": "店員が注文を取り、レンは窓際の席でリナに身を乗り出す。"
-            }
-          ],
-          [
+            },
             {
               "panel": 3,
-              "alt": "パンの先をつまんだリナが左手でカップの取っ手に触れる。"
+              "alt": "雨粒の残る窓際で、リナがパンの端を右手でつまみ、レンに差し出す。",
+              "beforeLine": 1
             }
           ],
           [
             {
               "panel": 4,
-              "alt": "パンをくわえたリナの前でレンが右手だけで手帳を開く。"
+              "alt": "パンの先をつまんだリナが左手でカップの取っ手に触れる。"
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "砂糖の袋を二本立て、パン屑を一列に並べる。"
+              "alt": "パンをくわえたリナの前でレンが右手だけで手帳を開く。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "テーブルの下で二人の指がそっと離れる。"
+              "alt": "砂糖の袋を二本立て、パン屑を一列に並べる。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "リナがパン屑を二山に分け、編集のタイミングを説明する。"
+              "alt": "テーブルの下で二人の指がそっと離れる。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "リナが携帯を両手に取って笑う。"
+              "alt": "リナがパン屑を二山に分け、編集のタイミングを説明する。"
             }
           ],
           [
             {
               "panel": 9,
-              "alt": "リナがパン屑のそばのレンの指先を携帯で撮る。"
+              "alt": "リナが携帯を両手に取って笑う。"
             }
           ],
           [
             {
               "panel": 10,
-              "alt": "空のカップに口をつけたレンにリナが携帯を向ける。"
+              "alt": "リナがパン屑のそばのレンの指先を携帯で撮る。"
             }
           ],
           [
             {
               "panel": 11,
-              "alt": "店を出た二人。リナがパンの端でレンの言葉を遮る。"
+              "alt": "空のカップに口をつけたレンにリナが携帯を向ける。"
             }
           ],
           [
             {
               "panel": 12,
+              "alt": "店を出た二人。リナがパンの端でレンの言葉を遮る。"
+            }
+          ],
+          [
+            {
+              "panel": 13,
               "alt": "濡れた石畳の先へ二人がつないだ手を上げる。"
             }
           ]
         ],
-        "version": "pe-08-manga-v1",
+        "version": "pe-08-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T20:55:29+09:00",
+        "checkedAt": "2027-01-01T13:52:56+09:00",
         "source": "本作の人物設定と既刊を参照したオリジナル原画。",
-        "review": "R120 独立原寸検品と監督通読。雨に濡れた坂の反射を店内へ引き込み、卓上のパン屑に寄ったあと、手をつなぐ二人を再び石畳へ返す。",
+        "review": "R123 独立原寸検品と総監督の照合。注文を終えた卓にパンが届く。リナの右指にある一口分を見せてから問いかけ、飲み物と砂糖は返事のあと。",
         "assets": [
           {
             "panel": 1,
             "width": 1536,
             "height": 1024,
             "sha256": "d5bbbe43307837a9287bf44bd61e2652ee5e27d4b561259b030c4d59f28a45f4",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-01.webp"
+            "path": "rewrite/versions/pe-08-manga-v2/panel-01.webp"
           },
           {
             "panel": 2,
             "width": 1536,
             "height": 1024,
             "sha256": "d1ac79450c4abd57d2c085181b8673b3b33518a5b49e9544310b50a3d7320510",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-02.webp"
+            "path": "rewrite/versions/pe-08-manga-v2/panel-02.webp"
           },
           {
             "panel": 3,
             "width": 1536,
             "height": 1024,
-            "sha256": "fbc3d69575d7240595226df5c19b3d8e2aef8052e568fc48456c4cbb58ef131b",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-03.webp"
+            "sha256": "28a58135ae37b9ecc6a2e3126c93766354cc1b592d41d3be34a4c2859e76fe4f",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-03.webp"
           },
           {
             "panel": 4,
             "width": 1536,
             "height": 1024,
-            "sha256": "1c57070813b3101918fb919906ad9770b287312dcefc646528517e0e7dcca135",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-04.webp"
+            "sha256": "fbc3d69575d7240595226df5c19b3d8e2aef8052e568fc48456c4cbb58ef131b",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-04.webp"
           },
           {
             "panel": 5,
             "width": 1536,
             "height": 1024,
-            "sha256": "d8efb325a62572540a19e57c561031b72a792c08abc30386bc311757aab54b82",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-05.webp"
+            "sha256": "1c57070813b3101918fb919906ad9770b287312dcefc646528517e0e7dcca135",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-05.webp"
           },
           {
             "panel": 6,
             "width": 1536,
             "height": 1024,
-            "sha256": "1e6f4b8597fd44a12dda3391c29723287567bdf170d7abb91f15205081d5649e",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-06.webp"
+            "sha256": "d8efb325a62572540a19e57c561031b72a792c08abc30386bc311757aab54b82",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-06.webp"
           },
           {
             "panel": 7,
             "width": 1536,
             "height": 1024,
-            "sha256": "63dab0f93c727a590b6703821b8392113566a0c5f2994083ab257863c602288e",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-07.webp"
+            "sha256": "1e6f4b8597fd44a12dda3391c29723287567bdf170d7abb91f15205081d5649e",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-07.webp"
           },
           {
             "panel": 8,
             "width": 1536,
             "height": 1024,
-            "sha256": "4dbdaedfd9b72ff5819ed800357a609fdd8537c1b93e78566272061bc34520e4",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-08.webp"
+            "sha256": "63dab0f93c727a590b6703821b8392113566a0c5f2994083ab257863c602288e",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-08.webp"
           },
           {
             "panel": 9,
             "width": 1536,
             "height": 1024,
-            "sha256": "61b2fbc28764dfd54874f436de5041a27e2b2b79bc85ce085bfcd30b8c7e9677",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-09.webp"
+            "sha256": "4dbdaedfd9b72ff5819ed800357a609fdd8537c1b93e78566272061bc34520e4",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-09.webp"
           },
           {
             "panel": 10,
             "width": 1536,
             "height": 1024,
-            "sha256": "e661e6b30f4d7accc7bda9781c2f4a526f99b8d5d000529452d489c6ca188713",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-10.webp"
+            "sha256": "61b2fbc28764dfd54874f436de5041a27e2b2b79bc85ce085bfcd30b8c7e9677",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-10.webp"
           },
           {
             "panel": 11,
             "width": 1536,
             "height": 1024,
-            "sha256": "d04bdc50a87ed255359eb77bcdd542ed7bbfcd99142bbba01624f4bc30df058a",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-11.webp"
+            "sha256": "e661e6b30f4d7accc7bda9781c2f4a526f99b8d5d000529452d489c6ca188713",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-11.webp"
           },
           {
             "panel": 12,
             "width": 1536,
             "height": 1024,
+            "sha256": "d04bdc50a87ed255359eb77bcdd542ed7bbfcd99142bbba01624f4bc30df058a",
+            "path": "rewrite/versions/pe-08-manga-v2/panel-12.webp"
+          },
+          {
+            "panel": 13,
+            "width": 1536,
+            "height": 1024,
             "sha256": "89192627dc486ff0787b292bd3725f670b7d31e7e013cc0c8c0911054a664fc0",
-            "path": "rewrite/versions/pe-08-manga-v1/panel-12.webp"
+            "path": "rewrite/versions/pe-08-manga-v2/panel-13.webp"
           }
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "pe-08-manga-v1",
+          "version": "pe-08-manga-v2",
           "status": "pass",
-          "checkedAt": "2026-12-31T20:55:29+09:00",
+          "checkedAt": "2027-01-01T13:52:56+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -39653,13 +39872,15 @@
             9,
             10,
             11,
-            12
+            12,
+            13
           ],
-          "notes": "雨に濡れた坂の反射を店内へ引き込み、卓上のパン屑に寄ったあと、手をつなぐ二人を再び石畳へ返す。",
+          "notes": "注文を終えた卓にパンが届く。リナの右指にある一口分を見せてから問いかけ、飲み物と砂糖は返事のあと。",
           "references": [
             "comic-art-direction.md R120",
             "vermeer-08-p03",
-            "pe-07"
+            "pe-07",
+            "comic-art-direction.md R123"
           ],
           "axes": {
             "linework": "pass",
@@ -39680,48 +39901,307 @@
             },
             {
               "panel": 3,
-              "notes": "左手のカップと尖ったパン。砂糖二本と両者の時計。"
+              "notes": "焼き色のついたパンの端をつまむ右手。時計は皿に添えた左手。飲み物はまだない。"
             },
             {
               "panel": 4,
-              "notes": "パンをくわえ笑うリナ、片手で手帳を繰るレン。卓下の手は画角外。"
+              "notes": "左手のカップと尖ったパン。砂糖二本と両者の時計。"
             },
             {
               "panel": 5,
-              "notes": "閉じた手帳、砂糖二本と間のパン屑、時計のある左手。"
+              "notes": "パンをくわえ笑うリナ、片手で手帳を繰るレン。卓下の手は画角外。"
             },
             {
               "panel": 6,
-              "notes": "卓下でレンの時計付き左手からリナの指が離れる。"
+              "notes": "閉じた手帳、砂糖二本と間のパン屑、時計のある左手。"
             },
             {
               "panel": 7,
-              "notes": "二山、手帳、匙ではなく指で示す動き。砂糖二本は容器内で05と位置が変わるが移動可能。"
+              "notes": "卓下でレンの時計付き左手からリナの指が離れる。"
             },
             {
               "panel": 8,
-              "notes": "リナの携帯入力、黒いコーヒー。パンの表面は07の割れ目と少し異なる。"
+              "notes": "二山、手帳、匙ではなく指で示す動き。砂糖二本は容器内で05と位置が変わるが移動可能。"
             },
             {
               "panel": 9,
-              "notes": "携帯内の二山と指、長い影。レンのカップは空に見える。"
+              "notes": "リナの携帯入力、黒いコーヒー。パンの表面は07の割れ目と少し異なる。"
             },
             {
               "panel": 10,
-              "notes": "空のカップを口に当てるレンと撮影するリナ。"
+              "notes": "携帯内の二山と指、長い影。レンのカップは空に見える。"
             },
             {
               "panel": 11,
-              "notes": "パンを口へ運ぶ右手と左時計。鞄は二本の留め具を持つ。"
+              "notes": "空のカップを口に当てるレンと撮影するリナ。"
             },
             {
               "panel": 12,
+              "notes": "パンを口へ運ぶ右手と左時計。鞄は二本の留め具を持つ。"
+            },
+            {
+              "panel": 13,
               "notes": "後ろ姿、つないだ手、二人の左時計と濡れた坂。背面腰の不自然な金枠はなくなった。三つ目の角を指す仕草は引きでは判別困難。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "雨上がりの坂でレンがリナの茶色い撮影鞄を受け止める。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "店員が注文を取り、レンは窓際の席でリナに身を乗り出す。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "パンの先をつまんだリナが左手でカップの取っ手に触れる。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "パンをくわえたリナの前でレンが右手だけで手帳を開く。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "砂糖の袋を二本立て、パン屑を一列に並べる。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "テーブルの下で二人の指がそっと離れる。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "リナがパン屑を二山に分け、編集のタイミングを説明する。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "リナが携帯を両手に取って笑う。"
+              }
+            ],
+            [
+              {
+                "panel": 9,
+                "alt": "リナがパン屑のそばのレンの指先を携帯で撮る。"
+              }
+            ],
+            [
+              {
+                "panel": 10,
+                "alt": "空のカップに口をつけたレンにリナが携帯を向ける。"
+              }
+            ],
+            [
+              {
+                "panel": 11,
+                "alt": "店を出た二人。リナがパンの端でレンの言葉を遮る。"
+              }
+            ],
+            [
+              {
+                "panel": 12,
+                "alt": "濡れた石畳の先へ二人がつないだ手を上げる。"
+              }
+            ]
+          ],
+          "version": "pe-08-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T20:55:29+09:00",
+          "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+          "review": "R120 独立原寸検品と監督通読。雨に濡れた坂の反射を店内へ引き込み、卓上のパン屑に寄ったあと、手をつなぐ二人を再び石畳へ返す。",
+          "assets": [
+            {
+              "panel": 1,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "d5bbbe43307837a9287bf44bd61e2652ee5e27d4b561259b030c4d59f28a45f4",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-01.webp"
+            },
+            {
+              "panel": 2,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "d1ac79450c4abd57d2c085181b8673b3b33518a5b49e9544310b50a3d7320510",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-02.webp"
+            },
+            {
+              "panel": 3,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "fbc3d69575d7240595226df5c19b3d8e2aef8052e568fc48456c4cbb58ef131b",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-03.webp"
+            },
+            {
+              "panel": 4,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "1c57070813b3101918fb919906ad9770b287312dcefc646528517e0e7dcca135",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-04.webp"
+            },
+            {
+              "panel": 5,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "d8efb325a62572540a19e57c561031b72a792c08abc30386bc311757aab54b82",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-05.webp"
+            },
+            {
+              "panel": 6,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "1e6f4b8597fd44a12dda3391c29723287567bdf170d7abb91f15205081d5649e",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-06.webp"
+            },
+            {
+              "panel": 7,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "63dab0f93c727a590b6703821b8392113566a0c5f2994083ab257863c602288e",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-07.webp"
+            },
+            {
+              "panel": 8,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "4dbdaedfd9b72ff5819ed800357a609fdd8537c1b93e78566272061bc34520e4",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-08.webp"
+            },
+            {
+              "panel": 9,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "61b2fbc28764dfd54874f436de5041a27e2b2b79bc85ce085bfcd30b8c7e9677",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-09.webp"
+            },
+            {
+              "panel": 10,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "e661e6b30f4d7accc7bda9781c2f4a526f99b8d5d000529452d489c6ca188713",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-10.webp"
+            },
+            {
+              "panel": 11,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "d04bdc50a87ed255359eb77bcdd542ed7bbfcd99142bbba01624f4bc30df058a",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-11.webp"
+            },
+            {
+              "panel": 12,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "89192627dc486ff0787b292bd3725f670b7d31e7e013cc0c8c0911054a664fc0",
+              "path": "rewrite/versions/pe-08-manga-v1/panel-12.webp"
+            }
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "pe-08-manga-v1",
+            "status": "pass",
+            "checkedAt": "2026-12-31T20:55:29+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "notes": "雨に濡れた坂の反射を店内へ引き込み、卓上のパン屑に寄ったあと、手をつなぐ二人を再び石畳へ返す。",
+            "references": [
+              "comic-art-direction.md R120",
+              "vermeer-08-p03",
+              "pe-07"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "鞄の二帯、レンの両手とリナの開いた右手、雨上がりの床。"
+              },
+              {
+                "panel": 2,
+                "notes": "店員の注文と二人の視線。パンが届く前。"
+              },
+              {
+                "panel": 3,
+                "notes": "左手のカップと尖ったパン。砂糖二本と両者の時計。"
+              },
+              {
+                "panel": 4,
+                "notes": "パンをくわえ笑うリナ、片手で手帳を繰るレン。卓下の手は画角外。"
+              },
+              {
+                "panel": 5,
+                "notes": "閉じた手帳、砂糖二本と間のパン屑、時計のある左手。"
+              },
+              {
+                "panel": 6,
+                "notes": "卓下でレンの時計付き左手からリナの指が離れる。"
+              },
+              {
+                "panel": 7,
+                "notes": "二山、手帳、匙ではなく指で示す動き。砂糖二本は容器内で05と位置が変わるが移動可能。"
+              },
+              {
+                "panel": 8,
+                "notes": "リナの携帯入力、黒いコーヒー。パンの表面は07の割れ目と少し異なる。"
+              },
+              {
+                "panel": 9,
+                "notes": "携帯内の二山と指、長い影。レンのカップは空に見える。"
+              },
+              {
+                "panel": 10,
+                "notes": "空のカップを口に当てるレンと撮影するリナ。"
+              },
+              {
+                "panel": 11,
+                "notes": "パンを口へ運ぶ右手と左時計。鞄は二本の留め具を持つ。"
+              },
+              {
+                "panel": 12,
+                "notes": "後ろ姿、つないだ手、二人の左時計と濡れた坂。背面腰の不自然な金枠はなくなった。三つ目の角を指す仕草は引きでは判別困難。"
+              }
+            ]
+          },
+          "scriptSha256": "4bcf4d17b8c7e0f766d049c6ca25828e0c0ff51bf8d134d78c8a25e48c27b0fe"
+        }
+      ]
     },
     "pe-05": {
       "scriptSha256": "8cdc39536e3a51b3fe34ca83ed4db1c2ff7458d6def27eecc94e02b610680591",

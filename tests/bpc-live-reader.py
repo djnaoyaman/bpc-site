@@ -166,6 +166,10 @@ with sync_playwright() as pw:
                         expected.append('line')
                     if late:
                         expected.append(late)
+                    if eid=='eg-08' and j==8:
+                        assert expected==['text','line','line',1]
+                    if eid=='pe-08' and j==1:
+                        assert expected==[1,'text',1,'line','line']
                     if eid=='pe-10' and j in (7,8):
                         assert expected==['text','line',1,'line']
                     assert timing[j]==expected,(eid,j,timing[j],expected)

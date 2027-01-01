@@ -1,6 +1,7 @@
 """Compare selected public files to the release commit without executing scripts."""
 import concurrent.futures as cf
 import hashlib
+import http.client
 import os
 from pathlib import Path
 import subprocess
@@ -55,7 +56,7 @@ def match(p):
     try:
         with urlopen(Request(url,headers={'Cache-Control':'no-cache','User-Agent':'MINA-publication-check/2'}),timeout=12) as result:
             return result.status==200 and result.url==url and hashlib.sha256(result.read()).digest()==expected[p]
-    except (OSError,ValueError) as e:
+    except (OSError,ValueError,http.client.IncompleteRead) as e:
         print(p,str(e))
         return False
 def wait_for_pages():

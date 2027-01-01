@@ -42657,6 +42657,500 @@
       "publicCheckedAt": "2027-01-01T15:02:18+09:00",
       "publicCommit": "60e7a5d0928802d7fd06af5f68daf3037a3e6551",
       "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-10"
+    },
+    "eg-07": {
+      "scriptSha256": "6559c9768b3e22c451879fa6b03ffcf6160710d4fce2653166bb1ce2795a0668",
+      "published": false,
+      "manga": {
+        "version": "eg-07-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T15:36:01+09:00",
+        "source": "BPC独自の新規作画。既刊・人物設定を参照した架空の場面。",
+        "review": "R127 全12枚の独立原寸検品と日英台詞の照合を完了。窓の斜光と透ける外布、支柱を持ち上げる二人、幕の右裾にある古い継ぎと戸口の下の裂け目を第106・107話と照合。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-01.webp",
+            "sha256": "26cebfb1367e94d646a5e3f2054edf814d1747f236344fd6d9b2840775198413",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-02.webp",
+            "sha256": "dbb5e3992e42b04dd155bffa07f1850b1d1c94ff04ca693504fe342e2dd5e245",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-03.webp",
+            "sha256": "532c44d9f84a0e6ddaa2bf6540fa1d5b5773ee4daccd731625d008b8aab57b6a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-04.webp",
+            "sha256": "4c1e846a75e0fb335cec36775608b40833a1264e53575e99caede72c1d576a52",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-05.webp",
+            "sha256": "c24bcab22a8b262836ea7368eefff678a54f2b0f3383ff7b97633ef6c4167818",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-06.webp",
+            "sha256": "1c527e9c04544f8181fa41a2658045e07abd8248f85b377158226d33e41d046d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-07.webp",
+            "sha256": "5894641108d6f78e5611639b33b10a5a3e8991067e8c2d15589d685155199243",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-08.webp",
+            "sha256": "80159a57395781e94c4298bf95fbcd17586b19b5bfc4cd61995da71944bf6bbb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-09.webp",
+            "sha256": "7580a672a55e012342120cee09c3f50866fd0eeb13f7589907163579352ddec5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-10.webp",
+            "sha256": "1460400722dcee0310700b43c6ac6044a0396ae37e5319c45b6accaf6e7ebfc5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-11.webp",
+            "sha256": "cab6145b2ac6b1fecf96064b91c4d1b0812ba974b2a33d7876be3e968ff692aa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/eg-07-manga-v1/panel-12.webp",
+            "sha256": "cf7feece9c5952cdf9e44ab8b35eba95edf48c924d2703b423d02f13b1f86034",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "倉庫でマリアムが販売に抗議する。振り返る幕屋の左肩から薄紫の布が浮く"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "左肩から透ける布を垂らした幕屋が、四角い継ぎの右の金の戸口を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "買値を前にユースフが指を折り、二人がレンを見る"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "右袖をまくった幕屋の前で、マリアムが額の見本を押しやる"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "袖口の青い糸を指すレン。両腕を広げるマリアムと証言する作業員"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "箱の角に幕が掛かり、黒い手袋の夜渡りとユースフが支柱を支える"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "幕屋が薄布を胸に寄せる。台の下に作業員の指が見える"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "二人が車輪ごと支柱を持ち上げ、作業員が手を抜く"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "マリアムが箱から裾を外す。作業員は右手を確かめる"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "空の展示台の前で幕屋が床の幕の継ぎに手を伸ばす。奥の作業員は左手で電話する"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "控えを確かめる劇団代表の背後にレンが戻る"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "金の戸口の左に古い継ぎ。戸口の下から出たマリアムの指先をレンが両手で受ける"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-07-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T15:36:01+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "窓の斜光と透ける外布、支柱を持ち上げる二人、幕の右裾にある古い継ぎと戸口の下の裂け目を第106・107話と照合。",
+          "references": [
+            "eg-06-manga-v1",
+            "eg-08-manga-v2",
+            "eg-09-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "窓の格子の影から幕屋が振り返る。ベストは長く、薄紫の布が左肩から浮く。"
+            },
+            {
+              "panel": 2,
+              "notes": "透ける布の下に濃い背が残る。指先の上の古い継ぎは金の戸口の左下。"
+            },
+            {
+              "panel": 3,
+              "notes": "買値を示すユースフの指。顔の向きと卓を挟む三者の距離が読める。"
+            },
+            {
+              "panel": 4,
+              "notes": "マリアムが額の見本を押し返す手と、向かいでまくった右袖を確認。"
+            },
+            {
+              "panel": 5,
+              "notes": "レンの指先が袖の青糸を指す。奥の両腕の間に幕の継ぎがある。"
+            },
+            {
+              "panel": 6,
+              "notes": "黒手袋で支柱を握るレンと反対側で踏ん張るユースフ。箱の角に幕がかかる。"
+            },
+            {
+              "panel": 7,
+              "notes": "薄布越しに作業員の目が見え、二つの車輪の間に指が残る。"
+            },
+            {
+              "panel": 8,
+              "notes": "車輪の影が床から離れた時に手が抜ける。支柱を握る人物は06と同じ二人。"
+            },
+            {
+              "panel": 9,
+              "notes": "マリアムの指が箱の輪から房を外す。後ろで作業員が右手をかばう。"
+            },
+            {
+              "panel": 10,
+              "notes": "電話は包帯と逆の手。床に広がった幕でも戸口の左に濃紺の継ぎが残る。"
+            },
+            {
+              "panel": 11,
+              "notes": "受け渡す紙と手前の二つの署名、代表の背後に戻ったレンの位置を確認。"
+            },
+            {
+              "panel": 12,
+              "notes": "無言の接写。金の戸口下から出た指を両手が受け、次話の補修箇所へつなぐ。"
+            }
+          ]
+        }
+      }
+    },
+    "eg-12": {
+      "scriptSha256": "3c9555168eaae2ff29048ccfca2588633485d3070fb4cef781055947948470d2",
+      "published": false,
+      "manga": {
+        "version": "eg-12-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-01T15:36:01+09:00",
+        "source": "BPC独自の新規作画。既刊・人物設定を参照した架空の場面。",
+        "review": "R127 全11枚の独立原寸検品と日英台詞の照合を完了。朝の積込みから夜行列車、川辺の別れまで。携帯の単眼、前を開けたパーカ、ザックと肩掛けの位置を前後の場面で確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-01.webp",
+            "sha256": "a93116940a090ec6fbb33818b94ad79d5e5994df1d16a7cf407a4cc6884f423e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-02.webp",
+            "sha256": "685b5b0880caf39bb6367df96f0f32bfdab94a418907eeb2afc904dd5e5317ad",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-03.webp",
+            "sha256": "910b964f35f9de006788fb6e68fa791b76965ef40e999eb40c1b1df45037c886",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-04.webp",
+            "sha256": "9a82f2e864963b8883c0e42db9fb3b33f4e4d3ee4b548145f956380a90e5cc03",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-05.webp",
+            "sha256": "622cf5affb6a64860dd6d1bcddebb8117a3df73c0bab5d4a1a1638d3fa819d1d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-06.webp",
+            "sha256": "13d924b7b33074afb97a096663501c28bc6f8321cf1642adc6901fe7cbbfae50",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-07.webp",
+            "sha256": "13975f9992d870711a4bc97f46cbd921795c4afa870b32b8d766c9c60515d70b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-08.webp",
+            "sha256": "fac6f21e3bae3b50393f0c527516607f6eecffa72db1756e139184edb0533afa",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-09.webp",
+            "sha256": "fd3638b84081b484df8c22f0a1b460e101f1a438221631cfeec1590a0a9da62a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-10.webp",
+            "sha256": "6c04b4279612fed5841284daa6ccb14d98d28bbfb542a6063abdf8a6701c36f3",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/eg-12-manga-v1/panel-11.webp",
+            "sha256": "5c260fdcc4147a50f5868ef326b2bdaf45be603d91d32013880e15361bd4ad70",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "朝のルクソール。荷台で毛布をかませた同じ箱にレンとマリアムが手を添える。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "サルマが重ねた茶碗を匙でたたく。笑うマリアムと、手首の紐を直すユースフ。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "北行き列車で、レンが繰る手帳の星のある頁にマリアムが指を挟む。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "携帯に耳を寄せるレンの顔をマリアムがのぞく。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "窓ガラスに映るマリアムの目。レンの手には角の折れた道順の紙。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "夜の列車。レンが封筒から道順の紙を離す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "カイロの工房。レンが差し出した携帯を前に職人が手を上げ、横を向く。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "川べりに腰掛けた二人。携帯で便を探すレンの膝に舞台写真。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "川べりの石段に影を伸ばし、マリアムが衣装袋を掛け直す。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "船着き場の人波越しにマリアムが振り返り、レンを呼ぶ。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "カイロの船着き場で携帯を左耳に当て、もう一度言いかけるレン。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "eg-12-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T15:36:01+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "朝の積込みから夜行列車、川辺の別れまで。携帯の単眼、前を開けたパーカ、ザックと肩掛けの位置を前後の場面で確認。",
+          "references": [
+            "eg-02-manga-v1",
+            "eg-09-manga-v1",
+            "mx-01-manga-v4"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "朝日に照らされた箱の角に毛布。二人の手が左右から荷を安定させる。"
+            },
+            {
+              "panel": 2,
+              "notes": "匙の先と器が触れる。右は紐と腕時計をしたユースフ。駅への移動後の話者はマリアム、レンの順。"
+            },
+            {
+              "panel": 3,
+              "notes": "星を記した頁を押さえる指とペンが離れ、列車の窓へ視線が抜ける。"
+            },
+            {
+              "panel": 4,
+              "notes": "耳に当てた黒い携帯は単眼で下に小さな光。最終コマと同型。"
+            },
+            {
+              "panel": 5,
+              "notes": "窓に映る目と、レンが手にする角の折れた紙が夜の車内に浮かぶ。"
+            },
+            {
+              "panel": 6,
+              "notes": "台詞10の後の無言。封筒と道順の紙の間に暗い隙間を残す。"
+            },
+            {
+              "panel": 7,
+              "notes": "工房の職人が針を置く場面。第100話と同じ構図で掌を開き、顔をそらす。"
+            },
+            {
+              "panel": 8,
+              "notes": "航空便を調べる画面と膝の写真が別々に見える。川面の反射が二人を縁取る。"
+            },
+            {
+              "panel": 9,
+              "notes": "石段の長い影と開いた前身頃、黒いシャツを確認。マリアムには衣装袋と小鞄。"
+            },
+            {
+              "panel": 10,
+              "notes": "人波越しに振り返る顔の手前を空ける。レンのフードとザックが重なる。"
+            },
+            {
+              "panel": 11,
+              "notes": "台詞18の後に無言。開いた襟と左手の電話が次の話へつながる。"
+            }
+          ]
+        }
+      }
     }
   }
 }

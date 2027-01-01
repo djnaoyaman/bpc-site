@@ -242,6 +242,16 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.deepEqual(ep.art.scenes[3].map(p=>[p.panel,!!p.afterDialogue]),[[4,false],[5,true]]);
    assert.match(ep.scenes[3].lines.at(-1).en,/teach me how to wear it/);
   }
+  if(qa.version==='eg-07-manga-v1'||qa.version==='eg-12-manga-v1'){
+   const counts=id==='eg-07'?[2,2,2,2,2,2,1,1,2,2,2,0]:[2,2,2,2,2,0,2,2,2,2,0];
+   assert.deepEqual(ep.art.scenes.map(g=>g.map(p=>p.panel)),counts.map((_,i)=>[i+1]));
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),counts);
+   if(id==='eg-12'){
+    assert.match(ep.scenes[1].text,/駅まで二人で歩いた。$/);
+    assert.deepEqual(ep.scenes[1].lines.map(l=>l.speaker),['マリアム','レン']);
+    assert.match(ep.art.scenes[1][0].alt,/ユースフ/);
+   }else assert.match(ep.art.scenes.at(-1)[0].alt,/戸口の左に古い継ぎ/);
+  }
   if(qa.version==='eg-09-manga-v1'){
    assert.deepEqual(ep.art.scenes.map(scene=>scene.map(p=>p.panel)),Array.from({length:10},(_,i)=>[i+1]));
    assert.deepEqual(ep.scenes.map(scene=>scene.lines.length),Array(10).fill(2));

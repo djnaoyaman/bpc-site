@@ -6,25 +6,29 @@
       "id": "sg-03",
       "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
       "mangaVersion": "sg-03-manga-v8",
-      "lines": 16
+      "lines": 16,
+      "held": true
     },
     {
       "id": "th-10",
       "scriptSha256": "983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759",
       "mangaVersion": "th-10-manga-v5",
-      "lines": 10
+      "lines": 10,
+      "held": true
     },
     {
       "id": "kh-05",
       "scriptSha256": "053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8",
       "mangaVersion": "kh-05-manga-v1",
-      "lines": 15
+      "lines": 15,
+      "held": true
     },
     {
       "id": "eg-08",
       "scriptSha256": "40f6e464d53300987050635bedc1f4f345761ff96b6a2c1b0c656036f2fe94db",
       "mangaVersion": "eg-08-manga-v2",
-      "lines": 18
+      "lines": 18,
+      "held": true
     },
     {
       "id": "mx-02",

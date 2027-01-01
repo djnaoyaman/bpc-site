@@ -17469,7 +17469,207 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 6,7。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "kh-06-audio-kokoro-v1-493d7d1e9a15b85f",
+        "format": "lines",
+        "verified": true,
+        "review": "二者と監督が第7行の差し替え後の全16行と7枚を照合。レイは上映場所が欲しいとレンに告げる。fight her の語尾を確認。ガラスに映るレンに返す第4行は画面外のレイ。中庭で応じる家主は第31話と同じ声。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "kh-06-l01",
+            "sceneId": "kh-06-s01",
+            "speaker": "リライト",
+            "en": "Use our version and the hall is yours.",
+            "ja": "うちの版を使うなら会場は貸す。",
+            "seconds": 2.325333,
+            "sha256": "28b89ebbda87efd96e402b755c47de0422026259f4c927ecf23584131df8f4d6",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l01.wav"
+          },
+          {
+            "lineId": "kh-06-l02",
+            "sceneId": "kh-06-s01",
+            "speaker": "スレイ・レイ",
+            "en": "No. The other people worked on it too.",
+            "ja": "いいえ。ほかの人たちも作品に関わったんです。",
+            "seconds": 2.22,
+            "sha256": "f47050485456884c36f9b65d5d1f5c507d71749a1cba5b3973b18b02595ada79",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l02.wav"
+          },
+          {
+            "lineId": "kh-06-l03",
+            "sceneId": "kh-06-s02",
+            "speaker": "夜渡り",
+            "en": "If I get you through that door, what happens to your film tomorrow?",
+            "ja": "僕が今あの扉を開けたとして、明日、君の映画はどうなる？",
+            "seconds": 4.158625,
+            "sha256": "8ef083fe0e02c7230c85a155a15527294b0cbba2e005a16e0d5b51d606cea751",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l03.wav"
+          },
+          {
+            "lineId": "kh-06-l04",
+            "sceneId": "kh-06-s02",
+            "speaker": "スレイ・レイ",
+            "en": "It won't solve anything. They can close another door.",
+            "ja": "何も解決しないよ。別の扉も閉められるから。",
+            "seconds": 2.88,
+            "sha256": "0a5ac68131fa43303a98977fc2a94c007849f352cde967f29f81dbe4187e7a93",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l04.wav"
+          },
+          {
+            "lineId": "kh-06-l05",
+            "sceneId": "kh-06-s02",
+            "speaker": "夜渡り",
+            "en": "Then we find a door they don't own.",
+            "ja": "じゃあ、あの人たちの持ち物じゃない扉を探そう。",
+            "seconds": 2.453333,
+            "sha256": "5435f47941e87df4b096756c31f8755eca256f5f0fca00c22847d94827e0e61c",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l05.wav"
+          },
+          {
+            "lineId": "kh-06-l06",
+            "sceneId": "kh-06-s03",
+            "speaker": "レン",
+            "en": "What would make things easier for you right now?",
+            "ja": "今、どうすれば少し楽になる？",
+            "seconds": 2.730667,
+            "sha256": "d69727ce4ce03f9badea9c9284eefdb778996777a919b19c73b2dd0a6ea8affa",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l06.wav"
+          },
+          {
+            "lineId": "kh-06-l07",
+            "sceneId": "kh-06-s03",
+            "speaker": "スレイ・レイ",
+            "en": "I need a place to show the film, not someone to fight her.",
+            "ja": "上映場所がほしいの。彼女と戦ってくれる人じゃない。",
+            "seconds": 3.280333,
+            "sha256": "1788a8c5371a29b32b92295f63d6ba252d3faa28a35bc1bd2ad2c8bd611ec8a3",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l07.wav"
+          },
+          {
+            "lineId": "kh-06-l08",
+            "sceneId": "kh-06-s03",
+            "speaker": "レン",
+            "en": "What would you need to pay for if we found one?",
+            "ja": "場所が見つかったら、何にお金が必要？",
+            "seconds": 2.582,
+            "sha256": "0b56edbad578135443eea37b5b5c316394e0155a7710dfcd98719ff7fe49a349",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l08.wav"
+          },
+          {
+            "lineId": "kh-06-l09",
+            "sceneId": "kh-06-s03",
+            "speaker": "スレイ・レイ",
+            "en": "Transport, a technician, and something to thank the people who lend us the space.",
+            "ja": "運搬費、技術者への報酬、それから場所を貸してくれる人へのお礼ね。",
+            "seconds": 4.735,
+            "sha256": "9fde5634a8a23750eca4b2c5b8acbcc34c4b0e905953d21e751f9431460165fe",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l09.wav"
+          },
+          {
+            "lineId": "kh-06-l10",
+            "sceneId": "kh-06-s04",
+            "speaker": "レン",
+            "en": "Would it be possible to show a short film in your courtyard?",
+            "ja": "お宅の中庭で短編を上映できないでしょうか？",
+            "seconds": 3.605333,
+            "sha256": "cabc3e28f3febe5baed9f7917221da772d80bb0329f6640c4e061b983a83d432",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l10.wav"
+          },
+          {
+            "lineId": "kh-06-l11",
+            "sceneId": "kh-06-s04",
+            "speaker": "家主",
+            "en": "Come and see it first. I need to ask the people next door.",
+            "ja": "まず見においで。お隣にも聞かないとね。",
+            "seconds": 3.148917,
+            "sha256": "5edbf7e5453d688582e126cf862fad1e952c12eccaee2657769c0e6f298c2ace",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l11.wav"
+          },
+          {
+            "lineId": "kh-06-l12",
+            "sceneId": "kh-06-s05",
+            "speaker": "チェンダ",
+            "en": "What if we keep the show short enough to finish before bedtime?",
+            "ja": "子どもが寝る前に終わる長さにしたらどう？",
+            "seconds": 3.221333,
+            "sha256": "d3d29fe8dd8040d09aceba83d20a9adf6d907ef1325c786f2efb4824bb9b9e68",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l12.wav"
+          },
+          {
+            "lineId": "kh-06-l13",
+            "sceneId": "kh-06-s05",
+            "speaker": "家主",
+            "en": "That sounds reasonable. Let's try it tomorrow.",
+            "ja": "それならいいね。明日やってみよう。",
+            "seconds": 2.660875,
+            "sha256": "28887283018863194b6e78d032b23a874bda0b0290f00c98f2fac0b46d5da471",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l13.wav"
+          },
+          {
+            "lineId": "kh-06-l14",
+            "sceneId": "kh-06-s06",
+            "speaker": "家主",
+            "en": "How many chairs do you think we'll need?",
+            "ja": "椅子は何脚くらい必要かな？",
+            "seconds": 1.898333,
+            "sha256": "16197dc9fc2d7398ab764ff33e6fd928f1665a489513d5fc9192431d6d034e77",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l14.wav"
+          },
+          {
+            "lineId": "kh-06-l15",
+            "sceneId": "kh-06-s06",
+            "speaker": "スレイ・レイ",
+            "en": "Let's start with twenty. If the space allows it, we'll add a few more.",
+            "ja": "まず二十脚。場所に余裕があれば少し足しましょう。",
+            "seconds": 3.76,
+            "sha256": "c945f42f1cb8384e99091337e5d37fe29070b82c2bb74694ecc93da2f5ee1c03",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l15.wav"
+          },
+          {
+            "lineId": "kh-06-l16",
+            "sceneId": "kh-06-s06",
+            "speaker": "レン",
+            "en": "I'll help carry them over. Just tell me where from.",
+            "ja": "運ぶのは手伝います。どこから運べばいいか教えてください。",
+            "seconds": 3.136,
+            "sha256": "bb5ebb755a063bb275d6b819594f0967664b1cb9a077e67f372d6ac7f8bd77ae",
+            "path": "rewrite/versions/kh-06-audio-kokoro-v1-493d7d1e9a15b85f/kh-06-l16.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T19:59:26+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "kh-06-l01",
+            "kh-06-l02",
+            "kh-06-l03",
+            "kh-06-l04",
+            "kh-06-l05",
+            "kh-06-l06",
+            "kh-06-l07",
+            "kh-06-l08",
+            "kh-06-l09",
+            "kh-06-l10",
+            "kh-06-l11",
+            "kh-06-l12",
+            "kh-06-l13",
+            "kh-06-l14",
+            "kh-06-l15",
+            "kh-06-l16"
+          ],
+          "mediaSha256": "b82fe4d83a183c7b6eae17c9837904b9aa0a53c982c68154851aae1ef9341cc3"
+        },
+        "offscreenLines": [
+          "kh-06-l04"
+        ]
+      }
     },
     "kh-07": {
       "scriptSha256": "88e36d0ae7a2f724c17ef384ab3ba9b7236e4bc0f57ed631643192f291d09a2e",
@@ -18613,7 +18813,204 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 5。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "kh-09-audio-kokoro-v1-988f615c184253f3",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者と監督が全16行を聴き8枚と照合。撮影者が桟橋の思い出を語る第6行で people と who が一息でつながる。写真を家族に残したいという願いをレンが聞き、最後は無言で手帳を開く。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "kh-09-l01",
+            "sceneId": "kh-09-s01",
+            "speaker": "レン",
+            "en": "Which of these fruits would you take as a small gift?",
+            "ja": "手土産にするなら、この中ではどれがいいですか？",
+            "seconds": 3.029333,
+            "sha256": "977ec93a3675327fd1eaf914d5ee0a1083122bb8a6609e1f75028d0bc34c5e96",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l01.wav"
+          },
+          {
+            "lineId": "kh-09-l02",
+            "sceneId": "kh-09-s01",
+            "speaker": "店員",
+            "en": "These are nice and ripe today.",
+            "ja": "今日はこれがよく熟れてるよ。",
+            "seconds": 1.844,
+            "sha256": "de501eb05c0098c3ee7de56ffba9036bef8070946581337c38163ff4e36d2127",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l02.wav"
+          },
+          {
+            "lineId": "kh-09-l03",
+            "sceneId": "kh-09-s02",
+            "speaker": "ヴァンナック",
+            "en": "It might have been farther downstream than I remember.",
+            "ja": "覚えてる場所より下流にあったかもしれない。",
+            "seconds": 3.396667,
+            "sha256": "db4a24a9660e5f723ddee830661c08fa2455207540a9d504fe3004028717760a",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l03.wav"
+          },
+          {
+            "lineId": "kh-09-l04",
+            "sceneId": "kh-09-s02",
+            "speaker": "スレイ・レイ",
+            "en": "That's why we came. Let's hear from the person who took the picture.",
+            "ja": "だから来たんだよ。撮った本人から話を聞こう。",
+            "seconds": 3.53,
+            "sha256": "1a862dfb40a259f53892521ef91d4b5927ebf78c713af1fd6f26ccf5f3c04677",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l04.wav"
+          },
+          {
+            "lineId": "kh-09-l05",
+            "sceneId": "kh-09-s03",
+            "speaker": "スレイ・レイ",
+            "en": "What do you remember most about that place?",
+            "ja": "あの場所で一番よく覚えていることは何ですか？",
+            "seconds": 1.93,
+            "sha256": "c9c883b6a7951753ae4436b0c9dfa00fa4232a9d7b6fc94bd5d20aeb55d6f6f7",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l05.wav"
+          },
+          {
+            "lineId": "kh-09-l06",
+            "sceneId": "kh-09-s03",
+            "speaker": "撮影者",
+            "en": "The people who waited there every morning.",
+            "ja": "毎朝あそこで待っていた人たちだね。",
+            "seconds": 2.483958,
+            "sha256": "c28fba0aae838c48717368d3fd786182114fe70b7c7b2a639fc9eb3a07393098",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l06.wav"
+          },
+          {
+            "lineId": "kh-09-l07",
+            "sceneId": "kh-09-s04",
+            "speaker": "レン",
+            "en": "May I look at what's written on the back?",
+            "ja": "裏に書いてあるものを見てもいいですか？",
+            "seconds": 2.474667,
+            "sha256": "9d97f5027928bc045f81afba776f917683f548810c0f1cc1c17a87898c8e4cf7",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l07.wav"
+          },
+          {
+            "lineId": "kh-09-l08",
+            "sceneId": "kh-09-s04",
+            "speaker": "撮影者",
+            "en": "Yes, but please don't photograph it.",
+            "ja": "見ていいよ。でも写真には撮らないでね。",
+            "seconds": 2.564667,
+            "sha256": "4688484048eb0cba2393e3664503abd790b8a040ea38643050fa38539ec5d74f",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l08.wav"
+          },
+          {
+            "lineId": "kh-09-l09",
+            "sceneId": "kh-09-s05",
+            "speaker": "レン",
+            "en": "I keep seeing a pattern where there may not be one.",
+            "ja": "何のつながりもないかもしれないのに、つい結びつけて考えちゃうんだ。",
+            "seconds": 3.264,
+            "sha256": "32bf6347ec24532523d13b602f0e882e751e20c225c0e08db5221340d0f52581",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l09.wav"
+          },
+          {
+            "lineId": "kh-09-l10",
+            "sceneId": "kh-09-s05",
+            "speaker": "ヴァンナック",
+            "en": "Then write down what you've actually seen, not what you think it means.",
+            "ja": "じゃあ実際に見たことを書けばいい。どういう意味かって推測じゃなくてね。",
+            "seconds": 4.348667,
+            "sha256": "d5539aad72564eaabf2428f5f13ecff9bbd3ba78a3741f13c4dd74768210c817",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l10.wav"
+          },
+          {
+            "lineId": "kh-09-l11",
+            "sceneId": "kh-09-s06",
+            "speaker": "撮影者",
+            "en": "That's where I was going to send it.",
+            "ja": "そいつを送ろうと思ってた先だよ。",
+            "seconds": 2.24,
+            "sha256": "79894eaf05d294f91f4733484d5df1d4306ffce5c1adf3aaf15fb56301236f65",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l11.wav"
+          },
+          {
+            "lineId": "kh-09-l12",
+            "sceneId": "kh-09-s06",
+            "speaker": "レン",
+            "en": "What stopped you?",
+            "ja": "どうして送らなかったんですか？",
+            "seconds": 1.322667,
+            "sha256": "f3799f00a1ee8e51b8808d813b3627dc24a89cb429cde7ff5224ff965c3ff49b",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l12.wav"
+          },
+          {
+            "lineId": "kh-09-l13",
+            "sceneId": "kh-09-s07",
+            "speaker": "撮影者",
+            "en": "Are you going there too?",
+            "ja": "君もそこへ行くのかい？",
+            "seconds": 1.898667,
+            "sha256": "9ec4019947503d71767ee11ab637da5497ebfea2a70de257a1d5c574cfbdb2e8",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l13.wav"
+          },
+          {
+            "lineId": "kh-09-l14",
+            "sceneId": "kh-09-s07",
+            "speaker": "レン",
+            "en": "Maybe. You've given me another reason to go.",
+            "ja": "たぶん。行きたい理由がまた一つできました。",
+            "seconds": 2.981292,
+            "sha256": "9fa943f57b98a035652c591748e4fae4e80b7cb58fcd2722ef62eb8fbff97cfe",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l14.wav"
+          },
+          {
+            "lineId": "kh-09-l15",
+            "sceneId": "kh-09-s07",
+            "speaker": "撮影者",
+            "en": "If you go, don't just take pictures. Sit down somewhere and listen.",
+            "ja": "行ったら写真ばっかり撮ってないで、どこかに座って耳を澄ましてごらん。",
+            "seconds": 4.224667,
+            "sha256": "3b7976530b9f0e32106eac780978d216aa84f31f5a3b329e6827fc0fdfe5f989",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l15.wav"
+          },
+          {
+            "lineId": "kh-09-l16",
+            "sceneId": "kh-09-s07",
+            "speaker": "レン",
+            "en": "I'll remember that.",
+            "ja": "覚えておきます。",
+            "seconds": 1.493333,
+            "sha256": "915a68ac2226499f0319a4b2b4cd7e56eb43eb2856deace2122beff8a3b91e17",
+            "path": "rewrite/versions/kh-09-audio-kokoro-v1-988f615c184253f3/kh-09-l16.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T19:59:26+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "kh-09-l01",
+            "kh-09-l02",
+            "kh-09-l03",
+            "kh-09-l04",
+            "kh-09-l05",
+            "kh-09-l06",
+            "kh-09-l07",
+            "kh-09-l08",
+            "kh-09-l09",
+            "kh-09-l10",
+            "kh-09-l11",
+            "kh-09-l12",
+            "kh-09-l13",
+            "kh-09-l14",
+            "kh-09-l15",
+            "kh-09-l16"
+          ],
+          "mediaSha256": "fb38b7c527a1885fac4a71a31c4ca4e6c2caa7064d883319fcba8921608d4fa3"
+        }
+      }
     },
     "kh-10": {
       "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",

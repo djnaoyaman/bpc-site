@@ -140,6 +140,25 @@ def require_fields(docs):
     need(not errors, 'Use original independent listening workbench exports. Do not convert notes. ' + ' / '.join(errors))
 
 
+def check_trace(row, duration):
+    # Browser evidence supplements the independent originals. A trace cannot prove listening.
+    if 'playbackTrace' not in row:
+        return  # Legacy and non-browser exports require separate source verification.
+    t = row['playbackTrace']
+    msg = 'Invalid playback trace'
+    need(isinstance(t,dict) and t.get('method') == 'media-time-v1'
+         and isinstance(t.get('intervals'),list) and t['intervals'], msg)
+    total = end = 0.
+    for pair in t['intervals']:
+        need(isinstance(pair,list) and len(pair)==2 and
+             all(type(x) in (float,int) and 0 <= x <= duration+.00501 for x in pair), msg)
+        a,b = pair
+        need(a >= end and 0 < b-a < 1.5, msg)
+        end = b
+        total += b-a
+    need(math.floor(total*100+.5)/100 == row['playbackObservedSeconds'], msg)
+
+
 def validate(data, docs):
     require_fields(docs)
     need(data['schema'] == 1 and data['status'] == STATUS and len(docs) == 2, 'Two independent drafts required')
@@ -175,6 +194,7 @@ def validate(data, docs):
             need(type(played) in (int,float) and math.isfinite(played)
                  and max(c['seconds']-.35,c['seconds']*.9)-.00501 <= played <= c['seconds']+.00501,
                  'Invalid observed playback')
+            check_trace(r,c['seconds'])
             need(datetime.fromisoformat(r['reviewedAt'].replace('Z','+00:00')).tzinfo is not None, 'Invalid review time')
             who(r['reviewer'])
             rows[k] = r
@@ -346,6 +366,14 @@ def self_test():
             assert key in str(err)
             continue
         raise AssertionError('Accepted missing '+key)
+    tr = copy.deepcopy(b)
+    tr['records'][0]['playbackTrace'] = dict(method='media-time-v1',intervals=[[0,.4],[.4,1]])
+    validate(d,[a,tr])
+    for bad in [None, [], [[0,.4],[.3,.9]], [[0,.5]], [[0,True]], [[0,1.3]], [[1,0]]]:
+        tr['records'][0]['playbackTrace']['intervals']=bad
+        try: validate(d,[a,tr])
+        except ValueError as err: assert 'Invalid playback trace' in str(err)
+        else: raise AssertionError('Invalid playback trace accepted')
     multi = copy.deepcopy(d)
     multi['episodes'][0]['clips'].append({**c,'lineId':'sg-01-l02'})
     docs = copy.deepcopy([a,b])

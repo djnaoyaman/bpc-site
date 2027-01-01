@@ -657,6 +657,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(release.audio.assets[3].speaker,'受付係');
    assert.equal(mediaDigest(release),'e75fb3eab8dbbe8bf2d4871f22cd5d8506eda6bc501ab157dcb87f84f9f5339b','kh-03 reviewed panels and revised audio');
   }
+  if(id==='kh-09'&&release.audio.version==='kh-09-audio-kokoro-v1-988f615c184253f3'){
+   assert.equal(mediaDigest(release),'fb38b7c527a1885fac4a71a31c4ca4e6c2caa7064d883319fcba8921608d4fa3','kh-09 reviewed panels and revised audio');
+  }
+  if(id==='kh-06'&&release.audio.version==='kh-06-audio-kokoro-v1-493d7d1e9a15b85f'){
+   assert.deepEqual(release.audio.offscreenLines,['kh-06-l04']);
+   assert.deepEqual([3,10,12,13].map(i=>release.audio.assets[i].speaker),['スレイ・レイ','家主','家主','家主']);
+   assert.equal(mediaDigest(release),'b82fe4d83a183c7b6eae17c9837904b9aa0a53c982c68154851aae1ef9341cc3','kh-06 reviewed panels and revised audio');
+  }
   if(id==='sg-04'&&release.audio.version==='sg-04-audio-kokoro-v1-ad2ee800c581724c'){
    assert.equal(mediaDigest(release),'e61ee508a9307e64baf360a09855a5fe45a95bb5f0c55da68aba2308b830dd2b','sg-04 reviewed 8 panels and 16 clips, including revised responses 10 and 13');
   }

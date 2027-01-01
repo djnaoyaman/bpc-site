@@ -203,6 +203,7 @@ const checks = ["pronunciation", "naturalness", "identity", "sync"];
 const reviews = new Map();
 const audio = get("audio");
 let blindText = "";
+let playbackTicks = [];
 let idx = 0, played = false, revealed = false, playing = false, prior = 0, total = 0;
 function say(s){get("msg").textContent=s}
 // Mirror heard() for English dialogue. Never change the blind text or recommendation.
@@ -225,8 +226,21 @@ function validTime(t,d){
   return Number.isFinite(t)&&Number.isFinite(d)&&d>0&&t>0&&
     t>=Math.max(d-.35,d*.9)-.00501&&t<=d+.00501;
 }
+function validTrace(r,d){
+  if(!("playbackTrace" in r))return true; // Legacy exports need separate provenance checks.
+  const t=r.playbackTrace;
+  if(t?.method!=="media-time-v1"||!Array.isArray(t.intervals)||!t.intervals.length)return false;
+  let end=0, sum=0;
+  for(const pair of t.intervals){
+    if(!Array.isArray(pair)||pair.length!==2||!pair.every(Number.isFinite))return false;
+    const [a,b]=pair;
+    if(a<end||b<=a||b-a>=1.5||b>d+.00501)return false;
+    end=b; sum+=b-a;
+  }
+  return Math.round(sum*100)/100===r.playbackObservedSeconds;
+}
 function clearPass(){
-  played=false; total=0; get("reveal").disabled=true;
+  played=false; total=0; playbackTicks=[]; get("reveal").disabled=true;
   get("measured").textContent="再生未確認。等速で最初から最後まで聴いてください。";
 }
 function openLine(){
@@ -251,7 +265,10 @@ audio.addEventListener("volumechange",()=>{if(audio.muted||audio.volume===0)clea
 audio.addEventListener("ratechange",()=>{if(audio.playbackRate!==1)clearPass()});
 function observeTime(){
   const dt=audio.currentTime-prior;
-  if(playing&&!audio.muted&&audio.volume>0&&audio.playbackRate===1&&dt>0&&dt<1.5)total+=dt;
+  if(playing&&!audio.muted&&audio.volume>0&&audio.playbackRate===1&&dt>0&&dt<1.5){
+    playbackTicks.push([prior,audio.currentTime]);
+    total+=dt;
+  }
   prior=audio.currentTime;
 }
 audio.addEventListener("timeupdate",observeTime);
@@ -292,7 +309,8 @@ function record(recommendation){
   if(previous && !matchesScript(previous.heard,c.en)){
     say("字句保留の原票を保護しています。別の版の検品は新しい検品画面で行ってください。");return;
   }
-  reviews.set(key(c),{...proof(c),reviewer,heard,notes,checks:flags,attested:true,recommendation,playbackObservedSeconds:Math.round(total*100)/100,reviewedAt:new Date().toISOString()});
+  reviews.set(key(c),{...proof(c),reviewer,heard,notes,checks:flags,attested:true,recommendation,playbackObservedSeconds:Math.round(total*100)/100,
+    playbackTrace:{method:"media-time-v1",intervals:playbackTicks.slice()},reviewedAt:new Date().toISOString()});
   if(idx<lines.length-1){idx++;openLine()}else{progress();say("下書き保存。最終承認ではありません。")}
 }
 get("accept").onclick=()=>record("accept");
@@ -323,7 +341,7 @@ get("resume").onchange=async event=>{
       if(!c||staged.has(key(r))||!same(r.panelCues,c.scene.panelCues)||!Object.entries(proof(c)).every(([k,v])=>same(r[k],v))||
          !["accept","revise"].includes(r.recommendation)||typeof r.reviewer!=="string"||!r.reviewer.trim()||
          typeof r.heard!=="string"||!r.heard.trim()||typeof r.notes!=="string"||r.attested!==true||
-         !validTime(r.playbackObservedSeconds,c.seconds)||!r.checks||
+         !validTime(r.playbackObservedSeconds,c.seconds)||!validTrace(r,c.seconds)||!r.checks||
          !checks.every(k=>typeof r.checks[k]==="boolean")||(r.recommendation==="accept"&&!checks.every(k=>r.checks[k]))||
          (r.recommendation==="revise"&&!r.notes.trim()))throw Error("Stale, duplicated or incomplete draft");
       staged.set(key(r),r);

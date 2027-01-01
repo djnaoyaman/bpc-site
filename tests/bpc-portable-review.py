@@ -162,6 +162,13 @@ with tempfile.TemporaryDirectory() as tmp:
                 raise AssertionError((engine, "playback did not unlock", state, page.inner_text("#msg"), errors))
             assert "通し再生を確認" in page.inner_text("#measured")
             assert page.evaluate("validTime(1,1) && !validTime(.01,1) && !validTime(1.1,1)")
+            assert page.evaluate("""() => {
+                const proof={playbackObservedSeconds:Math.round(total*100)/100,
+                  playbackTrace:{method:'media-time-v1',intervals:playbackTicks}};
+                return playbackTicks.length>0 && validTrace(proof,audio.duration) &&
+                  !validTrace({...proof,playbackObservedSeconds:0},audio.duration) &&
+                  !validTrace({...proof,playbackTrace:{method:'media-time-v1',intervals:[]}},audio.duration);
+            }""")
             page.click("#reveal")
             assert page.locator("#context").is_hidden()
             page.fill("#heard", "SILENT TEST ONLY")
@@ -177,6 +184,7 @@ with tempfile.TemporaryDirectory() as tmp:
                 !matchesScript("like", "liked") && !matchesScript("could’ve","could have") &&
                 !matchesScript("Lina", "Lena") && !matchesScript("...", "...")""")
             page.click("#next")
+            assert page.evaluate("playbackTicks.length===0")
             assert not page.locator("#match").text_content()
             assert "再生未確認" in page.inner_text("#measured")
             assert page.locator("#heard").is_editable() and not page.input_value("#heard")

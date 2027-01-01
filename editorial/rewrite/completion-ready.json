@@ -24,20 +24,6 @@
       "held": true
     },
     {
-      "id": "kh-06",
-      "scriptSha256": "60f0e74c5fa86676be6c7a45725c66cb8673cd758f1bb0c0e652604679f0e2f3",
-      "mangaVersion": "kh-06-manga-v1",
-      "lines": 16,
-      "held": true
-    },
-    {
-      "id": "kh-09",
-      "scriptSha256": "c92fde3659c7fa55e5a6b95a5e753e6a60bdcf3fa28e4b509475999384879439",
-      "mangaVersion": "kh-09-manga-v1",
-      "lines": 16,
-      "held": true
-    },
-    {
       "id": "kh-10",
       "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
       "mangaVersion": "kh-10-manga-v1",

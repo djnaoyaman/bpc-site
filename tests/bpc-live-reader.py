@@ -44,7 +44,7 @@ core_hash = {url: hashlib.sha256((ROOT/p).read_bytes()).hexdigest()
 api = 'https://api.github.com/repos/'+REPO+'/actions/runs?event=dynamic&branch=main&per_page=20'
 req = Request(api,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
                            'Accept':'application/vnd.github+json'})
-for _ in range(30):
+for _ in range(72):
     with urlopen(req,timeout=15) as f:
         pages = [x for x in json.load(f)['workflow_runs'] if x['name']=='pages build and deployment']
     if any(x['head_sha']==SHA for x in pages):

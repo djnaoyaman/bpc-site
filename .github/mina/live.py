@@ -63,7 +63,7 @@ def wait_for_pages():
     sha=os.environ['GITHUB_SHA']
     endpoint='https://api.github.com/repos/'+repo+'/actions/runs?event=dynamic&branch=main&per_page=20'
     req=Request(endpoint,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
-    for _ in range(24):
+    for _ in range(72 if name=='bpc-site' else 24):
         with urlopen(req,timeout=15) as result:
             runs=json.load(result)['workflow_runs']
         pages=[r for r in runs if r['name']=='pages build and deployment']

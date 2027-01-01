@@ -275,6 +275,15 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     }else assert.match(ep.art.scenes[1][0].alt,/ユースフ/);
    }else assert.match(ep.art.scenes.at(-1)[0].alt,/戸口の左に古い継ぎ/);
   }
+  if(qa.version==='kh-10-manga-v2'){
+   const old=release.previousManga.find(m=>m.version==='kh-10-manga-v1');
+   assert.equal(old.scriptSha256,release.scriptSha256);
+   assert.deepEqual(old.scenes,release.manga.scenes);
+   assert.deepEqual(release.manga.assets.filter((p,i)=>p.sha256!==old.assets[i].sha256).map(p=>p.panel),[6]);
+   assert.equal(release.manga.assets[5].sha256,'5f108d13382bb498e5ca965b94bbd325d1869a1cf0602f1e24f0481cd0b20cc7');
+   assert.deepEqual(ep.scenes[5].lines.map(l=>l.speaker),['レン','家主']);
+   assert.deepEqual(ep.scenes[6].lines.map(l=>l.speaker),['男性','友人']);
+  }
   if(qa.version==='bo-03-manga-v1'){
    assert.deepEqual(ep.scenes.map(s=>s.lines.length),[2,2,2,3,2,2,2,2,2,0]);
    assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>[p.panel,p.beforeLine??0])),[[[1,0]],[[2,0]],[[3,0],[4,1]],[[5,0]],[[6,0]],[[7,0]],[[8,0]],[[9,0]],[[10,0]],[[11,0]]]);

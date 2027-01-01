@@ -73,6 +73,15 @@ export function productionPlan(sources,boards,release,auditions,digest,exists,re
  }
  const artPriority=['eg-01','eg-02','ma-05','ma-08','ma-09'];
  const pick=ids=>jobs.filter(j=>ids.includes(j.id)&&!j.mangaManifestPass).sort((a,b)=>ids.indexOf(a.id)-ids.indexOf(b.id)).map(j=>j.id);
+ // Recover the gap between a release commit and post-deploy confirmation.
+ // Read-only. Never infer a successful deployment or manufacture an approval here.
+ const verifyPublicFirst=jobs.filter(j=>j.mangaManifestPass&&j.audioManifestPass&&!j.publicManifestPass).map(j=>j.id);
+ const pendingPublicChecks=verifyPublicFirst.map(id=>{
+  const {scriptSha256,manga,audio}=release.episodes[id];
+  return {id,scriptSha256,mangaVersion:manga.version,audioVersion:audio.version,
+   panels:manga.assets.length,lines:audio.assets.length,mediaSha256:audio.approval?.mediaSha256,
+   url:'https://djnaoyaman.github.io/bpc-site/rewrite/#'+id};
+ });
  const completionBacklog=jobs.filter(j=>j.mangaManifestPass&&!j.audioManifestPass);
  const shortestFirst=(a,b)=>a.pairs-b.pairs||a.id.localeCompare(b.id);
  // A recent, explicitly reconciled repair may replace a stale/missing audition summary.
@@ -114,7 +123,7 @@ export function productionPlan(sources,boards,release,auditions,digest,exists,re
  const art=jobs.filter(j=>!j.mangaManifestPass&&!firstArt.includes(j.id)).map(j=>j.id);
  const candidateAudio=jobs.filter(j=>!j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
  const render=jobs.filter(j=>!j.mangaManifestPass&&!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
- return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},completionBatches,lanes:{repairedCandidateFirst:readyFirst,heldReadyCandidates:heldReady,staleReadyCandidates:staleReady,completedReadyCandidates:completedReady,listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
+ return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},pendingPublicChecks,completionBatches,lanes:{verifyPublicFirst,repairedCandidateFirst:readyFirst,heldReadyCandidates:heldReady,staleReadyCandidates:staleReady,completedReadyCandidates:completedReady,listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
 }
 // Regression cases exercise existing data without touching the source or manifests.
 export function selfTestProductionPlan(sources,boards,release,auditions,digest,exists,ready={schema:1,episodes:[]}){
@@ -160,6 +169,19 @@ export function selfTestProductionPlan(sources,boards,release,auditions,digest,e
  const open=valid.jobs.find(j=>j.mangaManifestPass&&!j.audioManifestPass&&!j.privateAuditionCandidate);
  const done=valid.jobs.find(j=>j.publicManifestPass)??valid.jobs.find(j=>j.audioManifestPass);
  const item=j=>({id:j.id,scriptSha256:j.scriptSha256,mangaVersion:release.episodes[j.id].manga.version,lines:j.pairs});
+ if(done){
+  const candidate=clone(release);
+  candidate.episodes[done.id].published=false;
+  const resumed=check(boards,candidate,auditions,exists,ready);
+  const ids=resumed.lanes.verifyPublicFirst;
+  const entry=resumed.pendingPublicChecks.filter(x=>x.id===done.id);
+  const expected=resumed.jobs.filter(j=>j.mangaManifestPass&&j.audioManifestPass&&!j.publicManifestPass).map(j=>j.id);
+  if(ids.join()!==expected.join()||entry.length!==1||entry[0].lines!==candidate.episodes[done.id].audio.assets.length||
+     entry[0].mangaVersion!==candidate.episodes[done.id].manga.version||entry[0].audioVersion!==candidate.episodes[done.id].audio.version||
+     resumed.jobs.find(j=>j.id===done.id).tasks.join()!=='browser-and-release-verification'||
+     valid.jobs.some(j=>j.publicManifestPass&&valid.lanes.verifyPublicFirst.includes(j.id)))throw Error('Post-deploy recovery mismatch');
+  tests.push('post-deploy recovery exact, no duplicate production, no automatic completion');
+ }
  if(open&&done){
   const fixture={schema:1,episodes:[item(open),item(done)]};
   const repaired=check(boards,release,auditions,exists,fixture);

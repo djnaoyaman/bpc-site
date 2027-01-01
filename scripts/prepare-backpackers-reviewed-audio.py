@@ -172,6 +172,14 @@ def validate(data, docs):
             if ep['id'] in {'kh-06','kh-07','kh-10'} and c.get('speaker') == '家主':
                 need(c.get('voiceIdentity') == '上映会の中庭の家主' and
                      c.get('candidateVoice') == 'af_aoede', 'Recast courtyard host: ' + c['lineId'])
+            if ep['id']=='kh-10' and (c['lineId']=='kh-10-l19' or c.get('speaker')=='友人'):
+                # Scene 7 identifies the seated friend as a man, distinct from the caller.
+                voice = c.get('candidateVoice') or ''
+                need(c['lineId']=='kh-10-l19' and c.get('speaker')=='友人'
+                     and c.get('voiceIdentity')=='きしむ椅子を気に入った友人'
+                     and voice.startswith(('am_', 'bm_'))
+                     and all(x.get('candidateVoice')!=voice for x in ep['clips'] if x is not c),
+                     'Recast seated friend: ' + c['lineId'])
             clips[k] = ep, c
     need(clips, 'No clips')
     passed = []
@@ -335,6 +343,16 @@ def self_test():
             try: validate(old,[a,b])
             except ValueError as err: assert 'Recast courtyard host' in str(err)
             else: raise AssertionError('Unmatched courtyard voice accepted')
+    for old_voice in ('af_alloy', '', 'bm_fable'):
+        old=copy.deepcopy(d)
+        ep10=old['episodes'][0]
+        ep10['id']='kh-10'
+        ep10['clips'][0].update(episode='kh-10', lineId='kh-10-l19', speaker='友人',
+                                voiceIdentity='きしむ椅子を気に入った友人', candidateVoice=old_voice)
+        ep10['clips'].append(dict(c,episode='kh-10',lineId='kh-10-l18',speaker='男性',candidateVoice='bm_fable'))
+        try: validate(old,[a,b])
+        except ValueError as err: assert 'Recast seated friend' in str(err)
+        else: raise AssertionError('Seated friend mismatch accepted')
     timed=copy.deepcopy(d)
     timed['episodes'][0]['scenes'][c['sceneId']]['panelCues']=[[1,1]]
     try: validate(timed,[a,b])

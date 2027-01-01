@@ -19021,65 +19021,61 @@
     "kh-10": {
       "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
       "manga": {
-        "version": "kh-10-manga-v1",
+        "version": "kh-10-manga-v2",
         "format": "panels",
-        "verified": true,
-        "checkedAt": "2026-12-28T04:02:33+09:00",
-        "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
-        "review": "KH06の試写、KH07の電話、KH09の顔と比較。夕日の墨の肩と銀灰の裾、左の一房、手帳のV字と修理した縦桟の椅子、脇口の別席、上映開始の光を通読。3・4は再作画し鉛筆の混同を解消。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-01.webp",
             "sha256": "fb49b3b9d456665f36f6f87d4f0f371d80efd14ab35590a89acb69d9fa6fdd36",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-02.webp",
             "sha256": "66f5c12a3cfac963530cb04cd618d672397679682c5b2b42bef18525a0b3ebd3",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-03.webp",
             "sha256": "ba662deaba7ac442bdb167df94dd48d1769c24ae86da5d4b127547c11e04930c",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-04.webp",
             "sha256": "7da780f9c8649d68c9689cb66bda9220cb9a3a46c437a2740ea635dbf59ad5ec",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-05.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-05.webp",
             "sha256": "da654030065cf425eb03274648906ba0ff45b87bd0c5f918ab221a04007aa89e",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-06.webp",
-            "sha256": "8a78b681a0151374960c1110b15bae4b488d5d23d3a4fc4e00853f49d63ad947",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-06.webp",
+            "sha256": "5f108d13382bb498e5ca965b94bbd325d1869a1cf0602f1e24f0481cd0b20cc7",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-07.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-07.webp",
             "sha256": "fc848723608e3c7bcf119e54429d6b6d1c0b4f1c636e2291dd5a8c1200b9d1e4",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/kh-10-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/kh-10-manga-v2/panel-08.webp",
             "sha256": "8d885449fa5620a92bac9d0c327b6795598adbd3ec517fc38618f3d0a14f158f",
             "width": 1536,
             "height": 1024
@@ -19135,11 +19131,15 @@
             }
           ]
         ],
+        "verified": true,
+        "checkedAt": "2027-01-01T20:12:13+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
+        "review": "R131 独立原寸検品。家主が壁際を指す。低い髷と前掛け、腰の格子布を第30・31・35話と照合。奥の試写は第35話につながる桟橋。第17行は家主の口元が見える。第7場では友人が両足を浮かせ、男性が椅子に耳を寄せる。",
         "artDirection": {
           "revision": "noir-r16",
-          "version": "kh-10-manga-v1",
+          "version": "kh-10-manga-v2",
           "status": "pass",
-          "checkedAt": "2026-12-28T04:02:33+09:00",
+          "checkedAt": "2027-01-01T20:12:13+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -19150,12 +19150,15 @@
             7,
             8
           ],
-          "notes": "KH06の試写、KH07の電話、KH09の顔と比較。夕日の墨の肩と銀灰の裾、左の一房、手帳のV字と修理した縦桟の椅子、脇口の別席、上映開始の光を通読。3・4は再作画し鉛筆の混同を解消。",
+          "notes": "家主が壁際を指す。低い髷と前掛け、腰の格子布を第30・31・35話と照合。奥の試写は第35話につながる桟橋。第17行は家主の口元が見える。第7場では友人が両足を浮かせ、男性が椅子に耳を寄せる。",
           "references": [
-            "kh-06-manga-v1/panel-01",
-            "kh-06-manga-v1/panel-06",
-            "kh-07-manga-v1/panel-07",
-            "kh-09-manga-v1/panel-01",
+            "kh-06-manga-v1/panel-04",
+            "kh-06-manga-v1/panel-05",
+            "kh-07-manga-v1/panel-03",
+            "kh-07-manga-v1/panel-06",
+            "kh-11-manga-v1/panel-08",
+            "kh-11-manga-v1/panel-02",
+            "kh-10-manga-v1/panel-06",
             "kh-04-costume-study-v2/model"
           ],
           "axes": {
@@ -19169,40 +19172,225 @@
           "panelNotes": [
             {
               "panel": 1,
-              "notes": "低い目線を木脚とタイルの接点に置く。シャツの格子、眼鏡、レンの肩紐を保持。"
+              "notes": "夕刻。レンが縦桟の椅子の脚に指を添え、眼鏡のヴァンナックが同じ脚を見る。背後に映写光。工具と投影内容は画外。"
             },
             {
               "panel": 2,
-              "notes": "門を額縁にした全身。左の銀髪と斜めの縁、右手の筆記具、下衣の返りを分離。"
+              "notes": "門から入るリライト。本人左の銀髪、短い黒の上着、銀灰の段、黒い靴、右手に頭の光る鉛筆、左に紙。レイは画外。"
             },
             {
               "panel": 3,
-              "notes": "初稿の方形を内向きのV字に修正。木軸はレンの右手。案内と手帳を混同させない。"
+              "notes": "受付の手帳の輪郭は右辺に大きなV字があり、リライトの視線は手元へ。原稿の08行は夜渡り、音声の人物はレン。画面にいるのは一人で整合。"
             },
             {
               "panel": 4,
-              "notes": "道具を切り、左の銀髪とレイの汗に寄る。柱を境に二つの目線がぶつかる。"
+              "notes": "門柱の左に顎を上げるレイとこめかみの汗。右に左の銀髪が目立つリライト。二人の視線がぶつかる位置で14行より前の会話に対応。"
             },
             {
               "panel": 5,
-              "notes": "曲木の席は修理した角椅子と区別。銀灰の布と箱型の背が路地の青に遠ざかる。"
+              "notes": "レイが脇口の曲木椅子に手を置く。01・07の縦桟との区別が明瞭。遠ざかる背に銀灰の布。夕刻から宵へ。"
             },
             {
               "panel": 6,
-              "notes": "歩く親子の足元に動線を残す。レイの黄と家主の赤、壁面は試写の光。"
+              "notes": "旧画は短髪の白髪、赤茶シャツと肩掛け。新画は低い髷、淡色の袖、濃い前掛け、腰に格子布の家主が口を開いて左手で壁側を示す。第30話04・05、第31話03、第35話08に対応。寺院から桟橋に替わった試写も第35話02と合う。親子の通路とレンの持つ椅子を維持。変更画素は横座標2～660の範囲。"
             },
             {
               "panel": 7,
-              "notes": "踵と床の間に空間。座面は沈まず修理した椅子の接地を第1コマと比較。"
+              "notes": "18行の男性が耳を縦桟近くに寄せ、19行の友人は両足のサンダルを床から離す。奥右に赤茶服と肩掛けの客がいるが17行の家主とは別。"
             },
             {
               "panel": 8,
-              "notes": "門に立つ影とレイの襟を残し、客席の陰影を低い位置からの反射に変える。"
+              "notes": "無言。映写光が中央でレイとヴァンナックはその右で向き合う。左奥の門にレン。手前左の赤茶服の客と、その右の前掛けの家主が同席。二人の並びは本文の「映写機を挟んで」と少し違うが、合図は伝わる。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "version": "kh-10-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-28T04:02:33+09:00",
+          "source": "本チャットの新規オリジナル作画。BPC既刊と人物設定を参照した架空の場面。",
+          "review": "KH06の試写、KH07の電話、KH09の顔と比較。夕日の墨の肩と銀灰の裾、左の一房、手帳のV字と修理した縦桟の椅子、脇口の別席、上映開始の光を通読。3・4は再作画し鉛筆の混同を解消。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-01.webp",
+              "sha256": "fb49b3b9d456665f36f6f87d4f0f371d80efd14ab35590a89acb69d9fa6fdd36",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-02.webp",
+              "sha256": "66f5c12a3cfac963530cb04cd618d672397679682c5b2b42bef18525a0b3ebd3",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-03.webp",
+              "sha256": "ba662deaba7ac442bdb167df94dd48d1769c24ae86da5d4b127547c11e04930c",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-04.webp",
+              "sha256": "7da780f9c8649d68c9689cb66bda9220cb9a3a46c437a2740ea635dbf59ad5ec",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-05.webp",
+              "sha256": "da654030065cf425eb03274648906ba0ff45b87bd0c5f918ab221a04007aa89e",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-06.webp",
+              "sha256": "8a78b681a0151374960c1110b15bae4b488d5d23d3a4fc4e00853f49d63ad947",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-07.webp",
+              "sha256": "fc848723608e3c7bcf119e54429d6b6d1c0b4f1c636e2291dd5a8c1200b9d1e4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/kh-10-manga-v1/panel-08.webp",
+              "sha256": "8d885449fa5620a92bac9d0c327b6795598adbd3ec517fc38618f3d0a14f158f",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "レンと眼鏡のヴァンナックが木の椅子の脚を挟んでしゃがむ。奥では映写の試験中。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "夕日を背に、リライトが上映案内と鉛筆を手に門をくぐる。銀灰の巻き布が片脚を覆う。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "レンの手帳には右端に三角の切り欠きがある紙の輪郭。卓の向かいでリライトが薄く笑う。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "門柱を挟んで向き合うレイとリライト。頬を汗が伝うレイは顎を上げている。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "脇口の丸い椅子にレイが手を置き、レンと二人で通りを遠ざかるリライトを見送る。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "親子が門を入ってくる。家主が示す壁際へレンが椅子を抱えていく。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "友人は腰掛けたままサンダルの両足を宙に浮かせ、先日電話していた男性が椅子に耳を寄せる。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "映写機のそばでレイとヴァンナックが顔を見合わせ、門のレンが映画に見入る客を見守る。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "kh-10-manga-v1",
+            "status": "pass",
+            "checkedAt": "2026-12-28T04:02:33+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ],
+            "notes": "KH06の試写、KH07の電話、KH09の顔と比較。夕日の墨の肩と銀灰の裾、左の一房、手帳のV字と修理した縦桟の椅子、脇口の別席、上映開始の光を通読。3・4は再作画し鉛筆の混同を解消。",
+            "references": [
+              "kh-06-manga-v1/panel-01",
+              "kh-06-manga-v1/panel-06",
+              "kh-07-manga-v1/panel-07",
+              "kh-09-manga-v1/panel-01",
+              "kh-04-costume-study-v2/model"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "低い目線を木脚とタイルの接点に置く。シャツの格子、眼鏡、レンの肩紐を保持。"
+              },
+              {
+                "panel": 2,
+                "notes": "門を額縁にした全身。左の銀髪と斜めの縁、右手の筆記具、下衣の返りを分離。"
+              },
+              {
+                "panel": 3,
+                "notes": "初稿の方形を内向きのV字に修正。木軸はレンの右手。案内と手帳を混同させない。"
+              },
+              {
+                "panel": 4,
+                "notes": "道具を切り、左の銀髪とレイの汗に寄る。柱を境に二つの目線がぶつかる。"
+              },
+              {
+                "panel": 5,
+                "notes": "曲木の席は修理した角椅子と区別。銀灰の布と箱型の背が路地の青に遠ざかる。"
+              },
+              {
+                "panel": 6,
+                "notes": "歩く親子の足元に動線を残す。レイの黄と家主の赤、壁面は試写の光。"
+              },
+              {
+                "panel": 7,
+                "notes": "踵と床の間に空間。座面は沈まず修理した椅子の接地を第1コマと比較。"
+              },
+              {
+                "panel": 8,
+                "notes": "門に立つ影とレイの襟を残し、客席の陰影を低い位置からの反射に変える。"
+              }
+            ]
+          },
+          "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea"
+        }
+      ]
     },
     "kh-11": {
       "scriptSha256": "3359f73d7ccbb65aad3b53ef81cd62edc96310ebc1e64a5525a3658d5e4e7c6a",
@@ -34181,7 +34369,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-02-audio-kokoro-v1-44886fd11078c3cd",
         "format": "lines",
@@ -34436,7 +34624,10 @@
         "offscreenLines": [
           "mx-02-l14"
         ]
-      }
+      },
+      "publicCommit": "3bfac7fc0c471c52c73d87bc98b6d65f3ca7a3b6",
+      "publicCheckedAt": "2027-01-01T20:24:02+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-02"
     },
     "mx-08": {
       "scriptSha256": "3a85daba5c26253f34cd06b4eca175707e5090e6ad133dd538ecf19c67a58033",
@@ -46633,7 +46824,7 @@
     },
     "pe-11": {
       "scriptSha256": "3fa556e43891e722c22959ad7218fd75b0d2b34de29eb8dd49b33ed0482f485f",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "pe-11-manga-v1",
         "assets": [
@@ -47318,7 +47509,10 @@
           "pe-11-l20",
           "pe-11-l22"
         ]
-      }
+      },
+      "publicCommit": "3bfac7fc0c471c52c73d87bc98b6d65f3ca7a3b6",
+      "publicCheckedAt": "2027-01-01T20:24:03+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-11"
     },
     "pe-12": {
       "scriptSha256": "a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d",

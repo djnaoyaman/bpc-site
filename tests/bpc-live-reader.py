@@ -166,6 +166,8 @@ with sync_playwright() as pw:
                         expected.append('line')
                     if late:
                         expected.append(late)
+                    if (eid,j) in (('pe-07',7),('pe-09',2)):
+                        assert expected==[1,'text',1]+['line']*(3 if eid=='pe-07' else 4)
                     if eid=='eg-08' and j==8:
                         assert expected==['text','line','line',1]
                     if eid=='pe-08' and j==1:
@@ -204,12 +206,13 @@ with sync_playwright() as pw:
                         assert hashlib.sha256(raw).hexdigest()==asset['sha256'],(eid,url,'panel SHA')
                     print(f'PASS manga SHA {engine} {eid} {len(assets)} panels',flush=True)
                 if eid=='pe-09':
-                    page.locator('.scenes .panel-open').nth(5).click()
+                    assert len(art)==12 and '矢印' in art[6]['alt']
+                    page.locator('.scenes .panel-open').nth(6).click()
                     dialog=page.locator('dialog.panel-dialog[open]')
                     view=dialog.locator('.panel-viewport')
                     img=view.locator('img')
                     img.wait_for()
-                    assert img.get_attribute('src')=='./'+art[5]['path']
+                    assert img.get_attribute('src')=='./'+art[6]['path']
                     dialog.locator('.panel-zoom').click()
                     assert view.evaluate('''v=>{
                       const box=v.getBoundingClientRect(), p=v.querySelector('img').getBoundingClientRect();
@@ -219,7 +222,7 @@ with sync_playwright() as pw:
                     }'''), 'notebook tear outside magnified panel'
                     dialog.locator('.panel-next').click()
                     img.wait_for()
-                    assert img.get_attribute('src')=='./'+art[6]['path']
+                    assert img.get_attribute('src')=='./'+art[7]['path']
                     assert dialog.locator('.panel-zoom').get_attribute('aria-pressed')=='false'
                     assert view.evaluate('v=>v.scrollLeft===0 && v.scrollTop===0')
                     dialog.locator('.panel-close').click()

@@ -87,6 +87,29 @@ function registerStoryArt(id,asset,panel,version){
  if(prior&&(prior.id!==id||prior.panel!==panel))throw Error('Repeated story art '+prior.file+' / '+file);
  artByHash.set(asset.sha256,{id,panel,file});
 }
+const peruInserts=new Map([
+ [
+  "pe-07-manga-v2",
+  [
+   8,
+   "c83797be962a37ce08df2548d408f9b65393a6a687116e087c8d4523904cc6d4"
+  ]
+ ],
+ [
+  "pe-08-manga-v2",
+  [
+   2,
+   "28a58135ae37b9ecc6a2e3126c93766354cc1b592d41d3be34a4c2859e76fe4f"
+  ]
+ ],
+ [
+  "pe-09-manga-v2",
+  [
+   3,
+   "8a27cf159476df487eca9cf26e9f7b6fbf007b04ed94df2c280ac8f65c023614"
+  ]
+ ]
+]);
 function registerPanels(id,art){
  if(!Array.isArray(art.assets)||!art.assets.length)throw Error('Missing panel assets '+id+' '+art.version);
  for(const [index,asset] of art.assets.entries()){
@@ -103,12 +126,14 @@ function registerPanels(id,art){
       asset.sha256!==(index===5?'6caf8f828fb972d8a3ca44e1f54e3fb87e5a4debf6fc579956c209111a808c18':old.assets[identity-1].sha256))
     throw Error('Unexpected panel at the tea table '+art.version);
   }
-  if(id==='pe-08'&&art.version==='pe-08-manga-v2'){
-   const old=releaseManifest.episodes[id].previousManga.find(m=>m.version==='pe-08-manga-v1');
-   identity=index===2?'bread':index>2?index:index+1;
-   if(old?.assets.length!==12||art.assets.length!==13||
-      asset.sha256!==(index===2?'28a58135ae37b9ecc6a2e3126c93766354cc1b592d41d3be34a4c2859e76fe4f':old.assets[identity-1].sha256))
-    throw Error('Unexpected panel at the breakfast invitation '+art.version);
+  const insert=peruInserts.get(art.version);
+  if(insert){
+   const [at,hash]=insert;
+   const old=releaseManifest.episodes[id].previousManga.find(m=>m.version===id+'-manga-v1');
+   if(art.version!==id+'-manga-v2'||!old||old.assets.length+1!==art.assets.length||
+      asset.sha256!==(index===at?hash:old.assets[index-Number(index>at)].sha256))
+    throw Error('Invalid Peru insert '+id);
+   identity=index===at?'reply':index+1-Number(index>at);
   }
   registerStoryArt(id,asset,identity,art.version);
  }
@@ -139,7 +164,7 @@ for(const [id,release] of Object.entries(releaseManifest.episodes)){
   throw Error('Missing Giza photograph or reveal '+id);
  }
  const doubleScene=id==='in-14'&&manga.version==='in-14-manga-v3'?5:
-                   id==='pe-08'&&manga.version==='pe-08-manga-v2'?2:0;
+                   peruInserts.get(manga.version)?.[0]??0;
  if(dedicatedPanelEpisodes.has(id)&&scenes.some((scene,k)=>scene.length!==(k+1===doubleScene?2:1))){
   throw Error('Unexpected reviewed panel count for scene '+id+' '+manga.version);
  }

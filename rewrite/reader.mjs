@@ -1,4 +1,4 @@
-import data from './data.mjs?v=924d79b4e5ba09be';
+import data from './data.mjs?v=ad7c49bb6a956671';
 const main=document.querySelector('main');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const eps=data.episodes, arcs=data.arcs, map=new Map(eps.map(r=>[r.id,r]));
@@ -139,7 +139,7 @@ function bindPanelViewer(episodeId){
    return;
   }
   // The torn arrow is at the foot of the notebook. Keep it in view even in landscape.
-  const notebook=episodeId==='pe-09'&&index===5;
+  const notebook=episodeId==='pe-09'&&panels[index].closest('.scene')===main.querySelectorAll('.scenes .scene')[5];
   const x=notebook?0.54:0.5;
   const y=notebook?0.89:0.5;
   viewport.scrollTo(viewport.scrollWidth*x-viewport.clientWidth/2,

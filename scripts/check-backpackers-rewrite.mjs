@@ -313,6 +313,16 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    }else assert.equal(ep.scenes[0].lines.length,0);
   }
   const r119 = {"pe-07-manga-v1": [[2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 0, 2, 0], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11], [12], [13]], "2c10bf7b9d73e65b5b0b1c0e02b4835f58c66f13a5cb4cd5d9161dbd055d5903"], "pe-09-manga-v1": [[0, 4, 4, 2, 2, 5, 2, 2, 2, 0, 0], [[1], [2], [3], [4], [5], [6], [7], [8], [9], [10], [11]], "80e51858e18eb64ee44b63e27c39eb1a2d5bbcbef42c5b5a1e7148be4b133066"]};
+  if(['pe-07-manga-v2','pe-09-manga-v2'].includes(qa.version)){
+   const old=release.previousManga.find(x=>x.version===id+'-manga-v1');
+   const [lines,order,hash]=r119[old.version], at=id==='pe-07'?8:3;
+   assert.equal(old.scriptSha256,release.scriptSha256);
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),lines);
+   assert.deepEqual(old.scenes.map(s=>s.map(p=>p.panel)),order);
+   assert.equal(createHash('sha256').update(old.assets.map(a=>a.sha256).join('')).digest('hex'),hash);
+   assert.deepEqual(ep.art.scenes.map(s=>s.map(p=>[p.panel,p.beforeLine??0])),order.map(([j])=>j===at?[[j,0],[j+1,1]]:[[j+Number(j>at),0]]));
+   assert.equal(ep.scenes.slice(0,at-1).flatMap(s=>s.lines).length,id==='pe-07'?14:4);
+  }
   if(Object.hasOwn(r119,qa.version)){
    const [lines,order,panels] = r119[qa.version];
    assert.deepEqual(ep.scenes.map(s=>s.lines.length),lines,id+' dialogue timing');

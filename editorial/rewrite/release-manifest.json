@@ -38952,143 +38952,155 @@
             {
               "panel": 8,
               "alt": "リナが敷物の上の帯だけを携帯で撮る。"
-            }
-          ],
-          [
+            },
             {
               "panel": 9,
-              "alt": "巻いた帯の真ん中から畑が見える。"
+              "alt": "撮影を終えたリナが手帳を開き、女性に名前を確かめる。",
+              "beforeLine": 1
             }
           ],
           [
             {
               "panel": 10,
-              "alt": "橋の上でリナが左の腕時計を見る。道が山の陰に消える。"
+              "alt": "巻いた帯の真ん中から畑が見える。"
             }
           ],
           [
             {
               "panel": 11,
-              "alt": "手をつないだ二人が互いの靴を見る。"
+              "alt": "橋の上でリナが左の腕時計を見る。道が山の陰に消える。"
             }
           ],
           [
             {
               "panel": 12,
-              "alt": "窓からイネスが袖をつかむ。三脚の椅子に包み一つ。"
+              "alt": "手をつないだ二人が互いの靴を見る。"
             }
           ],
           [
             {
               "panel": 13,
+              "alt": "窓からイネスが袖をつかむ。三脚の椅子に包み一つ。"
+            }
+          ],
+          [
+            {
+              "panel": 14,
               "alt": "夕方の車内で二人の間のイネスがレンの肩で眠る。"
             }
           ]
         ],
-        "version": "pe-07-manga-v1",
+        "version": "pe-07-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T19:44:27+09:00",
+        "checkedAt": "2027-01-01T13:59:59+09:00",
         "source": "本作の人物設定と既刊を参照したオリジナル原画。",
-        "review": "R119 独立原寸検品と監督の通読。車窓の川の曲がりを織物の表裏、畑、橋へつなぐ。イネスが眠る反復で二人の距離の変化を読む。",
+        "review": "R124 独立原寸検品済みの挿入画と旧版全コマを照合。帯だけを撮る手元は地の文の前。名前の綴りを尋ねるときには携帯をしまい、手帳を開く。赤い帯を指す売り手の指先から次の輪へ。",
         "assets": [
           {
             "panel": 1,
             "width": 1536,
             "height": 1024,
             "sha256": "58e12576bf5ff0dff294f30d25efe29377acd5465bade03e326cee0a3a60d5ca",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-01.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-01.webp"
           },
           {
             "panel": 2,
             "width": 1536,
             "height": 1024,
             "sha256": "0dcaaf0fb11ea0cf9d2d96c7a87b475d2e594d6865272d3587ec6921e1d7339e",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-02.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-02.webp"
           },
           {
             "panel": 3,
             "width": 1536,
             "height": 1024,
             "sha256": "0aa8127fd2270b7698dd58e1a8724e5fb3bbfa00fa49167e443907def4ce4a94",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-03.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-03.webp"
           },
           {
             "panel": 4,
             "width": 1536,
             "height": 1024,
             "sha256": "cd337d277c780c2af73df4632cd0a0e4310b8fbbae60a654449aab9aa209866a",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-04.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-04.webp"
           },
           {
             "panel": 5,
             "width": 1536,
             "height": 1024,
             "sha256": "5478bc9430c61b09495dd21c4a3536c37605d2d7b1fe84bd830998b8b8b840f3",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-05.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-05.webp"
           },
           {
             "panel": 6,
             "width": 1536,
             "height": 1024,
             "sha256": "8c22a74feb6e3c039ed06a2161d9a67dd77527527b61d153ce99988bf9227811",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-06.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-06.webp"
           },
           {
             "panel": 7,
             "width": 1536,
             "height": 1024,
             "sha256": "4105b0e52fc435f023bef9a927f5e1ca18341e96cc9a2ad7827a8492e22795e1",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-07.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-07.webp"
           },
           {
             "panel": 8,
             "width": 1536,
             "height": 1024,
             "sha256": "db22b35d3ce56dc25336881ceedfc8cacd4f76bb2c1571218268c7f268381995",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-08.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-08.webp"
           },
           {
             "panel": 9,
+            "sha256": "c83797be962a37ce08df2548d408f9b65393a6a687116e087c8d4523904cc6d4",
             "width": 1536,
             "height": 1024,
-            "sha256": "069bef89509d2a50aaec0e1279f93d9562fc3d5c05822df58cc42cb4a2a2fe16",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-09.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-09.webp"
           },
           {
             "panel": 10,
             "width": 1536,
             "height": 1024,
-            "sha256": "08a148b7ac63d35be69b47c70f3a83a6b40d20717fa43b61e790c156c6d61ed6",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-10.webp"
+            "sha256": "069bef89509d2a50aaec0e1279f93d9562fc3d5c05822df58cc42cb4a2a2fe16",
+            "path": "rewrite/versions/pe-07-manga-v2/panel-10.webp"
           },
           {
             "panel": 11,
             "width": 1536,
             "height": 1024,
-            "sha256": "1c48423d2799fc124c9278608167362ee9fb9227976c453c026a21b353c571a1",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-11.webp"
+            "sha256": "08a148b7ac63d35be69b47c70f3a83a6b40d20717fa43b61e790c156c6d61ed6",
+            "path": "rewrite/versions/pe-07-manga-v2/panel-11.webp"
           },
           {
             "panel": 12,
             "width": 1536,
             "height": 1024,
-            "sha256": "e751dda8efa058257db25e6ad2f411688d859da14f69c433bf3ccaa47a464a8c",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-12.webp"
+            "sha256": "1c48423d2799fc124c9278608167362ee9fb9227976c453c026a21b353c571a1",
+            "path": "rewrite/versions/pe-07-manga-v2/panel-12.webp"
           },
           {
             "panel": 13,
             "width": 1536,
             "height": 1024,
+            "sha256": "e751dda8efa058257db25e6ad2f411688d859da14f69c433bf3ccaa47a464a8c",
+            "path": "rewrite/versions/pe-07-manga-v2/panel-13.webp"
+          },
+          {
+            "panel": 14,
+            "width": 1536,
+            "height": 1024,
             "sha256": "514406f478201404e7cd49f86ba625a09f6bcca793b815e33d333009627d0f0c",
-            "path": "rewrite/versions/pe-07-manga-v1/panel-13.webp"
+            "path": "rewrite/versions/pe-07-manga-v2/panel-14.webp"
           }
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "pe-07-manga-v1",
+          "version": "pe-07-manga-v2",
           "status": "pass",
-          "checkedAt": "2026-12-31T19:44:27+09:00",
+          "checkedAt": "2027-01-01T13:59:59+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -39102,15 +39114,17 @@
             10,
             11,
             12,
-            13
+            13,
+            14
           ],
-          "notes": "車窓の川の曲がりを織物の表裏、畑、橋へつなぐ。イネスが眠る反復で二人の距離の変化を読む。",
+          "notes": "車窓の川の曲がりを織物の表裏、畑、橋へつなぐ。イネスが眠る反復で二人の距離の変化を読む。帯だけを撮る手元は地の文の前。名前の綴りを尋ねるときには携帯をしまい、手帳を開く。赤い帯を指す売り手の指先から次の輪へ。",
           "references": [
             "sg-06",
             "comic-art-direction.md R119",
             "vermeer-08-p03",
             "pe-03",
-            "pe-04"
+            "pe-04",
+            "comic-art-direction.md R124"
           ],
           "axes": {
             "linework": "pass",
@@ -39155,28 +39169,307 @@
             },
             {
               "panel": 9,
-              "notes": "輪の中に畑が収まる。レンの左のバンドとリナの右手首を区別。"
+              "notes": "帯だけを撮る手元は地の文の前。名前の綴りを尋ねるときには携帯をしまい、手帳を開く。赤い帯を指す売り手の指先から次の輪へ。"
             },
             {
               "panel": 10,
-              "notes": "リナの左腕時計から橋の向こうの道へ視線が抜ける。"
+              "notes": "輪の中に畑が収まる。レンの左のバンドとリナの右手首を区別。"
             },
             {
               "panel": 11,
-              "notes": "つないだ手の下で互いの靴へ視線を落とす。"
+              "notes": "リナの左腕時計から橋の向こうの道へ視線が抜ける。"
             },
             {
               "panel": 12,
-              "notes": "袖をつかむイネスと、椅子三脚に包み一つの遠景を併置。"
+              "notes": "つないだ手の下で互いの靴へ視線を落とす。"
             },
             {
               "panel": 13,
+              "notes": "袖をつかむイネスと、椅子三脚に包み一つの遠景を併置。"
+            },
+            {
+              "panel": 14,
               "notes": "夕景の逆光。イネスの頭がレンの肩に収まる。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "屋根が光り、レンが隣で眠るイネスの膝をつつく。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "車窓に大きく曲がる川。膝に段ボール箱が載る。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "花瓶の印の箱を膝にイネスが丸い保護眼鏡を拭く。窓の外に赤い迎えの車。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "箱を抱えて車に乗るイネス。食堂の主人がリナに手を振る。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "リナが指を開く。窓の向こうで靴紐を結ぶ人の背後にもう一人。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "二人が足を揃えて歩く。皿には一列のとうもろこし。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "レンが赤い帯の端を返す。裏側では線が途切れている。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "リナが敷物の上の帯だけを携帯で撮る。"
+              }
+            ],
+            [
+              {
+                "panel": 9,
+                "alt": "巻いた帯の真ん中から畑が見える。"
+              }
+            ],
+            [
+              {
+                "panel": 10,
+                "alt": "橋の上でリナが左の腕時計を見る。道が山の陰に消える。"
+              }
+            ],
+            [
+              {
+                "panel": 11,
+                "alt": "手をつないだ二人が互いの靴を見る。"
+              }
+            ],
+            [
+              {
+                "panel": 12,
+                "alt": "窓からイネスが袖をつかむ。三脚の椅子に包み一つ。"
+              }
+            ],
+            [
+              {
+                "panel": 13,
+                "alt": "夕方の車内で二人の間のイネスがレンの肩で眠る。"
+              }
+            ]
+          ],
+          "version": "pe-07-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T19:44:27+09:00",
+          "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+          "review": "R119 独立原寸検品と監督の通読。車窓の川の曲がりを織物の表裏、畑、橋へつなぐ。イネスが眠る反復で二人の距離の変化を読む。",
+          "assets": [
+            {
+              "panel": 1,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "58e12576bf5ff0dff294f30d25efe29377acd5465bade03e326cee0a3a60d5ca",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-01.webp"
+            },
+            {
+              "panel": 2,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "0dcaaf0fb11ea0cf9d2d96c7a87b475d2e594d6865272d3587ec6921e1d7339e",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-02.webp"
+            },
+            {
+              "panel": 3,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "0aa8127fd2270b7698dd58e1a8724e5fb3bbfa00fa49167e443907def4ce4a94",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-03.webp"
+            },
+            {
+              "panel": 4,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "cd337d277c780c2af73df4632cd0a0e4310b8fbbae60a654449aab9aa209866a",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-04.webp"
+            },
+            {
+              "panel": 5,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "5478bc9430c61b09495dd21c4a3536c37605d2d7b1fe84bd830998b8b8b840f3",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-05.webp"
+            },
+            {
+              "panel": 6,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "8c22a74feb6e3c039ed06a2161d9a67dd77527527b61d153ce99988bf9227811",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-06.webp"
+            },
+            {
+              "panel": 7,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "4105b0e52fc435f023bef9a927f5e1ca18341e96cc9a2ad7827a8492e22795e1",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-07.webp"
+            },
+            {
+              "panel": 8,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "db22b35d3ce56dc25336881ceedfc8cacd4f76bb2c1571218268c7f268381995",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-08.webp"
+            },
+            {
+              "panel": 9,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "069bef89509d2a50aaec0e1279f93d9562fc3d5c05822df58cc42cb4a2a2fe16",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-09.webp"
+            },
+            {
+              "panel": 10,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "08a148b7ac63d35be69b47c70f3a83a6b40d20717fa43b61e790c156c6d61ed6",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-10.webp"
+            },
+            {
+              "panel": 11,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "1c48423d2799fc124c9278608167362ee9fb9227976c453c026a21b353c571a1",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-11.webp"
+            },
+            {
+              "panel": 12,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "e751dda8efa058257db25e6ad2f411688d859da14f69c433bf3ccaa47a464a8c",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-12.webp"
+            },
+            {
+              "panel": 13,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "514406f478201404e7cd49f86ba625a09f6bcca793b815e33d333009627d0f0c",
+              "path": "rewrite/versions/pe-07-manga-v1/panel-13.webp"
+            }
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "pe-07-manga-v1",
+            "status": "pass",
+            "checkedAt": "2026-12-31T19:44:27+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "notes": "車窓の川の曲がりを織物の表裏、畑、橋へつなぐ。イネスが眠る反復で二人の距離の変化を読む。",
+            "references": [
+              "sg-06",
+              "comic-art-direction.md R119",
+              "vermeer-08-p03",
+              "pe-03",
+              "pe-04"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "山肌の反射光と膝に向かう指を分離。"
+              },
+              {
+                "panel": 2,
+                "notes": "箱の無地の面越しに川の曲がりを見せる。"
+              },
+              {
+                "panel": 3,
+                "notes": "箱の花瓶印と丸い保護眼鏡、窓外の赤い車が同居。"
+              },
+              {
+                "panel": 4,
+                "notes": "箱を抱えたイネスとリナに手を振る食堂の主人を別の奥行きに置く。"
+              },
+              {
+                "panel": 5,
+                "notes": "リナの指の隙間と、靴紐を結ぶ人の背後の人影。"
+              },
+              {
+                "panel": 6,
+                "notes": "足が揃う瞬間に皿の粒が一列だけ残る。"
+              },
+              {
+                "panel": 7,
+                "notes": "川の曲がりを帯に移し、裏の糸の途切れを手元で見せる。"
+              },
+              {
+                "panel": 8,
+                "notes": "携帯の画角は帯に絞り、女性の手を外す。"
+              },
+              {
+                "panel": 9,
+                "notes": "輪の中に畑が収まる。レンの左のバンドとリナの右手首を区別。"
+              },
+              {
+                "panel": 10,
+                "notes": "リナの左腕時計から橋の向こうの道へ視線が抜ける。"
+              },
+              {
+                "panel": 11,
+                "notes": "つないだ手の下で互いの靴へ視線を落とす。"
+              },
+              {
+                "panel": 12,
+                "notes": "袖をつかむイネスと、椅子三脚に包み一つの遠景を併置。"
+              },
+              {
+                "panel": 13,
+                "notes": "夕景の逆光。イネスの頭がレンの肩に収まる。"
+              }
+            ]
+          },
+          "scriptSha256": "a1f616e7170027b91a2c7f159e9982686a762f25d50a9a7e25ca8729d5148ca3"
+        }
+      ]
     },
     "pe-09": {
       "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d",
@@ -39198,147 +39491,159 @@
             {
               "panel": 3,
               "alt": "青いペンをくわえたトマスの地図の端をレンがつかむ。"
-            }
-          ],
-          [
+            },
             {
               "panel": 4,
-              "alt": "電話を手にしたレンの前に、トマスが小さな紙を持って戻る。"
+              "alt": "レンに地図の端を持ってもらい、トマスが口を空けて名乗る。",
+              "beforeLine": 1
             }
           ],
           [
             {
               "panel": 5,
-              "alt": "宿でトマスが地図の跡と反対の頬をこする。"
+              "alt": "電話を手にしたレンの前に、トマスが小さな紙を持って戻る。"
             }
           ],
           [
             {
               "panel": 6,
-              "alt": "消しゴムの右脇、手帳の矢印の先で紙がめくれ、小さな穴が開く。"
+              "alt": "宿でトマスが地図の跡と反対の頬をこする。"
             }
           ],
           [
             {
               "panel": 7,
-              "alt": "トマスの口笛をレンが笑って聞く。"
+              "alt": "消しゴムの右脇、手帳の矢印の先で紙がめくれ、小さな穴が開く。"
             }
           ],
           [
             {
               "panel": 8,
-              "alt": "エレナが歌い、レンが鍋を持つ横でトマスが地図の角に匙の絵を見つける。"
+              "alt": "トマスの口笛をレンが笑って聞く。"
             }
           ],
           [
             {
               "panel": 9,
-              "alt": "三つの空の器のそばでエレナが白紙を指す。"
+              "alt": "エレナが歌い、レンが鍋を持つ横でトマスが地図の角に匙の絵を見つける。"
             }
           ],
           [
             {
               "panel": 10,
-              "alt": "トマスの左手の輪郭をレンが鉛筆でなぞる。"
+              "alt": "三つの空の器のそばでエレナが白紙を指す。"
             }
           ],
           [
             {
               "panel": 11,
+              "alt": "トマスの左手の輪郭をレンが鉛筆でなぞる。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
               "alt": "下の寝台で携帯を手にしたレンが上段を軽く叩く。"
             }
           ]
         ],
-        "version": "pe-09-manga-v1",
+        "version": "pe-09-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2026-12-31T19:44:27+09:00",
+        "checkedAt": "2027-01-01T13:59:59+09:00",
         "source": "本作の人物設定と既刊を参照したオリジナル原画。",
-        "review": "R119 独立原寸検品と監督の通読。鞄から地図、手帳、白紙へ。紙の端と手の位置を頼りに、旅程が狂った二人が宿で同じ紙に手を描くまでを追う。",
+        "review": "R124 独立原寸検品済みの挿入画と旧版全コマを照合。地図の端をレンが押さえる。トマスが口から青ペンを外し、名乗る直前に地図の上へ置く。後でペンを思い出すため、くわえた絵も残す。",
         "assets": [
           {
             "panel": 1,
             "width": 1536,
             "height": 1024,
             "sha256": "53d7ab28aef82fc6d2884881c5f9b36fe6bfc8e3a1de110a92d03976baef02f8",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-01.webp"
+            "path": "rewrite/versions/pe-09-manga-v2/panel-01.webp"
           },
           {
             "panel": 2,
             "width": 1536,
             "height": 1024,
             "sha256": "530a0cae99a80b8b047b8e554f711cf41aceadc5aed81bc439e44ad62b802301",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-02.webp"
+            "path": "rewrite/versions/pe-09-manga-v2/panel-02.webp"
           },
           {
             "panel": 3,
             "width": 1536,
             "height": 1024,
             "sha256": "7bb71409de954f12e6b6c3873d23a1dd5e273c54d54aa53d85d52d107e996e31",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-03.webp"
+            "path": "rewrite/versions/pe-09-manga-v2/panel-03.webp"
           },
           {
             "panel": 4,
+            "sha256": "8a27cf159476df487eca9cf26e9f7b6fbf007b04ed94df2c280ac8f65c023614",
             "width": 1536,
             "height": 1024,
-            "sha256": "f7f15129ff0d16db3e6152f8a3f9e3a84e79d240b5dfdaa517578e97c334e1af",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-04.webp"
+            "path": "rewrite/versions/pe-09-manga-v2/panel-04.webp"
           },
           {
             "panel": 5,
             "width": 1536,
             "height": 1024,
-            "sha256": "96301917c13a7b6558feb203f17b1180d8da559966c8ba1f9e88810f16cee62a",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-05.webp"
+            "sha256": "f7f15129ff0d16db3e6152f8a3f9e3a84e79d240b5dfdaa517578e97c334e1af",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-05.webp"
           },
           {
             "panel": 6,
             "width": 1536,
             "height": 1024,
-            "sha256": "fb4a854c02b43a3478b7ceb3e9c355ca2043f4f05c358de6053c96eec45c5797",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-06.webp"
+            "sha256": "96301917c13a7b6558feb203f17b1180d8da559966c8ba1f9e88810f16cee62a",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-06.webp"
           },
           {
             "panel": 7,
             "width": 1536,
             "height": 1024,
-            "sha256": "bd17366d41e3170480103722fdd7988a11abc8a29e6e41617bdb7fb6491a4364",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-07.webp"
+            "sha256": "fb4a854c02b43a3478b7ceb3e9c355ca2043f4f05c358de6053c96eec45c5797",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-07.webp"
           },
           {
             "panel": 8,
             "width": 1536,
             "height": 1024,
-            "sha256": "e068d1e644839f9371d185043d7383f4a129f9d27b7d54992651d6276a004d07",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-08.webp"
+            "sha256": "bd17366d41e3170480103722fdd7988a11abc8a29e6e41617bdb7fb6491a4364",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-08.webp"
           },
           {
             "panel": 9,
             "width": 1536,
             "height": 1024,
-            "sha256": "e5b9efeeb54d9c4fac2f21fc31454e07eba78bdb5f5551ee290f66089b8eca9c",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-09.webp"
+            "sha256": "e068d1e644839f9371d185043d7383f4a129f9d27b7d54992651d6276a004d07",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-09.webp"
           },
           {
             "panel": 10,
             "width": 1536,
             "height": 1024,
-            "sha256": "abffff7c2fbf6e52522dc834413a3428f78c3ac82ba25d3966685181ea8bf054",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-10.webp"
+            "sha256": "e5b9efeeb54d9c4fac2f21fc31454e07eba78bdb5f5551ee290f66089b8eca9c",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-10.webp"
           },
           {
             "panel": 11,
             "width": 1536,
             "height": 1024,
+            "sha256": "abffff7c2fbf6e52522dc834413a3428f78c3ac82ba25d3966685181ea8bf054",
+            "path": "rewrite/versions/pe-09-manga-v2/panel-11.webp"
+          },
+          {
+            "panel": 12,
+            "width": 1536,
+            "height": 1024,
             "sha256": "75804747a6bd0f71dc6116c68e4e5a92c8ec543128e1ecc264323f8de3d526af",
-            "path": "rewrite/versions/pe-09-manga-v1/panel-11.webp"
+            "path": "rewrite/versions/pe-09-manga-v2/panel-12.webp"
           }
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "pe-09-manga-v1",
+          "version": "pe-09-manga-v2",
           "status": "pass",
-          "checkedAt": "2026-12-31T19:44:27+09:00",
+          "checkedAt": "2027-01-01T13:59:59+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -39350,15 +39655,17 @@
             8,
             9,
             10,
-            11
+            11,
+            12
           ],
-          "notes": "鞄から地図、手帳、白紙へ。紙の端と手の位置を頼りに、旅程が狂った二人が宿で同じ紙に手を描くまでを追う。",
+          "notes": "鞄から地図、手帳、白紙へ。紙の端と手の位置を頼りに、旅程が狂った二人が宿で同じ紙に手を描くまでを追う。地図の端をレンが押さえる。トマスが口から青ペンを外し、名乗る直前に地図の上へ置く。後でペンを思い出すため、くわえた絵も残す。",
           "references": [
             "sg-06",
             "comic-art-direction.md R119",
             "vermeer-08-p03",
             "pe-03",
-            "pe-04"
+            "pe-04",
+            "comic-art-direction.md R124"
           ],
           "axes": {
             "linework": "pass",
@@ -39383,40 +39690,283 @@
             },
             {
               "panel": 4,
-              "notes": "携帯を持つレンと紙片を持ち帰るトマスの距離。"
+              "notes": "地図の端をレンが押さえる。トマスが口から青ペンを外し、名乗る直前に地図の上へ置く。後でペンを思い出すため、くわえた絵も残す。"
             },
             {
               "panel": 5,
-              "notes": "地図の跡の反対をこする頬。鍵を持つ宿主が見守る。"
+              "notes": "携帯を持つレンと紙片を持ち帰るトマスの距離。"
             },
             {
               "panel": 6,
-              "notes": "消し屑の右、矢印の先の紙のめくれと小穴は拡大で確認。"
+              "notes": "地図の跡の反対をこする頬。鍵を持つ宿主が見守る。"
             },
             {
               "panel": 7,
-              "notes": "口笛を吹く唇に寄り、笑うレンを奥に残す。"
+              "notes": "消し屑の右、矢印の先の紙のめくれと小穴は拡大で確認。"
             },
             {
               "panel": 8,
-              "notes": "歌うエレナ、鍋を持つレン、地図の川と匙を見つけるトマス。"
+              "notes": "口笛を吹く唇に寄り、笑うレンを奥に残す。"
             },
             {
               "panel": 9,
-              "notes": "三つの空の器と白紙、黄色の鉛筆。"
+              "notes": "歌うエレナ、鍋を持つレン、地図の川と匙を見つけるトマス。"
             },
             {
               "panel": 10,
-              "notes": "習作を経て濃い軸の鉛筆に変わる。レンの右手がトマスの左手の輪郭を追う。"
+              "notes": "三つの空の器と白紙、黄色の鉛筆。"
             },
             {
               "panel": 11,
+              "notes": "習作を経て濃い軸の鉛筆に変わる。レンの右手がトマスの左手の輪郭を追う。"
+            },
+            {
+              "panel": 12,
               "notes": "枕元の時計、右手の携帯と上段を叩く左拳を分ける。"
             }
           ]
         }
       },
-      "published": false
+      "published": false,
+      "previousManga": [
+        {
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "朝の宿で、レンが二段ベッドにザックの中身をあける。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "空港の係員がレンの手帳に重なる紙を指す。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "青いペンをくわえたトマスの地図の端をレンがつかむ。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "電話を手にしたレンの前に、トマスが小さな紙を持って戻る。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "宿でトマスが地図の跡と反対の頬をこする。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "消しゴムの右脇、手帳の矢印の先で紙がめくれ、小さな穴が開く。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "トマスの口笛をレンが笑って聞く。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "エレナが歌い、レンが鍋を持つ横でトマスが地図の角に匙の絵を見つける。"
+              }
+            ],
+            [
+              {
+                "panel": 9,
+                "alt": "三つの空の器のそばでエレナが白紙を指す。"
+              }
+            ],
+            [
+              {
+                "panel": 10,
+                "alt": "トマスの左手の輪郭をレンが鉛筆でなぞる。"
+              }
+            ],
+            [
+              {
+                "panel": 11,
+                "alt": "下の寝台で携帯を手にしたレンが上段を軽く叩く。"
+              }
+            ]
+          ],
+          "version": "pe-09-manga-v1",
+          "format": "panels",
+          "verified": true,
+          "checkedAt": "2026-12-31T19:44:27+09:00",
+          "source": "本作の人物設定と既刊を参照したオリジナル原画。",
+          "review": "R119 独立原寸検品と監督の通読。鞄から地図、手帳、白紙へ。紙の端と手の位置を頼りに、旅程が狂った二人が宿で同じ紙に手を描くまでを追う。",
+          "assets": [
+            {
+              "panel": 1,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "53d7ab28aef82fc6d2884881c5f9b36fe6bfc8e3a1de110a92d03976baef02f8",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-01.webp"
+            },
+            {
+              "panel": 2,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "530a0cae99a80b8b047b8e554f711cf41aceadc5aed81bc439e44ad62b802301",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-02.webp"
+            },
+            {
+              "panel": 3,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "7bb71409de954f12e6b6c3873d23a1dd5e273c54d54aa53d85d52d107e996e31",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-03.webp"
+            },
+            {
+              "panel": 4,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "f7f15129ff0d16db3e6152f8a3f9e3a84e79d240b5dfdaa517578e97c334e1af",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-04.webp"
+            },
+            {
+              "panel": 5,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "96301917c13a7b6558feb203f17b1180d8da559966c8ba1f9e88810f16cee62a",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-05.webp"
+            },
+            {
+              "panel": 6,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "fb4a854c02b43a3478b7ceb3e9c355ca2043f4f05c358de6053c96eec45c5797",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-06.webp"
+            },
+            {
+              "panel": 7,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "bd17366d41e3170480103722fdd7988a11abc8a29e6e41617bdb7fb6491a4364",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-07.webp"
+            },
+            {
+              "panel": 8,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "e068d1e644839f9371d185043d7383f4a129f9d27b7d54992651d6276a004d07",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-08.webp"
+            },
+            {
+              "panel": 9,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "e5b9efeeb54d9c4fac2f21fc31454e07eba78bdb5f5551ee290f66089b8eca9c",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-09.webp"
+            },
+            {
+              "panel": 10,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "abffff7c2fbf6e52522dc834413a3428f78c3ac82ba25d3966685181ea8bf054",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-10.webp"
+            },
+            {
+              "panel": 11,
+              "width": 1536,
+              "height": 1024,
+              "sha256": "75804747a6bd0f71dc6116c68e4e5a92c8ec543128e1ecc264323f8de3d526af",
+              "path": "rewrite/versions/pe-09-manga-v1/panel-11.webp"
+            }
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "pe-09-manga-v1",
+            "status": "pass",
+            "checkedAt": "2026-12-31T19:44:27+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "notes": "鞄から地図、手帳、白紙へ。紙の端と手の位置を頼りに、旅程が狂った二人が宿で同じ紙に手を描くまでを追う。",
+            "references": [
+              "sg-06",
+              "comic-art-direction.md R119",
+              "vermeer-08-p03",
+              "pe-03",
+              "pe-04"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "逆さのザックの二本の帯と落ちる靴下を描き分ける。"
+              },
+              {
+                "panel": 2,
+                "notes": "係員の指が紙と手帳の境を示す。"
+              },
+              {
+                "panel": 3,
+                "notes": "トマスの口元の青ペンと、鞄に広がる地図の角を追える。"
+              },
+              {
+                "panel": 4,
+                "notes": "携帯を持つレンと紙片を持ち帰るトマスの距離。"
+              },
+              {
+                "panel": 5,
+                "notes": "地図の跡の反対をこする頬。鍵を持つ宿主が見守る。"
+              },
+              {
+                "panel": 6,
+                "notes": "消し屑の右、矢印の先の紙のめくれと小穴は拡大で確認。"
+              },
+              {
+                "panel": 7,
+                "notes": "口笛を吹く唇に寄り、笑うレンを奥に残す。"
+              },
+              {
+                "panel": 8,
+                "notes": "歌うエレナ、鍋を持つレン、地図の川と匙を見つけるトマス。"
+              },
+              {
+                "panel": 9,
+                "notes": "三つの空の器と白紙、黄色の鉛筆。"
+              },
+              {
+                "panel": 10,
+                "notes": "習作を経て濃い軸の鉛筆に変わる。レンの右手がトマスの左手の輪郭を追う。"
+              },
+              {
+                "panel": 11,
+                "notes": "枕元の時計、右手の携帯と上段を叩く左拳を分ける。"
+              }
+            ]
+          },
+          "scriptSha256": "eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d"
+        }
+      ]
     },
     "pe-06": {
       "scriptSha256": "0ba105fe6f7ca9eab2baf21917eda56aa086419f8808765d69899cd107c47dd4",

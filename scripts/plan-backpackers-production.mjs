@@ -42,13 +42,15 @@ export function productionPlan(sources,boards,release,auditions,digest,exists){
  }
  if(candidates.size!==auditions.episodeCount||[...candidates.values()].reduce((n,a)=>n+a.lines,0)!==auditions.lines)throw Error('Audition summary count mismatch');
  for(const id of Object.keys(release.episodes))if(!rows.has(id))throw Error('Unknown release '+id);
- const jobs=[];
+ const jobs=[], staleCandidates=[];
  for(const [id,ep] of rows){
   const scriptSha256=digest(JSON.stringify({id,title:ep.title,scenes:ep.scenes}));
-  const r=release.episodes[id], a=candidates.get(id), b=shots.get(id);
+  const r=release.episodes[id], b=shots.get(id);
+  let a=candidates.get(id);
   const pairs=ep.scenes.reduce((n,s)=>n+s.lines.length,0);
   if(r&&r.scriptSha256!==scriptSha256)throw Error('Stale release '+id);
-  if(a&&(a.scriptSha256!==scriptSha256||a.lines!==pairs))throw Error('Stale audition '+id);
+  const staleAudition=!!a&&(a.scriptSha256!==scriptSha256||a.lines!==pairs);
+  if(staleAudition){staleCandidates.push(id);a=null;}
   for(const part of [r?.manga,r?.audio].filter(Boolean)){
    if(!part.verified||!part.assets?.length)throw Error('Unverified manifest '+id);
    for(const asset of part.assets){
@@ -67,18 +69,19 @@ export function productionPlan(sources,boards,release,auditions,digest,exists){
    const sceneId=id+'-s'+String(i+1).padStart(2,'0');
    return {sceneId,text:s.text,...(b?{shot:b.shots[i]}:{}),lines:s.lines.map(l=>({lineId:id+'-l'+String(++n).padStart(2,'0'),sceneId,...l}))};
   });
-  jobs.push({id,title:ep.title,source:ep.source,scriptSha256,mangaManifestPass:manga,audioManifestPass:audio,publicManifestPass:published,privateAuditionCandidate:!!a,scenes:ep.scenes.length,pairs,boardFile:b?.file??null,tasks:[...(!manga?['reference-lock','draw','independent-visual-review']:[]),...(!audio?(a?['retrieve-private-candidate','listen','sync']:['render-private','listen','sync']):[]),...(!published?['browser-and-release-verification']:[])],packet:scenes});
+  jobs.push({id,title:ep.title,source:ep.source,scriptSha256,mangaManifestPass:manga,audioManifestPass:audio,publicManifestPass:published,privateAuditionCandidate:!!a,staleAuditionCandidate:staleAudition,scenes:ep.scenes.length,pairs,boardFile:b?.file??null,tasks:[...(!manga?['reference-lock','draw','independent-visual-review']:[]),...(!audio?(a?['retrieve-private-candidate','listen','sync']:['render-private','listen','sync']):[]),...(!published?['browser-and-release-verification']:[])],packet:scenes});
  }
  const artPriority=['eg-01','eg-02','ma-05','ma-08','ma-09'];
  const pick=ids=>jobs.filter(j=>ids.includes(j.id)&&!j.mangaManifestPass).sort((a,b)=>ids.indexOf(a.id)-ids.indexOf(b.id)).map(j=>j.id);
- const firstAudio=jobs.filter(j=>j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ const completionBacklog=jobs.filter(j=>j.mangaManifestPass&&!j.audioManifestPass);
+ const shortestFirst=(a,b)=>a.pairs-b.pairs||a.id.localeCompare(b.id);
+ const firstAudio=completionBacklog.filter(j=>j.privateAuditionCandidate).sort(shortestFirst).map(j=>j.id);
+ const renderWithMangaFirst=completionBacklog.filter(j=>!j.privateAuditionCandidate).sort(shortestFirst).map(j=>j.id);
  const firstArt=pick(artPriority);
  const art=jobs.filter(j=>!j.mangaManifestPass&&!firstArt.includes(j.id)).map(j=>j.id);
  const candidateAudio=jobs.filter(j=>!j.mangaManifestPass&&j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
- const renderPriority=['oman-01','oman-02','oman-03'];
- const render=jobs.filter(j=>!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
- const renderFirst=renderPriority.filter(id=>render.includes(id));
- return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:candidates.size,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},lanes:{listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderFirst,renderPrivateRemaining:render.filter(id=>!renderFirst.includes(id))},jobs};
+ const render=jobs.filter(j=>!j.mangaManifestPass&&!j.privateAuditionCandidate&&!j.audioManifestPass).map(j=>j.id);
+ return {schema:1,warning:'Read-only queue; manifest status only. Private candidates are not accepted audio. Rendering, independent visual review, listening, browser testing and release are separate gates.',counts:{episodes:jobs.length,scenes:check.scenes,lines:check.lines,mangaManifestPass:jobs.filter(j=>j.mangaManifestPass).length,audioManifestPass:jobs.filter(j=>j.audioManifestPass).length,privateAuditionCandidate:jobs.filter(j=>j.privateAuditionCandidate).length,rawAuditionSummary:candidates.size,staleAuditionCandidate:staleCandidates.length,mangaOnly:completionBacklog.length,publicManifestPass:jobs.filter(j=>j.publicManifestPass).length,boardEpisodes:check.boardEpisodes,boardScenes:check.boardScenes},lanes:{listenAndSyncFirst:firstAudio,drawFirst:firstArt,drawRemaining:art,listenAndSyncRemaining:candidateAudio,renderPrivateFirst:renderWithMangaFirst,renderPrivateRemaining:render,quarantinedStaleCandidates:staleCandidates},jobs};
 }
 // Regression cases exercise existing data without touching the source or manifests.
 export function selfTestProductionPlan(sources,boards,release,auditions,digest,exists){
@@ -101,13 +104,21 @@ export function selfTestProductionPlan(sources,boards,release,auditions,digest,e
  const tests=[
   expectError('missing board',()=>check(missing,release,auditions),/Missing production board/),
   expectError('stale release',()=>check(boards,staleR,auditions),/Stale release/),
-  expectError('stale candidate',()=>check(boards,release,staleA),/Stale audition/),
+
   expectError('duplicate candidate',()=>check(boards,release,dupA),/duplicate audition/),
   expectError('wrong candidate count',()=>check(boards,release,countA),/count mismatch/),
   expectError('missing asset',()=>check(boards,release,auditions,p=>p!==path0&&exists(p)),/Missing\/duplicate manifest asset/),
   expectError('premature release',()=>check(boards,fake,auditions),/Incomplete published/),
   expectError('duplicate board',()=>check({...boards,duplicate:boards[bkey]},release,auditions),/repeated board/)
  ];
+ const quarantined=check(boards,release,staleA), staleId=staleA.episodes[0].id;
+ if(!quarantined.lanes.quarantinedStaleCandidates.includes(staleId)||quarantined.jobs.find(j=>j.id===staleId).privateAuditionCandidate)throw Error('Stale candidate not isolated');
+ tests.push('stale candidate quarantined; no acceptance');
+ const lanes=valid.lanes, actual=[...lanes.listenAndSyncFirst,...lanes.renderPrivateFirst], expected=valid.jobs.filter(j=>j.mangaManifestPass&&!j.audioManifestPass).map(j=>j.id);
+ if(new Set(actual).size!==actual.length||JSON.stringify(actual.sort())!==JSON.stringify(expected.sort()))throw Error('Completion queue not exact');
+ tests.push('all manga-only episodes in completion-first lanes, no duplicate');
+ if(valid.counts.rawAuditionSummary!==valid.counts.privateAuditionCandidate+valid.counts.staleAuditionCandidate)throw Error('Quarantine count mismatch');
+ tests.push('candidate inventory conservation');
  return {passed:tests.length,tests};
 }
 
@@ -123,5 +134,6 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const plan=productionPlan(...args);
  const id=process.argv.find(x=>x.startsWith('--episode=') )?.slice(10);
  if(id&&!plan.jobs.some(j=>j.id===id))throw Error('Unknown episode '+id);
+ if(process.argv.includes('--worklist')){const {jobs,...worklist}=plan;console.log(JSON.stringify(worklist,null,2));process.exit(0);}
  console.log(JSON.stringify(id?plan.jobs.find(j=>j.id===id):process.argv.includes('--packets')?plan:{...plan,jobs:plan.jobs.map(({packet,...j})=>j)},null,2));
 }

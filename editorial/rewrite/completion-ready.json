@@ -3,13 +3,6 @@
   "meaning": "Technical readiness only; re-acquire exact private material, independent listening required. Not approval or a claim to work.",
   "episodes": [
     {
-      "id": "sg-03",
-      "scriptSha256": "add50367bcc30f6dd9b7a0e3be74070bb5f96995f5b3af6d3fcde2bebe704b52",
-      "mangaVersion": "sg-03-manga-v8",
-      "lines": 16,
-      "held": true
-    },
-    {
       "id": "th-07",
       "scriptSha256": "639253d291b7e131d8cc8d8db955f179b65ac8ad0257d48cdb4ee7849869fcc2",
       "mangaVersion": "th-07-manga-v3",
@@ -126,13 +119,6 @@
       "scriptSha256": "44c1b57c40060598176bb844c3eaf6e2303c0dfb0a1eec102ccf1694cbdbd83e",
       "mangaVersion": "mx-10-manga-v1",
       "lines": 25,
-      "held": true
-    },
-    {
-      "id": "mx-12",
-      "scriptSha256": "1de32a284f358920294178ecc2facea7d4c6c614ebefdf0a1a35d66dc6b1fdb4",
-      "mangaVersion": "mx-12-manga-v1",
-      "lines": 24,
       "held": true
     },
     {

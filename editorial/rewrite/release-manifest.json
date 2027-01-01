@@ -3023,7 +3023,204 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 4,5,7。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "sg-03-audio-kokoro-v1-2211b52613c7df36",
+        "format": "lines",
+        "verified": true,
+        "review": "アミルの2行の差替え後、独立二者と監督が全16行を再聴。受付の最初の返事と、夜の注文をめぐる呼びかけを別々に確認。リナの写真からホーカーセンターの会話まで8枚と照合。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "sg-03-l01",
+            "sceneId": "sg-03-s01",
+            "speaker": "レン",
+            "en": "Can I leave my backpack here until check-in?",
+            "ja": "チェックインまで荷物を置いてもいいですか？",
+            "seconds": 3.050667,
+            "sha256": "2c8274a7a3ff89d9ac10a0b22424bcec6e723c004edde6198b1be68426e9d12e",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l01.wav"
+          },
+          {
+            "lineId": "sg-03-l02",
+            "sceneId": "sg-03-s01",
+            "speaker": "アミル",
+            "en": "Sure. Do you need anything out of it first?",
+            "ja": "いいよ。その前に何か出しておく？",
+            "seconds": 3.330667,
+            "sha256": "0c24701fe054cb868c7c56d649c6941ebe0e3101f1861e71bafddee14be5fd41",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l02.wav"
+          },
+          {
+            "lineId": "sg-03-l03",
+            "sceneId": "sg-03-s02",
+            "speaker": "レン",
+            "en": "Sorry. I'm not usually this slow.",
+            "ja": "ごめん。いつもはこんなに手間取らないんだけど。",
+            "seconds": 2.590667,
+            "sha256": "d855d817cb71fbe3cd22d4a6871996a63e020c0118fedc0f60ef4e59e983a892",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l03.wav"
+          },
+          {
+            "lineId": "sg-03-l04",
+            "sceneId": "sg-03-s02",
+            "speaker": "アミル",
+            "en": "It's your hour. Take as long as you like.",
+            "ja": "君の一時間だよ。好きなだけ使いなよ。",
+            "seconds": 2.5032083333333333,
+            "sha256": "54dac321b7313766752e7bb152da3bf2ad04ddcbb21d008c3ce765990d445550",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l04.wav"
+          },
+          {
+            "lineId": "sg-03-l05",
+            "sceneId": "sg-03-s04",
+            "speaker": "レン",
+            "en": "Is that you in the window?",
+            "ja": "ガラスに映ってるの、君？",
+            "seconds": 1.759333,
+            "sha256": "b2d548846bad840f1dfd37c1340336a8dff8d1d916a4408c0441ce9a98fc3501",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l05.wav"
+          },
+          {
+            "lineId": "sg-03-l06",
+            "sceneId": "sg-03-s04",
+            "speaker": "リナ",
+            "en": "Just the elbow. I'm Lina.",
+            "ja": "肘だけね。リナよ。",
+            "seconds": 2.01525,
+            "sha256": "1236dc893360191b924c6ada8398fb5eb1385c07f0240961821e2e98e210836b",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l06.wav"
+          },
+          {
+            "lineId": "sg-03-l07",
+            "sceneId": "sg-03-s04",
+            "speaker": "レン",
+            "en": "I'm Ren. I walked past that shop three times today.",
+            "ja": "レンです。僕、今日その店の前を三回も通ったよ。",
+            "seconds": 3.537625,
+            "sha256": "5dd1c5318671b848bc630c73ef370ca3109fe5f843e44c99e2d12858c5f97e77",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l07.wav"
+          },
+          {
+            "lineId": "sg-03-l08",
+            "sceneId": "sg-03-s04",
+            "speaker": "リナ",
+            "en": "Only three? I grew up around here.",
+            "ja": "三回だけ？　私なんかこの辺で育ったんだよ。",
+            "seconds": 2.292,
+            "sha256": "20e831605faa5316833321c8e8740a177cfb7e27bbf220f620c6d9b707b7c797",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l08.wav"
+          },
+          {
+            "lineId": "sg-03-l09",
+            "sceneId": "sg-03-s05",
+            "speaker": "レン",
+            "en": "Actually, would you mind if I came along?",
+            "ja": "あのさ、やっぱり僕も行っていいかな。",
+            "seconds": 2.858667,
+            "sha256": "4fa5a72d208c5e8e6bff4949d30190371986058ae6e3a22f52071e6979118805",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l09.wav"
+          },
+          {
+            "lineId": "sg-03-l10",
+            "sceneId": "sg-03-s05",
+            "speaker": "リナ",
+            "en": "I was beginning to think you'd never ask.",
+            "ja": "いつになったらそう言うのかなって思ってた。",
+            "seconds": 2.294667,
+            "sha256": "daa859d14a4a4dbd2dd056f683283ea4e99ab9f0b1908526a0bbc277f5f0f0f4",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l10.wav"
+          },
+          {
+            "lineId": "sg-03-l11",
+            "sceneId": "sg-03-s06",
+            "speaker": "アミル",
+            "en": "All right, who called it first?",
+            "ja": "さて、先に言ったのはどっち？",
+            "seconds": 1.988542,
+            "sha256": "4a0eee74dae6bca7048019489afefdc3e1800f01d2a661912de241b8fb9c87a0",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l11.wav"
+          },
+          {
+            "lineId": "sg-03-l12",
+            "sceneId": "sg-03-s06",
+            "speaker": "リナ",
+            "en": "Forget it. We'll get two.",
+            "ja": "もういいよ。二皿頼もう。",
+            "seconds": 1.832,
+            "sha256": "921b827b459ab888bb1c3a0ba9d28b1198e91ca6bbfa7bfb7a45ba7506b1f9fa",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l12.wav"
+          },
+          {
+            "lineId": "sg-03-l13",
+            "sceneId": "sg-03-s07",
+            "speaker": "リナ",
+            "en": "Do you usually travel alone?",
+            "ja": "いつも一人で旅するの？",
+            "seconds": 1.773958,
+            "sha256": "b85eb48c16e392b2db166d8c62a4f514d1d6fff6b771d2717f8cc455a0477994",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l13.wav"
+          },
+          {
+            "lineId": "sg-03-l14",
+            "sceneId": "sg-03-s07",
+            "speaker": "レン",
+            "en": "I leave home alone, but it doesn't usually stay that way.",
+            "ja": "出るときは一人だよ。たいてい、途中でこうなる。",
+            "seconds": 3.902625,
+            "sha256": "ad06c1e7e4aad8160fe4ce100ac24b495d49799b2fd5ddcc117dc37d0b3832cc",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l14.wav"
+          },
+          {
+            "lineId": "sg-03-l15",
+            "sceneId": "sg-03-s07",
+            "speaker": "レン",
+            "en": "Aren't you going to take a picture?",
+            "ja": "写真、撮らないの？",
+            "seconds": 2.048,
+            "sha256": "294c5b956d07bf1cbb90dba75f95c1a1fe1ae015fb0f3ae9a17cf98ad52980b2",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l15.wav"
+          },
+          {
+            "lineId": "sg-03-l16",
+            "sceneId": "sg-03-s07",
+            "speaker": "リナ",
+            "en": "If I stop to take one, I won't get any.",
+            "ja": "撮ってたら私の分がなくなるもの。",
+            "seconds": 2.552,
+            "sha256": "4f9d23fa5bd522090834f8e09b5c348a72d7b5197628eff733f38948d248c61d",
+            "path": "rewrite/versions/sg-03-audio-kokoro-v1-2211b52613c7df36/sg-03-l16.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T19:04:49+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "sg-03-l01",
+            "sg-03-l02",
+            "sg-03-l03",
+            "sg-03-l04",
+            "sg-03-l05",
+            "sg-03-l06",
+            "sg-03-l07",
+            "sg-03-l08",
+            "sg-03-l09",
+            "sg-03-l10",
+            "sg-03-l11",
+            "sg-03-l12",
+            "sg-03-l13",
+            "sg-03-l14",
+            "sg-03-l15",
+            "sg-03-l16"
+          ],
+          "mediaSha256": "df3d9a4d0afae04c79db27169fd07b3f5281baaf9213780df258930362877141"
+        }
+      }
     },
     "sg-04": {
       "scriptSha256": "ad4c6bac01d00d7f563d47bd6356ca51200f5c6ee2b1299c1b1e5d852f9f9740",
@@ -3207,7 +3404,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "sg-04-manga-v1",
@@ -3909,7 +4106,10 @@
           ],
           "mediaSha256": "e61ee508a9307e64baf360a09855a5fe45a95bb5f0c55da68aba2308b830dd2b"
         }
-      }
+      },
+      "publicCommit": "e2e0a605ef73bb9a2f4441dc196ba78b907e6515",
+      "publicCheckedAt": "2027-01-01T19:02:47+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sg-04"
     },
     "sg-05": {
       "scriptSha256": "39342ba0cb6a901f84160b00b7b45e4db5fe3228dab10436317a3930e46ff549",
@@ -15742,7 +15942,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "f189fb2bb9f095de7dc05db21d314cbbc15c1f703b16869f5d63cae486dcf0eb",
@@ -15950,7 +16150,10 @@
           ],
           "mediaSha256": "f0f2c46b0184c6943bc583588083a0e3a5402c994c5e257d9b71de3c0f92d409"
         }
-      }
+      },
+      "publicCommit": "e2e0a605ef73bb9a2f4441dc196ba78b907e6515",
+      "publicCheckedAt": "2027-01-01T19:02:47+09:00",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-02"
     },
     "kh-03": {
       "scriptSha256": "b6c7c8c022a24458f6d3486fe7ba5fdcdb9bac3367f6c21b4d8760e251c7abb3",
@@ -37012,7 +37215,296 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "mx-12-audio-kokoro-v1-121992f38e0deede",
+        "format": "lines",
+        "verified": true,
+        "review": "工具袋をのぞく前の呼び声を差し替えた版で独立二者と監督が24行を実聴。イネスが窓からレンの名を呼ぶ発音と、去った後の電話の2行を確認。別れの挨拶と包みを開く無言の車内を含む12枚に対応。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "assets": [
+          {
+            "lineId": "mx-12-l01",
+            "sceneId": "mx-12-s01",
+            "speaker": "リナ",
+            "en": "One to share now and one to take away, please.",
+            "ja": "一枚はここで半分ずつ、もう一枚は持ち帰りでお願いします。",
+            "seconds": 2.981958,
+            "sha256": "108ae881606edec49adc07eec0f353f4beefc923459d33a363e5d45c276e0b67",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l01.wav"
+          },
+          {
+            "lineId": "mx-12-l02",
+            "sceneId": "mx-12-s01",
+            "speaker": "ルペ",
+            "en": "Now that's more like it. Who's the second one for?",
+            "ja": "そうこなくちゃ。もう一枚は誰の分？",
+            "seconds": 3.056,
+            "sha256": "d43bc730aa0189ae2464717b7120baa594f463fdb8b39f0ee8a6a18282931c1c",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l02.wav"
+          },
+          {
+            "lineId": "mx-12-l03",
+            "sceneId": "mx-12-s01",
+            "speaker": "レン",
+            "en": "Ines. She never waits for us to order.",
+            "ja": "イネスに。僕らが注文するまで待ってくれないから。",
+            "seconds": 3.2277916666666666,
+            "sha256": "b3caeb86fef8219c6193b57a48e45a732b637f17c786e3e3cd6d79ee85ac37d5",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l03.wav"
+          },
+          {
+            "lineId": "mx-12-l04",
+            "sceneId": "mx-12-s02",
+            "speaker": "イネス",
+            "en": "Save me a seat next time you meet, even if I'm on the phone.",
+            "ja": "今度集まる時、電話越しでも私の席を取っといてね。",
+            "seconds": 3.338,
+            "sha256": "03366e44b7cbd5f7be06731dfc3f1f9c2c094668cfabb91fefcda80356db6a90",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l04.wav"
+          },
+          {
+            "lineId": "mx-12-l05",
+            "sceneId": "mx-12-s02",
+            "speaker": "ルペ",
+            "en": "I'll put you by the wall. We've got a socket there.",
+            "ja": "壁際にしてあげる。コンセントがあるからね。",
+            "seconds": 3.057333,
+            "sha256": "ff90f606dda13d82f9dad2838f5f6b5943cdc6ba8450258b6cb68a2e5158189d",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l05.wav"
+          },
+          {
+            "lineId": "mx-12-l06",
+            "sceneId": "mx-12-s03",
+            "speaker": "イネス",
+            "en": "Call me when you get to Cusco. I know just the bakery to take you to.",
+            "ja": "クスコに着いたら電話して。連れていきたいパン屋があるの。",
+            "seconds": 3.906,
+            "sha256": "9ed7a6b3471f851920dfb650954c406d303b52a0c86581c9ccbebe212e9f8ef8",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l06.wav"
+          },
+          {
+            "lineId": "mx-12-l07",
+            "sceneId": "mx-12-s03",
+            "speaker": "レン",
+            "en": "Does it have chairs? I'd like to sit down and cross a few things off this list.",
+            "ja": "椅子はある？　座って、行き先を少し減らそうかな。",
+            "seconds": 4.890625,
+            "sha256": "c8b63fe2e8c8c4e15bd34ca2e7afe5f9ed1e754fbbbcd9ffcd3e95c6fa891f1c",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l07.wav"
+          },
+          {
+            "lineId": "mx-12-l08",
+            "sceneId": "mx-12-s04",
+            "speaker": "イネス",
+            "en": "Ren! Look in the bottom of your tool bag.",
+            "ja": "レン！ 工具袋の底、見てみて！",
+            "seconds": 2.321583,
+            "sha256": "96a4828b9056e6035968e8771e6a0b2ccccb45805f960a10b6cf9fa36fd80645",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l08.wav"
+          },
+          {
+            "lineId": "mx-12-l09",
+            "sceneId": "mx-12-s04",
+            "speaker": "レン",
+            "en": "Don't tell me you've borrowed it again.",
+            "ja": "まさか、また持ってったの？",
+            "seconds": 2.453333,
+            "sha256": "4a9506a5f23eee0ad6b8e420848384e3c7f19338794be624879fd04d06bc6958",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l09.wav"
+          },
+          {
+            "lineId": "mx-12-l10",
+            "sceneId": "mx-12-s05",
+            "speaker": "イネス",
+            "en": "You can hang up now, you know.",
+            "ja": "もう切ってもいいよ。",
+            "seconds": 1.898667,
+            "sha256": "442647753e328ffcf06bed53c3551406046ea005aaf186cc1ef62b8513a38b8a",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l10.wav"
+          },
+          {
+            "lineId": "mx-12-l11",
+            "sceneId": "mx-12-s05",
+            "speaker": "レン",
+            "en": "I know. Stay on the line till I get back to my seat, will you?",
+            "ja": "うん。席に戻るまで、切らずにいてくれる？",
+            "seconds": 3.994875,
+            "sha256": "737b7e0011210036135aabcd4a2062d942c612616a3b3c324bf5639743066e9b",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l11.wav"
+          },
+          {
+            "lineId": "mx-12-l12",
+            "sceneId": "mx-12-s05",
+            "speaker": "イネス",
+            "en": "Well, I'm looking out the window, and there's a man trying to get a door onto a bike.",
+            "ja": "じゃ、窓の外を見てるんだけどね。ドアを自転車に載せようとしてる人がいる。",
+            "seconds": 4.073333,
+            "sha256": "26c53ccfd1e635c090f2a17e2201297c95ca9c329d9c3d879c39a509175536c9",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l12.wav"
+          },
+          {
+            "lineId": "mx-12-l13",
+            "sceneId": "mx-12-s06",
+            "speaker": "ルペ",
+            "en": "What do you want me to make you next time?",
+            "ja": "次に来たら何を作ってほしい？",
+            "seconds": 2.138,
+            "sha256": "9cebd6a7b5cac0ffeb977943366304ba482fe4049db41fdaa6ba71c17096a6c2",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l13.wav"
+          },
+          {
+            "lineId": "mx-12-l14",
+            "sceneId": "mx-12-s06",
+            "speaker": "レン",
+            "en": "This again. I finally know how to eat it.",
+            "ja": "またこれを。やっと食べ方が分かったんだ。",
+            "seconds": 2.906,
+            "sha256": "83b93f425b7b4cdefd9af661beb7a739d80d7569b35c6f69fa59d35a6b589063",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l14.wav"
+          },
+          {
+            "lineId": "mx-12-l15",
+            "sceneId": "mx-12-s07",
+            "speaker": "ルペ",
+            "en": "Should I draw the fountain too?",
+            "ja": "噴水も描いとこうか？",
+            "seconds": 1.66,
+            "sha256": "647e339d47aaa30f4a89c639305310661d04000127c86d6ff02bb7f784bdca68",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l15.wav"
+          },
+          {
+            "lineId": "mx-12-l16",
+            "sceneId": "mx-12-s07",
+            "speaker": "リナ",
+            "en": "Please do. He likes to take the long way around.",
+            "ja": "ぜひ。遠回りが好きな人なんです。",
+            "seconds": 2.921958,
+            "sha256": "9decb1eba05f9f49672954b9af5a0e555d1c531701446145f5584dc2d45d1d42",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l16.wav"
+          },
+          {
+            "lineId": "mx-12-l17",
+            "sceneId": "mx-12-s08",
+            "speaker": "リナ",
+            "en": "I was trying to picture you sewing that on. Where were you sitting? Who was there?",
+            "ja": "これを縫ってるあなたのこと、想像してたの。どこに座ってたんだろう、誰がそばにいたんだろうって。",
+            "seconds": 4.371333,
+            "sha256": "9e096fc455b46066f8c32b1981111db1d832392b0fe317bf1100a2919437fb98",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l17.wav"
+          },
+          {
+            "lineId": "mx-12-l18",
+            "sceneId": "mx-12-s08",
+            "speaker": "レン",
+            "en": "I wish you were coming with me today. I'm going to miss you.",
+            "ja": "今日、一緒に行けたらなあ。寂しくなるよ。",
+            "seconds": 3.562667,
+            "sha256": "91262c074714427d4474330cf74d94fdef81e418fa8ec86cb926642c3dd2d06b",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l18.wav"
+          },
+          {
+            "lineId": "mx-12-l19",
+            "sceneId": "mx-12-s08",
+            "speaker": "リナ",
+            "en": "Me too. I still have a few more days of filming here.",
+            "ja": "私も。こっちでまだ何日か撮影があるんだ。",
+            "seconds": 2.973333,
+            "sha256": "7ce8acd45b42204dad9d823973a8520f3dbed5b885de1143c509fe5fd22f8422",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l19.wav"
+          },
+          {
+            "lineId": "mx-12-l20",
+            "sceneId": "mx-12-s09",
+            "speaker": "レン",
+            "en": "Would you like to meet me in Peru when you're done filming? What day would work for you?",
+            "ja": "撮影が済んだら、ペルーで会わない？　君の都合のいい日はいつ？",
+            "seconds": 4.917333,
+            "sha256": "61b16ad62751e06a8f84778c97e39e9ab03be34ff063215742dfd5144754bb38",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l20.wav"
+          },
+          {
+            "lineId": "mx-12-l21",
+            "sceneId": "mx-12-s09",
+            "speaker": "リナ",
+            "en": "I'd love to. I'll call when I have a date. You don't need to put your trip on hold for me.",
+            "ja": "会いたいな。日にちが決まったら電話する。私のために旅を中断しなくていいからね。",
+            "seconds": 5.076625,
+            "sha256": "40dd52e93929ff172646d84638c94dc74b918206c84244e25f6acfd39775927e",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l21.wav"
+          },
+          {
+            "lineId": "mx-12-l22",
+            "sceneId": "mx-12-s10",
+            "speaker": "レン",
+            "en": "Could you send me a little bit of Oaxaca now and then?",
+            "ja": "時々、オアハカの様子をちょっとだけ送ってくれる？",
+            "seconds": 3.6513333333333335,
+            "sha256": "9ee93ce092d29b12f294da211bef870215d7d0bd1d46e13a42c1c5f9062b1481",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l22.wav"
+          },
+          {
+            "lineId": "mx-12-l23",
+            "sceneId": "mx-12-s10",
+            "speaker": "リナ",
+            "en": "If you send me a little bit of Peru. What should I start with?",
+            "ja": "あなたもペルーの様子を送ってくれるならね。最初は何がいい？",
+            "seconds": 3.273333,
+            "sha256": "5e5067f39880a3a0d4739ebfbb1bcda9b0217e28adbb258aff8381a9d872b658",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l23.wav"
+          },
+          {
+            "lineId": "mx-12-l24",
+            "sceneId": "mx-12-s10",
+            "speaker": "レン",
+            "en": "Tell me what Lupe makes for lunch tomorrow.",
+            "ja": "明日、ルペが昼に何を作ったか教えて。",
+            "seconds": 2.837333,
+            "sha256": "402dec092685e78e67979edbc44133820f492134151abcc8001a37091f6c7500",
+            "path": "rewrite/versions/mx-12-audio-kokoro-v1-121992f38e0deede/mx-12-l24.wav"
+          }
+        ],
+        "checkedAt": "2027-01-01T19:04:49+09:00",
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "mx-12-l01",
+            "mx-12-l02",
+            "mx-12-l03",
+            "mx-12-l04",
+            "mx-12-l05",
+            "mx-12-l06",
+            "mx-12-l07",
+            "mx-12-l08",
+            "mx-12-l09",
+            "mx-12-l10",
+            "mx-12-l11",
+            "mx-12-l12",
+            "mx-12-l13",
+            "mx-12-l14",
+            "mx-12-l15",
+            "mx-12-l16",
+            "mx-12-l17",
+            "mx-12-l18",
+            "mx-12-l19",
+            "mx-12-l20",
+            "mx-12-l21",
+            "mx-12-l22",
+            "mx-12-l23",
+            "mx-12-l24"
+          ],
+          "mediaSha256": "0f001178107668fcabb0e2f16fdff3240cb6a2a3c6c5fab4c2e62b6c5b49df1e"
+        },
+        "offscreenLines": [
+          "mx-12-l10",
+          "mx-12-l12"
+        ]
+      }
     },
     "eg-01": {
       "scriptSha256": "7fe88d7ec31d19ce892bb94794a98175e6c6a646a599105bdca7dc4aa563b7b8",
@@ -45923,6 +46415,736 @@
             {
               "panel": 11,
               "notes": "無言。消灯したゴンドラ、右奥に子を肩車した籠の男。夜の店の光が紙を照らし、双塔右の筋が川を越えて紙の下端へ続く。"
+            }
+          ]
+        }
+      }
+    },
+    "bo-02": {
+      "scriptSha256": "d334af4d6f34636cd56d654ac94f4ecb936119b13dea2222b8b127293a66477c",
+      "published": false,
+      "manga": {
+        "version": "bo-02-manga-v1",
+        "format": "panels",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-01.webp",
+            "sha256": "c940858240c6167785372a5b3afdeb7d3b4820ff06bd52b00ee12d37891a09e2",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-02.webp",
+            "sha256": "eda8885519dc57f80857bbafe869018bc8c5318a895d46c026cd1f55a045f971",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-03.webp",
+            "sha256": "9b38c54c29d6f908bee2d7ab81c3a27cd44b841ae750341333be4e8d57da6fcb",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-04.webp",
+            "sha256": "88bf9f5e5ca9b58dba92ba40778298ae1282283a38771de5ebe5113703d23e08",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-05.webp",
+            "sha256": "256737fc6fcb4157830120f948ed0480a901446388d6ec99ad294dc8ccd2c827",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-06.webp",
+            "sha256": "204bc42c39db86dd5ada743bf52797cbb80cc14a3343f51690ca02890a648f1e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-07.webp",
+            "sha256": "a6b2b69814188f20c3a8baf6b94e5989ada561f909122a6db80aeae04d83b39d",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-08.webp",
+            "sha256": "d344971f90d8757f90cce738ed29d1052ed6bf6ff248eeb47f0449deeabb84ad",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-09.webp",
+            "sha256": "86a2efb62b9da22974235456bdb50aab6d5ade44d7c763d0ae7e7e9bfd6ed764",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-02-manga-v1/panel-10.webp",
+            "sha256": "15965060d1399c8b2c74114ef64ee47d02c30e8d659ff5413bd99093d998157b",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "宿の卓でトマスが広げた地図の下からルシアが手帳を取り出す。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "ルシアとトマスが並んでカメラの画面をのぞく。ルシアが白いシャツの肩の縫い目を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "手帳の図に重ねた曲尺を指でなぞるルシア。包み紙の裏にはシャツの絵。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "袖口を鉛筆で塗るルシアを見て、トマスがカメラを下ろす。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "トマスの指が囲む工房の間取り。ルシアの指先が手首に触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "砂糖入れの左でレンが二本の指を歩かせる。右には匙が二本。ルシアがコップを置く。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "端切れの箱を描いた紙を前に、レンが匙を一本持ち上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "ルシアがゴンドラを指す。トマスは匙の真ん中を両手で隠し、レンはコップに一礼する。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "寸法を記した箱の図を手帳に挟むレンとルシアが顔を見合わせる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "匙の上に小さな紙のズボン。二本の指が裾に潜り込む。"
+            }
+          ]
+        ],
+        "verified": true,
+        "checkedAt": "2027-01-01T19:01:03+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
+        "review": "R130 全場面を独立原寸検品。第8場の戻した匙を両手で隠す演技と祖母への礼を確認。前夜に折り畳んだ地図の双塔と川を照合。二本の指の動きと、匙、砂糖入れの左右を画面に合わせた。",
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-02-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T19:01:03+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "第8場の戻した匙を両手で隠す演技と祖母への礼を確認。前夜に折り畳んだ地図の双塔と川を照合。二本の指の動きと、匙、砂糖入れの左右を画面に合わせた。",
+          "references": [
+            "pe-09-manga-v1",
+            "bo-01-manga-v1",
+            "bo-04-costume-study-v2"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "左からレン、ルシア、トマス。手帳が地図の左端に隠れ、ルシアが表紙をつかむ。双塔右に染み、川を横断。時刻は右隅の筆跡のみ。"
+            },
+            {
+              "panel": 2,
+              "notes": "同じカメラの背面を見る二人。白い肩線のすぐ下に指が来る。代替文を「指す」に直した新版と合う。"
+            },
+            {
+              "panel": 3,
+              "notes": "ルシアの右手が曲尺の縦辺を示す。左下にシャツの絵。手帳左の双塔、川と染みは01に続く。"
+            },
+            {
+              "panel": 4,
+              "notes": "手帳の袖に鉛筆、横に前後身頃と袖二枚、袖口二枚。トマスがカメラを下ろす。レンの時計は左。"
+            },
+            {
+              "panel": 5,
+              "notes": "図の出入口に親指、窓の側に人差し指。ルシアはトマスの手首に触れる。地図の双塔と染みを維持。"
+            },
+            {
+              "panel": 6,
+              "notes": "砂糖入れの左でレンの右手二指が歩く。右に匙二本、一本は器に接し、ルシアがコップを置く。代替文の位置が訂正済み。"
+            },
+            {
+              "panel": 7,
+              "notes": "レンの右手に匙一本、卓にもう一本。菱形の砂糖入れの右下から柄が右手前へ伸びる。コップは器の右、箱の絵は左。"
+            },
+            {
+              "panel": 8,
+              "notes": "修正版で器のすぐ右に戻した匙の先があり、コップを挟まない。トマスの両手は各四本の爪が分離し、匙の首を覆い両端が見える。左のコップの真上でレンがお辞儀。ルシアは窓のゴンドラを示す。器の菱形は07に合う。手前の匙は左向きに変わる。"
+            },
+            {
+              "panel": 9,
+              "notes": "測線を足した端切れ箱の絵。レンが右手で紙、左手で手帳を持つ。ルシアと目が合い、服と腕の目印も続く。"
+            },
+            {
+              "panel": 10,
+              "notes": "無言。横たえた匙と折ったズボン、左右の裾に一本ずつ入る指と爪を判別。右奥の器は帯が山形に変わる。"
+            }
+          ]
+        }
+      }
+    },
+    "ma-05": {
+      "scriptSha256": "1fa8f58f3ab5ded98fce0a05a733daa905c158649fa49990d3b2e80980c53882",
+      "published": false,
+      "manga": {
+        "version": "ma-05-manga-v1",
+        "format": "panels",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-01.webp",
+            "sha256": "8b8ce03217f69690d91b22dbfa6f24186d7ac488fbf036a4c82038be02405dca",
+            "width": 1024,
+            "height": 764
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-02.webp",
+            "sha256": "2cd19372407e3d9f77a5e73f2eab7305f40678eb3ffcc44a3742aef3773dff8c",
+            "width": 1024,
+            "height": 765
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-03.webp",
+            "sha256": "3ee3fba65799d355bf2ea3c47a084dfae9b5bf006c00d102f9afb38253020cfc",
+            "width": 1024,
+            "height": 763
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-04.webp",
+            "sha256": "2b9a00c0a6fb06405b62047e13f1bc5b12f7bbdcb2913c5b3b5a89197fe5a68e",
+            "width": 1452,
+            "height": 1083
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-05.webp",
+            "sha256": "c24e6c1a20e4c8e7e00a9083c96bd0681711582e54495400da4040619fd673a2",
+            "width": 1024,
+            "height": 802
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-06.webp",
+            "sha256": "0990cd3f5da9f5941d6950ced900fa244498d8f0563c21ec53293b1383c2a336",
+            "width": 1024,
+            "height": 727
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-07.webp",
+            "sha256": "ba7d1ab42a22648af2b984e861cce7d8782ac78148f3a39b3a8fe306ac0b9d0c",
+            "width": 1024,
+            "height": 800
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-08.webp",
+            "sha256": "1ff510e949f31be6efd8fe4246d3148404ac2f761affd4896b3564a09da5c636",
+            "width": 1024,
+            "height": 729
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-09.webp",
+            "sha256": "05cd24ce77d225693abfb6f8c0b525291cc19833a731bcd12841793f7d2cc501",
+            "width": 1024,
+            "height": 763
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-10.webp",
+            "sha256": "54e801216a90df076384ebd5d19d53b764b7053c65dfb7e1fd68d91da9c4efec",
+            "width": 1024,
+            "height": 760
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/ma-05-manga-v1/panel-11.webp",
+            "sha256": "002459ea9c51e00e5c258a22c4ea57d1501a7ed9006daf6f614b7fe563ee4fa4",
+            "width": 1448,
+            "height": 1086
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "型取り屋が若者に紙幣を差し出して木枠を荷車に引く。イドリスが手を伸ばす。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "若者が木枠を押さえ紙幣を断る。車輪が段差に当たり、背後で反物を担いだ老人がよろける。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "夜渡りが若者を壁際で支える。右腰の箱に荷紐が掛かり、型取り屋が荷台をつかむ。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ラシードが星の見本を店の段に置く。青い一片が若者の足元を滑り、車輪が浮く。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "夜渡りと赤い帽子の店主が荷車を支える。イドリスは老人の肩と胴を支え、若者が反物を靴で押さえる。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "しゃがんだ若者が青い一片を拾う。奥でラシードが木枠を返し、型取り屋は札をしまう。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "イドリスが傾けた木枠の右下へ、若者が青い一片を押し込む。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "木枠を抱えた若者がイドリスを振り返る。路地を去る型取り屋の右腰に橙の箱口が見える。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "ザック姿で店を出たレンに、パン屋の少年が両手でグラスの形を作る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "茶にむせたレンへ、ヤスミンが隅に泥のついたハンカチを差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "飲み残した茶のグラスが二つ。主人の手がレンの掌に釣り銭を戻す。"
+            }
+          ]
+        ],
+        "verified": true,
+        "checkedAt": "2027-01-01T19:03:43+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
+        "review": "R130 全場面を独立原寸検品。刻みのある木枠を押し戻す手、車輪と支える手、椅子の上で青い一片が戻る向きと裏板を確認。型取り屋の右腰の箱と背面の裾を四面図・既刊と照合。",
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T19:03:43+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "刻みのある木枠を押し戻す手、車輪と支える手、椅子の上で青い一片が戻る向きと裏板を確認。型取り屋の右腰の箱と背面の裾を四面図・既刊と照合。",
+          "references": [
+            "ma-03-costume-study-v2",
+            "ma-02-manga-v1",
+            "ma-03-manga-v1",
+            "ma-04-manga-v1",
+            "ma-06-manga-v1",
+            "ma-08-manga-v1",
+            "ma-10-manga-v1",
+            "ma-11-manga-v1",
+            "eg-07-manga-v1",
+            "tr-08-manga-v1",
+            "ma-01-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "若者と型取り屋が紙幣の両端を持つ。型取り屋が左手で木枠を荷台側に引く。奥でイドリスが手を伸ばし、ヤスミンは戸口へ、レンはザックに手を掛ける。"
+            },
+            {
+              "panel": 2,
+              "notes": "紙幣は型取り屋の手に残り、若者は掌で拒む。木枠の裏に二刻み。石の縁に車輪が当たり、赤い反物を担いだ白帽の老人がよろける。"
+            },
+            {
+              "panel": 3,
+              "notes": "黒手袋の夜渡りが壁際に若者を支える。型取り屋は車縁をつかみ、右腰の箱の底に紐。素顔のレンは重複しない。"
+            },
+            {
+              "panel": 4,
+              "notes": "ラシードが枠を段へ。右下の三角穴の傍に濃青の尖り。下辺は水色・濃青・水色。靴の手前に青の三角。空転する車輪と路面に隙間。"
+            },
+            {
+              "panel": 5,
+              "notes": "黒手袋の夜渡りと赤帽の店主が車縁を支え、若者の靴は反物の上。老人の踵が浮く。本文で老人の腕を肩に回すところ、画面はイドリスが老人の肩に腕を回す。救助の途中として読めるが厳密には動作に差。altは「イドリスは老人の肩と胴を支え」が正確。"
+            },
+            {
+              "panel": 6,
+              "notes": "若者が白い筋の入った三角をつまむ。奥の二人の手は裏向きの木枠の両側。型取り屋は右腰の橙の口に紙幣を戻す。"
+            },
+            {
+              "panel": 7,
+              "notes": "木の椅子が二脚。イドリスが上下から支える盤は04同様に右下の濃青が尖り、下辺は水色・濃青・水色。その隣の三角穴に白い筋のある青片。若者の指先が陶片に重なり押し込む接点を読める。"
+            },
+            {
+              "panel": 8,
+              "notes": "木枠の裏が01・02・06と同じ一枚面。旧版の鋲も縦の継ぎもない。左上に二刻み。遠ざかる型取り屋の右腰の橙口、背の縫い目と斜めの裾が残る。"
+            },
+            {
+              "panel": 9,
+              "notes": "茶を飲む形に両手を近づける赤茶のベストの少年。ザックを背負うレンは素手で布を開く。夜渡りと同時には登場しない。"
+            },
+            {
+              "panel": 10,
+              "notes": "ヤスミンが泥のある白い布を差し出し、レンが拳を口元へ。二つのグラスに同じ程度の量の茶。"
+            },
+            {
+              "panel": 11,
+              "notes": "無言。格子窓、灯り、頭布、耳飾りが継続。二つのグラスの茶が減り、ハンカチは卓上。主人の指と受け取るレンの掌、二枚の硬貨が区別できる。"
+            }
+          ]
+        }
+      }
+    },
+    "ma-09": {
+      "scriptSha256": "6d205d2cc224609900fed08f5a6adc715f8ba25f0fc48d2f19e873517688f3e5",
+      "published": false,
+      "manga": {
+        "version": "ma-09-manga-v1",
+        "format": "panels",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-01.webp",
+            "sha256": "d3cf5e1479e95f85644a535585c6a1ccea71311f53f6afa77c78733139a59b9b",
+            "width": 1024,
+            "height": 781
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-02.webp",
+            "sha256": "4f4327549d1809b37403b0071addceab8266c27ce8f5cec0696c32c48e06d459",
+            "width": 1024,
+            "height": 744
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-03.webp",
+            "sha256": "aab9bf59e5ee47a560bf0555578e83a70b2738c89a84327cf7b586477517b062",
+            "width": 1024,
+            "height": 762
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-04.webp",
+            "sha256": "dd7d1cf7a298520f6baf84e554893087ebbe706d029a00a67734e496aa3f8d43",
+            "width": 1024,
+            "height": 763
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-05.webp",
+            "sha256": "6bf4245f089d7bea7b30e72a721b4e14151d9fd82ee4b4d243a7fad49695a4d0",
+            "width": 1024,
+            "height": 762
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-06.webp",
+            "sha256": "39fed44bdbdc32266da3890d885b863fb6b8c8da05a5cadb36879762a17fe088",
+            "width": 1024,
+            "height": 764
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-07.webp",
+            "sha256": "ebac1c2ff1ffa0d4b53376b917a891afcffc684f948a5c89acdf99f6d75687b8",
+            "width": 1024,
+            "height": 763
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-08.webp",
+            "sha256": "70956de151f749dfd1e412cffb1b44993fee840c51647b47292737a8787a5092",
+            "width": 1024,
+            "height": 762
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-09.webp",
+            "sha256": "0a5f62c81f3f8510af4c50f531b11b5d94fb557c0ae3a18490fa6020ba8e9b1f",
+            "width": 1024,
+            "height": 763
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-10.webp",
+            "sha256": "ab4f857937adfd37eb33850257a54241b09dae5b22d60ceeb8e7326531d1e192",
+            "width": 1024,
+            "height": 762
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-11.webp",
+            "sha256": "e922ac25f3ba7f0f7f54c6d8e2df312a11154d2081779ab1ec4c4fc84f33e093",
+            "width": 1024,
+            "height": 763
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/ma-09-manga-v1/panel-12.webp",
+            "sha256": "fa80ab205320493a33a4021f7d1c52562119cf960e6bcd04cb3853471affe3f1",
+            "width": 1448,
+            "height": 1086
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "型取り屋が札に指を置き、青い星の見本をイドリスの方へ滑らせる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "手帳を開くレン。二枚の青い星のうち、左の星の先が一つだけ灰色だ。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "左に木目の渦が二つ、右は布張り。店主が裏側の違いを手帳に描く。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "イドリスの手が帳簿の一部を覆い、赤い帽子の店主が顔を寄せる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "椅子の背に型取り屋の右腰の箱が触れる。戸口の若者が二本の刻みのある空の木枠を持つ。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "レンから紙を隠すように、サミアが肩を入れて書き込む。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "イドリスが包みを開く。白い口髭のラシードが青い陶片をのぞき込む。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "客が椀を棚へ戻す。型取り屋が右腰の箱へ手を入れ、売り子は札を裏返す。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "サミアが緑の六片を並べた板の横に札を立て、店先から型取り屋が見る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "灰色の先端がある星の横で親指が札をこする。店主が布張りの板を下ろす。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "売り子が型取り屋に伝票を渡す。奥ではレンがイドリスに代金を払う。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "伝票に鉛筆が走る。売り子の小指が欄の境でその先を止める。"
+            }
+          ]
+        ],
+        "verified": true,
+        "checkedAt": "2027-01-01T19:03:57+09:00",
+        "source": "宮崎さん依頼によるBPC独自作画。既刊の人物・衣装と本作の設定を参照。",
+        "review": "R130 全場面を独立原寸検品。二枚の見本の裏、サミアの緑六片、伝票の小指まで確認。型取り屋の高い襟と右腰の橙口を四面図と照合し、第94・97話の板と比較。",
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "ma-09-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-01T19:03:57+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "二枚の見本の裏、サミアの緑六片、伝票の小指まで確認。型取り屋の高い襟と右腰の橙口を四面図と照合し、第94・97話の板と比較。",
+          "references": [
+            "ma-03-costume-study-v2",
+            "ma-02-manga-v1",
+            "ma-03-manga-v1",
+            "ma-04-manga-v1",
+            "ma-06-manga-v1",
+            "ma-08-manga-v1",
+            "ma-10-manga-v1",
+            "ma-11-manga-v1",
+            "eg-07-manga-v1",
+            "tr-08-manga-v1",
+            "ma-01-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "橙の縁の札を片手で押さえ、もう一方で青い八芒の古い見本を差し出す。札の文字は不明。"
+            },
+            {
+              "panel": 2,
+              "notes": "左は八芒の上のみ灰、右は全て青。手帳に目を落とすレン。話者二人は画外。"
+            },
+            {
+              "panel": 3,
+              "notes": "左に二つの木目の渦。右は布と縁の糊の盛り上がり。店主の手帳の二図も対応する。"
+            },
+            {
+              "panel": 4,
+              "notes": "帳面を覆う手は爪が四つで親指は隠れる。数字の列が右に見え、赤帽の店主が顔を寄せる。型取り屋の立ち襟も継続。"
+            },
+            {
+              "panel": 5,
+              "notes": "本人右腰の橙口の箱と椅子の背が接触。戸口の木枠には欠けと二刻み。若者の服のオリーブ色と背景が空枠を通して見える。"
+            },
+            {
+              "panel": 6,
+              "notes": "紺のパーカーに茶の鞄のレンから肩で紙を隠し、サミアがペンを走らせる。前話末の赤茶の上着を維持。"
+            },
+            {
+              "panel": 7,
+              "notes": "灰髭のイドリスの両手が広げた包みの青い一片に、白い口髭のラシードが視線を落とす。日付までは読めない。"
+            },
+            {
+              "panel": 8,
+              "notes": "左で客が棚の椀に両手を添え、中央の売り子は白を表にした札に指を添える。右で型取り屋の右手が腰の箱に入る。"
+            },
+            {
+              "panel": 9,
+              "notes": "六片いずれも先まで深緑。旧版とのRGB差は右上の先端周辺44×29画素の範囲のみ。金縁、札、サミアの手、型取り屋の立ち襟と右腰の橙口を保持。札の意味は本文で補う。"
+            },
+            {
+              "panel": 10,
+              "notes": "左の星に灰色が一片、札の下段に親指。店主の板の布と縁の糊が03と合う。鋲なし。"
+            },
+            {
+              "panel": 11,
+              "notes": "手前で売り子の伝票を受け取る型取り屋、奥では硬貨を払うレン。右腰の箱が手前に見え、二組を混同しない。"
+            },
+            {
+              "panel": 12,
+              "notes": "無言。小指先が鉛筆の芯に当たり右の細い欄へ入る手前で止める。左から伸びる手の五指と右の鉛筆を握る手が分離。"
             }
           ]
         }

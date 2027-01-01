@@ -1,6 +1,7 @@
 """BPC public reader smoke/regression on the exact deployed SHA.
 Technical playback is not an independent listening review.
 """
+from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import os
@@ -99,8 +100,9 @@ audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda 
 samples = set(audio_ids[:1]+audio_ids[-1:])
 selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07','pe-07','pe-08','pe-09','pe-10'} | changed_manga | changed_audio | samples,
                    key=lambda i:byid[i]['number'])
-with sync_playwright() as pw:
-    for engine in ('chromium','webkit'):
+def verify_reader(engine):
+    # A Playwright instance and all of its handles belong to one worker only.
+    with sync_playwright() as pw:
         browser = getattr(pw,engine).launch()
         context=browser.new_context(service_workers='block',
                                     viewport={'width':390 if engine=='webkit' else 1280,'height':844},
@@ -363,3 +365,10 @@ with sync_playwright() as pw:
         assert not errors,errors
         print(f'PASS public BPC {engine}: exact {SHA}, 332 IDs, {len(selection)} episode DOMs, {panels} decoded panels, {lines_checked} audio mappings, {played} actual media play + full SHA tests (NOT audible review)',flush=True)
         context.close(); browser.close()
+
+# Only immutable inputs are shared. Propagate failures from either engine to CI.
+if __name__ == '__main__':
+    with ThreadPoolExecutor(max_workers=2) as workers:
+        checks = [workers.submit(verify_reader, name) for name in ('chromium', 'webkit')]
+        for check in checks:
+            check.result()

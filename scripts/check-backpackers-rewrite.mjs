@@ -641,6 +641,14 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
    assert.equal(release.audio.assets[15].speaker,'リナ');
    assert.equal(mediaDigest(release),'3ab0e1a8440548aa2a385fb2d924a5a734098bccfe0acffd070d2de051103d53','mx-11 reviewed 14 panels and 28 clips');
   }
+  if(id==='mx-12'&&release.audio.version==='mx-12-audio-kokoro-v1-121992f38e0deede'){
+   assert.deepEqual(release.audio.offscreenLines,['mx-12-l10','mx-12-l12']);
+   assert.deepEqual([9,11].map(i=>release.audio.assets[i].speaker),['イネス','イネス']);
+   assert.equal(mediaDigest(release),'0f001178107668fcabb0e2f16fdff3240cb6a2a3c6c5fab4c2e62b6c5b49df1e','mx-12 reviewed panels and revised audio');
+  }
+  if(id==='sg-03'&&release.audio.version==='sg-03-audio-kokoro-v1-2211b52613c7df36'){
+   assert.equal(mediaDigest(release),'df3d9a4d0afae04c79db27169fd07b3f5281baaf9213780df258930362877141','sg-03 reviewed panels and revised audio');
+  }
   if(id==='sg-04'&&release.audio.version==='sg-04-audio-kokoro-v1-ad2ee800c581724c'){
    assert.equal(mediaDigest(release),'e61ee508a9307e64baf360a09855a5fe45a95bb5f0c55da68aba2308b830dd2b','sg-04 reviewed 8 panels and 16 clips, including revised responses 10 and 13');
   }

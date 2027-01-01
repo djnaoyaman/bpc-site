@@ -7,7 +7,7 @@ from urllib.parse import urljoin, urlsplit, unquote
 from xml.etree import ElementTree as ET
 
 VERSION = "1.0.0"
-PROTECTED = {".html", ".htm", ".css", ".js", ".mjs", ".cjs", ".jpg", ".jpeg", ".png", ".webp", ".avif", ".svg", ".gif", ".ico", ".woff", ".woff2", ".ttf", ".pdf", ".mp4", ".webm", ".mp3", ".ogg", ".xml", ".json", ".txt", ".webmanifest"}
+PROTECTED = {".html", ".htm", ".css", ".js", ".mjs", ".cjs", ".jpg", ".jpeg", ".png", ".webp", ".avif", ".svg", ".gif", ".ico", ".woff", ".woff2", ".ttf", ".pdf", ".mp4", ".webm", ".mp3", ".ogg", ".vtt", ".xml", ".json", ".txt", ".webmanifest"}
 ANALYTICS = re.compile(r"(?:googletagmanager\.com|google-analytics\.com|\bgtag\s*\(|\bGTM-[A-Z0-9]+\b|\bG-[A-Z0-9]{8,}\b)",re.I)
 HTML = {".html", ".htm"}
 class Page(HTMLParser):
@@ -143,6 +143,11 @@ def self_test():
     trials=[{k:v for k,v in data.items() if k!="docs/x.jpg"}, dict(data,**{"docs/index.html":data["docs/index.html"]+b'<meta name="robots" content="noindex">'}),dict(data,**{"docs/index.html":data["docs/index.html"]+b'<img src="broken.jpg">'}),dict(data,**{"docs/index.html":data["docs/index.html"]+b'<script>gtag("x")</script>'}),dict(data,**{"docs/sitemap.xml":b'<urlset><url><loc>https://example.org/demo/new</loc></url></urlset>'})]
     assert all(check(t)["errors"] for t in trials)
     assert not check(dict(data,**{"docs/new.html":b'<p>new</p>'}))["errors"]
+    # WebVTT captions are published assets: accept existing tracks, reject missing or removed ones.
+    subtitled=dict(data,**{"docs/index.html":data["docs/index.html"]+b'<video><track kind="subtitles" src="ja.vtt"></video>',"docs/ja.vtt":b'WEBVTT\n\n00:00:00.000 --> 00:00:01.000\nHello\n'})
+    assert not check(subtitled)["errors"]
+    assert any("new missing local asset" in e and "ja.vtt" in e for e in check({k:v for k,v in subtitled.items() if k!="docs/ja.vtt"})["errors"])
+    assert any("removed published file: ja.vtt" in e for e in compare(config,hashes(subtitled),hashes(data),lambda ref,p:(subtitled if ref=="base" else data)[p])["errors"])
     print("MINA guard self-test PASS: removal, noindex, missing asset, analytics, sitemap loss and additive publication")
 
 def main():

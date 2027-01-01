@@ -252,14 +252,27 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     assert.match(ep.art.scenes[6][0].alt,/二本.*靴ひも/);
    }else assert.match(ep.art.scenes[8][0].alt,/曲木/);
   }
-  if(qa.version==='eg-07-manga-v1'||qa.version==='eg-12-manga-v1'){
+  if(qa.version==='pe-11-manga-v1'||qa.version==='pe-12-manga-v1'){
+   const counts=id==='pe-11'?[2,1,2,3,3,2,0,2,3,2,2,0,1,2,0,3,0]:[4,0,4,2,2,3,3,5,2,0,5,0];
+   assert.deepEqual(ep.scenes.map(s=>s.lines.length),counts);
+   assert.deepEqual(ep.art.scenes.map(g=>g.map(p=>p.panel)),counts.map((_,i)=>[i+1]));
+   if(id==='pe-11'){
+    assert.match(ep.art.scenes[9][0].alt,/27/);
+    assert.match(ep.art.scenes[15][0].alt,/左手.*耳/);
+   }else assert.match(ep.art.scenes[7][0].alt,/携帯.*左手/);
+  }
+  if(id==='mx-02')assert.match(ep.art.scenes[5][0].alt,/指を一本/);
+  if(['eg-07-manga-v1','eg-12-manga-v1','eg-12-manga-v2'].includes(qa.version)){
    const counts=id==='eg-07'?[2,2,2,2,2,2,1,1,2,2,2,0]:[2,2,2,2,2,0,2,2,2,2,0];
    assert.deepEqual(ep.art.scenes.map(g=>g.map(p=>p.panel)),counts.map((_,i)=>[i+1]));
    assert.deepEqual(ep.scenes.map(s=>s.lines.length),counts);
    if(id==='eg-12'){
     assert.match(ep.scenes[1].text,/駅まで二人で歩いた。$/);
     assert.deepEqual(ep.scenes[1].lines.map(l=>l.speaker),['マリアム','レン']);
-    assert.match(ep.art.scenes[1][0].alt,/ユースフ/);
+    if(qa.version==='eg-12-manga-v2'){
+     assert.equal(ep.art.scenes[1][0].beforeLine,1);
+     assert.match(ep.art.scenes[1][0].alt,/駅.*マリアム.*レン/);
+    }else assert.match(ep.art.scenes[1][0].alt,/ユースフ/);
    }else assert.match(ep.art.scenes.at(-1)[0].alt,/戸口の左に古い継ぎ/);
   }
   if(qa.version==='eg-09-manga-v1'){

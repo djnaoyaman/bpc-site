@@ -6851,7 +6851,7 @@
         },
         {
           "episode": "kh-10",
-          "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
+          "scriptSha256": "e3e02b43b945ffd9f05ed0249a78e064f1ee5c9a25f1fb490932e6c877791c60",
           "lineId": "kh-10-l17",
           "sceneId": "kh-10-s06",
           "speaker": "家主",
@@ -9040,7 +9040,7 @@
         },
         {
           "episode": "kh-10",
-          "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
+          "scriptSha256": "e3e02b43b945ffd9f05ed0249a78e064f1ee5c9a25f1fb490932e6c877791c60",
           "lineId": "kh-10-l18",
           "sceneId": "kh-10-s07",
           "speaker": "男性",
@@ -12210,7 +12210,7 @@
       "auditionCues": [
         {
           "episode": "kh-10",
-          "scriptSha256": "f3fe847cf5ed43c386dc60c5aebafb676a77865b6e361939f53b0aff11a967ea",
+          "scriptSha256": "e3e02b43b945ffd9f05ed0249a78e064f1ee5c9a25f1fb490932e6c877791c60",
           "lineId": "kh-10-l19",
           "sceneId": "kh-10-s07",
           "speaker": "友人",

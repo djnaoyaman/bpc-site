@@ -275,6 +275,18 @@ for(const [id,release] of Object.entries(releaseRecord.episodes)){
     }else assert.match(ep.art.scenes[1][0].alt,/ユースフ/);
    }else assert.match(ep.art.scenes.at(-1)[0].alt,/戸口の左に古い継ぎ/);
   }
+  if(qa.version==='kh-10-manga-v3'){
+   const prior=release.previousManga.find(m=>m.version==='kh-10-manga-v2');
+   assert.equal(prior.artDirection.status,'recheck');
+   assert.equal(prior.assets[5].sha256,'5f108d13382bb498e5ca965b94bbd325d1869a1cf0602f1e24f0481cd0b20cc7');
+   assert.deepEqual(prior.scenes,release.manga.scenes);
+   assert.deepEqual(release.manga.assets.filter((p,i)=>p.sha256!==prior.assets[i].sha256).map(p=>p.panel),[6]);
+   assert.equal(release.manga.assets[5].sha256,'2f037b898f86b0a6caae0fd432aff4edda5afbe829edc1a4fcbdbe930128a0dd');
+   assert.deepEqual(ep.scenes[5].lines.map(l=>l.speaker),['レン','家主']);
+   assert.deepEqual(ep.scenes[6].lines.map(l=>l.speaker),['男性','友人']);
+   assert.equal(ep.scenes[7].lines.length,0);
+   assert.match(ep.scenes[7].text,/映写機の脇でレイとヴァンナック/);
+  }
   if(qa.version==='kh-10-manga-v2'){
    assert.equal(qa.status,'recheck','Projector points away from the screen in panel 06');
    assert.equal(qa.axes.continuity,'recheck');

@@ -75128,6 +75128,577 @@
       "publicCheckedAt": "2027-01-02T22:44:35+09:00",
       "publicCommit": "7764496d531196fe79a1236e19f202e49c63485b",
       "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sn-02"
+    },
+    "sn-05": {
+      "scriptSha256": "edbbfc04b8abd4a36824092d3069a4f9722fdf6235161873ce2f1779e36152c0",
+      "published": false,
+      "manga": {
+        "version": "sn-05-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-02T23:47:04+09:00",
+        "source": "本作の既刊人物と設定を用いた独自作画。全12枚を原寸のまま可逆変換。",
+        "review": "第187話、紙人形を作る夜。独立二者が原寸と前後の台本を照合。五人の室内用四面図と既刊の服色・顔を比較し、木枠、糸、魚の尾、水の器、二箱の連続を確認。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-01.webp",
+            "sha256": "b3adedfcb7c93489e06af4ed78127e90866a785547e61075282bb0fe720e3834",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-02.webp",
+            "sha256": "62f72fcdcb5b80ec40994684e93fc235806d401e753348910332926f8577bc61",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-03.webp",
+            "sha256": "2cbe01e145bcc5be4ce4f65046b6744d4d74cba61d7e3f16413b7913c17282c7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-04.webp",
+            "sha256": "208765d11de38715de0f98e57a2ac4ed9a3af648866d81916b5b6b696a604cff",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-05.webp",
+            "sha256": "7f730de1fd2818bddd6a993ece332eed888c0f1fbaef28cebd4c95e43fa1a43f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-06.webp",
+            "sha256": "fb29290f74ec91a9d424b03a58b33fbf1d51d1652f684e6faa43636de474fa03",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-07.webp",
+            "sha256": "91e6b5c563b31ff4a2d1f42dfcfa9ec99327fc9ba85949d85f0d46ba8d1cc484",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-08.webp",
+            "sha256": "aa47b9db8a556bc33885ddfc8ec2d91d7c95197610923031957288565ee84c7f",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-09.webp",
+            "sha256": "d2eefb14c7e67b7be5145917a97e625ba11b16cc9d2e0dfd777bd876863339a4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-10.webp",
+            "sha256": "a22f5f1da5cebdcb564c624b3489b53a474f31c0a6b39fba7baaea229716b42c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-11.webp",
+            "sha256": "7437b5a821fa66905e002d606ad35da81ebe764a9a71fedcab4883c6b5014c48",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/sn-05-manga-v1/panel-12.webp",
+            "sha256": "603417e318a7bbc70612508fc80bb981088368a14974953127e6d68487d7ea02",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "チャーリーが掲げる影絵の腕が木枠を越え、頬杖をついたレンの顔に届きそうになる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "アワが継ぎ目だらけの台本に描いた両岸の手をレンに見せる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "アワとレンが向き合い、貼り合わせた台本の上で黄色い糸の両端をつまむ。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "ビンタが用意した三つの箱の一つに、広告から切った魚が入っている。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "チャーリーが指のように細く分かれた尾を明かりに透かす。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "洗濯ばさみに引っかかった尾とアワの指先が幕の上でつながる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "レンとチャーリーの前で手の影が魚を見送る。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "イドリサが水に指を入れる。携帯を伏せたレンは膝を抱える。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "水から手を離したイドリサと、口をすぼめて音をまねるチャーリー。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "二匹の淡い写しの手前で、アワが濃い色の魚を台紙に載せる。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "二本の人さし指が向き合う古い台本の継ぎ目に、太い親指の切り抜きが重なる。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "片付いた机の向こうで、首に手を当てたチャーリーがレンに声をかける。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "sn-05-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-02T23:47:04+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "第187話、紙人形を作る夜。独立二者が原寸と前後の台本を照合。五人の室内用四面図と既刊の服色・顔を比較し、木枠、糸、魚の尾、水の器、二箱の連続を確認。",
+          "references": [
+            "sn-01-manga-v1",
+            "sn-02-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "木枠から出る指と頬杖の間に余白。人形を支える棒の根元まで読める。"
+            },
+            {
+              "panel": 2,
+              "notes": "継ぎ目と描かれた二本の人さし指の間に隙間。窓外の橋が島の宿を示す。"
+            },
+            {
+              "panel": 3,
+              "notes": "両者のつまむ糸を台本まで追える。声を止めた後の視線を表情で残す。"
+            },
+            {
+              "panel": 4,
+              "notes": "三つの空き箱と広告の魚。アワは継ぎ目を指し、本文の親指でこする前の動きと読む。"
+            },
+            {
+              "panel": 5,
+              "notes": "四つに分かれる尾を灯りの下に置く。腕を伸ばす途上の曲がった肘が見える。"
+            },
+            {
+              "panel": 6,
+              "notes": "一番下の尾、幕上の指、木の洗濯ばさみが一点に集まる。"
+            },
+            {
+              "panel": 7,
+              "notes": "両端のレンとチャーリーの間で開く手。魚を追う視線を幕の上に戻す。"
+            },
+            {
+              "panel": 8,
+              "notes": "指が触れた器の波紋、伏せた携帯と抱えた膝を同じ高さに置く。"
+            },
+            {
+              "panel": 9,
+              "notes": "水から離れた手、口をすぼめたチャーリー、笑う二人。両膝と袖口の輪郭を確認。"
+            },
+            {
+              "panel": 10,
+              "notes": "濃い一匹と薄い二匹で型紙を区別し、三匹の尾の曲がりを変える。"
+            },
+            {
+              "panel": 11,
+              "notes": "指先の隙間の少し下に太い親指の手形。鋏を閉じ、紙の端をめくる。"
+            },
+            {
+              "panel": 12,
+              "notes": "片付いた机の奥に二箱。小声で頼むチャーリーと背中を向けたレンの距離を保つ。"
+            }
+          ]
+        }
+      },
+      "audio": {
+        "version": "sn-05-audio-kokoro-v1-8c8fdc5c94865261",
+        "format": "lines",
+        "verified": true,
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "review": "独立二者と別監督が全26行を実聴。既刊の五役を継続し、イドリサの第20行は再収録版。第1・3場は修正画で再照合し、画面外の返答を区別した。",
+        "assets": [
+          {
+            "lineId": "sn-05-l01",
+            "sceneId": "sn-05-s01",
+            "speaker": "チャーリー",
+            "en": "Mine looks like it's reaching for somebody's dinner.",
+            "ja": "僕の、誰かの夕飯を取りにいってるみたい。",
+            "seconds": 3.337333,
+            "sha256": "e6bfc66175b3b4423b516b10bbdd389e4adb6905a095146a66ec8e619aa5f458",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l01.wav"
+          },
+          {
+            "lineId": "sn-05-l02",
+            "sceneId": "sn-05-s01",
+            "speaker": "アワ",
+            "en": "Then give it something to reach for.",
+            "ja": "じゃあ、何か手を伸ばす先を作ってあげましょう。",
+            "seconds": 1.917333,
+            "sha256": "d9fe1959d99c5e0d69a728311b40ca9e3f51485d93a841536618593f739ba0a0",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l02.wav"
+          },
+          {
+            "lineId": "sn-05-l03",
+            "sceneId": "sn-05-s02",
+            "speaker": "レン",
+            "en": "What if the two hands never appear in the same picture?",
+            "ja": "もし二つの手が同じ絵に出てこなかったら？",
+            "seconds": 3.326625,
+            "sha256": "378b0a4f682e9c6cbc35d1d8b9b68ef732e4f651084fbb684f140c5c4e85a31d",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l03.wav"
+          },
+          {
+            "lineId": "sn-05-l04",
+            "sceneId": "sn-05-s02",
+            "speaker": "アワ",
+            "en": "I've spent months getting those two fingers to touch.",
+            "ja": "あの指をくっつけるのに何か月もかけたのよ。",
+            "seconds": 2.773333,
+            "sha256": "16becf95df684f2936299f6e4beac04de4fbc3c4d8b201eca018197f5b7688f4",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l04.wav"
+          },
+          {
+            "lineId": "sn-05-l05",
+            "sceneId": "sn-05-s03",
+            "speaker": "アワ",
+            "en": "Two tugs meant start over. My sister used to hold your end after supper.",
+            "ja": "二回引いたら、やり直し。夕飯のあと、そっちを妹が持ってくれてたの。",
+            "seconds": 4.824625,
+            "sha256": "528a388a00fa7c6049e13dcaef92a2d490a7b11ce1e9337f101f20f38ce1acbb",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l05.wav"
+          },
+          {
+            "lineId": "sn-05-l06",
+            "sceneId": "sn-05-s03",
+            "speaker": "レン",
+            "en": "Where is she now?",
+            "ja": "妹さん、今は？",
+            "seconds": 1.429333,
+            "sha256": "2930a04b33f6814d42b4f578f005a26e8a37159d3f32beb69d9ff3869dc2a0d8",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l06.wav"
+          },
+          {
+            "lineId": "sn-05-l07",
+            "sceneId": "sn-05-s03",
+            "speaker": "アワ",
+            "en": "She works nights now. The night we finally got it right was the last time we tried it together.",
+            "ja": "今は夜勤。初めてうまくいった晩が、二人でやった最後になっちゃった。",
+            "seconds": 5.764667,
+            "sha256": "6d97ed232060207ee847621cb99f74d32ef53d7334bc9ab928cb4dbaab7ad0be",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l07.wav"
+          },
+          {
+            "lineId": "sn-05-l08",
+            "sceneId": "sn-05-s04",
+            "speaker": "ビンタ",
+            "en": "One box for each bank. This one's for the girl.",
+            "ja": "こっちの二箱は両岸に一つずつ。これはあの子の分ね。",
+            "seconds": 3.012625,
+            "sha256": "7dba4a0251b9024a44252991f47e0320b611d4d323d42caa9fb77a4526fc6d04",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l08.wav"
+          },
+          {
+            "lineId": "sn-05-l09",
+            "sceneId": "sn-05-s04",
+            "speaker": "レン",
+            "en": "I'll carry the two for the show tomorrow.",
+            "ja": "明日、芝居の二箱は僕が運ぶよ。",
+            "seconds": 2.581333,
+            "sha256": "07b7ca14b7e89a37827f2922ae36e1730d0534a4e3717a42e45e6b0876166f1b",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l09.wav"
+          },
+          {
+            "lineId": "sn-05-l10",
+            "sceneId": "sn-05-s05",
+            "speaker": "チャーリー",
+            "en": "Does this look anything like a fish?",
+            "ja": "これ、ちょっとは魚に見える？",
+            "seconds": 2.72,
+            "sha256": "f72c5c3bfb5b714f7a4f37628f05078cf587f7045d75ccb8166d06ef16bb5462",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l10.wav"
+          },
+          {
+            "lineId": "sn-05-l11",
+            "sceneId": "sn-05-s05",
+            "speaker": "アワ",
+            "en": "Hold it against the light and find out.",
+            "ja": "光にかざして確かめてみよう。",
+            "seconds": 2.138,
+            "sha256": "ceb0b60588eac830b2d0c3e6ccacc02bfffdaeed82ba353d1709d4aa270ed42b",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l11.wav"
+          },
+          {
+            "lineId": "sn-05-l12",
+            "sceneId": "sn-05-s06",
+            "speaker": "ビンタ",
+            "en": "Could the fish be the one that reaches out first?",
+            "ja": "先に手を伸ばすのは、魚の方でもいい？",
+            "seconds": 2.548,
+            "sha256": "de9eb45a39e1c9b4bff0fe9719fabe1b647f17d1f7cd404bdccc61a2303fcc5a",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l12.wav"
+          },
+          {
+            "lineId": "sn-05-l13",
+            "sceneId": "sn-05-s06",
+            "speaker": "アワ",
+            "en": "Can you do that again without tearing it?",
+            "ja": "破かずに、もう一度できる？",
+            "seconds": 2.118,
+            "sha256": "24870a3ef4e1d21c67f654f27b1b7336d2ac14be22aca1f684c7ffa146d78af6",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l13.wav"
+          },
+          {
+            "lineId": "sn-05-l14",
+            "sceneId": "sn-05-s07",
+            "speaker": "レン",
+            "en": "Was the hand trying to catch the fish or wave goodbye?",
+            "ja": "あの手、魚を捕まえたいのかな。それとも見送ってるのかな？",
+            "seconds": 3.818667,
+            "sha256": "aebfafbaf5450eeeaa0c694e30c0de053667c29b7441c0b28bba1984f49690e1",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l14.wav"
+          },
+          {
+            "lineId": "sn-05-l15",
+            "sceneId": "sn-05-s07",
+            "speaker": "アワ",
+            "en": "I thought it was waving. Try it again, Charlie.",
+            "ja": "私は見送ってると思った。チャーリー、もう一度やって。",
+            "seconds": 2.814,
+            "sha256": "ab12fd96a559927bace878a80fdf6558585681f6ac869eb39c176d1d8d3662fa",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l15.wav"
+          },
+          {
+            "lineId": "sn-05-l16",
+            "sceneId": "sn-05-s08",
+            "speaker": "レン",
+            "en": "Could you do that again, just a little slower?",
+            "ja": "もう一度、少しゆっくりやってくれる？",
+            "seconds": 2.773333,
+            "sha256": "97a9357c91934a46de0c28401403a044678d3a5b2e8626b03fd1ccd1dddcfff6",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l16.wav"
+          },
+          {
+            "lineId": "sn-05-l17",
+            "sceneId": "sn-05-s08",
+            "speaker": "イドリサ",
+            "en": "Sure. See if you can keep your knee still till you hear the splash.",
+            "ja": "いいよ。水が鳴るまで、膝を動かさずにいられるかな。",
+            "seconds": 3.657333,
+            "sha256": "6d2b2f85fc5405b7d23f4601ef726b10760f8444e810d3484596a18d22919962",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l17.wav"
+          },
+          {
+            "lineId": "sn-05-l18",
+            "sceneId": "sn-05-s08",
+            "speaker": "チャーリー",
+            "en": "That's the first time my fish has sounded convincing.",
+            "ja": "僕の魚、初めて本物っぽく聞こえたよ。",
+            "seconds": 3.775292,
+            "sha256": "4c2be9b35477f4bc772b6b665c19d47ebb0765fa68f56c058fb273efcf203abf",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l18.wav"
+          },
+          {
+            "lineId": "sn-05-l19",
+            "sceneId": "sn-05-s09",
+            "speaker": "レン",
+            "en": "You knew one of us would make that noise.",
+            "ja": "誰かがあの音を出すって分かってたな。",
+            "seconds": 2.496,
+            "sha256": "7e9300332401f203fe3f315da7b6fa16acc2385b062a8ddf58a8d49adfab7049",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l19.wav"
+          },
+          {
+            "lineId": "sn-05-l20",
+            "sceneId": "sn-05-s09",
+            "speaker": "イドリサ",
+            "en": "I had my money on you.",
+            "ja": "君の方に賭けてたんだけどね。",
+            "seconds": 1.467958,
+            "sha256": "d571529d83c5fc509ffdb7a8bf6414e49f9ae711cb3a002aad315c7177a30b54",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l20.wav"
+          },
+          {
+            "lineId": "sn-05-l21",
+            "sceneId": "sn-05-s10",
+            "speaker": "チャーリー",
+            "en": "What's wrong with mine?",
+            "ja": "僕の、どこかまずかった？",
+            "seconds": 2.1,
+            "sha256": "d79c6271155f268fb014f99c578efdace7abc2660b497d6a559b7d97f046ef94",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l21.wav"
+          },
+          {
+            "lineId": "sn-05-l22",
+            "sceneId": "sn-05-s10",
+            "speaker": "アワ",
+            "en": "I want to keep yours in one piece. It's the pattern for all the others.",
+            "ja": "あなたのはきれいなまま取っておくの。これから切る魚はみんな、これが型紙よ。",
+            "seconds": 4.314,
+            "sha256": "f6e3896ee9fbba06fb1e4e0ff07ceff04de3c1d52f92bc0e1ed2878747ecbe0d",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l22.wav"
+          },
+          {
+            "lineId": "sn-05-l23",
+            "sceneId": "sn-05-s11",
+            "speaker": "アワ",
+            "en": "I still want to do the big version someday.",
+            "ja": "大きい方も、いつかやりたいな。",
+            "seconds": 2.453333,
+            "sha256": "a782ff87db291ab0822bb88bf5bcbe5717446f92373b444d8da6409b6073f406",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l23.wav"
+          },
+          {
+            "lineId": "sn-05-l24",
+            "sceneId": "sn-05-s11",
+            "speaker": "レン",
+            "en": "When you do, I'll get a seat in the very back.",
+            "ja": "その時は最後列の席を取るよ。",
+            "seconds": 2.837333,
+            "sha256": "a8f9271f95b2cd9e03e1157708a264fab982ee1455ce82a760973d046064c6de",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l24.wav"
+          },
+          {
+            "lineId": "sn-05-l25",
+            "sceneId": "sn-05-s12",
+            "speaker": "チャーリー",
+            "en": "Could you give me a hand with my pack before rehearsal?",
+            "ja": "稽古の前に、荷物を運ぶのを手伝ってくれる？",
+            "seconds": 3.731333,
+            "sha256": "a37ae50488986e99f74f8075f28034a2b3772134480c77f784820910562ecb2d",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l25.wav"
+          },
+          {
+            "lineId": "sn-05-l26",
+            "sceneId": "sn-05-s12",
+            "speaker": "レン",
+            "en": "I'll carry the pack if you take the fish.",
+            "ja": "ザックは僕が持つよ。魚は頼んだ。",
+            "seconds": 2.538667,
+            "sha256": "515501941c5a4b76da3b89f6b96e80b2698369c74bce0cc21bdf8df87db4e00c",
+            "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l26.wav"
+          }
+        ],
+        "checkedAt": "2027-01-02T23:47:04+09:00",
+        "offscreenLines": [
+          "sn-05-l02",
+          "sn-05-l09",
+          "sn-05-l11",
+          "sn-05-l12",
+          "sn-05-l18",
+          "sn-05-l21",
+          "sn-05-l24"
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "sn-05-l01",
+            "sn-05-l02",
+            "sn-05-l03",
+            "sn-05-l04",
+            "sn-05-l05",
+            "sn-05-l06",
+            "sn-05-l07",
+            "sn-05-l08",
+            "sn-05-l09",
+            "sn-05-l10",
+            "sn-05-l11",
+            "sn-05-l12",
+            "sn-05-l13",
+            "sn-05-l14",
+            "sn-05-l15",
+            "sn-05-l16",
+            "sn-05-l17",
+            "sn-05-l18",
+            "sn-05-l19",
+            "sn-05-l20",
+            "sn-05-l21",
+            "sn-05-l22",
+            "sn-05-l23",
+            "sn-05-l24",
+            "sn-05-l25",
+            "sn-05-l26"
+          ],
+          "mediaSha256": "df0ea83a3cbbefd12176309a8842a8a2d5ca67d9ee83c5ea311c31ba5d8f9a3f"
+        }
+      }
     }
   }
 }

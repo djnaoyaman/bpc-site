@@ -30228,7 +30228,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "tr-06-audio-kokoro-v1-c1ccf9db509c0be4",
         "format": "lines",
@@ -30480,7 +30480,10 @@
           ],
           "mediaSha256": "68c244e93aeb5347811843bcdb93b0651a8083397192a70e9dcd79b1eef270b5"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T16:16:27+09:00",
+      "publicCommit": "f51c4ce4cd2484e648190379390d48bdeb323c51",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#tr-06"
     },
     "tr-07": {
       "scriptSha256": "912fc9b989976e4de0f68ef238eb7dad0c05c488240916b2cc969dea5ee18498",
@@ -54403,7 +54406,7 @@
     },
     "ma-09": {
       "scriptSha256": "6d205d2cc224609900fed08f5a6adc715f8ba25f0fc48d2f19e873517688f3e5",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "ma-09-manga-v1",
         "format": "panels",
@@ -54948,7 +54951,10 @@
           ],
           "mediaSha256": "f407126f8012dd3a19732e9d68b92273adf5325da1a124afb3a6cbfb3119d127"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T16:16:27+09:00",
+      "publicCommit": "f51c4ce4cd2484e648190379390d48bdeb323c51",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#ma-09"
     },
     "bo-03": {
       "scriptSha256": "acf09a7b73ea2856da8bb02968dc8fe2397887aba7b6fced14fdbc74e0ccedd7",

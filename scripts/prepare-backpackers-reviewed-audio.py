@@ -106,6 +106,8 @@ def heard(s):
 # Spelling is inaudible. Preserve blind originals; bind exception to exact script and audio.
 # Do not expand contractions generally or accept arbitrary homophones.
 ORTHOGRAPHY = {
+    ('ma-12-l07', 'e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f', '82b41b12a4ef7e8fcee267f5033f0059c469a863e7c7edffc303c6456abe8677'):
+        ("You could have asked me that on your first day.", "You could've asked me that on your first day."),
     ('eg-07-l05', '6559c9768b3e22c451879fa6b03ffcf6160710d4fce2653166bb1ce2795a0668',
      '949dc4266619837fe745eff70bfcc2a93267deefef5d5c5b511bf7964560eccc'):
         ('Would you sell it for that much, Yusuf?', 'Would you sell it for that much, Youssef?'),

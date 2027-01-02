@@ -113,6 +113,16 @@ def verify_reader(engine):
         errors=[]
         page.on('response', lambda r: responses.__setitem__(r.url,r))
         page.on('pageerror',lambda e: errors.append(str(e)))
+        # Preserve the failing line and HTTP response without retrying or bypassing playback.
+        failures={}
+        page.on('requestfailed',lambda req: failures.__setitem__(req.url,req.failure))
+        def media_failure(eid,clip,player):
+            expected=READ+clip['path']
+            response=responses.get(expected)
+            print('BPC playback failure',engine,eid,clip['lineId'],expected,
+                  'HTTP',response.status if response else None,
+                  'MIME',response.headers.get('content-type') if response else None,
+                  'request',failures.get(expected),'media',player,flush=True)
         exact=False
         for delay in (0,5,10,20,30):
             time.sleep(delay)
@@ -339,7 +349,12 @@ def verify_reader(engine):
             lines_checked+=len(clips)
             indices=range(len(clips)) if eid in changed_audio else sorted({0,len(clips)-1})
             for j in indices:
-                src=exercise(page,players.nth(j),clips[j]['seconds'])
+                try:
+                    src=exercise(page,players.nth(j),clips[j]['seconds'])
+                except (AssertionError,PlaywrightError):
+                    state=players.nth(j).evaluate('a=>[a.currentSrc,a.error?.code,a.error?.message,a.networkState,a.readyState]')
+                    media_failure(eid,clips[j],state)
+                    raise
                 assert src==READ+clips[j]['path'],(eid,src)
                 media=[r for u,r in responses.items() if u==src]
                 assert media and media[-1].status in (200,206),(eid,src)

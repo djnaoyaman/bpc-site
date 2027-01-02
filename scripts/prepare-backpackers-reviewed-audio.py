@@ -148,6 +148,13 @@ ORTHOGRAPHY = {
 
 # R143: independent full-line supplemental listening, exact SHA-bound English spelling/reduction only.
 R143_ORTHOGRAPHY = {
+    ('in-03-l07', 'dc9da9a0ec0bf7b82fdf183169c05c52616e0813c78b1c5a4bf5de7fe08a3242', '419c8d39c39d8f9e7d46e444c09abeb6d5a3bff01d09b65a142edc75ec6f5770'): (('Wanna switch seats?', 'Want to switch seats?'),),
+    # R145: only these complete readings, bound to script and recording after three rechecks.
+    ('in-01-l09', '382211a5232c11b05232aaca68a9594739e8470d70a6fc653e9714340a29b34e', '3942a70e2745375c7b581fd44f40f9468f618da07636abb2d9ad8fa45013a72f'): (("That's what I wanna find out. Come and ask with me.", "That's what I want to find out. Come and ask with me."),),
+    ('in-01-l18', '382211a5232c11b05232aaca68a9594739e8470d70a6fc653e9714340a29b34e', '0b1aceb4e27f7288d9324ea28cdccd145c3e503c687252614929fd6048d22606'): (("No. I just don't wanna say yes to everything and run out halfway.", "No! I just don't want to say yes to everything and run out halfway."),),
+    ('vn-09-l10', 'bb4a2dbacde2d34d37f82fca090f6a0c43187e8684bd3582af0ab84706f64653', 'c87046f18d0b21dd71b9380b00e8f9b4f585526ba884a9d440b145ed796db139'): (("There's a place that serves great cao lau near the river. Wanna go?", "There's a place that serves great cao lau near the river. Want to go?"),),
+    ('vn-09-l18', 'bb4a2dbacde2d34d37f82fca090f6a0c43187e8684bd3582af0ab84706f64653', '2ef6cb211635d2d3a9e745acf9fa304ef3d95b6df06ca8a9d82ed07004fb7f95'): (("Cao lau. Try some with the herbs. That's my favorite way to eat it.", "Cao lau. Try some with the herbs. That's my favourite way to eat it."),),
+
     ('vn-03-l08', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', '38ae779e05808371a9305a158d709eb318b73bf66b90e479c973cf6ca50cd7f7'): (('I thought I traveled light until today.', 'I thought I travelled light until today.'),),
     ('vn-03-l11', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', '0c61f6ed7d6ff49a0608fdc51fd845b9a5fe314924f7dc7648d2b7678123c806'): (("Call me and we'll speak to Lin together.", "Call me, and we'll speak to Linh together."), ("Call me and we'll speak to Lynn together.", "Call me, and we'll speak to Linh together.")),
     ('vn-03-l14', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', 'da94a5e1c89a0983c350cbb78c65b0b382174b55520d57333d5a4d876263b733'): (("Don't leave the box with someone you haven't agreed on with Lin.", "Don't leave the box with someone you haven't agreed on with Linh."), ("Don't leave the box with someone you haven't agreed on with Lynn.", "Don't leave the box with someone you haven't agreed on with Linh.")),

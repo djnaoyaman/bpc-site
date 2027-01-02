@@ -33496,7 +33496,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-06-audio-kokoro-v1-c6716547fa914101",
         "format": "lines",
@@ -33737,7 +33737,10 @@
           ],
           "mediaSha256": "a3dc07846005c95ef3f54784268e86e0b31933362e5b1d9048b2711a073243b9"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:10:28+09:00",
+      "publicCommit": "2dcedf7fd345baa24e8d6e1df85845472ebb04ac",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-06"
     },
     "mx-01": {
       "scriptSha256": "eda688cfe78733c08ed6a16d7bed21bafb8e6b1dd3e431947120605aa1635f14",
@@ -36245,7 +36248,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-04-audio-kokoro-v1-16fd3e29a6575a44",
         "format": "lines",
@@ -36519,7 +36522,10 @@
           ],
           "mediaSha256": "50162ad344a2fcd6ac834a8c895ed052f4aa9c6456b5229f15143ffc9b2c659c"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:10:28+09:00",
+      "publicCommit": "2dcedf7fd345baa24e8d6e1df85845472ebb04ac",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-04"
     },
     "mx-05": {
       "scriptSha256": "463444a7c1e86201fe69277a21e5db35820f778b2a160640db7b8749d6b19916",
@@ -50161,7 +50167,7 @@
     },
     "pe-12": {
       "scriptSha256": "a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "pe-12-manga-v1",
         "assets": [
@@ -50764,7 +50770,10 @@
           ],
           "mediaSha256": "5b2d8c7045b36b738399e626344b1deeb3cdcb9fe99ec2383ba1859669c8e317"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:10:28+09:00",
+      "publicCommit": "2dcedf7fd345baa24e8d6e1df85845472ebb04ac",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-12"
     },
     "bo-01": {
       "scriptSha256": "f2e51d21b487782f1c5b086a3f40c059a6e75d58219edca056b05abb92483f48",

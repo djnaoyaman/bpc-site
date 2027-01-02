@@ -9744,7 +9744,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "sg-12-manga-v1",
@@ -10483,7 +10483,10 @@
           ],
           "mediaSha256": "f8c94f5b0eff71b6ac6ee0e7f65930adcb661521231d48a2cdaf0f28ae509287"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T15:45:28+09:00",
+      "publicCommit": "a7aa1cc5631d059757c9450f1f4dbd66fe69807a",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sg-12"
     },
     "th-01": {
       "scriptSha256": "d475c77a96203de541bef629e9a667fbcc10ab80439f8b0d8cd686ddb205c809",
@@ -41593,7 +41596,226 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "eg-01-audio-kokoro-v1-292dac529312c368",
+        "format": "lines",
+        "verified": true,
+        "review": "R77既存18WAVを現行原稿SHA・漫画版・全コマSHA・固定配役・同期・権利と照合。R141未閲覧独立二者と別監督各全18行実聴採用、原票6件保全・読戻し同一SHA。R142で現行validateと2話横断配役確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T15:45:28+09:00",
+        "assets": [
+          {
+            "lineId": "eg-01-l01",
+            "sceneId": "eg-01-s01",
+            "speaker": "レン",
+            "en": "Do you ever get used to seeing the pyramids from here?",
+            "ja": "ここからピラミッドが見えるのって、慣れてしまうものですか？",
+            "seconds": 3.157333,
+            "sha256": "b35d5b4c0351a3100d73ee447ff1ec82d6d34211b8aeea0726a5e66724bdf7f4",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l01.wav"
+          },
+          {
+            "lineId": "eg-01-l02",
+            "sceneId": "eg-01-s01",
+            "speaker": "マリアム",
+            "en": "Sometimes I forget they're there. Then the light changes.",
+            "ja": "時々、そこにあるのを忘れちゃう。光が変わると、あ、いたって。",
+            "seconds": 3.368667,
+            "sha256": "1b15b70e597edd4eae9ce7d788f9d90e4d078d917765b86bb946db44be756e11",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l02.wav"
+          },
+          {
+            "lineId": "eg-01-l03",
+            "sceneId": "eg-01-s02",
+            "speaker": "レン",
+            "en": "Can you see the pyramids from your roof, too?",
+            "ja": "ここの屋上からもピラミッドが見えるんですか？",
+            "seconds": 2.705333,
+            "sha256": "bc4d762fe801202d1ed9c55856e262ff57c6a2893653422e19a13117ef4c8be8",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l03.wav"
+          },
+          {
+            "lineId": "eg-01-l04",
+            "sceneId": "eg-01-s02",
+            "speaker": "主人",
+            "en": "You can. I go up there for the sunsets, though.",
+            "ja": "見えるよ。僕が上がるのは夕日が目当てだけどね。",
+            "seconds": 3.117333,
+            "sha256": "85a97740d83f8785bd655a9d87d8d0e2b2149957b9b48f8705eab6d6ac19dcba",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l04.wav"
+          },
+          {
+            "lineId": "eg-01-l05",
+            "sceneId": "eg-01-s03",
+            "speaker": "レン",
+            "en": "Something for a show?",
+            "ja": "芝居で使うもの？",
+            "seconds": 1.493333,
+            "sha256": "5cf615982e032c31952a01257e5f8ce205cd51904583952da504e9adc08909ad",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l05.wav"
+          },
+          {
+            "lineId": "eg-01-l06",
+            "sceneId": "eg-01-s03",
+            "speaker": "マリアム",
+            "en": "Our blue curtain. We've been taking it on tour for years.",
+            "ja": "うちの青い幕。もう何年も、巡業のたびに一緒に旅してきたの。",
+            "seconds": 3.209333,
+            "sha256": "3b0ddedfe6987da4015e1d24a909c1efe96ad8d22d2caed184c8f2243dd22172",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l06.wav"
+          },
+          {
+            "lineId": "eg-01-l07",
+            "sceneId": "eg-01-s04",
+            "speaker": "主人",
+            "en": "Do I get paid for the audition too?",
+            "ja": "今のオーディションにもギャラは出るかい？",
+            "seconds": 2.643333,
+            "sha256": "8b261dbb1e648c4a3b876f3b37e1aa1ab5d661bd6bf236b83647bd1d5100e4b7",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l07.wav"
+          },
+          {
+            "lineId": "eg-01-l08",
+            "sceneId": "eg-01-s04",
+            "speaker": "マリアム",
+            "en": "I can pay you in applause. You drive a hard bargain.",
+            "ja": "拍手なら払えるわよ。交渉上手ね。",
+            "seconds": 3.241958,
+            "sha256": "360cc6dcdbbe10924d7684f1cb718917a527920e80a4d5bafefe270907f3a074",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l08.wav"
+          },
+          {
+            "lineId": "eg-01-l09",
+            "sceneId": "eg-01-s05",
+            "speaker": "レン",
+            "en": "Can I come along when you look for it?",
+            "ja": "探しに行くとき、僕も一緒に行っていい？",
+            "seconds": 2.304,
+            "sha256": "4878a1e6feba4d41da5a98e0afa8126b334165023802176925d9462095e3bcff",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l09.wav"
+          },
+          {
+            "lineId": "eg-01-l10",
+            "sceneId": "eg-01-s05",
+            "speaker": "マリアム",
+            "en": "If you don't mind getting up early, yes.",
+            "ja": "早起きが嫌じゃなければ、もちろん。",
+            "seconds": 2.216,
+            "sha256": "d1b5f8c1366972c73bcfc98eb3debc0446f36eb82abbe088e6124622f0d7ed96",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l10.wav"
+          },
+          {
+            "lineId": "eg-01-l11",
+            "sceneId": "eg-01-s06",
+            "speaker": "レン",
+            "en": "How about splitting another plate? I could use the practice.",
+            "ja": "もう一皿、二人でどう？　僕、もうちょっと練習したいんだ。",
+            "seconds": 3.722,
+            "sha256": "55f55cf67aeb4cbe5697d55d2a1802d70808ffbe1720d2e8312da87ec9b670d1",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l11.wav"
+          },
+          {
+            "lineId": "eg-01-l12",
+            "sceneId": "eg-01-s06",
+            "speaker": "マリアム",
+            "en": "Only if you let me buy the tea.",
+            "ja": "じゃあお茶は私におごらせてね。",
+            "seconds": 1.819333,
+            "sha256": "b48dd9059de8fa3db862600a324473fcaa63fe3efa8218718bbe8101b7625829",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l12.wav"
+          },
+          {
+            "lineId": "eg-01-l13",
+            "sceneId": "eg-01-s07",
+            "speaker": "レン",
+            "en": "Did you make that costume yourself?",
+            "ja": "その衣装、自分で作ったの？",
+            "seconds": 2.368,
+            "sha256": "5de6b1af52c1ec34da284603a507ef4472490ea9122ff39f2c11ba2f50c0c684",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l13.wav"
+          },
+          {
+            "lineId": "eg-01-l14",
+            "sceneId": "eg-01-s07",
+            "speaker": "マリアム",
+            "en": "My friend made it. I just keep getting it dirty.",
+            "ja": "友達が作ったの。私がしょっちゅう汚してるけど。",
+            "seconds": 2.914667,
+            "sha256": "fd1a247a11f134b1ce06d494a429c779b6f11fac0f492848944f446023ba05dc",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l14.wav"
+          },
+          {
+            "lineId": "eg-01-l15",
+            "sceneId": "eg-01-s08",
+            "speaker": "レン",
+            "en": "What about the people who'd paid to get in?",
+            "ja": "お金を払って中に入った人たちは？",
+            "seconds": 2.432,
+            "sha256": "5840a02d7682fbf938ead1d5e3b96de01bc32bf8ac715201a6b7f7e306a2b7dc",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l15.wav"
+          },
+          {
+            "lineId": "eg-01-l16",
+            "sceneId": "eg-01-s08",
+            "speaker": "マリアム",
+            "en": "They brought their chairs out, too.",
+            "ja": "自分の椅子を持って出てきたわ。",
+            "seconds": 1.678667,
+            "sha256": "cd507f7e405814045e8839504e4173ce251be5c29d637b71b7d30b39364e93b2",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l16.wav"
+          },
+          {
+            "lineId": "eg-01-l17",
+            "sceneId": "eg-01-s09",
+            "speaker": "マリアム",
+            "en": "See the barber? Best seat in the house.",
+            "ja": "床屋さん、見える？　あそこが特等席よ。",
+            "seconds": 2.408667,
+            "sha256": "61429dd260f559018c4d9230e0c590fca15ca73abe77277b049efd0ee27fd1ee",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l17.wav"
+          },
+          {
+            "lineId": "eg-01-l18",
+            "sceneId": "eg-01-s09",
+            "speaker": "レン",
+            "en": "I'd like a seat where I can watch the audience, too.",
+            "ja": "僕はお客さんの顔まで見渡せる席がいいな。",
+            "seconds": 3.325333,
+            "sha256": "f6934a7ba3b77ff938d35ab3633a528075160618cfff794404af59e44ccbb530",
+            "path": "rewrite/versions/eg-01-audio-kokoro-v1-292dac529312c368/eg-01-l18.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-01-l01",
+            "eg-01-l02",
+            "eg-01-l03",
+            "eg-01-l04",
+            "eg-01-l05",
+            "eg-01-l06",
+            "eg-01-l07",
+            "eg-01-l08",
+            "eg-01-l09",
+            "eg-01-l10",
+            "eg-01-l11",
+            "eg-01-l12",
+            "eg-01-l13",
+            "eg-01-l14",
+            "eg-01-l15",
+            "eg-01-l16",
+            "eg-01-l17",
+            "eg-01-l18"
+          ],
+          "mediaSha256": "a41c28dfffef2497b0c03d9d06d9ae6e84945fcb955e4ce4d20c7d8e351a9751"
+        }
+      }
     },
     "pe-02": {
       "scriptSha256": "c92c199914cf123ff2308f10323ae1f4d90bf34540dc42db34b7d90e49f8feb5",
@@ -42499,7 +42721,226 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "eg-03-audio-kokoro-v1-c845695d341cdfe6",
+        "format": "lines",
+        "verified": true,
+        "review": "R77既存18WAVを現行原稿SHA・漫画版・全コマSHA・固定配役・同期・権利と照合。R141未閲覧独立二者と別監督各全18行実聴採用、原票6件保全・読戻し同一SHA。R142で現行validateと2話横断配役確認。 l08 should have/should'veは二者が別実音再聴で弱形同一と確認。原票無改変、行ID・原稿SHA・音声SHA・全文限定例外、回帰試験成功。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T15:45:28+09:00",
+        "assets": [
+          {
+            "lineId": "eg-03-l01",
+            "sceneId": "eg-03-s01",
+            "speaker": "ユースフ",
+            "en": "It was here after the last performance.",
+            "ja": "前の公演が終わったあと、ここに置いたんだ。",
+            "seconds": 2.152667,
+            "sha256": "103e049fefafcac7c400e588fa8297f99ebf271ceaf0d5f75621ff2aca984d84",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l01.wav"
+          },
+          {
+            "lineId": "eg-03-l02",
+            "sceneId": "eg-03-s01",
+            "speaker": "マリアム",
+            "en": "Who moved it? Do you know?",
+            "ja": "誰が動かしたの？ 分かる？",
+            "seconds": 1.632,
+            "sha256": "fe29b595927a79eb0f5e48eb0db5be2dca176e6f28489d18c5779f942863dcfc",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l02.wav"
+          },
+          {
+            "lineId": "eg-03-l03",
+            "sceneId": "eg-03-s02",
+            "speaker": "レン",
+            "en": "Do we have a number for the people storing it in Luxor?",
+            "ja": "ルクソールの預け先、電話番号は分かる？",
+            "seconds": 3.264,
+            "sha256": "3eb5c47af36a788fb05b89ca212c1ba1d5d6ef9d125feb2f225eeb93d539a6fc",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l03.wav"
+          },
+          {
+            "lineId": "eg-03-l04",
+            "sceneId": "eg-03-s02",
+            "speaker": "ユースフ",
+            "en": "I'll call our stage manager. She should have the receipt.",
+            "ja": "舞台監督に電話するよ。受取証を持ってるはずだ。",
+            "seconds": 2.985958,
+            "sha256": "fabbf5263f338e6ce7930bb9f9351ecd52c6b975446c7348d3b1862de8a465df",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l04.wav"
+          },
+          {
+            "lineId": "eg-03-l05",
+            "sceneId": "eg-03-s03",
+            "speaker": "レン",
+            "en": "Does this tell us who actually took the curtain?",
+            "ja": "これで実際に幕を持っていった人が分かる？",
+            "seconds": 2.986667,
+            "sha256": "f7484269c9f092ed96809ee306b923fec7c2a32e1fc1694e05c99ad46b996820",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l05.wav"
+          },
+          {
+            "lineId": "eg-03-l06",
+            "sceneId": "eg-03-s03",
+            "speaker": "ユースフ",
+            "en": "No. It says how many people it takes to lift it, but it doesn't say who took it.",
+            "ja": "いや。運ぶのに何人いるかは書いてあるのに、誰が運んだかは書いてない。",
+            "seconds": 4.329958,
+            "sha256": "55d4c96e809e1a06fb6a19ff7ff6cdcad78155e4f80870993e8fba19cae9bf31",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l06.wav"
+          },
+          {
+            "lineId": "eg-03-l07",
+            "sceneId": "eg-03-s04",
+            "speaker": "ユースフ",
+            "en": "I took that job because you still owe me part of last month's pay.",
+            "ja": "あの仕事を引き受けたのは、先月の給料をまだ全部もらってないからだよ。",
+            "seconds": 3.593333,
+            "sha256": "8ee61700a243885d242a85083788f7da703408f77d045483711e77825b6ebaeb",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l07.wav"
+          },
+          {
+            "lineId": "eg-03-l08",
+            "sceneId": "eg-03-s04",
+            "speaker": "マリアム",
+            "en": "You're right. I should've settled up when we got back.",
+            "ja": "そうだね。戻った日に払っておくべきだった。",
+            "seconds": 2.825333,
+            "sha256": "68b74f0e9631390b03772083ed074ff695346f28ee76a5b69fde8c925c22fa4c",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l08.wav"
+          },
+          {
+            "lineId": "eg-03-l09",
+            "sceneId": "eg-03-s05",
+            "speaker": "マリアム",
+            "en": "Do you remember how nervous I was in our first play?",
+            "ja": "私が初舞台でどれだけ緊張してたか、覚えてる？",
+            "seconds": 3.004,
+            "sha256": "fc58b99ca9fecad9710b74e3a3e0dacf9c5c2260982e296e6075806af3231957",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l09.wav"
+          },
+          {
+            "lineId": "eg-03-l10",
+            "sceneId": "eg-03-s05",
+            "speaker": "ユースフ",
+            "en": "You forgot a line and made up a much better one.",
+            "ja": "台詞を忘れて、ずっといい台詞を作ってたよ。",
+            "seconds": 2.643333,
+            "sha256": "20f63119546258c316ca180d1fedc63778027b40e5f30202f83b6375009e3887",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l10.wav"
+          },
+          {
+            "lineId": "eg-03-l11",
+            "sceneId": "eg-03-s06",
+            "speaker": "マリアム",
+            "en": "I can pay for the train, but I need to keep the actors' wages separate.",
+            "ja": "列車代は払える。でも役者のギャラには手をつけたくないの。",
+            "seconds": 4.158,
+            "sha256": "8bb0383bfb379e0428f4b0690c8922966e1a92ccbfffbfcb3724c9c698d176d7",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l11.wav"
+          },
+          {
+            "lineId": "eg-03-l12",
+            "sceneId": "eg-03-s06",
+            "speaker": "レン",
+            "en": "Then how many extra nights can we afford?",
+            "ja": "じゃあ、あと何泊なら予算に収まる？",
+            "seconds": 2.837333,
+            "sha256": "f4447ebaf10f3cc5bd391e2e5508ad950cd6f2e854cac1d59a9cdd89e51ed6b4",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l12.wav"
+          },
+          {
+            "lineId": "eg-03-l13",
+            "sceneId": "eg-03-s07",
+            "speaker": "ユースフ",
+            "en": "Mind if I get a photo of that patch? It'll help me pick out our curtain.",
+            "ja": "その継ぎ、撮っていい？　僕らの幕を見分ける目印になる。",
+            "seconds": 3.902,
+            "sha256": "f7fdbb0d93e50f3f0c531cbfd868a05661edf6ab17b388cb17dda6750e3cda1d",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l13.wav"
+          },
+          {
+            "lineId": "eg-03-l14",
+            "sceneId": "eg-03-s07",
+            "speaker": "マリアム",
+            "en": "Go ahead. Mind the corners. It's the only print I've got from that tour.",
+            "ja": "いいよ。角を折らないでね。あの巡業の写真、紙で残ってるのはそれ一枚なの。",
+            "seconds": 4.382667,
+            "sha256": "f9d96beda6d71f265c6a99a2b237de5a6bf0df9448f9696aa60548c05ebd900c",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l14.wav"
+          },
+          {
+            "lineId": "eg-03-l15",
+            "sceneId": "eg-03-s08",
+            "speaker": "マリアム",
+            "en": "If we can't bring it back, we'll still have a show.",
+            "ja": "幕を取り戻せなくても、芝居はやるわ。",
+            "seconds": 2.654667,
+            "sha256": "9dc80d97105abc0e18a94685f2fe5a06e2f13986f04a0384c3504cf48cf8ad83",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l15.wav"
+          },
+          {
+            "lineId": "eg-03-l16",
+            "sceneId": "eg-03-s08",
+            "speaker": "ユースフ",
+            "en": "Then let's pack the things we can use either way.",
+            "ja": "じゃあ、どちらになっても使える道具を詰めよう。",
+            "seconds": 2.654667,
+            "sha256": "fdfb17736700a9e7f96388c7f335a3d50a4194da26fe196a2707d1ad46e7e81a",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l16.wav"
+          },
+          {
+            "lineId": "eg-03-l17",
+            "sceneId": "eg-03-s09",
+            "speaker": "マリアム",
+            "en": "Have you got a minute to play my father?",
+            "ja": "ちょっとだけ、お父さんの役をやってくれる？",
+            "seconds": 2.078,
+            "sha256": "3d441c2d8ce672242739cb274eea0009d7970acb14d970b5dd74793d7266e262",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l17.wav"
+          },
+          {
+            "lineId": "eg-03-l18",
+            "sceneId": "eg-03-s09",
+            "speaker": "レン",
+            "en": "Sure. How much does my daughter owe me?",
+            "ja": "いいよ。娘のツケはいくらだっけ？",
+            "seconds": 2.666667,
+            "sha256": "81b02a57d7094e08b953860ed488cfbc6e38998a6f36cb9f293dcb3633845adf",
+            "path": "rewrite/versions/eg-03-audio-kokoro-v1-c845695d341cdfe6/eg-03-l18.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-03-l01",
+            "eg-03-l02",
+            "eg-03-l03",
+            "eg-03-l04",
+            "eg-03-l05",
+            "eg-03-l06",
+            "eg-03-l07",
+            "eg-03-l08",
+            "eg-03-l09",
+            "eg-03-l10",
+            "eg-03-l11",
+            "eg-03-l12",
+            "eg-03-l13",
+            "eg-03-l14",
+            "eg-03-l15",
+            "eg-03-l16",
+            "eg-03-l17",
+            "eg-03-l18"
+          ],
+          "mediaSha256": "3d6ed4e53a4d429cbaf30c4a14780b58161063b2c2a07aefd542b59fa763bd1c"
+        }
+      }
     },
     "eg-06": {
       "scriptSha256": "91461c06d1fc89309bf39bc8bd7d0fce6376c0f3c80dcd53e8727cc3707e9fff",

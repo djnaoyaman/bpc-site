@@ -106,6 +106,8 @@ def heard(s):
 # Spelling is inaudible. Preserve blind originals; bind exception to exact script and audio.
 # Do not expand contractions generally or accept arbitrary homophones.
 ORTHOGRAPHY = {
+    ('eg-03-l08', '38e960e476fd369b2d1de16e4dd176ac40c266edd625f0f063b6315cb8030da6', '68b74f0e9631390b03772083ed074ff695346f28ee76a5b69fde8c925c22fa4c'):
+        ("You're right. I should have settled up when we got back.", "You're right. I should've settled up when we got back."),
     ('sg-12-l15', 'b59e233460a354998dd279beb8cd450736cba7f1270d209218f8ef8b9573950d', '815fa46246e9cf2aa76b3ec439742e8b9079d867aa663a80e64fe4f233be6c0d'):
         ("Next time you come over let's go back to that cafe with the boats.", "Next time you come over, let's go back to that café with the boats."),
     ('pe-09-l22', 'eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d', '0da0dab9fbb9871227fb2a5f113acde0716366f8a7c0c31699d6fb5ae0822287'):

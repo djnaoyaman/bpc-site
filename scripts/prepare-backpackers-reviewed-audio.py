@@ -102,9 +102,9 @@ def heard(s):
     return ' '.join(re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", normalized))
 
 
-# Only two separately reviewed readings of the established Egyptian character's name.
+# Separately reviewed exact readings of character name spelling and one reduced contraction.
 # Spelling is inaudible. Preserve blind originals; bind exception to exact script and audio.
-# Do not expand contractions or accept arbitrary homophones.
+# Do not expand contractions generally or accept arbitrary homophones.
 ORTHOGRAPHY = {
     ('eg-07-l05', '6559c9768b3e22c451879fa6b03ffcf6160710d4fce2653166bb1ce2795a0668',
      '949dc4266619837fe745eff70bfcc2a93267deefef5d5c5b511bf7964560eccc'):
@@ -113,6 +113,14 @@ ORTHOGRAPHY = {
      'daf5f89debe51d8c23807f617ec46834a362a196792d1a7711da5462cf43119d'):
         ('Give Yusuf a hand. He just made his debut as the daughter.',
          'Give Youssef a hand. He just made his debut as the daughter!'),
+    ('eg-12-l10', '3c9555168eaae2ff29048ccfca2588633485d3070fb4cef781055947948470d2',
+     '4467a667acaef80979a07b6bac698b3106f0449f2bcbc0fdd1581e28290328ca'):
+        ("You could have told me before we passed it again.",
+         "You could've told me before we passed it again."),
+    ('th-10-l05', '983a6d3e6b8334c90ae22765499fb7de5a75ed3dd474283d3cc508ce088b5759',
+     '452710c3301445ec5223ca3bb3cf02ec7a6d1515581694b9b4a67fe996aaf51f'):
+        ('Knock, come back this way. Leave the door to the workers.',
+         'Nok, come back this way. Leave the door to the workers.'),
 }
 
 

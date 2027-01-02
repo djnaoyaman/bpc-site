@@ -15,7 +15,21 @@ from playwright.sync_api import sync_playwright
 
 root = Path(__file__).resolve().parents[1]
 wb = runpy.run_path(str(root / "scripts/make-backpackers-listening-workbench.py"))
-heard = runpy.run_path(str(root / "scripts/prepare-backpackers-reviewed-audio.py"))["heard"]
+review_validator = runpy.run_path(str(root / "scripts/prepare-backpackers-reviewed-audio.py"))
+heard = review_validator["heard"]
+heard_matches = review_validator["heard_matches"]
+# Exact, individually reviewed audio spellings/weak forms only. Neither a different
+# line, script, recording, nor added/missing spoken words can inherit an exception.
+for (line, script, media), (blind, canonical) in review_validator["ORTHOGRAPHY"].items():
+    row = {"heard": blind}
+    clip = {"lineId": line, "scriptSha256": script, "sha256": media, "en": canonical}
+    assert heard_matches(row, clip)
+    for k in ("lineId", "scriptSha256", "sha256"):
+        assert not heard_matches(row, {**clip, k: "invalid"}), (line, k)
+    assert not heard_matches({"heard": blind + " extra"}, clip), line
+    assert not heard_matches(row, {**clip, "en": canonical + " extra"}), line
+assert not heard_matches({"heard": "I could have told you."}, {"en": "I could've told you."})
+assert not heard_matches({"heard": "I like it."}, {"en": "I liked it."})
 assert heard("I'll let Inés know.") == heard("I'll let Ines know.")
 assert heard("InéS") == heard("Ines")
 for left, right in [("Inez", "Ines"), ("in s", "Ines"), ("Inés", "Inésa"),

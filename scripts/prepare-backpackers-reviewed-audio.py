@@ -121,6 +121,16 @@ ORTHOGRAPHY = {
      '452710c3301445ec5223ca3bb3cf02ec7a6d1515581694b9b4a67fe996aaf51f'):
         ('Knock, come back this way. Leave the door to the workers.',
          'Nok, come back this way. Leave the door to the workers.'),
+    ('mx-04-l12', '330a6ddc5fc21056bf34729e3967d8761e083009737e93fba6770525837764d6', '5ab03cc1de87eb666c3d2361a0c055b819dc99d20a7d48ae753a66aea0bc9927'):
+        ('You could have told me you were asleep.', "You could've told me you were asleep."),
+    ('mx-06-l05', '4ba99bff4a9a50c5dfe3b61307b8ac21d3bd79722fb08a360155131414aeb78b', '9cdc113f358bb257647068c62c476f2bf81e61c92031c36207aa71cccee658f9'):
+        ('You could have asked me last night. We were sitting right here.', "You could've asked me last night. We were sitting right here."),
+    ('pe-12-l02', 'a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d', '604d95e88352dc9bc93070d0aec64f478e9fb46eb3984db8391738b5c0b59684'):
+        ('I could have sworn the hostel was right in front of me.', "I could've sworn the hostel was right in front of me."),
+    ('pe-12-l04', 'a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d', '604b58654b11bf9703a2d0e4d41d69606a18e6d8d1ea9a2a7e7e7eeac85b55d1'):
+        ('I still think we could have seen all those places in a week.', "I still think we could've seen all those places in a week."),
+    ('pe-12-l12', 'a59593731a91efb242392a5deda3e6b7380701b38151bbb604c7a30d0c029d0d', '2bf7a6e61161b85ff8ff4ff0b8ee07937bf0e036de25b718eff21cb34d3eb41f'):
+        ('Every last one. You should have seen the flowers they put in them.', "Every last one. You should've seen the flowers they put in them."),
 }
 
 

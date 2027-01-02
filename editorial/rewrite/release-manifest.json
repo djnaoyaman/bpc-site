@@ -78054,7 +78054,7 @@
     },
     "bo-10": {
       "scriptSha256": "37618846665bc4bf39b454df0e323be70463dedf308bf0e10fd7388f42192076",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-10-manga-v1",
         "format": "panels",
@@ -78543,6 +78543,572 @@
             "bo-10-l21"
           ],
           "mediaSha256": "b2aed3ec15d2bad19f154f2e03d9ccc0364708a9c76394e735ed1b19fdebfd86"
+        }
+      },
+      "publicCheckedAt": "2027-01-03T01:43:53+09:00",
+      "publicCommit": "f26c7dc295184a8c2bd50fd26ff85a66697977e2",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-10"
+    },
+    "sn-06": {
+      "scriptSha256": "fc978f212bb1bb9d3378aa7aacf5641d3beb4770a73638b089df8f6059806f32",
+      "published": false,
+      "manga": {
+        "version": "sn-06-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-03T01:37:09+09:00",
+        "source": "本作の既刊人物と設定を用いた独自作画。全12枚を原寸のまま可逆変換。",
+        "review": "独立二者と別監督が12場の原寸と台詞を通読。店先と会場の通路、二つの木枠、幕と柱の位置を確認。第5〜8場の話者、最後列、窓枠と足元、第11場の幕の下に見える柱の根元を修正。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-01.webp",
+            "sha256": "47dd5471dcbb3bfd9a9b2cf6e3fc9559ada90928196ec973d020649ebf58aa47",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-02.webp",
+            "sha256": "7903e1f3661a4a10bfe17fb967dae3853ee9c48fd1f925d31855f3b1d0675624",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-03.webp",
+            "sha256": "9e2554da2cbcb8ed76ffd46ca311e8e85866caa066d710d5ebb8463d50e47b97",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-04.webp",
+            "sha256": "d95d4319162fecd3b4fa5c5fba4f1ad49024defe0f5ff1726b1161287b136536",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-05.webp",
+            "sha256": "69d112aea965f447ceaa45d4d2fe9f6243470c53688f7f8e6979e2bf6a9c9a58",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-06.webp",
+            "sha256": "76dea29ada706dd92dbb431d9af789cf40b155179ffb1ff6cae6ba25a88d7aae",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-07.webp",
+            "sha256": "8da97996f6eddb5f6f427ef15c9d7252afcfd4e5105b41af07414387d186b886",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-08.webp",
+            "sha256": "c634767f2beb46b0f6932499332df6eb41ed268f19784226eaa7960b5b250628",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-09.webp",
+            "sha256": "8349bc0ae3d49dd76ac529373c01dbf1f43f246995dbc2100ce23aea8dc5ad4c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-10.webp",
+            "sha256": "267bf0b6c6d6acf12a677c4d81a0b1dcbb3094a994af1563f4cad0b44cd59ead",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-11.webp",
+            "sha256": "9f0069510b25e872d48d01b2f1f8275cb50ab34fd94e6e0776ee2dc65d8ecc2e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/sn-06-manga-v1/panel-12.webp",
+            "sha256": "36edc760d72f21819771d159ab6f6e94930e0a5e26f94c1788f9d619a0e905d8",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "ビンタが図面の角から石をどける。川沿いの道で馬が引く荷車が二台、立ち往生している。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "正面屋が隣を指すと、鉄の戸が上がり、店主が品物を並べ始める。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "二台の売り台が並んだ。ビンタが笑いながら、巻いた図面を正面屋に返す。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "紙と鉛筆を手に裏口から現れたチャーリーに、赤い服の女性が手を広げてみせる。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "チャーリーが椅子を起こす横で、ビンタが入口の椅子をよけている。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "椅子を二脚貸してくれる店主の前で、ビンタは開いた帳面に鉛筆を構える。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "正面屋が膝を引いても、通りがかりの鞄が高く張り出した左肩をかすめる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "壁に立てかけた窓枠を作業着の女性が指し、ビンタが図面に斜線を引く。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "木枠を縦にして運ぶイドリサが、同じ格好で続くレンを振り返る。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "二人の席からは、太い柱の左に魚の影、右に手の影がのぞく。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "幕が柱の手前に移った。チャーリーが両拳を肩に寄せ、重いザックを背負うまねをする。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "柱と幕の隙間でおでこをぶつけたアワとビンタが、目を丸くして笑う。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "sn-06-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-03T01:37:09+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "独立二者と別監督が12場の原寸と台詞を通読。店先と会場の通路、二つの木枠、幕と柱の位置を確認。第5〜8場の話者、最後列、窓枠と足元、第11場の幕の下に見える柱の根元を修正。",
+          "references": [
+            "sn-03-manga-v1",
+            "sn-05-manga-v2"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "図面の石とひづめが止まった二台。"
+            },
+            {
+              "panel": 2,
+              "notes": "鉄戸を指す左手と銅色の帯二本。"
+            },
+            {
+              "panel": 3,
+              "notes": "売り台の幅と巻いた図面の受け渡し。"
+            },
+            {
+              "panel": 4,
+              "notes": "裏口の位置、右手の鉛筆と左手の紙。"
+            },
+            {
+              "panel": 5,
+              "notes": "入口側で椅子を動かすのは黄土色のシャツのビンタ。"
+            },
+            {
+              "panel": 6,
+              "notes": "二脚と帳面の空欄、店主とビンタの視線。"
+            },
+            {
+              "panel": 7,
+              "notes": "背後が壁の最後列、膝の前の背もたれと鞄の高さ。"
+            },
+            {
+              "panel": 8,
+              "notes": "管理人の両足と木枠の接地。修理材を動かさない。"
+            },
+            {
+              "panel": 9,
+              "notes": "縦に運ぶ木枠の四隅、イドリサの眉。"
+            },
+            {
+              "panel": 10,
+              "notes": "幕を遮る柱の左右に影が一つずつ。"
+            },
+            {
+              "panel": 11,
+              "notes": "柱を背にした幕、両肘が見えるザックの身ぶり。"
+            },
+            {
+              "panel": 12,
+              "notes": "幕の裏の隙間。ぶつかる額と離れた鼻先。"
+            }
+          ]
+        }
+      },
+      "audio": {
+        "version": "sn-06-audio-kokoro-v1-5f5126278bfe34a4",
+        "format": "lines",
+        "verified": true,
+        "checkedAt": "2027-01-03T01:37:09+09:00",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "review": "独立二者と別監督が26行を実聴し、話者・配役・画面と照合。島の案内担当と窓枠の管理担当を別役として確認。12・25行は弱くつながる短縮形を追聴。全員画面内。",
+        "offscreenLines": [],
+        "assets": [
+          {
+            "lineId": "sn-06-l01",
+            "sceneId": "sn-06-s01",
+            "speaker": "ビンタ",
+            "en": "Sorry, we didn't mean to get in your way.",
+            "ja": "ごめんなさい。通り道をふさぐつもりじゃなかったんです。",
+            "seconds": 2.228,
+            "sha256": "f8d1bfd3d3c403758863336d31948fd8a08c2c90027e8172c9578f713b093cc1",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l01.wav"
+          },
+          {
+            "lineId": "sn-06-l02",
+            "sceneId": "sn-06-s01",
+            "speaker": "近所の人",
+            "en": "We use this path at this time every day.",
+            "ja": "毎日この時間に、ここを通るんですよ。",
+            "seconds": 2.550667,
+            "sha256": "f222b95c1c5429151cf9847157ce4f9ec9c488682171ee29ca5895fc606b7c19",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l02.wav"
+          },
+          {
+            "lineId": "sn-06-l03",
+            "sceneId": "sn-06-s02",
+            "speaker": "正面屋",
+            "en": "If we wait for a perfect space, we'll never put on a show.",
+            "ja": "完璧な場所が空くのを待ってたら、いつまでも上演できないぞ。",
+            "seconds": 3.764,
+            "sha256": "50eea1b1dfcdd923500501607ee8a21c4eff9172fcd74c59fe70803a0003286d",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l03.wav"
+          },
+          {
+            "lineId": "sn-06-l04",
+            "sceneId": "sn-06-s02",
+            "speaker": "ビンタ",
+            "en": "Let's at least find out who uses it when that door opens.",
+            "ja": "せめてあの戸が開いたら誰が使うのか、聞いてからにしようよ。",
+            "seconds": 3.134,
+            "sha256": "be46d71dd011cbb3c5582c185de38c1ea57bdbb83ab7ea36ceb1786aceec5f04",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l04.wav"
+          },
+          {
+            "lineId": "sn-06-l05",
+            "sceneId": "sn-06-s03",
+            "speaker": "正面屋",
+            "en": "So, how much room have we got left?",
+            "ja": "それで、どのくらい場所が余った？",
+            "seconds": 2.570667,
+            "sha256": "6e6ac9c74791f04905aab33c413d026d9432b483e54e6f7eb13fe8af7b80100d",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l05.wav"
+          },
+          {
+            "lineId": "sn-06-l06",
+            "sceneId": "sn-06-s03",
+            "speaker": "ビンタ",
+            "en": "Enough to stand here and buy something.",
+            "ja": "ここに立って買い物ができるくらい。",
+            "seconds": 2.336,
+            "sha256": "c80ec6e6cf5aec2b925088629ecef22b0dfc776d92cb4410ae7e2614d395e361",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l06.wav"
+          },
+          {
+            "lineId": "sn-06-l07",
+            "sceneId": "sn-06-s04",
+            "speaker": "チャーリー",
+            "en": "Could we put up a sign on the street side too?",
+            "ja": "通りに面した方にも案内を出していいですか？",
+            "seconds": 3.135292,
+            "sha256": "324d8eb8f8cfb393b7ae6938e38207a9194a9e56a83e4739278428dfdc7a555c",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l07.wav"
+          },
+          {
+            "lineId": "sn-06-l08",
+            "sceneId": "sn-06-s04",
+            "speaker": "会場の人",
+            "en": "Yes, I'll show you where it can go.",
+            "ja": "いいですよ。置ける場所を案内しますね。",
+            "seconds": 2.338667,
+            "sha256": "ed56d21f324b9457282800ae561d337f3ebd63170b39ef07f95608084ea93a4f",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l08.wav"
+          },
+          {
+            "lineId": "sn-06-l09",
+            "sceneId": "sn-06-s05",
+            "speaker": "ビンタ",
+            "en": "Could you leave enough room for two people to pass here?",
+            "ja": "ここ、二人がすれ違えるだけ空けといてくれる？",
+            "seconds": 2.793958,
+            "sha256": "9ce60e9695e314c310d2f180d1425ca1262c5fea8b7a885639964f9825b487af",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l09.wav"
+          },
+          {
+            "lineId": "sn-06-l10",
+            "sceneId": "sn-06-s05",
+            "speaker": "チャーリー",
+            "en": "Sure. I'll try it again with my stomach out.",
+            "ja": "うん。今度はおなかを引っ込めずにやってみるよ。",
+            "seconds": 3.459333,
+            "sha256": "de5ddd9bbd150c5d6cf30ce8a377d7809964d0362d3f9dbccd0ed5ad32682ee2",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l10.wav"
+          },
+          {
+            "lineId": "sn-06-l11",
+            "sceneId": "sn-06-s06",
+            "speaker": "店主",
+            "en": "Can I have the chairs back in time for breakfast the next day?",
+            "ja": "翌日の朝ごはんの前に椅子を返してもらえる？",
+            "seconds": 3.582,
+            "sha256": "3594a003d05065033db095c378f118e4ea56f2d346993267a6e86367728368a6",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l11.wav"
+          },
+          {
+            "lineId": "sn-06-l12",
+            "sceneId": "sn-06-s06",
+            "speaker": "ビンタ",
+            "en": "Yes. I'll make sure they're back where they belong.",
+            "ja": "ええ。元の場所にきちんと返すね。",
+            "seconds": 2.528,
+            "sha256": "f57df3b3b6e9139fe40f2001ab448f26188dcde8ea7e922a1af72d06b0cd9e76",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l12.wav"
+          },
+          {
+            "lineId": "sn-06-l13",
+            "sceneId": "sn-06-s07",
+            "speaker": "正面屋",
+            "en": "Start with the chair I'm sitting on. Take it out.",
+            "ja": "まず一脚減らそう。私が座ってる、これだ。",
+            "seconds": 3.348625,
+            "sha256": "cbfa3b052785426bdfe2587cb9102bc28f091b118c0fae027a415fc97e17828c",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l13.wav"
+          },
+          {
+            "lineId": "sn-06-l14",
+            "sceneId": "sn-06-s07",
+            "speaker": "チャーリー",
+            "en": "I'll mark the spot so we don't put it back by mistake.",
+            "ja": "間違えて戻さないように、目印をつけておくよ。",
+            "seconds": 3.485333,
+            "sha256": "0d46c1877f306d251b95fe35585d6b933235a72bfe8c0e9cd1c0e843a7c0d8b5",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l14.wav"
+          },
+          {
+            "lineId": "sn-06-l15",
+            "sceneId": "sn-06-s08",
+            "speaker": "会場の人",
+            "en": "Please don't move that frame. Someone's coming to repair it.",
+            "ja": "その枠は動かさないでください。修理に来る人がいるんです。",
+            "seconds": 3.957333,
+            "sha256": "7933f5738b1fa8ace52cffe45a4557568b00d4a2d30f2e2fbb5f9ac2ce71ed22",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l15.wav"
+          },
+          {
+            "lineId": "sn-06-l16",
+            "sceneId": "sn-06-s08",
+            "speaker": "ビンタ",
+            "en": "Of course. Could you show us what we are allowed to use?",
+            "ja": "もちろんです。使っていい所を教えてもらえますか？",
+            "seconds": 2.971333,
+            "sha256": "59583cf82c954a0bacdd9fceddb6ab9be6ec2ee584cad7b89b1e15741c952c4c",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l16.wav"
+          },
+          {
+            "lineId": "sn-06-l17",
+            "sceneId": "sn-06-s08",
+            "speaker": "正面屋",
+            "en": "I've blocked the carpenter's way in.",
+            "ja": "これじゃ職人さんが入ってこられないな。",
+            "seconds": 2.441333,
+            "sha256": "ad1796618c1ce04e1aa19991b4042fbfbb2b5e237a7d5e69db68ba65c0ec9688",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l17.wav"
+          },
+          {
+            "lineId": "sn-06-l18",
+            "sceneId": "sn-06-s09",
+            "speaker": "レン",
+            "en": "How much do we owe him for the loan?",
+            "ja": "借り賃はいくら払うの？",
+            "seconds": 2.368,
+            "sha256": "8b4888100cbb6d298821c9fa686a2e8fad5fe13799017c79f7689df6a85fe2c1",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l18.wav"
+          },
+          {
+            "lineId": "sn-06-l19",
+            "sceneId": "sn-06-s09",
+            "speaker": "イドリサ",
+            "en": "He wants us to bring it back with the cloth off.",
+            "ja": "布を外して返してくれればいいって。",
+            "seconds": 3.186667,
+            "sha256": "5d1a79657582e7cf435cd635e1fee04de6a2d150405cb68b8cf70f8f80f9d6df",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l19.wav"
+          },
+          {
+            "lineId": "sn-06-l20",
+            "sceneId": "sn-06-s10",
+            "speaker": "レン",
+            "en": "I saw the fish three times and missed the hand every time.",
+            "ja": "魚は三回見えたけど、手は毎回見逃したよ。",
+            "seconds": 3.797333,
+            "sha256": "efb190f8376a6dd53b84b0a5e1249e61bc885600a39bec41f372063c18ec8c8b",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l20.wav"
+          },
+          {
+            "lineId": "sn-06-l21",
+            "sceneId": "sn-06-s10",
+            "speaker": "チャーリー",
+            "en": "Remember how wide you looked with my pack this morning?",
+            "ja": "朝、僕のザックを背負ったときの幅、覚えてる？",
+            "seconds": 3.656,
+            "sha256": "d4de68feb0e24fab980e422539f25089a1dfea24c4ff4e0a49b099506306f87f",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l21.wav"
+          },
+          {
+            "lineId": "sn-06-l22",
+            "sceneId": "sn-06-s11",
+            "speaker": "正面屋",
+            "en": "Can you move the screen a little to your left?",
+            "ja": "幕を君の左に少し寄せてくれるかい？",
+            "seconds": 2.966,
+            "sha256": "c2cf1bf4b02d49760ec7fbaff17c758d2ef7c5951d68b379f6503277cc10cf12",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l22.wav"
+          },
+          {
+            "lineId": "sn-06-l23",
+            "sceneId": "sn-06-s11",
+            "speaker": "チャーリー",
+            "en": "How much of my arm can you see now?",
+            "ja": "今、僕の腕はどこまで見えてる？",
+            "seconds": 2.793958,
+            "sha256": "300870f6ab3d90c90a5385252815f96c41349e482e3e1c16c3a8a48a4e20201c",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l23.wav"
+          },
+          {
+            "lineId": "sn-06-l24",
+            "sceneId": "sn-06-s11",
+            "speaker": "正面屋",
+            "en": "Right up to the elbow, even from the back row.",
+            "ja": "最後列からでも肘まで見えるよ。",
+            "seconds": 3.177958,
+            "sha256": "ab11ad455b61d50a9c78e6aaff63ee5d245312d17fbc0d8406befb2de0d01a42",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l24.wav"
+          },
+          {
+            "lineId": "sn-06-l25",
+            "sceneId": "sn-06-s12",
+            "speaker": "アワ",
+            "en": "You could've told me there was only room for one.",
+            "ja": "一人しか入れないって言ってくれればよかったのに。",
+            "seconds": 2.752,
+            "sha256": "b63353eb4e2645ebe40e95bbf849072a269fca78c3e5bdc748a595dcdeb3af61",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l25.wav"
+          },
+          {
+            "lineId": "sn-06-l26",
+            "sceneId": "sn-06-s12",
+            "speaker": "ビンタ",
+            "en": "I just found out.",
+            "ja": "私も今分かったの。",
+            "seconds": 1.468,
+            "sha256": "6e0a9d0eb62fffe5f8d13acf68323502fee5498e5f5338fc3cdd84eb38559458",
+            "path": "rewrite/versions/sn-06-audio-kokoro-v1-5f5126278bfe34a4/sn-06-l26.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "sn-06-l01",
+            "sn-06-l02",
+            "sn-06-l03",
+            "sn-06-l04",
+            "sn-06-l05",
+            "sn-06-l06",
+            "sn-06-l07",
+            "sn-06-l08",
+            "sn-06-l09",
+            "sn-06-l10",
+            "sn-06-l11",
+            "sn-06-l12",
+            "sn-06-l13",
+            "sn-06-l14",
+            "sn-06-l15",
+            "sn-06-l16",
+            "sn-06-l17",
+            "sn-06-l18",
+            "sn-06-l19",
+            "sn-06-l20",
+            "sn-06-l21",
+            "sn-06-l22",
+            "sn-06-l23",
+            "sn-06-l24",
+            "sn-06-l25",
+            "sn-06-l26"
+          ],
+          "mediaSha256": "a9cf71c8b66cca1b0b295fa674a87e9a34d61c95d1f4701657fdc47d20fee24d"
         }
       }
     }

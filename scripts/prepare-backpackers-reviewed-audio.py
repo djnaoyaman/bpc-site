@@ -208,6 +208,9 @@ R143_ORTHOGRAPHY = {
     ('sn-03-l05', 'a49071d38c5e00d021fcea329b958433635f950a82a915b28af20e79f61cc211', 'fee71fe121890fb66733625a957c02e074ad6601a2fa9d1fa932d50dbfbaff6c'): (('I could have sworn that last one was you.', "I could've sworn that last one was you."),),
     # BO08.12: retain the independent transcription of the connected speech.
     ('bo-08-l12', 'a43832c230f919c652f27a938a7695ab046362344232df3487bb59ae292902f3', '2cf4a1b951bca992d14f4a3c3d988aeb8f2cde04ae425fb2a8b885ae789a332f'): (('Do you wanna ask if we can go back?', 'Do you want to ask if we can go back?'),),
+    # SN06: preserve independent transcripts of these two connected forms.
+    ('sn-06-l25', 'fc978f212bb1bb9d3378aa7aacf5641d3beb4770a73638b089df8f6059806f32', 'b63353eb4e2645ebe40e95bbf849072a269fca78c3e5bdc748a595dcdeb3af61'): (('You could have told me there was only room for one.', "You could've told me there was only room for one."),),
+    ('sn-06-l12', 'fc978f212bb1bb9d3378aa7aacf5641d3beb4770a73638b089df8f6059806f32', 'f57df3b3b6e9139fe40f2001ab448f26188dcde8ea7e922a1af72d06b0cd9e76'): (("Yes, I'll make sure they are back where they belong.", "Yes. I'll make sure they're back where they belong."),),
 }
 
 

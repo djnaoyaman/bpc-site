@@ -106,6 +106,10 @@ def heard(s):
 # Spelling is inaudible. Preserve blind originals; bind exception to exact script and audio.
 # Do not expand contractions generally or accept arbitrary homophones.
 ORTHOGRAPHY = {
+    ('tr-06-l15', '1f96cdf95ae661223c601e32975581c8d39d0a87c5738debff819de90081864a', '986a7e1e9d16c1505dc13ccb93d585a1214f43205d25d77935a9395bd6a626a3'):
+        ("You could have told me you were leaving. I had to hear it from Haru.", "You could've told me you were leaving. I had to hear it from Haru."),
+    ('ma-09-l21', '6d205d2cc224609900fed08f5a6adc715f8ba25f0fc48d2f19e873517688f3e5', '4d70bd594e1b579895073ee50c8bdf86d6d474be153d8b1a09013585bdf79850'):
+        ("We'll leave this one unlabeled until we've checked the order.", "We'll leave this one unlabelled until we've checked the order."),
     ('eg-03-l08', '38e960e476fd369b2d1de16e4dd176ac40c266edd625f0f063b6315cb8030da6', '68b74f0e9631390b03772083ed074ff695346f28ee76a5b69fde8c925c22fa4c'):
         ("You're right. I should have settled up when we got back.", "You're right. I should've settled up when we got back."),
     ('sg-12-l15', 'b59e233460a354998dd279beb8cd450736cba7f1270d209218f8ef8b9573950d', '815fa46246e9cf2aa76b3ec439742e8b9079d867aa663a80e64fe4f233be6c0d'):

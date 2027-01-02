@@ -36893,7 +36893,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "mx-10-audio-kokoro-v1-a815ae854b9a5332",
         "format": "lines",
@@ -37189,7 +37189,10 @@
           ],
           "mediaSha256": "c4bb9c6778679d66c3362c6a28e20b768f718761d9248dd8be85cd82e4059d03"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T12:54:05+09:00",
+      "publicCommit": "887704f344cca7d3a4b790555221e333b9f9c05a",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#mx-10"
     },
     "eg-02": {
       "scriptSha256": "231a2d3755faf86c9acf559142c03f901a0fbd6a7295321eff561ba620c59b79",
@@ -49101,7 +49104,7 @@
     },
     "bo-02": {
       "scriptSha256": "d334af4d6f34636cd56d654ac94f4ecb936119b13dea2222b8b127293a66477c",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-02-manga-v1",
         "format": "panels",
@@ -49580,7 +49583,10 @@
           ],
           "mediaSha256": "a0cd76fb8075bdc156ad71759a981fea4e289149c9842938cb928cd511c12d0e"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T12:54:05+09:00",
+      "publicCommit": "887704f344cca7d3a4b790555221e333b9f9c05a",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-02"
     },
     "ma-05": {
       "scriptSha256": "1fa8f58f3ab5ded98fce0a05a733daa905c158649fa49990d3b2e80980c53882",
@@ -50094,7 +50100,7 @@
     },
     "bo-03": {
       "scriptSha256": "acf09a7b73ea2856da8bb02968dc8fe2397887aba7b6fced14fdbc74e0ccedd7",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-03-manga-v1",
         "format": "panels",
@@ -50557,7 +50563,10 @@
           ],
           "mediaSha256": "4dbd20326c4770bb7eff33988d1fbe138088686b03822145b3c1d57b010c4cbe"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T12:54:05+09:00",
+      "publicCommit": "887704f344cca7d3a4b790555221e333b9f9c05a",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-03"
     },
     "bo-04": {
       "scriptSha256": "f3f411e4a40653aaaa602d8c0bfe0744fb1bafce6b852f019c1b72b938a7e144",
@@ -50795,6 +50804,258 @@
               "notes": "右靴底と握った硬貨、ザックの黄糸、遠景の振り向きに視線が通る。"
             }
           ]
+        }
+      },
+      "audio": {
+        "version": "bo-04-audio-kokoro-v1-4a73e5c07932fb37",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者未改変原票と別の監督最終実聴担当が全21行を実聴。La Paz、Lucia、五分をめぐる応酬と最後の謝罪が明瞭。5役の声、11場面と確定漫画・台詞同期を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T12:54:57+09:00",
+        "assets": [
+          {
+            "lineId": "bo-04-l01",
+            "sceneId": "bo-04-s01",
+            "speaker": "レン",
+            "en": "Could I move my booking up to tonight?",
+            "ja": "予約を今夜の便に早められますか？",
+            "seconds": 2.453333,
+            "sha256": "a39ad7317fe3e3831f5731914c031426e03a1618bd39df62d0833d45d487efc5",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l01.wav"
+          },
+          {
+            "lineId": "bo-04-l02",
+            "sceneId": "bo-04-s01",
+            "speaker": "窓口係",
+            "en": "We're still waiting to hear about tonight. Try us again this afternoon.",
+            "ja": "今夜の便もまだ返事待ちなんです。午後にもう一度おいでください。",
+            "seconds": 4.224333,
+            "sha256": "c9259e5870c3aebeb007d9285f96173a60cfff1ad27abde59930f27ca8a2843e",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l02.wav"
+          },
+          {
+            "lineId": "bo-04-l03",
+            "sceneId": "bo-04-s02",
+            "speaker": "マーチャント",
+            "en": "For a little extra, I can get you out of here tonight.",
+            "ja": "少し上乗せしてくれれば、今夜ここから出られますよ。",
+            "seconds": 3.062667,
+            "sha256": "df6bcfa6f1e4c9912fb7970301d8d6a93e04c371637a602e8d66a9d5fb56ebf0",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l03.wav"
+          },
+          {
+            "lineId": "bo-04-l04",
+            "sceneId": "bo-04-s02",
+            "speaker": "レン",
+            "en": "Which company? Can I see the booking confirmation before I pay?",
+            "ja": "どこの会社ですか。払う前に予約の確認書を見せてもらえますか？",
+            "seconds": 4.042,
+            "sha256": "da9c92a04189a79087bdb07b589d1a0a94ac819961033998e1284fa6dc8f5f7c",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l04.wav"
+          },
+          {
+            "lineId": "bo-04-l05",
+            "sceneId": "bo-04-s03",
+            "speaker": "ルシア",
+            "en": "What exactly did he say you were buying?",
+            "ja": "それ、何の代金だって？",
+            "seconds": 2.228,
+            "sha256": "99db2854fedbb095d99024f553ebb16113560d5cea560c8a430bc9b267acec69",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l05.wav"
+          },
+          {
+            "lineId": "bo-04-l06",
+            "sceneId": "bo-04-s03",
+            "speaker": "レン",
+            "en": "A seat on the bus to La Paz. Weren't you listening?",
+            "ja": "ラパス行きのバスの席だよ。聞いてなかったの？",
+            "seconds": 3.1055,
+            "sha256": "658a1d4062d45e3b550d1eb9c64a3c24c2da3f9660c611e9feef27caba28d10a",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l06.wav"
+          },
+          {
+            "lineId": "bo-04-l07",
+            "sceneId": "bo-04-s03",
+            "speaker": "ルシア",
+            "en": "I heard him say tonight. Did you hear him say La Paz?",
+            "ja": "今夜っていうのは聞こえたよ。ラパスって聞こえた？",
+            "seconds": 3.157625,
+            "sha256": "93d3ad144aacc87585fcaab639e1b884e15fbec11c55378e7f5a1a4a26597562",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l07.wav"
+          },
+          {
+            "lineId": "bo-04-l08",
+            "sceneId": "bo-04-s04",
+            "speaker": "レン",
+            "en": "Is that a seat number or the time we leave?",
+            "ja": "これ、席の番号ですか。それとも出発の時刻？",
+            "seconds": 2.837333,
+            "sha256": "c452922f3f322b352597d4d0e9af6ac6e162f6616676030473b96ca5db188459",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l08.wav"
+          },
+          {
+            "lineId": "bo-04-l09",
+            "sceneId": "bo-04-s04",
+            "speaker": "マーチャント",
+            "en": "Five minutes. That's how long I'll hold it for you.",
+            "ja": "五分。席を取っておけるのはそれだけだ。",
+            "seconds": 3.049333,
+            "sha256": "e27d6a0449ceb1928a63f6e029bce27e525632d64722bb38859317b993481969",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l09.wav"
+          },
+          {
+            "lineId": "bo-04-l10",
+            "sceneId": "bo-04-s05",
+            "speaker": "マーチャント",
+            "en": "You don't have to wait for your friends.",
+            "ja": "友達を待つ必要はないでしょう。",
+            "seconds": 2.178,
+            "sha256": "083e524418067f0b12f707c7a864d23d0d413e29e9c695fdcad2508ca9535ca5",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l10.wav"
+          },
+          {
+            "lineId": "bo-04-l11",
+            "sceneId": "bo-04-s05",
+            "speaker": "レン",
+            "en": "I've got five minutes, haven't I?",
+            "ja": "五分あるんでしょう？",
+            "seconds": 2.143875,
+            "sha256": "de6141ea7be078048ed74719eebfbc23135ce52346a5ee5f6d5dfc0d96fe14ed",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l11.wav"
+          },
+          {
+            "lineId": "bo-04-l12",
+            "sceneId": "bo-04-s06",
+            "speaker": "トマス",
+            "en": "Has he actually got you a seat?",
+            "ja": "本当に席を押さえてくれたの？",
+            "seconds": 1.76,
+            "sha256": "96241d0295fcc7b08e6e4ae39411938716882610f90b9b3febbe2ff5e7a93170",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l12.wav"
+          },
+          {
+            "lineId": "bo-04-l13",
+            "sceneId": "bo-04-s06",
+            "speaker": "ルシア",
+            "en": "All we've got so far is five minutes. I'll check at the counter.",
+            "ja": "今のところ、取れたのは五分だけ。窓口で聞いてくる。",
+            "seconds": 3.786667,
+            "sha256": "c1b8476afdcf027070f27b8670ae3e5a2243d6bd93f29eaf2cff2a6b4e1a4abb",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l13.wav"
+          },
+          {
+            "lineId": "bo-04-l14",
+            "sceneId": "bo-04-s07",
+            "speaker": "レン",
+            "en": "Will you come up to the counter with me and check the booking?",
+            "ja": "一緒に窓口まで行って、予約を確認してくれますか？",
+            "seconds": 3.626667,
+            "sha256": "fe0895750853f1136bb8e200366a41f4a0918e2f720dd4105898f8508d55d12d",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l14.wav"
+          },
+          {
+            "lineId": "bo-04-l15",
+            "sceneId": "bo-04-s07",
+            "speaker": "マーチャント",
+            "en": "They're too busy to deal with every little question.",
+            "ja": "細かいことにいちいち答えるほど、あの人たちも暇じゃないんだ。",
+            "seconds": 2.904,
+            "sha256": "d143fa2e3112eb4652be700ef2e7b626841daa0f650ec82f006507594754793c",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l15.wav"
+          },
+          {
+            "lineId": "bo-04-l16",
+            "sceneId": "bo-04-s08",
+            "speaker": "トマス",
+            "en": "If you really have to go, don't let us hold you up.",
+            "ja": "どうしても行かないといけないなら、俺たちのことは気にするなよ。",
+            "seconds": 2.771292,
+            "sha256": "025672917496f1cc80d59b7b2463d7b0be32a402592072536875274ff6266d7f",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l16.wav"
+          },
+          {
+            "lineId": "bo-04-l17",
+            "sceneId": "bo-04-s08",
+            "speaker": "レン",
+            "en": "I know. I owe Lucia an apology first.",
+            "ja": "うん。その前にルシアに謝りたい。",
+            "seconds": 2.870042,
+            "sha256": "0aef584e34f042eecb2c9c485db7682d084bd3f532658a6e8ba5886a27fb0bac",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l17.wav"
+          },
+          {
+            "lineId": "bo-04-l18",
+            "sceneId": "bo-04-s09",
+            "speaker": "レン",
+            "en": "Do I need to buy another ticket to get on the waiting list?",
+            "ja": "キャンセル待ちをするのに切符を買い直す必要はありますか？",
+            "seconds": 4.053333,
+            "sha256": "b92651625ae58559be5f5efe8cfe6c824ab0583bef6a8f1e0a72351fa4d379ed",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l18.wav"
+          },
+          {
+            "lineId": "bo-04-l19",
+            "sceneId": "bo-04-s09",
+            "speaker": "窓口係",
+            "en": "No. Keep your original ticket and bring it back here.",
+            "ja": "いいえ。元の切符を取っておいて、ここにお持ちください。",
+            "seconds": 3.414667,
+            "sha256": "42c81ff62f49c36caff939057dfbeb00df6013ec588e2a7e8ece2c5b752feafa",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l19.wav"
+          },
+          {
+            "lineId": "bo-04-l20",
+            "sceneId": "bo-04-s10",
+            "speaker": "レン",
+            "en": "I'm sorry I snapped at you. I was the only one who said La Paz.",
+            "ja": "さっきはきつい言い方して、ごめん。ラパスって言ったの、僕だけだった。",
+            "seconds": 4.202875,
+            "sha256": "fb086b781c031a3728cad5f954ba2b21be42fb2e42b2ef37fe01ab74e2ca6163",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l20.wav"
+          },
+          {
+            "lineId": "bo-04-l21",
+            "sceneId": "bo-04-s10",
+            "speaker": "ルシア",
+            "en": "For a second there I thought, fine, let him pay.",
+            "ja": "一瞬、もう勝手に払えばいいって思ったよ。",
+            "seconds": 2.482667,
+            "sha256": "76f44a189dd2be926cc1f17be1aa59ad02ef66992d83742428e73a4453cc3eab",
+            "path": "rewrite/versions/bo-04-audio-kokoro-v1-4a73e5c07932fb37/bo-04-l21.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "bo-04-l01",
+            "bo-04-l02",
+            "bo-04-l03",
+            "bo-04-l04",
+            "bo-04-l05",
+            "bo-04-l06",
+            "bo-04-l07",
+            "bo-04-l08",
+            "bo-04-l09",
+            "bo-04-l10",
+            "bo-04-l11",
+            "bo-04-l12",
+            "bo-04-l13",
+            "bo-04-l14",
+            "bo-04-l15",
+            "bo-04-l16",
+            "bo-04-l17",
+            "bo-04-l18",
+            "bo-04-l19",
+            "bo-04-l20",
+            "bo-04-l21"
+          ],
+          "mediaSha256": "8e1a2faebd25781485e4e1e291e941a2e485a06122d9fd83c098704b8b172bb3"
         }
       }
     },

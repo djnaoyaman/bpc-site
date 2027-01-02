@@ -148,6 +148,9 @@ ORTHOGRAPHY = {
 
 # R143: independent full-line supplemental listening, exact SHA-bound English spelling/reduction only.
 R143_ORTHOGRAPHY = {
+    ('kh-05-l06', '053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8', '03ba23292518fbf77d428a05081b6ddeda354a4455e1ca36d8e81d8ca881085c'): (('Aw-kon. Now teach him how to say it in Japanese.', 'Or-kun. Now teach him how to say it in Japanese.'), ('Aw-kohn. Now teach him how to say it in Japanese.', 'Or-kun. Now teach him how to say it in Japanese.')),
+    ('kh-05-l09', '053c8dc02851883afc313d6ae9537f92081a1664c2b1135702c33456e3a25cf8', 'f5343522492063e85b74f8e5d9955ad62637711395a3318fab9e1985c36f1555'): (('Which color would you pick for yourself?', 'Which colour would you pick for yourself?'),),
+    ('ma-06-l06', '51abdcd52e5d9a0c58a76d151eb5a4eee94a7eeed6ebd149e21bc534b8857d41', '797be36f337cf8e9f0f2a1aa56f82fd30989a0a1656d0e3fc0817e748c5926ef'): (("I'll call you before I say yes. I should have done that last time.", "I'll call you before I say yes. I should've done that last time."),),
     ('ma-01-l18', 'f8c11e444e8207b5c48571e1a11f449c94d0641dc0479f0998653cdca1377933', 'e11add4945b3a55e5b04641fc13497cc876b74673068bc2d3662c0c2b0b24f4d'): (("No, but that's where I should have turned left.", "No, but that's where I should've turned left."),),
     ('ma-01-l13', 'f8c11e444e8207b5c48571e1a11f449c94d0641dc0479f0998653cdca1377933', '8e0f3bc1663955cb2463d65259ff208153dd01dc69a33a91cd0f5699fc51d932'): (('Listen. Can you hear the metal workers?', 'Listen. Can you hear the metalworkers?'),),
     ('ma-01-l06', 'f8c11e444e8207b5c48571e1a11f449c94d0641dc0479f0998653cdca1377933', '42c35de910b48d7e976554cf2649c27f83ca3eba373edf9998404a21741b9186'): (("I'm going to a tile workshop tomorrow. Wanna come along?", "I'm going to a tile workshop tomorrow. Want to come along?"),),

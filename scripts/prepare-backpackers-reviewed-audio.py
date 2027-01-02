@@ -146,12 +146,23 @@ ORTHOGRAPHY = {
 }
 
 
+# R143: independent full-line supplemental listening, exact SHA-bound English spelling/reduction only.
+R143_ORTHOGRAPHY = {
+    ('vn-03-l08', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', '38ae779e05808371a9305a158d709eb318b73bf66b90e479c973cf6ca50cd7f7'): (('I thought I traveled light until today.', 'I thought I travelled light until today.'),),
+    ('vn-03-l11', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', '0c61f6ed7d6ff49a0608fdc51fd845b9a5fe314924f7dc7648d2b7678123c806'): (("Call me and we'll speak to Lin together.", "Call me, and we'll speak to Linh together."), ("Call me and we'll speak to Lynn together.", "Call me, and we'll speak to Linh together.")),
+    ('vn-03-l14', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', 'da94a5e1c89a0983c350cbb78c65b0b382174b55520d57333d5a4d876263b733'): (("Don't leave the box with someone you haven't agreed on with Lin.", "Don't leave the box with someone you haven't agreed on with Linh."), ("Don't leave the box with someone you haven't agreed on with Lynn.", "Don't leave the box with someone you haven't agreed on with Linh.")),
+    ('vn-08-l09', '3989ddf5101e8338e5a4deb2a9981c7b3c18b8ae3da5b826e1a94b88ac7646fc', '98d58339f7161c6bef5398d4297b870effb1caf86c98aa7dcd9f6d0c0e25209a'): (("Then he should've brought them in sooner.", 'Then he should have brought them in sooner.'),),
+}
+
+
 def heard_matches(r, c):
     actual, expected = heard(r['heard']), heard(c['en'])
     if actual and actual == expected:
         return True
     pair = ORTHOGRAPHY.get(tuple(c.get(k) for k in ('lineId', 'scriptSha256', 'sha256')))
-    return bool(pair and actual == heard(pair[0]) and expected == heard(pair[1]))
+    if pair and actual == heard(pair[0]) and expected == heard(pair[1]):
+        return True
+    return any(actual == heard(p[0]) and expected == heard(p[1]) for p in R143_ORTHOGRAPHY.get(tuple(c.get(k) for k in ('lineId', 'scriptSha256', 'sha256')), ()))
 
 
 def who(s):
@@ -392,7 +403,7 @@ def self_test():
     b=copy.deepcopy(a); b['records'][0]['reviewer']='Fixture B'
     validate(d,[a,b])
     # Orthography comparison is restricted to approved line + script SHA + audio SHA and full text.
-    for (lid, script, audio), (actual, expected) in ORTHOGRAPHY.items():
+    for (lid, script, audio), (actual, expected) in list(ORTHOGRAPHY.items()) + [(key,pair) for key,pairs in R143_ORTHOGRAPHY.items() for pair in pairs]:
         clip = {'lineId':lid, 'scriptSha256':script, 'sha256':audio, 'en':expected}
         row = {'heard':actual}
         assert heard_matches(row, clip)

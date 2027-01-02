@@ -77598,7 +77598,7 @@
     },
     "bo-08": {
       "scriptSha256": "a43832c230f919c652f27a938a7695ab046362344232df3487bb59ae292902f3",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-08-manga-v1",
         "format": "panels",
@@ -78046,6 +78046,503 @@
             "bo-08-l19"
           ],
           "mediaSha256": "32dc362d3031152b36a0af203d0fd810a496a99a4d935688687194e45397f75b"
+        }
+      },
+      "publicCheckedAt": "2027-01-03T01:28:45+09:00",
+      "publicCommit": "150ea6e33389b3091746f603aa91c6e503f95749",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-08"
+    },
+    "bo-10": {
+      "scriptSha256": "37618846665bc4bf39b454df0e323be70463dedf308bf0e10fd7388f42192076",
+      "published": false,
+      "manga": {
+        "version": "bo-10-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-03T01:21:59+09:00",
+        "source": "本作の既刊人物と設定を用いた独自作画。全11枚を原寸のまま可逆変換。",
+        "review": "独立二者と別監督が11場を原寸通読。旅装三人の向きと手元を確認し、工房の写真を二枚に区別。第9・10場の瞳と第11場の地図を修復し、スープの染みのある地図と宿の地図を描き分けた。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-01.webp",
+            "sha256": "67c0eb7b3b778e95f74660066e4ef7721a712bf4514fd18a777c9f5d9729d894",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-02.webp",
+            "sha256": "719353f391f16fcc4e5c9fa55876ee2ddd7018d6d96dbff11a3f3ce70227a544",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-03.webp",
+            "sha256": "8e4689f43bf72ae5c4ce11ab22b3ab683faba9c88d81392fead5da91f08e79a9",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-04.webp",
+            "sha256": "0949f9ef26bf2aeb2a84dc83bac4442265eba02045d073fa59aee07898e4543a",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-05.webp",
+            "sha256": "35ba526487a57acfdbc9b51af6fcb6281fea0e1c7a0b350277aa7f99eeeb70c7",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-06.webp",
+            "sha256": "38e60e4b2a217f57d71646b442052c53857aa0022ecb5e0341c9d1e96b541439",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-07.webp",
+            "sha256": "16bbda5b8b3e4afd286cb018a3c68e0b2db8470fb8f00b0415d67aaf6a848d5b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-08.webp",
+            "sha256": "92da5f864c6f391e82452d1073d31df04afcdd9ac9f8f8d7e901f9e460e8ff7e",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-09.webp",
+            "sha256": "ebb1671e768c081566c5519dcd6817bf2ea54700a990289a1ccfae803c5b7df4",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-10.webp",
+            "sha256": "1fd54da1b119f5a22555abf08e1ababa1940e52dd6795ecde5ca84dcc05525ff",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/bo-10-manga-v1/panel-11.webp",
+            "sha256": "fa249ea802368f3acc478ac935d8222dafa698e80d822a7347df0a9960001a78",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "レンとルシアが画面をのぞき込む。塩原で空に突き出した二つの靴底が写っている。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "窓の外のトマスは旅券を掲げ、パンの入った紙袋を下げた。窓の手前では籠いっぱいのパンが運ばれてくる。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "朝食の卓で三人が丸いパンを一つずつ掲げ、並んで笑っている。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "携帯に映る工房の作業台と二脚の椅子。ルシアが手帳の箱の絵を指す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "トマスが携帯を傾けると、看板が水平に近づき、椅子のハルが斜めになった。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "定規のそばで二人の人差し指が細い布の端に集まる。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "袖の型紙に沿って折り返した三角の布が、レンの親指の爪に載る。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "トマスが手帳に大きな四角を描くそばで、ルシアが頬杖をついている。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "夕暮れの乗り場で、トマスは染みのついた地図を片手に持ち、レンは耳の後ろをかく。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "トマスがレンの耳に青いペンを挟む。二人の間に夕日がのぞいている。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "二段ベッドの下でレンが地図を広げる。道でつながる二つの町に青い丸が一つずつ。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-10-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-03T01:21:59+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "notes": "独立二者と別監督が11場を原寸通読。旅装三人の向きと手元を確認し、工房の写真を二枚に区別。第9・10場の瞳と第11場の地図を修復し、スープの染みのある地図と宿の地図を描き分けた。",
+          "references": [
+            "bo-07-manga-v1",
+            "bo-08-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "塩原の写真は靴底二つ。二人の視線の交点を確認。"
+            },
+            {
+              "panel": 2,
+              "notes": "旅券を持ち上げた右手と袋を下げた左手。卓に入るのは店員の手。"
+            },
+            {
+              "panel": 3,
+              "notes": "三人が掲げるパンの数と袋、籠の残りを照合。"
+            },
+            {
+              "panel": 4,
+              "notes": "工房の内観。作業台と椅子二脚、手帳を指す手と左の時計。"
+            },
+            {
+              "panel": 5,
+              "notes": "入口から見た別の写真。看板と椅子の傾きが会話に合う。"
+            },
+            {
+              "panel": 6,
+              "notes": "二人の指先、定規と補修布を袖の色で区別。"
+            },
+            {
+              "panel": 7,
+              "notes": "布の三角はまだ切り離さず爪に重なる。"
+            },
+            {
+              "panel": 8,
+              "notes": "紙面を支える手と四角を描く手を区別。"
+            },
+            {
+              "panel": 9,
+              "notes": "右腕の絆創膏と左時計。トマスの暗褐色の瞳、片手の地図を確認。"
+            },
+            {
+              "panel": 10,
+              "notes": "トマスの瞳の色とレンの右耳、青いペンの向きを照合。"
+            },
+            {
+              "panel": 11,
+              "notes": "下段の寝台。右手のペン先が小さな丸に届き、隣の町にもう一つの丸。地図の紙目が続く。"
+            }
+          ]
+        }
+      },
+      "audio": {
+        "version": "bo-10-audio-kokoro-v1-f48831fc4dd2bde7",
+        "format": "lines",
+        "verified": true,
+        "checkedAt": "2027-01-03T01:21:59+09:00",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "review": "独立二者と別監督が英語21行を実聴し、話者・配役と画面を照合。第8行の人名を修復。画面外の3行と手のみが写る台詞を区別し、最後の地図の場面には声を加えていない。",
+        "offscreenLines": [
+          "bo-10-l03",
+          "bo-10-l08",
+          "bo-10-l10"
+        ],
+        "assets": [
+          {
+            "lineId": "bo-10-l01",
+            "sceneId": "bo-10-s01",
+            "speaker": "ルシア",
+            "en": "Can you send me the one where we all look ridiculous?",
+            "ja": "みんながひどい顔してる写真、送ってくれる？",
+            "seconds": 2.868,
+            "sha256": "d64a5cc94fecae8229a352d524ac8b410d7d9d97ee170101ef0d736ebf47f74b",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l01.wav"
+          },
+          {
+            "lineId": "bo-10-l02",
+            "sceneId": "bo-10-s01",
+            "speaker": "レン",
+            "en": "You'll have to narrow it down a bit.",
+            "ja": "もうちょっと絞ってくれないかな。",
+            "seconds": 2.197333,
+            "sha256": "78675951d1026f7f5e776cb97559949100b0ea9db3d0c6cfbb8e46b8689a3688",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l02.wav"
+          },
+          {
+            "lineId": "bo-10-l03",
+            "sceneId": "bo-10-s02",
+            "speaker": "ルシア",
+            "en": "Did you get any sleep last night?",
+            "ja": "ゆうべ、少しは寝たの？",
+            "seconds": 1.814,
+            "sha256": "9de78cce417a31b8224e76450733ee58a2f92efc74d75061ee6e4ea6087e10fb",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l03.wav"
+          },
+          {
+            "lineId": "bo-10-l04",
+            "sceneId": "bo-10-s02",
+            "speaker": "トマス",
+            "en": "Enough to dream I was running a bakery.",
+            "ja": "パン屋をやってる夢を見るくらいにはね。",
+            "seconds": 2.314667,
+            "sha256": "0fc091bcb8d8f11fb9de7761ba5179626817f53258ecca11309f67469c64caf3",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l04.wav"
+          },
+          {
+            "lineId": "bo-10-l05",
+            "sceneId": "bo-10-s03",
+            "speaker": "トマス",
+            "en": "If you ever come to my town, I'll show you around.",
+            "ja": "俺の町に来ることがあったら案内するよ。",
+            "seconds": 2.867958,
+            "sha256": "1026fc009626a759d99acc72566034600663920587e3133460767bd25181a065",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l05.wav"
+          },
+          {
+            "lineId": "bo-10-l06",
+            "sceneId": "bo-10-s03",
+            "speaker": "ルシア",
+            "en": "One day I'll show you both around my workshop.",
+            "ja": "私もいつか、二人を自分の工房に案内するね。",
+            "seconds": 2.741333,
+            "sha256": "cede0ed8e18e410fa7452daf6886477c69b18e161298ad6cefdd224050cb3a88",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l06.wav"
+          },
+          {
+            "lineId": "bo-10-l07",
+            "sceneId": "bo-10-s04",
+            "speaker": "レン",
+            "en": "Let me know before you come to Japan. I'll save you a seat at my workbench.",
+            "ja": "日本に来る前に教えて。作業台に席を空けておくよ。",
+            "seconds": 4.901292,
+            "sha256": "af56d37b3878ce6ce942225a379ebb4329feade469befb3dcde1f5bd624a42be",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l07.wav"
+          },
+          {
+            "lineId": "bo-10-l08",
+            "sceneId": "bo-10-s04",
+            "speaker": "トマス",
+            "en": "Is there room for two? I want to watch Lucia mend that bag of yours.",
+            "ja": "二人座れる？　ルシアが君のザックを繕うとこ、見たいんだ。",
+            "seconds": 4.412,
+            "sha256": "a9a4d530c08f4863c6e82626516108396b774c54236b71b1e745c707666e8862",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l08.wav"
+          },
+          {
+            "lineId": "bo-10-l09",
+            "sceneId": "bo-10-s05",
+            "speaker": "トマス",
+            "en": "Can I get a print of the one with the crooked sign?",
+            "ja": "看板が曲がってるやつ、プリントでもらえる？",
+            "seconds": 2.537958,
+            "sha256": "610fdd25ac999ceacad7dfb642c065b35a404acdb6ba9dbf4be14e4266d0a79f",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l09.wav"
+          },
+          {
+            "lineId": "bo-10-l10",
+            "sceneId": "bo-10-s05",
+            "speaker": "レン",
+            "en": "Only if you promise to come and help us straighten it one day.",
+            "ja": "いつか直しに来てくれるって約束するならね。",
+            "seconds": 4.032,
+            "sha256": "fab4d35a459be640063fd8a99a0edcd54256a3cc44fe0262b4b9554b3df7bdc0",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l10.wav"
+          },
+          {
+            "lineId": "bo-10-l11",
+            "sceneId": "bo-10-s06",
+            "speaker": "レン",
+            "en": "I thought you needed two fingers' worth.",
+            "ja": "指二本分、足りないって言ってたよね。",
+            "seconds": 2.297333,
+            "sha256": "1613762073973b4b10c09c0d19a80c4e48e8a2a9e544c1e5fdc9c590c6b33049",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l11.wav"
+          },
+          {
+            "lineId": "bo-10-l12",
+            "sceneId": "bo-10-s06",
+            "speaker": "ルシア",
+            "en": "Two of Grandma's. Hers are a lot narrower than yours.",
+            "ja": "おばあちゃんの指で二本。あなたのよりずっと細いんだよ。",
+            "seconds": 3.273333,
+            "sha256": "fb34082cc86a1dc2183d5c9790362c82923eb9ccc56fb849c69024f731363e6f",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l12.wav"
+          },
+          {
+            "lineId": "bo-10-l13",
+            "sceneId": "bo-10-s07",
+            "speaker": "ルシア",
+            "en": "There. That's how much you get for your bag.",
+            "ja": "はい。あなたのザックにはこれだけ。",
+            "seconds": 2.441958,
+            "sha256": "681e48eaf34255689a8133807421cc4e719c22811facfe75470340595a8f663a",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l13.wav"
+          },
+          {
+            "lineId": "bo-10-l14",
+            "sceneId": "bo-10-s07",
+            "speaker": "レン",
+            "en": "Just enough to mend a tiny hole in a notebook.",
+            "ja": "手帳の小さな穴なら繕えそうだね。",
+            "seconds": 3.008,
+            "sha256": "51868ff68342711503d304a5aa623001a388d2ed9afb54cb9071bfa4cdbab840",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l14.wav"
+          },
+          {
+            "lineId": "bo-10-l15",
+            "sceneId": "bo-10-s08",
+            "speaker": "トマス",
+            "en": "Pick the ones you'd like in the book. I'll leave the rest out.",
+            "ja": "本に載せたいのを選んでね。ほかのは載せないから。",
+            "seconds": 3.276667,
+            "sha256": "8153b82abea01d5c713e53a146293163b1bb3f189f67cdb0351167f230b9c47a",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l15.wav"
+          },
+          {
+            "lineId": "bo-10-l16",
+            "sceneId": "bo-10-s08",
+            "speaker": "ルシア",
+            "en": "I'll look tonight. The one with our hands stays with us, right?",
+            "ja": "今晩見るね。手の写真は三人だけのものだよね？",
+            "seconds": 3.263292,
+            "sha256": "54a8c05edb24031b9a84fe7201e2f3cfc653324071f828737da8bbda525952e9",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l16.wav"
+          },
+          {
+            "lineId": "bo-10-l17",
+            "sceneId": "bo-10-s08",
+            "speaker": "トマス",
+            "en": "That one's already in a separate folder.",
+            "ja": "あれはもう別にしてあるよ。",
+            "seconds": 2.068625,
+            "sha256": "d267b860d04f4d2fd5f92f18da8917a2968f8a27d1ed5dcb277c78ca1f85a0d5",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l17.wav"
+          },
+          {
+            "lineId": "bo-10-l18",
+            "sceneId": "bo-10-s09",
+            "speaker": "レン",
+            "en": "When did you learn to do that?",
+            "ja": "いつの間にできるようになったの？",
+            "seconds": 2.026667,
+            "sha256": "7856c3e21811153aff7bde42ce29ff5a8aa1dc8841a3529cf5260adee5717065",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l18.wav"
+          },
+          {
+            "lineId": "bo-10-l19",
+            "sceneId": "bo-10-s09",
+            "speaker": "トマス",
+            "en": "Oh, years ago. I just wanted you to come to the lake with me.",
+            "ja": "そんなの何年も前だよ。君と一緒に湖に行きたかったんだ。",
+            "seconds": 3.531333,
+            "sha256": "8f671581dec6de11b35908039e17b89487ee97ddd4651cee04abc8433cbf8bff",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l19.wav"
+          },
+          {
+            "lineId": "bo-10-l20",
+            "sceneId": "bo-10-s10",
+            "speaker": "レン",
+            "en": "What if you need to mark a route on your map?",
+            "ja": "地図に道を書き込むときはどうするんだよ？",
+            "seconds": 2.602667,
+            "sha256": "10b57b99a17b51578824dcb1e89bac5efe1e8ac80d3157d89f7969122dcfa85e",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l20.wav"
+          },
+          {
+            "lineId": "bo-10-l21",
+            "sceneId": "bo-10-s10",
+            "speaker": "トマス",
+            "en": "There's always soup.",
+            "ja": "またスープを頼めばいいさ。",
+            "seconds": 1.235333,
+            "sha256": "330be1d98350a821b63b0c2327444b0b4a4788389039bd993748e9612bed45c2",
+            "path": "rewrite/versions/bo-10-audio-kokoro-v1-f48831fc4dd2bde7/bo-10-l21.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "bo-10-l01",
+            "bo-10-l02",
+            "bo-10-l03",
+            "bo-10-l04",
+            "bo-10-l05",
+            "bo-10-l06",
+            "bo-10-l07",
+            "bo-10-l08",
+            "bo-10-l09",
+            "bo-10-l10",
+            "bo-10-l11",
+            "bo-10-l12",
+            "bo-10-l13",
+            "bo-10-l14",
+            "bo-10-l15",
+            "bo-10-l16",
+            "bo-10-l17",
+            "bo-10-l18",
+            "bo-10-l19",
+            "bo-10-l20",
+            "bo-10-l21"
+          ],
+          "mediaSha256": "b2aed3ec15d2bad19f154f2e03d9ccc0364708a9c76394e735ed1b19fdebfd86"
         }
       }
     }

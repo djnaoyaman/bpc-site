@@ -97,6 +97,11 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
                   x.get('published')!=previous.get(i,{}).get('published'))}
 # Recheck all eight on the first push after the result aggregation failure.
 replay = {'in-09','tr-05','tr-07','vn-06','np-01','np-02','np-03','np-06'} if base == '8815b2ed8e79bcf7b9f8b3d2a2e4604b2b716610' else set()
+# A test-only repair still needs both engines to replay every pending release.
+if base == '5542d0d449dc98b002f61f404a931d67b21aeae8':
+    replay.update(eid for eid, e in manifest.items() if e.get('audio') and not e['published'])
+    # Preserve the previous job's coverage of the newly registered episodes.
+    changed_audio.update({'in-08','in-10','np-05','np-07','np-08','np-09','np-10','np-11'})
 changed_audio.update(replay)
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.
@@ -213,8 +218,29 @@ def verify_reader(engine, group):
                     Array.from(s.querySelectorAll('.art-panel img'), i=>i.getAttribute('src')))""")
                 assert groups==[['./'+p['path'] for p in s] for s in ep['art']['scenes']],eid
                 art=[a for scene in ep['art']['scenes'] for a in scene]
-                actual=page.locator('.art-panel img').evaluate_all('''async ns=>Promise.all(ns.map(async n=>{
-                  n.loading='eager';await n.decode();return [n.getAttribute('src'),n.getAttribute('alt'),n.naturalWidth,n.naturalHeight]}))''')
+                # Limit competing full-resolution decodes per page. Keep every original URL.
+                actual=page.locator('.art-panel img').evaluate_all('''async ns=>{
+                  const out=[];
+                  for (let i=0;i<ns.length;i+=2) {
+                    const pair=ns.slice(i,i+2);
+                    out.push(...await Promise.all(pair.map(async n=>{
+                      n.loading='eager';
+                      try { await n.decode(); }
+                      catch(e) { return {error:String(e),src:n.currentSrc||n.src}; }
+                      return [n.getAttribute('src'),n.getAttribute('alt'),n.naturalWidth,n.naturalHeight];
+                    })));
+                  }
+                  return out;
+                }''')
+                for panel, row in enumerate(actual,1):
+                    if isinstance(row,dict):
+                        url=row['src']
+                        resp=responses.get(url)
+                        print('BPC image failure',engine,eid,panel,url,row['error'],
+                              'HTTP',resp.status if resp else None,
+                              'MIME',resp.headers.get('content-type') if resp else None,
+                              'request',failures.get(url),flush=True)
+                        raise AssertionError((eid,panel,url,row['error']))
                 assert actual==[['./'+a['path'],a['alt'],a['width'],a['height']] for a in art],eid
                 panels+=len(art)
                 if eid in changed_manga:

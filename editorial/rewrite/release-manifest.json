@@ -50570,7 +50570,7 @@
     },
     "bo-04": {
       "scriptSha256": "f3f411e4a40653aaaa602d8c0bfe0744fb1bafce6b852f019c1b72b938a7e144",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-04-manga-v1",
         "format": "panels",
@@ -51057,7 +51057,10 @@
           ],
           "mediaSha256": "8e1a2faebd25781485e4e1e291e941a2e485a06122d9fd83c098704b8b172bb3"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T13:05:44+09:00",
+      "publicCommit": "85e8d3ac76724d0173e87451628f4ac772dfadd1",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-04"
     },
     "bo-05": {
       "scriptSha256": "36a13a7ff8e57d31ffbc5939b0b215b920403a9b2840f2cf4fa81e9a05d27c85",
@@ -51738,6 +51741,269 @@
               "notes": "無言。貼り紙は04同様に左奥へ消える道、右の格子窓。6時10分の記入、角型時計、卓上の輪染みと伸びた袖、布巾の位置を確認。"
             }
           ]
+        }
+      },
+      "audio": {
+        "version": "bo-07-audio-kokoro-v1-16c582cdb7bf76b3",
+        "format": "lines",
+        "verified": true,
+        "review": "独立Aの初聴原票と実際に再確認した同期補票、事前接触のない独立C、別の監督最終実聴担当が全22行を確認。仮配役2役を採用し6役を区別。第9コマは21行目の直前、22行目まで維持、10は無台詞。同一の音源・原稿・確定漫画・順序を照合。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T13:10:42+09:00",
+        "assets": [
+          {
+            "lineId": "bo-07-l01",
+            "sceneId": "bo-07-s01",
+            "speaker": "トマス",
+            "en": "Is that what gave it the smoky flavor?",
+            "ja": "あの香ばしいの、それだったのか？",
+            "seconds": 2.057333,
+            "sha256": "72a15b15e54455ad06bd52b879909382f36ed3ca14dbec919af5225fd2bc2070",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l01.wav"
+          },
+          {
+            "lineId": "bo-07-l02",
+            "sceneId": "bo-07-s01",
+            "speaker": "宿主",
+            "en": "Took me a whole afternoon to get it just right.",
+            "ja": "昼からずっとかかって、あの加減にしたんだよ。",
+            "seconds": 3.04,
+            "sha256": "a6cb5eab818111b616de5f7aa9a32153e0bc378b62d9676f7ac269c6ed04aa46",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l02.wav"
+          },
+          {
+            "lineId": "bo-07-l03",
+            "sceneId": "bo-07-s02",
+            "speaker": "旅人",
+            "en": "You're supposed to pick up a card when you can't play. My shoulder's getting sore.",
+            "ja": "出せないときは一枚引くの。そろそろ肩が痛いんだけど。",
+            "seconds": 4.582667,
+            "sha256": "17989dc2663235470a0502c22454a2bf84739a622b29e8e05a225323ef9dee5c",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l03.wav"
+          },
+          {
+            "lineId": "bo-07-l04",
+            "sceneId": "bo-07-s02",
+            "speaker": "レン",
+            "en": "Do I have to draw one for every time I tapped you?",
+            "ja": "今まで肩を叩いた分、全部引かなきゃだめ？",
+            "seconds": 3.306667,
+            "sha256": "75d8a79ce643ac9d9e62c706a2a1a92576f281f6310851c18a5b99b80988369d",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l04.wav"
+          },
+          {
+            "lineId": "bo-07-l05",
+            "sceneId": "bo-07-s03",
+            "speaker": "トマス",
+            "en": "Could you get a few shots of us tomorrow?",
+            "ja": "明日、俺たちの写真も撮ってくれる？",
+            "seconds": 2.132625,
+            "sha256": "79df168c9732f9a86697ab10536c90680063515ed11d25175ed9c2b979b24d2e",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l05.wav"
+          },
+          {
+            "lineId": "bo-07-l06",
+            "sceneId": "bo-07-s03",
+            "speaker": "旅人",
+            "en": "Only if you promise to take some of me.",
+            "ja": "私のも撮ってくれるって約束したらね。",
+            "seconds": 2.666667,
+            "sha256": "8741f60b2d47a3d0ef2edc01de3d92f3df134f7ae6c1b73f643a8ed88be7bc07",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l06.wav"
+          },
+          {
+            "lineId": "bo-07-l07",
+            "sceneId": "bo-07-s04",
+            "speaker": "ルシア",
+            "en": "You've got the window on the wrong side.",
+            "ja": "窓の位置が反対だよ。",
+            "seconds": 1.952,
+            "sha256": "3f848d3c33c0afeac76725e4935d7ff31d2168a0992263cb3a9c5602a5cc94cd",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l07.wav"
+          },
+          {
+            "lineId": "bo-07-l08",
+            "sceneId": "bo-07-s04",
+            "speaker": "トマス",
+            "en": "That's how it looks from inside.",
+            "ja": "中から見るとこうだよ。",
+            "seconds": 1.632,
+            "sha256": "d24e2a3516ca79f34ea4a4ddb2cbe69ad5961964469510c7c027447f87d3a756",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l08.wav"
+          },
+          {
+            "lineId": "bo-07-l09",
+            "sceneId": "bo-07-s04",
+            "speaker": "レン",
+            "en": "Which one of you is going to be standing outside at six?",
+            "ja": "六時に外に立ってるのはどっち？",
+            "seconds": 3.434667,
+            "sha256": "c678127aeaada601409e45a02d249cadc57688e5ac25baef962b858312479d64",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l09.wav"
+          },
+          {
+            "lineId": "bo-07-l10",
+            "sceneId": "bo-07-s04",
+            "speaker": "ルシア",
+            "en": "Neither. You're waking us both up.",
+            "ja": "どっちも中。あなたが起こしてね。",
+            "seconds": 2.121958,
+            "sha256": "b462afa71a20b967858b23ac454d725a7d936b90978c660cdaa8888a53924070",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l10.wav"
+          },
+          {
+            "lineId": "bo-07-l11",
+            "sceneId": "bo-07-s05",
+            "speaker": "旅行者",
+            "en": "Who's on washing-up duty tonight?",
+            "ja": "今夜、洗い物の当番は誰？",
+            "seconds": 2.387333,
+            "sha256": "d7c33038c349a42fd66637224e2f967959404a6ef3612ff11465bd47cf1e53ba",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l11.wav"
+          },
+          {
+            "lineId": "bo-07-l12",
+            "sceneId": "bo-07-s05",
+            "speaker": "レン",
+            "en": "All of us, apparently. Pass me that bowl.",
+            "ja": "どうやら全員みたい。あの椀を取って。",
+            "seconds": 3.098,
+            "sha256": "2182eee280faf020ebc68ad011d48c912d55deee2fe04fdee2423effa4b82d81",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l12.wav"
+          },
+          {
+            "lineId": "bo-07-l13",
+            "sceneId": "bo-07-s07",
+            "speaker": "レン",
+            "en": "What's wrong with these? They're all the same size.",
+            "ja": "これ、何がだめなの？　みんな同じ大きさだよ。",
+            "seconds": 3.231333,
+            "sha256": "3d4d07868aa030c5dcf283c255c8f0e62ac26d7ebc65d9a8a1ad2fc003dbae82",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l13.wav"
+          },
+          {
+            "lineId": "bo-07-l14",
+            "sceneId": "bo-07-s07",
+            "speaker": "旅行者",
+            "en": "You can see straight through them. How am I supposed to bluff?",
+            "ja": "中が丸見えじゃないか。どうやってはったりを利かせるんだ？",
+            "seconds": 3.563333,
+            "sha256": "347edd824be8a6c09cd21dc2c5892d5fc7bb6b04856af06a490f59f03acc6665",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l14.wav"
+          },
+          {
+            "lineId": "bo-07-l15",
+            "sceneId": "bo-07-s07",
+            "speaker": "レン",
+            "en": "I fell for it when you said you liked the soup.",
+            "ja": "スープ、うまいって言ったのは信じちゃったけどな。",
+            "seconds": 2.816,
+            "sha256": "7c3628f15b05e0a15f6d472a78c0cff1af0cfc92318b15296e70cb0491d89864",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l15.wav"
+          },
+          {
+            "lineId": "bo-07-l16",
+            "sceneId": "bo-07-s07",
+            "speaker": "旅行者",
+            "en": "That part was true. I lied about being full.",
+            "ja": "そっちは本当だよ。腹いっぱいってのが嘘。",
+            "seconds": 2.996,
+            "sha256": "6e252e7ede681763f7bcb53166bd38f6452254e30d2c290acfca04cd24177be1",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l16.wav"
+          },
+          {
+            "lineId": "bo-07-l17",
+            "sceneId": "bo-07-s07",
+            "speaker": "旅行者",
+            "en": "I'll teach you the rest when we've got the dice.",
+            "ja": "続きはサイコロが手に入ったら教えるよ。",
+            "seconds": 2.74,
+            "sha256": "708235f3f4d1573e86d006698d8e6463a9ed0bac8c7155cce3b503324f813213",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l17.wav"
+          },
+          {
+            "lineId": "bo-07-l18",
+            "sceneId": "bo-07-s07",
+            "speaker": "レン",
+            "en": "How do you spell Perudo? I'll write it down next to your name.",
+            "ja": "ペルードってどう書くの？　君の名前の横に書いとくよ。",
+            "seconds": 3.930042,
+            "sha256": "c9ca5dc1996f8a788fc4c443e9432f6cc0b7be17581f7dbdb18f16f4fa3f8c81",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l18.wav"
+          },
+          {
+            "lineId": "bo-07-l19",
+            "sceneId": "bo-07-s08",
+            "speaker": "トマス",
+            "en": "One last round, then we're calling it a night.",
+            "ja": "あと一回やったら、今日はお開きにしよう。",
+            "seconds": 2.447292,
+            "sha256": "dfef31b4b4c1169945b07be59b6df7c3217c9e5533201603c206e30d501efd18",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l19.wav"
+          },
+          {
+            "lineId": "bo-07-l20",
+            "sceneId": "bo-07-s08",
+            "speaker": "レン",
+            "en": "Deal. I'm finally getting the hang of it.",
+            "ja": "決まりね。やっとコツが分かってきたところだけど。",
+            "seconds": 2.779333,
+            "sha256": "ad754d0420f04aed2f60cb63bf6337513d67199ae0c90c2410524bf44c4fc85f",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l20.wav"
+          },
+          {
+            "lineId": "bo-07-l21",
+            "sceneId": "bo-07-s09",
+            "speaker": "トマス",
+            "en": "How long has that been under there?",
+            "ja": "いつからそこに入ってたの？",
+            "seconds": 1.791292,
+            "sha256": "a6b73692b8db048de7ff5f91d90ba5585a70928939c3c93b5ac876eca6291939",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l21.wav"
+          },
+          {
+            "lineId": "bo-07-l22",
+            "sceneId": "bo-07-s09",
+            "speaker": "ルシア",
+            "en": "Since you gave Ren that extra card. He was doing badly enough without it.",
+            "ja": "レンに一枚多く配ったときからよ。あれがなくたって十分負けてたもの。",
+            "seconds": 4.318667,
+            "sha256": "d68c96f8eb217d5a8d96938482065c83ac5318e976639e0421115bc80f89a670",
+            "path": "rewrite/versions/bo-07-audio-kokoro-v1-16c582cdb7bf76b3/bo-07-l22.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "bo-07-l01",
+            "bo-07-l02",
+            "bo-07-l03",
+            "bo-07-l04",
+            "bo-07-l05",
+            "bo-07-l06",
+            "bo-07-l07",
+            "bo-07-l08",
+            "bo-07-l09",
+            "bo-07-l10",
+            "bo-07-l11",
+            "bo-07-l12",
+            "bo-07-l13",
+            "bo-07-l14",
+            "bo-07-l15",
+            "bo-07-l16",
+            "bo-07-l17",
+            "bo-07-l18",
+            "bo-07-l19",
+            "bo-07-l20",
+            "bo-07-l21",
+            "bo-07-l22"
+          ],
+          "mediaSha256": "d41447de05ccc156693f531e17e9a2da90d4ef589e5a092a0473c63c278820eb"
         }
       }
     },

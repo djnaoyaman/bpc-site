@@ -269,7 +269,7 @@ function bindListening(){
   status.textContent=(index+1)+'番の音声を読み込めません。';
   button.textContent='再試行';
  }
- function play(){
+ function play(attempt=0){
   if(disposed)return;
   for(const clip of clips)clip.pause();
   const row=rows[index],ticket=++request;
@@ -287,7 +287,23 @@ function bindListening(){
      row.scrollIntoView({block:'center',behavior:'instant'});
     }
    }
-  }).catch(()=>{if(ticket===request)problem()});
+  }).catch(error=>{
+   if(disposed||!running||ticket!==request)return;
+   // A temporary HTML error response can surface as an unsupported audio source.
+   // Retry the same URL only before this line has begun. Never skip a line.
+   if(attempt<2 && !track.currentTime &&
+      (track.error?.code===2||track.error?.code===4||error?.name==='NotSupportedError')){
+    mark(null);
+    status.textContent=(index+1)+'番の音声を再取得中…';
+    setTimeout(()=>{
+     if(disposed||!running||ticket!==request)return;
+     track.src=clips[index].src;
+     play(attempt+1);
+    },attempt===0?500:1500);
+    return;
+   }
+   problem();
+  });
  }
  track.addEventListener('ended',()=>{
   if(disposed||!running||!track.ended)return;

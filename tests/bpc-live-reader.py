@@ -98,7 +98,7 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
 # Recheck all eight on the first push after the result aggregation failure.
 replay = {'in-09','tr-05','tr-07','vn-06','np-01','np-02','np-03','np-06'} if base == '8815b2ed8e79bcf7b9f8b3d2a2e4604b2b716610' else set()
 # A test-only repair still needs both engines to replay every pending release.
-if base == '5542d0d449dc98b002f61f404a931d67b21aeae8':
+if base in {'5542d0d449dc98b002f61f404a931d67b21aeae8','6c584a41f83f6cfa6622869f78c5629355e8d66e'}:
     replay.update(eid for eid, e in manifest.items() if e.get('audio') and not e['published'])
     # Preserve the previous job's coverage of the newly registered episodes.
     changed_audio.update({'in-08','in-10','np-05','np-07','np-08','np-09','np-10','np-11'})
@@ -138,6 +138,11 @@ def verify_reader(engine, group):
         errors=[]
         page.on('response', lambda r: responses.__setitem__(r.url,r))
         page.on('pageerror',lambda e: errors.append(str(e)))
+        def report_http(response):
+            if response.status >= 400 and response.url.startswith(READ):
+                print('BPC HTTP error',engine,response.url,response.status,
+                      response.headers.get('content-type'),flush=True)
+        page.on('response',report_http)
         # Preserve the failing line and HTTP response without retrying or bypassing playback.
         failures={}
         page.on('requestfailed',lambda req: failures.__setitem__(req.url,req.failure))
@@ -308,13 +313,14 @@ def verify_reader(engine, group):
             if eid in {'sg-01','th-05','pe-08'} or (eid in changed_audio and len(clips)>=2):
                 # Capture the real, user-initiated continuous player and observe actual playback.
                 page.evaluate("""() => {
-                  window.queuePlayer=null; window.queueStarts=[];
+                  window.queuePlayer=null; window.queueStarts=[]; window.queueErrors=[];
                   const original=HTMLMediaElement.prototype.play;
                   HTMLMediaElement.prototype.play=function(){
                     if(!this.isConnected && this.tagName==='AUDIO'){
                       this.muted=true;
                       if(!window.queuePlayer){
                         window.queuePlayer=this;
+                        this.addEventListener('error',()=>queueErrors.push([this.currentSrc,this.error?.code,this.error?.message]));
                         this.addEventListener('playing',()=>queueStarts.push(this.currentSrc));
                       }
                     }
@@ -380,11 +386,19 @@ def verify_reader(engine, group):
                     print(f'PASS beforeLine break {engine} {eid} after 3, resumed on 4',flush=True)
                 elif eid in changed_audio and (eid in replay or eid in {'th-03','eg-06','eg-08','kh-07','kh-03'} or manifest[eid].get('audio')!=previous.get(eid,{}).get('audio')):
                     # Follow each real transition, including the ticket counter to telephone handoff.
-                    for j in range(2,len(clips)):
-                        page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",
-                                               arg=j,timeout=20000)
-                        assert page.evaluate('queuePlayer.currentSrc')==READ+clips[j]['path'],(eid,j)
-                    page.wait_for_function("()=>queuePlayer.ended && !document.querySelector('.dialogue.speaking') && document.querySelector('.listen-bar button').textContent==='もう一度聴く'",timeout=20000)
+                    try:
+                        for j in range(2,len(clips)):
+                            page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",
+                                                   arg=j,timeout=20000)
+                            assert page.evaluate('queuePlayer.currentSrc')==READ+clips[j]['path'],(eid,j)
+                        page.wait_for_function("()=>queuePlayer.ended && !document.querySelector('.dialogue.speaking') && document.querySelector('.listen-bar button').textContent==='もう一度聴く'",timeout=20000)
+                    except (AssertionError,PlaywrightError):
+                        state=page.evaluate('''()=>[queuePlayer.currentSrc,queuePlayer.currentTime,
+                            queuePlayer.error?.code,queuePlayer.error?.message,queuePlayer.readyState,
+                            queuePlayer.paused,document.querySelector('.listen-bar output').textContent,
+                            queueErrors,queueStarts.slice(-3)]''')
+                        media_failure(eid,clips[j],state)
+                        raise
                     assert page.evaluate('[...new Set(queueStarts)]')==[READ+c['path'] for c in clips],eid
                     print(f'PASS end-to-end {engine} {eid} {len(clips)} English lines and active dialogue',flush=True)
                 else:

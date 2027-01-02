@@ -19423,7 +19423,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "cadde0e2db999a3b3ceed2e22f268a3faf17261c36e4c0dc88d1fe61bd9c163d",
@@ -19620,7 +19620,10 @@
           ],
           "mediaSha256": "7b44b96797eabe042c5f591a63758556471938c12d3b040939fd7ca2524ed23c"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T23:04:41+09:00",
+      "publicCommit": "ec983d8050dfc21201e264585bb939bee1e3512d",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#kh-05"
     },
     "kh-06": {
       "scriptSha256": "60f0e74c5fa86676be6c7a45725c66cb8673cd758f1bb0c0e652604679f0e2f3",
@@ -47743,7 +47746,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "ma-06-audio-kokoro-v1-e6150c1c5fae2407",
         "format": "lines",
@@ -48006,7 +48009,10 @@
           ],
           "mediaSha256": "68df04976c19751192b00d949131eb4f53c74bd1838c91a449ddf0a359bc2f01"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T23:04:41+09:00",
+      "publicCommit": "ec983d8050dfc21201e264585bb939bee1e3512d",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#ma-06"
     },
     "ma-07": {
       "scriptSha256": "395171d4c7f074f77f78c8d90f84d4ce81c869e2977e9bd48e5051638b7ef8ad",
@@ -57852,7 +57858,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "pe-02-audio-kokoro-v1-b6ebaa20374b2b12",
         "format": "lines",
@@ -58126,7 +58132,10 @@
           ],
           "mediaSha256": "8e576569975229948d4e021d5139537e0ab0d0cf9bfe602d9515b465347e67d7"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T23:04:41+09:00",
+      "publicCommit": "ec983d8050dfc21201e264585bb939bee1e3512d",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-02"
     },
     "pe-01": {
       "scriptSha256": "f62dc78fca81abd991ce70e1fb8d75bbd763c9f2e2efe4d544444a4cb86b368d",
@@ -58861,7 +58870,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "pe-03-audio-kokoro-v1-0906513f2981d5a7",
         "format": "lines",
@@ -59113,7 +59122,10 @@
           ],
           "mediaSha256": "dfb4c35f416df40a744f5e1e3ec4d218cbdc8022519a8b75c7970cf349cc4489"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T23:04:41+09:00",
+      "publicCommit": "ec983d8050dfc21201e264585bb939bee1e3512d",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-03"
     },
     "eg-03": {
       "scriptSha256": "38e960e476fd369b2d1de16e4dd176ac40c266edd625f0f063b6315cb8030da6",

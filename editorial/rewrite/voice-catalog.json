@@ -7988,7 +7988,7 @@
         },
         {
           "episode": "bo-08",
-          "scriptSha256": "1eec010d55a6091f2386476d2d07aafb6afd972eb975a521a6897cc83d3279aa",
+          "scriptSha256": "a43832c230f919c652f27a938a7695ab046362344232df3487bb59ae292902f3",
           "lineId": "bo-08-l19",
           "sceneId": "bo-08-s09",
           "speaker": "旅人",
@@ -13485,7 +13485,7 @@
       "auditionCues": [
         {
           "episode": "bo-08",
-          "scriptSha256": "1eec010d55a6091f2386476d2d07aafb6afd972eb975a521a6897cc83d3279aa",
+          "scriptSha256": "a43832c230f919c652f27a938a7695ab046362344232df3487bb59ae292902f3",
           "lineId": "bo-08-l02",
           "sceneId": "bo-08-s01",
           "speaker": "案内人",

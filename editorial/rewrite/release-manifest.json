@@ -77595,6 +77595,459 @@
       "publicCheckedAt": "2027-01-03T00:49:07+09:00",
       "publicCommit": "b5c5e52d3b067824bae1aa0f30e0e7902674f6f5",
       "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sn-04"
+    },
+    "bo-08": {
+      "scriptSha256": "a43832c230f919c652f27a938a7695ab046362344232df3487bb59ae292902f3",
+      "published": false,
+      "manga": {
+        "version": "bo-08-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-03T01:12:01+09:00",
+        "source": "本作の既刊人物と設定を用いた独自作画。全10枚を原寸のまま可逆変換。",
+        "review": "独立二者と別監督が全10枚を原寸で通読し、旅装三人の設定と既刊を照合。第3場で実像と鏡像の時計、第6・8場で編み髪の方向、第8場で耳元と手帳を再確認した。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-01.webp",
+            "sha256": "41c7a8a951f0f32b9a7614e02774300da879d4760fbf0e0479a7764f69fd45bf",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-02.webp",
+            "sha256": "c1fd904f398022674ac249cbde9f8c48e8fcd180ad86bcd0a7ea3b151d4712de",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-03.webp",
+            "sha256": "d31c4b45800c81e6ccde82d0bd5ba8b0db67ed4206137eb574399fcc9997b247",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-04.webp",
+            "sha256": "9115b7a525ba33dcec37592f597f1ad997383f2cdbac8f83097acef6da845412",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-05.webp",
+            "sha256": "d558c6f594c501b50d6fd6abd54c897a706cc08ee457e32381701455f784f289",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-06.webp",
+            "sha256": "e2eed66f84557ae62249df30f533d00096cbf11a4947b677c61521b80e2ef894",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-07.webp",
+            "sha256": "7d534759ea5decb856ddc0706f91a5f57edce1474a89dce7c298f1bf52a673ea",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-08.webp",
+            "sha256": "c77c58a437b50bd349440022ca2673555eea88b0333acd2724b058445f6f6ea6",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-09.webp",
+            "sha256": "7429fae0f9b738c0cc6b6106dae3247f279f9abb65565a4e057355bdb15ca8b1",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/bo-08-manga-v1/panel-10.webp",
+            "sha256": "2f449191ab347273e5838b56b0e09aa3edb266f594473b0eaff85fa45bebd361",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "案内人が水に指を伸ばす。車から降りるレンの向こうまで空が映っている。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "身をかがめたルシアの掌に、遠くで片足を上げたレンがちょうど乗った。手前でトマスが狙う。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "カメラの液晶の中でレンが靴紐を結ぶ。水面に映った髪に、ルシアの指が触れる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "レンズに長靴の底を向けたトマス。風が足元の像を細かく刻む。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "二人の足の間に雲が戻る。ルシアは手帳を閉じたまま見ている。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "白い多角形の上でルシアが携帯を靴に近づける。トマスは紙を広げ、レンが手を差し出す。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "写真の裏の小さな絵。逆立ち、雲を引く二人、カップをかぶる人を指でたどる。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "ルシアがトマスを見上げる。開いた手帳にはボタン、編み目、房のある三人分の袖口。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "黄色い服の旅人がカメラを下ろす。風にあおられた手帳の上に三人の手が重なる。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "宿で靴を脱ぐレン。靴の縫い目に白い塩の筋が残った。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "bo-08-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-03T01:12:01+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "notes": "独立二者と別監督が全10枚を原寸で通読し、旅装三人の設定と既刊を照合。第3場で実像と鏡像の時計、第6・8場で編み髪の方向、第8場で耳元と手帳を再確認した。",
+          "references": [
+            "bo-06-manga-v1",
+            "bo-07-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "案内人は左で屈み五指で地面を示す。右のレンが車から出る。案内人の左掌は四指と親指。"
+            },
+            {
+              "panel": 2,
+              "notes": "左のトマス越しにルシアの掌と片脚のレンが重なる。鏡像の仕込みが明瞭。遠近と反射がつながる。"
+            },
+            {
+              "panel": 3,
+              "notes": "実像と反射の両方にレン本人左の黒時計。下の髪にルシアの指が届く。話者二人は液晶のみ。撮影者両手の向きは自然。逆像の髪と指が接するので、指先に逆さのレンを載せる見立てとして読める。"
+            },
+            {
+              "panel": 4,
+              "notes": "左のトマスの靴が上がり台詞通り。レン左時計、ルシア左三つ編みと風になびく襟巻き。左時計、左肩三つ編み。"
+            },
+            {
+              "panel": 5,
+              "notes": "二組の足の間に戻る雲。ルシアの閉じた帳面も整合。左時計、左肩三つ編み。"
+            },
+            {
+              "panel": 6,
+              "notes": "三つ編み本人左に修正。右手の携帯、膝上の左手、レン左掌と時計、トマスの両手も読める。写真裏の三段構成が07と合う。"
+            },
+            {
+              "panel": 7,
+              "notes": "写真裏の逆立ち、雲を引く二人、カップの三段と地の文を照合。両話者の手と袖が見える。"
+            },
+            {
+              "panel": 8,
+              "notes": "右耳の金輪なし。本人左の三つ編みと風に舞う髪、右手の鉛筆、左手の帳面に三人分の袖と書き込み。視線と応答がつながる。"
+            },
+            {
+              "panel": 9,
+              "notes": "右手が重なり左時計は別に見える。絆創膏は前話からの継続との情報で整合。金輪は画面手前の旅人のもの。ルシアは金輪なし。"
+            },
+            {
+              "panel": 10,
+              "notes": "右前腕の手首寄りのみ露出、上部は袖に隠れ絆創膏消失とは断定できない。左時計も一致。"
+            }
+          ]
+        }
+      },
+      "audio": {
+        "version": "bo-08-audio-kokoro-v1-0efc030f67d32de3",
+        "format": "lines",
+        "verified": true,
+        "checkedAt": "2027-01-03T01:12:01+09:00",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "review": "独立二者と別監督が全19行を実聴。第3場は液晶に写る二人の声を画面外として区別。第12行の弱形と第17行の間を再確認し、旅装の修正画と同期を照合した。",
+        "offscreenLines": [
+          "bo-08-l05",
+          "bo-08-l06"
+        ],
+        "assets": [
+          {
+            "lineId": "bo-08-l01",
+            "sceneId": "bo-08-s01",
+            "speaker": "レン",
+            "en": "How far out can we go?",
+            "ja": "どのあたりまで行っていいですか？",
+            "seconds": 1.834667,
+            "sha256": "79364b5e0fa9d6017326d74240468fd5e40974284889e2afbde8fbfaed766c76",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l01.wav"
+          },
+          {
+            "lineId": "bo-08-l02",
+            "sceneId": "bo-08-s01",
+            "speaker": "案内人",
+            "en": "Stay between me and the car. We had rain last night.",
+            "ja": "私と車の間にいてください。昨夜、雨が降ったのでね。",
+            "seconds": 3.256667,
+            "sha256": "a35aeb767e72ea8964362ec5f1acb8b257145c2b46e09ea567a891de6e523581",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l02.wav"
+          },
+          {
+            "lineId": "bo-08-l03",
+            "sceneId": "bo-08-s02",
+            "speaker": "トマス",
+            "en": "Move a little to your left. Now stay there.",
+            "ja": "ちょっと左へ。そこで止まって。",
+            "seconds": 2.556,
+            "sha256": "a7925d5c073139a195d10c29cdd4faa4cee86005606c16c77ed760db2fdd1633",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l03.wav"
+          },
+          {
+            "lineId": "bo-08-l04",
+            "sceneId": "bo-08-s02",
+            "speaker": "ルシア",
+            "en": "If you make me laugh, I can't stay still!",
+            "ja": "笑わせるから、じっとしてられないじゃない！",
+            "seconds": 2.290667,
+            "sha256": "ab8865f75d6a9b6200d5af3f4a51522e0ec96b385371358a61aecee18e0ad182",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l04.wav"
+          },
+          {
+            "lineId": "bo-08-l05",
+            "sceneId": "bo-08-s03",
+            "speaker": "ルシア",
+            "en": "Can you crop him out and just leave his reflection?",
+            "ja": "本人を切って、映った方だけ残せる？",
+            "seconds": 2.889333,
+            "sha256": "c2c2d52cb93cd54589789f6332675a0065f8cbb52f20d11c607d7330a695a59a",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l05.wav"
+          },
+          {
+            "lineId": "bo-08-l06",
+            "sceneId": "bo-08-s03",
+            "speaker": "レン",
+            "en": "I'm standing right here, you know.",
+            "ja": "あの、本人ここにいるんだけど。",
+            "seconds": 2.176,
+            "sha256": "422971087ce785f2d3ac685b08005c37a95d8bd68295a10b139f7a28e7e23c09",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l06.wav"
+          },
+          {
+            "lineId": "bo-08-l07",
+            "sceneId": "bo-08-s04",
+            "speaker": "レン",
+            "en": "Can we just stand here for a moment?",
+            "ja": "少しだけ、ここに立っていてもいい？",
+            "seconds": 2.24,
+            "sha256": "b93e334d29d5cf2582def2b5dca4e7303d77b997175ff3891d2c99064851fac7",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l07.wav"
+          },
+          {
+            "lineId": "bo-08-l08",
+            "sceneId": "bo-08-s04",
+            "speaker": "トマス",
+            "en": "Sure. Just let me put my foot down.",
+            "ja": "いいよ。足は下ろしてもいいかい？",
+            "seconds": 2.089958,
+            "sha256": "d0899c201047595f44f8531461524948ae12f4aba034cade66765215e6e81b80",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l08.wav"
+          },
+          {
+            "lineId": "bo-08-l09",
+            "sceneId": "bo-08-s05",
+            "speaker": "ルシア",
+            "en": "Grandma's going to ask me what it felt like to walk on this. What do I tell her?",
+            "ja": "おばあちゃん、ここを歩くとどんな感じかって、きっと聞くよ。何て言おう。",
+            "seconds": 4.341333,
+            "sha256": "ec3436025f056eb29ad0cc4ac73738c8ceb8cf649536ae57fed590861f10c731",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l09.wav"
+          },
+          {
+            "lineId": "bo-08-l10",
+            "sceneId": "bo-08-s05",
+            "speaker": "レン",
+            "en": "Tell her I put my foot down and the whole sky wobbled.",
+            "ja": "僕が足を下ろしたら、空がぐらっとしたって。",
+            "seconds": 3.584,
+            "sha256": "6d7de4f84a8febc80f5f4bf1b48a1f52ed7af52cad1e431e1b3996760eff1c3c",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l10.wav"
+          },
+          {
+            "lineId": "bo-08-l11",
+            "sceneId": "bo-08-s06",
+            "speaker": "トマス",
+            "en": "I thought we'd get this shot. I've been carrying it around for months.",
+            "ja": "これが撮れると思ってたんだ。何か月も持ち歩いてた。",
+            "seconds": 3.643292,
+            "sha256": "b14d1ab530647a04e33975baa0911d81e78011cf505ae233c3b7a42ea1eb2cc1",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l11.wav"
+          },
+          {
+            "lineId": "bo-08-l12",
+            "sceneId": "bo-08-s06",
+            "speaker": "レン",
+            "en": "Do you want to ask if we can go back?",
+            "ja": "戻れるか聞いてみる？",
+            "seconds": 2.432,
+            "sha256": "2cf4a1b951bca992d14f4a3c3d988aeb8f2cde04ae425fb2a8b885ae789a332f",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l12.wav"
+          },
+          {
+            "lineId": "bo-08-l13",
+            "sceneId": "bo-08-s06",
+            "speaker": "トマス",
+            "en": "I already did. The wind's picked up.",
+            "ja": "もう聞いたよ。風が強くなったって。",
+            "seconds": 2.291292,
+            "sha256": "dc45122af26d1606df5cfe2dc55bd00a9f50316147c8f54ea7b418762956d748",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l13.wav"
+          },
+          {
+            "lineId": "bo-08-l14",
+            "sceneId": "bo-08-s07",
+            "speaker": "レン",
+            "en": "Is that me under the cup?",
+            "ja": "カップの下にいるの、僕？",
+            "seconds": 1.749333,
+            "sha256": "ab20e5a2e9f1e31253cdfd7a61c5edcbb7eb228319fdb9cfee045b19a3be004d",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l14.wav"
+          },
+          {
+            "lineId": "bo-08-l15",
+            "sceneId": "bo-08-s07",
+            "speaker": "トマス",
+            "en": "Yeah. You'd lift it up and there'd be the red seven.",
+            "ja": "うん。君がカップを持ち上げると、下にあの赤の七があるんだ。",
+            "seconds": 2.580625,
+            "sha256": "576e76446f4aae6b014f498fe2ab21e594357ac2a516803d40ee2e77af95dac8",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l15.wav"
+          },
+          {
+            "lineId": "bo-08-l16",
+            "sceneId": "bo-08-s08",
+            "speaker": "ルシア",
+            "en": "Can we get one of the three of us standing side by side, too?",
+            "ja": "三人で普通に横に並んだのも一枚撮れる？",
+            "seconds": 3.241958,
+            "sha256": "04486ea69e30a87ee36671f9e8a82f173b909a7dfcb4e187bdadf21cc5ca9a8e",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l16.wav"
+          },
+          {
+            "lineId": "bo-08-l17",
+            "sceneId": "bo-08-s08",
+            "speaker": "トマス",
+            "en": "Sure. Let's keep this one between the three of us.",
+            "ja": "いいよ。これは三人だけで持っておこう。",
+            "seconds": 2.622,
+            "sha256": "588200baacb27225a08e3b277346c34a9345815b1f0c3892c9fdce7736215b80",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l17.wav"
+          },
+          {
+            "lineId": "bo-08-l18",
+            "sceneId": "bo-08-s09",
+            "speaker": "トマス",
+            "en": "Could we have a look before you take another one?",
+            "ja": "もう一枚撮る前に今のを見せてくれる？",
+            "seconds": 2.4,
+            "sha256": "ed358e0538d6119b9b88ccbe5ad14178e9998308926d1967c468b95f2e397362",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l18.wav"
+          },
+          {
+            "lineId": "bo-08-l19",
+            "sceneId": "bo-08-s09",
+            "speaker": "旅人",
+            "en": "Sure, but you'll have to tell me what's so interesting about that sleeve.",
+            "ja": "いいよ。でもその袖の何がそんなに面白いのか教えてね。",
+            "seconds": 3.968,
+            "sha256": "c312583a28b59345694852e3d724b81daa896ad145470e395543e6a3d372f52f",
+            "path": "rewrite/versions/bo-08-audio-kokoro-v1-0efc030f67d32de3/bo-08-l19.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "bo-08-l01",
+            "bo-08-l02",
+            "bo-08-l03",
+            "bo-08-l04",
+            "bo-08-l05",
+            "bo-08-l06",
+            "bo-08-l07",
+            "bo-08-l08",
+            "bo-08-l09",
+            "bo-08-l10",
+            "bo-08-l11",
+            "bo-08-l12",
+            "bo-08-l13",
+            "bo-08-l14",
+            "bo-08-l15",
+            "bo-08-l16",
+            "bo-08-l17",
+            "bo-08-l18",
+            "bo-08-l19"
+          ],
+          "mediaSha256": "32dc362d3031152b36a0af203d0fd810a496a99a4d935688687194e45397f75b"
+        }
+      }
     }
   }
 }

@@ -45656,6 +45656,247 @@
             }
           ]
         }
+      },
+      "audio": {
+        "version": "eg-09-audio-kokoro-v1-9eb2fe23444ec062",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者原票と別の監督最終実聴全20行。旧20の強勢を新版で解消、03の対比、19動画内の声と20レン、10コマの順・4役と権利を照合。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T13:21:28+09:00",
+        "assets": [
+          {
+            "lineId": "eg-09-l01",
+            "sceneId": "eg-09-s01",
+            "speaker": "ユースフ",
+            "en": "Can we keep it for the rest of this tour and decide when we get back?",
+            "ja": "この巡業が終わるまで使って、帰ってから決めないか？",
+            "seconds": 3.614667,
+            "sha256": "3321b5602ef35dc5156b6ce0e6037365f12fb937244fa3ff13a4c16f5be39f73",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l01.wav"
+          },
+          {
+            "lineId": "eg-09-l02",
+            "sceneId": "eg-09-s01",
+            "speaker": "マリアム",
+            "en": "I'll bring the books. We should all see where the money goes.",
+            "ja": "帳簿を持っていくわ。何にいくら使ってるか、みんなで見よう。",
+            "seconds": 3.076667,
+            "sha256": "72aba98dd97b9e01d662d86328134a711dc88e097ef07a555bb2f89967884065",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l02.wav"
+          },
+          {
+            "lineId": "eg-09-l03",
+            "sceneId": "eg-09-s02",
+            "speaker": "マリアム",
+            "en": "You told me about the repair that went wrong. What's a good day at the shop like?",
+            "ja": "修理に失敗した話は列車で聞いたね。じゃあ、工房でいい日だったなって思うのはどんな日？",
+            "seconds": 4.372625,
+            "sha256": "63d36afe94e568174dd9814012d25cdf24aba438f3c1bc7b1e04abc7d2e6b709",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l03.wav"
+          },
+          {
+            "lineId": "eg-09-l04",
+            "sceneId": "eg-09-s02",
+            "speaker": "レン",
+            "en": "When Haru says, 'Come listen to this.' One little click and I know he's fixed it.",
+            "ja": "ハルが「ちょっとこれ、聞いてみろよ」って呼ぶ日。カチッて鳴れば、直ったって分かる。",
+            "seconds": 5.184,
+            "sha256": "73172810aa926eb6061c4cf16a8744f1b47eaee9d12892ca7858159fbba76069",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l04.wav"
+          },
+          {
+            "lineId": "eg-09-l05",
+            "sceneId": "eg-09-s03",
+            "speaker": "レン",
+            "en": "Do you come here before every show in Luxor?",
+            "ja": "ルクソールで芝居をするときは毎回ここに来るの？",
+            "seconds": 2.816,
+            "sha256": "d8f8de220a4e171b5021862e26e125595a437b6b4dc4a79f8dbd20ed3c5ed78e",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l05.wav"
+          },
+          {
+            "lineId": "eg-09-l06",
+            "sceneId": "eg-09-s03",
+            "speaker": "マリアム",
+            "en": "Only when I need a little peace and quiet.",
+            "ja": "静かなところで気持ちを落ち着けたいときだけ。",
+            "seconds": 2.554625,
+            "sha256": "c0d4521b9ea0cd7ad6d33f897bc36882bafdd7adae90947455b72f91d5ab3627",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l06.wav"
+          },
+          {
+            "lineId": "eg-09-l07",
+            "sceneId": "eg-09-s04",
+            "speaker": "マリアム",
+            "en": "Do you like being alone on the road?",
+            "ja": "一人で旅するの、好き？",
+            "seconds": 1.789333,
+            "sha256": "06e170b917599d917fbeff56f92f30be61e70aed2540f3ddfb37150a6d66c076",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l07.wav"
+          },
+          {
+            "lineId": "eg-09-l08",
+            "sceneId": "eg-09-s04",
+            "speaker": "レン",
+            "en": "I do. And sometimes I wish someone were next to me.",
+            "ja": "好きだよ。それでも隣に誰かいてほしいときがある。",
+            "seconds": 3.359333,
+            "sha256": "761c27d11752e39801df39acf97f216129d3c8112faca169b9b325b8cd0ca0c0",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l08.wav"
+          },
+          {
+            "lineId": "eg-09-l09",
+            "sceneId": "eg-09-s05",
+            "speaker": "レン",
+            "en": "Do you have time for dinner with me after the show?",
+            "ja": "芝居が終わったら、僕と二人でごはん、どう？",
+            "seconds": 3.136,
+            "sha256": "9e82bccb2ed8b9cb712e1be5cf9729b31718c091d45b9b31855d0f99f6cab0b0",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l09.wav"
+          },
+          {
+            "lineId": "eg-09-l10",
+            "sceneId": "eg-09-s05",
+            "speaker": "マリアム",
+            "en": "I'd love to. Just let me get through the show without forgetting my lines.",
+            "ja": "ぜひ。まずは台詞を飛ばさずに、芝居を終えなきゃね。",
+            "seconds": 4.435333,
+            "sha256": "65eda3f5ca191ed7bfecc88fd1b19d3752ceaff49b046b3af89c2c659e7b8fcb",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l10.wav"
+          },
+          {
+            "lineId": "eg-09-l11",
+            "sceneId": "eg-09-s06",
+            "speaker": "マリアム",
+            "en": "Can we stay here until I've finished my tea?",
+            "ja": "お茶を飲み終えるまで、ここにいていい？",
+            "seconds": 2.676,
+            "sha256": "737032d968aace2f8fac0781ad85aa069a88af9c09569e93997f0c43d8f2f5b1",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l11.wav"
+          },
+          {
+            "lineId": "eg-09-l12",
+            "sceneId": "eg-09-s06",
+            "speaker": "レン",
+            "en": "No rush. I'll get myself another cup.",
+            "ja": "急がなくていいよ。僕ももう一杯もらってくる。",
+            "seconds": 2.944,
+            "sha256": "01033cd52f843897753d0087cb751a3eac14e6a02d1e8d55f50e3c97f8558fb6",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l12.wav"
+          },
+          {
+            "lineId": "eg-09-l13",
+            "sceneId": "eg-09-s07",
+            "speaker": "レン",
+            "en": "So this is our last walk together for a while.",
+            "ja": "こうして二人で歩くのも、しばらくお預けか。",
+            "seconds": 3.029333,
+            "sha256": "239634002ae841e0443fe250327d9fed0ae341bf0c75cbf98f2bc785b0a6c934",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l13.wav"
+          },
+          {
+            "lineId": "eg-09-l14",
+            "sceneId": "eg-09-s07",
+            "speaker": "マリアム",
+            "en": "That's why I wanted to walk slowly.",
+            "ja": "だからゆっくり歩きたかったのよ。",
+            "seconds": 1.918625,
+            "sha256": "fdc2a952cfc0de60ed368bfac16efe131a1faa65789a599cc18f2c0f41e81328",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l14.wav"
+          },
+          {
+            "lineId": "eg-09-l15",
+            "sceneId": "eg-09-s08",
+            "speaker": "レン",
+            "en": "I want to tell Haru about that repair. He's doing all the work back home.",
+            "ja": "ハルにあの補修の話をしたいんだ。今、東京の仕事を全部任せててさ。",
+            "seconds": 5.034667,
+            "sha256": "c71b9363500ea1cee8feb156488562e443f006aaf410915142cdf97694c4481d",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l15.wav"
+          },
+          {
+            "lineId": "eg-09-l16",
+            "sceneId": "eg-09-s08",
+            "speaker": "マリアム",
+            "en": "When did you last ask him about his work?",
+            "ja": "最後にハルの仕事の話を聞いたのはいつ？",
+            "seconds": 2.213292,
+            "sha256": "413d8259e675a5319303b767296e27fc9c890184e8cedbd16eff2765badf31dd",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l16.wav"
+          },
+          {
+            "lineId": "eg-09-l17",
+            "sceneId": "eg-09-s09",
+            "speaker": "レン",
+            "en": "Those boxes are mine. I've been mailing things home for months.",
+            "ja": "あれ、僕の箱だった。もう何か月も、旅先から荷物を送ってるんだ。",
+            "seconds": 4.319333,
+            "sha256": "f7fb58c4f08bfd36cc0239ca60aa51e885d77827fbec455e789f0127131e78c7",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l17.wav"
+          },
+          {
+            "lineId": "eg-09-l18",
+            "sceneId": "eg-09-s09",
+            "speaker": "マリアム",
+            "en": "How about sending him a chair next time?",
+            "ja": "次は椅子でも送ってあげたら？",
+            "seconds": 2.055292,
+            "sha256": "d34d2750a1df004b5ccb88ff21f8ef1629977702d65194e77d42cc18247b0841",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l18.wav"
+          },
+          {
+            "lineId": "eg-09-l19",
+            "sceneId": "eg-09-s10",
+            "speaker": "ハル",
+            "en": "Hear that click? That's the first time it's stayed open all day.",
+            "ja": "カチッて聞こえたか？　今日初めて開いたまま止まったよ。",
+            "seconds": 3.64,
+            "sha256": "741e31123ea14725167b1f823fc4e0dbfa2a4015ad762069be0c5072fdbb1757",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l19.wav"
+          },
+          {
+            "lineId": "eg-09-l20",
+            "sceneId": "eg-09-s10",
+            "speaker": "レン",
+            "en": "Can you film that from the side? I want to see what you did with your thumb.",
+            "ja": "横からも撮ってくれない？　親指で何したか見たいんだ。",
+            "seconds": 4.331,
+            "sha256": "b6f4f37fb3597483efcb31665a4b8f3b19272355a64999f7e55e8a92e40f080d",
+            "path": "rewrite/versions/eg-09-audio-kokoro-v1-9eb2fe23444ec062/eg-09-l20.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-09-l01",
+            "eg-09-l02",
+            "eg-09-l03",
+            "eg-09-l04",
+            "eg-09-l05",
+            "eg-09-l06",
+            "eg-09-l07",
+            "eg-09-l08",
+            "eg-09-l09",
+            "eg-09-l10",
+            "eg-09-l11",
+            "eg-09-l12",
+            "eg-09-l13",
+            "eg-09-l14",
+            "eg-09-l15",
+            "eg-09-l16",
+            "eg-09-l17",
+            "eg-09-l18",
+            "eg-09-l19",
+            "eg-09-l20"
+          ],
+          "mediaSha256": "4a754a173daa1d2a095a79ddd7ce957d2c53a6fa3a067c091b06dde832ad39f5"
+        }
       }
     },
     "pe-10": {
@@ -46459,6 +46700,247 @@
               "notes": "無言の接写。金の戸口下から出た指を両手が受け、次話の補修箇所へつなぐ。"
             }
           ]
+        }
+      },
+      "audio": {
+        "version": "eg-07-audio-kokoro-v1-9b6a4ce88eea56c9",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者原票と監督最終実聴全20行。05のユースフの同音綴りは原稿SHA・WAV SHA・該当行限定で原票を保持し照合。夜渡りはレンと同声、13制止から14の礼、6役と12コマの順、末尾無言を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T13:21:28+09:00",
+        "assets": [
+          {
+            "lineId": "eg-07-l01",
+            "sceneId": "eg-07-s01",
+            "speaker": "幕屋",
+            "en": "I can get you a better price for this as a work of art than as a stage curtain.",
+            "ja": "舞台の幕として売るより、絵として売るほうが高く買ってもらえるぞ。",
+            "seconds": 5.140625,
+            "sha256": "513dce34e650ef456ff5a6c5e457104b7669780508f100c6cf22a2bf980706f1",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l01.wav"
+          },
+          {
+            "lineId": "eg-07-l02",
+            "sceneId": "eg-07-s01",
+            "speaker": "マリアム",
+            "en": "We paid you to store it. You can't sell it.",
+            "ja": "預かり賃を払ってるのよ。勝手に売らないで。",
+            "seconds": 2.446667,
+            "sha256": "8c69a149e0d761e950fc2e44ab9b4c7d2f4d7ce1bc9abdf9680cd8a858fae2d0",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l02.wav"
+          },
+          {
+            "lineId": "eg-07-l03",
+            "sceneId": "eg-07-s02",
+            "speaker": "幕屋",
+            "en": "How many people see it on tour? In a gallery they could see it every day.",
+            "ja": "巡業で何人に見せられる？　展示室に掛ければ毎日だぞ。",
+            "seconds": 4.596,
+            "sha256": "1cc871a9948497549bbac7321e3210e2f4825670a3071ab296b8788f159348f8",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l03.wav"
+          },
+          {
+            "lineId": "eg-07-l04",
+            "sceneId": "eg-07-s02",
+            "speaker": "マリアム",
+            "en": "Bring your buyer to the show. Let them see what it does.",
+            "ja": "そのお客さんを芝居に連れてきてよ。この幕が何をするか、見てもらおうよ。",
+            "seconds": 3.006,
+            "sha256": "164668506a323411ffe0c2407c7e1b2ef8a109c0cb6f6af94cba360ada0130d6",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l04.wav"
+          },
+          {
+            "lineId": "eg-07-l05",
+            "sceneId": "eg-07-s03",
+            "speaker": "マリアム",
+            "en": "Would you sell it for that much, Youssef?",
+            "ja": "ユースフ、この額なら売る？",
+            "seconds": 1.9344583333333334,
+            "sha256": "949dc4266619837fe745eff70bfcc2a93267deefef5d5c5b511bf7964560eccc",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l05.wav"
+          },
+          {
+            "lineId": "eg-07-l06",
+            "sceneId": "eg-07-s03",
+            "speaker": "ユースフ",
+            "en": "I'd put it to the whole troupe first. Has he asked anyone? He hasn't asked me.",
+            "ja": "まず劇団のみんなに相談するよ。誰かに話は通したのかな。少なくとも僕は聞いていない。",
+            "seconds": 4.458667,
+            "sha256": "0a2b8427724ec33615aa4da002b2afdd019593aa817c8d63239ec68a194fae09",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l06.wav"
+          },
+          {
+            "lineId": "eg-07-l07",
+            "sceneId": "eg-07-s04",
+            "speaker": "マリアム",
+            "en": "What if I framed that vest of yours? You'd never get to wear it again.",
+            "ja": "じゃあ、そのベスト、私が額に入れようか？　もう二度と着られないけど。",
+            "seconds": 4.041333,
+            "sha256": "c122446b7a226c8eee888751826c5d6a3036f0b89d4bce7c67359a75de63a063",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l07.wav"
+          },
+          {
+            "lineId": "eg-07-l08",
+            "sceneId": "eg-07-s04",
+            "speaker": "幕屋",
+            "en": "That's different. I made it to be worn.",
+            "ja": "それは別だ。着るために仕立てたんだから。",
+            "seconds": 2.661958,
+            "sha256": "76620ddcd9006d2f8cccbce62cb1a438a2c22eaebba87d81fdf2868c766625b8",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l08.wav"
+          },
+          {
+            "lineId": "eg-07-l09",
+            "sceneId": "eg-07-s05",
+            "speaker": "マリアム",
+            "en": "Who gave you permission to put it up for sale?",
+            "ja": "売りに出していいって、誰が言ったの？",
+            "seconds": 2.353958,
+            "sha256": "9108239c8d5c3eb80afe6b53d85da0b9c12d342d1dadff18be55ceb7f3a854d5",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l09.wav"
+          },
+          {
+            "lineId": "eg-07-l10",
+            "sceneId": "eg-07-s05",
+            "speaker": "幕屋",
+            "en": "I had a buyer lined up. I was going to call you today.",
+            "ja": "買い手がついた。今日そっちに電話するつもりだった。",
+            "seconds": 3.678667,
+            "sha256": "ef8c3659985867f92006cef59ea447a643db07cd813cad80ad4a76ca8a13d2a6",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l10.wav"
+          },
+          {
+            "lineId": "eg-07-l11",
+            "sceneId": "eg-07-s06",
+            "speaker": "夜渡り",
+            "en": "Hold it steady. We'll lower it together.",
+            "ja": "そのまま支えて。一緒に下ろそう。",
+            "seconds": 2.622625,
+            "sha256": "c980472649dbb5d0b3f49bcca66e0207ae4717d5327ab026f9f92365756f613a",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l11.wav"
+          },
+          {
+            "lineId": "eg-07-l12",
+            "sceneId": "eg-07-s06",
+            "speaker": "ユースフ",
+            "en": "I've got this end. Don't pull the fabric.",
+            "ja": "こっちは持った。布は引っ張らないで。",
+            "seconds": 2.48,
+            "sha256": "538d04ba9c8667f74a15401e2a78c81697f52f07ae45894a19c210241f573195",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l12.wav"
+          },
+          {
+            "lineId": "eg-07-l13",
+            "sceneId": "eg-07-s07",
+            "speaker": "マリアム",
+            "en": "Don't lower it! His hand's under there!",
+            "ja": "下ろさないで！　その下に手がある！",
+            "seconds": 1.990583,
+            "sha256": "bd702b74f1775d14830daf90d97fd8a57e934e632acae65828085e94bba65cb1",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l13.wav"
+          },
+          {
+            "lineId": "eg-07-l14",
+            "sceneId": "eg-07-s08",
+            "speaker": "作業員",
+            "en": "I'm clear. Thanks.",
+            "ja": "もう抜けた。ありがとう。",
+            "seconds": 1.228167,
+            "sha256": "9a7d74428108a66b3d0f041fe216c1c9323c30e7b3c1595130a4a4a523c1f32b",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l14.wav"
+          },
+          {
+            "lineId": "eg-07-l15",
+            "sceneId": "eg-07-s09",
+            "speaker": "幕屋",
+            "en": "I'll finish up here. Take him to get that hand looked at.",
+            "ja": "ここは私が片づける。彼の手を診てもらってくれ。",
+            "seconds": 3.645917,
+            "sha256": "553f54fd84a1835204d0d43cf70c589e6ed37062a1c552ac4c8b1565f083caac",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l15.wav"
+          },
+          {
+            "lineId": "eg-07-l16",
+            "sceneId": "eg-07-s09",
+            "speaker": "作業員",
+            "en": "Come with me, will you? I'd rather not go alone.",
+            "ja": "一緒に来てくれないか。一人で行くのは心細い。",
+            "seconds": 3.3389166666666665,
+            "sha256": "0a7ba6f806196b5892b5af8c03a3e1e777f812f9981bca7c8415a6ea5d2314a7",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l16.wav"
+          },
+          {
+            "lineId": "eg-07-l17",
+            "sceneId": "eg-07-s10",
+            "speaker": "幕屋",
+            "en": "Is that the old repair you told me about?",
+            "ja": "それが、君が話していた昔の補修か？",
+            "seconds": 2.889333,
+            "sha256": "00a7b290df3e9654903162a0960159145bb24e5d5b2a04fb9d9b1cd3da0bf287",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l17.wav"
+          },
+          {
+            "lineId": "eg-07-l18",
+            "sceneId": "eg-07-s10",
+            "speaker": "ユースフ",
+            "en": "Yes. That seam has held through dozens of shows.",
+            "ja": "そう。その縫い目で何十回も芝居を続けてきたんだ。",
+            "seconds": 2.962625,
+            "sha256": "69705b2219e51f6b6fd4c0d7cc6bd9a0c5572acf5f5d8e120cb69faebe58e74b",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l18.wav"
+          },
+          {
+            "lineId": "eg-07-l19",
+            "sceneId": "eg-07-s11",
+            "speaker": "責任者",
+            "en": "You can take it now. We'll keep the sales records for the investigation.",
+            "ja": "もう持ち帰って結構です。取引の記録は調査のために保管します。",
+            "seconds": 4.275666666666667,
+            "sha256": "593b916d48887e435c49bbb6d4eacc950a0ec2c9d62ef1677781d8504e49a8ec",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l19.wav"
+          },
+          {
+            "lineId": "eg-07-l20",
+            "sceneId": "eg-07-s11",
+            "speaker": "マリアム",
+            "en": "Thank you. We'll take the curtain back to our stage.",
+            "ja": "ありがとう。幕は私たちの舞台へ持ち帰ります。",
+            "seconds": 2.921958,
+            "sha256": "2336794b6822f237fd3bbe6c0c7ab8d8e9fd8baa175b90955f8c6c528f43985f",
+            "path": "rewrite/versions/eg-07-audio-kokoro-v1-9b6a4ce88eea56c9/eg-07-l20.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-07-l01",
+            "eg-07-l02",
+            "eg-07-l03",
+            "eg-07-l04",
+            "eg-07-l05",
+            "eg-07-l06",
+            "eg-07-l07",
+            "eg-07-l08",
+            "eg-07-l09",
+            "eg-07-l10",
+            "eg-07-l11",
+            "eg-07-l12",
+            "eg-07-l13",
+            "eg-07-l14",
+            "eg-07-l15",
+            "eg-07-l16",
+            "eg-07-l17",
+            "eg-07-l18",
+            "eg-07-l19",
+            "eg-07-l20"
+          ],
+          "mediaSha256": "07960147e14544a0c8df851ee665374fa37473f7ac017aab9aa788e535bbc496"
         }
       }
     },
@@ -47650,6 +48132,225 @@
               "notes": "台詞18から宿の机へ。指を丸め、壁へ顔を向けたまま余韻を残す。"
             }
           ]
+        }
+      },
+      "audio": {
+        "version": "eg-11-audio-kokoro-v1-00413519f1144c62",
+        "format": "lines",
+        "verified": true,
+        "review": "独立二者原票と監督最終実聴全18行。09のユースフの同音綴りは原本を保持し、原稿SHA・WAV SHA・該当行限定で実音照合。娘役への拍手と応答、7役、無言の末尾、全10コマ同期を確認。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T13:21:28+09:00",
+        "assets": [
+          {
+            "lineId": "eg-11-l01",
+            "sceneId": "eg-11-s01",
+            "speaker": "旅人",
+            "en": "Do you know what she said just now?",
+            "ja": "今なんて言ったか分かる？",
+            "seconds": 2.314667,
+            "sha256": "93789150dcba466abf133883a1281c497493e8bad57af58a4543e2d7b6c9a072",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l01.wav"
+          },
+          {
+            "lineId": "eg-11-l02",
+            "sceneId": "eg-11-s01",
+            "speaker": "レン",
+            "en": "I missed the line, but I've met that father.",
+            "ja": "台詞は聞き取れなかったけど、あのお父さんに会ったことがあるんだ。",
+            "seconds": 2.853333,
+            "sha256": "4250def7b13aab3fb179f9bc9a6e51fd53630214b8a11e3dcf3e42c878cd4f5c",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l02.wav"
+          },
+          {
+            "lineId": "eg-11-l03",
+            "sceneId": "eg-11-s02",
+            "speaker": "旅人",
+            "en": "That light under the door. Is that what you were working on yesterday?",
+            "ja": "戸の下のあの光、昨日仕込んでたのはあれ？",
+            "seconds": 4.053333,
+            "sha256": "366f85b6a8fe6fa10e9cf23de91daa97ae96b19e5ac7f3770ccddcde8b2f72fb",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l03.wav"
+          },
+          {
+            "lineId": "eg-11-l04",
+            "sceneId": "eg-11-s02",
+            "speaker": "レン",
+            "en": "We didn't rehearse the bit with the kid.",
+            "ja": "子どもがたたくところは稽古になかったよ。",
+            "seconds": 2.282667,
+            "sha256": "b77677b604018e0c1e0ddf33e40c3f240a6ef4caece88aef20be50260917440e",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l04.wav"
+          },
+          {
+            "lineId": "eg-11-l05",
+            "sceneId": "eg-11-s03",
+            "speaker": "旅人",
+            "en": "How can I tell them I loved the show?",
+            "ja": "芝居がすごくよかったと伝えるには、どう言えばいい？",
+            "seconds": 2.580625,
+            "sha256": "c5cb34582eb15d3a3245a3fcacbd612cd67cd0cd4a76113fe4c84b9598da9538",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l05.wav"
+          },
+          {
+            "lineId": "eg-11-l06",
+            "sceneId": "eg-11-s03",
+            "speaker": "レン",
+            "en": "Try knocking twice. I bet they'll know what you mean.",
+            "ja": "二回たたいてみようか。きっと伝わるよ。",
+            "seconds": 3.413333,
+            "sha256": "95d5f76456595189d0ceb2850ea454c28b9946f34e343938c7b0d9af23846d43",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l06.wav"
+          },
+          {
+            "lineId": "eg-11-l07",
+            "sceneId": "eg-11-s04",
+            "speaker": "子ども",
+            "en": "Can you do it again?",
+            "ja": "もう一回やってくれる？",
+            "seconds": 1.430917,
+            "sha256": "ef59043091e0c1dd3ec41a859f9cb8074e8e5f86ebacd35e2b32364385deabe0",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l07.wav"
+          },
+          {
+            "lineId": "eg-11-l08",
+            "sceneId": "eg-11-s04",
+            "speaker": "マリアム",
+            "en": "Only if you'll do that knock again for us.",
+            "ja": "じゃあ、さっきのコツン、もう一度やってくれる？",
+            "seconds": 2.426625,
+            "sha256": "8a42e168deb94ea4fe694d08ea426c5def124d1cc2690bbc0fa830a663b97b0a",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l08.wav"
+          },
+          {
+            "lineId": "eg-11-l09",
+            "sceneId": "eg-11-s05",
+            "speaker": "マリアム",
+            "en": "Give Youssef a hand. He just made his debut as the daughter!",
+            "ja": "ユースフに拍手を。たった今、娘役で初舞台を踏みました！",
+            "seconds": 3.2387916666666667,
+            "sha256": "daf5f89debe51d8c23807f617ec46834a362a196792d1a7711da5462cf43119d",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l09.wav"
+          },
+          {
+            "lineId": "eg-11-l10",
+            "sceneId": "eg-11-s05",
+            "speaker": "ユースフ",
+            "en": "Next time I'll ask for a speaking part.",
+            "ja": "次は台詞のある役をもらうかな。",
+            "seconds": 2.344667,
+            "sha256": "3ba69876bf7ef000f7c7b75fe679c7719189966523c94092adf257153f7ae0c6",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l10.wav"
+          },
+          {
+            "lineId": "eg-11-l11",
+            "sceneId": "eg-11-s06",
+            "speaker": "客",
+            "en": "Was that seam there on purpose?",
+            "ja": "あの縫い目はわざと残していたんですか？",
+            "seconds": 2.093958,
+            "sha256": "91ec7d2dbcb6c0c85d2676388445f1ab72900f9713e965be25bebd636fc2ceb5",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l11.wav"
+          },
+          {
+            "lineId": "eg-11-l12",
+            "sceneId": "eg-11-s06",
+            "speaker": "マリアム",
+            "en": "It wasn't part of the original plan, but it's part of the play now.",
+            "ja": "初めの演出にはなかったけれど、今は芝居の一部なんです。",
+            "seconds": 3.848667,
+            "sha256": "472f59dc9e765ec3e86904bc24ec8a61de1f16bbc8e1189bde45e3d2aad66f23",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l12.wav"
+          },
+          {
+            "lineId": "eg-11-l13",
+            "sceneId": "eg-11-s07",
+            "speaker": "マリアム",
+            "en": "I waited so long I forgot what I was supposed to say.",
+            "ja": "待ってるうちに、次の台詞が飛んじゃった。",
+            "seconds": 3.391292,
+            "sha256": "c40c81081a0b28b00a44f89b4cbe1ae8d7a1c147366d594b3964e4a9684f9552",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l13.wav"
+          },
+          {
+            "lineId": "eg-11-l14",
+            "sceneId": "eg-11-s07",
+            "speaker": "レン",
+            "en": "Last time you forgot a line, you came up with a better one. This time you let the audience finish it.",
+            "ja": "前は台詞を忘れて、もっといいことを言ったんだよね。今日はお客さんに続きを任せたんだ。",
+            "seconds": 6.442667,
+            "sha256": "1b86b1d7769596788b6381fc0aa2a858f05d37512384feeb2a5a4f3f2e3908ce",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l14.wav"
+          },
+          {
+            "lineId": "eg-11-l15",
+            "sceneId": "eg-11-s08",
+            "speaker": "大学生",
+            "en": "She says this is the first time we've ever been to a play together. She's right.",
+            "ja": "母と僕、一緒に芝居を観るのは今日が初めてだって。ほんとだ。",
+            "seconds": 4.650667,
+            "sha256": "423dafd78b7f3a84f8586b3f4cfc998a0dd0be5202359717202a833784af92bf",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l15.wav"
+          },
+          {
+            "lineId": "eg-11-l16",
+            "sceneId": "eg-11-s08",
+            "speaker": "マリアム",
+            "en": "Then I hope you come together next time, too. I'll save you those two seats.",
+            "ja": "じゃあ次もお二人でぜひ。あの席を二つ、取っておきますね。",
+            "seconds": 4.428667,
+            "sha256": "3ce29ab275a522c30bd5ad16ed6945b9d1637c019365959589a223de6c31aacf",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l16.wav"
+          },
+          {
+            "lineId": "eg-11-l17",
+            "sceneId": "eg-11-s09",
+            "speaker": "マリアム",
+            "en": "I kept looking for you in the dark. I could hear you laughing.",
+            "ja": "暗い中で、ずっとあなたを探してた。笑い声は聞こえるのに。",
+            "seconds": 3.375333,
+            "sha256": "a9a0670b28e6ab067e22e216e7bdb62e090eaebcc94eb8efd1bade2df2dad249",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l17.wav"
+          },
+          {
+            "lineId": "eg-11-l18",
+            "sceneId": "eg-11-s09",
+            "speaker": "レン",
+            "en": "I'm glad I kept that seat. I could see you and the student's mother at the same time.",
+            "ja": "あの席、譲らなくてよかった。君とあの大学生のお母さんが一緒に見えたんだ。",
+            "seconds": 5.65,
+            "sha256": "1e6a2df773fe61fe903031ef339d14d46c835899fd621e3390b4ee9ded1c05f7",
+            "path": "rewrite/versions/eg-11-audio-kokoro-v1-00413519f1144c62/eg-11-l18.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "eg-11-l01",
+            "eg-11-l02",
+            "eg-11-l03",
+            "eg-11-l04",
+            "eg-11-l05",
+            "eg-11-l06",
+            "eg-11-l07",
+            "eg-11-l08",
+            "eg-11-l09",
+            "eg-11-l10",
+            "eg-11-l11",
+            "eg-11-l12",
+            "eg-11-l13",
+            "eg-11-l14",
+            "eg-11-l15",
+            "eg-11-l16",
+            "eg-11-l17",
+            "eg-11-l18"
+          ],
+          "mediaSha256": "b5c4f47dc37fa8fcdceee181071ad3e7731ee17d8c8edd8ee656209e53a01c3d"
         }
       }
     },
@@ -51524,7 +52225,7 @@
     },
     "bo-07": {
       "scriptSha256": "4116ec79341e2eac6ceb3af741b82a28a02792baa3e1df9f5ccd380537c85b2d",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-07-manga-v1",
         "format": "panels",
@@ -52005,7 +52706,10 @@
           ],
           "mediaSha256": "d41447de05ccc156693f531e17e9a2da90d4ef589e5a092a0473c63c278820eb"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T13:20:42+09:00",
+      "publicCommit": "55ab6b3316fa28205129659fc043673cf993ed24",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-07"
     },
     "sn-01": {
       "scriptSha256": "efda75981230ac7af22e4f74bed82cdad1c999782d4ec8f05f1828bfda75a893",

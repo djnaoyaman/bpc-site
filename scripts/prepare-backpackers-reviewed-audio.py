@@ -102,6 +102,28 @@ def heard(s):
     return ' '.join(re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", normalized))
 
 
+# Only two separately reviewed readings of the established Egyptian character's name.
+# Spelling is inaudible. Preserve blind originals; bind exception to exact script and audio.
+# Do not expand contractions or accept arbitrary homophones.
+ORTHOGRAPHY = {
+    ('eg-07-l05', '6559c9768b3e22c451879fa6b03ffcf6160710d4fce2653166bb1ce2795a0668',
+     '949dc4266619837fe745eff70bfcc2a93267deefef5d5c5b511bf7964560eccc'):
+        ('Would you sell it for that much, Yusuf?', 'Would you sell it for that much, Youssef?'),
+    ('eg-11-l09', 'd2b64ab82af3f9020d7da21cf5388def4cb3a4965af7137220bb30828c3d0457',
+     'daf5f89debe51d8c23807f617ec46834a362a196792d1a7711da5462cf43119d'):
+        ('Give Yusuf a hand. He just made his debut as the daughter.',
+         'Give Youssef a hand. He just made his debut as the daughter!'),
+}
+
+
+def heard_matches(r, c):
+    actual, expected = heard(r['heard']), heard(c['en'])
+    if actual and actual == expected:
+        return True
+    pair = ORTHOGRAPHY.get(tuple(c.get(k) for k in ('lineId', 'scriptSha256', 'sha256')))
+    return bool(pair and actual == heard(pair[0]) and expected == heard(pair[1]))
+
+
 def who(s):
     need(isinstance(s, str) and 0 < len(s.strip()) <= 120
          and not any(unicodedata.category(c).startswith('C') for c in s), 'Invalid reviewer')
@@ -200,7 +222,7 @@ def validate(data, docs):
             need(all(r.get(key) == val for key,val in exact(ep,c).items()), 'Stale script/audio/panel')
             need(r.get('recommendation') == 'accept' and r.get('attested') is True
                  and set(r['checks']) == CHECKS and all(v is True for v in r['checks'].values()), 'Review incomplete')
-            need(isinstance(r['heard'], str) and heard(r['heard']) and heard(r['heard']) == heard(c['en'])
+            need(isinstance(r['heard'], str) and heard_matches(r, c)
                  and isinstance(r['notes'], str), 'Heard text differs')
             played = r['playbackObservedSeconds']
             need(type(played) in (int,float) and math.isfinite(played)
@@ -339,6 +361,16 @@ def self_test():
     a={'schema':1,'status':STATUS,'modelPins':d['modelPins'],'productionApproved':False,'records':[r]}
     b=copy.deepcopy(a); b['records'][0]['reviewer']='Fixture B'
     validate(d,[a,b])
+    # Orthography comparison is restricted to approved line + script SHA + audio SHA and full text.
+    for (lid, script, audio), (actual, expected) in ORTHOGRAPHY.items():
+        clip = {'lineId':lid, 'scriptSha256':script, 'sha256':audio, 'en':expected}
+        row = {'heard':actual}
+        assert heard_matches(row, clip)
+        for field in ('lineId','scriptSha256','sha256','en'):
+            assert not heard_matches(row, {**clip,field:'different'})
+        assert not heard_matches({'heard':actual.replace('Yusuf','Joseph')},clip)
+        assert not heard_matches({'heard':actual+' extra'},clip)
+    assert not heard_matches({'heard':'You could have gone.'},{'en':"You could've gone."})
     for eid in ('kh-06','kh-07','kh-10'):
         for other in ('bm_george', 'af_alloy', ''):
             old=copy.deepcopy(d)

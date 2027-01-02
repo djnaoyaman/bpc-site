@@ -148,6 +148,10 @@ ORTHOGRAPHY = {
 
 # R143: independent full-line supplemental listening, exact SHA-bound English spelling/reduction only.
 R143_ORTHOGRAPHY = {
+    ('in-10-l14', 'ff5a99ddcbb8daad7031008d15097225d4fb611400b46349a4b63d921c898a49', '1de8d5d2431e08074a73adc0b4ee78d06b248eaecf37a53cd04f81cca25df9c9'): (("You could have told me. I'd have been here at four.", "You could've told me. I'd have been here at four."),),
+    ('np-08-l23', '7eb6f38518c66092c740db387114d5715e835791b831aebd1a030e4ad4852293', '18196a89482ba723343f7f8eb2ce61f90c41b1cd705a9227fb8c610ee87ade51'): (('Do you wanna see the one where she catches him sitting on it?', 'Do you want to see the one where she catches him sitting on it?'),),
+    ('np-07-l13', '019442c1c55033d21682f2b18f80f7d8cf7e8b343d44ee21a94f8bc0a0472545', 'ff90261da312fca9ae941d6885079d16e233d502794691233f9bfbacf5af9435'): (("Please. There's something I wanna write down before I change my mind.", "Please. There's something I want to write down before I change my mind."),),
+    ('np-10-l21', 'a0de5a1aa54c8dc414c3aeee13c43bb884332fb3efa5cf0eb9d265acf8c22fa3', '8641654db794b354cec3ad24724e61117f7db888e9051bc50fb0a79061334698'): (("Will you wake me when you get up? I don't wanna miss breakfast with you two.", "Will you wake me when you get up? I don't want to miss breakfast with you two."),),
     ('np-06-l16', 'ad707fd1da3868f669c240208ae78afbc4eb3014921bd3ab8544c954b3e0bc7f', 'ee7450fcc176307b160c28cd25768b3ad50ec1262251ea02b5680159f196723b'): (('Do you wanna borrow my eraser?', 'Do you want to borrow my eraser?'),),
     ('np-02-l11', '34f470082fcc5fa766a2ba0baf4bf45b681095ce6d5c5710142885c5e740c80d', '5ccb064f8f3da6e3a1cc2c2d1688957baf13130ae03802656a86f24b249ef258'): (('They belong to the tea house now. I gave them to her last year.', 'They belong to the teahouse now. I gave them to her last year.'),),
     ('np-02-l10', '34f470082fcc5fa766a2ba0baf4bf45b681095ce6d5c5710142885c5e740c80d', 'b4f23ce525039fa3b6a4a773af5a9c04e66f89c113c7066ead73168217a8586f'): (('Oh, are these yours? I thought they belonged to the tea house.', 'Oh, are these yours? I thought they belonged to the teahouse.'),),

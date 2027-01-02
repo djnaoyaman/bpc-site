@@ -73039,6 +73039,262 @@
             }
           ]
         }
+      },
+      "audio": {
+        "version": "bo-05-audio-kokoro-v1-63ac1ca52d77da62",
+        "format": "lines",
+        "verified": true,
+        "checkedAt": "2027-01-03T00:25:57+09:00",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "review": "独立二者と別監督が全21行を実聴。既存20行の原票と収録版を照合し、レンの誘いは語尾を抑えて相手の返事を待つ修正版を採用。第4場の宿主の返事は画面外。",
+        "offscreenLines": [
+          "bo-05-l09",
+          "bo-05-l11"
+        ],
+        "assets": [
+          {
+            "lineId": "bo-05-l01",
+            "sceneId": "bo-05-s01",
+            "speaker": "トマス",
+            "en": "Who told you about this one?",
+            "ja": "この便のこと、誰から聞いた？",
+            "seconds": 1.5453333333333332,
+            "sha256": "4373858949397b631436a86340aaf7614ffa735caa7abe04f7a96c1fd95c43f2",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l01.wav"
+          },
+          {
+            "lineId": "bo-05-l02",
+            "sceneId": "bo-05-s01",
+            "speaker": "レン",
+            "en": "The guy in the blue jacket. He heard it from a photographer.",
+            "ja": "青い上着の人。写真を撮ってる男に聞いたって。",
+            "seconds": 3.8486666666666665,
+            "sha256": "9b72d6f75bad61965ac5a8a5521ae916e957e831afb647704ff320d5ccaae7dc",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l02.wav"
+          },
+          {
+            "lineId": "bo-05-l03",
+            "sceneId": "bo-05-s01",
+            "speaker": "トマス",
+            "en": "That was me. I asked him if there was a bus.",
+            "ja": "写真撮ってたの、俺だよ。バスがあるかって、こっちが彼に聞いたんだ。",
+            "seconds": 2.5686666666666667,
+            "sha256": "8f00ddb2d89a3003ca63e446f5e9a9de8ac55a3403e59482908bb94bc0203397",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l03.wav"
+          },
+          {
+            "lineId": "bo-05-l04",
+            "sceneId": "bo-05-s02",
+            "speaker": "ルシア",
+            "en": "Do you want me to read this to you, or have you got it?",
+            "ja": "これ、私が読もうか。それとも自分で分かる？",
+            "seconds": 2.6986666666666665,
+            "sha256": "fc6c10567300248d4d4190350d965cb23befcc0184cf1c1a7cbca27cae389ce7",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l04.wav"
+          },
+          {
+            "lineId": "bo-05-l05",
+            "sceneId": "bo-05-s02",
+            "speaker": "レン",
+            "en": "Could you read me the bit about the deadline? I keep getting the dates mixed up.",
+            "ja": "期限のところ、読んでくれる？　日付がどうもごっちゃになってさ。",
+            "seconds": 4.643916666666667,
+            "sha256": "78c1cd18e5cc05eecc9c1518fafcaf5f33d3eda43e12efc13b88610d59b1d397",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l05.wav"
+          },
+          {
+            "lineId": "bo-05-l06",
+            "sceneId": "bo-05-s03",
+            "speaker": "レン",
+            "en": "I might need a hand with the left one.",
+            "ja": "左だけ手伝ってもらおうかな。",
+            "seconds": 2.474666666666667,
+            "sha256": "38b0aac05cce64425bc8c160e0baae96ae17a5129ccef7a26166ace64ba195d0",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l06.wav"
+          },
+          {
+            "lineId": "bo-05-l07",
+            "sceneId": "bo-05-s03",
+            "speaker": "ルシア",
+            "en": "Try the photographer. I hear he's good with feet.",
+            "ja": "写真の人に頼んで。足には詳しいらしいから。",
+            "seconds": 2.8552916666666666,
+            "sha256": "d4c7c3d07cc4ddacce0489740de9178c3dc108219e029bd96e5531619bd5bffb",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l07.wav"
+          },
+          {
+            "lineId": "bo-05-l08",
+            "sceneId": "bo-05-s04",
+            "speaker": "レン",
+            "en": "Can we keep our room if the departure gets pushed back again?",
+            "ja": "また出発が延びても今の部屋にいられますか？",
+            "seconds": 3.8826666666666667,
+            "sha256": "009ac0ea88be84e81b3c46987d63e3ad39839a6e09f4b9490331b7892a0dfb2c",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l08.wav"
+          },
+          {
+            "lineId": "bo-05-l09",
+            "sceneId": "bo-05-s04",
+            "speaker": "宿主",
+            "en": "You've got the room through tomorrow night. After that, I've got bunks.",
+            "ja": "明日の晩までは今の部屋が使えます。その先は二段ベッドなら。",
+            "seconds": 4.030666666666667,
+            "sha256": "cf6abf5ac6cdb76e1912ad251192afc8d38cc0a556d3fd8a8e2c2af28b898c38",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l09.wav"
+          },
+          {
+            "lineId": "bo-05-l10",
+            "sceneId": "bo-05-s04",
+            "speaker": "レン",
+            "en": "Could I have a bottom bunk if we do stay?",
+            "ja": "延泊するなら下の段にしてもらえますか？",
+            "seconds": 2.7733333333333334,
+            "sha256": "2a31eec8882c4e953dd50975ba12ba4521280f9d4ecba2c1e2fd43688eb6e1fa",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l10.wav"
+          },
+          {
+            "lineId": "bo-05-l11",
+            "sceneId": "bo-05-s04",
+            "speaker": "宿主",
+            "en": "If you help me turn the mattress, it's yours.",
+            "ja": "マットレスをひっくり返すのを手伝ってくれたらね。",
+            "seconds": 2.752666666666667,
+            "sha256": "93e843e8783104e5e7e443bbc80b84fed6fd199daacea6493c5c5075fac85cf1",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l11.wav"
+          },
+          {
+            "lineId": "bo-05-l12",
+            "sceneId": "bo-05-s06",
+            "speaker": "トマス",
+            "en": "We came to see the salt flats, after all.",
+            "ja": "そもそも塩原を見に来たんだしね。",
+            "seconds": 2.250583333333333,
+            "sha256": "2259581bfb255f5a10c777904d5af2611de65f883fea6707c0896d91cd668a12",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l12.wav"
+          },
+          {
+            "lineId": "bo-05-l13",
+            "sceneId": "bo-05-s06",
+            "speaker": "レン",
+            "en": "And I'd rather see them than spend another day staring at a timetable.",
+            "ja": "また一日時刻表を眺めてるより、そっちを見たいね。",
+            "seconds": 4.458666666666667,
+            "sha256": "64a94fb0f013d857868d03b4196cd03b8516430920170c04e8306f0f6d41b5ad",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l13.wav"
+          },
+          {
+            "lineId": "bo-05-l14",
+            "sceneId": "bo-05-s07",
+            "speaker": "ルシア",
+            "en": "That's my limit. How about you two?",
+            "ja": "私はここまで。二人は？",
+            "seconds": 2.254,
+            "sha256": "b34e58e028ddd1a86fcc5de241189c5ea01bf1984518191db74110ab1c54032f",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l14.wav"
+          },
+          {
+            "lineId": "bo-05-l15",
+            "sceneId": "bo-05-s07",
+            "speaker": "レン",
+            "en": "About the same if I want to eat tomorrow.",
+            "ja": "明日も飯を食べるなら、僕もそのくらい。",
+            "seconds": 2.7093333333333334,
+            "sha256": "385f15ca3f9240eb6120a36584cdc8e810b901d904a31c2a8b86336ec80b12b5",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l15.wav"
+          },
+          {
+            "lineId": "bo-05-l16",
+            "sceneId": "bo-05-s08",
+            "speaker": "トマス",
+            "en": "That train takes up half the page. We do get to see it, right?",
+            "ja": "この機関車、紙の半分も占めてるんだぞ。見に行けるんだよね？",
+            "seconds": 3.639291666666667,
+            "sha256": "95bfad23505280a2176e086d0b618c2d0fb06a176dd5d16b080aef3422127846",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l16.wav"
+          },
+          {
+            "lineId": "bo-05-l17",
+            "sceneId": "bo-05-s08",
+            "speaker": "ルシア",
+            "en": "Here's the driver's number. Want to call him?",
+            "ja": "運転手の番号があるよ。かけてみる？",
+            "seconds": 2.610625,
+            "sha256": "8cb37bc518f8121073783595d3dd568d554cfdd79d01eb8d94f355e8ca2886d4",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l17.wav"
+          },
+          {
+            "lineId": "bo-05-l18",
+            "sceneId": "bo-05-s09",
+            "speaker": "ルシア",
+            "en": "You could still go and see the trains without us.",
+            "ja": "列車、私たちに遠慮しないで見に行っていいよ。",
+            "seconds": 2.452625,
+            "sha256": "90ea3e85cbdee5eef34db439bb351586136e5cb99293e8c8f9f793c86e673e25",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l18.wav"
+          },
+          {
+            "lineId": "bo-05-l19",
+            "sceneId": "bo-05-s09",
+            "speaker": "トマス",
+            "en": "I know. I've got plenty of pictures with nobody in them.",
+            "ja": "うん。でも誰も写ってない写真なら、もう山ほどあるんだ。",
+            "seconds": 3.36925,
+            "sha256": "dfa6d333c9ae54b2779264bb94dfe289d52a4e1a2e081ec5d083b9afd9c2436d",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l19.wav"
+          },
+          {
+            "lineId": "bo-05-l20",
+            "sceneId": "bo-05-s10",
+            "speaker": "旅人",
+            "en": "You didn't pay him, did you?",
+            "ja": "あなたは払ってないのね？",
+            "seconds": 1.5519583333333333,
+            "sha256": "79ce79aa13017cb30e581fc776174d9a333f7b8d91e579daa55e036037a3ae7f",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l20.wav"
+          },
+          {
+            "lineId": "bo-05-l21",
+            "sceneId": "bo-05-s10",
+            "speaker": "レン",
+            "en": "No. I'll go with you when the counter opens the day after tomorrow. Meet me by the pillar?",
+            "ja": "ええ。明後日、窓口が開いたら一緒に行きます。柱のところで会えますか？",
+            "seconds": 6.258125,
+            "sha256": "f2492f88ee4b98a356ea910c749d143c1bcf4b565c24198e023c468848c8100d",
+            "path": "rewrite/versions/bo-05-audio-kokoro-v1-63ac1ca52d77da62/bo-05-l21.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "bo-05-l01",
+            "bo-05-l02",
+            "bo-05-l03",
+            "bo-05-l04",
+            "bo-05-l05",
+            "bo-05-l06",
+            "bo-05-l07",
+            "bo-05-l08",
+            "bo-05-l09",
+            "bo-05-l10",
+            "bo-05-l11",
+            "bo-05-l12",
+            "bo-05-l13",
+            "bo-05-l14",
+            "bo-05-l15",
+            "bo-05-l16",
+            "bo-05-l17",
+            "bo-05-l18",
+            "bo-05-l19",
+            "bo-05-l20",
+            "bo-05-l21"
+          ],
+          "mediaSha256": "91ba806dc510d74c792d2d209aa59e4a3edbbb0c76345d85d12e8ec6ce0e7e18"
+        }
       }
     },
     "bo-06": {
@@ -75958,7 +76214,7 @@
     },
     "sn-03": {
       "scriptSha256": "a49071d38c5e00d021fcea329b958433635f950a82a915b28af20e79f61cc211",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "sn-03-manga-v1",
         "format": "panels",
@@ -76510,6 +76766,568 @@
             "sn-03-l25"
           ],
           "mediaSha256": "318d026e105afa61c0a070541c30532b6660e1e872f7de9d45988486582e68c1"
+        }
+      },
+      "publicCheckedAt": "2027-01-03T00:31:56+09:00",
+      "publicCommit": "ba7e5d715b2daca5922a900207225ef6dde2682a",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sn-03"
+    },
+    "sn-04": {
+      "scriptSha256": "2c5766e5d867942a431f227b7fa020c9223b4d7fc3d936e0a2192114c60aec8d",
+      "published": false,
+      "manga": {
+        "version": "sn-04-manga-v1",
+        "format": "panels",
+        "verified": true,
+        "checkedAt": "2027-01-03T00:18:19+09:00",
+        "source": "本作の既刊人物と設定を用いた独自作画。全12枚を原寸のまま可逆変換。",
+        "review": "第186話「橋がつなぐもの」。原寸12枚を独立二者と監督が通読。仕事帰りの橋から路地の灯りまで、既刊の顔と服の色、小道具の渡り方を確認。第3・6場の靴、第5・7場の左手と尾錠は修正版を採用。",
+        "assets": [
+          {
+            "panel": 1,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-01.webp",
+            "sha256": "45c6203c7d2f5607b82c3018a1702c58b043a3d235144d4f780ee7e735b4af3c",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 2,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-02.webp",
+            "sha256": "c2553edbda8a3b0e546e85b2881aff946dcd5ac536037c21a52ee14320788909",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 3,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-03.webp",
+            "sha256": "6a626ff9c865caff30088be975657fb3484b47a221a83bba6c6933af89ed6512",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 4,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-04.webp",
+            "sha256": "f4bcc385ce9616b58f18c60ae8d46e7faf4c11341c9144c690f05338b263e638",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 5,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-05.webp",
+            "sha256": "a1420974748edb755eb336d3169e91efc16a53ba3ba111d9de3990bba5abeb51",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 6,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-06.webp",
+            "sha256": "f95c0ad833ba6baca3c2cbcb29b4261632382b0ace506515434f0d7f9403c515",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 7,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-07.webp",
+            "sha256": "05792669cf051c30370ffc9f987c428fd3111c32374883076a50703b3a1feac5",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 8,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-08.webp",
+            "sha256": "6f8b7040d1c5e53ac6a5240dd46f41e306739f680b2232cf82985a93d58afa59",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 9,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-09.webp",
+            "sha256": "91e1daf187fb1bb918b8a2cb4574fac11ba69083501b3b83466c574e607925df",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 10,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-10.webp",
+            "sha256": "c6e0f2d2f2197e2a5cf5d09e45c466a26259ef9f9085fff0001ca5305b1e7562",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 11,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-11.webp",
+            "sha256": "758b5631c70db490f03a5823f8ea1ad5af23a7256a0b466217bd63743d727a1b",
+            "width": 1536,
+            "height": 1024
+          },
+          {
+            "panel": 12,
+            "path": "rewrite/versions/sn-04-manga-v1/panel-12.webp",
+            "sha256": "99ad75961873efe8f96f6e36f3a3f39e4740a5382d2885fa205ef8fef2997a77",
+            "width": 1536,
+            "height": 1024
+          }
+        ],
+        "scenes": [
+          [
+            {
+              "panel": 1,
+              "alt": "フェデルブ橋のたもと。地図を持ったレンが左腕の時計を見る。イドリサは首をかしげる。"
+            }
+          ],
+          [
+            {
+              "panel": 2,
+              "alt": "店の鎧戸の前でアワが広げた地図を、赤い布を巻いた女性が振り返る。"
+            }
+          ],
+          [
+            {
+              "panel": 3,
+              "alt": "レンが小さな黄色い靴とひと回り大きな赤い靴を持ち比べる。"
+            }
+          ],
+          [
+            {
+              "panel": 4,
+              "alt": "女性と歩調を合わせるアワに、ビンタが路地の戸口を示す。"
+            }
+          ],
+          [
+            {
+              "panel": 5,
+              "alt": "アワが鉛筆で引いた道が、地図の縁を越えてレンの左の手のひらに続く。"
+            }
+          ],
+          [
+            {
+              "panel": 6,
+              "alt": "裸足の子が両手に赤い靴をはいて笑う。母親の肩では幼い子が眠っている。"
+            }
+          ],
+          [
+            {
+              "panel": 7,
+              "alt": "汗で薄れた道の跡を、魚を売る男が指さす。"
+            }
+          ],
+          [
+            {
+              "panel": 8,
+              "alt": "軒先で黄色い服の娘が紙の束を抱え、アワが手を上げる。"
+            }
+          ],
+          [
+            {
+              "panel": 9,
+              "alt": "両腕でばつを作る娘を見て、イドリサが腹を抱える。レンは両手を握ったまま。"
+            }
+          ],
+          [
+            {
+              "panel": 10,
+              "alt": "台の上には魚の絵が二枚。娘が向かい合った魚の顔をのぞき込む。"
+            }
+          ],
+          [
+            {
+              "panel": 11,
+              "alt": "レンの隣で、娘が大きな地図の隅に鉛筆を走らせる。"
+            }
+          ],
+          [
+            {
+              "panel": 12,
+              "alt": "チャーリーと友人の指が、地図に描かれた魚の鼻先でぶつかる。"
+            }
+          ]
+        ],
+        "artDirection": {
+          "revision": "noir-r16",
+          "version": "sn-04-manga-v1",
+          "status": "pass",
+          "checkedAt": "2027-01-03T00:18:19+09:00",
+          "panelsReviewed": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "notes": "第186話「橋がつなぐもの」。原寸12枚を独立二者と監督が通読。仕事帰りの橋から路地の灯りまで、既刊の顔と服の色、小道具の渡り方を確認。第3・6場の靴、第5・7場の左手と尾錠は修正版を採用。",
+          "references": [
+            "sn-01-manga-v1",
+            "sn-02-manga-v1"
+          ],
+          "axes": {
+            "linework": "pass",
+            "palette": "pass",
+            "anatomy": "pass",
+            "identity": "pass",
+            "composition": "pass",
+            "continuity": "pass"
+          },
+          "panelNotes": [
+            {
+              "panel": 1,
+              "notes": "橋のアーチを奥へ送り、時計の文字盤をレンの左手首の甲側に置く。"
+            },
+            {
+              "panel": 2,
+              "notes": "戸締まりを終えた人の歩みとアワの手元をつなぐ。"
+            },
+            {
+              "panel": 3,
+              "notes": "黄色い靴の留め帯と赤い靴の履き口を区別。どちらも右足という情報は本文が補う。"
+            },
+            {
+              "panel": 4,
+              "notes": "赤い布と手の靴を追える。アワの屋外のパンツは第2場と同じ濃色。"
+            },
+            {
+              "panel": 5,
+              "notes": "紙の端から掌へ折れ線が渡る。左手首の内側に尾錠が見える。"
+            },
+            {
+              "panel": 6,
+              "notes": "子の両手が赤い一足に収まり、裸足の両足と区別できる。"
+            },
+            {
+              "panel": 7,
+              "notes": "親指の側と尾錠のピンの向きは第5場に一致。黒鉛の線が汗で途切れる。"
+            },
+            {
+              "panel": 8,
+              "notes": "黄色い服と両手の紙の重みを軒の灯りの下で見せる。"
+            },
+            {
+              "panel": 9,
+              "notes": "腕を交差させる娘の輪郭が橋の灯りに埋もれない。"
+            },
+            {
+              "panel": 10,
+              "notes": "計算のない二枚が裏返り、魚の口どうしが向き合う。"
+            },
+            {
+              "panel": 11,
+              "notes": "鉛筆の先と地図の余白に光を集める。"
+            },
+            {
+              "panel": 12,
+              "notes": "魚と街路の細部に描き方の差がある。二人の指の接点を魚の鼻先に置く。"
+            }
+          ]
+        }
+      },
+      "audio": {
+        "version": "sn-04-audio-kokoro-v1-8c0dace63dfe280f",
+        "format": "lines",
+        "verified": true,
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "review": "独立二者と別監督が全25行を実聴。第3・5・6・7場は修正画と再照合。声だけの6行を区別した。",
+        "assets": [
+          {
+            "lineId": "sn-04-l01",
+            "sceneId": "sn-04-s01",
+            "speaker": "イドリサ",
+            "en": "See that group coming back from work?",
+            "ja": "仕事帰りのあの人たち、見える？",
+            "seconds": 2.613333,
+            "sha256": "dd84f3386d81f46a7cda73c38d114c8604577ac70223afba9a3cdf7244425971",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l01.wav"
+          },
+          {
+            "lineId": "sn-04-l02",
+            "sceneId": "sn-04-s01",
+            "speaker": "レン",
+            "en": "If they walk as fast as I did, they can still make it.",
+            "ja": "僕と同じ速さで歩けば、まだ間に合うよ。",
+            "seconds": 3.577333,
+            "sha256": "d304ee6f207c4a0d69bef396ab2a4f25d62de2017a03ba2dbcd36c06b19ed460",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l02.wav"
+          },
+          {
+            "lineId": "sn-04-l03",
+            "sceneId": "sn-04-s02",
+            "speaker": "アワ",
+            "en": "What time would work for you?",
+            "ja": "何時なら都合がいい？",
+            "seconds": 1.550667,
+            "sha256": "0cd02178b7d2eec4833e3b605f269ecc70b8231cd3967892e83b8a1b472cd487",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l03.wav"
+          },
+          {
+            "lineId": "sn-04-l04",
+            "sceneId": "sn-04-s02",
+            "speaker": "近所の人",
+            "en": "Later, if it's somewhere I can bring the children.",
+            "ja": "子どもを連れて行ける場所なら、もう少し遅い時間にね。",
+            "seconds": 2.652667,
+            "sha256": "ed183de54e8c3a191745a899097ef71e4adc6a125ed374e1aba562de74cb162d",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l04.wav"
+          },
+          {
+            "lineId": "sn-04-l05",
+            "sceneId": "sn-04-s03",
+            "speaker": "近所の人",
+            "en": "Will you hold these while I look for the other two?",
+            "ja": "もう二つ探してくるから、これ持っててくれる？",
+            "seconds": 2.650667,
+            "sha256": "70fcf29fce7d254560cb619e8c64965b2380178bcea9caae2285b57aba20f985",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l05.wav"
+          },
+          {
+            "lineId": "sn-04-l06",
+            "sceneId": "sn-04-s03",
+            "speaker": "レン",
+            "en": "Take your time. I've got the right ones.",
+            "ja": "ごゆっくり。右の分は僕に任せてください。",
+            "seconds": 2.804667,
+            "sha256": "ecf948219d1b99b6dd80cb28f0747ab83d9ac7b78cb65ca7063cbc6f108286f7",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l06.wav"
+          },
+          {
+            "lineId": "sn-04-l07",
+            "sceneId": "sn-04-s04",
+            "speaker": "レン",
+            "en": "Could we do a smaller version on each side?",
+            "ja": "両岸で一回ずつ、規模を小さくしてやれないかな？",
+            "seconds": 2.688,
+            "sha256": "713853bf37ee65ba0b1e65c06119ba901ee9a3b9340adb334f708b33dd064810",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l07.wav"
+          },
+          {
+            "lineId": "sn-04-l08",
+            "sceneId": "sn-04-s04",
+            "speaker": "ビンタ",
+            "en": "Maybe. First we have to see what space we've actually got.",
+            "ja": "できるかも。まず本当に使える場所を確認しましょう。",
+            "seconds": 3.166667,
+            "sha256": "1ca5a814ca0c706d5f5c3a85bd565752cfa8860adb28e612cb2f9d6c7e8b5433",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l08.wav"
+          },
+          {
+            "lineId": "sn-04-l09",
+            "sceneId": "sn-04-s05",
+            "speaker": "レン",
+            "en": "Do most of your friends live on this side?",
+            "ja": "友達はこっち側に住んでる人が多い？",
+            "seconds": 2.645333,
+            "sha256": "cc55573c267bdfa83f59c03a463ec633fe75977849da863376edc9b17526ad1e",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l09.wav"
+          },
+          {
+            "lineId": "sn-04-l10",
+            "sceneId": "sn-04-s05",
+            "speaker": "アワ",
+            "en": "Both sides. Now try timing it with a sleepy kid on your hip.",
+            "ja": "両方だよ。今度は眠い子を抱っこして、同じ道を歩いて計ってみて。",
+            "seconds": 4.2105,
+            "sha256": "a827c3507abdf5f8b87fb48aaf4b081f79ad5b835802484b34fa1ff4bf715e41",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l10.wav"
+          },
+          {
+            "lineId": "sn-04-l11",
+            "sceneId": "sn-04-s06",
+            "speaker": "ビンタ",
+            "en": "Draw me a watch that tells me when those kids go to bed.",
+            "ja": "あの子たちの寝る時間が分かる時計、描いてよ。",
+            "seconds": 2.900625,
+            "sha256": "f5e1b8a079b1355ecf166a52015d9788e539ee8b134d4e861d2447973c05b82c",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l11.wav"
+          },
+          {
+            "lineId": "sn-04-l12",
+            "sceneId": "sn-04-s06",
+            "speaker": "レン",
+            "en": "I think the little one's already out.",
+            "ja": "小さい方はもう寝ちゃったみたいだよ。",
+            "seconds": 2.368,
+            "sha256": "7736a9a711f21b630c4352ac052979bb7aa32d24d0f5902c401e136d86551bf1",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l12.wav"
+          },
+          {
+            "lineId": "sn-04-l13",
+            "sceneId": "sn-04-s07",
+            "speaker": "友人",
+            "en": "Let me know before I finish work, not after you've started.",
+            "ja": "始まってからじゃなく、仕事が終わる前に知らせてよ。",
+            "seconds": 3.307333,
+            "sha256": "8a3edb632c1f237cd83c138e6cae9e7054cd455001ca1a8eed26d372264f0733",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l13.wav"
+          },
+          {
+            "lineId": "sn-04-l14",
+            "sceneId": "sn-04-s07",
+            "speaker": "アワ",
+            "en": "We'll tell you as soon as the time is settled.",
+            "ja": "時間が決まったらすぐ知らせるね。",
+            "seconds": 2.345292,
+            "sha256": "cc9808fe5dd5d48efc91105b97c763439ff8f35462e1d9119066c13519f574e6",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l14.wav"
+          },
+          {
+            "lineId": "sn-04-l15",
+            "sceneId": "sn-04-s08",
+            "speaker": "娘",
+            "en": "Would this cardboard be any use to you?",
+            "ja": "この厚紙、役に立つ？",
+            "seconds": 1.888375,
+            "sha256": "0471186b8ed022600e722a72a2e6fdc1b153259f7c650ae63ad482225c03fe92",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l15.wav"
+          },
+          {
+            "lineId": "sn-04-l16",
+            "sceneId": "sn-04-s08",
+            "speaker": "アワ",
+            "en": "Maybe. Ask your family before you give it away.",
+            "ja": "使えるかもね。渡す前に家の人に聞いてね。",
+            "seconds": 2.898,
+            "sha256": "2d462a3de8ccea63d60579eb987e29601432f1bad0a6eeac0e86f34ec3b1bd14",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l16.wav"
+          },
+          {
+            "lineId": "sn-04-l17",
+            "sceneId": "sn-04-s08",
+            "speaker": "レン",
+            "en": "We can bring our own paper if we need more.",
+            "ja": "足りなかったら僕たちで紙を用意できるよ。",
+            "seconds": 3.072,
+            "sha256": "a87f70574e4cc5b0bae01d9f236cc67a1b4bd50abe875aed70c41d0797a481ee",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l17.wav"
+          },
+          {
+            "lineId": "sn-04-l18",
+            "sceneId": "sn-04-s09",
+            "speaker": "イドリサ",
+            "en": "What did you ask her for?",
+            "ja": "あの子に何を頼んだのさ？",
+            "seconds": 1.48,
+            "sha256": "2cf82e6721d4c753b86599df0f786261476ee341c5d0d8ef91d02a3d610b07aa",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l18.wav"
+          },
+          {
+            "lineId": "sn-04-l19",
+            "sceneId": "sn-04-s09",
+            "speaker": "レン",
+            "en": "I didn't ask for any chairs, if that's what you mean.",
+            "ja": "椅子は一脚も頼んでないよ。",
+            "seconds": 3.328,
+            "sha256": "8800f71cbf12e4a83287eeb6867b6f79cfbbe119249a0b825595dfcc95522573",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l19.wav"
+          },
+          {
+            "lineId": "sn-04-l20",
+            "sceneId": "sn-04-s10",
+            "speaker": "娘",
+            "en": "Could you cut one of the fish out for me?",
+            "ja": "魚を一匹、私に切り抜いてくれる？",
+            "seconds": 1.831542,
+            "sha256": "45289b61e8df1a71c7998cc1a6265a5c1e822e6113505d24bbda1461233f66a5",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l20.wav"
+          },
+          {
+            "lineId": "sn-04-l21",
+            "sceneId": "sn-04-s10",
+            "speaker": "アワ",
+            "en": "Pick one now. Which way should it swim?",
+            "ja": "今選んでよ。どっち向きに泳がせようか？",
+            "seconds": 2.809833,
+            "sha256": "7eebf019538510376fff5a108d5e8c7d44cc4cac65c20c528de3f75a10916190",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l21.wav"
+          },
+          {
+            "lineId": "sn-04-l22",
+            "sceneId": "sn-04-s11",
+            "speaker": "娘",
+            "en": "Does your friend like fish?",
+            "ja": "お友達、お魚好き？",
+            "seconds": 1.318375,
+            "sha256": "905f335df70ceda5e54c44b6588f7e38123a7b17ec7a9ddd7f40743e753d4794",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l22.wav"
+          },
+          {
+            "lineId": "sn-04-l23",
+            "sceneId": "sn-04-s11",
+            "speaker": "レン",
+            "en": "He likes whatever's on my plate.",
+            "ja": "僕のお皿に載ってるものなら何でも。",
+            "seconds": 2.389333,
+            "sha256": "e2f1c837b46dc8a5944b55201935596a5bf9e5d0f4ec1bd8c7efd14c15ed2c81",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l23.wav"
+          },
+          {
+            "lineId": "sn-04-l24",
+            "sceneId": "sn-04-s12",
+            "speaker": "船で働く友人",
+            "en": "Can you make it there in ten minutes?",
+            "ja": "あそこまで十分で行ける？",
+            "seconds": 1.854,
+            "sha256": "e275062572e04ee61b9ef3012e3831513f2923325df8e28275287591b3244a9a",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l24.wav"
+          },
+          {
+            "lineId": "sn-04-l25",
+            "sceneId": "sn-04-s12",
+            "speaker": "レン",
+            "en": "Ten if I go alone. How many people do you know along the way?",
+            "ja": "僕一人ならね。途中に知り合い、何人いる？",
+            "seconds": 4.266667,
+            "sha256": "72bf19d1625fd6105cdf40b43831554b5a95035b103bb9dbf53f4061abbb755c",
+            "path": "rewrite/versions/sn-04-audio-kokoro-v1-8c0dace63dfe280f/sn-04-l25.wav"
+          }
+        ],
+        "checkedAt": "2027-01-03T00:18:19+09:00",
+        "offscreenLines": [
+          "sn-04-l05",
+          "sn-04-l07",
+          "sn-04-l11",
+          "sn-04-l12",
+          "sn-04-l14",
+          "sn-04-l17"
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "sn-04-l01",
+            "sn-04-l02",
+            "sn-04-l03",
+            "sn-04-l04",
+            "sn-04-l05",
+            "sn-04-l06",
+            "sn-04-l07",
+            "sn-04-l08",
+            "sn-04-l09",
+            "sn-04-l10",
+            "sn-04-l11",
+            "sn-04-l12",
+            "sn-04-l13",
+            "sn-04-l14",
+            "sn-04-l15",
+            "sn-04-l16",
+            "sn-04-l17",
+            "sn-04-l18",
+            "sn-04-l19",
+            "sn-04-l20",
+            "sn-04-l21",
+            "sn-04-l22",
+            "sn-04-l23",
+            "sn-04-l24",
+            "sn-04-l25"
+          ],
+          "mediaSha256": "0638b35092cc81d4e3e7a290b3a450c1e403eeb05e2b66146fdaf1a9adc5d9c0"
         }
       }
     }

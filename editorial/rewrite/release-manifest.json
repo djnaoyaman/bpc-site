@@ -71284,6 +71284,262 @@
             }
           ]
         }
+      },
+      "audio": {
+        "version": "ma-05-audio-kokoro-v1-91eddf64bd446605",
+        "format": "lines",
+        "verified": true,
+        "checkedAt": "2027-01-03T00:34:09+09:00",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "review": "独立二者と別監督が全21行を実聴。第4行の若者の警告を録り直し、第14行のイドリスの謝罪は弱く短い短縮形を再確認。第3行と第8行の話者は画面外。",
+        "offscreenLines": [
+          "ma-05-l03",
+          "ma-05-l08"
+        ],
+        "assets": [
+          {
+            "lineId": "ma-05-l01",
+            "sceneId": "ma-05-s01",
+            "speaker": "イドリス",
+            "en": "Hey! That belongs to my workshop.",
+            "ja": "おい！ それはうちの工房のものだ。",
+            "seconds": 2.611291666666667,
+            "sha256": "0a5a665c30d03149b802d3b6aefd1bf0ee9ec14e2dc790fd1e8159c4fc7a5089",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l01.wav"
+          },
+          {
+            "lineId": "ma-05-l02",
+            "sceneId": "ma-05-s01",
+            "speaker": "ヤスミン",
+            "en": "Ren, stay with Idris. I'll get Rashid.",
+            "ja": "レン、イドリスと一緒にいて。私がラシードを呼ぶ。",
+            "seconds": 2.5393333333333334,
+            "sha256": "408bbf6d430f9cc2c4887a8585a5e3d382643e63d287935a83bc5819d96b588f",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l02.wav"
+          },
+          {
+            "lineId": "ma-05-l03",
+            "sceneId": "ma-05-s02",
+            "speaker": "イドリス",
+            "en": "Let go of the frame! I've got this end.",
+            "ja": "枠から手を離せ！　こっちは僕が持ってる。",
+            "seconds": 2.972,
+            "sha256": "4321d4f608cdff95cae1aa566e7e8e0e121adf558b6b8bbc752129ec54cb2b6b",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l03.wav"
+          },
+          {
+            "lineId": "ma-05-l04",
+            "sceneId": "ma-05-s02",
+            "speaker": "若者",
+            "en": "Watch out! The cart's tipping over!",
+            "ja": "危ない！　荷車が倒れる！",
+            "seconds": 2.242583,
+            "sha256": "e10a7215932ec33c18b1906a0adde2434c754da86ae3281cccc4e0a7524e7ebc",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l04.wav"
+          },
+          {
+            "lineId": "ma-05-l05",
+            "sceneId": "ma-05-s03",
+            "speaker": "夜渡り",
+            "en": "Can you stand? Lean against the wall.",
+            "ja": "立てるか？　壁にもたれて。",
+            "seconds": 2.6386666666666665,
+            "sha256": "f5347fa4f39b2de34577d70e2b253a82cf4987df71a9d6329ef36c9768fccfb8",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l05.wav"
+          },
+          {
+            "lineId": "ma-05-l06",
+            "sceneId": "ma-05-s03",
+            "speaker": "型取り屋",
+            "en": "I was only going to make a sample.",
+            "ja": "見本を作るだけだったんだ。",
+            "seconds": 2.6133333333333333,
+            "sha256": "17865c1d1b61af646e718ed60962f381a41828ab9ba85f09095d2439ec3ccebc",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l06.wav"
+          },
+          {
+            "lineId": "ma-05-l07",
+            "sceneId": "ma-05-s04",
+            "speaker": "ラシード",
+            "en": "The frame's safe. Who's behind the cart?",
+            "ja": "枠は無事だ。荷車の後ろにいるのは誰だ？",
+            "seconds": 2.876,
+            "sha256": "97b22f25e02a3318d02d064cd21e8f66ff86b48f4ae192c6d8e0d32c8b01770f",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l07.wav"
+          },
+          {
+            "lineId": "ma-05-l08",
+            "sceneId": "ma-05-s04",
+            "speaker": "ヤスミン",
+            "en": "There's a man back there. His foot's caught under a roll of cloth.",
+            "ja": "奥に一人いる。反物の下に足が挟まってる。",
+            "seconds": 3.1633333333333336,
+            "sha256": "b51ef9dcb1ba3de485d0c9e5b6e7dcd8c74f8030ccea63b6c25ecc1062bb4cf1",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l08.wav"
+          },
+          {
+            "lineId": "ma-05-l09",
+            "sceneId": "ma-05-s05",
+            "speaker": "夜渡り",
+            "en": "Can you step this way? We'll hold the cart.",
+            "ja": "こちらへ移れますか？ 荷車は支えておきます。",
+            "seconds": 2.750625,
+            "sha256": "a844e3883738603e117c3bb591eaf36ec30c0d648a188181d17628aa479f2f59",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l09.wav"
+          },
+          {
+            "lineId": "ma-05-l10",
+            "sceneId": "ma-05-s05",
+            "speaker": "イドリス",
+            "en": "Everyone's clear now. Let's set it down slowly.",
+            "ja": "もうみんな離れた。ゆっくり下ろそう。",
+            "seconds": 3.4013333333333335,
+            "sha256": "101eecf50a9547876e9640332682b6b983b268823ac156ad6f1908f49051283f",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l10.wav"
+          },
+          {
+            "lineId": "ma-05-l11",
+            "sceneId": "ma-05-s06",
+            "speaker": "若者",
+            "en": "Will I have to explain all of that again?",
+            "ja": "今のこと、もう一度全部説明しなくちゃいけない？",
+            "seconds": 2.7733333333333334,
+            "sha256": "e9189d66ab9e711da8ebdfd94b3c26c7ec18b296ad585630448cf9a8fee0e7ab",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l11.wav"
+          },
+          {
+            "lineId": "ma-05-l12",
+            "sceneId": "ma-05-s06",
+            "speaker": "夜渡り",
+            "en": "Not in the middle of the street. Take a minute first.",
+            "ja": "通りの真ん中で話さなくていい。まずひと息つこう。",
+            "seconds": 3.2426666666666666,
+            "sha256": "8c368239144d262999faf8aa95dd26261e98453a101426ce754b871ce176a240",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l12.wav"
+          },
+          {
+            "lineId": "ma-05-l13",
+            "sceneId": "ma-05-s07",
+            "speaker": "若者",
+            "en": "I thought I'd lost your trust.",
+            "ja": "もう信用してもらえないかと思った。",
+            "seconds": 2.1973333333333334,
+            "sha256": "4dfb58a5feaf37da048431f4aed3b18bc3cc3cab4ca0050b8be7c89687a73ecd",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l13.wav"
+          },
+          {
+            "lineId": "ma-05-l14",
+            "sceneId": "ma-05-s07",
+            "speaker": "イドリス",
+            "en": "I should've told you who to hand it to. I'm sorry.",
+            "ja": "誰に渡すか、僕がちゃんと言っておけばよかった。悪かったね。",
+            "seconds": 3.3912916666666666,
+            "sha256": "000bff18349acc20b5666e08f84965e7becfe648b9fc4d7df2d614aa42df8ffa",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l14.wav"
+          },
+          {
+            "lineId": "ma-05-l15",
+            "sceneId": "ma-05-s08",
+            "speaker": "若者",
+            "en": "Shall we take it back to your workshop together?",
+            "ja": "一緒に工房まで戻しましょうか？",
+            "seconds": 2.624,
+            "sha256": "357a6052d74e7dcace5d7b5bbb5e1f15910a521d8ad47f9bac758059efc160c0",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l15.wav"
+          },
+          {
+            "lineId": "ma-05-l16",
+            "sceneId": "ma-05-s08",
+            "speaker": "イドリス",
+            "en": "Yes, and tomorrow I'll show you how to fit that blue piece properly.",
+            "ja": "ああ。明日はその青をしっかりはめるところを教えるよ。",
+            "seconds": 4.468,
+            "sha256": "aba928326b9d87d738498425f7d8e68eb105d93e4cee7b2b4b372a84e6ece133",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l16.wav"
+          },
+          {
+            "lineId": "ma-05-l17",
+            "sceneId": "ma-05-s09",
+            "speaker": "少年",
+            "en": "She said to tell you she'd be at the tea shop.",
+            "ja": "茶屋にいるって伝えてくれって。",
+            "seconds": 2.264625,
+            "sha256": "f4d3df6a378236350564e17eb90272565921e8eb0513cd59db1f1316c6e9f972",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l17.wav"
+          },
+          {
+            "lineId": "ma-05-l18",
+            "sceneId": "ma-05-s09",
+            "speaker": "レン",
+            "en": "The one near your bakery? Is she all right?",
+            "ja": "君のパン屋のそばの？　あの人、大丈夫？",
+            "seconds": 2.944,
+            "sha256": "411a3ac47367ed66a41638f6351ffc028021a171edccffb6b9b0bc6062736b71",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l18.wav"
+          },
+          {
+            "lineId": "ma-05-l19",
+            "sceneId": "ma-05-s10",
+            "speaker": "レン",
+            "en": "Did you hurt yourself when you fell?",
+            "ja": "転んでどこか痛めた？",
+            "seconds": 2.2186666666666666,
+            "sha256": "8906517e8508fb49895532c2babf2f48824d630200a465b08b0788cc1d438dba",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l19.wav"
+          },
+          {
+            "lineId": "ma-05-l20",
+            "sceneId": "ma-05-s10",
+            "speaker": "ヤスミン",
+            "en": "I kept calling your name right outside that shop.",
+            "ja": "あの店のすぐ前で、何度もあなたの名前を呼んだんだよ。",
+            "seconds": 2.748,
+            "sha256": "232762085019c6fa18ce1e73dc9b707c043fc23bf1d39560cee4521aa0ed8aa7",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l20.wav"
+          },
+          {
+            "lineId": "ma-05-l21",
+            "sceneId": "ma-05-s10",
+            "speaker": "レン",
+            "en": "I heard you call my name. I should've let you know I was safe.",
+            "ja": "呼ぶ声は聞こえてた。無事だって伝えればよかった。",
+            "seconds": 4.049333333333333,
+            "sha256": "ba4a5e10e5c43b22d6cfe5a2de95023263c18d12b4483982500bfaad432eaa53",
+            "path": "rewrite/versions/ma-05-audio-kokoro-v1-91eddf64bd446605/ma-05-l21.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "ma-05-l01",
+            "ma-05-l02",
+            "ma-05-l03",
+            "ma-05-l04",
+            "ma-05-l05",
+            "ma-05-l06",
+            "ma-05-l07",
+            "ma-05-l08",
+            "ma-05-l09",
+            "ma-05-l10",
+            "ma-05-l11",
+            "ma-05-l12",
+            "ma-05-l13",
+            "ma-05-l14",
+            "ma-05-l15",
+            "ma-05-l16",
+            "ma-05-l17",
+            "ma-05-l18",
+            "ma-05-l19",
+            "ma-05-l20",
+            "ma-05-l21"
+          ],
+          "mediaSha256": "3c480f8169cbd5bf51c4ad71d0b1359e1ae01c82f27d0f5cf160524fa8ca80fc"
+        }
       }
     },
     "ma-09": {
@@ -72804,7 +73060,7 @@
     },
     "bo-05": {
       "scriptSha256": "36a13a7ff8e57d31ffbc5939b0b215b920403a9b2840f2cf4fa81e9a05d27c85",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-05-manga-v1",
         "format": "panels",
@@ -73295,7 +73551,10 @@
           ],
           "mediaSha256": "91ba806dc510d74c792d2d209aa59e4a3edbbb0c76345d85d12e8ec6ce0e7e18"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-03T00:49:07+09:00",
+      "publicCommit": "b5c5e52d3b067824bae1aa0f30e0e7902674f6f5",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-05"
     },
     "bo-06": {
       "scriptSha256": "702d6bdd91fd8af4855e64d298974b608f9a7237a828f0a47a722e4029e3c272",
@@ -76774,7 +77033,7 @@
     },
     "sn-04": {
       "scriptSha256": "2c5766e5d867942a431f227b7fa020c9223b4d7fc3d936e0a2192114c60aec8d",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "sn-04-manga-v1",
         "format": "panels",
@@ -77329,7 +77588,10 @@
           ],
           "mediaSha256": "0638b35092cc81d4e3e7a290b3a450c1e403eeb05e2b66146fdaf1a9adc5d9c0"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-03T00:49:07+09:00",
+      "publicCommit": "b5c5e52d3b067824bae1aa0f30e0e7902674f6f5",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sn-04"
     }
   }
 }

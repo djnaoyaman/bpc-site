@@ -4983,7 +4983,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "version": "sg-06-manga-v1",
@@ -5715,7 +5715,10 @@
           ],
           "mediaSha256": "76d648dcc33c41b845d732ae5cd8ca6850718180fb7839fa2e7fdd73149772c3"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:59:53+09:00",
+      "publicCommit": "cadeb5c3e93636998df5f23c40a5855af8c9ebad",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#sg-06"
     },
     "sg-07": {
       "scriptSha256": "fbcb06c73a1af4fe3bec37f5d3b6c200d83f2907b0333a04b3661f63d23383cf",
@@ -10239,7 +10242,248 @@
           ],
           "review": "R53: 脚本の変更場面と関連原画をGPT-6.3 Astraで原寸照合。文字焼き込みなし、場面・話者・絵の動作は維持。再照合コマ 8。全コマの再検品ではなく変更箇所の検査。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "sg-12-audio-kokoro-v1-dbf58965969dfaf7",
+        "format": "lines",
+        "verified": true,
+        "review": "R66既存20WAVと現行8コマ・原稿SHAを照合。未閲覧独立二者の全20行原票と別監督全行実聴・同一SHA、固定5役、原稿・同期・権利に合格。15 café/cafe は両者が同じ発音を確認、独立Aは別補足実聴票を保存し元票無改変、行・原稿・WAV SHA・全文限定の綴り例外と回帰検査を通過。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx. Original English dialogue, synthetic voices.",
+        "checkedAt": "2027-01-02T14:50:53+09:00",
+        "assets": [
+          {
+            "lineId": "sg-12-l01",
+            "sceneId": "sg-12-s01",
+            "speaker": "レン",
+            "en": "The same as last time, Maya. Could we sit by the window again?",
+            "ja": "マヤ、この前と同じのを。席もまた窓際でいいですか？",
+            "seconds": 4.053333,
+            "sha256": "c5d4f0f028fd08ef579fadce8b3fb5cb376f2d553de08b21dc045f44c16e7eaa",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l01.wav"
+          },
+          {
+            "lineId": "sg-12-l02",
+            "sceneId": "sg-12-s01",
+            "speaker": "マヤ",
+            "en": "You had two different coffees last time. Which one did you like?",
+            "ja": "この前はコーヒーを二種類飲んだでしょ。どっちがよかった？",
+            "seconds": 3.572,
+            "sha256": "5ab46aeab1320ba77c09868011eb077be2083da5be123ba2b602381c73417ba3",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l02.wav"
+          },
+          {
+            "lineId": "sg-12-l03",
+            "sceneId": "sg-12-s01",
+            "speaker": "レン",
+            "en": "The second one. And we'll need three chairs this time.",
+            "ja": "二杯目のほう。今日は椅子が三つ要るんです。",
+            "seconds": 3.252667,
+            "sha256": "290c96e9d5db53732066a9117dd3ca79e9cebe96a55a5bc47c1e21744d0fe91d",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l03.wav"
+          },
+          {
+            "lineId": "sg-12-l04",
+            "sceneId": "sg-12-s02",
+            "speaker": "マヤ",
+            "en": "Is that as much snow as you get in Tokyo?",
+            "ja": "東京って、雪はそれくらいしか積もらないの？",
+            "seconds": 2.289958,
+            "sha256": "54c169a93a7b1eab324d636b97b62a60f4ada9fb3d170a41b1b17c3de887eca3",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l04.wav"
+          },
+          {
+            "lineId": "sg-12-l05",
+            "sceneId": "sg-12-s02",
+            "speaker": "レン",
+            "en": "There was more. I took this after I'd cleared the pavement.",
+            "ja": "もっとあったんですよ。歩道の雪かきを済ませてから撮ったんです。",
+            "seconds": 3.776,
+            "sha256": "7657c874b092f73b6711ead87addabc31a0f048c430f54f743afab9d661826f2",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l05.wav"
+          },
+          {
+            "lineId": "sg-12-l06",
+            "sceneId": "sg-12-s02",
+            "speaker": "リナ",
+            "en": "What's that little place next door? Is that a restaurant?",
+            "ja": "隣の小さいお店は何？　ごはん食べられるところ？",
+            "seconds": 3.094,
+            "sha256": "66518d80cc00b2cdb2e56b9b5321f1d99d7456b75000b178dbae1720cbbd90bb",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l06.wav"
+          },
+          {
+            "lineId": "sg-12-l07",
+            "sceneId": "sg-12-s03",
+            "speaker": "レン",
+            "en": "They'd know something was up if I came in with you.",
+            "ja": "君と行ったら、ただごとじゃないって思われるな。",
+            "seconds": 3.093333,
+            "sha256": "20f8432c255577985fd8bf353285d72dc819d0f35f775bf93612893de6f779a0",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l07.wav"
+          },
+          {
+            "lineId": "sg-12-l08",
+            "sceneId": "sg-12-s03",
+            "speaker": "リナ",
+            "en": "Do you always eat there alone?",
+            "ja": "いつも一人で食べてるの？",
+            "seconds": 1.764,
+            "sha256": "43fd7cdf0cf73b58c7dde9efd69961b496dbaf5309f51d1fd30b93d43d2daf91",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l08.wav"
+          },
+          {
+            "lineId": "sg-12-l09",
+            "sceneId": "sg-12-s03",
+            "speaker": "レン",
+            "en": "No, but they've never seen me in a clean shirt.",
+            "ja": "いや。きれいなシャツを着ていったことがないんだ。",
+            "seconds": 2.897333,
+            "sha256": "81f5a5906c5d6444c65f3e3ba6c108c5a58ba85e442da275302f345957bb4731",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l09.wav"
+          },
+          {
+            "lineId": "sg-12-l10",
+            "sceneId": "sg-12-s04",
+            "speaker": "リナ",
+            "en": "Check your phone. I sent you the one you asked for.",
+            "ja": "携帯、見て。欲しがってたの、送ったよ。",
+            "seconds": 2.711333,
+            "sha256": "be4b645bae5e406643488bc83116641c777c436cbdd0ec45de569e3c9fca7867",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l10.wav"
+          },
+          {
+            "lineId": "sg-12-l11",
+            "sceneId": "sg-12-s04",
+            "speaker": "レン",
+            "en": "Did you know I closed my eyes on purpose?",
+            "ja": "僕、わざと目を閉じたんだよ。気づいてた？",
+            "seconds": 2.752,
+            "sha256": "6d98cb5082bdd51f528aed0a079803b518d4cd21e125eda97d13995613d937fa",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l11.wav"
+          },
+          {
+            "lineId": "sg-12-l12",
+            "sceneId": "sg-12-s05",
+            "speaker": "リナ",
+            "en": "I was going to say I blinked.",
+            "ja": "私は、まばたきしたって言うつもりだった。",
+            "seconds": 1.688625,
+            "sha256": "8ea769ac9d618b37be104fb776ab656c2692e5c342f207469eadedfe00854642",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l12.wav"
+          },
+          {
+            "lineId": "sg-12-l13",
+            "sceneId": "sg-12-s05",
+            "speaker": "レン",
+            "en": "So why didn’t you tell me that?",
+            "ja": "じゃあ、どうしてそう言わなかったの？",
+            "seconds": 2.090667,
+            "sha256": "4bd9901cc420ae9786c2fa3554bb1b8ae7b3f60ffac46ec74112e249f9061f37",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l13.wav"
+          },
+          {
+            "lineId": "sg-12-l14",
+            "sceneId": "sg-12-s05",
+            "speaker": "リナ",
+            "en": "I thought you might ask me to take it again.",
+            "ja": "撮り直そうって言われたら困るから。",
+            "seconds": 2.115292,
+            "sha256": "d7479a9b50a836e690311eca368a3a9b4deac6e095f3904bfea64850d2263b01",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l14.wav"
+          },
+          {
+            "lineId": "sg-12-l15",
+            "sceneId": "sg-12-s06",
+            "speaker": "ファリド",
+            "en": "Next time you come over, let's go back to that café with the boats.",
+            "ja": "今度来たら、また舟の絵の店に行こうよ。",
+            "seconds": 3.7,
+            "sha256": "815fa46246e9cf2aa76b3ec439742e8b9079d867aa663a80e64fe4f233be6c0d",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l15.wav"
+          },
+          {
+            "lineId": "sg-12-l16",
+            "sceneId": "sg-12-s06",
+            "speaker": "レン",
+            "en": "Will you send me the name? I only know how to get there from the hostel.",
+            "ja": "店の名前、送ってくれる？　宿からの行き方しか分からないんだ。",
+            "seconds": 4.352,
+            "sha256": "3b9e03ae6f0e5e3a0a5e921160f54f2b5f09bc7351741346cbf87f92012a62b7",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l16.wav"
+          },
+          {
+            "lineId": "sg-12-l17",
+            "sceneId": "sg-12-s07",
+            "speaker": "レン",
+            "en": "Lina, can I call you when I get there?",
+            "ja": "リナ、着いたら電話してもいい？",
+            "seconds": 2.57,
+            "sha256": "96d35aeb6cbd25b23ca94e96b29f349042eba1f0d45e907730b77d1ecb4e86e5",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l17.wav"
+          },
+          {
+            "lineId": "sg-12-l18",
+            "sceneId": "sg-12-s07",
+            "speaker": "リナ",
+            "en": "I'll be out on a job. Leave me a message so I can hear your voice.",
+            "ja": "取材に出てるから、留守電に入れてね。声が聞きたいから。",
+            "seconds": 3.893333,
+            "sha256": "9e44742bbb0d08faacd264b7ff01c9872bd5d3d9543b0f718dc3663d58fbda4c",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l18.wav"
+          },
+          {
+            "lineId": "sg-12-l19",
+            "sceneId": "sg-12-s08",
+            "speaker": "ノック",
+            "en": "Save me a seat if you get there first.",
+            "ja": "先に着いたら、僕の席も取っといて。",
+            "seconds": 2.028667,
+            "sha256": "c26dd97aebfc4b5aaedacfe7ea67810e3f65417b44c1e46a713bf2af019db60a",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l19.wav"
+          },
+          {
+            "lineId": "sg-12-l20",
+            "sceneId": "sg-12-s08",
+            "speaker": "レン",
+            "en": "I'd better find out which side of the river you're on.",
+            "ja": "まず、君が川のどっち側にいるか、確かめなきゃな。",
+            "seconds": 3.072,
+            "sha256": "f5c1f91b13c9979ec2c6c3ba742085fa1f6bbef7547c7f803387514366c2af0f",
+            "path": "rewrite/versions/sg-12-audio-kokoro-v1-dbf58965969dfaf7/sg-12-l20.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "sg-12-l01",
+            "sg-12-l02",
+            "sg-12-l03",
+            "sg-12-l04",
+            "sg-12-l05",
+            "sg-12-l06",
+            "sg-12-l07",
+            "sg-12-l08",
+            "sg-12-l09",
+            "sg-12-l10",
+            "sg-12-l11",
+            "sg-12-l12",
+            "sg-12-l13",
+            "sg-12-l14",
+            "sg-12-l15",
+            "sg-12-l16",
+            "sg-12-l17",
+            "sg-12-l18",
+            "sg-12-l19",
+            "sg-12-l20"
+          ],
+          "mediaSha256": "f8c94f5b0eff71b6ac6ee0e7f65930adcb661521231d48a2cdaf0f28ae509287"
+        }
+      }
     },
     "th-01": {
       "scriptSha256": "d475c77a96203de541bef629e9a667fbcc10ab80439f8b0d8cd686ddb205c809",
@@ -33679,7 +33923,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "audio": {
         "version": "ma-11-audio-kokoro-v1-039106abb67692b5",
         "format": "lines",
@@ -33931,7 +34175,10 @@
           ],
           "mediaSha256": "1f98ae7e03fddb7eba4feba6813fb38e38cb1c8a45ce60df390ba495da664b3b"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:59:53+09:00",
+      "publicCommit": "cadeb5c3e93636998df5f23c40a5855af8c9ebad",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#ma-11"
     },
     "ma-12": {
       "scriptSha256": "e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f",
@@ -45333,7 +45580,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "previousManga": [
         {
           "scenes": [
@@ -45846,7 +46093,10 @@
           ],
           "mediaSha256": "4644d5974aaff79bb55500560341e70c753e034d9f1cf1cd61b06b84998525a7"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:59:53+09:00",
+      "publicCommit": "cadeb5c3e93636998df5f23c40a5855af8c9ebad",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#pe-09"
     },
     "pe-06": {
       "scriptSha256": "0ba105fe6f7ca9eab2baf21917eda56aa086419f8808765d69899cd107c47dd4",
@@ -54921,7 +55171,7 @@
     },
     "bo-06": {
       "scriptSha256": "702d6bdd91fd8af4855e64d298974b608f9a7237a828f0a47a722e4029e3c272",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "bo-06-manga-v1",
         "format": "panels",
@@ -55390,7 +55640,10 @@
           ],
           "mediaSha256": "f4550860969004d03a63340f74e4787fb46bf258b8a4065c545da176b2a668b9"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T14:59:53+09:00",
+      "publicCommit": "cadeb5c3e93636998df5f23c40a5855af8c9ebad",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#bo-06"
     },
     "bo-07": {
       "scriptSha256": "4116ec79341e2eac6ceb3af741b82a28a02792baa3e1df9f5ccd380537c85b2d",

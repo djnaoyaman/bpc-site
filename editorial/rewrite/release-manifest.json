@@ -71042,7 +71042,7 @@
     },
     "ma-05": {
       "scriptSha256": "1fa8f58f3ab5ded98fce0a05a733daa905c158649fa49990d3b2e80980c53882",
-      "published": false,
+      "published": true,
       "manga": {
         "version": "ma-05-manga-v1",
         "format": "panels",
@@ -71540,7 +71540,10 @@
           ],
           "mediaSha256": "3c480f8169cbd5bf51c4ad71d0b1359e1ae01c82f27d0f5cf160524fa8ca80fc"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-03T01:01:54+09:00",
+      "publicCommit": "47139167bcc9f0b7e016f5b462b2f5d771826ba9",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#ma-05"
     },
     "ma-09": {
       "scriptSha256": "6d205d2cc224609900fed08f5a6adc715f8ba25f0fc48d2f19e873517688f3e5",

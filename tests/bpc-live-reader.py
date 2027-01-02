@@ -66,6 +66,27 @@ def permitted(route):
     else:
         route.abort()
 
+def verify_full_audio(request,engine,eid,asset,src):
+    # Retry only transient HTTP responses on the unchanged URL. A bad SHA,
+    # partial response, redirect or wrong media type fails immediately.
+    for attempt in range(3):
+        full=request.get(src,max_redirects=0,timeout=20000)
+        try:
+            info=(engine,eid,asset['lineId'],src,full.status,full.url,
+                  full.headers.get('content-range'),full.headers.get('content-type'))
+            assert full.url==src,info
+            if full.status in (408,429,500,502,503,504) and attempt<2:
+                print('BPC transient full audio GET',info,attempt+1,flush=True)
+                time.sleep((1,3)[attempt])
+                continue
+            assert full.status==200 and 'content-range' not in full.headers,info
+            assert full.headers.get('content-type','').split(';')[0].startswith('audio/'),info
+            assert hashlib.sha256(full.body()).hexdigest()==asset['sha256'],(info,'audio SHA')
+            return
+        finally:
+            full.dispose()
+
+
 def exercise(page, locator, seconds):
     # A trusted click starts actual HTMLMediaElement playback from Pages. Muted; no audible claim.
     locator.evaluate('''(a,seconds)=>{
@@ -98,7 +119,7 @@ changed_audio = {i for i,x in manifest.items() if x.get('audio') and
 # Recheck all eight on the first push after the result aggregation failure.
 replay = {'in-09','tr-05','tr-07','vn-06','np-01','np-02','np-03','np-06'} if base == '8815b2ed8e79bcf7b9f8b3d2a2e4604b2b716610' else set()
 # A test-only repair still needs both engines to replay every pending release.
-if base in {'5542d0d449dc98b002f61f404a931d67b21aeae8','6c584a41f83f6cfa6622869f78c5629355e8d66e'}:
+if base in {'0a1fd0619d5d3c5c93ddad26946cd91121054d4f','5542d0d449dc98b002f61f404a931d67b21aeae8','6c584a41f83f6cfa6622869f78c5629355e8d66e'}:
     replay.update(eid for eid, e in manifest.items() if e.get('audio') and not e['published'])
     # Preserve the previous job's coverage of the newly registered episodes.
     changed_audio.update({'in-08','in-10','np-05','np-07','np-08','np-09','np-10','np-11'})
@@ -422,12 +443,7 @@ def verify_reader(engine, group):
                 # Media elements may request one byte range. Check the complete object separately.
                 asset=manifest[eid]['audio']['assets'][j]
                 assert asset['lineId']==clips[j]['lineId'] and asset['path']=='rewrite/'+clips[j]['path']
-                full=context.request.get(src,max_redirects=0,timeout=20000)
-                try:
-                    assert full.status==200 and full.url==src and 'content-range' not in full.headers,(eid,j)
-                    assert hashlib.sha256(full.body()).hexdigest()==asset['sha256'],(eid,j,'audio SHA')
-                finally:
-                    full.dispose()
+                verify_full_audio(context.request,engine,eid,asset,src)
                 played+=1
         page.goto(READ+'#sg-01',wait_until='domcontentloaded')
         page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-01']['title'])

@@ -100,7 +100,24 @@ audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda 
 samples = set(audio_ids[:1]+audio_ids[-1:])
 selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-06','th-04','th-05','th-07','pe-07','pe-08','pe-09','pe-10'} | changed_manga | changed_audio | samples,
                    key=lambda i:byid[i]['number'])
-def verify_reader(engine):
+def playback_groups(ids, changes, releases, before):
+    # Keep the original order within each isolated reader. Balance by recorded duration.
+    full = {eid for eid in changes if releases[eid].get('audio') != before.get(eid, {}).get('audio')}
+    if len(full) < 6:
+        return [ids]
+    estimated = {eid: sum(c['seconds'] for c in releases[eid]['audio']['assets']) for eid in full}
+    lanes = [[], []]
+    cost = [0, 0]
+    for eid in sorted(ids, key=lambda x: -estimated.get(x, 0)):
+        j = 0 if cost[0] <= cost[1] else 1
+        lanes[j].append(eid)
+        cost[j] += estimated.get(eid, 5)
+    groups = [[eid for eid in ids if eid in lane] for lane in lanes]
+    assert all(groups) and sorted(groups[0] + groups[1]) == sorted(ids)
+    return groups
+
+
+def verify_reader(engine, group):
     # A Playwright instance and all of its handles belong to one worker only.
     with sync_playwright() as pw:
         browser = getattr(pw,engine).launch()
@@ -143,7 +160,7 @@ def verify_reader(engine):
             page.locator('.edition-grid').wait_for()
             assert page.locator('.edition-grid a').evaluate_all("ns=>ns.map(n=>n.hash.slice(1))")==editions
         panels=played=lines_checked=0
-        for eid in selection:
+        for eid in group:
             ep=byid[eid]
             page.goto(READ+'#'+eid,wait_until='domcontentloaded',timeout=30000)
             page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=ep['title'])
@@ -378,12 +395,23 @@ def verify_reader(engine):
         page.wait_for_function("title=>document.querySelector('.episode-heading h1')?.textContent===title",arg=byid['sg-01']['title'])
         assert page.url==READ+'#sg-01'
         assert not errors,errors
-        print(f'PASS public BPC {engine}: exact {SHA}, 332 IDs, {len(selection)} episode DOMs, {panels} decoded panels, {lines_checked} audio mappings, {played} actual media play + full SHA tests (NOT audible review)',flush=True)
         context.close(); browser.close()
+        return group, panels, lines_checked, played
 
-# Only immutable inputs are shared. Propagate failures from either engine to CI.
+
+def verify_all():
+    groups = playback_groups(selection, changed_audio, manifest, previous)
+    engines = ('chromium', 'webkit')
+    # Every worker owns a browser, context and page. Fail the job on any exception.
+    with ThreadPoolExecutor(max_workers=len(groups) * len(engines)) as workers:
+        checks = {engine: [workers.submit(verify_reader, engine, group) for group in groups]
+                  for engine in engines}
+        for engine, futures in checks.items():
+            results = [f.result() for f in futures]
+            assert sorted(eid for group, *_ in results for eid in group) == sorted(selection)
+            panels, lines_checked, played = (sum(row[i] for row in results) for i in (1, 2, 3))
+            print(f'PASS public BPC {engine}: exact {SHA}, 332 IDs, {len(selection)} episode DOMs, {panels} decoded panels, {lines_checked} audio mappings, {played} actual media play + full SHA tests (NOT audible review)', flush=True)
+
+
 if __name__ == '__main__':
-    with ThreadPoolExecutor(max_workers=2) as workers:
-        checks = [workers.submit(verify_reader, name) for name in ('chromium', 'webkit')]
-        for check in checks:
-            check.result()
+    verify_all()

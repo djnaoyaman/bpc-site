@@ -148,6 +148,12 @@ ORTHOGRAPHY = {
 
 # R143: independent full-line supplemental listening, exact SHA-bound English spelling/reduction only.
 R143_ORTHOGRAPHY = {
+    ('np-06-l16', 'ad707fd1da3868f669c240208ae78afbc4eb3014921bd3ab8544c954b3e0bc7f', 'ee7450fcc176307b160c28cd25768b3ad50ec1262251ea02b5680159f196723b'): (('Do you wanna borrow my eraser?', 'Do you want to borrow my eraser?'),),
+    ('np-02-l11', '34f470082fcc5fa766a2ba0baf4bf45b681095ce6d5c5710142885c5e740c80d', '5ccb064f8f3da6e3a1cc2c2d1688957baf13130ae03802656a86f24b249ef258'): (('They belong to the tea house now. I gave them to her last year.', 'They belong to the teahouse now. I gave them to her last year.'),),
+    ('np-02-l10', '34f470082fcc5fa766a2ba0baf4bf45b681095ce6d5c5710142885c5e740c80d', 'b4f23ce525039fa3b6a4a773af5a9c04e66f89c113c7066ead73168217a8586f'): (('Oh, are these yours? I thought they belonged to the tea house.', 'Oh, are these yours? I thought they belonged to the teahouse.'),),
+    ('vn-06-l17', '31ccd5cf576876c55ce0db193571c2d4f434e3649a64e1b7db43cdd78acb888d', 'afc7814566aa91a5b455679539b6bb87006b58739605f95dc7b4daf53f1760aa'): (('Is yellow your favorite color?', 'Is yellow your favourite colour?'),),
+    ('tr-05-l11', '0f65858296862ad433133208eacd6b618c68fe53eba013063427803175d797c0', '47de888dadb7f34c0e51f1652263be681ff592e57d8138297782eb0c8d3b1ff4'): (('What kind of things does Lena like to photograph?', 'What kind of things does Lina like to photograph?'),),
+    ('tr-05-l06', '0f65858296862ad433133208eacd6b618c68fe53eba013063427803175d797c0', 'b0276394710602ffb81b8ecf2a56a001fe774de508183aec3cfc7d6139242904'): (('And where does Lena sit? The one who just texted you.', 'And where does Lina sit? The one who just texted you.'),),
     ('in-03-l07', 'dc9da9a0ec0bf7b82fdf183169c05c52616e0813c78b1c5a4bf5de7fe08a3242', '419c8d39c39d8f9e7d46e444c09abeb6d5a3bff01d09b65a142edc75ec6f5770'): (('Wanna switch seats?', 'Want to switch seats?'),),
     # R145: only these complete readings, bound to script and recording after three rechecks.
     ('in-01-l09', '382211a5232c11b05232aaca68a9594739e8470d70a6fc653e9714340a29b34e', '3942a70e2745375c7b581fd44f40f9468f618da07636abb2d9ad8fa45013a72f'): (("That's what I wanna find out. Come and ask with me.", "That's what I want to find out. Come and ask with me."),),

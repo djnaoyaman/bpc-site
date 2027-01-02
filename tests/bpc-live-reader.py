@@ -70,7 +70,17 @@ def verify_full_audio(request,engine,eid,asset,src):
     # Retry only transient HTTP responses on the unchanged URL. A bad SHA,
     # partial response, redirect or wrong media type fails immediately.
     for attempt in range(3):
-        full=request.get(src,max_redirects=0,timeout=20000)
+        try:
+            full=request.get(src,max_redirects=0,timeout=20000)
+        except PlaywrightError as exc:
+            # A connection reset before response headers has no HTTP status.
+            reason = str(exc).splitlines()[0]
+            if attempt == 2 or not re.search(r'\bECONNRESET\b', reason):
+                raise
+            print('BPC reset before full audio response', engine, eid,
+                  asset['lineId'], src, reason, attempt + 1, flush=True)
+            time.sleep((1,3)[attempt])
+            continue
         try:
             info=(engine,eid,asset['lineId'],src,full.status,full.url,
                   full.headers.get('content-range'),full.headers.get('content-type'))
@@ -123,6 +133,10 @@ if base in {'0a1fd0619d5d3c5c93ddad26946cd91121054d4f','5542d0d449dc98b002f61f40
     replay.update(eid for eid, e in manifest.items() if e.get('audio') and not e['published'])
     # Preserve the previous job's coverage of the newly registered episodes.
     changed_audio.update({'in-08','in-10','np-05','np-07','np-08','np-09','np-10','np-11'})
+# Always cover pending audio, including test-only fixes after a deployed release.
+replay.update(eid for eid, e in manifest.items() if e.get('audio') and not e['published'])
+if base == '2cf823129713b41683835f5ae60b29893b2c1dd8':
+    changed_audio.update({'np-04','np-12','tr-08','tr-09','tr-10','tr-11','tr-12','eg-02'})
 changed_audio.update(replay)
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.

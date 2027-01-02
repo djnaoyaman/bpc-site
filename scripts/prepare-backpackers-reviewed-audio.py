@@ -376,7 +376,10 @@ def self_test():
         assert heard_matches(row, clip)
         for field in ('lineId','scriptSha256','sha256','en'):
             assert not heard_matches(row, {**clip,field:'different'})
-        assert not heard_matches({'heard':actual.replace('Yusuf','Joseph')},clip)
+        # Every fixture must actually mutate the heard text, including contractions.
+        changed = 'Unrelated ' + actual
+        assert heard(changed) != heard(actual)
+        assert not heard_matches({'heard':changed},clip)
         assert not heard_matches({'heard':actual+' extra'},clip)
     assert not heard_matches({'heard':'You could have gone.'},{'en':"You could've gone."})
     for eid in ('kh-06','kh-07','kh-10'):

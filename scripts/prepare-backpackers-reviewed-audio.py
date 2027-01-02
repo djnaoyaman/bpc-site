@@ -205,6 +205,7 @@ R143_ORTHOGRAPHY = {
     ('vn-03-l11', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', '0c61f6ed7d6ff49a0608fdc51fd845b9a5fe314924f7dc7648d2b7678123c806'): (("Call me and we'll speak to Lin together.", "Call me, and we'll speak to Linh together."), ("Call me and we'll speak to Lynn together.", "Call me, and we'll speak to Linh together.")),
     ('vn-03-l14', 'f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649', 'da94a5e1c89a0983c350cbb78c65b0b382174b55520d57333d5a4d876263b733'): (("Don't leave the box with someone you haven't agreed on with Lin.", "Don't leave the box with someone you haven't agreed on with Linh."), ("Don't leave the box with someone you haven't agreed on with Lynn.", "Don't leave the box with someone you haven't agreed on with Linh.")),
     ('vn-08-l09', '3989ddf5101e8338e5a4deb2a9981c7b3c18b8ae3da5b826e1a94b88ac7646fc', '98d58339f7161c6bef5398d4297b870effb1caf86c98aa7dcd9f6d0c0e25209a'): (("Then he should've brought them in sooner.", 'Then he should have brought them in sooner.'),),
+    ('sn-03-l05', 'a49071d38c5e00d021fcea329b958433635f950a82a915b28af20e79f61cc211', 'fee71fe121890fb66733625a957c02e074ad6601a2fa9d1fa932d50dbfbaff6c'): (('I could have sworn that last one was you.', "I could've sworn that last one was you."),),
 }
 
 

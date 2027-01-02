@@ -75133,93 +75133,93 @@
       "scriptSha256": "edbbfc04b8abd4a36824092d3069a4f9722fdf6235161873ce2f1779e36152c0",
       "published": false,
       "manga": {
-        "version": "sn-05-manga-v1",
+        "version": "sn-05-manga-v2",
         "format": "panels",
         "verified": true,
-        "checkedAt": "2027-01-02T23:47:04+09:00",
+        "checkedAt": "2027-01-02T23:56:24+09:00",
         "source": "本作の既刊人物と設定を用いた独自作画。全12枚を原寸のまま可逆変換。",
-        "review": "第187話、紙人形を作る夜。独立二者が原寸と前後の台本を照合。五人の室内用四面図と既刊の服色・顔を比較し、木枠、糸、魚の尾、水の器、二箱の連続を確認。",
+        "review": "室内の五人の四面図と全12場を照合。第9場は左肩から前腕、掌へ追い、親指が顔の側、小指が窓の側に来るように描き直した。独立二者と監督が前後の器、携帯、台詞と照合。",
         "assets": [
           {
             "panel": 1,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-01.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-01.webp",
             "sha256": "b3adedfcb7c93489e06af4ed78127e90866a785547e61075282bb0fe720e3834",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 2,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-02.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-02.webp",
             "sha256": "62f72fcdcb5b80ec40994684e93fc235806d401e753348910332926f8577bc61",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 3,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-03.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-03.webp",
             "sha256": "2cbe01e145bcc5be4ce4f65046b6744d4d74cba61d7e3f16413b7913c17282c7",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 4,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-04.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-04.webp",
             "sha256": "208765d11de38715de0f98e57a2ac4ed9a3af648866d81916b5b6b696a604cff",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 5,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-05.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-05.webp",
             "sha256": "7f730de1fd2818bddd6a993ece332eed888c0f1fbaef28cebd4c95e43fa1a43f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 6,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-06.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-06.webp",
             "sha256": "fb29290f74ec91a9d424b03a58b33fbf1d51d1652f684e6faa43636de474fa03",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 7,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-07.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-07.webp",
             "sha256": "91e6b5c563b31ff4a2d1f42dfcfa9ec99327fc9ba85949d85f0d46ba8d1cc484",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 8,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-08.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-08.webp",
             "sha256": "aa47b9db8a556bc33885ddfc8ec2d91d7c95197610923031957288565ee84c7f",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 9,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-09.webp",
-            "sha256": "d2eefb14c7e67b7be5145917a97e625ba11b16cc9d2e0dfd777bd876863339a4",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-09.webp",
+            "sha256": "4dabd4eb4088fc87ee3131331b91873041de972ad657c2dd3c6c2bae475a9e14",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 10,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-10.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-10.webp",
             "sha256": "a22f5f1da5cebdcb564c624b3489b53a474f31c0a6b39fba7baaea229716b42c",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 11,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-11.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-11.webp",
             "sha256": "7437b5a821fa66905e002d606ad35da81ebe764a9a71fedcab4883c6b5014c48",
             "width": 1536,
             "height": 1024
           },
           {
             "panel": 12,
-            "path": "rewrite/versions/sn-05-manga-v1/panel-12.webp",
+            "path": "rewrite/versions/sn-05-manga-v2/panel-12.webp",
             "sha256": "603417e318a7bbc70612508fc80bb981088368a14974953127e6d68487d7ea02",
             "width": 1536,
             "height": 1024
@@ -75301,9 +75301,9 @@
         ],
         "artDirection": {
           "revision": "noir-r16",
-          "version": "sn-05-manga-v1",
+          "version": "sn-05-manga-v2",
           "status": "pass",
-          "checkedAt": "2027-01-02T23:47:04+09:00",
+          "checkedAt": "2027-01-02T23:56:24+09:00",
           "panelsReviewed": [
             1,
             2,
@@ -75318,7 +75318,7 @@
             11,
             12
           ],
-          "notes": "第187話、紙人形を作る夜。独立二者が原寸と前後の台本を照合。五人の室内用四面図と既刊の服色・顔を比較し、木枠、糸、魚の尾、水の器、二箱の連続を確認。",
+          "notes": "室内の五人の四面図と全12場を照合。第9場は左肩から前腕、掌へ追い、親指が顔の側、小指が窓の側に来るように描き直した。独立二者と監督が前後の器、携帯、台詞と照合。",
           "references": [
             "sn-01-manga-v1",
             "sn-02-manga-v1"
@@ -75366,7 +75366,7 @@
             },
             {
               "panel": 9,
-              "notes": "水から離れた手、口をすぼめたチャーリー、笑う二人。両膝と袖口の輪郭を確認。"
+              "notes": "左肘から上げた手のひらの親指は顔の側。伏せた携帯と水の器を残し、チャーリーが口で鳴らした直後の笑いを描いた。"
             },
             {
               "panel": 10,
@@ -75388,7 +75388,7 @@
         "format": "lines",
         "verified": true,
         "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
-        "review": "独立二者と別監督が全26行を実聴。既刊の五役を継続し、イドリサの第20行は再収録版。第1・3場は修正画で再照合し、画面外の返答を区別した。",
+        "review": "独立二者と別監督が全26行を実聴。既刊の五役を継続し、イドリサの第20行は再収録版。第1・3場は修正画で再照合し、画面外の返答を区別した。 第9場の第19・20行は新版のレンとイドリサに対応。全26行の音源と話者は変更なし。",
         "assets": [
           {
             "lineId": "sn-05-l01",
@@ -75651,7 +75651,7 @@
             "path": "rewrite/versions/sn-05-audio-kokoro-v1-8c8fdc5c94865261/sn-05-l26.wav"
           }
         ],
-        "checkedAt": "2027-01-02T23:47:04+09:00",
+        "checkedAt": "2027-01-02T23:56:24+09:00",
         "offscreenLines": [
           "sn-05-l02",
           "sn-05-l09",
@@ -75696,9 +75696,262 @@
             "sn-05-l25",
             "sn-05-l26"
           ],
-          "mediaSha256": "df0ea83a3cbbefd12176309a8842a8a2d5ca67d9ee83c5ea311c31ba5d8f9a3f"
+          "mediaSha256": "896b08b8f2bf3f2cd7329c4cc21f1193054f6b725d60eb2a177f7c6a3602bf20"
         }
-      }
+      },
+      "previousManga": [
+        {
+          "version": "sn-05-manga-v1",
+          "format": "panels",
+          "verified": false,
+          "checkedAt": "2027-01-02T23:47:04+09:00",
+          "source": "本作の既刊人物と設定を用いた独自作画。全12枚を原寸のまま可逆変換。",
+          "review": "第9場の左の掌の親指が逆。初回確認の対象から外し、新版に差し替え。",
+          "assets": [
+            {
+              "panel": 1,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-01.webp",
+              "sha256": "b3adedfcb7c93489e06af4ed78127e90866a785547e61075282bb0fe720e3834",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 2,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-02.webp",
+              "sha256": "62f72fcdcb5b80ec40994684e93fc235806d401e753348910332926f8577bc61",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 3,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-03.webp",
+              "sha256": "2cbe01e145bcc5be4ce4f65046b6744d4d74cba61d7e3f16413b7913c17282c7",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 4,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-04.webp",
+              "sha256": "208765d11de38715de0f98e57a2ac4ed9a3af648866d81916b5b6b696a604cff",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 5,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-05.webp",
+              "sha256": "7f730de1fd2818bddd6a993ece332eed888c0f1fbaef28cebd4c95e43fa1a43f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 6,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-06.webp",
+              "sha256": "fb29290f74ec91a9d424b03a58b33fbf1d51d1652f684e6faa43636de474fa03",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 7,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-07.webp",
+              "sha256": "91e6b5c563b31ff4a2d1f42dfcfa9ec99327fc9ba85949d85f0d46ba8d1cc484",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 8,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-08.webp",
+              "sha256": "aa47b9db8a556bc33885ddfc8ec2d91d7c95197610923031957288565ee84c7f",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 9,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-09.webp",
+              "sha256": "d2eefb14c7e67b7be5145917a97e625ba11b16cc9d2e0dfd777bd876863339a4",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 10,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-10.webp",
+              "sha256": "a22f5f1da5cebdcb564c624b3489b53a474f31c0a6b39fba7baaea229716b42c",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 11,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-11.webp",
+              "sha256": "7437b5a821fa66905e002d606ad35da81ebe764a9a71fedcab4883c6b5014c48",
+              "width": 1536,
+              "height": 1024
+            },
+            {
+              "panel": 12,
+              "path": "rewrite/versions/sn-05-manga-v1/panel-12.webp",
+              "sha256": "603417e318a7bbc70612508fc80bb981088368a14974953127e6d68487d7ea02",
+              "width": 1536,
+              "height": 1024
+            }
+          ],
+          "scenes": [
+            [
+              {
+                "panel": 1,
+                "alt": "チャーリーが掲げる影絵の腕が木枠を越え、頬杖をついたレンの顔に届きそうになる。"
+              }
+            ],
+            [
+              {
+                "panel": 2,
+                "alt": "アワが継ぎ目だらけの台本に描いた両岸の手をレンに見せる。"
+              }
+            ],
+            [
+              {
+                "panel": 3,
+                "alt": "アワとレンが向き合い、貼り合わせた台本の上で黄色い糸の両端をつまむ。"
+              }
+            ],
+            [
+              {
+                "panel": 4,
+                "alt": "ビンタが用意した三つの箱の一つに、広告から切った魚が入っている。"
+              }
+            ],
+            [
+              {
+                "panel": 5,
+                "alt": "チャーリーが指のように細く分かれた尾を明かりに透かす。"
+              }
+            ],
+            [
+              {
+                "panel": 6,
+                "alt": "洗濯ばさみに引っかかった尾とアワの指先が幕の上でつながる。"
+              }
+            ],
+            [
+              {
+                "panel": 7,
+                "alt": "レンとチャーリーの前で手の影が魚を見送る。"
+              }
+            ],
+            [
+              {
+                "panel": 8,
+                "alt": "イドリサが水に指を入れる。携帯を伏せたレンは膝を抱える。"
+              }
+            ],
+            [
+              {
+                "panel": 9,
+                "alt": "水から手を離したイドリサと、口をすぼめて音をまねるチャーリー。"
+              }
+            ],
+            [
+              {
+                "panel": 10,
+                "alt": "二匹の淡い写しの手前で、アワが濃い色の魚を台紙に載せる。"
+              }
+            ],
+            [
+              {
+                "panel": 11,
+                "alt": "二本の人さし指が向き合う古い台本の継ぎ目に、太い親指の切り抜きが重なる。"
+              }
+            ],
+            [
+              {
+                "panel": 12,
+                "alt": "片付いた机の向こうで、首に手を当てたチャーリーがレンに声をかける。"
+              }
+            ]
+          ],
+          "artDirection": {
+            "revision": "noir-r16",
+            "version": "sn-05-manga-v1",
+            "status": "recheck",
+            "checkedAt": "2027-01-02T23:47:04+09:00",
+            "panelsReviewed": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "notes": "第187話、紙人形を作る夜。独立二者が原寸と前後の台本を照合。五人の室内用四面図と既刊の服色・顔を比較し、木枠、糸、魚の尾、水の器、二箱の連続を確認。",
+            "references": [
+              "sn-01-manga-v1",
+              "sn-02-manga-v1"
+            ],
+            "axes": {
+              "linework": "pass",
+              "palette": "pass",
+              "anatomy": "pass",
+              "identity": "pass",
+              "composition": "pass",
+              "continuity": "pass"
+            },
+            "panelNotes": [
+              {
+                "panel": 1,
+                "notes": "木枠から出る指と頬杖の間に余白。人形を支える棒の根元まで読める。"
+              },
+              {
+                "panel": 2,
+                "notes": "継ぎ目と描かれた二本の人さし指の間に隙間。窓外の橋が島の宿を示す。"
+              },
+              {
+                "panel": 3,
+                "notes": "両者のつまむ糸を台本まで追える。声を止めた後の視線を表情で残す。"
+              },
+              {
+                "panel": 4,
+                "notes": "三つの空き箱と広告の魚。アワは継ぎ目を指し、本文の親指でこする前の動きと読む。"
+              },
+              {
+                "panel": 5,
+                "notes": "四つに分かれる尾を灯りの下に置く。腕を伸ばす途上の曲がった肘が見える。"
+              },
+              {
+                "panel": 6,
+                "notes": "一番下の尾、幕上の指、木の洗濯ばさみが一点に集まる。"
+              },
+              {
+                "panel": 7,
+                "notes": "両端のレンとチャーリーの間で開く手。魚を追う視線を幕の上に戻す。"
+              },
+              {
+                "panel": 8,
+                "notes": "指が触れた器の波紋、伏せた携帯と抱えた膝を同じ高さに置く。"
+              },
+              {
+                "panel": 9,
+                "notes": "水から離れた手、口をすぼめたチャーリー、笑う二人。両膝と袖口の輪郭を確認。"
+              },
+              {
+                "panel": 10,
+                "notes": "濃い一匹と薄い二匹で型紙を区別し、三匹の尾の曲がりを変える。"
+              },
+              {
+                "panel": 11,
+                "notes": "指先の隙間の少し下に太い親指の手形。鋏を閉じ、紙の端をめくる。"
+              },
+              {
+                "panel": 12,
+                "notes": "片付いた机の奥に二箱。小声で頼むチャーリーと背中を向けたレンの距離を保つ。"
+              }
+            ]
+          }
+        }
+      ]
     }
   }
 }

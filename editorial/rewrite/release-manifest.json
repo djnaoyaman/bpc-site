@@ -24726,7 +24726,226 @@
           ],
           "review": "R54 GPT-6.3 Astra 原画・台本照合。扇風機を思い出として使う客の話を最後まで聞く選択を明示。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "vn-01-audio-kokoro-v1-82d46fc27aad3125",
+        "format": "lines",
+        "verified": true,
+        "review": "R144 独立二者と別監督が全台詞の実音・発音・演技・画と同期を確認。R70由来の原本、正本と各コマのSHA、地域配役、権利、原票と現行validatorを照合。屋台の店主04/06を声量と間のため別声で修復し三者再聴合格。他16行の音源不変。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "checkedAt": "2027-01-02T18:45:29+09:00",
+        "assets": [
+          {
+            "lineId": "vn-01-l01",
+            "sceneId": "vn-01-s01",
+            "speaker": "レン",
+            "en": "Is this the right way to eat it?",
+            "ja": "こうやって食べればいいですか？",
+            "seconds": 2.005333,
+            "sha256": "d03a81f927f013a40e64eab515ae5709ebda1f412902ab3865c5972cb583f32f",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l01.wav"
+          },
+          {
+            "lineId": "vn-01-l02",
+            "sceneId": "vn-01-s01",
+            "speaker": "客",
+            "en": "Try a little lime. See if you like it.",
+            "ja": "ライムを少し入れてみて。口に合うかな。",
+            "seconds": 2.067333,
+            "sha256": "02db26d2f5118ec42f1866e09566323144e824602f119d1043fe67a9409f51e9",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l02.wav"
+          },
+          {
+            "lineId": "vn-01-l03",
+            "sceneId": "vn-01-s02",
+            "speaker": "レン",
+            "en": "Do you get the same customers every morning?",
+            "ja": "毎朝、同じお客さんが来るんですか？",
+            "seconds": 2.709333,
+            "sha256": "3048f0e6b993a0368901ad349a5f2cda1cd0f1d4f3474c4c80e435450df266d3",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l03.wav"
+          },
+          {
+            "lineId": "vn-01-l04",
+            "sceneId": "vn-01-s02",
+            "speaker": "店主",
+            "en": "Most days. They know which seat they like.",
+            "ja": "だいたいね。好きな席も決まってるのよ。",
+            "seconds": 2.069333,
+            "sha256": "74b01c7c57a11cea306e70690cf2b208d9bc8c7a362fb7273851f252fdb84f77",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l04.wav"
+          },
+          {
+            "lineId": "vn-01-l05",
+            "sceneId": "vn-01-s03",
+            "speaker": "レン",
+            "en": "I'm looking for a sewing machine repair shop. Do you know Ha?",
+            "ja": "ミシンの修理店を探していて。ハーさんって、ご存じですか？",
+            "seconds": 4.032,
+            "sha256": "cd6f04cf584ec685fcb936a4b989dc3e3fe9a7919082776936b052a1c2ce65ed",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l05.wav"
+          },
+          {
+            "lineId": "vn-01-l06",
+            "sceneId": "vn-01-s03",
+            "speaker": "店主",
+            "en": "Just past the next corner. If the door is closed, knock.",
+            "ja": "次の角を過ぎたところよ。戸が閉まってたらノックしてね。",
+            "seconds": 3.528,
+            "sha256": "b70be54fc725fbda876bae058409af436a196f7b40ce8a2c444d6f7a7dbdf188",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l06.wav"
+          },
+          {
+            "lineId": "vn-01-l07",
+            "sceneId": "vn-01-s04",
+            "speaker": "ハー",
+            "en": "Do you know anything about these old machines?",
+            "ja": "こういう古い機械、何か知ってるかい？",
+            "seconds": 2.796667,
+            "sha256": "ba0116d8c2bf2b071e3e3f70e1593bed3a3ca7ab34412b16cadfa55db8d8ae19",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l07.wav"
+          },
+          {
+            "lineId": "vn-01-l08",
+            "sceneId": "vn-01-s04",
+            "speaker": "レン",
+            "en": "A little. I repair things back home, but I've never worked on one like this.",
+            "ja": "少しは。地元で修理をしていますが、こんなのは扱ったことがないんです。",
+            "seconds": 4.836667,
+            "sha256": "13f33deb81d2c3a39ba1f37a203661e218e3eb045e89414a3a786b5f52bc2117",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l08.wav"
+          },
+          {
+            "lineId": "vn-01-l09",
+            "sceneId": "vn-01-s05",
+            "speaker": "レン",
+            "en": "Would you mind if I watched for a while?",
+            "ja": "しばらく見ていてもいいですか？",
+            "seconds": 2.602667,
+            "sha256": "be0ea9b14b539c254ce21e411dfb95bb038991b6e7524842bd307803d977cd08",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l09.wav"
+          },
+          {
+            "lineId": "vn-01-l10",
+            "sceneId": "vn-01-s05",
+            "speaker": "ハー",
+            "en": "Sure. But first, let's have some coffee.",
+            "ja": "いいとも。だがまずコーヒーを飲もう。",
+            "seconds": 2.447292,
+            "sha256": "0c85ff177ae2397e042e3cf708f5a51ca49be74b56d8b10dbb8ea5f49a308193",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l10.wav"
+          },
+          {
+            "lineId": "vn-01-l11",
+            "sceneId": "vn-01-s06",
+            "speaker": "ハー",
+            "en": "How long have you had it?",
+            "ja": "これはどれくらい使ってますか？",
+            "seconds": 1.835333,
+            "sha256": "a87ad0c82ed324bf422c72a2477b242c8d70301c703b1f65400541b4767be805",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l11.wav"
+          },
+          {
+            "lineId": "vn-01-l12",
+            "sceneId": "vn-01-s06",
+            "speaker": "客",
+            "en": "Since my son was little. I'd like to keep it if I can.",
+            "ja": "息子が小さかった時から。できれば使い続けたいの。",
+            "seconds": 3.006625,
+            "sha256": "afddd9a5edff1e0af5cb0365a6744e77766523d0d86e3a10a512bbe5e641edba",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l12.wav"
+          },
+          {
+            "lineId": "vn-01-l13",
+            "sceneId": "vn-01-s07",
+            "speaker": "ハー",
+            "en": "Sometimes the machine comes back before the person does.",
+            "ja": "時々、持ち主より先に機械が戻ってくるんだ。",
+            "seconds": 3.308667,
+            "sha256": "3a1f42113748d405022aeed9b7fcf83ab0ac04010f414aca4f93f398f8c4399e",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l13.wav"
+          },
+          {
+            "lineId": "vn-01-l14",
+            "sceneId": "vn-01-s07",
+            "speaker": "レン",
+            "en": "My friend says something like that, too. You two should meet.",
+            "ja": "友人も似たようなことを言います。二人に会ってほしいな。",
+            "seconds": 3.814667,
+            "sha256": "2eead776e7ab407daf8b027dd6f5e1ad3a588891b8448df80800a9431e76120e",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l14.wav"
+          },
+          {
+            "lineId": "vn-01-l15",
+            "sceneId": "vn-01-s08",
+            "speaker": "レン",
+            "en": "Do you always ask people how they use things before you repair them?",
+            "ja": "直す前に、いつも使い方を聞くんですか？",
+            "seconds": 4.287292,
+            "sha256": "ec3c14448d293f1c3965f767fe02f643d0cbf3a3eb580dfb6a2a99b9a1de80cf",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l15.wav"
+          },
+          {
+            "lineId": "vn-01-l16",
+            "sceneId": "vn-01-s08",
+            "speaker": "ハー",
+            "en": "Otherwise I'd be fixing the object, not the problem.",
+            "ja": "そうしなきゃ、物は直せても困りごとは直せないだろ。",
+            "seconds": 3.061333,
+            "sha256": "6b3a8ea290222411522f2ab0e3827ded6a002cdc320db34fc5024d8d00c1aa92",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l16.wav"
+          },
+          {
+            "lineId": "vn-01-l17",
+            "sceneId": "vn-01-s09",
+            "speaker": "レン",
+            "en": "What time should I come back in the morning?",
+            "ja": "明日の朝、何時に来ればいいですか？",
+            "seconds": 2.527333,
+            "sha256": "99595f7667ba4a699a3dfadf04d645a172eb2ead8db11f480aa12310544f424a",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l17.wav"
+          },
+          {
+            "lineId": "vn-01-l18",
+            "sceneId": "vn-01-s09",
+            "speaker": "ハー",
+            "en": "When you've had your noodles.",
+            "ja": "麺を食べ終わったらおいで。",
+            "seconds": 1.879333,
+            "sha256": "2bd11fc0c16406d6baebdef794475784a43f0849fedc699af242561570d11944",
+            "path": "rewrite/versions/vn-01-audio-kokoro-v1-82d46fc27aad3125/vn-01-l18.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "vn-01-l01",
+            "vn-01-l02",
+            "vn-01-l03",
+            "vn-01-l04",
+            "vn-01-l05",
+            "vn-01-l06",
+            "vn-01-l07",
+            "vn-01-l08",
+            "vn-01-l09",
+            "vn-01-l10",
+            "vn-01-l11",
+            "vn-01-l12",
+            "vn-01-l13",
+            "vn-01-l14",
+            "vn-01-l15",
+            "vn-01-l16",
+            "vn-01-l17",
+            "vn-01-l18"
+          ],
+          "mediaSha256": "8be71972e9360daed3357ab2541b95d1d389c7e5a194f160dd083f882380b0de"
+        }
+      }
     },
     "vn-02": {
       "scriptSha256": "16c668fcfdff993efc73b890a27f3a0678871542e6cd0a37aaee73599b75b02c",
@@ -24938,7 +25157,237 @@
           ],
           "review": "R54 GPT-6.3 Astra 原画・台本照合。撮影→切り出すか迷う→東京へ送る、の順序に修正。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "vn-02-audio-kokoro-v1-0e2ae09ced843524",
+        "format": "lines",
+        "verified": true,
+        "review": "R144 独立二者と別監督が全台詞の実音・発音・演技・画と同期を確認。R70由来の原本、正本と各コマのSHA、地域配役、権利、原票と現行validatorを照合。既存原音を採用。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "checkedAt": "2027-01-02T18:45:29+09:00",
+        "assets": [
+          {
+            "lineId": "vn-02-l01",
+            "sceneId": "vn-02-s01",
+            "speaker": "ハー",
+            "en": "Give it a try on this scrap first.",
+            "ja": "まずこの端切れで試してみな。",
+            "seconds": 2.336,
+            "sha256": "999574c836165058df9f8aba533e293a0733b537a22ba45c1196d7e1fe5004e1",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l01.wav"
+          },
+          {
+            "lineId": "vn-02-l02",
+            "sceneId": "vn-02-s01",
+            "speaker": "レン",
+            "en": "I'll go slowly. Tell me if I'm doing something wrong.",
+            "ja": "ゆっくりやります。間違ってたら教えてください。",
+            "seconds": 3.498667,
+            "sha256": "aad9b29709d81d4d27b733bda34126834e23985d0e70c172dcca406dd9b61677",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l02.wav"
+          },
+          {
+            "lineId": "vn-02-l03",
+            "sceneId": "vn-02-s02",
+            "speaker": "レン",
+            "en": "Look! It's working now.",
+            "ja": "見て！ 動くようになりました。",
+            "seconds": 1.787333,
+            "sha256": "fc1816392aa714e36ed278a2b6ba1d0a6f0ac79d4dda62e8d7b77edcd01b3f03",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l03.wav"
+          },
+          {
+            "lineId": "vn-02-l04",
+            "sceneId": "vn-02-s02",
+            "speaker": "ハー",
+            "en": "Much better. The next test is with its owner.",
+            "ja": "ずっといい。次は持ち主に使ってもらわないとな。",
+            "seconds": 2.880667,
+            "sha256": "9ba06e70cd541800a86799ff3c4a174b6ddd31c1afc0659d36279da655cdf1be",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l04.wav"
+          },
+          {
+            "lineId": "vn-02-l05",
+            "sceneId": "vn-02-s03",
+            "speaker": "レン",
+            "en": "I don't think that line's very straight.",
+            "ja": "この縫い目、あんまりまっすぐじゃないですね。",
+            "seconds": 2.453333,
+            "sha256": "417ac9f6e7564919f1a850df789bb5a4a5f7778c38cc918e59583d2a87fe3db8",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l05.wav"
+          },
+          {
+            "lineId": "vn-02-l06",
+            "sceneId": "vn-02-s03",
+            "speaker": "ハー",
+            "en": "The machine's working. The tailor needs more practice.",
+            "ja": "機械は動いてるよ。仕立て屋の方がもっと練習しないと。",
+            "seconds": 3.262667,
+            "sha256": "07672b1d6fadb9afe81288aaf50c0135ee1b66c70e24a783a60069fdded81fbc",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l06.wav"
+          },
+          {
+            "lineId": "vn-02-l07",
+            "sceneId": "vn-02-s03",
+            "speaker": "レン",
+            "en": "That's fair. I'll stick to fixing things for now.",
+            "ja": "ごもっとも。今のところ修理に専念します。",
+            "seconds": 3.170667,
+            "sha256": "40d683ea2ea27f463bd46b753c766a5ead34f1acbfe78e8af8f1b18d01e6d780",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l07.wav"
+          },
+          {
+            "lineId": "vn-02-l08",
+            "sceneId": "vn-02-s04",
+            "speaker": "ハー",
+            "en": "What's the one thing you never leave home without?",
+            "ja": "いつも持ち歩いている物って何だい？",
+            "seconds": 2.711333,
+            "sha256": "3675a6e1cee22ec087ce73ba39f4a14f715920198f9739ad5779b75f34660434",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l08.wav"
+          },
+          {
+            "lineId": "vn-02-l09",
+            "sceneId": "vn-02-s04",
+            "speaker": "レン",
+            "en": "This little tool kit. A friend of mine gave it to me.",
+            "ja": "この小さな工具セットです。友人にもらったんですよ。",
+            "seconds": 3.892,
+            "sha256": "013961bf67a404d25801bb905f82a8b29950026fdd8a6e5648229b26da498786",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l09.wav"
+          },
+          {
+            "lineId": "vn-02-l10",
+            "sceneId": "vn-02-s05",
+            "speaker": "ハー",
+            "en": "You're planning to go south, aren't you? Could you take this to Hoi An for me?",
+            "ja": "南へ行く予定だったね。これをホイアンまで届けてもらえないか？",
+            "seconds": 3.993333,
+            "sha256": "11b1c5e65fa35cca4f3ece35a51313a578ee65ee2888508f47e25f53e38aec4b",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l10.wav"
+          },
+          {
+            "lineId": "vn-02-l11",
+            "sceneId": "vn-02-s05",
+            "speaker": "レン",
+            "en": "If Linh agrees, I'd be happy to.",
+            "ja": "リンさんがいいなら、ぜひ。",
+            "seconds": 2.430667,
+            "sha256": "a3c7fd38bcd0d9270d193aa2063645e4a6898844eb3408b0f91157427c0dc081",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l11.wav"
+          },
+          {
+            "lineId": "vn-02-l12",
+            "sceneId": "vn-02-s06",
+            "speaker": "レン",
+            "en": "Shall we put a little mark on the machine to show who fixed it?",
+            "ja": "誰が直したか分かるよう、機械に小さな印をつけますか？",
+            "seconds": 3.52,
+            "sha256": "ad2f4c45e0de30a55784d5e908a78d259b80bec050c7a1a9c57c26137ff2e399",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l12.wav"
+          },
+          {
+            "lineId": "vn-02-l13",
+            "sceneId": "vn-02-s06",
+            "speaker": "ハー",
+            "en": "Only on the receipt. The machine doesn't belong to us.",
+            "ja": "修理票だけでいいよ。機械は私たちのものじゃないからね。",
+            "seconds": 3.311958,
+            "sha256": "2b0c6a614b643f43de88174533e0d193452f9eedc4ddad602642cea9e05b15a6",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l13.wav"
+          },
+          {
+            "lineId": "vn-02-l14",
+            "sceneId": "vn-02-s07",
+            "speaker": "ハー",
+            "en": "Linh and I agreed on the price. I'll tell her if anything changes.",
+            "ja": "リンと金額は決めてある。変わることがあれば彼女に伝えるよ。",
+            "seconds": 4.075292,
+            "sha256": "e4cca64be39a381e94d2ba05eea07150a75b63568bac8284d3b9da330d56d16a",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l14.wav"
+          },
+          {
+            "lineId": "vn-02-l15",
+            "sceneId": "vn-02-s07",
+            "speaker": "レン",
+            "en": "Understood. I'll leave that between you two.",
+            "ja": "分かりました。そこはお二人に任せます。",
+            "seconds": 2.854667,
+            "sha256": "5f93821df4ec951d19124272a802dd1d0f9f6dd25414fd662cb95634237a50f5",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l15.wav"
+          },
+          {
+            "lineId": "vn-02-l16",
+            "sceneId": "vn-02-s08",
+            "speaker": "レン（メッセージ）",
+            "en": "It's not new, but it's going to work again.",
+            "ja": "新品じゃないけど、また使えるようになるよ。",
+            "seconds": 2.88,
+            "sha256": "b854199738eb03b197c75a91b28b14d338feed20357831c60d52a176eb130a3b",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l16.wav"
+          },
+          {
+            "lineId": "vn-02-l17",
+            "sceneId": "vn-02-s08",
+            "speaker": "ハル（メッセージ）",
+            "en": "That's worth the trip, then.",
+            "ja": "なら、旅する価値があったな。",
+            "seconds": 1.508625,
+            "sha256": "c75cef79c2edbbdb38b0e0c53554d796ab0c49263dc1753fa1019b7150ff47e5",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l17.wav"
+          },
+          {
+            "lineId": "vn-02-l18",
+            "sceneId": "vn-02-s09",
+            "speaker": "ハー",
+            "en": "Can you come by at noon tomorrow? Linh wants to speak to you.",
+            "ja": "明日の昼、寄れるかい？　リンが君と話したいそうだ。",
+            "seconds": 3.693333,
+            "sha256": "27677919fa98bcafa2a70de79116d94b3d331565058e1554c121efc7bef946ac",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l18.wav"
+          },
+          {
+            "lineId": "vn-02-l19",
+            "sceneId": "vn-02-s09",
+            "speaker": "レン",
+            "en": "I'll bring my map. The big one.",
+            "ja": "地図を持ってきます。大きいやつを。",
+            "seconds": 2.351333,
+            "sha256": "69bb7de104cff898c7d783a7e86205390a3f9428ed4b488dc6c249e9c65be4e6",
+            "path": "rewrite/versions/vn-02-audio-kokoro-v1-0e2ae09ced843524/vn-02-l19.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "vn-02-l01",
+            "vn-02-l02",
+            "vn-02-l03",
+            "vn-02-l04",
+            "vn-02-l05",
+            "vn-02-l06",
+            "vn-02-l07",
+            "vn-02-l08",
+            "vn-02-l09",
+            "vn-02-l10",
+            "vn-02-l11",
+            "vn-02-l12",
+            "vn-02-l13",
+            "vn-02-l14",
+            "vn-02-l15",
+            "vn-02-l16",
+            "vn-02-l17",
+            "vn-02-l18",
+            "vn-02-l19"
+          ],
+          "mediaSha256": "0b33a1497c6b4ba339930b38625683bd972ca1c7dc86768594683c756b6f5761"
+        }
+      }
     },
     "vn-03": {
       "scriptSha256": "f10a6cc2c96ab089b861e68e01777713fcafc26798d28d95c91a5d30ea494649",
@@ -25139,7 +25588,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "c207bbeb3092800b394606e4f9bd922bf92931f6ccfbb71b7651e7dc13546d6b",
@@ -25358,7 +25807,10 @@
           ],
           "mediaSha256": "aa13ba466691890afef94f10f150692a47f9914f554c1a5a5746266bbd6542e4"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T17:45:43+09:00",
+      "publicCommit": "a047e3697c51ac89d871b829a403969ca6deedfd",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#vn-03"
     },
     "vn-04": {
       "scriptSha256": "e69f263a57e9a32c578c34b3348fd783061ab74fcc969734fc4febad5a056c4b",
@@ -25559,7 +26011,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "d1007358d413405faf93d9515ba73f0ab133243fc0d6208b2fb03a13eb31411b",
@@ -25790,7 +26242,10 @@
           ],
           "mediaSha256": "229a6c7fb5695b2ca9161dfeeff24cebc04af06a0a395f96fd69622d4cc5b603"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T17:45:43+09:00",
+      "publicCommit": "a047e3697c51ac89d871b829a403969ca6deedfd",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#vn-04"
     },
     "vn-05": {
       "scriptSha256": "43f8153200ab81acdee9b7bbd1119c946df9ec90e13e2ff7f874bd33944eb8ca",
@@ -26598,7 +27053,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "39df27ab1b9ea9934a5557592bea17498a0ffc73788346f6ddeb0adf1ce0fc33",
@@ -26817,7 +27272,10 @@
           ],
           "mediaSha256": "e92d637161f8cb1aa16f7487d65a65e1048d2baa84ff4d9413ea3075556363c4"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T17:45:43+09:00",
+      "publicCommit": "a047e3697c51ac89d871b829a403969ca6deedfd",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#vn-08"
     },
     "vn-09": {
       "scriptSha256": "bb4a2dbacde2d34d37f82fca090f6a0c43187e8684bd3582af0ab84706f64653",
@@ -27231,7 +27689,7 @@
           ]
         }
       },
-      "published": false,
+      "published": true,
       "scriptRevisions": [
         {
           "previousScriptSha256": "303a19294e383eb212cebc6da0dead3fcbf0ff398377025f4f07a977d2e86862",
@@ -27451,7 +27909,10 @@
           ],
           "mediaSha256": "8689444b39277c8f6c3902a883ba67ec3851f67947065d3e9f023d1373dd73de"
         }
-      }
+      },
+      "publicCheckedAt": "2027-01-02T17:45:43+09:00",
+      "publicCommit": "a047e3697c51ac89d871b829a403969ca6deedfd",
+      "publicUrl": "https://djnaoyaman.github.io/bpc-site/rewrite/#vn-10"
     },
     "vn-11": {
       "scriptSha256": "c34e6646f22c41a4cca68f531960bb004bec73d05f31523d554046bcd9f176aa",
@@ -27664,7 +28125,226 @@
           ],
           "review": "R54 GPT-6.3 Astra 原画・台本照合。本人の同意と絵本の表裏、贈り物を探してから電話を思いつく順序。"
         }
-      ]
+      ],
+      "audio": {
+        "version": "vn-11-audio-kokoro-v1-1a37eec368b97445",
+        "format": "lines",
+        "verified": true,
+        "review": "R144 独立二者と別監督が全台詞の実音・発音・演技・画と同期を確認。R70由来の原本、正本と各コマのSHA、地域配役、権利、原票と現行validatorを照合。夜渡りはレンの同一声。全18行を原音のまま採用。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "checkedAt": "2027-01-02T18:45:29+09:00",
+        "assets": [
+          {
+            "lineId": "vn-11-l01",
+            "sceneId": "vn-11-s01",
+            "speaker": "レン",
+            "en": "Thank you for making me feel so at home.",
+            "ja": "こんなに居心地よく過ごさせてくれてありがとう。",
+            "seconds": 2.624,
+            "sha256": "7d7123bb77abbb48f8e631d49c9b5380e4a9388e94717463cb62bfe0e640fda0",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l01.wav"
+          },
+          {
+            "lineId": "vn-11-l02",
+            "sceneId": "vn-11-s01",
+            "speaker": "宿主",
+            "en": "Come back whenever you're in town.",
+            "ja": "またこの町に来たら、いつでも寄ってね。",
+            "seconds": 1.961958,
+            "sha256": "6a3e0aef0d49dc24330caa7a79a8c8cc99c779e78b97c89ee31989e40cabc8e5",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l02.wav"
+          },
+          {
+            "lineId": "vn-11-l03",
+            "sceneId": "vn-11-s02",
+            "speaker": "レン",
+            "en": "Can I take a picture of your new shop?",
+            "ja": "新しい店の写真、撮ってもいい？",
+            "seconds": 2.602667,
+            "sha256": "0000e0b53341c7dffd600780bf3320fd1967fc782144b818ee9f04db8a40c8d6",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l03.wav"
+          },
+          {
+            "lineId": "vn-11-l04",
+            "sceneId": "vn-11-s02",
+            "speaker": "リン",
+            "en": "Of course. Make sure you get both our names in it.",
+            "ja": "いいよ。私たち二人の名前も入れてね。",
+            "seconds": 2.736,
+            "sha256": "f0b2c69d0a697fbc2ebd2e2a6f81e202d774d212513f3b6d6c6de6e432175d99",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l04.wav"
+          },
+          {
+            "lineId": "vn-11-l05",
+            "sceneId": "vn-11-s03",
+            "speaker": "トゥイ",
+            "en": "Are you going to wear that patch all the way to the mountains?",
+            "ja": "その補修布、山までつけたまま行くの？",
+            "seconds": 2.963333,
+            "sha256": "0d7d57e4983976748df5d28ef7c8d32b35d89405a9816d49d14dc854e6caaa5b",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l05.wav"
+          },
+          {
+            "lineId": "vn-11-l06",
+            "sceneId": "vn-11-s03",
+            "speaker": "レン",
+            "en": "I think so. It'll remind me who's helped me so far.",
+            "ja": "そのつもり。今まで助けてくれた人を思い出せるように。",
+            "seconds": 3.754667,
+            "sha256": "decce2088c9117c4957b23e920b11b852fd1589f12dc1e7afd527921dc45e4cd",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l06.wav"
+          },
+          {
+            "lineId": "vn-11-l07",
+            "sceneId": "vn-11-s04",
+            "speaker": "レン",
+            "en": "Is giving you those numbers a condition of booking the ticket?",
+            "ja": "その番号を渡すことが切符の予約条件なんですか？",
+            "seconds": 4.053333,
+            "sha256": "ac2661da83201123ac402d068642464b5452c4c7be8ddc5424960731a0f16ef3",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l07.wav"
+          },
+          {
+            "lineId": "vn-11-l08",
+            "sceneId": "vn-11-s04",
+            "speaker": "係の男",
+            "en": "It's just a way for us to keep in touch.",
+            "ja": "連絡を取りやすくするだけですよ。",
+            "seconds": 2.889333,
+            "sha256": "54db3ca7eb5492a87d3f5ca1e18fb7847e57c8c5751f1d1755d57f42f9ff2c79",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l08.wav"
+          },
+          {
+            "lineId": "vn-11-l09",
+            "sceneId": "vn-11-s05",
+            "speaker": "係の男",
+            "en": "Do you have the telephone numbers of the people who helped with the delivery?",
+            "ja": "荷物を届けるのを手伝った人たちの電話番号はありますか？",
+            "seconds": 4.543292,
+            "sha256": "0b2cb25a76d3c2372ec3e954d3c7ad02c91270b48857d1acf18722fc35658176",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l09.wav"
+          },
+          {
+            "lineId": "vn-11-l10",
+            "sceneId": "vn-11-s05",
+            "speaker": "レン",
+            "en": "Those are private. I just want a ticket for myself.",
+            "ja": "個人の番号は教えられません。自分の切符だけ予約したいんです。",
+            "seconds": 3.849333,
+            "sha256": "7b5ba8bb32eff86b1aaf0ef375caa13c319b15396ea198c5cefa0ef1bdb87b2e",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l10.wav"
+          },
+          {
+            "lineId": "vn-11-l11",
+            "sceneId": "vn-11-s06",
+            "speaker": "夜渡り",
+            "en": "I don't have permission to share anyone else's details.",
+            "ja": "ほかの人の連絡先は、本人に断りもなく教えられません。",
+            "seconds": 3.605333,
+            "sha256": "62592f63dbfed52b8b9f1ad80a9e7f59473bc6f1392435ade272a6e5970b5b7e",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l11.wav"
+          },
+          {
+            "lineId": "vn-11-l12",
+            "sceneId": "vn-11-s06",
+            "speaker": "ズエン",
+            "en": "Come on. We have time to arrange it another way.",
+            "ja": "行こう。別の方法で手配する時間はあるよ。",
+            "seconds": 2.984667,
+            "sha256": "b15a5155a522fc3ddb690c15514728a7afc220f85dccaedcfee04d3fca308a67",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l12.wav"
+          },
+          {
+            "lineId": "vn-11-l13",
+            "sceneId": "vn-11-s07",
+            "speaker": "ズエン",
+            "en": "Are you buying a gift for someone?",
+            "ja": "誰かにお土産を買うの？",
+            "seconds": 1.789333,
+            "sha256": "1cdff8f0430de82320abd97b621e7303d5c716fba491b51575e3424abfcebbc9",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l13.wav"
+          },
+          {
+            "lineId": "vn-11-l14",
+            "sceneId": "vn-11-s07",
+            "speaker": "レン",
+            "en": "I was going to. Maybe I'll call him tonight instead.",
+            "ja": "そのつもりだった。代わりに今夜電話してみようかな。",
+            "seconds": 3.546,
+            "sha256": "fa8be4e0ff470e1063f4652c14cb99ef673a13ab1d8100aeb0a829e033ff4ca4",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l14.wav"
+          },
+          {
+            "lineId": "vn-11-l15",
+            "sceneId": "vn-11-s08",
+            "speaker": "ハル",
+            "en": "Do you want me to take it down?",
+            "ja": "あの写真、外そうか？",
+            "seconds": 1.653333,
+            "sha256": "e8969bed18148d614cb0f644e927e3df4cdcf0e98b3cb225d97cbe2644bd652a",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l15.wav"
+          },
+          {
+            "lineId": "vn-11-l16",
+            "sceneId": "vn-11-s08",
+            "speaker": "レン",
+            "en": "Leave it up till I get back. I'll do a better one.",
+            "ja": "僕が帰るまで貼っといて。もっと上手に縫ってみせるから。",
+            "seconds": 3.264,
+            "sha256": "47004dbf66040deb04d30e0ea6fc2cde3df6ad45157b35b5f0550fef545b3885",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l16.wav"
+          },
+          {
+            "lineId": "vn-11-l17",
+            "sceneId": "vn-11-s09",
+            "speaker": "ズエン",
+            "en": "I'm asking if you'd like to meet my grandmother.",
+            "ja": "うちのおばあちゃんに会ってみたいかって聞いてるの。",
+            "seconds": 2.598667,
+            "sha256": "19082f7292a54c9022d10220208a19d9bae1d00826601d3f2008e07eae812685",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l17.wav"
+          },
+          {
+            "lineId": "vn-11-l18",
+            "sceneId": "vn-11-s09",
+            "speaker": "レン",
+            "en": "I would. I owe her a bag of sweets.",
+            "ja": "会いたいよ。お菓子を一袋、返さなくちゃ。",
+            "seconds": 2.653292,
+            "sha256": "38619745899ee7c8626d92f5d9a613a7ba813dc155f4d11b8d3bce575ada0244",
+            "path": "rewrite/versions/vn-11-audio-kokoro-v1-1a37eec368b97445/vn-11-l18.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "vn-11-l01",
+            "vn-11-l02",
+            "vn-11-l03",
+            "vn-11-l04",
+            "vn-11-l05",
+            "vn-11-l06",
+            "vn-11-l07",
+            "vn-11-l08",
+            "vn-11-l09",
+            "vn-11-l10",
+            "vn-11-l11",
+            "vn-11-l12",
+            "vn-11-l13",
+            "vn-11-l14",
+            "vn-11-l15",
+            "vn-11-l16",
+            "vn-11-l17",
+            "vn-11-l18"
+          ],
+          "mediaSha256": "7e0bf3e7aa3fc019b2c1c4b3b1223cd650b2b6758afc4bf9dd3f7d9d43618964"
+        }
+      }
     },
     "vn-12": {
       "scriptSha256": "69619aed04c9d01b0ece8e40f93ae26a31c42b3cab83e2801e15ec50622b4e53",
@@ -27883,7 +28563,237 @@
           ]
         }
       },
-      "published": false
+      "published": false,
+      "audio": {
+        "version": "vn-12-audio-kokoro-v1-a62e430683e7e2c7",
+        "format": "lines",
+        "verified": true,
+        "review": "R144 独立二者と別監督が全台詞の実音・発音・演技・画と同期を確認。R70由来の原本、正本と各コマのSHA、地域配役、権利、原票と現行validatorを照合。既存原音を採用。",
+        "source": "Kokoro-82M v1.0 (Apache-2.0) / kokoro-onnx 0.6.1 (MIT). Original English dialogue, synthetic stock voices; local offline CPU.",
+        "checkedAt": "2027-01-02T18:45:29+09:00",
+        "assets": [
+          {
+            "lineId": "vn-12-l01",
+            "sceneId": "vn-12-s01",
+            "speaker": "店主",
+            "en": "Back for another bowl?",
+            "ja": "もう一杯食べに戻ってきたの？",
+            "seconds": 1.685333,
+            "sha256": "c62c156956bee97ee308607cfd909e9a04f2dfdde809033d67b30bed3a9cdf27",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l01.wav"
+          },
+          {
+            "lineId": "vn-12-l02",
+            "sceneId": "vn-12-s01",
+            "speaker": "レン",
+            "en": "Yes. I won't be able to get this where I'm going next.",
+            "ja": "はい。次の行き先じゃ食べられそうにないですから。",
+            "seconds": 3.31,
+            "sha256": "f8b6c6226cf5ad3dcec980a0b34ef0c4a9f23321dc5034d3d3993ae1a7ad52de",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l02.wav"
+          },
+          {
+            "lineId": "vn-12-l03",
+            "sceneId": "vn-12-s02",
+            "speaker": "リン",
+            "en": "Are you leaving today?",
+            "ja": "今日、出発するの？",
+            "seconds": 1.389958,
+            "sha256": "196648b3d17f8edeace595891ea028d9030200a2ff55a58e1f808658603cac94",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l03.wav"
+          },
+          {
+            "lineId": "vn-12-l04",
+            "sceneId": "vn-12-s02",
+            "speaker": "レン",
+            "en": "Yes. I wanted to see how things were going before I left.",
+            "ja": "うん。行く前に、お店の様子を見たくて。",
+            "seconds": 3.553292,
+            "sha256": "b06a366500cc1dbf5dc5fde684621456279d3a425f1fa0e813d33281c82f19da",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l04.wav"
+          },
+          {
+            "lineId": "vn-12-l05",
+            "sceneId": "vn-12-s03",
+            "speaker": "レン",
+            "en": "Could you show me how to mend this seam myself?",
+            "ja": "この縫い目を自分で直すやり方を教えてもらえますか？",
+            "seconds": 2.922667,
+            "sha256": "00512f2c6df7415c4b0418649880e9c47c57587e685296d62142054a4b0faad1",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l05.wav"
+          },
+          {
+            "lineId": "vn-12-l06",
+            "sceneId": "vn-12-s03",
+            "speaker": "リン",
+            "en": "Certainly. Come and sit beside me for a minute.",
+            "ja": "もちろん。ちょっと私の隣に座って。",
+            "seconds": 2.578,
+            "sha256": "1058c66a700b2e36558ca74584b1004a575d8bce8599140a9d06742973f6a079",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l06.wav"
+          },
+          {
+            "lineId": "vn-12-l07",
+            "sceneId": "vn-12-s04",
+            "speaker": "リン",
+            "en": "Tell Ha it's working beautifully.",
+            "ja": "ハーに、とても調子がいいって伝えてね。",
+            "seconds": 1.849333,
+            "sha256": "e5c5d81d94c41420232bfc7a5624a744686daf08d951683bc2047043b8b6f535",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l07.wav"
+          },
+          {
+            "lineId": "vn-12-l08",
+            "sceneId": "vn-12-s04",
+            "speaker": "レン",
+            "en": "I will. He'll be happy to hear that.",
+            "ja": "伝えるよ。きっと喜ぶね。",
+            "seconds": 2.367292,
+            "sha256": "074fd36194e3417a53681dc1e8bb80fb962286281f521951d1abe3c7bc27c999",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l08.wav"
+          },
+          {
+            "lineId": "vn-12-l09",
+            "sceneId": "vn-12-s05",
+            "speaker": "トゥイ",
+            "en": "Did you leave room for the machine?",
+            "ja": "ミシンの分は空けてある？",
+            "seconds": 1.888,
+            "sha256": "37423429c7d8c84a63707116da06d3da89bd4c5bf7c74f02772cb14968ac2648",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l09.wav"
+          },
+          {
+            "lineId": "vn-12-l10",
+            "sceneId": "vn-12-s05",
+            "speaker": "レン",
+            "en": "I was hoping you'd keep it this time.",
+            "ja": "今度はここに置いてっていいかな。",
+            "seconds": 2.24,
+            "sha256": "efd258cdf307969d7f9da1743f298b26ec5e9d41f55a0cbd9f5d96a5540a43c0",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l10.wav"
+          },
+          {
+            "lineId": "vn-12-l11",
+            "sceneId": "vn-12-s06",
+            "speaker": "ズエン",
+            "en": "Nepal? That's quite a change from this beach.",
+            "ja": "ネパール？ この海辺とはずいぶん違うね。",
+            "seconds": 2.697333,
+            "sha256": "57b8824ad0ea0cb67d321e306368eaed5aee2e5cc98236dfe7108c4c47eec173",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l11.wav"
+          },
+          {
+            "lineId": "vn-12-l12",
+            "sceneId": "vn-12-s06",
+            "speaker": "レン",
+            "en": "I've always wanted to see Everest. I'll send you a picture if I get the chance.",
+            "ja": "ずっとエベレストを見たかったんだ。見られたら写真を送るね。",
+            "seconds": 5.07,
+            "sha256": "5862bf523352d2593d51cee71bfa0f3315303c75450970e2729256c97d158305",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l12.wav"
+          },
+          {
+            "lineId": "vn-12-l13",
+            "sceneId": "vn-12-s07",
+            "speaker": "ズエン",
+            "en": "If you forget my name, at least remember the noodles.",
+            "ja": "私の名前を忘れても、麺のことだけは覚えててね。",
+            "seconds": 3.091333,
+            "sha256": "a67ced0d3c41c433c9cb94e97017a5358f6491d86d2d7ba61fbcd9fdff102d94",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l13.wav"
+          },
+          {
+            "lineId": "vn-12-l14",
+            "sceneId": "vn-12-s07",
+            "speaker": "レン",
+            "en": "I won't forget either of them.",
+            "ja": "どっちも忘れないよ。",
+            "seconds": 1.962667,
+            "sha256": "28060cac37e099344f996657ba5e2c1ba33352e81cc626c2ccd1aec45261907d",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l14.wav"
+          },
+          {
+            "lineId": "vn-12-l15",
+            "sceneId": "vn-12-s08",
+            "speaker": "ズエン",
+            "en": "Next time, travel with just one bag, will you?",
+            "ja": "次はかばん一つだけで来てね。",
+            "seconds": 2.964625,
+            "sha256": "012ed4bcd104a0190f849323db4c46eead19f26e66916b1e168c0be15baf3552",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l15.wav"
+          },
+          {
+            "lineId": "vn-12-l16",
+            "sceneId": "vn-12-s08",
+            "speaker": "レン",
+            "en": "I'll try. But I can't promise I won't pick up another adventure.",
+            "ja": "努力するよ。でもまた冒険を拾わないとは約束できないな。",
+            "seconds": 4.658667,
+            "sha256": "7dc6c12e6e2d3d3654ed9c87afbefb9db048863e730c8a0c7cfa427c692293e4",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l16.wav"
+          },
+          {
+            "lineId": "vn-12-l17",
+            "sceneId": "vn-12-s08",
+            "speaker": "ズエン",
+            "en": "I'd be surprised if you didn't.",
+            "ja": "拾わなかったら、びっくりするよ。",
+            "seconds": 1.735292,
+            "sha256": "f93b19b1d4930bec7842d9124278dbadb630ea9a12530f6ae7580d5ac3532738",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l17.wav"
+          },
+          {
+            "lineId": "vn-12-l18",
+            "sceneId": "vn-12-s09",
+            "speaker": "ズエン",
+            "en": "Don't forget us when you get there.",
+            "ja": "着いても私たちのこと忘れないでね。",
+            "seconds": 1.649958,
+            "sha256": "8f578bae4234eb0e31e5b73823b43a6f00921aacdd2210870e0c98d6b88ada27",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l18.wav"
+          },
+          {
+            "lineId": "vn-12-l19",
+            "sceneId": "vn-12-s09",
+            "speaker": "レン",
+            "en": "How could I? I'll be back.",
+            "ja": "忘れるわけないだろ。また来るよ。",
+            "seconds": 2.161333,
+            "sha256": "4fb347bafc8e8efeb4c3e788f0d0c7b67186d40f48727c8fddf9defcc36bd46a",
+            "path": "rewrite/versions/vn-12-audio-kokoro-v1-a62e430683e7e2c7/vn-12-l19.wav"
+          }
+        ],
+        "approval": {
+          "independentListeners": 2,
+          "cast": true,
+          "rights": true,
+          "pronunciation": true,
+          "performance": true,
+          "sync": true,
+          "lines": [
+            "vn-12-l01",
+            "vn-12-l02",
+            "vn-12-l03",
+            "vn-12-l04",
+            "vn-12-l05",
+            "vn-12-l06",
+            "vn-12-l07",
+            "vn-12-l08",
+            "vn-12-l09",
+            "vn-12-l10",
+            "vn-12-l11",
+            "vn-12-l12",
+            "vn-12-l13",
+            "vn-12-l14",
+            "vn-12-l15",
+            "vn-12-l16",
+            "vn-12-l17",
+            "vn-12-l18",
+            "vn-12-l19"
+          ],
+          "mediaSha256": "7f6c3ddab93b7f0a786490ddc3075d9463ed95bbc3d024d91aaba3f35a377f11"
+        }
+      }
     },
     "np-01": {
       "scriptSha256": "4248d5c03d3c2a5b8807ee26cf8f4d0dc14ada30a35090dafc6fd45fae569f93",

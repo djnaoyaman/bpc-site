@@ -95,6 +95,9 @@ changed_manga = {i for i,x in manifest.items() if x.get('manga') and
 changed_audio = {i for i,x in manifest.items() if x.get('audio') and
                  (x.get('audio')!=previous.get(i,{}).get('audio') or
                   x.get('published')!=previous.get(i,{}).get('published'))}
+# Recheck all eight on the first push after the result aggregation failure.
+replay = {'in-09','tr-05','tr-07','vn-06','np-01','np-02','np-03','np-06'} if base == '8815b2ed8e79bcf7b9f8b3d2a2e4604b2b716610' else set()
+changed_audio.update(replay)
 audio_ids = sorted((e['id'] for e in entries if e['media']['audio']),key=lambda i:byid[i]['number'])
 # Every changed release, plus first/last existing audio; complete mappings are already checked offline.
 samples = set(audio_ids[:1]+audio_ids[-1:])
@@ -102,7 +105,7 @@ selection = sorted({'sg-01','sg-02','th-08','th-09','th-12','th-10','th-11','th-
                    key=lambda i:byid[i]['number'])
 def playback_groups(ids, changes, releases, before):
     # Keep the original order within each isolated reader. Balance by recorded duration.
-    full = {eid for eid in changes if releases[eid].get('audio') != before.get(eid, {}).get('audio')}
+    full = {eid for eid in changes if eid in replay or releases[eid].get('audio') != before.get(eid, {}).get('audio')}
     if len(full) < 6:
         return [ids]
     estimated = {eid: sum(c['seconds'] for c in releases[eid]['audio']['assets']) for eid in full}
@@ -184,12 +187,12 @@ def verify_reader(engine, group):
                 timing=page.locator('.scenes .scene').evaluate_all("""ns=>ns.map(s=>
                     Array.from(s.children, n=>n.matches('.art-panels') ? n.querySelectorAll('img').length :
                         n.matches('.dialogue') ? 'line' : 'text'))""")
-                for j, group in enumerate(ep['art']['scenes']):
-                    late=len(group) if j+1 in ep['art'].get('afterDialogueScenes',[]) else sum(bool(p.get('afterDialogue')) for p in group)
-                    early=len(group)-late-sum('beforeLine' in p for p in group)
+                for j, panel_group in enumerate(ep['art']['scenes']):
+                    late=len(panel_group) if j+1 in ep['art'].get('afterDialogueScenes',[]) else sum(bool(p.get('afterDialogue')) for p in panel_group)
+                    early=len(panel_group)-late-sum('beforeLine' in p for p in panel_group)
                     expected=([early] if early else [])+['text']
                     for k in range(1,len(ep['scenes'][j]['lines'])+1):
-                        cue=sum(p.get('beforeLine')==k for p in group)
+                        cue=sum(p.get('beforeLine')==k for p in panel_group)
                         if cue:
                             expected.append(cue)
                         expected.append('line')
@@ -349,7 +352,7 @@ def verify_reader(engine, group):
                     page.wait_for_function("src=>queuePlayer.currentSrc===src && queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[3].matches('.speaking')",arg=READ+clips[3]['path'],timeout=20000)
                     button.click()
                     print(f'PASS beforeLine break {engine} {eid} after 3, resumed on 4',flush=True)
-                elif eid in changed_audio and (eid in {'th-03','eg-06','eg-08','kh-07','kh-03'} or manifest[eid].get('audio')!=previous.get(eid,{}).get('audio')):
+                elif eid in changed_audio and (eid in replay or eid in {'th-03','eg-06','eg-08','kh-07','kh-03'} or manifest[eid].get('audio')!=previous.get(eid,{}).get('audio')):
                     # Follow each real transition, including the ticket counter to telephone handoff.
                     for j in range(2,len(clips)):
                         page.wait_for_function("j=>queuePlayer.currentTime>0 && document.querySelectorAll('.dialogue')[j].matches('.speaking')",

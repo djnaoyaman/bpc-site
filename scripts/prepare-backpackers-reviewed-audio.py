@@ -106,6 +106,8 @@ def heard(s):
 # Spelling is inaudible. Preserve blind originals; bind exception to exact script and audio.
 # Do not expand contractions generally or accept arbitrary homophones.
 ORTHOGRAPHY = {
+    ('pe-09-l22', 'eaa77fd47fd25499414ad0452267eef46163de91f0f88468b25607b73a88128d', '0da0dab9fbb9871227fb2a5f113acde0716366f8a7c0c31699d6fb5ae0822287'):
+        ("If I can't stay for the film, who will be running the projector?", "If I can't stay for the film, who'll be running the projector?"),
     ('ma-12-l07', 'e2ab272aa017d3f13506d5590e1fdbf8bc983b65161a2fee6b0d73cf77729a6f', '82b41b12a4ef7e8fcee267f5033f0059c469a863e7c7edffc303c6456abe8677'):
         ("You could have asked me that on your first day.", "You could've asked me that on your first day."),
     ('eg-07-l05', '6559c9768b3e22c451879fa6b03ffcf6160710d4fce2653166bb1ce2795a0668',
